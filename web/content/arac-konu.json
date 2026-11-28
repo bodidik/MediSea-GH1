@@ -1346,6 +1346,19 @@
         "kaynak": "kavram"
       }
     ],
+    "kardiyoloji/akut-kalp-yetersizligi-tani": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      },
+      {
+        "slug": "vazoaktif-infuzyon",
+        "name": "Vazoaktif İnfüzyon",
+        "eslesen": "akut dekompanse",
+        "kaynak": "kavram"
+      }
+    ],
     "kardiyoloji/akut-koroner-sendromlar": [
       {
         "slug": "timi-stemi",
@@ -5173,8 +5186,8 @@
         "eslesen": "eGFR"
       },
       {
-        "yol": "kardiyoloji/aprocitentan-direncli-hipertansiyon",
-        "baslik": "Aprocitentan: Dirençli Hipertansiyon Tedavisinde Yeni ERA",
+        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
+        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
         "eslesen": "eGFR"
       },
       {
@@ -8894,6 +8907,12 @@
         "kaynak": "kavram"
       },
       {
+        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
+        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
+        "eslesen": "akut dekompanse",
+        "kaynak": "kavram"
+      },
+      {
         "yol": "kardiyoloji/kalp-yetersizligi-hipotansiyon",
         "baslik": "KY'de Hipotansiyon ve Şok Yönetimi (Soğuk ve Islak Profil)",
         "eslesen": "şok",
@@ -9274,11 +9293,11 @@
     ]
   },
   "olcum": {
-    "konu": 489,
+    "konu": 490,
     "arac": 281,
-    "araciOlanKonu": 354,
+    "araciOlanKonu": 355,
     "konusuOlanArac": 181,
-    "bag": 761,
-    "kavramBag": 607
+    "bag": 763,
+    "kavramBag": 608
   }
 }

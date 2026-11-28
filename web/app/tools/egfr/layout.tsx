@@ -53,8 +53,8 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
-              <Link href="/topics/kardiyoloji/aprocitentan-direncli-hipertansiyon" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Aprocitentan: Dirençli Hipertansiyon Tedavisinde Yeni ERA
+              <Link href="/topics/kardiyoloji/akut-kalp-yetersizligi-tani" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme
               </Link>
             </li>
             <li>

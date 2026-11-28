@@ -249,6 +249,11 @@
  "endokrinoloji/dopamin-agonistleri-kalp-kapak": [
   {
    "brans": "kardiyoloji",
+   "slug": "akut-kalp-yetersizligi-tani",
+   "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme"
+  },
+  {
+   "brans": "kardiyoloji",
    "slug": "kapak-hastaliklari",
    "baslik": "Kapak Hastalıkları (Aort Darlığı ve Mitral Yetersizlik)"
   },
@@ -756,9 +761,9 @@
    "baslik": "Tirzepatid: Kardiyorenal Koruma ve Pleiotropik Etkiler"
   },
   {
-   "brans": "kardiyoloji",
-   "slug": "akut-kalp-yetersizligi",
-   "baslik": "Akut Dekompanse Kalp Yetersizliği (ADKY): Kapsamlı Yönetim"
+   "brans": "nefroloji",
+   "slug": "polikistik-bobrek-kardiyovaskuler",
+   "baslik": "ADPKD İleri Okuma: Kardiyovasküler Tutulum ve Tarama Kılavuzları"
   }
  ],
  "endokrinoloji/hipofiz-adenomlari": [
@@ -5813,11 +5818,6 @@
    "baslik": "KY'de Hipotansiyon ve Şok Yönetimi (Soğuk ve Islak Profil)"
   },
   {
-   "brans": "endokrinoloji",
-   "slug": "hipertiroidizmde-kardiyovaskuler-sistem",
-   "baslik": "Hipertiroidizmde Kardiyovasküler Sistem"
-  },
-  {
    "brans": "nefroloji",
    "slug": "ardisik-nefron-blokaji-advor-clorotic",
    "baslik": "Ardışık Nefron Blokajı: ADVOR ve CLOROTIC"
@@ -5826,6 +5826,33 @@
    "brans": "nefroloji",
    "slug": "diuretik-direnci-basamakli-yonetim",
    "baslik": "Diüretik Direnci: Erken Tanı ve Basamaklı Yönetim"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "hipertiroidizmde-kardiyovaskuler-sistem",
+   "baslik": "Hipertiroidizmde Kardiyovasküler Sistem"
+  }
+ ],
+ "kardiyoloji/akut-kalp-yetersizligi-tani": [
+  {
+   "brans": "kardiyoloji",
+   "slug": "kalp-yetmezligi",
+   "baslik": "Kalp Yetersizliği: Kapsamlı Tanı ve Yönetim"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "dopamin-agonistleri-kalp-kapak",
+   "baslik": "Dopamin Agonistleri ve Kardiyak Valvülopati Riski"
+  },
+  {
+   "brans": "kardiyoloji",
+   "slug": "kapak-hastaliklari",
+   "baslik": "Kapak Hastalıkları (Aort Darlığı ve Mitral Yetersizlik)"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "hipertiroidizmde-kardiyovaskuler-sistem",
+   "baslik": "Hipertiroidizmde Kardiyovasküler Sistem"
   }
  ],
  "kardiyoloji/akut-koroner-sendromlar": [
@@ -5884,23 +5911,23 @@
  "kardiyoloji/aprocitentan-direncli-hipertansiyon": [
   {
    "brans": "kardiyoloji",
-   "slug": "aks-oac-antitrombotik-yonetim",
-   "baslik": "AKS ve Oral Antikoagülan: Üçlü ve İkili Antitrombotik Tedavi"
+   "slug": "kalp-yetmezligi",
+   "baslik": "Kalp Yetersizliği: Kapsamlı Tanı ve Yönetim"
   },
   {
    "brans": "kardiyoloji",
-   "slug": "akut-koroner-sendromlar",
-   "baslik": "Akut Koroner Sendromlar (STEMI ve NSTEMI)"
+   "slug": "lipid-ezetimibe",
+   "baslik": "Ezetimib: Hücresel Mekanizma, Majör Klinik Çalışmalar ve ACC/AHA 2026"
   },
   {
    "brans": "kardiyoloji",
-   "slug": "hiperlipidemi-dusuk-ldl-hedefleri",
-   "baslik": "Hiperlipidemi: Düşük LDL-C Hedeflerinin Klinik Rasyoneli"
+   "slug": "lipidoloji-guncel-kilavuz",
+   "baslik": "Lipidoloji ve Dislipidemi Yönetimi"
   },
   {
    "brans": "kardiyoloji",
-   "slug": "hipertansiyon-ve-aciller",
-   "baslik": "Esansiyel Hipertansiyon"
+   "slug": "lipidoloji-statin-miyopatisi-sams",
+   "baslik": "Statin Miyopatisi ve SAMS Yönetimi"
   }
  ],
  "kardiyoloji/aprocitentan-direncsiz-kbh-kullanimi": [
@@ -6074,23 +6101,23 @@
  "kardiyoloji/hipertansiyon-ve-aciller": [
   {
    "brans": "kardiyoloji",
-   "slug": "aprocitentan-direncli-hipertansiyon",
-   "baslik": "Aprocitentan: Dirençli Hipertansiyon Tedavisinde Yeni ERA"
+   "slug": "lipidoloji-statin-miyopatisi-sams",
+   "baslik": "Statin Miyopatisi ve SAMS Yönetimi"
   },
   {
    "brans": "kardiyoloji",
-   "slug": "hiperlipidemi-dusuk-ldl-hedefleri",
-   "baslik": "Hiperlipidemi: Düşük LDL-C Hedeflerinin Klinik Rasyoneli"
+   "slug": "lipidoloji-tedavi-ana",
+   "baslik": "Klinik Lipidoloji tedavi"
   },
   {
    "brans": "kardiyoloji",
-   "slug": "kalp-yetersizligi-arni-tedavisi",
-   "baslik": "ARNI (Sakubitril/Valsartan) Tedavisi: Mekanizma, Kanıtlar ve Yönetim"
+   "slug": "pcsk9-inhibitorleri",
+   "baslik": "PCSK9 İnhibisyonu"
   },
   {
    "brans": "kardiyoloji",
-   "slug": "kalp-yetmezligi",
-   "baslik": "Kalp Yetersizliği: Kapsamlı Tanı ve Yönetim"
+   "slug": "aks-oac-antitrombotik-yonetim",
+   "baslik": "AKS ve Oral Antikoagülan: Üçlü ve İkili Antitrombotik Tedavi"
   }
  ],
  "kardiyoloji/infektif-endokardit": [
@@ -6155,6 +6182,11 @@
  ],
  "kardiyoloji/kalp-yetmezligi": [
   {
+   "brans": "kardiyoloji",
+   "slug": "akut-kalp-yetersizligi-tani",
+   "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme"
+  },
+  {
    "brans": "endokrinoloji",
    "slug": "hipertiroidizmde-kardiyovaskuler-sistem",
    "baslik": "Hipertiroidizmde Kardiyovasküler Sistem"
@@ -6162,14 +6194,19 @@
  ],
  "kardiyoloji/kapak-hastaliklari": [
   {
+   "brans": "kardiyoloji",
+   "slug": "infektif-endokardit",
+   "baslik": "İnfektif Endokardit"
+  },
+  {
    "brans": "endokrinoloji",
    "slug": "dopamin-agonistleri-kalp-kapak",
    "baslik": "Dopamin Agonistleri ve Kardiyak Valvülopati Riski"
   },
   {
    "brans": "kardiyoloji",
-   "slug": "infektif-endokardit",
-   "baslik": "İnfektif Endokardit"
+   "slug": "akut-kalp-yetersizligi-tani",
+   "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme"
   }
  ],
  "kardiyoloji/kardiyak-amiloidoz": [
