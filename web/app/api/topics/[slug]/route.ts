@@ -5,6 +5,7 @@ import { yoneticiMi, yetkisizYanit } from "@/lib/yonetici";
 import { NextRequest } from "next/server";
 import fs from "fs";
 import path from "path";
+import { konuDuzenle } from "@/lib/konu-duzenle";
 
 // content/canonical/{branch}/{slug}.json dosyasını bulur.
 // branch biliniyorsa doğrudan oraya bakar; bilinmiyorsa tüm branşları tarar.
@@ -144,6 +145,11 @@ export async function PUT(
 
   // İçerik Paneli artık ayrı bir backend'e değil, sitenin gerçekten okuduğu
   // content/canonical/{branch}/{slug}.json dosyasına doğrudan yazar.
+  if (process.env.VERCEL) {
+    if (!branch) return Response.json({ ok: false, error: "branch belirtilmedi." }, { status: 400 });
+    return githubaKaydet(slug, branch, req);
+  }
+
   const adaylar = canonicalAdaylari(slug, branch);
 
   if (adaylar.length === 0) {
@@ -173,28 +179,7 @@ export async function PUT(
   try {
     const payload = await req.json().catch(() => ({} as any));
     const raw = fs.readFileSync(filePath, "utf-8");
-    const data = JSON.parse(raw);
-
-    // Özet: dosyanın kök seviyesindeki "summary" alanı güncellenir
-    // (sayfa bunu rawData.summary || rawData.meta?.summary şeklinde okuyor).
-    if (typeof payload.summary === "string") {
-      data.summary = payload.summary;
-    }
-
-    // Bloklar: site kuralına uygun olarak "heading" anahtarıyla yazılır.
-    if (Array.isArray(payload.sections)) {
-      data.sections = payload.sections.map((b: any) => {
-        const section: Record<string, any> = {
-          heading: b.heading || b.title || "Başlıksız Blok",
-          html: b.html || b.text || "",
-        };
-        if (b.visibility && b.visibility !== "V") section.visibility = b.visibility;
-        return section;
-      });
-    }
-
-    fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + "\n", "utf-8");
-
+    fs.writeFileSync(filePath, konuDuzenle(raw, payload), "utf-8");
     return Response.json({ ok: true, message: `Konu (${slug}) kaydedildi.` }, { status: 200 });
   } catch (err: any) {
     console.error(`Konu güncelleme hatası (${slug}):`, err);
@@ -202,5 +187,71 @@ export async function PUT(
       { ok: false, error: err?.message || "Kaydetme sırasında beklenmeyen bir hata oluştu." },
       { status: 500 }
     );
+  }
+}
+
+/**
+ * CANLI YOL — sunucusuz ortamda disk salt okunur; kayıt GitHub'a commit olur,
+ * Vercel o commit'i görüp yeniden dağıtır (~1–3 dk). Yerelde (VERCEL yok)
+ * dosyaya yazılmaya devam edilir. Dosya GitHub'dan okunur: dağıtımdaki kopya
+ * bir önceki kayıttan geride olabilir, onun üstüne yazmak kaydı silerdi.
+ */
+async function githubaKaydet(slug: string, branch: string, req: NextRequest) {
+  const token = process.env.GITHUB_TOKEN;
+  if (!token) {
+    return Response.json(
+      { ok: false, error: "Canlıda kaydetme kapalı: Vercel'de GITHUB_TOKEN tanımlı değil." },
+      { status: 503 }
+    );
+  }
+  const repo = process.env.GITHUB_REPO || "bodidik/MediSea-GH1";
+  const dal = process.env.GITHUB_BRANCH || "main";
+  if (/[\\/]|\.\./.test(branch) || /[\\/]|\.\./.test(slug)) {
+    return Response.json({ ok: false, error: "Geçersiz konu yolu." }, { status: 400 });
+  }
+  const yol = `web/content/canonical/${branch}/${slug}.json`;
+  const api = `https://api.github.com/repos/${repo}/contents/${yol.split("/").map(encodeURIComponent).join("/")}`;
+  const basliklar = {
+    Authorization: `Bearer ${token}`,
+    Accept: "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+  try {
+    const payload = await req.json().catch(() => ({} as any));
+    const g = await fetch(`${api}?ref=${encodeURIComponent(dal)}`, { headers: basliklar, cache: "no-store" });
+    if (g.status === 404) {
+      return Response.json({ ok: false, error: `Dosya bulunamadı: ${branch}/${slug}.json` }, { status: 404 });
+    }
+    if (!g.ok) throw new Error(`GitHub okuma hatası: HTTP ${g.status}`);
+    const dosya = await g.json();
+    const raw = Buffer.from(String(dosya.content || ""), "base64").toString("utf-8");
+    const yeni = konuDuzenle(raw, payload);
+    if (yeni === raw) {
+      return Response.json({ ok: true, message: "Değişiklik yok, commit atılmadı." }, { status: 200 });
+    }
+    const p = await fetch(api, {
+      method: "PUT",
+      headers: { ...basliklar, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        message: `Duzenleyici: ${branch}/${slug}`,
+        content: Buffer.from(yeni, "utf-8").toString("base64"),
+        sha: dosya.sha,
+        branch: dal,
+      }),
+    });
+    if (p.status === 409 || p.status === 422) {
+      return Response.json(
+        { ok: false, error: "Dosya bu arada başka bir commit'le değişti. Sayfayı yenileyip tekrar dene." },
+        { status: 409 }
+      );
+    }
+    if (!p.ok) throw new Error(`GitHub yazma hatası: HTTP ${p.status}`);
+    return Response.json(
+      { ok: true, yayin: true, message: "Kaydedildi (GitHub). Yayına girmesi ~1–3 dakika sürer." },
+      { status: 200 }
+    );
+  } catch (err: any) {
+    console.error(`Konu GitHub kaydı hatası (${slug}):`, err);
+    return Response.json({ ok: false, error: err?.message || "GitHub kaydı başarısız." }, { status: 500 });
   }
 }

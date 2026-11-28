@@ -146,9 +146,9 @@ export default function InlineTopicEditor({ item }: { item: TopicItem }) {
     setErr(null);
     setOkMsg(null);
     try {
-      await put({ summary, sections: nextBlocks });
+      const j = await put({ summary, sections: nextBlocks });
       setBlocks(nextBlocks);
-      setOkMsg(successMsg);
+      setOkMsg(j?.yayin ? `${successMsg} GitHub'a kaydedildi; yayına girmesi ~1–3 dk.` : successMsg);
       router.refresh();
     } catch (e: any) {
       setErr(e?.message || "Kaydetme hatası");
