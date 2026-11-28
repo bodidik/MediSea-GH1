@@ -357,16 +357,6 @@
    "brans": "endokrinoloji",
    "slug": "hipertiroidi",
    "baslik": "Hipertiroidi ve Tirotoksikoz"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hashimoto-ensefaliti",
-   "baslik": "Hashimoto Ensefalopatisi (SREAT) ve Miksödem Psikozu Ayrımı"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hipotiroidi-hashimoto-miksoedem",
-   "baslik": "Hashimoto Tiroiditi (Kronik Lenfositik Tiroidit)"
   }
  ],
  "endokrinoloji/gebelikte-hipertiroidi-kilavuz-karsilastirmasi": [
@@ -421,6 +411,11 @@
  "endokrinoloji/gebelikte-hipotiroidizm-yonetimi": [
   {
    "brans": "endokrinoloji",
+   "slug": "hipotiroidizm-anasayfa-sistemik-etkiler",
+   "baslik": "Hipotiroidizm"
+  },
+  {
+   "brans": "endokrinoloji",
    "slug": "hipotiroidi-hashimoto-miksoedem",
    "baslik": "Hashimoto Tiroiditi (Kronik Lenfositik Tiroidit)"
   },
@@ -428,16 +423,6 @@
    "brans": "endokrinoloji",
    "slug": "gebelikte-hipertiroidizm-yonetimi",
    "baslik": "Gebelikte Hipertiroidizm"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hashimoto-ensefaliti",
-   "baslik": "Hashimoto Ensefalopatisi (SREAT) ve Miksödem Psikozu Ayrımı"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hipotiroidizm-anasayfa-sistemik-etkiler",
-   "baslik": "Hipotiroidizm"
   },
   {
    "brans": "endokrinoloji",
@@ -571,18 +556,13 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "gebelik-ve-tiroid-yonetimi",
-   "baslik": "Gebelikte Tiroid Hastalıkları Klinik Yönetimi"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "gebelikte-hipotiroidizm-yonetimi",
-   "baslik": "Gebelikte Hipotiroidizm ve Obstetrik Yönetimi"
-  },
-  {
-   "brans": "endokrinoloji",
    "slug": "siadh-ods-derin-analiz",
    "baslik": "Modül 5 (Genişletilmiş): ODS Patofizyolojisi ve Aktif Re-lowering Yönetimi"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "siadh-ods-ve-relowering",
+   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
   }
  ],
  "endokrinoloji/hashimoto-ensefalopati-alfa-enolaz-otoantikor": [
@@ -1063,11 +1043,16 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "gebelik-ve-tiroid-yonetimi",
-   "baslik": "Gebelikte Tiroid Hastalıkları Klinik Yönetimi"
+   "slug": "hipotiroidizm-anasayfa-sistemik-etkiler",
+   "baslik": "Hipotiroidizm"
   }
  ],
  "endokrinoloji/hipotiroidizm-anasayfa-sistemik-etkiler": [
+  {
+   "brans": "endokrinoloji",
+   "slug": "gebelikte-hipotiroidizm-yonetimi",
+   "baslik": "Gebelikte Hipotiroidizm ve Obstetrik Yönetimi"
+  },
   {
    "brans": "endokrinoloji",
    "slug": "santral-hipotiroidizm-lt4-adrenal-kriz",
@@ -1075,8 +1060,8 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "gebelikte-hipotiroidizm-yonetimi",
-   "baslik": "Gebelikte Hipotiroidizm ve Obstetrik Yönetimi"
+   "slug": "hipotiroidi-hashimoto-miksoedem",
+   "baslik": "Hashimoto Tiroiditi (Kronik Lenfositik Tiroidit)"
   }
  ],
  "endokrinoloji/hirsutizm-ve-virilizasyon": [
