@@ -4823,6 +4823,11 @@
  "hematoloji/esansiyel-trombositoz": [
   {
    "brans": "hematoloji",
+   "slug": "primer-miyelofibrozis",
+   "baslik": "Primer Miyelofibrozis (PMF)"
+  },
+  {
+   "brans": "hematoloji",
    "slug": "polisitemia-vera",
    "baslik": "Polisitemia Vera (PV) Kapsamlı Özeti"
   },
@@ -5418,23 +5423,8 @@
  "hematoloji/miyeloproliferatif": [
   {
    "brans": "hematoloji",
-   "slug": "losemiler",
-   "baslik": "Lösemiler"
-  },
-  {
-   "brans": "hematoloji",
-   "slug": "makrositer-anemiler",
-   "baslik": "Makrositer Anemiler"
-  },
-  {
-   "brans": "hematoloji",
-   "slug": "trombosit-hastaliklari-genel-bakis",
-   "baslik": "Trombosit Hastalıkları (Genel Bakış)"
-  },
-  {
-   "brans": "hematoloji",
-   "slug": "allojenik-kok-hucre-nakli",
-   "baslik": "Allojenik Hematopoetik Kök Hücre Nakli (Allo-HCT) Yönetimi"
+   "slug": "primer-miyelofibrozis",
+   "baslik": "Primer Miyelofibrozis (PMF)"
   }
  ],
  "hematoloji/multiple-myelom": [
@@ -5542,6 +5532,11 @@
    "brans": "hematoloji",
    "slug": "esansiyel-trombositoz",
    "baslik": "Esansiyel Trombositemi (ET)"
+  },
+  {
+   "brans": "hematoloji",
+   "slug": "primer-miyelofibrozis",
+   "baslik": "Primer Miyelofibrozis (PMF)"
   }
  ],
  "hematoloji/porfiriler-aip-pct": [
