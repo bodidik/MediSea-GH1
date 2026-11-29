@@ -1797,6 +1797,29 @@
         "kaynak": "kavram"
       }
     ],
+    "nefroloji/kbh-ilerlemeyi-yavaslatma": [
+      {
+        "slug": "kdigo-kbh",
+        "name": "KDIGO KBH Sınıflaması",
+        "eslesen": "KDIGO KBH Sınıflaması"
+      },
+      {
+        "slug": "hiperkalemi-tedavi",
+        "name": "Hiperkalemi Tedavisi",
+        "eslesen": "Hiperkalemi Tedavisi"
+      },
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR (CKD-EPI 2021)"
+      },
+      {
+        "slug": "egfr-sistatin",
+        "name": "Sistatin C ile eGFR",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      }
+    ],
     "nefroloji/kbh-mkb-kapsamli-inceleme": [
       {
         "slug": "egfr",
@@ -5176,9 +5199,9 @@
     ],
     "egfr": [
       {
-        "yol": "nefroloji/akut-bobrek-hasari",
-        "baslik": "Akut Böbrek Hasarı (ABH)",
-        "eslesen": "eGFR"
+        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
+        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
+        "eslesen": "eGFR (CKD-EPI 2021)"
       },
       {
         "yol": "endokrinoloji/erkek-osteoporozu-ana-sayfa",
@@ -5615,15 +5638,20 @@
     ],
     "hiperkalemi-tedavi": [
       {
-        "yol": "nefroloji/mra-asi-hiperkalemi-sglt2-kombinasyonu",
-        "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu",
-        "eslesen": "hiperkalemi",
-        "kaynak": "kavram"
+        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
+        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
+        "eslesen": "Hiperkalemi Tedavisi"
       },
       {
         "yol": "endokrinoloji/primer-hiperaldosteronizm-conn",
         "baslik": "Primer Hiperaldosteronizm (Conn Sendromu)",
         "eslesen": "Hiperkalemi Tedavisi"
+      },
+      {
+        "yol": "nefroloji/mra-asi-hiperkalemi-sglt2-kombinasyonu",
+        "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu",
+        "eslesen": "hiperkalemi",
+        "kaynak": "kavram"
       },
       {
         "yol": "nefroloji/farmakoloji-finerenon",
@@ -6811,6 +6839,55 @@
         "kaynak": "kavram"
       }
     ],
+    "kdigo-kbh": [
+      {
+        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
+        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
+        "eslesen": "KDIGO KBH Sınıflaması"
+      },
+      {
+        "yol": "endokrinoloji/hiperfosfatemi-CKD",
+        "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "kardiyoloji/aprocitentan-direncsiz-kbh-kullanimi",
+        "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
+        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
+        "eslesen": "kronik böbrek hastalı",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/kbh-osteoporoz-ckd-mbd",
+        "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "kardiyoloji/aprocitentan-kbh-ve-yasli",
+        "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "nefroloji/kronik-bobrek-hastaligi",
+        "baslik": "Kronik Böbrek Hastalığı (KBH)",
+        "eslesen": "kronik böbrek hastalı",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/sevelamer-derleme",
+        "baslik": "Sevelamer: KBH-Hiperfosfatemi",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      }
+    ],
     "cisne": [
       {
         "yol": "onkoloji/febril-notropeni-cisne-indexi",
@@ -7387,26 +7464,20 @@
     ],
     "egfr-sistatin": [
       {
-        "yol": "endokrinoloji/hiperfosfatemi-CKD",
-        "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      },
-      {
         "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
         "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
         "eslesen": "kronik böbrek hastalı",
         "kaynak": "kavram"
       },
       {
-        "yol": "kardiyoloji/aprocitentan-direncsiz-kbh-kullanimi",
-        "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı",
+        "yol": "endokrinoloji/hiperfosfatemi-CKD",
+        "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji",
         "eslesen": "KBH",
         "kaynak": "kavram"
       },
       {
-        "yol": "endokrinoloji/kbh-osteoporoz-ckd-mbd",
-        "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)",
+        "yol": "kardiyoloji/aprocitentan-direncsiz-kbh-kullanimi",
+        "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı",
         "eslesen": "KBH",
         "kaynak": "kavram"
       },
@@ -7417,70 +7488,26 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "kardiyoloji/aprocitentan-kbh-ve-yasli",
-        "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/sevelamer-derleme",
-        "baslik": "Sevelamer: KBH-Hiperfosfatemi",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "nefroloji/kbh-mkb-kapsamli-inceleme",
-        "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      }
-    ],
-    "kdigo-kbh": [
-      {
-        "yol": "endokrinoloji/hiperfosfatemi-CKD",
-        "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
-        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "kardiyoloji/aprocitentan-direncsiz-kbh-kullanimi",
-        "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      },
-      {
         "yol": "endokrinoloji/kbh-osteoporoz-ckd-mbd",
         "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)",
         "eslesen": "KBH",
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/kronik-bobrek-hastaligi",
-        "baslik": "Kronik Böbrek Hastalığı (KBH)",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
-      },
-      {
         "yol": "kardiyoloji/aprocitentan-kbh-ve-yasli",
         "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)",
         "eslesen": "KBH",
         "kaynak": "kavram"
       },
       {
-        "yol": "endokrinoloji/sevelamer-derleme",
-        "baslik": "Sevelamer: KBH-Hiperfosfatemi",
+        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
+        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
         "eslesen": "KBH",
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/kbh-mkb-kapsamli-inceleme",
-        "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme",
+        "yol": "endokrinoloji/sevelamer-derleme",
+        "baslik": "Sevelamer: KBH-Hiperfosfatemi",
         "eslesen": "KBH",
         "kaynak": "kavram"
       }
@@ -9293,11 +9320,11 @@
     ]
   },
   "olcum": {
-    "konu": 490,
+    "konu": 491,
     "arac": 281,
-    "araciOlanKonu": 355,
+    "araciOlanKonu": 356,
     "konusuOlanArac": 181,
-    "bag": 763,
-    "kavramBag": 608
+    "bag": 767,
+    "kavramBag": 609
   }
 }

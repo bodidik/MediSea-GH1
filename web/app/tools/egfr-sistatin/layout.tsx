@@ -43,13 +43,13 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
           </h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <li>
-              <Link href="/topics/endokrinoloji/hiperfosfatemi-CKD" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji
+              <Link href="/topics/nefroloji/kbh-hiperfosfatemi-yonetimi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi
               </Link>
             </li>
             <li>
-              <Link href="/topics/nefroloji/kbh-hiperfosfatemi-yonetimi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi
+              <Link href="/topics/endokrinoloji/hiperfosfatemi-CKD" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji
               </Link>
             </li>
             <li>
@@ -58,8 +58,8 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
-              <Link href="/topics/endokrinoloji/kbh-osteoporoz-ckd-mbd" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                KBH İlişkili Osteoporoz (CKD-MBD)
+              <Link href="/topics/nefroloji/kronik-bobrek-hastaligi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Kronik Böbrek Hastalığı (KBH)
               </Link>
             </li>
           </ul>

@@ -5915,28 +5915,18 @@
    "brans": "kardiyoloji",
    "slug": "aprocitentan-kbh-ve-yasli",
    "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-hiperfosfatemi-yonetimi",
-   "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kronik-bobrek-hastaligi",
-   "baslik": "Kronik Böbrek Hastalığı (KBH)"
   }
  ],
  "kardiyoloji/aprocitentan-kbh-ve-yasli": [
   {
-   "brans": "kardiyoloji",
-   "slug": "aprocitentan-direncsiz-kbh-kullanimi",
-   "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı"
-  },
-  {
    "brans": "journal-club",
    "slug": "Kalp-yetm-ODI",
    "baslik": "Kardiyoloji-NEJM: Kalp Yetmezliği Çalışmalarında Oral Diüretik Yoğunlaştırması (ODI)"
+  },
+  {
+   "brans": "kardiyoloji",
+   "slug": "aprocitentan-direncsiz-kbh-kullanimi",
+   "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı"
   },
   {
    "brans": "gastroenteroloji",
@@ -5947,16 +5937,6 @@
    "brans": "nefroloji",
    "slug": "kalitsal-tubulopatiler-tuz-kaybettiren",
    "baslik": "Kalıtsal Tübülopatiler (Tuz Kaybettiren Nefropatiler)"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-hiperfosfatemi-yonetimi",
-   "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kronik-bobrek-hastaligi",
-   "baslik": "Kronik Böbrek Hastalığı (KBH)"
   }
  ],
  "kardiyoloji/aprocitentan-kombinasyon-stratejileri": [
@@ -6301,6 +6281,11 @@
    "brans": "kardiyoloji",
    "slug": "lipidoloji-tirzepatid-lipid-profili",
    "baslik": "Tirzepatid ve Lipid Profili"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kbh-ilerlemeyi-yavaslatma",
+   "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi"
   }
  ],
  "kardiyoloji/lipidoloji-guncel-kilavuz": [
@@ -6679,6 +6664,16 @@
  "nefroloji/asit-baz-denge-bozukluklari": [
   {
    "brans": "nefroloji",
+   "slug": "kbh-mkb-kapsamli-inceleme",
+   "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kronik-bobrek-hastaligi",
+   "baslik": "Kronik Böbrek Hastalığı (KBH)"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "membranoz-nefropati-mn",
    "baslik": "Membranöz nefropati"
   },
@@ -6686,16 +6681,6 @@
    "brans": "nefroloji",
    "slug": "polikistik-bobrek-ekstrarenal",
    "baslik": "ADPKD İleri Okuma: Ekstrarenal Sistemik Manifestasyonlar"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "polikistik-bobrek-hastaligi-pkd",
-   "baslik": "Polikistik Böbrek hastalığı (ADPKD)"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "polikistik-bobrek-tedavi",
-   "baslik": "ADPKD İleri Okuma: Uzman Düzeyi Tedavi ve Yönetim Kılavuzu"
   }
  ],
  "nefroloji/asit-baz-fizyopatoloji": [
@@ -6854,23 +6839,23 @@
  "nefroloji/farmakoloji-finerenon-kalp-yetmezligi": [
   {
    "brans": "nefroloji",
+   "slug": "farmakoloji-potasyum-tutucu-diuretikler",
+   "baslik": "MRA ve ENaC İnhibitörlerinin Karşılaştırmalı Analizi"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "finerenon-aldosteron-sentaz-inhibitorleri",
    "baslik": "Finerenon ve Aldosteron Sentaz İnhibitörleri: Karşılaştırma"
   },
   {
    "brans": "nefroloji",
+   "slug": "kbh-ilerlemeyi-yavaslatma",
+   "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "kronik-bobrek-hastaligi",
    "baslik": "Kronik Böbrek Hastalığı (KBH)"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
-   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "farmakoloji-potasyum-tutucu-diuretikler",
-   "baslik": "MRA ve ENaC İnhibitörlerinin Karşılaştırmalı Analizi"
   }
  ],
  "nefroloji/farmakoloji-potasyum-tutucu-diuretikler": [
@@ -7141,21 +7126,13 @@
    "brans": "endokrinoloji",
    "slug": "kbh-osteoporoz-ckd-mbd",
    "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
-  },
+  }
+ ],
+ "nefroloji/kbh-ilerlemeyi-yavaslatma": [
   {
    "brans": "kardiyoloji",
-   "slug": "aprocitentan-direncsiz-kbh-kullanimi",
-   "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı"
-  },
-  {
-   "brans": "kardiyoloji",
-   "slug": "aprocitentan-kbh-ve-yasli",
-   "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kronik-bobrek-hastaligi",
-   "baslik": "Kronik Böbrek Hastalığı (KBH)"
+   "slug": "lipidoloji-diyet-ve-ldl",
+   "baslik": "Diyet ve LDL-Kolesterol Düşürme"
   }
  ],
  "nefroloji/kbh-mkb-bisfosfonat-kontrendikasyonu": [
@@ -7236,21 +7213,6 @@
    "brans": "enfeksiyon",
    "slug": "vanco-bobrek",
    "baslik": "Vankomisin ve Böbrek: Klerens, Nefrotoksisite ve Böbrek İşlevine Göre Doz"
-  },
-  {
-   "brans": "kardiyoloji",
-   "slug": "aprocitentan-direncsiz-kbh-kullanimi",
-   "baslik": "Dirençli HT Olmayan KBH'da Aprocitentan Kullanımı"
-  },
-  {
-   "brans": "kardiyoloji",
-   "slug": "aprocitentan-kbh-ve-yasli",
-   "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-hiperfosfatemi-yonetimi",
-   "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
   }
  ],
  "nefroloji/liddle-sendromu-mra-etkisizligi": [
@@ -7498,8 +7460,8 @@
   },
   {
    "brans": "nefroloji",
-   "slug": "membranoz-nefropati-mn",
-   "baslik": "Membranöz nefropati"
+   "slug": "renovaskuler-hastaliklar",
+   "baslik": "Trombotik ve Renovasküler Hastalıklar"
   }
  ],
  "nefroloji/polikistik-bobrek-kardiyovaskuler": [
