@@ -708,6 +708,7 @@ export default async function TopicDetailPage({
               <AmiralNisani
                 iso={isoTarih(rawData.meta?.updatedAt)}
                 amiral={rawData.meta?.nisan === "amiral"}
+                tegmen={rawData.meta?.nisan === "tegmen"}
                 sunucuAni={Date.now()}
               />
               <PdfIndir baslik={topicItem.title} />

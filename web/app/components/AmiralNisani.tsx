@@ -33,11 +33,17 @@ type Props = {
   /** `isoTarih(meta.updatedAt)` — tarih yoksa hiçbir şey çizilmez. */
   iso: string | undefined;
   amiral: boolean;
+  /**
+   * TEĞMEN (29 Kas 2026, kullanıcı kuralı): kaynaklarla yenilenmiş ama amiral
+   * ölçütünü henüz karşılamayan sayfa — çoğunlukla tek kaynaklı. Eksik kaynak
+   * gelince amirale döner. Amiral gibi bir yıl geçerli.
+   */
+  tegmen?: boolean;
   /** Sunucunun hesapladığı an; istemci kurulunca bugüne güncellenir. */
   sunucuAni: number;
 };
 
-export default function AmiralNisani({ iso, amiral, sunucuAni }: Props) {
+export default function AmiralNisani({ iso, amiral, tegmen = false, sunucuAni }: Props) {
   const [simdi, setSimdi] = useState(sunucuAni);
   useEffect(() => setSimdi(Date.now()), []);
 
@@ -60,6 +66,20 @@ export default function AmiralNisani({ iso, amiral, sunucuAni }: Props) {
           <span className="block text-[11px] font-medium text-slate-700">
             Çalışma tablosu ve kılavuzlar arası fark tablosuyla, yayın metninden derinleştirildi
             {bitis ? ` · nişan ${bitis} tarihine kadar geçerli` : ""}
+          </span>
+        </span>
+      </div>
+    );
+  }
+
+  if (tegmen && !eskimis) {
+    return (
+      <div className="mt-3 inline-flex max-w-full items-center gap-2.5 rounded-xl border border-sky-300 bg-sky-50 px-3 py-2">
+        <TegmenSimgesi />
+        <span className="min-w-0 leading-tight">
+          <span className="block text-[12px] font-black uppercase tracking-wider text-sky-900">Teğmen sayfası</span>
+          <span className="block text-[11px] font-medium text-slate-700">
+            Yayın metninden yenilendi; kaynakları tamamlanınca amiral sayfaya dönecek
           </span>
         </span>
       </div>
@@ -159,6 +179,18 @@ function AmiralSimgesi({ soluk, boy = "h-8 w-8" }: { soluk: boolean; boy?: strin
         <circle cx="16" cy="14.6" r="1.6" />
         <path d="M16 16.2v9.3M12.4 18.6h7.2M9.6 21.4c1.2 3 3.6 4.4 6.4 4.4s5.2-1.4 6.4-4.4" />
       </g>
+    </svg>
+  );
+}
+
+/** Teğmen — tek şeritli omuz işareti. */
+function TegmenSimgesi() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 32 32" className="h-8 w-8 shrink-0" fill="none">
+      <circle cx="16" cy="16" r="15" fill="#0c4a6e" />
+      <circle cx="16" cy="16" r="13" stroke="#7dd3fc" strokeWidth="1.5" />
+      <path d="M16 8l1.3 2.7 3 .4-2.2 2 .5 2.9-2.6-1.4-2.6 1.4.5-2.9-2.2-2 3-.4z" fill="#fbbf24" />
+      <path d="M9 21h14" stroke="#fbbf24" strokeWidth="2.4" strokeLinecap="round" />
     </svg>
   );
 }

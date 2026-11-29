@@ -1503,7 +1503,12 @@
       {
         "slug": "chads-vasc",
         "name": "CHA₂DS₂-VASc Skoru",
-        "eslesen": "CHA2DS2-VASc"
+        "eslesen": "CHA2DS2-VASc Skoru"
+      },
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
       }
     ],
     "kardiyoloji/lipid-ezetimibe": [
@@ -5273,13 +5278,13 @@
         "eslesen": "eGFR (CKD-EPI 2021)"
       },
       {
-        "yol": "endokrinoloji/erkek-osteoporozu-ana-sayfa",
-        "baslik": "Erkek Osteoporozu",
+        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
+        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
         "eslesen": "eGFR"
       },
       {
-        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
-        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
+        "yol": "endokrinoloji/erkek-osteoporozu-ana-sayfa",
+        "baslik": "Erkek Osteoporozu",
         "eslesen": "eGFR"
       },
       {
@@ -6299,9 +6304,9 @@
         "eslesen": "CHA2DS2-VASc"
       },
       {
-        "yol": "kardiyoloji/aks-oac-antitrombotik-yonetim",
-        "baslik": "AKS ve Oral Antikoagülan: Üçlü ve İkili Antitrombotik Tedavi",
-        "eslesen": "CHA2DS2-VASc"
+        "yol": "kardiyoloji/kardiyak-amiloidoz",
+        "baslik": "Kardiyak Amiloidoz: Tanı ve Güncel Tedavi Yaklaşımı",
+        "eslesen": "CHA2DS2-VASc Skoru"
       },
       {
         "yol": "hematoloji/chase-less-skoru",
@@ -6309,8 +6314,8 @@
         "eslesen": "CHA2DS2-VASc"
       },
       {
-        "yol": "kardiyoloji/kardiyak-amiloidoz",
-        "baslik": "Kardiyak Amiloidoz: Tanı ve Güncel Tedavi Yaklaşımı",
+        "yol": "kardiyoloji/aks-oac-antitrombotik-yonetim",
+        "baslik": "AKS ve Oral Antikoagülan: Üçlü ve İkili Antitrombotik Tedavi",
         "eslesen": "CHA2DS2-VASc"
       },
       {
@@ -9397,7 +9402,7 @@
     "arac": 281,
     "araciOlanKonu": 358,
     "konusuOlanArac": 181,
-    "bag": 780,
+    "bag": 781,
     "kavramBag": 609
   }
 }
