@@ -1862,6 +1862,36 @@
         "kaynak": "kavram"
       }
     ],
+    "nefroloji/kbh-hiperfosfatemi-yonetimi": [
+      {
+        "slug": "kdigo-kbh",
+        "name": "KDIGO KBH Sınıflaması",
+        "eslesen": "KDIGO KBH Sınıflaması"
+      },
+      {
+        "slug": "corrected-calcium",
+        "name": "Düzeltilmiş Kalsiyum",
+        "eslesen": "Düzeltilmiş Kalsiyum"
+      },
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "kronik böbrek hastalı",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "egfr-sistatin",
+        "name": "Sistatin C ile eGFR",
+        "eslesen": "kronik böbrek hastalı",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "kreatinin-klirensi-24s",
+        "name": "24 Saatlik Kreatinin Klirensi",
+        "eslesen": "kronik böbrek hastalı",
+        "kaynak": "kavram"
+      }
+    ],
     "nefroloji/kbh-ilerlemeyi-yavaslatma": [
       {
         "slug": "kdigo-kbh",
@@ -4809,32 +4839,6 @@
         "kaynak": "kavram"
       }
     ],
-    "nefroloji/kbh-hiperfosfatemi-yonetimi": [
-      {
-        "slug": "egfr",
-        "name": "eGFR (CKD-EPI 2021)",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "egfr-sistatin",
-        "name": "Sistatin C ile eGFR",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "kdigo-kbh",
-        "name": "KDIGO KBH Sınıflaması",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "kreatinin-klirensi-24s",
-        "name": "24 Saatlik Kreatinin Klirensi",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
-      }
-    ],
     "nefroloji/kolesterol-emboli-sendromu": [
       {
         "slug": "kdigo-aki",
@@ -5513,6 +5517,11 @@
         "kaynak": "kavram"
       },
       {
+        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
+        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
+        "eslesen": "Düzeltilmiş Kalsiyum"
+      },
+      {
         "yol": "endokrinoloji/men1-sendromu",
         "baslik": "Multiple Endokrin Neoplazi Tip 1 (MEN1)",
         "eslesen": "Düzeltilmiş Kalsiyum"
@@ -5532,12 +5541,6 @@
         "yol": "endokrinoloji/hipokalsemi-ve-hipoparatiroidi",
         "baslik": "Hipokalsemi ve Hipoparatiroidi",
         "eslesen": "hipoparatiroid",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/cinacalcet-calisma-unitesi",
-        "baslik": "Cinacalcet (Kalsimimetik): Çalışma Ünitesi",
-        "eslesen": "kalsimimetik",
         "kaynak": "kavram"
       }
     ],
@@ -6787,8 +6790,8 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
-        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
+        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
+        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
         "eslesen": "KDIGO KBH Sınıflaması"
       },
       {
@@ -9394,7 +9397,7 @@
     "arac": 281,
     "araciOlanKonu": 358,
     "konusuOlanArac": 181,
-    "bag": 779,
-    "kavramBag": 610
+    "bag": 780,
+    "kavramBag": 609
   }
 }
