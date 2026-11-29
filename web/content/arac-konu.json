@@ -2028,6 +2028,30 @@
         "kaynak": "kavram"
       }
     ],
+    "nefroloji/sglt2-ileri-kbh-diyaliz": [
+      {
+        "slug": "kdigo-kbh",
+        "name": "KDIGO KBH Sınıflaması",
+        "eslesen": "KDIGO KBH Sınıflaması"
+      },
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR (CKD-EPI 2021)"
+      },
+      {
+        "slug": "ktv",
+        "name": "Kt/V — Daugirdas II",
+        "eslesen": "diyaliz",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "egfr-sistatin",
+        "name": "Sistatin C ile eGFR",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      }
+    ],
     "onkoloji/buprenorfin-rotasyonu-ve-induksiyon": [
       {
         "slug": "egfr",
@@ -6663,6 +6687,12 @@
         "yol": "nefroloji/diyaliz-tedavisi",
         "baslik": "Diyaliz (Renal Replasman Tedavisi)",
         "eslesen": "Kt/V"
+      },
+      {
+        "yol": "nefroloji/sglt2-ileri-kbh-diyaliz",
+        "baslik": "İleri KBH, Diyaliz ve Yaşlıda SGLT2 İnhibitörleri",
+        "eslesen": "diyaliz",
+        "kaynak": "kavram"
       }
     ],
     "abg": [
@@ -6881,10 +6911,9 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
-        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
+        "yol": "nefroloji/sglt2-ileri-kbh-diyaliz",
+        "baslik": "İleri KBH, Diyaliz ve Yaşlıda SGLT2 İnhibitörleri",
+        "eslesen": "KDIGO KBH Sınıflaması"
       },
       {
         "yol": "endokrinoloji/kbh-osteoporoz-ckd-mbd",
@@ -6899,8 +6928,8 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/kronik-bobrek-hastaligi",
-        "baslik": "Kronik Böbrek Hastalığı (KBH)",
+        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
+        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
         "eslesen": "kronik böbrek hastalı",
         "kaynak": "kavram"
       },
@@ -9343,11 +9372,11 @@
     ]
   },
   "olcum": {
-    "konu": 492,
+    "konu": 493,
     "arac": 281,
-    "araciOlanKonu": 357,
+    "araciOlanKonu": 358,
     "konusuOlanArac": 181,
-    "bag": 771,
-    "kavramBag": 611
+    "bag": 775,
+    "kavramBag": 613
   }
 }

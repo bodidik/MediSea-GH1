@@ -4686,6 +4686,11 @@
    "brans": "hematoloji",
    "slug": "hct-ci-geriatrik-degerlendirme",
    "baslik": "HCT-CI ve Kapsamlı Geriatrik Değerlendirme: Allo-HCT'de Hasta Seçimi"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "sglt2-ileri-kbh-diyaliz",
+   "baslik": "İleri KBH, Diyaliz ve Yaşlıda SGLT2 İnhibitörleri"
   }
  ],
  "hematoloji/aml-gilteritinib-ds-yonetimi": [
@@ -5000,6 +5005,11 @@
    "brans": "hematoloji",
    "slug": "aml-tedavi-algoritmasi",
    "baslik": "AML Tedavi Algoritması ve Klinik Yönetim"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "sglt2-ileri-kbh-diyaliz",
+   "baslik": "İleri KBH, Diyaliz ve Yaşlıda SGLT2 İnhibitörleri"
   }
  ],
  "hematoloji/hematolojik-maligniteler": [
@@ -6782,6 +6792,11 @@
  ],
  "nefroloji/diyaliz-tedavisi": [
   {
+   "brans": "nefroloji",
+   "slug": "sglt2-ileri-kbh-diyaliz",
+   "baslik": "İleri KBH, Diyaliz ve Yaşlıda SGLT2 İnhibitörleri"
+  },
+  {
    "brans": "endokrinoloji",
    "slug": "siadh-direncli-farmakoterapi",
    "baslik": "Modül 4: Dirençli SIADH ve Modern Farmakoterapi Seçenekleri"
@@ -7245,6 +7260,11 @@
    "brans": "enfeksiyon",
    "slug": "vanco-bobrek",
    "baslik": "Vankomisin ve Böbrek: Klerens, Nefrotoksisite ve Böbrek İşlevine Göre Doz"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "sglt2-ileri-kbh-diyaliz",
+   "baslik": "İleri KBH, Diyaliz ve Yaşlıda SGLT2 İnhibitörleri"
   }
  ],
  "nefroloji/liddle-sendromu-mra-etkisizligi": [
@@ -7683,6 +7703,28 @@
    "brans": "gogus",
    "slug": "koah-asetazolamid",
    "baslik": "KOAH'ta Asetazolamid Tehlikesi"
+  }
+ ],
+ "nefroloji/sglt2-ileri-kbh-diyaliz": [
+  {
+   "brans": "nefroloji",
+   "slug": "diyaliz-tedavisi",
+   "baslik": "Diyaliz (Renal Replasman Tedavisi)"
+  },
+  {
+   "brans": "hematoloji",
+   "slug": "aml-geriatrik-degerlendirme",
+   "baslik": "Yaşlı AML Hastalarında Kapsamlı Geriatrik Değerlendirme (KGD)"
+  },
+  {
+   "brans": "hematoloji",
+   "slug": "hct-ci-geriatrik-degerlendirme",
+   "baslik": "HCT-CI ve Kapsamlı Geriatrik Değerlendirme: Allo-HCT'de Hasta Seçimi"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kronik-bobrek-hastaligi",
+   "baslik": "Kronik Böbrek Hastalığı (KBH)"
   }
  ],
  "nefroloji/sistemik-hastaliklarda-glomeruler-tutulumlar": [
