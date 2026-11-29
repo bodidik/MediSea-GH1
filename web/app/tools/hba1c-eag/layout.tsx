@@ -48,6 +48,11 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
+              <Link href="/topics/nefroloji/farmakoloji-finerenon" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı
+              </Link>
+            </li>
+            <li>
               <Link href="/topics/endokrinoloji/diyabet-farmakolojik-tedavi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Diyabet Farmakoterapisi: OAD ve Yeni Nesil Ajanlar
               </Link>

@@ -43,8 +43,8 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
           </h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <li>
-              <Link href="/topics/nefroloji/kbh-diyet-protein-bitkisel" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda
+              <Link href="/topics/nefroloji/farmakoloji-finerenon" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı
               </Link>
             </li>
             <li>
@@ -53,13 +53,13 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
-              <Link href="/topics/nefroloji/kbh-ilerlemeyi-yavaslatma" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi
+              <Link href="/topics/nefroloji/kbh-diyet-protein-bitkisel" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda
               </Link>
             </li>
             <li>
-              <Link href="/topics/nefroloji/mra-asi-hiperkalemi-sglt2-kombinasyonu" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu
+              <Link href="/topics/nefroloji/kbh-ilerlemeyi-yavaslatma" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi
               </Link>
             </li>
           </ul>

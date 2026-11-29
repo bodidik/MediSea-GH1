@@ -6837,33 +6837,18 @@
  "nefroloji/farmakoloji-finerenon": [
   {
    "brans": "nefroloji",
-   "slug": "aldosteron-mekanizmalari",
-   "baslik": "Aldosteronun Nefrondaki Etkileri ve Sinyal Yolakları"
+   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
+   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
   },
   {
-   "brans": "nefroloji",
-   "slug": "amilorid-spironolakton-karsilastirma",
-   "baslik": "Amilorid ve Spironolakton: Karşılaştırmalı Farmakoloji"
+   "brans": "onkoloji",
+   "slug": "tls-elektrolit-diyaliz-yonetimi",
+   "baslik": "TLS: Elektrolit Yönetimi ve Renal Replasman Tedavisi"
   },
   {
-   "brans": "nefroloji",
-   "slug": "ardisik-nefron-blokaji-advor-clorotic",
-   "baslik": "Ardışık Nefron Blokajı: ADVOR ve CLOROTIC"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "asetazolamid-etki-mekanizmasi",
-   "baslik": "Asetazolamid: Proksimal Tübülde Etki Mekanizması"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "diuretik-direnci-basamakli-yonetim",
-   "baslik": "Diüretik Direnci: Erken Tanı ve Basamaklı Yönetim"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "enac-epitelyal-sodyum-kanali",
-   "baslik": "Epitelyal Sodyum Kanalı (ENaC)"
+   "brans": "onkoloji",
+   "slug": "tumor-lizis-sendromu-kapsamli",
+   "baslik": "Tümör Lizis Sendromu (TLS) Kapsamlı Çalışma Ünitesi (Güncellenmiş)"
   }
  ],
  "nefroloji/farmakoloji-finerenon-kalp-yetmezligi": [
@@ -7477,6 +7462,11 @@
    "baslik": "Modül 4: Dirençli SIADH ve Modern Farmakoterapi Seçenekleri"
   },
   {
+   "brans": "nefroloji",
+   "slug": "farmakoloji-finerenon",
+   "baslik": "Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı"
+  },
+  {
    "brans": "onkoloji",
    "slug": "tls-elektrolit-diyaliz-yonetimi",
    "baslik": "TLS: Elektrolit Yönetimi ve Renal Replasman Tedavisi"
@@ -7513,7 +7503,7 @@
   {
    "brans": "nefroloji",
    "slug": "farmakoloji-finerenon",
-   "baslik": "Yeni Nesil ns-MRA Finerenon"
+   "baslik": "Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı"
   }
  ],
  "nefroloji/polikistik-bobrek-kardiyovaskuler": [
@@ -8248,6 +8238,11 @@
   },
   {
    "brans": "nefroloji",
+   "slug": "farmakoloji-finerenon",
+   "baslik": "Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
    "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
   }
@@ -8270,6 +8265,11 @@
   }
  ],
  "onkoloji/tumor-lizis-sendromu-kapsamli": [
+  {
+   "brans": "nefroloji",
+   "slug": "farmakoloji-finerenon",
+   "baslik": "Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı"
+  },
   {
    "brans": "nefroloji",
    "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
