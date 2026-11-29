@@ -1487,6 +1487,19 @@
         "eslesen": "eGFR"
       }
     ],
+    "kardiyoloji/kalp-yetersizligi-hipotansiyon": [
+      {
+        "slug": "killip",
+        "name": "Killip Sınıflaması",
+        "eslesen": "Killip Sınıflaması"
+      },
+      {
+        "slug": "vazoaktif-infuzyon",
+        "name": "Vazoaktif İnfüzyon",
+        "eslesen": "şok",
+        "kaynak": "kavram"
+      }
+    ],
     "kardiyoloji/kalp-yetmezligi": [
       {
         "slug": "h2fpef",
@@ -4626,14 +4639,6 @@
         "kaynak": "kavram"
       }
     ],
-    "kardiyoloji/kalp-yetersizligi-hipotansiyon": [
-      {
-        "slug": "vazoaktif-infuzyon",
-        "name": "Vazoaktif İnfüzyon",
-        "eslesen": "şok",
-        "kaynak": "kavram"
-      }
-    ],
     "kardiyoloji/lipid-hedef-itirazlari": [
       {
         "slug": "ldl-hesaplama",
@@ -6561,6 +6566,11 @@
       }
     ],
     "killip": [
+      {
+        "yol": "kardiyoloji/kalp-yetersizligi-hipotansiyon",
+        "baslik": "KY'de Hipotansiyon ve Şok Yönetimi (Soğuk ve Islak Profil)",
+        "eslesen": "Killip Sınıflaması"
+      },
       {
         "yol": "kardiyoloji/akut-koroner-sendromlar",
         "baslik": "Akut Koroner Sendromlar (STEMI ve NSTEMI)",
@@ -9402,7 +9412,7 @@
     "arac": 281,
     "araciOlanKonu": 358,
     "konusuOlanArac": 181,
-    "bag": 781,
+    "bag": 782,
     "kavramBag": 609
   }
 }
