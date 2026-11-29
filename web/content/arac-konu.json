@@ -1797,9 +1797,14 @@
     ],
     "nefroloji/iga-nefropatisi-guncel-tedavi": [
       {
+        "slug": "kdigo-kbh",
+        "name": "KDIGO KBH Sınıflaması",
+        "eslesen": "KDIGO KBH Sınıflaması"
+      },
+      {
         "slug": "egfr",
         "name": "eGFR (CKD-EPI 2021)",
-        "eslesen": "eGFR"
+        "eslesen": "eGFR (CKD-EPI 2021)"
       },
       {
         "slug": "spot-urine",
@@ -6762,8 +6767,8 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
-        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
+        "yol": "nefroloji/iga-nefropatisi-guncel-tedavi",
+        "baslik": "İleri Okuma: IgA Nefropatisi - Tedavi",
         "eslesen": "KDIGO KBH Sınıflaması"
       },
       {
@@ -6779,8 +6784,8 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/sglt2-ileri-kbh-diyaliz",
-        "baslik": "İleri KBH, Diyaliz ve Yaşlıda SGLT2 İnhibitörleri",
+        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
+        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
         "eslesen": "KDIGO KBH Sınıflaması"
       },
       {
@@ -9163,7 +9168,7 @@
       },
       {
         "yol": "nefroloji/iga-nefropatisi-guncel-tedavi",
-        "baslik": "İleri Okuma: IgA Nefropatisi -Tedavi",
+        "baslik": "İleri Okuma: IgA Nefropatisi - Tedavi",
         "eslesen": "nefropati",
         "kaynak": "kavram"
       },
@@ -9386,7 +9391,7 @@
     "arac": 281,
     "araciOlanKonu": 358,
     "konusuOlanArac": 181,
-    "bag": 777,
+    "bag": 778,
     "kavramBag": 611
   }
 }
