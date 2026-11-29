@@ -6839,38 +6839,13 @@
    "brans": "nefroloji",
    "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
    "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "tls-elektrolit-diyaliz-yonetimi",
-   "baslik": "TLS: Elektrolit Yönetimi ve Renal Replasman Tedavisi"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "tumor-lizis-sendromu-kapsamli",
-   "baslik": "Tümör Lizis Sendromu (TLS) Kapsamlı Çalışma Ünitesi (Güncellenmiş)"
   }
  ],
  "nefroloji/farmakoloji-finerenon-kalp-yetmezligi": [
   {
    "brans": "nefroloji",
-   "slug": "farmakoloji-potasyum-tutucu-diuretikler",
-   "baslik": "MRA ve ENaC İnhibitörlerinin Karşılaştırmalı Analizi"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "finerenon-aldosteron-sentaz-inhibitorleri",
-   "baslik": "Finerenon ve Aldosteron Sentaz İnhibitörleri: Karşılaştırma"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-ilerlemeyi-yavaslatma",
-   "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kronik-bobrek-hastaligi",
-   "baslik": "Kronik Böbrek Hastalığı (KBH)"
+   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
+   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
   }
  ],
  "nefroloji/farmakoloji-potasyum-tutucu-diuretikler": [
@@ -7467,14 +7442,9 @@
    "baslik": "Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı"
   },
   {
-   "brans": "onkoloji",
-   "slug": "tls-elektrolit-diyaliz-yonetimi",
-   "baslik": "TLS: Elektrolit Yönetimi ve Renal Replasman Tedavisi"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "tumor-lizis-sendromu-kapsamli",
-   "baslik": "Tümör Lizis Sendromu (TLS) Kapsamlı Çalışma Ünitesi (Güncellenmiş)"
+   "brans": "nefroloji",
+   "slug": "farmakoloji-finerenon-kalp-yetmezligi",
+   "baslik": "Finerenon ve Kalp Yetersizliği"
   }
  ],
  "nefroloji/polikistik-bobrek-ekstrarenal": [
@@ -8235,16 +8205,6 @@
    "brans": "enfeksiyon",
    "slug": "fosfomisin-hipokalemi",
    "baslik": "Fosfomisin Sodyum Yükü ve Hipokalemi Yönetimi"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "farmakoloji-finerenon",
-   "baslik": "Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
-   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
   }
  ],
  "onkoloji/tls-rasburikaz-vs-allopurinol": [
@@ -8266,14 +8226,9 @@
  ],
  "onkoloji/tumor-lizis-sendromu-kapsamli": [
   {
-   "brans": "nefroloji",
-   "slug": "farmakoloji-finerenon",
-   "baslik": "Finerenon: Steroid Olmayan MRA ve Diyabetik Böbrek Hastalığı"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
-   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
+   "brans": "onkoloji",
+   "slug": "febril-notropeni-konu",
+   "baslik": "Febril Nötropeni: Tanı, Risk Sınıflaması ve Ampirik Tedavi"
   }
  ],
  "palyatif/coklu-analjezik-sonrasi-ajan-geri-cekme": [

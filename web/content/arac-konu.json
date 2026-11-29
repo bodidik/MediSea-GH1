@@ -1760,6 +1760,18 @@
         "kaynak": "kavram"
       }
     ],
+    "nefroloji/farmakoloji-finerenon-kalp-yetmezligi": [
+      {
+        "slug": "hiperkalemi-tedavi",
+        "name": "Hiperkalemi Tedavisi",
+        "eslesen": "Hiperkalemi Tedavisi"
+      },
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      }
+    ],
     "nefroloji/hiponatremi": [
       {
         "slug": "serbest-su-klirensi",
@@ -4721,14 +4733,6 @@
         "kaynak": "kavram"
       }
     ],
-    "nefroloji/farmakoloji-finerenon-kalp-yetmezligi": [
-      {
-        "slug": "hiperkalemi-tedavi",
-        "name": "Hiperkalemi Tedavisi",
-        "eslesen": "finerenon",
-        "kaynak": "kavram"
-      }
-    ],
     "nefroloji/farmakoloji-potasyum-tutucu-diuretikler": [
       {
         "slug": "hiperkalemi-tedavi",
@@ -5709,6 +5713,11 @@
         "eslesen": "Hiperkalemi Tedavisi"
       },
       {
+        "yol": "nefroloji/farmakoloji-finerenon-kalp-yetmezligi",
+        "baslik": "Finerenon ve Kalp Yetersizliği",
+        "eslesen": "Hiperkalemi Tedavisi"
+      },
+      {
         "yol": "nefroloji/kbh-diyet-protein-bitkisel",
         "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda",
         "eslesen": "Hiperkalemi Tedavisi"
@@ -5722,12 +5731,6 @@
         "yol": "nefroloji/mra-asi-hiperkalemi-sglt2-kombinasyonu",
         "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu",
         "eslesen": "hiperkalemi",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "nefroloji/farmakoloji-finerenon-kalp-yetmezligi",
-        "baslik": "Finerenon ve Kalp Yetmezliği",
-        "eslesen": "finerenon",
         "kaynak": "kavram"
       },
       {
@@ -9391,7 +9394,7 @@
     "arac": 281,
     "araciOlanKonu": 358,
     "konusuOlanArac": 181,
-    "bag": 778,
-    "kavramBag": 611
+    "bag": 779,
+    "kavramBag": 610
   }
 }

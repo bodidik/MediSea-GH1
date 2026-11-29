@@ -1,27 +1,103 @@
 {
-  "title": "Finerenon ve Kalp Yetmezliği",
+  "title": "Finerenon ve Kalp Yetersizliği",
   "meta": {
-    "updatedAt": "03 Nis 2026",
-    "tags": ["Kardiyorenal", "Farmakoloji", "Finerenon", "Kalp Yetmezliği", "FINEARTS-HF", "HFpEF"],
+    "nisan": "amiral",
+    "updatedAt": "29 Kas 2026",
+    "tags": [
+      "Kardiyorenal",
+      "Farmakoloji",
+      "Finerenon",
+      "Kalp Yetmezliği",
+      "FINEARTS-HF",
+      "HFpEF",
+      "HFmrEF",
+      "Hiperkalemi"
+    ],
     "parent": "farmakoloji-finerenon",
-    "order": 9
+    "order": 9,
+    "kaynaklar": [
+      {
+        "ad": "Ismahel H, Docherty KF. The role of finerenone in heart failure. Trends Cardiovasc Med 2025;35:468–476",
+        "yil": 2025,
+        "url": "https://doi.org/10.1016/j.tcm.2025.05.002",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rivera Martinez JC, Sabina M, Khanani A, ve ark. Effect of Finerenone in Cardiovascular and Renal Outcomes: A Systematic Review and Meta-analysis. Cardiovasc Drugs Ther 2025;40:167–179",
+        "yil": 2025,
+        "url": "https://doi.org/10.1007/s10557-024-07666-x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ahmed M, Ahsan A, Shafiq A, ve ark. Cardiovascular Efficacy and Safety of Finerenone: A Meta-Analysis of Randomized Controlled Trials. Clin Cardiol 2025",
+        "yil": 2025,
+        "url": "https://doi.org/10.1002/clc.70065",
+        "tur": "makale"
+      },
+      {
+        "ad": "Yu W, Luo F, Rao J, ve ark. Adverse effects of finerenone in patients with heart failure: a systematic review and meta-analysis. Front Cardiovasc Med 2025;12:1601552",
+        "yil": 2025,
+        "url": "https://doi.org/10.3389/fcvm.2025.1601552",
+        "tur": "makale"
+      },
+      {
+        "ad": "Taub PR, Greene SJ, Fudim M. The role of finerenone in the concomitant management of chronic kidney disease-type 2 diabetes and the implication for heart failure prevention and treatment. Heart Fail Rev 2025;30:971–984",
+        "yil": 2025,
+        "url": "https://doi.org/10.1007/s10741-025-10520-3",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hakim JP, Handelsman Y, Banerjee T. Use of finerenone in patients with chronic kidney disease at high risk of heart failure. Metabolism 2025;169:156297",
+        "yil": 2025,
+        "url": "https://doi.org/10.1016/j.metabol.2025.156297",
+        "tur": "makale"
+      }
+    ]
   },
   "sections": [
     {
-      "heading": "🫀 Uzman Özeti: Kalp Yetmezliğinde Çok Yönlü Koruma",
-      "html": "<p class=\"text-sm font-medium leading-relaxed text-slate-700\">Finerenon, yeni nesil, steroidal olmayan bir mineralokortikoid reseptör antagonisti (ns-MRA) olarak kalp yetmezliğinde hücresel, yapısal ve klinik düzeyde çok yönlü bir koruma sağlar. Hedef dokudaki hücresel mekanizmaları eski ilaçlardan daha iyi modüle ederek miyokardiyal fibrozisi ve inflamasyonu engeller; böylece hastaneye yatışları ve kardiyovasküler ölümleri önleyici güçlü bir kalkan oluşturur.</p> "
+      "heading": "Genel Bakış",
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Aldosteronun mineralokortikoid reseptörünü (MR) aşırı uyarmasının damar inflamasyonu, kalp fibrozu ve hipertrofinin önemli bir sürücüsü olduğu düşünülür; bu süreçler hafif azalmış ve korunmuş ejeksiyon fraksiyonlu kalp yetersizliğinin (HFmrEF/HFpEF) gelişiminde rol oynar (Ismahel-Docherty 2025). Steroid yapılı MRA'lar (spironolakton, eplerenon) azalmış EF'li kalp yetersizliğinde (HFrEF) kılavuz tedavisidir; finerenon ise steroid yapıda olmayan, seçici bir MR antagonistidir (Ismahel-Docherty 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Finerenonun farmakolojisi ve diyabetik böbrek hastalığındaki kanıt <a href=\"/topics/nefroloji/farmakoloji-finerenon\" class=\"text-sky-700 underline font-semibold\">Finerenon</a> ana sayfasında, kalp yetersizliğinin genel tedavisi <a href=\"/topics/kardiyoloji/kalp-yetmezligi\" class=\"text-sky-700 underline font-semibold\">Kalp Yetersizliği</a>, ARNI <a href=\"/topics/kardiyoloji/kalp-yetersizligi-arni-tedavisi\" class=\"text-sky-700 underline font-semibold\">ARNI tedavisi</a>, kalp yetersizliğinde düşük kan basıncı <a href=\"/topics/kardiyoloji/kalp-yetersizligi-hipotansiyon\" class=\"text-sky-700 underline font-semibold\">Kalp yetersizliğinde hipotansiyon</a> sayfalarındadır.</p>"
     },
     {
-      "heading": "1. Miyokardiyal Etki Mekanizması ve Doku Nüfuzu",
-      "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm h-full\"><h4 class=\"font-black text-rose-900 text-xs uppercase mb-2\">Sol Ventrikülde Güçlü Anti-Fibrotik Etki</h4><p class=\"text-xs text-rose-800 leading-relaxed\">Finerenonun MR'a benzersiz bağlanma şekli, reseptör yardımcı proteinlerinin (kofaktörlerinin) <em>seçici olarak toplanmasını</em> sağlar. Bu sayede kalp kasında tahribata yol açan pro-fibrotik (liflenmeyi uyarıcı) genleri, eski nesil ilaçlara kıyasla <strong>çok daha etkili bir şekilde baskılar</strong> ve sol ventrikülde muazzam bir anti-fibrotik etki yaratır.</p></div></div><div><div class=\"bg-indigo-50 border-l-4 border-indigo-500 p-4 shadow-sm h-full\"><h4 class=\"font-black text-indigo-900 text-xs uppercase mb-2\">Dengeli Doku Dağılımı</h4><p class=\"text-xs text-indigo-800 leading-relaxed\">Spironolakton ve eplerenon ağırlıklı olarak böbreklerde birikme eğilimindeyken, finerenon <strong>hem kalbe hem de böbreklere çok daha dengeli bir şekilde dağılır.</strong> Finerenon ile gözlemlenen sağlam kardiyoprotektif etkinin temel nedenlerinden biri bu üstün doku nüfuzudur.</p></div></div></div>"
+      "heading": "1. Farmakoloji: Kalp Açısından Önemli Özellikler",
+      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li>MR'ye glukokortikoid, androjen ve progesteron reseptörüne göre &gt;500 kat seçicidir; L tipi kalsiyum kanalı etkinliği yok denecek kadar azdır (Ismahel-Docherty 2025).</li><li>Etkin yarı ömrü kısadır (2–3 saat), kan-beyin bariyerini geçmez, bilinen aktif metaboliti yoktur, karaciğerde sitokrom P450 enzimleriyle metabolize olur; böbrekten atılımı &lt;%1'dir ve böbrek yetmezliğinde birikmiyor görünür (Ismahel-Docherty 2025).</li><li>Spironolakton ve eplerenonun böbrek dokusunda biriktiği, finerenonun ise kalp ve böbrek arasında dengeli dağıldığı düşünülür (Ismahel-Docherty 2025). Bu dağılımın kalpteki etkiye katkısı bir hipotezdir.</li><li>Faz 2 ARTS çalışmasında finerenon BNP ve NT-proBNP'yi azaltmada spironolakton kadar etkiliydi, hiperkalemi ise daha azdı (%5,3'e karşı %12,7) (Ismahel-Docherty 2025).</li></ul>"
     },
     {
-      "heading": "2. Klinik Kanıtlar: FINEARTS-HF ve FINE-HEART Analizi",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Finerenonun kalp yetmezliği kılavuzlarındaki yerini sağlamlaştıran dönüm noktası klinik veriler şunlardır:</p>  <div class=\"space-y-4\"><div class=\"bg-white border-2 border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-xs uppercase mb-1 flex items-center gap-2\">Korunmuş ve Hafif Azalmış EF'de Başarı <span class=\"bg-teal-100 text-teal-800 px-2 py-0.5 rounded text-[9px]\">FINEARTS-HF</span></h4><p class=\"text-xs text-slate-700 leading-relaxed\">Yaklaşık 6.000 hastanın katıldığı bu faz III çalışması, finerenonun <strong>hafif azalmış veya korunmuş ejeksiyon fraksiyonlu (HFpEF/HFmrEF)</strong> semptomatik kalp yetmezliği hastalarında plaseboya kıyasla kardiyovasküler ölüm ve kalp yetmezliğine bağlı acil hastaneye yatış riskini anlamlı derecede azalttığını kanıtlamıştır.</p></div><div class=\"bg-white border-2 border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-xs uppercase mb-1 flex items-center gap-2\">Mortalite (Ölüm Oranı) Üzerindeki Etkisi <span class=\"bg-blue-100 text-blue-800 px-2 py-0.5 rounded text-[9px]\">FINE-HEART</span></h4><p class=\"text-xs text-slate-700 leading-relaxed\">Birden fazla büyük klinik çalışmanın (FIDELIO-DKD, FIGARO-DKD ve FINEARTS-HF) verilerini birleştiren bu analizde, finerenon kullanımının plaseboya kıyasla <strong>tüm nedenlere bağlı ölümleri (all-cause mortality)</strong> ve kardiyovasküler olayları belirgin bir şekilde düşürdüğü gösterilmiştir.</p></div></div>"
+      "heading": "2. FINEARTS-HF (HFmrEF / HFpEF)",
+      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li><strong>Hastalar:</strong> 6001 semptomatik kalp yetersizliği hastası, LVEF ≥%40, yapısal kalp hastalığı kanıtı (sol atriyum genişlemesi ya da sol ventrikül hipertrofisi) ve yüksek natriüretik peptit. Dışlama: K⁺ &gt;5,0 mmol/L ya da eGFR &lt;25. Ortalama yaş 72, %46 kadın, ortanca NT-proBNP 1041 pg/mL (Ismahel-Docherty 2025).</li><li><strong>Eşlik eden tedavi:</strong> ACEi %35,9, ARB %35, ARNI %8,5, SGLT2 inhibitörü %13,6, kıvrım diüretiği %87. Finerenon başlangıç böbrek fonksiyonuna göre en çok 20 ya da 40 mg/gün verildi (Ismahel-Docherty 2025).</li><li><strong>Birincil sonlanım</strong> (KV ölüm + toplam kötüleşen KY olayı): ortanca 32 ayda %16 azalma (oran oranı 0,84; %95 GA 0,74–0,95). Etki başlıca kötüleşen KY olaylarındaki %18 azalmadan geldi (RR 0,82; 0,71–0,94) (Ismahel-Docherty 2025).</li><li><strong>KV ölüm:</strong> anlamlı fark yok (HR 0,93; 0,78–1,11) (Ismahel-Docherty 2025).</li><li>KCCQ toplam semptom skorunda küçük fark (1,6 puan); 12. ayda NYHA sınıfında fark yok. Böbrek bileşiği %2,5'e karşı %1,8 (HR 1,33; 0,94–1,89) — anlamlı değil (Ismahel-Docherty 2025).</li><li>Etki LVEF ≥%40'ın tüm aralığında tutarlıydı; yaş, cinsiyet, beden kitle indeksi ve SGLT2 inhibitörü kullanımından bağımsızdı. Diyabeti olmayanlarda yeni diyabet %24 daha azdı (Ismahel-Docherty 2025).</li></ul>"
     },
     {
-      "heading": "3. Hemodinamik ve Güvenlik Profili",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Kalp yetmezliği hastalarının kırılgan doğası göz önüne alındığında, finerenonun güvenlik profili büyük avantajlar sunar:</p><ul class=\"space-y-3 text-sm text-slate-800\"><li class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm\"><strong class=\"text-amber-700 block mb-1 text-xs uppercase tracking-wider\">📉 Düşük Hemodinamik (Tansiyon) Etki</strong><span class=\"text-xs text-slate-600\">Eski nesil RAAS blokerlerinin aksine, kan basıncı üzerinde belirgin veya klinik olarak kısıtlayıcı bir düşürücü etkisi yoktur. Halihazırda <strong>hipotansiyon riski taşıyan</strong> kalp yetmezliği hastalarında ilacın güvenle kullanılabilmesini sağlar.</span></li><li class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm\"><strong class=\"text-teal-700 block mb-1 text-xs uppercase tracking-wider\">🛡️ Yönetilebilir Hiperkalemi ve Hormonal Güvenlik</strong><span class=\"text-xs text-slate-600\">Steroidal olmayan yapısı sayesinde <strong>jinekomasti gibi hormonal yan etkilere yol açmaz.</strong> Kanda potasyum yükselmesi (hiperkalemi) riski oluştursa da, bu durum genellikle ölümcül olaylara ya da tedavinin tamamen kesilmesine nadiren yol açacak kadar yönetilebilir düzeydedir.</span></li></ul>"
+      "heading": "3. Diyabetik Böbrek Hastalığında Kalp Yetersizliği Sonuçları",
+      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li>FIDELIO-DKD ve FIGARO-DKD'de KV bileşikteki azalma esas olarak KY yatışındaki azalmadan kaynaklandı (Taub 2025).</li><li>FIGARO-DKD'de KY yatışı riski %29 azaldı (HR 0,71; 0,56–0,90) (Ismahel-Docherty 2025).</li><li>Kronik semptomatik HFrEF bu iki çalışmada dışlama ölçütüydü; KBH + T2D'li, KY riski yüksek hastada finerenonun yeni başlangıçlı KY'yi azaltması kardiyolog için de önemlidir (Hakim 2025).</li></ul>"
+    },
+    {
+      "heading": "4. Meta-Analizler",
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Finerenon meta-analizleri\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Meta-analiz</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kapsam</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bulgular</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Rivera Martinez 2025</td><td class=\"border border-slate-200 p-2 align-top\">3 RKÇ (FIDELIO, FIGARO, FINEARTS), 19.027 hasta</td><td class=\"border border-slate-200 p-2 align-top\">KY yatışı HR 0,80 (0,72–0,90); tüm nedenli ölüm RR 0,86 (0,77–0,97); KV ölüm HR 0,91 (0,82–1,01) — anlamlı değil; hiperkalemi RR 2,31 (1,98–2,69)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ahmed 2025</td><td class=\"border border-slate-200 p-2 align-top\">8 RKÇ, 21.200 hasta</td><td class=\"border border-slate-200 p-2 align-top\">Tüm nedenli ölüm RR 0,92 (0,85–0,99); MACE RR 0,85; KY yatışı ya da plansız başvuru RR 0,82; KV ölümde eğilim (RR 0,90; 0,81–1,00); hiperkalemi RR 2,07</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yu 2025</td><td class=\"border border-slate-200 p-2 align-top\">6 RKÇ, 8527 KY hastası</td><td class=\"border border-slate-200 p-2 align-top\">Hiperkalemi RR 2,07 (1,77–2,44) ve hipotansiyon RR 1,49 (1,31–1,68) plaseboya göre yüksek; ciddi yan etki ve bırakmada fark yok. Eplerenona göre yan etki (RR 0,93) ve ciddi yan etki (RR 0,74) daha az</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "5. Güvenlik",
+      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li>FINEARTS-HF'de ciddi yan etki benzerdi (%38,7'ye karşı %40,5); K⁺ &gt;6 mmol/L %3,0'a karşı %1,4. Hiperkalemiye bağlı yatış %1'in altındaydı, ölümcül hiperkalemi yoktu (Ismahel-Docherty 2025).</li><li>Kalp yetersizliği hastalarında hipotansiyon riski plaseboya göre yüksektir (RR 1,49) (Yu 2025). HFrEF'te tek bir çalışma spironolaktona göre daha az hiperkalemi (RR 0,41) ve bırakma düşündürür; hipotansiyon benzerdi (Yu 2025).</li><li>Potasyum izlemi ve doz için <a href=\"/topics/nefroloji/farmakoloji-finerenon\" class=\"text-sky-700 underline font-semibold\">Finerenon</a> sayfasındaki algoritma kullanılır; akut yönetim için <strong>Hiperkalemi Tedavisi</strong> hesaplayıcısı.</li></ul>"
+    },
+    {
+      "heading": "6. Kılavuzdaki Yeri ve Süren Çalışmalar",
+      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li>Ismahel-Docherty 2025 yazdığı sırada uluslararası kılavuzlar finerenonu kalp yetersizliğinde henüz değerlendirmemişti.</li><li>Steroid yapılı MRA'lar HFrEF'te kılavuz tedavisidir; spironolakton HFmrEF ve alt HFpEF aralığında yalnız ABD kılavuzunda IIb ile düşünülebilir (Ismahel-Docherty 2025).</li><li>Süren çalışmalar: REDEFINE-HF (LVEF ≥%40, KY ile yatan hasta), CONFIRMATION-HF (yatan hastada finerenon + SGLT2 inhibitörü), FINALITY-HF (steroid MRA'yı alamayan HFrEF) (Ismahel-Docherty 2025).</li></ul>"
+    },
+    {
+      "heading": "🎯 Pratikte Akılda Kalacaklar",
+      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Klinikte</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>FINEARTS-HF: LVEF ≥%40'ta KV ölüm + kötüleşen KY olayı %16 azaldı; yarar KY olaylarından geldi, KV ölüm değişmedi.</li><li>Yarar LVEF aralığı boyunca ve SGLT2 inhibitörü alanlarda da sürdü.</li><li>Kalp yetersizliği hastasında hiperkalemi yaklaşık iki, hipotansiyon yaklaşık bir buçuk kat artar; potasyum ve kan basıncı izlenir.</li><li>HFrEF'te kanıtlı MRA hâlâ spironolakton ya da eplerenondur; finerenon HFrEF'te araştırılıyor.</li><li>KBH + T2D'de finerenon yeni kalp yetersizliğini ve KY yatışını azaltır.</li></ul></div>"
+    },
+    {
+      "heading": "Çalışma Tablosu",
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Finerenon ve kalp yetersizliği özet tablosu\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Başlık</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bilgi</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FINEARTS-HF hastası</td><td class=\"border border-slate-200 p-2 align-top\">6001; LVEF ≥%40, ort. yaş 72</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Birincil sonlanım</td><td class=\"border border-slate-200 p-2 align-top\">RR 0,84 (0,74–0,95)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kötüleşen KY olayı</td><td class=\"border border-slate-200 p-2 align-top\">RR 0,82 (0,71–0,94)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">KV ölüm</td><td class=\"border border-slate-200 p-2 align-top\">HR 0,93 (0,78–1,11) — fark yok</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">K⁺ &gt;6 mmol/L</td><td class=\"border border-slate-200 p-2 align-top\">%3,0'a karşı %1,4</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FIGARO-DKD KY yatışı</td><td class=\"border border-slate-200 p-2 align-top\">HR 0,71 (0,56–0,90)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yarı ömür / böbrek atılımı</td><td class=\"border border-slate-200 p-2 align-top\">2–3 saat / &lt;%1</td></tr></tbody></table></div>"
+    },
+    {
+      "heading": "Okurken Dikkat",
+      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li><strong>Eski metindeki \"FINE-HEART tüm nedenli ölümleri belirgin düşürdü\":</strong> FINE-HEART'ın sonuçları klasördeki kaynaklarda yok (yalnız kaynakçada adı geçiyor); çıkarıldı. Yerine elimizdeki meta-analizler konuldu: üç çalışmalı analizde tüm nedenli ölüm azaldı, KV ölüm anlamlı değildi (Rivera Martinez 2025).</li><li><strong>\"FINEARTS-HF KV ölüm riskini anlamlı azalttı\":</strong> KV ölümde fark yoktu (HR 0,93); birincil bileşikteki azalma KY olaylarından geldi (Ismahel-Docherty 2025). Düzeltildi.</li><li><strong>\"Kan basıncı üzerinde belirgin bir düşürücü etkisi yoktur, hipotansiyonlu hastada güvenle kullanılır\":</strong> kalp yetersizliği meta-analizinde hipotansiyon plaseboya göre %49 daha sıktı (Yu 2025). Çıkarıldı.</li><li><strong>\"Jinekomasti gibi hormonal yan etkilere yol açmaz\":</strong> kaynaklar yüksek seçicilikten ve hormonla ilgili yan etki riskinin azlığından söz eder (Ismahel-Docherty 2025); kesin \"yol açmaz\" yumuşatıldı.</li><li><strong>\"Sol ventrikülde muazzam anti-fibrotik etki\":</strong> bu, klinik değil deney verisine dayanan bir çıkarımdır; abartılı ifade çıkarıldı, mekanizma hipotez diliyle verildi.</li><li><strong>\"Kılavuzlardaki yerini sağlamlaştıran\":</strong> kaynağın yazıldığı dönemde kılavuzlar finerenonu kalp yetersizliğinde değerlendirmemişti (Ismahel-Docherty 2025). Çıkarıldı.</li></ul><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Kaynakların sınırları</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>FINEARTS-HF'nin özgün yayını ve FINE-HEART klasörde yoktu; FINEARTS sayıları Ismahel-Docherty 2025 derlemesinden alındı.</li><li>Ismahel-Docherty 2025 yazarlarından biri ilaç üreticisinin (Bayer AG) bir komitesinde görev aldığını beyan etmiştir.</li></ul></div>"
+    },
+    {
+      "heading": "Kaynaklar Arası Fark",
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Kaynaklar arası fark\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Konu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bir kaynak</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Öbür kaynak</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Pratik karşılığı</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tüm nedenli ölüm</td><td class=\"border border-slate-200 p-2 align-top\">Rivera Martinez 2025: 3 RKÇ'de RR 0,86 (0,77–0,97); Ahmed 2025: 8 RKÇ'de RR 0,92 (0,85–0,99)</td><td class=\"border border-slate-200 p-2 align-top\">Ismahel-Docherty 2025: FINEARTS-HF'de KV ölümde fark yok; yazarlar ölüm üzerine daha sağlam veriye ihtiyaç olduğunu yazar</td><td class=\"border border-slate-200 p-2 align-top\">Hastaya finerenonun ömrü uzattığını söylemek hangi analize dayandığınıza göre değişir. Tercih sizin.</td></tr></tbody></table></div>"
     }
   ]
 }
