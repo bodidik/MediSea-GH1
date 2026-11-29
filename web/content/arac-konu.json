@@ -1797,6 +1797,30 @@
         "kaynak": "kavram"
       }
     ],
+    "nefroloji/kbh-diyet-protein-bitkisel": [
+      {
+        "slug": "hiperkalemi-tedavi",
+        "name": "Hiperkalemi Tedavisi",
+        "eslesen": "Hiperkalemi Tedavisi"
+      },
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      },
+      {
+        "slug": "egfr-sistatin",
+        "name": "Sistatin C ile eGFR",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "kdigo-kbh",
+        "name": "KDIGO KBH Sınıflaması",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      }
+    ],
     "nefroloji/kbh-ilerlemeyi-yavaslatma": [
       {
         "slug": "kdigo-kbh",
@@ -5638,13 +5662,18 @@
     ],
     "hiperkalemi-tedavi": [
       {
-        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
-        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
+        "yol": "nefroloji/kbh-diyet-protein-bitkisel",
+        "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda",
         "eslesen": "Hiperkalemi Tedavisi"
       },
       {
         "yol": "endokrinoloji/primer-hiperaldosteronizm-conn",
         "baslik": "Primer Hiperaldosteronizm (Conn Sendromu)",
+        "eslesen": "Hiperkalemi Tedavisi"
+      },
+      {
+        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
+        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
         "eslesen": "Hiperkalemi Tedavisi"
       },
       {
@@ -5674,12 +5703,6 @@
       {
         "yol": "nefroloji/farmakoloji-potasyum-tutucu-diuretikler",
         "baslik": "MRA ve ENaC İnhibitörlerinin Karşılaştırmalı Analizi",
-        "eslesen": "MRA",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "nefroloji/liddle-sendromu-mra-etkisizligi",
-        "baslik": "Liddle Sendromunda MRA'ların Etkisizliği ve ENaC İnhibitörleri",
         "eslesen": "MRA",
         "kaynak": "kavram"
       }
@@ -7500,8 +7523,8 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/kbh-ilerlemeyi-yavaslatma",
-        "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi",
+        "yol": "nefroloji/kbh-diyet-protein-bitkisel",
+        "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda",
         "eslesen": "KBH",
         "kaynak": "kavram"
       },
@@ -9320,11 +9343,11 @@
     ]
   },
   "olcum": {
-    "konu": 491,
+    "konu": 492,
     "arac": 281,
-    "araciOlanKonu": 356,
+    "araciOlanKonu": 357,
     "konusuOlanArac": 181,
-    "bag": 767,
-    "kavramBag": 609
+    "bag": 771,
+    "kavramBag": 611
   }
 }

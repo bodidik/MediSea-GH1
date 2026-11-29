@@ -1088,6 +1088,11 @@
  "endokrinoloji/kalsiyum-homeostazi-fizyoloji": [
   {
    "brans": "nefroloji",
+   "slug": "kbh-diyet-protein-bitkisel",
+   "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "FGF-23 vs PTH",
    "baslik": "FGF-23 ve PTH Arasındaki Moleküler Çapraz Konuşma (Crosstalk)"
   }
@@ -6284,6 +6289,11 @@
   },
   {
    "brans": "nefroloji",
+   "slug": "kbh-diyet-protein-bitkisel",
+   "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "kbh-ilerlemeyi-yavaslatma",
    "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi"
   }
@@ -6594,6 +6604,11 @@
   }
  ],
  "nefroloji/aldosteron-mekanizmalari": [
+  {
+   "brans": "nefroloji",
+   "slug": "kbh-diyet-protein-bitkisel",
+   "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda"
+  },
   {
    "brans": "nefroloji",
    "slug": "enac-epitelyal-sodyum-kanali",
@@ -7111,6 +7126,23 @@
    "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)"
   }
  ],
+ "nefroloji/kbh-diyet-protein-bitkisel": [
+  {
+   "brans": "endokrinoloji",
+   "slug": "kalsiyum-homeostazi-fizyoloji",
+   "baslik": "Kalsiyum Homeostazı: PTH ve Vitamin D Fizyolojisi"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "aldosteron-mekanizmalari",
+   "baslik": "Aldosteronun Nefrondaki Etkileri ve Sinyal Yolakları"
+  },
+  {
+   "brans": "kardiyoloji",
+   "slug": "lipidoloji-diyet-ve-ldl",
+   "baslik": "Diyet ve LDL-Kolesterol Düşürme"
+  }
+ ],
  "nefroloji/kbh-hiperfosfatemi-yonetimi": [
   {
    "brans": "endokrinoloji",
@@ -7460,8 +7492,8 @@
   },
   {
    "brans": "nefroloji",
-   "slug": "renovaskuler-hastaliklar",
-   "baslik": "Trombotik ve Renovasküler Hastalıklar"
+   "slug": "farmakoloji-finerenon",
+   "baslik": "Yeni Nesil ns-MRA Finerenon"
   }
  ],
  "nefroloji/polikistik-bobrek-kardiyovaskuler": [
