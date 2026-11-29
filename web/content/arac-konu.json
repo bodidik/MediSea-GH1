@@ -1459,6 +1459,13 @@
         "eslesen": "eGFR"
       }
     ],
+    "kardiyoloji/hiperlipidemi-dusuk-ldl-hedefleri": [
+      {
+        "slug": "ldl-hesaplama",
+        "name": "LDL Kolesterol Hesaplama",
+        "eslesen": "LDL Kolesterol Hesaplama"
+      }
+    ],
     "kardiyoloji/infektif-endokardit": [
       {
         "slug": "endocarditis",
@@ -4550,14 +4557,6 @@
         "kaynak": "kavram"
       }
     ],
-    "kardiyoloji/hiperlipidemi-dusuk-ldl-hedefleri": [
-      {
-        "slug": "ldl-hesaplama",
-        "name": "LDL Kolesterol Hesaplama",
-        "eslesen": "hiperlipidemi",
-        "kaynak": "kavram"
-      }
-    ],
     "kardiyoloji/kalp-yetersizligi-hipotansiyon": [
       {
         "slug": "vazoaktif-infuzyon",
@@ -6576,31 +6575,16 @@
         "kaynak": "kavram"
       }
     ],
-    "endocarditis": [
-      {
-        "yol": "kardiyoloji/infektif-endokardit",
-        "baslik": "İnfektif Endokardit",
-        "eslesen": "Duke Kriterleri"
-      }
-    ],
-    "h2fpef": [
-      {
-        "yol": "kardiyoloji/kalp-yetmezligi",
-        "baslik": "Kalp Yetersizliği: Kapsamlı Tanı ve Yönetim",
-        "eslesen": "H2FPEF"
-      }
-    ],
     "ldl-hesaplama": [
+      {
+        "yol": "kardiyoloji/hiperlipidemi-dusuk-ldl-hedefleri",
+        "baslik": "Hiperlipidemi: Düşük LDL-C Hedeflerinin Klinik Rasyoneli",
+        "eslesen": "LDL Kolesterol Hesaplama"
+      },
       {
         "yol": "kardiyoloji/lipidoloji-guncel-kilavuz",
         "baslik": "Lipidoloji ve Dislipidemi Yönetimi",
         "eslesen": "LDL Kolesterol Hesaplama"
-      },
-      {
-        "yol": "kardiyoloji/hiperlipidemi-dusuk-ldl-hedefleri",
-        "baslik": "Hiperlipidemi: Düşük LDL-C Hedeflerinin Klinik Rasyoneli",
-        "eslesen": "hiperlipidemi",
-        "kaynak": "kavram"
       },
       {
         "yol": "kardiyoloji/lipidoloji-statin-karsilastirmasi",
@@ -6637,6 +6621,20 @@
         "baslik": "Ezetimib: Mutlak Kontrendikasyonlar, Toksisite Yönetimi",
         "eslesen": "ezetimib",
         "kaynak": "kavram"
+      }
+    ],
+    "endocarditis": [
+      {
+        "yol": "kardiyoloji/infektif-endokardit",
+        "baslik": "İnfektif Endokardit",
+        "eslesen": "Duke Kriterleri"
+      }
+    ],
+    "h2fpef": [
+      {
+        "yol": "kardiyoloji/kalp-yetmezligi",
+        "baslik": "Kalp Yetersizliği: Kapsamlı Tanı ve Yönetim",
+        "eslesen": "H2FPEF"
       }
     ],
     "glim": [
@@ -9377,6 +9375,6 @@
     "araciOlanKonu": 358,
     "konusuOlanArac": 181,
     "bag": 775,
-    "kavramBag": 613
+    "kavramBag": 612
   }
 }
