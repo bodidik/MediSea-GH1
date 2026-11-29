@@ -1506,6 +1506,13 @@
         "eslesen": "CHA2DS2-VASc"
       }
     ],
+    "kardiyoloji/lipid-ezetimibe": [
+      {
+        "slug": "ldl-hesaplama",
+        "name": "LDL Kolesterol Hesaplama",
+        "eslesen": "LDL Kolesterol Hesaplama"
+      }
+    ],
     "kardiyoloji/lipid-ezetimibe-sakinca": [
       {
         "slug": "anaphylaxis",
@@ -4565,14 +4572,6 @@
         "kaynak": "kavram"
       }
     ],
-    "kardiyoloji/lipid-ezetimibe": [
-      {
-        "slug": "ldl-hesaplama",
-        "name": "LDL Kolesterol Hesaplama",
-        "eslesen": "ezetimib",
-        "kaynak": "kavram"
-      }
-    ],
     "kardiyoloji/lipid-hedef-itirazlari": [
       {
         "slug": "ldl-hesaplama",
@@ -6582,6 +6581,11 @@
         "eslesen": "LDL Kolesterol Hesaplama"
       },
       {
+        "yol": "kardiyoloji/lipid-ezetimibe",
+        "baslik": "Ezetimib: Mekanizma, Kanıt ve Kullanım",
+        "eslesen": "LDL Kolesterol Hesaplama"
+      },
+      {
         "yol": "kardiyoloji/lipidoloji-guncel-kilavuz",
         "baslik": "Lipidoloji ve Dislipidemi Yönetimi",
         "eslesen": "LDL Kolesterol Hesaplama"
@@ -6608,12 +6612,6 @@
         "yol": "kardiyoloji/lipidoloji-bempedoik-asit",
         "baslik": "Bempedoik Asit ve CLEAR Outcomes",
         "eslesen": "bempedoik",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "kardiyoloji/lipid-ezetimibe",
-        "baslik": "Ezetimib: Hücresel Mekanizma, Majör Klinik Çalışmalar ve ACC/AHA 2026",
-        "eslesen": "ezetimib",
         "kaynak": "kavram"
       },
       {
@@ -9375,6 +9373,6 @@
     "araciOlanKonu": 358,
     "konusuOlanArac": 181,
     "bag": 775,
-    "kavramBag": 612
+    "kavramBag": 611
   }
 }

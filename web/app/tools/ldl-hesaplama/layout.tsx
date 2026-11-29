@@ -48,6 +48,11 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
+              <Link href="/topics/kardiyoloji/lipid-ezetimibe" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Ezetimib: Mekanizma, Kanıt ve Kullanım
+              </Link>
+            </li>
+            <li>
               <Link href="/topics/kardiyoloji/lipidoloji-guncel-kilavuz" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Lipidoloji ve Dislipidemi Yönetimi
               </Link>
@@ -55,11 +60,6 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
             <li>
               <Link href="/topics/kardiyoloji/lipidoloji-statin-karsilastirmasi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Statin Kıyaslaması
-              </Link>
-            </li>
-            <li>
-              <Link href="/topics/kardiyoloji/lipidoloji-pcsk9-lpa" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                PCSK9 İnhibitörleri ve Lipoprotein(a) [Lp(a)]
               </Link>
             </li>
           </ul>
