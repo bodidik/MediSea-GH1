@@ -585,6 +585,7 @@ yorum-korlugu-denetim   (meta test: 15 denetimi tohumlu agacta surer)
 konu · yetim · asili · ebeveyn · kopya-bolum · benzer-govde · ilan-render
 bolme · bant · karar · kapi-kapsam · cop-kapi · esik-etiket · eksik-alan
 payda · yuvarlama · olu · sizinti · liste-adaylari
+amiral-olcum   (amiral ölçütünün nesnel K1–K5'i; --rapor <md> sayfa başına eksik kaynak)
 ```
 
 Yerelde hepsini sürmenin yolu `## Komutlar ve doğrulama` bölümünde. **Kapı
