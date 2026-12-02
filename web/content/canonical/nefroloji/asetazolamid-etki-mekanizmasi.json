@@ -2,7 +2,7 @@
   "title": "Asetazolamid: Proksimal Tübülde Etki Mekanizması",
   "meta": {
     "nisan": "amiral",
-    "updatedAt": "16 Kas 2026",
+    "updatedAt": "2 Ara 2026",
     "tags": [
       "Nefroloji",
       "Farmakoloji",
@@ -81,6 +81,16 @@
         "yil": 2026,
         "url": "https://doi.org/10.1016/j.ajem.2026.01.014",
         "tur": "makale"
+      },
+      {
+        "ad": "Weiner ID. Renal Acidification Mechanisms. In: Brenner and Rector's The Kidney, 12. baskı, Bölüm 9, s. 250–265. Elsevier; 2026",
+        "yil": 2026,
+        "tur": "kitap"
+      },
+      {
+        "ad": "Koeppen BM, Stanton BA. Renal Physiology. 6. baskı. Elsevier; 2018. Bölüm: Regulation of Acid-Base Balance",
+        "yil": 2018,
+        "tur": "kitap"
       }
     ]
   },
@@ -95,7 +105,7 @@
     },
     {
       "heading": "2. Proksimal Tübülde NaHCO₃ Geri Emilimi",
-      "html": "<ol class=\"list-decimal pl-5 space-y-2 text-sm leading-relaxed text-slate-700\"><li><strong>Apikal proton salgısı:</strong> Bazolateral Na⁺/K⁺-ATPaz hücre içi sodyumu düşük tutar; oluşan gradyan apikal <strong>NHE3</strong>'ü çalıştırır — lümenden 1 Na⁺ girerken lümene 1 H⁺ çıkar.</li><li><strong>Lümende karbonik asit:</strong> Salgılanan H⁺, süzülen HCO₃⁻ ile birleşip H₂CO₃ oluşturur.</li><li><strong>CA IV ile dehidratasyon:</strong> H₂CO₃ hızla CO₂ ve H₂O'ya ayrışır. Enzim olmadan bu reaksiyon tübüler akış hızına göre çok yavaştır.</li><li><strong>CA II ile rehidratasyon:</strong> Hücreye difüzyonla giren CO₂, sitoplazmada su ile birleşip yeniden H⁺ ve HCO₃⁻ oluşturur.</li><li><strong>Bazolateral çıkış:</strong> H⁺ yeniden NHE3 ile lümene döner; HCO₃⁻ bazolateral <strong>NBCe1-A</strong> (elektrojenik Na⁺/HCO₃⁻ kotransportörü) ile peritübüler kapillere geçer.</li></ol>"
+      "html": "<figure class=\"my-6\" data-hareketli><a href=\"/images/nefroloji/proksimal-bikarbonat-emilimi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/proksimal-bikarbonat-emilimi.svg\" width=\"760\" height=\"560\" loading=\"lazy\" alt=\"Proksimal tübülde sodyum bikarbonat geri emilimi, adım adım hareketli: NHE3 ve H+-ATPaz ile lümene salgılanan H+ süzülen bikarbonatla karbonik asit olur; fırçamsı kenardaki CA IV onu CO2 ve suya ayırır; CO2 AQP1 ve lipid difüzyonuyla hücreye girer; sitozolik CA II yeniden H+ ve bikarbonat yapar; H+ yeniden salgılanır, bikarbonat bazolateral NBCe1-A ile sodyumla birlikte kana geçer; sodyumun yaklaşık dörtte biri Na-K-ATPaz ile çıkar. Proksimal tübül süzülen bikarbonatın yaklaşık yüzde 80'ini geri emer. Asetazolamid CA IV ve CA II'yi engeller.\" class=\"mx-auto max-w-full h-auto\"></a><figcaption class=\"text-[11px] text-slate-600 mt-2\">Kaynak: Weiner, Brenner and Rector 12, Bölüm 9; Koeppen-Stanton, Renal Physiology 6, Bölüm 8.</figcaption></figure><ol class=\"list-decimal pl-5 space-y-2 text-sm leading-relaxed text-slate-700\"><li><strong>Apikal proton salgısı:</strong> Bazolateral Na⁺/K⁺-ATPaz hücre içi sodyumu düşük tutar; oluşan gradyan apikal <strong>NHE3</strong>'ü çalıştırır — lümenden 1 Na⁺ girerken lümene 1 H⁺ çıkar. NHE3 H⁺ salgısının yaklaşık üçte ikisini, apikal V-tipi H⁺-ATPaz kalanını sağlar (Weiner, Brenner 12, Bölüm 9).</li><li><strong>Lümende karbonik asit:</strong> Salgılanan H⁺, süzülen HCO₃⁻ ile birleşip H₂CO₃ oluşturur (Weiner, Brenner 12, Bölüm 9).</li><li><strong>CA IV ile dehidratasyon:</strong> H₂CO₃ hızla CO₂ ve H₂O'ya ayrışır. Enzim olmadan bu reaksiyon tübüler akış hızına göre çok yavaştır. CA IV fırçamsı kenara bağlı bir enzimdir (Weiner, Brenner 12, Bölüm 9).</li><li><strong>CA II ile rehidratasyon:</strong> Hücreye aquaporin 1 (AQP1) ve lipid difüzyonuyla giren CO₂, sitoplazmada su ile birleşip yeniden H⁺ ve HCO₃⁻ oluşturur (Weiner, Brenner 12, Bölüm 9).</li><li><strong>Bazolateral çıkış:</strong> H⁺ yeniden NHE3 ile lümene döner; HCO₃⁻ bazolateral <strong>NBCe1-A</strong> (elektrojenik Na⁺/HCO₃⁻ kotransportörü) ile peritübüler kapillere geçer. Koeppen-Stanton bu taşıyıcının Na⁺ ile birlikte 3 HCO₃⁻ taşıdığını yazar (Koeppen-Stanton, Renal Physiology 6, Bölüm 8); Weiner çıkışı CO₃²⁻ biçiminde ve bazolateral CA IV ile tanımlar. NHE3 ile giren Na⁺'un yaklaşık %75'i NBCe1, %25'i Na⁺-K⁺-ATPaz ile çıkar (Weiner, Brenner 12, Bölüm 9).</li></ol><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Proksimal tübül süzülen bikarbonatın yaklaşık %80'ini, Henle kulbunun kalın çıkan kolu yaklaşık %15'ini geri emer; kalanı distal segmentlerde emilir. Proksimal tübüldeki pasif bikarbonat geri sızıntısı lümen bikarbonatının yaklaşık 6 mmol/L altına inmesini engeller. Asidoz ve kronik (akut değil) hipokalemi proksimal geri emilimi artırır, alkaloz azaltır; PTH akut olarak engeller (Weiner, Brenner 12, Bölüm 9).</p>"
     },
     {
       "heading": "3. Asetazolamidin İnhibisyon Mekanizması",
