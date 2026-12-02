@@ -310,7 +310,11 @@ function olc(kok, nisanSecim, simdi) {
 
     // K4
     const headingler = (j.sections || []).map((s) => s.heading || "");
-    const fark = headingler.some((h) => /kaynaklar arası fark/i.test(h)) || /Kaynaklar Arası Fark/.test(tumMetin);
+    // Depoda fark bölümü ÜÇ adla yazılıyor: "Kaynaklar Arası Fark" (144), "Kılavuzlar
+    // Arası Fark" (50), "Kılavuzlar ve Kaynaklar Arası Fark" (5). Yalnız ilkini arayan
+    // ölçüt 55 sayfada K4'ü haksız düşürüyordu (2 Ara, asetazolamidde ölçüldü).
+    const FARK = /(kaynaklar|kılavuzlar|kilavuzlar)[^<]{0,24}arası fark/i;
+    const fark = headingler.some((h) => FARK.test(h)) || FARK.test(tumMetin);
     const tablo = headingler.some((h) => /çalışma tablosu/i.test(h));
     const K4 = fark && tablo;
 
@@ -477,13 +481,16 @@ function negatif() {
     yaz("tek-kaynak", { updatedAt: bugunTr, kaynaklar: [iyiKaynak[1]] }, bolumler(`<ul>${atifli(20)}</ul>`));
     yaz("eski", { updatedAt: "1 Oca 2020", kaynaklar: iyiKaynak.map((k) => (k.tur === "makale" && /Guideline/.test(k.ad) ? { ...k, ad: "2012 ESC Guidelines", yil: 2012 } : k)) }, bolumler(`<ul>${atifli(20)}</ul>`));
     yaz("farksiz", { updatedAt: bugunTr, kaynaklar: iyiKaynak }, bolumler(`<ul>${atifli(20)}</ul>`).filter((s) => !/Fark/.test(s.heading)));
+    // fark bölümünün öteki iki adı da tanınmalı (depoda 50 + 5 sayfa)
+    yaz("fark-kilavuz", { updatedAt: bugunTr, kaynaklar: iyiKaynak }, bolumler(`<ul>${atifli(20)}</ul>`).map((s) => (/Fark/.test(s.heading) ? { ...s, heading: "Kılavuzlar Arası Fark" } : s)));
+    yaz("fark-ikisi", { updatedAt: bugunTr, kaynaklar: iyiKaynak }, bolumler(`<ul>${atifli(20)}</ul>`).map((s) => (/Fark/.test(s.heading) ? { ...s, heading: "Kılavuzlar ve Kaynaklar Arası Fark" } : s)));
     yaz("kisa", { updatedAt: bugunTr, kaynaklar: iyiKaynak }, [{ heading: "Tanı", html: `<ul>${atifli(3)}</ul>` }]);
     yaz("tegmen-sayfa", { nisan: "tegmen", updatedAt: bugunTr, kaynaklar: iyiKaynak }, bolumler(`<ul>${atifli(20)}</ul>`));
 
     const s = Object.fromEntries(olc(kok, "amiral", Date.now()).map((x) => [x.yol.split("/")[1], x]));
     const ki = s["kutu-icerik"];
     bekle(ki && ki.atif.olculen === 15 && ki.atif.kaynaksiz === 4, `kutu-icerik: içerik kutusu ölçülmeli, köşeli atıf tanınmalı (${ki && JSON.stringify(ki.atif)})`);
-    bekle(Object.keys(s).length === 7, `amiral sayısı 7 olmalı: ${Object.keys(s).length} (teğmen ayıklanmalı)`);
+    bekle(Object.keys(s).length === 9, `amiral sayısı 9 olmalı: ${Object.keys(s).length} (teğmen ayıklanmalı)`);
     const i = s.iyi;
     bekle(i && i.gecen === 5, `iyi 5/5 olmalı: ${i && JSON.stringify(i.kriter)} eksik=${i && i.eksikKaynak} baslik=${i && i.eksikBaslik}`);
     // 19 atıflı madde + Patofizyoloji'deki atıflı dolgu paragrafı = 20; kutudaki 8 ve Akılda'daki 20 atıfsız ölçülmemeli
@@ -493,6 +500,8 @@ function negatif() {
     bekle(s["tek-kaynak"] && s["tek-kaynak"].kriter.K1 === false, "tek kaynak K1 düşmeli");
     bekle(s.eski && s.eski.kriter.K5 === false && s.eski.kilavuzYil === 2012, `eski K5 düşmeli (${s.eski && s.eski.gun} gün, kılavuz ${s.eski && s.eski.kilavuzYil})`);
     bekle(s.farksiz && s.farksiz.kriter.K4 === false, "fark bölümsüz K4 düşmeli");
+    bekle(s["fark-kilavuz"] && s["fark-kilavuz"].fark === true, "'Kılavuzlar Arası Fark' tanınmalı");
+    bekle(s["fark-ikisi"] && s["fark-ikisi"].fark === true, "'Kılavuzlar ve Kaynaklar Arası Fark' tanınmalı");
     bekle(s.kisa && s.kisa.kriter.K3 === null && s.kisa.kriter.K2 === false, `kısa: K3 ölçülemedi, K2 düşmeli (${s.kisa && JSON.stringify(s.kisa.kriter)})`);
     bekle(atifVarMi("Braunwald 13: kardiyojenik şokta laktat yükselir ve bu cümle uzundur", ["braunwald"]), "cümle başı 'Ad 13:' atıf sayılmalı");
     bekle(!atifVarMi("Braunwald okulunun yaklaşımı burada kaynak göstermeden anlatılıyor", ["braunwald"]), "numarasız ad geçişi atıf sayılmamalı");
