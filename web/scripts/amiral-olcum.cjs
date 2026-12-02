@@ -216,7 +216,9 @@ function basliklar(j) {
     const html = s.html || "";
     for (const m of html.matchAll(/<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>/gi)) b.push(metne(m[1]));
   }
-  return b;
+  // Türkçe katlama: /izlem/i "İzlem"i TUTMAZ (İ → i JS'in i bayrağıyla inmez). 1 Ara'da
+  // diüretiklerin "12. İzlem" başlığı eksik sayıldı. Desenler küçük harfli, başlık tr-küçültülür.
+  return b.map((h) => h.toLocaleLowerCase("tr"));
 }
 
 function olc(kok, nisanSecim, simdi) {
@@ -458,7 +460,7 @@ function negatif() {
       { heading: "Ayırıcı Tanı", html: "<p>x</p>" },
       { heading: "Tedavi", html: "<p>x</p>" },
       { heading: "Prognoz", html: "<p>x</p>" },
-      { heading: "İzlem", html: "<p>x</p>" },
+      { heading: "12. İzlem", html: "<p>x</p>" },
       { heading: "Gebelik ve Yaşlı", html: "<p>x</p>" },
       { heading: "Komplikasyonlar", html: "<p>x</p>" },
       { heading: "🎯 Pratikte Akılda Kalacaklar", html: `<ul>${atifsiz(20)}</ul>` },
@@ -485,6 +487,7 @@ function negatif() {
     const i = s.iyi;
     bekle(i && i.gecen === 5, `iyi 5/5 olmalı: ${i && JSON.stringify(i.kriter)} eksik=${i && i.eksikKaynak} baslik=${i && i.eksikBaslik}`);
     // 19 atıflı madde + Patofizyoloji'deki atıflı dolgu paragrafı = 20; kutudaki 8 ve Akılda'daki 20 atıfsız ölçülmemeli
+    bekle(i && !i.eksikBaslik.includes("izlem"), `'12. İzlem' başlığı tanınmalı (Türkçe İ katlaması): eksik=${i && i.eksikBaslik}`);
     bekle(i && i.atif.olculen === 20 && i.atif.kaynaksiz === 0, `iyi: özet kutusu ve Akılda bölümü ölçülmemeli (${i && JSON.stringify(i.atif)})`);
     bekle(s.atifsiz && s.atifsiz.kriter.K3 === false && s.atifsiz.atif.kaynaksiz === 5, `atifsiz K3 düşmeli (${s.atifsiz && JSON.stringify(s.atifsiz.atif)})`);
     bekle(s["tek-kaynak"] && s["tek-kaynak"].kriter.K1 === false, "tek kaynak K1 düşmeli");

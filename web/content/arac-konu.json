@@ -1738,6 +1738,13 @@
         "eslesen": "eGFR"
       }
     ],
+    "nefroloji/diuretikler": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      }
+    ],
     "nefroloji/diyaliz-tedavisi": [
       {
         "slug": "anaphylaxis",
@@ -9410,9 +9417,9 @@
   "olcum": {
     "konu": 493,
     "arac": 281,
-    "araciOlanKonu": 358,
+    "araciOlanKonu": 359,
     "konusuOlanArac": 181,
-    "bag": 782,
+    "bag": 783,
     "kavramBag": 609
   }
 }
