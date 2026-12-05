@@ -99,17 +99,17 @@
         "B": "Foliküler tiroid adenokarsinomu birincil olarak servikal lenf düğümlerine lenfatik yolla yayılım gösterirken, papiller adenokarsinom sıklıkla kemik ve akciğere hematojen yolla metastaz yapar.",
         "C": "Hashimoto tiroiditinde görülen Hürthle (Askanazy) hücre değişimi, tiroid folikül hücrelerinin lizozomal enzimleri aşırı biriktirmesi sonucu gelişen açık vakuollü sitoplazma ile karakterizedir.",
         "D": "Papiller tiroid adenokarsinomunda gözlenen amiloid stroma birikimi, kalsitonin hormonunun beta-pileli yapraklara polimerize olmasıyla oluşur.",
-        "E": "Graves tiroiditinin histopatolojisinde foliküler epitelde hiperplazi, depolanmış kolloid miktarında belirgin azalma (tükenme) ve lenfoid folikül oluşumu gösteren fokal lenfosit infiltrasyonları izlenir."
+        "E": "Graves tiroiditinin histopatolojisinde foliküler epitelde hiperplazi, depolanmış kolloid miktarında belirgin azalma (tükenme) ve değişken yoğunlukta lenfosit ve plazma hücresi infiltrasyonu (germinal merkez oluşumu Hashimoto tiroiditinin aksine seyrektir) izlenir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Graves tiroiditinin klasik histopatolojisi: foliküler epitelde hiperplazi, kolloid tükenmesi ve germinal merkezli lenfoid foliküllerin eşlik ettiği fokal lenfosit infiltrasyonu.",
-      "aciklama_detay": "Tiroid hastalıklarının patofizyolojik, histopatolojik ve klinik ayırıcı tanıları temel patoloji kaynaklarında net kriterlerle tanımlanmıştır.\n\nGraves tiroiditinin klasik histopatolojisinde aciner/foliküler epitelde belirgin hiperplazi, folikül lümenlerinde depolanmış kolloid miktarında belirgin azalma/tükenme ve germinal merkezler içeren lenfoid folikül yapılarının eşlik ettiği fokal lenfosit infiltrasyonları izlenir. (Cerrahi öncesinde verilen antitiroid ilaçlar bu görünümü kısmen değiştirebilir).",
+      "aciklama_kisa": "Graves tiroiditinin klasik histopatolojisi: foliküler epitelde hiperplazi, kolloid tükenmesi ve değişken yoğunlukta lenfosit ve plazma hücresi infiltrasyonu (germinal merkez oluşumu Hashimoto tiroiditinin aksine seyrektir).",
+      "aciklama_detay": "Tiroid hastalıklarının patofizyolojik, histopatolojik ve klinik ayırıcı tanıları temel patoloji kaynaklarında net kriterlerle tanımlanmıştır.\n\nGraves tiroiditinin klasik histopatolojisinde aciner/foliküler epitelde belirgin hiperplazi, folikül lümenlerinde depolanmış kolloid miktarında belirgin azalma/tükenme ve değişken yoğunlukta lenfosit ve plazma hücresi infiltrasyonu (germinal merkez oluşumu Hashimoto tiroiditinin aksine seyrektir) izlenir. Germinal merkezli lenfoid folikül Hashimoto'nun işaretidir; ayırıcı tanıda bu fark sorulur. (Cerrahi öncesinde verilen antitiroid ilaçlar bu görünümü kısmen değiştirebilir).",
       "secenekAciklamalari": {
         "A": "YANLIS — Ekzoftalmus, retro-orbital bağ ve yağ dokusunun (adipositlerin TSH reseptörü içermesi nedeniyle) lenfosit, mukopolisakkarit ve yağ ile infiltrasyonu sonucu gelişen ve Graves tiroiditine özgü olan bir bulgudur. Buna karşılık göz kapağı retraksiyonu (lid retraction), artmış sempatik tonusa ikincil olarak herhangi bir nedene bağlı hipertiroidizmde görülebilir.",
         "B": "YANLIS — Papiller adenokarsinom yavaş seyirli olup birincil olarak tiroid içi ve servikal lenf nodlarına lenfatik yolla metastaz yapar. Foliküler adenokarsinom ise kapsül ve damar invazyonu (vasküler invazyon) göstererek birincil olarak kemik ve akciğerlere kan yoluyla (hematojen) metastaz yapar.",
         "C": "YANLIS — Hashimoto tiroiditinde izlenen Hürthle (Askanazy veya onkositik) hücre değişimi; folikül epitel hücrelerinde mitokondri proliferasyonuna bağlı olarak gelişen eozinofilik granüler sitoplazma ve hücresel büyüme ile karakterizedir; lizozomal vakuolizasyon değildir.",
         "D": "YANLIS — Kalsitonin hormonunun beta-pileli kırma yapraklara polimerize olmasıyla oluşan hiyalin amiloid stroma birikimi Medüller tiroid karsinomunun patognomonik özelliğidir. Papiller adenokarsinomda ise kalsifiye kürecikler (psammoma cisimcikleri) ve Orphan Annie tipi şeffaf çekirdekler izlenir.",
-        "E": "DOGRU — Foliküler epitelde hiperplazi, kolloid tükenmesi ve germinal merkezler içeren lenfoid foliküllerin eşlik ettiği fokal lenfosit infiltrasyonları Graves tiroiditinin klasik histopatolojisidir."
+        "E": "DOGRU — Foliküler epitelde hiperplazi, kolloid tükenmesi ve değişken yoğunlukta lenfosit ve plazma hücresi infiltrasyonu (germinal merkez oluşumu Hashimoto tiroiditinin aksine seyrektir) Graves tiroiditinin klasik histopatolojisidir."
       },
       "etiketler": [
         "Histopatoloji",
@@ -119,7 +119,7 @@
         "Metastaz Yolu"
       ],
       "zorluk": "zor",
-      "kaynak": "Underwood's Pathology"
+      "kaynak": "Underwood's Pathology; DeGroot's Endocrinology, Graves Disease bölümü (histopatoloji)"
     },
     {
       "id": "s5",
@@ -245,28 +245,28 @@
         "A": "RAI tedavisi sonrasında serum TSH reseptör antikor (TRAb) titreleri tedaviden sonraki ilk 1 hafta içinde tepe noktasına ulaşır ve 3. ayda tedavi öncesi düzeylere geriler.",
         "B": "Aktif orta-şiddetli veya görmeyi tehdit eden (sight-threatening) Graves orbitopatisi bulunan hastalarda yüksek doz intravenöz steroid profilaksisi eşliğinde RAI ablasyonu ilk tercih seçenek olarak uygulanmalıdır.",
         "C": "RAI ilişkili orbitopati profilaksisinde en iyi valide edilmiş standart rejim olan oral prednizolon (0.3–0.5 mg/kg/gün), RAI uygulamasından 2 hafta önce başlanmalı ve toplam 12 hafta boyunca sürdürülmelidir.",
-        "D": "İnaktif orta-şiddetli Graves orbitopatisi olan ve eş zamanlı ek risk faktörleri (aktif sigara kullanımı vb.) taşıyan bir hastada RAI tedavisi planlandığında, ATA (2016) kılavuzu rutin glukokortikoid profilaksisi önermezken (No), ETA (2021) kılavuzu steroid profilaksisini net olarak önermektedir (Yes).",
+        "D": "İnaktif orta-şiddetli Graves orbitopatisi olan ve eş zamanlı ek risk faktörleri (aktif sigara kullanımı vb.) taşıyan bir hastada RAI tedavisi planlandığında, ATA (2016) kılavuzu rutin glukokortikoid profilaksisi önermezken (No), ETA (2018) kılavuzu steroid profilaksisini net olarak önermektedir (Yes).",
         "E": "RAI tedavisine ikincil de novo orbitopati gelişme veya mevcut orbitopatinin alevlenme riski, hipertiroidi süresi 5 yılı aşan olgularda 5 kat artar ve bu grupta rutin profilaksi zorunludur."
       },
       "dogru": "D",
-      "aciklama_kisa": "İnaktif orta-şiddetli GO öyküsü + ek risk faktörü taşıyan hastada RAI düşünülürse ATA (2016) glukokortikoid profilaksisini gerekli görmez, ETA (2021) ise net olarak önerir.",
-      "aciklama_detay": "Graves hipertiroidisinde radyoaktif iyot (RAI) ablasyonu, immunojenik tiroid dokusu yıkımına bağlı olarak dolaşıma otoantijen salınımını tetikleyen ve orbitopati (GO) alevlenmesi/de novo gelişimi açısından yaklaşık 4 kat risk artışına yol açan bir tedavidir.\n\nKılavuzlar arasındaki yaklaşım farklılıkları incelendiğinde; inaktif orta-şiddetli GO öyküsü olan ve eş zamanlı ek risk faktörleri (sigara, yüksek TRAb vb.) bulunan bir hastada RAI düşünüldüğünde: ATA (2016) kılavuzu glukokortikoid profilaksisini gerekli görmezken (No), ETA (2021) kılavuzu bu yüksek riskli grupta glukokortikoid profilaksisi verilmesini net olarak önermektedir (Yes).",
+      "aciklama_kisa": "İnaktif orta-şiddetli GO öyküsü + ek risk faktörü taşıyan hastada RAI düşünülürse ATA (2016) glukokortikoid profilaksisini gerekli görmez, ETA (2018) ise net olarak önerir.",
+      "aciklama_detay": "Graves hipertiroidisinde radyoaktif iyot (RAI) ablasyonu, immunojenik tiroid dokusu yıkımına bağlı olarak dolaşıma otoantijen salınımını tetikleyen ve orbitopati (GO) alevlenmesi/de novo gelişimi açısından yaklaşık 4 kat risk artışına yol açan bir tedavidir.\n\nKılavuzlar arasındaki yaklaşım farklılıkları incelendiğinde; inaktif orta-şiddetli GO öyküsü olan ve eş zamanlı ek risk faktörleri (sigara, yüksek TRAb vb.) bulunan bir hastada RAI düşünüldüğünde: ATA (2016) kılavuzu glukokortikoid profilaksisini gerekli görmezken (No), ETA (2018) kılavuzu bu yüksek riskli grupta glukokortikoid profilaksisi verilmesini net olarak önermektedir (Yes).",
       "secenekAciklamalari": {
         "A": "YANLIS — RAI tedavisi sonrasında gelişen tiroid otoimmünite alevlenmesi 1. haftada tepe noktasına ulaşmaz. TRAb titreleri RAI sonrasında 2 ila 3 kat artış gösterir, tedaviden sonraki 3. ayda tepe noktasına ulaşır ve kademeli olarak 1 yıl içinde tedavi öncesi seviyelere geriler.",
         "B": "YANLIS — Aktif orta-şiddetli veya görmeyi tehdit eden (sight-threatening / DON) Graves orbitopatisi varlığında RAI tedavisi kesinlikle kontrendikedir / kaçınılmalıdır.",
         "C": "YANLIS — Standart ve en iyi valide edilmiş oral prednizolon profilaksi rejimi (0.3–0.5 mg/kg/gün); RAI'den 2 hafta önce değil, RAI uygulamasından 1 ila 3 gün sonra başlanır. İlk 4 hafta tam doz verilip takip eden 4 haftada kademeli azaltılarak toplam 8 haftada tamamlanır. (Düşük doz oral prednizolon ise düşük riskli olgular için saklanır).",
-        "D": "DOGRU — İnaktif orta-şiddetli GO öyküsü olan ve ek risk faktörü taşıyan hastada RAI düşünüldüğünde ATA (2016) profilaksiyi gerekli görmez, ETA (2021) ise glukokortikoid profilaksisini net olarak önerir.",
+        "D": "DOGRU — İnaktif orta-şiddetli GO öyküsü olan ve ek risk faktörü taşıyan hastada RAI düşünüldüğünde ATA (2016) profilaksiyi gerekli görmez, ETA (2018) ise glukokortikoid profilaksisini net olarak önerir.",
         "E": "YANLIS — İtalyan çok merkezli çalışma verilerine göre; hipertiroidi süresi 5 yıldan uzun olan Graves hastalarında RAI sonrası orbitopati alevlenme veya de novo GO gelişme riski artmamaktadır. Bu nedenle 5 yılı aşan vakalarda rutin glukokortikoid profilaksisine ihtiyaç duyulmayabilir."
       },
       "etiketler": [
         "RAI",
         "Glukokortikoid Profilaksisi",
         "ATA 2016",
-        "ETA 2021",
+        "ETA 2018",
         "Graves Orbitopatisi"
       ],
       "zorluk": "zor",
-      "kaynak": "DeGroot's Endocrinology (Lee & Kahaly, Graves' Orbitopathy); ATA 2016 · ETA 2021"
+      "kaynak": "DeGroot's Endocrinology (Lee & Kahaly, Graves' Orbitopathy); ATA 2016 · ETA 2018"
     },
     {
       "id": "s10",
