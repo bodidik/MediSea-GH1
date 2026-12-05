@@ -18,11 +18,11 @@
       "aciklama_kisa": "İTP'de otoantikorlar en sık GPIIb/IIIa (fibrinojen reseptörü) ve GPIb/IX/V (von Willebrand reseptörü) komplekslerini hedefler — bu, hastalığın en iyi tanımlanmış patogenez mekanizmasının başlangıç noktasıdır.",
       "aciklama_detay": "İTP patofizyolojisinde en iyi tanımlanmış mekanizma, B hücre klonları tarafından üretilen IgG yapısındaki otoantikorların trombosit yüzey glikoproteinlerine (GP) bağlanmasıdır. Bu otoantikorlar sıklıkla GPIIb/IIIa (fibrinojen reseptörü) ve GPIb/IX/V (von Willebrand reseptörü) komplekslerini hedef alır. Bu iki glikoprotein kompleksi trombosit fonksiyonunda (agregasyon ve adezyon) kritik rol oynar; otoantikorların bu yapıları hedeflemesi hem trombositlerin immün klerensine yol açar hem de (bağlanma bölgesine göre) trombosit fonksiyonunu doğrudan etkileyebilir. Anti-GPIIb/IIIa ve anti-GPIb/IX/V antikorları arasındaki ayrım önemlidir çünkü aşağı yöndeki klerens mekanizmaları farklılık gösterir (örn. anti-GPIIb/IIIa kompleman aktivasyonuyla, anti-GPIb/IX ise desialilasyon yoluyla Fc-bağımsız klerensle daha güçlü ilişkilidir).",
       "secenekAciklamalari": {
-        "A": "DOGRU — GPIIb/IIIa ve GPIb/IX/V, İTP'de otoantikorların en sık hedeflediği iki majör kompleks.",
-        "B": "YANLIS — GPIb/IX/V kompleksi de İTP patogenezinde (özellikle desialilasyon mekanizmasında) merkezi bir rol oynar.",
-        "C": "YANLIS — İTP'nin klasik hedefi trombosit YÜZEY glikoproteinleridir, granül içi proteinler (PF4 farklı bir bağlamda — HIT'te — hedeftir) değil.",
-        "D": "YANLIS — GPIIb/IIIa trombositlerde eksprese edilen bir fibrinojen reseptörüdür, eritrositlerle ilgisi yoktur.",
-        "E": "YANLIS — Fibrinojen reseptörü GPIIb/IIIa'dır, GPIb/IX/V von Willebrand faktör reseptörüdür; tanımlar birbirine karıştırılmıştır."
+        "A": "DOĞRU — GPIIb/IIIa ve GPIb/IX/V, İTP'de otoantikorların en sık hedeflediği iki majör kompleks.",
+        "B": "YANLIŞ — GPIb/IX/V kompleksi de İTP patogenezinde (özellikle desialilasyon mekanizmasında) merkezi bir rol oynar.",
+        "C": "YANLIŞ — İTP'nin klasik hedefi trombosit YÜZEY glikoproteinleridir, granül içi proteinler (PF4 farklı bir bağlamda — HIT'te — hedeftir) değil.",
+        "D": "YANLIŞ — GPIIb/IIIa trombositlerde eksprese edilen bir fibrinojen reseptörüdür, eritrositlerle ilgisi yoktur.",
+        "E": "YANLIŞ — Fibrinojen reseptörü GPIIb/IIIa'dır, GPIb/IX/V von Willebrand faktör reseptörüdür; tanımlar birbirine karıştırılmıştır."
       },
       "etiketler": [
         "GPIIb/IIIa",
@@ -32,7 +32,12 @@
         "Temel Patogenez"
       ],
       "zorluk": "kolay",
-      "kaynak": "Cines & Blanchette N Engl J Med 2002; Cooper & Ghanima N Engl J Med 2019"
+      "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+        "yontem": "IJMS 2024 derlemesinin antikor aracılı sitotoksisite bölümü: IgG antitrombosit antikorları başlıca GPIIb/IIIa (fibrinojen reseptörü) ve GPIb/V/IX (von Willebrand reseptörü) hedefler; kompleman ve desialilasyon farkı aynı bölümde."
+      }
     },
     {
       "id": "s2",
@@ -42,17 +47,17 @@
         "B": "Dalak makrofajları hem otoantikorlarla kaplanmış (opsonize) trombositleri Fcγ reseptörleri (FcγR) aracılığıyla fagosite eder, hem de antijen sunan hücreler (APC) olarak işlev görerek otoimmün yanıtı sürekli hale getiren bir döngü oluşturur.",
         "C": "Dalak makrofajları trombosit klerensinde rol oynamaz, bu işlev yalnızca karaciğer Kupffer hücrelerine aittir.",
         "D": "Dalak makrofajlarının APC işlevi, İTP patogeneziyle ilgisiz, tamamen bağımsız bir immünolojik süreçtir.",
-        "E": "Dalak makrofajları yalnızca M2 (anti-inflamatuar) polarizasyon gösterir, bu nedenle fagositoz kapasiteleri düşüktür."
+        "E": "Dalak makrofajları fagosite ettikleri trombosit antijenlerini T hücrelerine sunmaz; İTP'de antijen sunumu yalnızca dendritik hücreler tarafından yapılır."
       },
       "dogru": "B",
       "aciklama_kisa": "Dalak makrofajları çift rol oynar: (1) FcγR ile opsonize trombositleri fagosite eder, (2) APC olarak otoimmün yanıtı SÜREKLİ HALE GETİREN bir döngü oluşturur — bu ikinci rol, dalağın neden hem yıkım hem de hastalığın devamlılığı için kritik olduğunu açıklar.",
-      "aciklama_detay": "Otoantikorlarla kaplanmış (opsonize) trombositler, retiküloendotelyal sistemde, özellikle dalakta bulunan makrofajlar tarafından Fcγ reseptörleri (FcγR) aracılığıyla fagosite edilerek dolaşımdan uzaklaştırılır. Bu süreçte dalak makrofajları aynı zamanda antijen sunan hücreler (APC) olarak işlev görerek otoimmün yanıtı sürekli hale getiren bir döngü oluştururlar. Bu ikili rol kritiktir: makrofajlar yalnızca trombositleri pasif olarak yok etmekle kalmaz, aynı zamanda fagosite ettikleri trombosit antijenlerini T hücrelerine sunarak otoreaktif immün yanıtın devam etmesini ve güçlenmesini sağlarlar — bu, splenektominin (dalağın cerrahi olarak çıkarılması) neden bazı kronik/refrakter İTP hastalarında etkili bir tedavi seçeneği olduğunu patofizyolojik olarak açıklar: hem yıkım bölgesi hem de immün yanıtı besleyen APC kaynağı ortadan kaldırılmış olur. İTP'de monositlerin artmış proenflamatuar FcγRI ekspresyonu ve makrofajların M1 (proinflamatuar) polarizasyonu artmış fagositoz kapasitesi ile ilişkilidir.",
+      "aciklama_detay": "Otoantikorlarla kaplanmış (opsonize) trombositler, retiküloendotelyal sistemde, özellikle dalakta bulunan makrofajlar tarafından Fcγ reseptörleri (FcγR) aracılığıyla fagosite edilerek dolaşımdan uzaklaştırılır. Bu süreçte dalak makrofajları aynı zamanda antijen sunan hücreler (APC) olarak işlev görerek otoimmün yanıtı sürekli hale getiren bir döngü oluştururlar. Bu ikili rol kritiktir: makrofajlar yalnızca trombositleri pasif olarak yok etmekle kalmaz, aynı zamanda fagosite ettikleri trombosit antijenlerini T hücrelerine sunarak otoreaktif immün yanıtın devam etmesini ve güçlenmesini sağlarlar — bu, splenektominin (dalağın cerrahi olarak çıkarılması) neden bazı kronik/refrakter İTP hastalarında etkili bir tedavi seçeneği olduğunu patofizyolojik olarak açıklar: hem yıkım bölgesi hem de immün yanıtı besleyen APC kaynağı ortadan kaldırılmış olur. İTP'de monositlerde FcγRI ekspresyonu ve FcγRIIa/FcγRIIb oranı artmıştır; bu da fagositoz kapasitesinin artmasıyla ilişkilidir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Dalak makrofajlarının APC işlevi de patogenezde eşit derecede önemlidir, yalnızca fagositozla sınırlı değildir.",
-        "B": "DOGRU — Çift rol: FcγR aracılı fagositoz + APC işleviyle otoimmün döngünün sürdürülmesi.",
-        "C": "YANLIS — Dalak, İTP'de trombosit klerensinin BAŞLICA (birincil) bölgesidir, bu rolü Kupffer hücrelerine devretmez.",
-        "D": "YANLIS — APC işlevi tam olarak İTP patogeneziyle doğrudan ilişkilidir; otoimmün döngünün sürmesinin ana mekanizmalarından biridir.",
-        "E": "YANLIS — İTP'de makrofajlar M1 (PROİNFLAMATUAR) polarizasyon gösterir, M2 değil; bu da ARTMIŞ fagositoz kapasitesiyle ilişkilidir."
+        "A": "YANLIŞ — Dalak makrofajlarının APC işlevi de patogenezde eşit derecede önemlidir, yalnızca fagositozla sınırlı değildir.",
+        "B": "DOĞRU — Çift rol: FcγR aracılı fagositoz + APC işleviyle otoimmün döngünün sürdürülmesi.",
+        "C": "YANLIŞ — Dalak, İTP'de trombosit klerensinin BAŞLICA (birincil) bölgesidir, bu rolü Kupffer hücrelerine devretmez.",
+        "D": "YANLIŞ — APC işlevi tam olarak İTP patogeneziyle doğrudan ilişkilidir; otoimmün döngünün sürmesinin ana mekanizmalarından biridir.",
+        "E": "YANLIŞ — Kaynak, dalak makrofajlarını İTP'de otoreaktif CD4+ T hücrelerini uyaran BAŞLICA antijen sunan hücre olarak tanımlar; dendritik hücreler sürece katkıda bulunur ama antijen sunumu onlarla sınırlı değildir."
       },
       "etiketler": [
         "Dalak Makrofajları",
@@ -62,7 +67,12 @@
         "Splenektomi Rasyoneli"
       ],
       "zorluk": "orta",
-      "kaynak": "Audia et al. Front Immunol 2021; Kuwana et al. Blood 2002"
+      "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+        "yontem": "IJMS 2024: makrofajlar hem efektör hem antijen sunan hücre, dalak makrofajları otoreaktif CD4+ Th hücrelerini uyaran başlıca APC; monositlerde FcγRI artışı fagositoz kapasitesiyle ilişkili. 'M1 polarizasyonu' klasördeki hiçbir kaynakta geçmiyor — çıkarıldı; E şıkkı kaynaktaki APC ifadesiyle yeniden kuruldu."
+      }
     },
     {
       "id": "s3",
@@ -78,11 +88,11 @@
       "aciklama_kisa": "Anti-GPIIb/IIIa antikorları klasik kompleman yolağını aktive ederek trombosit yüzeyinde C3b birikimine yol açar; bu, makrofajlardaki CR1 reseptörleri üzerinden ek, FcγR'den bağımsız bir klerens yolu sağlar.",
       "aciklama_detay": "Otoantikorların fagositozu artırmasının yanı sıra, klasik kompleman yolağını aktive ederek de trombosit yıkımına katkıda bulunduğu bilinmektedir. Özellikle anti-GPIIb/IIIa antikorlarının varlığında kompleman aktivasyonu daha belirgindir ve bu durum trombosit yüzeyinde C3b birikimine yol açarak makrofajlardaki kompleman reseptörleri (CR1) üzerinden hücre klerensini hızlandırır. Bu mekanizma, klasik FcγR aracılı fagositozdan bağımsız/ek bir yol sunar — yani bir trombosit hem FcγR (Fc bölgesi tanıma) hem de CR1 (kompleman C3b tanıma) yoluyla eşzamanlı olarak makrofaj saldırısına maruz kalabilir, bu da klerensin hızını ve etkinliğini artırır. Bu bilgi, İTP tedavisinde neden yalnızca FcγR blokajına dayanan tedavilerin (örn. IVIG) bazı hastalarda tam yanıt sağlayamayabileceğini, kompleman aracılı ek bir mekanizmanın devrede olabileceğini açıklayan önemli bir patofizyolojik detaydır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Metinde açıkça belirtildiği gibi kompleman aktivasyonu özellikle ANTİ-GPIIb/IIIa antikorlarının varlığında belirgindir.",
-        "B": "YANLIS — C3b birikimi trombosit ÜRETİMİYLE değil, YIKIMLA (klerens hızlanmasıyla) ilişkilidir.",
-        "C": "DOGRU — Klasik kompleman yolağı aktivasyonu → C3b birikimi → CR1 aracılı ek klerens mekanizması.",
-        "D": "YANLIS — C3b birikimi FcγR aracılı fagositozu inhibe etmez; tam tersine EK bir klerens yolu (CR1 üzerinden) sağlayarak toplam yıkımı ARTIRIR.",
-        "E": "YANLIS — Kompleman aktivasyonu İTP'de iyi tanımlanmış, katkıda bulunan bir mekanizmadır."
+        "A": "YANLIŞ — Metinde açıkça belirtildiği gibi kompleman aktivasyonu özellikle ANTİ-GPIIb/IIIa antikorlarının varlığında belirgindir.",
+        "B": "YANLIŞ — C3b birikimi trombosit ÜRETİMİYLE değil, YIKIMLA (klerens hızlanmasıyla) ilişkilidir.",
+        "C": "DOĞRU — Klasik kompleman yolağı aktivasyonu → C3b birikimi → CR1 aracılı ek klerens mekanizması.",
+        "D": "YANLIŞ — C3b birikimi FcγR aracılı fagositozu inhibe etmez; tam tersine EK bir klerens yolu (CR1 üzerinden) sağlayarak toplam yıkımı ARTIRIR.",
+        "E": "YANLIŞ — Kompleman aktivasyonu İTP'de iyi tanımlanmış, katkıda bulunan bir mekanizmadır."
       },
       "etiketler": [
         "Kompleman Aktivasyonu",
@@ -92,7 +102,12 @@
         "Klasik Yolak"
       ],
       "zorluk": "orta",
-      "kaynak": "Peerschke et al. Br J Haematol 2010; Tsubakio et al. Br J Haematol 1986"
+      "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+        "yontem": "IJMS 2024 kompleman bölümü: antikorla opsonize trombositte klasik yolak aktivasyonu → yüzeyde C3b birikimi → CR1 eksprese eden dalak makrofajlarıyla fagositoz; kompleman aktivasyonu hastalık aktivitesiyle koreledir."
+      }
     },
     {
       "id": "s4",
@@ -106,13 +121,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Anti-GPIb/IX antikorları/CD8+ CTL → nöraminidaz aktivasyonu → sialik asit kaybı (desialilasyon) → hepatositlerdeki Ashwell-Morell reseptörleri (AMR) tanıması → karaciğerde sekestrasyon. Bu, Fc-BAĞIMSIZ bir yolaktır.",
-      "aciklama_detay": "Geleneksel FcγR aracılı yıkıma ek olarak, başta anti-GPIb/IX antikorları olmak üzere bazı otoantikorlar trombosit desialilasyonunu tetikleyerek Fc-bağımsız bir yıkım yolağını aktive eder. Otoantikorların (veya CD8+ sitotoksik T hücrelerinin) etkisiyle nöraminidaz aktivitesi artar ve trombosit membranındaki sialik asit kalıntıları uzaklaştırılır. Desialile olmuş bu yaşlanmış veya modifiye trombositler, karaciğerde hepatositler üzerinde bulunan Ashwell-Morell reseptörleri (AMR) tarafından tanınır ve karaciğerde sekestre edilerek dolaşımdan hızla uzaklaştırılır. Bu mekanizma klinik açıdan önemlidir çünkü Fc bölgesini hedef alan tedaviler (IVIG, anti-D gibi, veya FcγR blokajı) bu Fc-bağımsız yolağı etkilemez — bu, bazı İTP hastalarının neden standart FcγR-hedefli tedavilere dirençli olabileceğini açıklayan güncel bir patofizyolojik kavramdır ve nöraminidaz inhibitörlerinin (örn. oseltamivir) araştırma amaçlı denenmesinin de rasyonelini oluşturur.",
+      "aciklama_detay": "Geleneksel FcγR aracılı yıkıma ek olarak, başta anti-GPIb/IX antikorları olmak üzere bazı otoantikorlar trombosit desialilasyonunu tetikleyerek Fc-bağımsız bir yıkım yolağını aktive eder. Otoantikorların (veya CD8+ sitotoksik T hücrelerinin) etkisiyle nöraminidaz aktivitesi artar ve trombosit membranındaki sialik asit kalıntıları uzaklaştırılır. Desialile olmuş bu yaşlanmış veya modifiye trombositler, karaciğerde hepatositler üzerinde bulunan Ashwell-Morell reseptörleri (AMR) tarafından tanınır ve karaciğerde sekestre edilerek dolaşımdan hızla uzaklaştırılır. Bu mekanizma klinik açıdan önemlidir çünkü Fc bölgesini hedef alan tedaviler (IVIG, anti-D gibi, veya FcγR blokajı) bu Fc-bağımsız yolağı etkilemez — bu, bazı İTP hastalarının neden standart FcγR-hedefli tedavilere dirençli olabileceğini açıklayan güncel bir patofizyolojik kavramdır ve nöraminidaz-1 inhibisyonunun araştırma aşamasındaki bir tedavi stratejisi olmasının rasyonelini oluşturur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Ashwell-Morell reseptörleri bu bağlamda spesifik olarak DESİALİLE TROMBOSİTLERİ tanır ve karaciğer sekestrasyonunu sağlar; trombosit klerensiyle doğrudan ilişkilidir.",
-        "B": "YANLIS — Bu mekanizma tam olarak KARACİĞER kaynaklıdır (AMR, hepatositler üzerinde), dalaktan bağımsız bir ek yolaktır.",
-        "C": "YANLIS — Desialilasyon üretim artışı değil, klerens/YIKIM sürecinin bir parçasıdır; trombositopeniyi KÖTÜLEŞTİRİR.",
-        "D": "DOGRU — Nöraminidaz aktivasyonu → desialilasyon → hepatik AMR tanıması → karaciğerde sekestrasyon; Fc-bağımsız yolak.",
-        "E": "YANLIS — Bu yolak açıkça 'Fc-bağımsız' olarak tanımlanmıştır; FcγR aracılı fagositozdan MEKANİSTİK OLARAK FARKLI, ayrı bir süreçtir."
+        "A": "YANLIŞ — Ashwell-Morell reseptörleri bu bağlamda spesifik olarak DESİALİLE TROMBOSİTLERİ tanır ve karaciğer sekestrasyonunu sağlar; trombosit klerensiyle doğrudan ilişkilidir.",
+        "B": "YANLIŞ — Bu mekanizma tam olarak KARACİĞER kaynaklıdır (AMR, hepatositler üzerinde), dalaktan bağımsız bir ek yolaktır.",
+        "C": "YANLIŞ — Desialilasyon üretim artışı değil, klerens/YIKIM sürecinin bir parçasıdır; trombositopeniyi KÖTÜLEŞTİRİR.",
+        "D": "DOĞRU — Nöraminidaz aktivasyonu → desialilasyon → hepatik AMR tanıması → karaciğerde sekestrasyon; Fc-bağımsız yolak.",
+        "E": "YANLIŞ — Bu yolak açıkça 'Fc-bağımsız' olarak tanımlanmıştır; FcγR aracılı fagositozdan MEKANİSTİK OLARAK FARKLI, ayrı bir süreçtir."
       },
       "etiketler": [
         "Desialilasyon",
@@ -122,7 +137,12 @@
         "Karaciğer Sekestrasyonu"
       ],
       "zorluk": "zor",
-      "kaynak": "Li et al. Nat Commun 2015; Grozovsky et al. Nat Med 2015"
+      "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163",
+        "yontem": "IJMS 2024: GPIb/IX antikorları nöraminidaz-1’i membrana çağırarak desialilasyonu tetikler, desialile trombositler hepatositlerdeki Ashwell–Morell reseptörüyle tanınıp dolaşımdan çıkar; CTL’ler de desialilasyona yol açabilir. Nöraminidaz-1 inhibisyonu kaynakta araştırma stratejisi olarak geçiyor; \"oseltamivir\" adı geçmediği için çıkarıldı."
+      }
     },
     {
       "id": "s5",
@@ -138,11 +158,11 @@
       "aciklama_kisa": "İTP'de Th1/Th17/Th22 artar, Treg azalır. TFH hücreleri CD40/CD154 + IL-21 ile otoreaktif B hücrelerini/plazma hücrelerini besleyerek otoantikor üretimini sürdürür — bu, hastalığın kronikleşmesinin T-hücre temelli mekanizmasıdır.",
       "aciklama_detay": "İTP'de T lenfosit anormallikleri hastalığın kronikleşmesinde ve şiddetinde kritik rol oynar. İmmün toleransın bozulmasıyla birlikte enflamatuar Th1, Th17 ve Th22 hücrelerinde aşırı bir artış, immün yanıtı baskılayan regülatör T hücrelerinin (Treg) sayı ve fonksiyonlarında ise azalma meydana gelir — bu dengesizlik (proinflamatuar hücrelerin artışı + baskılayıcı hücrelerin azalışı), otoimmün yanıtın kontrolsüz devam etmesine zemin hazırlar. Foliküler T helper (TFH) hücreleri, CD40/CD154 etkileşimi ve interlökin-21 (IL-21) salınımı yoluyla otoreaktif B hücrelerinin çoğalmasını ve patojenik antikor üreten plazma hücrelerine farklılaşmasını stimüle eder — bu, germinal merkez reaksiyonunun otoimmün bağlamda 'yoldan çıkmış' bir versiyonudur ve otoantikor üretiminin sürekliliğini sağlayan hücresel motor işlevi görür. Bu T hücre disregülasyon paterni (Th1/17/22↑, Treg↓, TFH aktivasyonu), İTP'nin akut formdan kronik forma geçişinde önemli bir belirleyici olarak kabul edilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — IL-21, B hücre çoğalması ve plazma hücresine FARKLILAŞMAYI UYARAN (baskılamayan) bir sitokindir; TFH hücrelerinin bu etkisi otoreaktif B hücreleri için de geçerlidir.",
-        "B": "YANLIS — Treg hücreleri AZALIR (artmaz); Treg'lerin azalması otoimmün yanıtın kontrolsüz kalmasına katkıda bulunur, güçlendirmez tam tersine baskılayıcı işlevlerini kaybederler.",
-        "C": "YANLIS — TFH-B hücre etkileşimi İTP'de tam olarak PATOLOJİK otoreaktif B hücre/plazma hücre gelişimini destekleyen merkezi bir mekanizmadır.",
-        "D": "YANLIS — Th1, Th17 ve Th22 hücrelerinde AZALMA değil, AŞIRI ARTIŞ görülür; bu, hastalığın enflamatuar zeminini oluşturur.",
-        "E": "DOGRU — Th1/Th17/Th22 artışı + Treg azalması + TFH-CD40/IL-21 ekseni ile otoreaktif B hücre/plazma hücre desteği."
+        "A": "YANLIŞ — IL-21, B hücre çoğalması ve plazma hücresine FARKLILAŞMAYI UYARAN (baskılamayan) bir sitokindir; TFH hücrelerinin bu etkisi otoreaktif B hücreleri için de geçerlidir.",
+        "B": "YANLIŞ — Treg hücreleri AZALIR (artmaz); Treg'lerin azalması otoimmün yanıtın kontrolsüz kalmasına katkıda bulunur, güçlendirmez tam tersine baskılayıcı işlevlerini kaybederler.",
+        "C": "YANLIŞ — TFH-B hücre etkileşimi İTP'de tam olarak PATOLOJİK otoreaktif B hücre/plazma hücre gelişimini destekleyen merkezi bir mekanizmadır.",
+        "D": "YANLIŞ — Th1, Th17 ve Th22 hücrelerinde AZALMA değil, AŞIRI ARTIŞ görülür; bu, hastalığın enflamatuar zeminini oluşturur.",
+        "E": "DOĞRU — Th1/Th17/Th22 artışı + Treg azalması + TFH-CD40/IL-21 ekseni ile otoreaktif B hücre/plazma hücre desteği."
       },
       "etiketler": [
         "Th1/Th17/Th22",
@@ -152,7 +172,12 @@
         "Kronik İTP"
       ],
       "zorluk": "orta",
-      "kaynak": "Zhu et al. Blood 2016; Audia et al. Front Immunol 2021"
+      "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163; Immune attack on megakaryocytes in immune thrombocytopenia (ISTH 2023 State of the Art lecture, Res Pract Thromb Haemost)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163; Immune attack on megakaryocytes in immune thrombocytopenia (ISTH 2023 State of the Art lecture, Res Pract Thromb Haemost)",
+        "yontem": "IJMS 2024: Th1/Th17/Th22/Treg popülasyonları patogeneze katkı verir, TFH’ler CD154 taşır ve IL-21’in ana üreticisidir, otoreaktif B hücre farklılaşmasını destekler. ISTH 2023: İTP kemik iliğinde Th22/Th17/Th1/TFH anlamlı olarak daha bol, CD4+ Treg sayısı azalmış."
+      }
     },
     {
       "id": "s6",
@@ -166,13 +191,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "CD8+ CTL'ler perforin/granzim B ile HEM periferik trombositleri HEM DE kemik iliğindeki megakaryositleri doğrudan hedef alıp lizis/apoptoza uğratır — bu, hem periferik yıkımı hem de üretim bozukluğunu açıklayan ortak bir hücresel mekanizmadır.",
-      "aciklama_detay": "CD8+ sitotoksik T lenfositler (CTL) perforin ve granzim B eksprese ederek hem periferik trombositleri hem de kemik iliğindeki megakaryositleri doğrudan lizise uğratır veya apoptozise sevk eder. Bu, İTP patogenezinde son derece önemli bir birleştirici (unifying) mekanizmadır çünkü hem periferik trombosit yıkımını (klasik otoantikor aracılı mekanizmaya ek olarak) hem de kemik iliğindeki yetersiz trombosit üretimini (megakaryosit hasarı yoluyla) TEK bir hücresel efektör mekanizma ile açıklar. Perforin, hedef hücre membranında por oluşturarak granzim B'nin hücre içine girmesini sağlar; granzim B ise kaspaz aktivasyonu yoluyla apoptozu tetikler. Bu doğrudan sitotoksik saldırı, özellikle antikor aracılı mekanizmalara yanıt vermeyen (örn. IVIG'e dirençli) bazı İTP hastalarının patogenezinde baskın rol oynayabilir ve bu hastalarda T hücre hedefli tedavilerin (örn. siklosporin gibi immünsüpresifler) neden etkili olabileceğini açıklar.",
+      "aciklama_detay": "CD8+ sitotoksik T lenfositler (CTL) perforin ve granzim B eksprese ederek hem periferik trombositleri hem de kemik iliğindeki megakaryositleri doğrudan lizise uğratır veya apoptozise sevk eder. Bu, İTP patogenezinde son derece önemli bir birleştirici (unifying) mekanizmadır çünkü hem periferik trombosit yıkımını (klasik otoantikor aracılı mekanizmaya ek olarak) hem de kemik iliğindeki yetersiz trombosit üretimini (megakaryosit hasarı yoluyla) TEK bir hücresel efektör mekanizma ile açıklar. Perforin, hedef hücre membranında por oluşturarak granzim B'nin hücre içine girmesini sağlar; granzim B ise kaspaz aktivasyonu yoluyla apoptozu tetikler. Bu doğrudan sitotoksik saldırı, özellikle antikor aracılı mekanizmalara yanıt vermeyen (örn. IVIG'e dirençli) bazı İTP hastalarının patogenezinde baskın rol oynayabilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — CTL'ler tam olarak HEM trombositleri HEM DE megakaryositleri hedef alır; megakaryosit etkisi göz ardı edilemez.",
-        "B": "DOGRU — CD8+ CTL, perforin/granzim B ile hem trombositleri hem megakaryositleri doğrudan öldürür.",
-        "C": "YANLIS — Perforin/granzim B mekanizması bu bağlamda spesifik olarak trombosit VE megakaryositleri hedefler, B hücreleriyle sınırlı bir mekanizma olarak tanımlanmamıştır.",
-        "D": "YANLIS — CD8+ CTL'ler İTP patogenezinde (özellikle hücresel sitotoksisite bileşeninde) merkezi ve iyi tanımlanmış bir role sahiptir.",
-        "E": "YANLIS — CTL'ler yalnızca megakaryositlerle sınırlı değildir; periferik trombositleri de doğrudan hedef alır."
+        "A": "YANLIŞ — CTL'ler tam olarak HEM trombositleri HEM DE megakaryositleri hedef alır; megakaryosit etkisi göz ardı edilemez.",
+        "B": "DOĞRU — CD8+ CTL, perforin/granzim B ile hem trombositleri hem megakaryositleri doğrudan öldürür.",
+        "C": "YANLIŞ — Perforin/granzim B mekanizması bu bağlamda spesifik olarak trombosit VE megakaryositleri hedefler, B hücreleriyle sınırlı bir mekanizma olarak tanımlanmamıştır.",
+        "D": "YANLIŞ — CD8+ CTL'ler İTP patogenezinde (özellikle hücresel sitotoksisite bileşeninde) merkezi ve iyi tanımlanmış bir role sahiptir.",
+        "E": "YANLIŞ — CTL'ler yalnızca megakaryositlerle sınırlı değildir; periferik trombositleri de doğrudan hedef alır."
       },
       "etiketler": [
         "CD8+ Sitotoksik T Lenfosit",
@@ -182,7 +207,12 @@
         "Hücresel Sitotoksisite"
       ],
       "zorluk": "orta",
-      "kaynak": "Olsson et al. Nat Med 2003; Zhao et al. Ann Hematol 2014"
+      "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163; Immune attack on megakaryocytes in immune thrombocytopenia (ISTH 2023 State of the Art lecture, Res Pract Thromb Haemost)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163; Immune attack on megakaryocytes in immune thrombocytopenia (ISTH 2023 State of the Art lecture, Res Pract Thromb Haemost)",
+        "yontem": "IJMS 2024: CD8+ sitotoksik T hücreleri trombositlere karşı sitotoksisite yapar (apoptoz, liziz, desialilasyon) ve kemik iliğine çağrılarak megakaryositlere karşı yanıta katılır; CTL’lerin kemik iliğinde trombosit ve megakaryosit lizizinde doğrudan rolü bildirilmiş. ISTH 2023: kronik İTP’de CD3+ T hücrelerinde Fas, granzim ve perforin ekspresyonu artmış. Siklosporin iddiası kaynakta yok — çıkarıldı."
+      }
     },
     {
       "id": "s7",
@@ -196,13 +226,13 @@
       },
       "dogru": "A",
       "aciklama_kisa": "Megakaryositler olgunlaşırken trombositlerle AYNI yüzey glikoproteinlerini (GPIIb/IIIa, GPIb/IX/V gibi) eksprese eder — bu paylaşılan antijenite, onları hem otoantikorların hem de otoreaktif CTL'lerin doğrudan hedefi haline getirir.",
-      "aciklama_detay": "Megakaryositler olgunlaşma evrelerinde periferik trombositlerle aynı yüzey glikoproteinlerini eksprese ettiklerinden, otoantikorların ve otoreaktif sitotoksik T hücrelerinin doğrudan hedefi olurlar. Bu immün saldırı megakaryosit farklılaşmasını ve olgunlaşmasını engeller, kemik iliği ekstraselüler matriks proteinlerine adezyonu bozar, osteoblastik nişten vasküler nişe migrasyonu engeller ve nihayetinde proplatelet formasyonunu büyük ölçüde azaltır. Bu, İTP'deki trombositopeninin yalnızca periferik yıkımla değil, aynı zamanda kemik iliğinde yetersiz trombosit üretimi (impaired thrombopoiesis) ile de açıklandığı 'ikili darbe' (dual hit) modelinin temelini oluşturur — hem üretim azalır hem de yıkım artar. Bu paylaşılan antijenite kavramı, İTP tedavisinde neden trombopoietin reseptör agonistlerinin (TPO-RA, örn. eltrombopag, romiplostim) etkili olduğunu da açıklar: bu ajanlar megakaryopoezi doğrudan uyararak, immün saldırıya rağmen trombosit üretimini artırmaya çalışır.",
+      "aciklama_detay": "Megakaryositler olgunlaşma evrelerinde periferik trombositlerle aynı yüzey glikoproteinlerini eksprese ettiklerinden, otoantikorların ve otoreaktif sitotoksik T hücrelerinin doğrudan hedefi olurlar. Bu immün saldırı megakaryosit farklılaşmasını ve olgunlaşmasını engeller, kemik iliği ekstraselüler matriks proteinlerine adezyonu bozar, demarkasyon membran sisteminin sinüzoidlere doğru kutuplaşmasını bozar ve nihayetinde proplatelet oluşumunu azaltır. Bu, İTP'deki trombositopeninin yalnızca periferik yıkımla değil, aynı zamanda kemik iliğinde yetersiz trombosit üretimi (impaired thrombopoiesis) ile de açıklandığı 'ikili darbe' (dual hit) modelinin temelini oluşturur — hem üretim azalır hem de yıkım artar. Bu paylaşılan antijenite kavramı, İTP tedavisinde neden trombopoietin reseptör agonistlerinin (TPO-RA, örn. eltrombopag, romiplostim) etkili olduğunu da açıklar: bu ajanlar megakaryopoezi doğrudan uyararak, immün saldırıya rağmen trombosit üretimini artırmaya çalışır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Paylaşılan yüzey glikoproteinleri (megakaryosit-trombosit) → ortak immün hedef → üretim bozukluğu.",
-        "B": "YANLIS — Tam tersine, megakaryositler trombositlerle AYNI yüzey glikoproteinlerini paylaşır; bu paylaşım rastlantısal değil, mekanistik bir açıklamadır.",
-        "C": "YANLIS — Megakaryositler immün ayrıcalıklı bir bölgede korunmaz; tam tersine otoantikor ve CTL saldırısına açıktır.",
-        "D": "YANLIS — Megakaryosit hasarı, açıkça İMMÜNOLOJİK bir mekanizmayla (otoantikor + CTL aracılı) açıklanmaktadır, ilaç toksisitesiyle değil.",
-        "E": "YANLIS — Otoantikorlar tam olarak PAYLAŞILAN glikoproteinler nedeniyle megakaryositleri de tanıyabilir; bu tanıma yeteneği patogenezin temelidir."
+        "A": "DOĞRU — Paylaşılan yüzey glikoproteinleri (megakaryosit-trombosit) → ortak immün hedef → üretim bozukluğu.",
+        "B": "YANLIŞ — Tam tersine, megakaryositler trombositlerle AYNI yüzey glikoproteinlerini paylaşır; bu paylaşım rastlantısal değil, mekanistik bir açıklamadır.",
+        "C": "YANLIŞ — Megakaryositler immün ayrıcalıklı bir bölgede korunmaz; tam tersine otoantikor ve CTL saldırısına açıktır.",
+        "D": "YANLIŞ — Megakaryosit hasarı, açıkça İMMÜNOLOJİK bir mekanizmayla (otoantikor + CTL aracılı) açıklanmaktadır, ilaç toksisitesiyle değil.",
+        "E": "YANLIŞ — Otoantikorlar tam olarak PAYLAŞILAN glikoproteinler nedeniyle megakaryositleri de tanıyabilir; bu tanıma yeteneği patogenezin temelidir."
       },
       "etiketler": [
         "Megakaryosit",
@@ -212,27 +242,32 @@
         "Proplatelet Formasyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "Chang et al. Blood 2003; Houwerzijl et al. Blood 2004"
+      "kaynak": "Immune attack on megakaryocytes in immune thrombocytopenia (ISTH 2023 State of the Art lecture, Res Pract Thromb Haemost)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Immune attack on megakaryocytes in immune thrombocytopenia (ISTH 2023 State of the Art lecture, Res Pract Thromb Haemost)",
+        "yontem": "ISTH 2023 megakaryosit derlemesi: megakaryositler olgunlaşmalarının farklı evrelerinde İTP otoantikorlarının hedefi olan yüzey GP’lerini eksprese eder (erken GPIIb/IIIa, sonra GPIb/IX/V); otoantikorlar megakaryosit GP’leri ile kemik iliği ekstraselüler matriks proteini arasındaki fiziksel etkileşimi bozar, DMS kutuplaşması ve proplatelet oluşumu etkilenir."
+      }
     },
     {
       "id": "s8",
-      "metin": "İTP tanılı bir hasta ile aplastik anemi tanılı bir hastanın serum trombopoietin (TPO) düzeyleri karşılaştırılıyor. Her iki hastada da trombositopeni mevcut ancak TPO düzeyleri belirgin farklılık gösteriyor.\n\nİTP'de serum TPO düzeyinin beklenen paterni ve bunun altında yatan mekanizma nedir?",
+      "metin": "Kronik İTP tanılı bir hastada trombosit sayısı 19.000/µL iken serum trombopoietin (TPO) düzeyi normal sınırlarda bulunuyor. Hekim, trombositopeninin derecesine göre beklenenden düşük olan bu TPO düzeyinin nedenini araştırıyor.\n\nİTP'de serum TPO düzeyinin beklenen paterni ve bunun altında yatan mekanizma nedir?",
       "secenekler": {
-        "A": "İTP'de TPO düzeyleri aplastik anemideki gibi kompanzatuar olarak belirgin yükselir, çünkü her iki hastalıkta da mekanizma aynıdır.",
-        "B": "İTP hastalarında megakaryosit kütlesine bağlı reseptör aracılı klerens aktif kaldığından, serbest TPO seviyeleri trombositopeni derecesine göre uygunsuz şekilde normal veya düşük bulunur — bu, kemik iliğinde megakaryosit kütlesinin (aplastik animedeki gibi azalmamış, hatta bazen artmış) korunmuş olmasından kaynaklanır.",
-        "C": "TPO düzeyi İTP'de her zaman sıfırdır, hiç ölçülemez.",
-        "D": "TPO düzeyi trombosit sayısından tamamen bağımsızdır, hiçbir hastalıkta prediktif değeri yoktur.",
-        "E": "İTP'de düşük TPO düzeyi, kemik iliğinin tamamen aplastik hale geldiğini gösterir."
+        "A": "TPO böbrekte üretilir; İTP’de düzeyinin düşük kalması eşlik eden böbrek yetmezliğine bağlıdır.",
+        "B": "TPO düzeyi İTP’de her zaman ölçülemeyecek kadar düşüktür ve bu, kemik iliğinin aplastik hale geldiğini gösterir.",
+        "C": "TPO karaciğerde, yaşlanan trombositlerin desialilasyon sonrası Ashwell–Morell reseptörüyle temizlenmesine bağlı olarak üretilir; İTP’de trombosit üretimi normale yakın olduğundan (ömürleri çok kısa olsa da) TPO düzeyi düşük/uygunsuz normal kalır ve bu yetersizlik TPO reseptör agonistleriyle giderilir.",
+        "D": "TPO düzeyi trombosit kütlesinden tamamen bağımsızdır ve hiçbir hastalıkta tedavi yanıtını öngörmez.",
+        "E": "İTP’de TPO düzeyi daima belirgin yükselir; bu yükselme TPO reseptör agonistlerine yanıtın en güçlü göstergesidir."
       },
-      "dogru": "B",
-      "aciklama_kisa": "İTP'de TPO uygunsuz normal/düşüktür çünkü megakaryosit kütlesi korunmuştur (aplastik anemideki gibi azalmamıştır) ve reseptör aracılı TPO klerensi aktif kalır — bu, aplastik anemideki kompanzatuar yüksek TPO paterninden temel bir farktır.",
-      "aciklama_detay": "İTP hastalarında megakaryosit kütlesine bağlı reseptör aracılı klerens aktif kaldığından, serbest trombopoietin (TPO) seviyeleri trombositopeni derecesine göre uygunsuz şekilde normal veya düşük bulunur. TPO'nun dolaşımdaki düzeyi büyük ölçüde megakaryosit/trombosit kütlesi üzerindeki TPO reseptörleri (c-Mpl) aracılığıyla gerçekleşen reseptör aracılı klerens ile düzenlenir — kemik iliğinde megakaryosit kütlesi normal veya artmış olduğunda (İTP'de tipik olarak böyledir, çünkü periferik yıkım kompanzatuar megakaryopoezi tetikler ve kemik iliğinde megakaryosit sayısı genellikle normal/artmış bulunur), bu kütle TPO'yu 'emerek' dolaşımdaki serbest TPO düzeyini düşük/normal tutar. Buna karşın aplastik anemi gibi kemik iliği yetmezliği durumlarında megakaryosit kütlesi belirgin AZALDIĞINDAN, TPO'yu tüketecek reseptör havuzu küçülür ve serbest TPO düzeyleri kompanzatuar olarak BELİRGİN YÜKSELİR. Bu farklılık, klinik pratikte trombositopeninin periferik (İTP gibi) mi yoksa santral/üretim kaynaklı (aplastik anemi gibi) mi olduğunu ayırt etmede TPO ölçümünün (sınırlı da olsa) kullanılabileceğini gösterir ve TPO-RA (trombopoietin reseptör agonisti) tedavilerinin İTP'de neden etkili olduğunu da açıklar (baskılanmamış TPO sinyalizasyon potansiyeli mevcuttur).",
+      "dogru": "C",
+      "aciklama_kisa": "İTP’de trombosit üretimi normale yakındır; karaciğer kaynaklı TPO üretimi yetersiz kalır ve TPO düzeyi düşük/uygunsuz normaldir.",
+      "aciklama_detay": "Trombosit üretimi, majör megakaryosit büyüme faktörü olan TPO'nun serum düzeyiyle ilişkilidir. TPO karaciğerde, fizyolojik trombosit yaşlanması sürecinde üretilir: yaşlanan trombositler desialilasyona uğrar, hepatositlerdeki Ashwell–Morell reseptörü (AMR) tarafından tanınır ve fagosite edilir; bu süreç JAK/STAT3 yolağı üzerinden negatif bir geri besleme döngüsüyle TPO üretimini uyarır. İTP'de trombosit üretimi normale yakındır — üretilen trombositlerin ömrü çok kısadır — ve bu durum TPO konsantrasyonunun düşük kalmasına yol açar. Yani trombositopeninin derecesine göre beklenen kompanzatuar yükselme görülmez; bu yetersizlik TPO reseptör agonistleri (TPO-RA) ile giderilir. Klinik bir ek bilgi: bazal TPO düzeyi belirgin yüksek olan hastaların TPO-RA'lara yanıtı, TPO düzeyi göreli olarak normal olanlardan daha kötü bildirilmiştir; eşik değer henüz netleşmemiştir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tam tersine, İTP ve aplastik anemide TPO paterni FARKLIDIR; aplastik anemide TPO yüksek, İTP'de uygunsuz normal/düşüktür.",
-        "B": "DOGRU — Korunmuş megakaryosit kütlesi → aktif reseptör aracılı TPO klerensi → uygunsuz normal/düşük serbest TPO.",
-        "C": "YANLIS — TPO İTP'de sıfır değildir, ölçülebilir düzeydedir; yalnızca beklenenden (trombositopeni derecesine göre) düşük/normal seyreder.",
-        "D": "YANLIS — TPO düzeyi, megakaryosit/trombosit kütlesiyle (reseptör aracılı klerens üzerinden) yakından ilişkilidir; tamamen bağımsız değildir.",
-        "E": "YANLIS — Düşük/normal TPO, İTP'de kemik iliğinin APLASTİK olduğunu göstermez; tam tersine megakaryosit kütlesinin KORUNMUŞ olduğunu gösterir."
+        "A": "YANLIŞ — TPO karaciğerde üretilir; böbrek yetmezliğiyle açıklanan bir mekanizma değildir.",
+        "B": "YANLIŞ — TPO ölçülebilir düzeydedir ve düşük/normal TPO kemik iliğinin aplastik olduğunu göstermez.",
+        "C": "DOĞRU — Karaciğer kaynaklı AMR–JAK/STAT3 döngüsü + normale yakın trombosit üretimi → düşük/uygunsuz normal TPO; TPO-RA bu yetersizliği giderir.",
+        "D": "YANLIŞ — TPO düzeyi trombosit/megakaryosit kütlesiyle ilişkilidir ve bazal düzeyi TPO-RA yanıtını öngörmede incelenmiştir.",
+        "E": "YANLIŞ — İTP’de beklenen patern yükselme değil, düşük/uygunsuz normal düzeydir; üstelik yüksek bazal TPO daha KÖTÜ yanıtla ilişkili bildirilmiştir."
       },
       "etiketler": [
         "Trombopoietin",
@@ -242,7 +277,12 @@
         "Megakaryosit Kütlesi"
       ],
       "zorluk": "zor",
-      "kaynak": "Kuter DJ. Hematol Oncol Clin North Am 2009; Kosugi et al. Br J Haematol 1996"
+      "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163; Liu XG, Hou Y, Hou M. How we treat primary immune thrombocytopenia in adults. J Hematol Oncol 2023;16:4",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Mititelu A, Onisâi MC, Roşca A, Vlădăreanu AM. Current Understanding of Immune Thrombocytopenia: A Review of Pathogenesis and Treatment Options. Int J Mol Sci 2024;25:2163; Liu XG, Hou Y, Hou M. How we treat primary immune thrombocytopenia in adults. J Hematol Oncol 2023;16:4",
+        "yontem": "IJMS 2024: TPO karaciğerde, desialile trombositlerin AMR ile temizlenmesine bağlı JAK/STAT3 döngüsüyle üretilir; İTP’de trombosit üretimi normale yakın ve ömür kısa olduğundan TPO konsantrasyonu düşüktür, TPO-RA ile giderilir. J Hematol Oncol 2023: bazal TPO düzeyi belirgin yüksek olanlarda TPO-RA yanıtı daha kötü. Önceki kurgudaki \"megakaryosit kütlesine bağlı reseptör aracılı TPO klerensi\" ve aplastik anemi karşılaştırması klasördeki hiçbir kaynakta yoktu — soru kaynaktaki mekanizmayla yeniden kuruldu (doğru harf B → C, harf dengesi için)."
+      }
     },
     {
       "id": "s9",
@@ -256,13 +296,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Sekonder İTP'de enfeksiyöz antijenler (H. pylori gibi) ile trombosit antijenleri arasındaki moleküler mimikri, immün kompleks aracılı klerens veya genel immün disregülasyon sorumlu tutulur — bu, eradikasyon sonrası klinik düzelmeyi açıklar.",
-      "aciklama_detay": "Sekonder patogenezde sıklıkla enfeksiyöz antijenler ile normal trombosit antijenleri arasındaki moleküler mimikri (çapraz reaksiyon), immün kompleks aracılıklı klerens veya T/B hücre dengesini bozan geniş çaplı bir genel immün disregülasyon sorumludur. H. pylori enfeksiyonu ile İTP arasındaki ilişki iyi belgelenmiştir; H. pylori antijenlerine (özellikle CagA proteinine) karşı gelişen antikorların trombosit yüzey glikoproteinleriyle çapraz reaksiyona girdiği (moleküler mimikri) öne sürülmüştür. Bu, bazı H. pylori pozitif İTP hastalarında eradikasyon tedavisi sonrası trombosit sayısında belirgin ve bazen kalıcı düzelme görülmesinin patofizyolojik temelini oluşturur — enfeksiyöz uyaranın (ve buna bağlı çapraz reaktif immün yanıtın) ortadan kaldırılması, otoantikor üretimini tetikleyen döngüyü kırar.",
+      "aciklama_detay": "Sekonder patogenezde sıklıkla enfeksiyöz antijenler ile normal trombosit antijenleri arasındaki moleküler mimikri (çapraz reaksiyon), immün kompleks aracılıklı klerens veya T/B hücre dengesini bozan geniş çaplı bir genel immün disregülasyon sorumludur. H. pylori enfeksiyonu ile İTP arasındaki ilişki iyi belgelenmiştir; Enfeksiyöz antijenlere karşı gelişen antikorların normal trombosit antijenleriyle çapraz reaksiyona girdiği (moleküler mimikri) öne sürülmüştür; bakteriyel ürünlerin (örn. lipopolisakkarit) trombosit yüzeyine tutunarak fagositozu artırması da bildirilmiştir. Bu, bazı H. pylori pozitif İTP hastalarında eradikasyon tedavisi sonrası trombosit sayısında belirgin düzelme görülmesinin patofizyolojik temelini oluşturur (129 hastalık prospektif bir çalışmada başarıyla eradike edilen 62 hastanın 30’unda, %48, iki yıl sonra trombosit >100.000/µL; H. pylori negatif 58 hastada yanıt yok) — enfeksiyöz uyaranın (ve buna bağlı çapraz reaktif immün yanıtın) ortadan kaldırılması, otoantikor üretimini tetikleyen döngüyü kırar.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Trombosit sayısındaki düzelme immünolojik mekanizmayla (çapraz reaktif immün yanıtın ortadan kalkması) ilişkilidir, yalnızca demir emilimi düzelmesiyle açıklanmaz.",
-        "B": "YANLIS — H. pylori trombositleri doğrudan fiziksel olarak parçalamaz; mekanizma İMMÜNOLOJİKTİR (moleküler mimikri gibi).",
-        "C": "YANLIS — Moleküler mimikri kavramı tam olarak enfeksiyöz antijenler ile trombosit antijenleri arasındaki YAPISAL BENZERLİĞE dayanır, rastlantısal değildir.",
-        "D": "DOGRU — Moleküler mimikri, immün kompleks klerensi veya genel immün disregülasyon sekonder İTP'nin temel mekanizmalarıdır.",
-        "E": "YANLIS — Sekonder İTP'de de otoantikorlar (ve genel immün disregülasyon mekanizmaları) merkezi rol oynar; primer İTP ile ortak patofizyolojik zemin paylaşılır, farkı tetikleyici faktördür (altta yatan hastalık/enfeksiyon)."
+        "A": "YANLIŞ — Trombosit sayısındaki düzelme immünolojik mekanizmayla (çapraz reaktif immün yanıtın ortadan kalkması) ilişkilidir, yalnızca demir emilimi düzelmesiyle açıklanmaz.",
+        "B": "YANLIŞ — H. pylori trombositleri doğrudan fiziksel olarak parçalamaz; mekanizma İMMÜNOLOJİKTİR (moleküler mimikri gibi).",
+        "C": "YANLIŞ — Moleküler mimikri kavramı tam olarak enfeksiyöz antijenler ile trombosit antijenleri arasındaki YAPISAL BENZERLİĞE dayanır, rastlantısal değildir.",
+        "D": "DOĞRU — Moleküler mimikri, immün kompleks klerensi veya genel immün disregülasyon sekonder İTP'nin temel mekanizmalarıdır.",
+        "E": "YANLIŞ — Sekonder İTP'de de otoantikorlar (ve genel immün disregülasyon mekanizmaları) merkezi rol oynar; primer İTP ile ortak patofizyolojik zemin paylaşılır, farkı tetikleyici faktördür (altta yatan hastalık/enfeksiyon)."
       },
       "etiketler": [
         "Sekonder İTP",
@@ -272,7 +312,12 @@
         "Eradikasyon Tedavisi"
       ],
       "zorluk": "orta",
-      "kaynak": "Stasi et al. Blood 2009; Franchini & Veneri Haematologica 2003"
+      "kaynak": "Arnold DM, Cuker A. Immune thrombocytopenia (ITP) in adults: Clinical manifestations and diagnosis. UpToDate (son güncelleme 2026); Arnold DM, Cuker A. Initial treatment of immune thrombocytopenia (ITP) in adults. UpToDate (son güncelleme 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Arnold DM, Cuker A. Immune thrombocytopenia (ITP) in adults: Clinical manifestations and diagnosis. UpToDate (son güncelleme 2026); Arnold DM, Cuker A. Initial treatment of immune thrombocytopenia (ITP) in adults. UpToDate (son güncelleme 2026)",
+        "yontem": "UpToDate tanı: enfeksiyöz antijenlere karşı antikorların normal trombosit antijenleriyle çapraz reaksiyonu (moleküler mimikri), H. pylori sekonder İTP ilişkisi. UpToDate ilk tedavi: eradikasyon verileri (129 hastalık prospektif çalışma, %48 yanıt; negatiflerde yanıt yok). \"Özellikle CagA\" iddiası kaynakta yok — çıkarıldı."
+      }
     },
     {
       "id": "s10",
@@ -282,17 +327,17 @@
         "B": "DİTP'de ilaç, trombositleri doğrudan toksik etkiyle öldürür; hiçbir antikor aracılı mekanizma söz konusu değildir.",
         "C": "İlaca bağlı antikorlar yalnızca ilaca uzun süreli (aylar) maruziyet sonrası, yavaş bir duyarlanma süreciyle gelişir; akut fulminan seyir DİTP ile uyumsuzdur.",
         "D": "Kinin, trombosit yüzeyindeki tüm glikoproteinleri kalıcı olarak yok ederek trombositopeniye yol açar, antikor konformasyon değişikliğiyle ilgisi yoktur.",
-        "E": "Kinin veya oksaliplatin gibi ilaçlar (veya metabolitleri), dolaşımda doğal olarak bulunan zayıf afiniteli antikorların tamamlayıcılığı belirleyici bölgelerine (CDR) bağlanarak antikor konformasyonunu değiştirir ve antikorun trombosit yüzey antijenlerine afinitesini dramatik biçimde artırarak fulminan hücre yıkımına neden olur."
+        "E": "Kinin (ve DİTP’ye yol açabilen bazı diğer ilaçlar), dolaşımda doğal olarak bulunan zayıf afiniteli antikorların tamamlayıcılığı belirleyici bölgelerine (CDR) bağlanarak antikor konformasyonunu değiştirir ve antikorun trombosit yüzey antijenlerine afinitesini dramatik biçimde artırarak fulminan hücre yıkımına neden olur."
       },
       "dogru": "E",
       "aciklama_kisa": "İlaç (kinin/oksaliplatin), dolaşımda zaten var olan zayıf afiniteli antikorların CDR bölgesine bağlanarak konformasyonu değiştirir ve trombosit antijenlerine afiniteyi DRAMATİK artırır — bu, önceden var olan bir immünolojik 'hazırlık' üzerine ilacın tetikleyici etkisiyle FULMİNAN yıkımı açıklar.",
-      "aciklama_detay": "İlaca bağlı immün trombositopenilerde (DİTP) temel mekanizma ilaca bağımlı, trombosit reaktif antikorların gelişimidir. Sıklıkla kinin veya oksaliplatin gibi ilaçlar (veya metabolitleri), dolaşımda doğal olarak bulunan zayıf afiniteli antikorların tamamlayıcılığı belirleyici bölgelerine (CDR) bağlanarak antikor konformasyonunu değiştirir ve antikorun trombosit yüzey antijenlerine afinitesini dramatik biçimde artırarak fulminan hücre yıkımına neden olur. Bu mekanizma, DİTP'nin neden ilk maruziyette bile (klasik 'duyarlanma' gerektiren gecikmeli aşırı duyarlılık modelinden farklı olarak) çok hızlı ve şiddetli gelişebildiğini açıklar — çünkü zayıf afiniteli antikorlar zaten dolaşımda mevcuttur (önceden var olan doğal antikorlar), ilaç yalnızca bu antikorların konformasyonunu değiştirerek onları 'aktive' eder ve trombosit yüzeyine yüksek afiniteyle bağlanmalarını sağlar. Bazı vakalarda ise ilacın trombosit yüzeyine bağlanmasıyla yeni neoepitoplar açığa çıkar ve bunlara karşı immün yanıt gelişir — bu, ikinci alternatif bir DİTP mekanizmasıdır. Her iki mekanizma da ilacın kesilmesiyle antikor etkisinin hızla ortadan kalkmasını ve trombosit sayısının genellikle birkaç gün içinde düzelmesini açıklar.",
+      "aciklama_detay": "İlaca bağlı immün trombositopenilerde (DİTP) temel mekanizma ilaca bağımlı, trombosit reaktif antikorların gelişimidir. Kinin — ve DİTP’ye yol açabilen bazı diğer ilaçlar — dolaşımda doğal olarak bulunan, otolog proteinlerle zayıf reaktif antikorların tamamlayıcılığı belirleyici bölgelerine (CDR) bağlanarak antikor konformasyonunu değiştirir ve antikorun trombosit yüzey antijenlerine afinitesini dramatik biçimde artırarak fulminan hücre yıkımına neden olur. Bu mekanizma, DİTP'nin neden ilk maruziyette bile (klasik 'duyarlanma' gerektiren gecikmeli aşırı duyarlılık modelinden farklı olarak) çok hızlı ve şiddetli gelişebildiğini açıklar — çünkü zayıf afiniteli antikorlar zaten dolaşımda mevcuttur (önceden var olan doğal antikorlar), ilaç yalnızca bu antikorların konformasyonunu değiştirerek onları 'aktive' eder ve trombosit yüzeyine yüksek afiniteyle bağlanmalarını sağlar. Bazı vakalarda ise ilacın trombosit yüzeyine bağlanmasıyla yeni neoepitoplar açığa çıkar ve bunlara karşı immün yanıt gelişir — bu, ikinci alternatif bir DİTP mekanizmasıdır. Her iki mekanizma da ilacın kesilmesiyle antikor etkisinin hızla ortadan kalkmasını ve trombosit sayısının genellikle birkaç gün içinde düzelmesini açıklar. Oksaliplatin ve irinotekan ise farklı bir grubu temsil eder: bunlar ilaca bağımlı antikorların yanı sıra kemik iliği baskılanmasına da yol açan, çok mekanizmalı ajanlardır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Mekanizma tam tersidir: ilaç afiniteyi AZALTMAZ, DRAMATİK ŞEKİLDE ARTIRIR; bu artış trombosit yıkımının nedenidir.",
-        "B": "YANLIS — DİTP mekanizması açıkça İMMÜNOLOJİK (antikor aracılı) bir süreçtir, doğrudan toksisite değildir.",
-        "C": "YANLIS — Mekanizma tam olarak ÖNCEDEN VAR OLAN doğal antikorların ilaçla aktive olmasına dayanır; bu nedenle uzun duyarlanma süreci gerekmeden, ilk maruziyette bile hızlı/fulminan seyir görülebilir.",
-        "D": "YANLIS — Mekanizma glikoproteinlerin yok edilmesi değil, antikorun KONFORMASYONEL DEĞİŞİKLİĞİ ve afinite artışı üzerinden işler.",
-        "E": "DOGRU — İlaç CDR bölgesine bağlanıp konformasyon değiştirir → zayıf afiniteli antikor yüksek afiniteli hale gelir → fulminan yıkım."
+        "A": "YANLIŞ — Mekanizma tam tersidir: ilaç afiniteyi AZALTMAZ, DRAMATİK ŞEKİLDE ARTIRIR; bu artış trombosit yıkımının nedenidir.",
+        "B": "YANLIŞ — DİTP mekanizması açıkça İMMÜNOLOJİK (antikor aracılı) bir süreçtir, doğrudan toksisite değildir.",
+        "C": "YANLIŞ — Mekanizma tam olarak ÖNCEDEN VAR OLAN doğal antikorların ilaçla aktive olmasına dayanır; bu nedenle uzun duyarlanma süreci gerekmeden, ilk maruziyette bile hızlı/fulminan seyir görülebilir.",
+        "D": "YANLIŞ — Mekanizma glikoproteinlerin yok edilmesi değil, antikorun KONFORMASYONEL DEĞİŞİKLİĞİ ve afinite artışı üzerinden işler.",
+        "E": "DOĞRU — İlaç CDR bölgesine bağlanıp konformasyon değiştirir → zayıf afiniteli antikor yüksek afiniteli hale gelir → fulminan yıkım."
       },
       "etiketler": [
         "DİTP",
@@ -302,7 +347,12 @@
         "Antikor Konformasyon Değişikliği"
       ],
       "zorluk": "zor",
-      "kaynak": "Aster & Bougie N Engl J Med 2007; Curtis BR. Immunohematology 2014"
+      "kaynak": "Drug-induced immune thrombocytopenia. UpToDate (son güncelleme 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Drug-induced immune thrombocytopenia. UpToDate (son güncelleme 2026)",
+        "yontem": "UpToDate DİTP: klasik DİTP, otolog proteinlerle zayıf reaktif doğal antikorların varlığına dayanır; kinin bu antikorların komplementaritesi belirleyici bölgelerine katılarak hibrit paratop oluşturur ve trombosit yüzey antijenlerine afiniteyi büyük ölçüde artırır. Neoepitop mekanizması ikinci yol olarak aynı bölümde. Oksaliplatin kaynakta bu CDR mekanizmasında DEĞİL, kemik iliği baskılanmasının da eşlik ettiği çok mekanizmalı grupta geçiyor — şıktan çıkarıldı, açıklamaya kaynaktaki yeriyle eklendi."
+      }
     },
     {
       "id": "s11",
@@ -316,13 +366,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Kanama öyküsü ve bulgusu olmayan, sayıcının küme uyarısı verdiği hastada ilk olasılık EDTA'ya bağlı psödotrombositopenidir; yayma ve sitratlı tüpte sayım tanıyı koyar.",
-      "aciklama_detay": "İTP bir dışlama tanısıdır ve ilk dışlanması gereken durum yapay (psödo) trombositopenidir. EDTA bazı bireylerde trombosit GPIIb/IIIa üzerindeki kriptik epitopları açığa çıkarır; doğal olarak bulunan antikorlar bu epitoplara bağlanarak trombositleri tüpte kümeler (ya da nötrofillerin çevresine dizer — trombosit satellitizmi). Otomatik sayıcı kümeleri trombosit olarak saymaz ve sayı yapay olarak düşük çıkar.\n\nİpuçları: kanama öyküsü ve bulgusunun olmaması, sayıcının küme/uyarı işareti vermesi, diğer serilerin normal olması. Tanı periferik yaymada kümelerin görülmesi ve sayımın sodyum sitratlı (ya da heparinli) tüpte, örnek alındıktan hemen sonra tekrarlanmasıyla konur; sitratlı tüpte seyreltme düzeltmesi yapılır.\n\nPsödotrombositopeni dışlanmadan steroid, transfüzyon ya da kemik iliği incelemesi gereksiz ve zararlıdır. Kemik iliği yaşa bakılmaksızın yalnızca ek sitopeni, sistemik semptom, yaymada displazi ya da tedaviye yanıtsızlık durumunda gerekir. Trombosit otoantikorlarının duyarlılığı düşüktür ve rutin tanıda yeri yoktur.",
+      "aciklama_detay": "İTP bir dışlama tanısıdır ve ilk dışlanması gereken durum yapay (psödo) trombositopenidir. EDTA'ya bağımlı aglütininler — doğal olarak bulunan antitrombosit antikorları — EDTA'nın trombosit GPIIb/IIIa'sında yol açtığı konformasyon değişikliğini tanır ve trombositleri tüp içinde kümeler. Otomatik sayıcı kümeleri trombosit olarak saymaz; sayı yapay olarak düşük çıkar.\n\nİpuçları: kanama öyküsü ve bulgusunun olmaması, sayıcının küme uyarısı vermesi, diğer serilerin normal olması. Tanı, periferik yaymada kümelerin görülmesi ve sayımın EDTA dışı bir antikoagülan içeren tüpte (sitrat ya da heparin) tekrarlanmasıyla konur.\n\nPsödotrombositopeni dışlanmadan steroid, transfüzyon ya da kemik iliği incelemesi gereksizdir. Kemik iliği incelemesi İTP için bir test değildir; açıklanamayan diğer sitopeniler, yaymada displazi, beklenmeyen hematolojik bulgular ya da tedaviye yanıtsızlık durumunda endikedir — 60 yaş üstünde rutin inceleme artık önerilmemektedir. Trombosit otoantikor testlerinin duyarlılığı düşüktür ve rutin tanıda yeri yoktur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Gerçek trombositopeni doğrulanmadan steroid başlamak gereksiz toksisite ve ameliyat gecikmesi demektir.",
-        "B": "YANLIS — İzole ve muhtemelen yapay trombositopenide kemik iliği incelemesi endike değildir.",
-        "C": "YANLIS — Trombosit sayısı büyük olasılıkla gerçekte normaldir; profilaktik transfüzyon gereksiz risk taşır.",
-        "D": "DOGRU — Yaymada küme aranması ve sitratlı tüpte tekrar sayım psödotrombositopeniyi doğrular ya da dışlar.",
-        "E": "YANLIS — Trombosit otoantikor testlerinin duyarlılığı düşüktür; psödotrombositopeni ayrımında da yeri yoktur."
+        "A": "YANLIŞ — Gerçek trombositopeni doğrulanmadan steroid başlamak gereksiz toksisite ve ameliyat gecikmesi demektir.",
+        "B": "YANLIŞ — İzole ve muhtemelen yapay trombositopenide kemik iliği incelemesi endike değildir.",
+        "C": "YANLIŞ — Trombosit sayısı büyük olasılıkla gerçekte normaldir; profilaktik transfüzyon gereksiz risk taşır.",
+        "D": "DOĞRU — Yaymada küme aranması ve EDTA dışı (sitrat/heparin) tüpte tekrar sayım psödotrombositopeniyi doğrular ya da dışlar.",
+        "E": "YANLIŞ — Trombosit otoantikor testlerinin duyarlılığı düşüktür; psödotrombositopeni ayrımında da yeri yoktur."
       },
       "etiketler": [
         "Psödotrombositopeni",
@@ -332,27 +382,32 @@
         "Laboratuvar Yorumu"
       ],
       "zorluk": "kolay",
-      "kaynak": "Arnold DM, Cuker A. Immune thrombocytopenia (ITP) in adults: Clinical manifestations and diagnosis. UpToDate"
+      "kaynak": "Arnold DM, Cuker A. Immune thrombocytopenia (ITP) in adults: Clinical manifestations and diagnosis. UpToDate (son güncelleme 2026); Drug-induced immune thrombocytopenia. UpToDate (son güncelleme 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Arnold DM, Cuker A. Immune thrombocytopenia (ITP) in adults: Clinical manifestations and diagnosis. UpToDate (son güncelleme 2026); Drug-induced immune thrombocytopenia. UpToDate (son güncelleme 2026)",
+        "yontem": "UpToDate tanı: yaymada kümelenme (psödotrombositopeni) dışlanır; EDTA’ya bağımlı aglütininler (doğal antikorlar) tabloda yapay düşük sayı nedeni; kemik iliği İTP testi değil, 60 yaş üstü rutin inceleme önerilmiyor, endikasyonlar sayılı. UpToDate DİTP: EDTA’ya bağlı aglütinasyonun mekanizması \"EDTA’nın GPIIb/IIIa’da yol açtığı konformasyon değişikliğini tanıyan doğal antikorlar\"; tekrar sayım EDTA dışı tüpte (sitrat/heparin). \"Kriptik epitop\", \"trombosit satellitizmi\" ve \"sitratlı tüpte seyreltme düzeltmesi\" kaynakta yok — çıkarıldı."
+      }
     },
     {
       "id": "s12",
       "metin": "29 yaşında erkek hasta, 1 haftadır bacaklarda peteşi ve kendiliğinden birkaç dakikada duran burun kanaması nedeniyle başvuruyor. İlaç, bitkisel ürün ya da yakın zamanda aşı öyküsü yok. Fizik muayenede alt ekstremitelerde peteşi dışında bulgu yok; splenomegali ve lenfadenopati yok.\n\nTetkikler:\nTrombosit: 14.000/µL (sitratlı tüpte doğrulandı)\nHemoglobin: 14.8 g/dL, lökosit 6.900/µL\nPeriferik yayma: iri trombositler dışında normal\nHIV ve HCV serolojisi: negatif\nDAT: negatif\n\nASH 2019 İTP kılavuzuna göre bu hasta için en uygun başlangıç tedavisi hangisidir?",
       "secenekler": {
         "A": "Kanama hafif olduğu için tedavisiz izlem",
-        "B": "Kısa süreli kortikosteroid: 6 hafta içinde azaltılıp kesilen prednizon ya da 4 gün deksametazon 40 mg/gün",
+        "B": "Kısa süreli kortikosteroid: toplam 6 haftayı aşmayacak şekilde azaltılıp kesilen prednizon ya da 4 gün deksametazon 40 mg/gün",
         "C": "Prednizon 1 mg/kg/gün ile 3 ay, ardından uzun süreli düşük doz idame",
         "D": "Tanı anında splenektomi",
         "E": "Trombosit transfüzyonu ile birlikte IVIG ve ardından aylık IVIG idamesi"
       },
       "dogru": "B",
       "aciklama_kisa": "Yeni tanı erişkin İTP'de trombosit <30.000/µL ise (asemptomatik ya da hafif mukokütanöz kanama) kortikosteroid önerilir; prednizon toplam 6 haftayı aşmamalıdır.",
-      "aciklama_detay": "ASH 2019 kılavuzu, yeni tanı almış ve trombosit sayısı <30.000/µL olan erişkinde — asemptomatik ya da yalnızca hafif mukokütanöz kanama olsa bile — izlem yerine kortikosteroid tedavisini önerir. Seçenekler: prednizon (0.5–2 mg/kg/gün) ya da deksametazon 40 mg/gün × 4 gün; ikisi arasında kalıcı yanıt açısından belirgin üstünlük gösterilmemiştir, deksametazon daha hızlı yanıt verebilir.\n\nKılavuzun kritik uyarısı süreyle ilgilidir: prednizon, azaltma dahil toplam 6 haftayı aşmamalıdır. Uzun süreli steroid kalıcı remisyon oranını artırmaz; osteoporoz, hiperglisemi, enfeksiyon, katarakt ve psikiyatrik yan etkileri biriktirir. Steroid bağımlılığı gelişirse ikinci basamak tedaviye geçilir.\n\nIVIG hızlı trombosit artışı gerektiğinde (aktif kanama, işlem öncesi) steroide eklenir; etkisi 2–4 haftalık ve geçicidir, idame tedavi değildir. Kanama yokken trombosit transfüzyonu yararsızdır. Splenektomi, kendiliğinden ya da tedaviyle remisyon şansı yüksek olan ilk yılda önerilmez. ASH 2019 ayrıca yeni tanı ve trombosit <20.000/µL olan hastada koşullu olarak hastaneye yatışı önerir.",
+      "aciklama_detay": "ASH 2019 kılavuzu, yeni tanı almış ve trombosit sayısı <30.000/µL olan erişkinde — asemptomatik ya da yalnızca hafif mukokütanöz kanama olsa bile — izlem yerine kortikosteroid tedavisini önerir (ASH 2026 odaklı güncellemesinde de aynı yönde; bazı hastalarda izlemin uygun olabileceği notuyla). Seçenekler: prednizon 0,5–2 mg/kg/gün ya da deksametazon 40 mg/gün × 4 gün; ASH kılavuzu ikisi arasında tercih belirtmez, ancak hızlı yanıta yüksek değer veriliyorsa deksametazon öne çıkar (7. günde yanıt üstünlüğü).\n\nKılavuzun kritik uyarısı süreyle ilgilidir: prednizon tipik olarak 1–2 hafta verilip kademeli azaltılır ve ASH 2019'un güçlü önerisine göre kortikosteroid süresi toplam 6 haftayı (≤6 hafta) aşmamalıdır. Uzun süreli steroid kalıcı remisyon oranını artırmaz; osteoporoz, hiperglisemi, enfeksiyon ve diğer yan etkileri biriktirir. İki hafta sonunda yanıt yoksa azaltma daha hızlı (bir haftada) yapılabilir. Deksametazon 4 gün verilir ve azaltma gerektirmez.\n\nIVIG hızlı trombosit artışı gerektiğinde (aktif kanama, işlem öncesi) kullanılır; etkisi 2–4 haftalık ve geçicidir, idame tedavi değildir. Kanama yokken trombosit transfüzyonu yararsızdır. Splenektomi için tanıdan en az 12 ay beklenmesi önerilir (bu sürede remisyon olabilir). ASH 2026, yeni tanı ve trombosit <20.000/µL olan asemptomatik hastada ayaktan izlem yerine hastaneye yatışı önerir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Trombosit <30.000/µL olan yeni tanı erişkinde ASH 2019 izlem yerine kortikosteroidi önerir.",
-        "B": "DOGRU — Prednizon (toplam ≤6 hafta) ya da kısa deksametazon kürü birinci basamak standarttır.",
-        "C": "YANLIS — 6 haftayı aşan steroid kalıcı yanıtı artırmadan toksisiteyi biriktirir; ASH 2019 buna karşı öneride bulunur.",
-        "D": "YANLIS — İlk 12 ay içinde spontan ya da tedaviyle remisyon olasılığı yüksektir; splenektomi ertelenir.",
-        "E": "YANLIS — Kanamasız hastada transfüzyon gereksizdir; IVIG geçici etkilidir ve idame olarak kullanılmaz."
+        "A": "YANLIŞ — Trombosit <30.000/µL olan yeni tanı erişkinde ASH 2019 izlem yerine kortikosteroidi önerir.",
+        "B": "DOĞRU — Prednizon (toplam ≤6 hafta) ya da 4 günlük deksametazon kürü birinci basamak standarttır.",
+        "C": "YANLIŞ — ASH 2019 kortikosteroid süresinin 6 haftayı aşmamasını güçlü biçimde önerir; uzun süreli steroid kalıcı yanıtı artırmadan toksisiteyi biriktirir.",
+        "D": "YANLIŞ — Splenektomi için tanıdan en az 12 ay beklenmesi önerilir; bu sürede remisyon olabilir.",
+        "E": "YANLIŞ — Kanamasız hastada transfüzyon gereksizdir; IVIG geçici etkilidir ve idame olarak kullanılmaz."
       },
       "etiketler": [
         "Yeni Tanı İTP",
@@ -362,7 +417,12 @@
         "Birinci Basamak"
       ],
       "zorluk": "orta",
-      "kaynak": "ASH 2019 İTP kılavuzu (Neunert ve ark., Blood Adv 2019); Liu XG, Hou Y, Hou M. J Hematol Oncol 2023"
+      "kaynak": "Arnold DM, Cuker A. Initial treatment of immune thrombocytopenia (ITP) in adults. UpToDate (son güncelleme 2026); ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Arnold DM, Cuker A. Initial treatment of immune thrombocytopenia (ITP) in adults. UpToDate (son güncelleme 2026); ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269)",
+        "yontem": "UpToDate ilk tedavi: ASH 2019 <30.000/µL’de tedavi, >30.000/µL’de tedavisiz izlem; prednizon 1 mg/kg (0,5–2) 1–2 hafta sonra kademeli azaltma, 6 haftadan uzun steroidden kaçınılmalı; deksametazon 40 mg × 4 gün azaltmasız; yatış kararı. ASH 2026 Öneri 1a/2a ve 2019 Öneri 3 (≤6 hafta, güçlü öneri) ile doğrulandı; deksametazon tercihi 7. gün yanıtı notuyla. Önceki metindeki \"6 hafta içinde azaltılıp kesilen\" ifadesi kaynağın \"toplam ≤6 hafta\" kuralına çekildi; kaynakta olmayan katarakt/psikiyatrik yan etki sayımı ve \"steroid bağımlılığı gelişirse\" cümlesi yerine kaynaktaki ifadeler kullanıldı."
+      }
     },
     {
       "id": "s13",
@@ -376,13 +436,13 @@
       },
       "dogru": "E",
       "aciklama_kisa": "İTP'de kafa içi kanama gibi yaşamı tehdit eden kanamada tek ajan değil, trombosit transfüzyonu + yüksek doz IV steroid + IVIG birlikte verilir; TPO-RA ve antifibrinolitik eklenebilir.",
-      "aciklama_detay": "İTP'de kritik kanamada (kafa içi, hemodinamiyi bozan GI kanama) hedef trombosit sayısını olabildiğince hızlı yükseltmektir ve farklı mekanizmalarla etki eden ajanlar eş zamanlı kullanılır:\n• Trombosit transfüzyonu: otoantikor nedeniyle ömrü kısa olsa da anlık hemostatik katkı sağlar; tekrarlayan dozlar ya da sürekli infüzyon kullanılabilir. IVIG ile birlikte verildiğinde transfüzyon yanıtı iyileşir.\n• Yüksek doz IV metilprednizolon (1 g/gün × 3 gün): antikor aracılı yıkımı hızla baskılar.\n• IVIG (1 g/kg/gün, 1–2 gün): makrofaj Fcγ reseptörlerini bloke eder, 1–3 günde yanıt verir.\n• TPO reseptör agonisti (ör. romiplostim) yanıtı sürdürmek için eklenir; etkisi günler sonra başlar. Traneksamik asit destekleyici olarak verilebilir.\n\nTedavi basamaklı değil eş zamanlıdır; IVIG'in 48 saat sonrasını beklemek kafa içi hematom büyümesi için yeterli süredir. Rituksimabın etkisi haftalar içinde başlar. Splenektomi, maksimum medikal tedaviye yanıtsız nadir hastada kurtarma seçeneğidir.",
+      "aciklama_detay": "İTP'de kritik kanamada (kafa içi kanama, hemodinamik instabilite ya da solunum/nörolojik bozulmaya yol açan kanama) hedef trombosit sayısını olabildiğince hızlı yükseltmektir ve farklı mekanizmalarla etki eden ajanlar EŞ ZAMANLI kullanılır. Kaynak, kritik kanamada trombosit transfüzyonu + IVIG + yüksek doz kortikosteroid + traneksamik asit + TPO reseptör agonisti kombinasyonunu önerir:\n• Trombosit transfüzyonu: trombosit sayısını yükseltmenin en hızlı yoludur ama artış kısa sürer (tipik olarak <1 saat); diğer tedaviler etki edene kadar tekrarlayan transfüzyonlar gerekebilir. IVIG ile eş zamanlı verildiğinde transfüzyon yanıtı iyileşir.\n• Yüksek doz kortikosteroid: deksametazon 40 mg IV/gün × 4 gün ya da metilprednizolon 1 g IV/gün × 3 gün (kritik kanamada IV yol tercih edilir).\n• IVIG: 1 g/kg/gün, bir ya da iki gün.\n• TPO reseptör agonisti yanıtı sürdürmek için eklenir; etkisi günler sonra başlar.\n• Traneksamik asit (ya da epsilon aminokaproik asit) antifibrinolitik olarak eklenir.\n\nTedavi basamaklı değil eş zamanlıdır; tek ajanla 48 saat beklemek kafa içi hematomun büyümesi için yeterli bir süredir. Rituksimabın etkisi haftalar içinde başlar. Splenektomi, maksimum medikal tedaviye yanıtsız nadir hastada kurtarma seçeneğidir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tek ajan ve bekleme yaklaşımı kafa içi kanamada yetersizdir; tedaviler eş zamanlı verilmelidir.",
-        "B": "YANLIS — Transfüze trombositler otoantikorla hızla yıkılır; steroid ve IVIG eş zamanlı verilmezse kalıcı artış sağlanamaz.",
-        "C": "YANLIS — Splenektomi, maksimum medikal tedaviye yanıtsız nadir durumlar için kurtarma seçeneğidir.",
-        "D": "YANLIS — Rituksimabın etkisi haftalar içinde başlar; acil kanamada yeri yoktur.",
-        "E": "DOGRU — Transfüzyon + yüksek doz IV steroid + IVIG kombinasyonu, gerekirse TPO-RA ve antifibrinolitik ile birlikte standarttır."
+        "A": "YANLIŞ — Tek ajan ve bekleme yaklaşımı kafa içi kanamada yetersizdir; tedaviler eş zamanlı verilmelidir.",
+        "B": "YANLIŞ — Transfüze trombositler otoantikorla hızla yıkılır; steroid ve IVIG eş zamanlı verilmezse kalıcı artış sağlanamaz.",
+        "C": "YANLIŞ — Splenektomi, maksimum medikal tedaviye yanıtsız nadir durumlar için kurtarma seçeneğidir.",
+        "D": "YANLIŞ — Rituksimabın etkisi haftalar içinde başlar; acil kanamada yeri yoktur.",
+        "E": "DOĞRU — Transfüzyon + yüksek doz IV steroid + IVIG kombinasyonu, gerekirse TPO-RA ve antifibrinolitik ile birlikte standarttır."
       },
       "etiketler": [
         "Kafa İçi Kanama",
@@ -392,7 +452,12 @@
         "Trombosit Transfüzyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "Chowdhury SR ve ark. Treatment of Critical Bleeds in Patients With Immune Thrombocytopenia: A Systematic Review. Eur J Haematol 2025; ASH 2019 İTP kılavuzu"
+      "kaynak": "Arnold DM, Cuker A. Initial treatment and treatment of bleeding in adults with immune thrombocytopenia (ITP). UpToDate (son güncelleme 2026); ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Arnold DM, Cuker A. Initial treatment and treatment of bleeding in adults with immune thrombocytopenia (ITP). UpToDate (son güncelleme 2026); ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269)",
+        "yontem": "UpToDate kanama tedavisi: kritik kanama tanımı ve kombinasyon tedavisi (trombosit transfüzyonu + IVIG + yüksek doz glukokortikoid + traneksamik asit + TPO-RA); transfüzyon en hızlı ama artış <1 saat, tekrarlayan dozlar gerekebilir, IVIG ile yanıt iyileşir; deksametazon 40 mg × 4 gün / metilprednizolon 1 g × 3 gün; IVIG 1 g/kg 1–2 gün. \"Sürekli infüzyon\" ve \"IVIG 1–3 günde yanıt verir\" ifadeleri kaynakta bu biçimde yok — kaynaktaki ifadelerle değiştirildi."
+      }
     },
     {
       "id": "s14",
@@ -406,13 +471,13 @@
       },
       "dogru": "C",
       "aciklama_kisa": "Steroide bağımlı, ≥3 aydır süren İTP'de ASH 2019 ikinci basamakta TPO-RA'yı önerir; splenektomi tanıdan en az 12 ay sonrasına ertelenir.",
-      "aciklama_detay": "Hasta 3 aydan uzun süredir İTP'lidir (persistan evre) ve kortikosteroide bağımlıdır: yanıt vardır ama doz azaltıldığında kaybolur. Bu, ikinci basamak tedaviye geçiş endikasyonudur; kilo artışı ve hiperglisemi steroid toksisitesinin başladığını gösterir.\n\nASH 2019 bu hastalar için TPO-RA ya da splenektomiyi önerir; TPO-RA'yı rituksimaba, rituksimabı splenektomiye tercih eder ve splenektomi kararının tanıdan en az 12 ay sonrasına ertelenmesini önerir (ilk yılda kendiliğinden remisyon olabilir). Cerrahiden kaçınmak isteyen bu hastada en uygun seçenek TPO-RA'dır. TPO-RA'lar megakaryosit üretimini doğrudan uyarır ve %70–90 yanıt sağlar; bir ajan başarısız olursa diğerine geçişle yeniden yanıt alınabilir.\n\nPratik noktalar: eltrombopag hepatotoksisite izlemi gerektirir ve kalsiyum, demir gibi çok değerlikli katyonlardan (süt ürünleri, antiasit) en az 4 saat ayrı alınır; avatrombopagda besin kısıtlaması yoktur; romiplostim haftalık subkutan verilir. Uzun süreli kullanımda tromboz riski ve kemik iliği retikülin fibrozu izlenir.\n\nİVIG'in etkisi geçicidir ve idame için uygun değildir. Azatiyoprin ve siklosporin, çoklu dirençli hastada sonraki basamak seçenekleridir.",
+      "aciklama_detay": "Hasta 3 aydan uzun süredir İTP'lidir (persistan evre) ve kortikosteroide bağımlıdır: yanıt vardır ama doz azaltıldığında kaybolur. Bu, ikinci basamak tedaviye geçiş endikasyonudur; kilo artışı ve hiperglisemi steroid toksisitesinin başladığını gösterir.\n\nASH 2026 odaklı güncellemesi, kortikosteroid (±IVIG) sonrası ek tedavi gereken erişkinde trombopoietik ajanı GÜÇLÜ öneriyle (orta düzey kanıt) önerir; rituksimab koşullu bir seçenektir. ASH 2019 de ≥3 aydır steroid bağımlı/yanıtsız hastada TPO-RA ile splenektomiyi birlikte, TPO-RA'yı rituksimaba tercih ederek önermişti ve splenektomi için tanıdan en az 12 ay beklenmesi uygundur (ilk yılda remisyon olabilir). Cerrahiden kaçınmak isteyen bu hastada en uygun seçenek TPO-RA'dır; trombopoietik ajanların yanıt oranı randomize çalışmalarda %70–90 bildirilmiştir.\n\nPratik noktalar: eltrombopag günde tek doz oral alınır, karaciğer hastalığı ya da yüksek enzimlerde doz azaltılır/kaçınılır ve hepatotoksisite uyarısı taşır; çok değerlikli katyonlar emilimini azalttığından kalsiyum içeren besin/ilaç ve takviyelerden **en az 2 saat önce ya da 4 saat sonra** alınmalıdır. Avatrombopag besinle alınır, süt ürünü ya da ilaç etkileşimi bildirilmemiştir ve bilinen hepatotoksisitesi yoktur. Romiplostim haftalık subkutan enjeksiyondur. TPO-RA'lar geri dönüşlü kemik iliği fibrozuna yol açabilir ve tromboz riskini artırabilir.\n\nIVIG'in etkisi geçicidir (2–4 hafta) ve idame için uygun değildir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Kalıcı steroid bağımlılığı ikinci basamağa geçiş endikasyonudur; uzun süreli düşük doz steroid toksisiteyi biriktirir.",
-        "B": "YANLIS — Splenektomi ilk 12 ay içinde önerilmez; hasta ayrıca cerrahiden kaçınmak istiyor.",
-        "C": "DOGRU — Steroide bağımlı persistan İTP'de ASH 2019'un önerdiği ikinci basamak tedavi TPO-RA'dır.",
-        "D": "YANLIS — IVIG'in yanıtı 2–4 hafta süren geçici bir yanıttır; idame tedavi olarak kullanılmaz.",
-        "E": "YANLIS — Klasik immünsüpresanlar çoklu dirençli hastada sonraki basamaklarda kullanılır."
+        "A": "YANLIŞ — Kalıcı steroid bağımlılığı ikinci basamağa geçiş endikasyonudur; uzun süreli düşük doz steroid toksisiteyi biriktirir.",
+        "B": "YANLIŞ — Splenektomi ilk 12 ay içinde önerilmez; hasta ayrıca cerrahiden kaçınmak istiyor.",
+        "C": "DOĞRU — Kortikosteroid sonrası ek tedavi gereken erişkinde ASH 2026 trombopoietik ajanı güçlü öneriyle önerir; cerrahiden kaçınmak isteyen bu hastada TPO-RA en uygun seçenektir.",
+        "D": "YANLIŞ — IVIG'in yanıtı 2–4 hafta süren geçici bir yanıttır; idame tedavi olarak kullanılmaz.",
+        "E": "YANLIŞ — Klasik immünsüpresanlar bu basamakta ilk tercih değildir; kaynak kortikosteroid sonrası trombopoietik ajan ya da rituksimabı öne alır."
       },
       "etiketler": [
         "Steroid Bağımlılığı",
@@ -422,27 +487,32 @@
         "ASH 2019"
       ],
       "zorluk": "orta",
-      "kaynak": "ASH 2019 İTP kılavuzu (Neunert ve ark., Blood Adv 2019); Arnold DM, Cuker A. Second-line and subsequent therapies for immune thrombocytopenia (ITP) in adults. UpToDate"
+      "kaynak": "ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269); Arnold DM, Cuker A. Second-line and subsequent therapies for immune thrombocytopenia (ITP) in adults. UpToDate (son güncelleme 2026); Liu XG, Hou Y, Hou M. How we treat primary immune thrombocytopenia in adults. J Hematol Oncol 2023;16:4",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269); Arnold DM, Cuker A. Second-line and subsequent therapies for immune thrombocytopenia (ITP) in adults. UpToDate (son güncelleme 2026); Liu XG, Hou Y, Hou M. How we treat primary immune thrombocytopenia in adults. J Hematol Oncol 2023;16:4",
+        "yontem": "ASH 2026 Öneri 2a: kortikosteroid (±IVIG) sonrası trombopoietik ajan GÜÇLÜ öneri, rituksimab koşullu; ASH 2019 Öneri 7/9 (TPO-RA ya da splenektomi; TPO-RA rituksimaba tercih). UpToDate ikinci basamak: splenektomi için tanıdan ≥12 ay beklenmesi; eltrombopag günlük oral, hepatotoksisite, kalsiyum içeren besin/ilaçtan en az 2 saat önce–4 saat sonra; avatrombopag besinle alınır, süt ürünü/ilaç etkileşimi ve bilinen hepatotoksisite yok; romiplostim haftalık SC; TPO-RA’lar geri dönüşlü kemik iliği fibrozu ve tromboz riski. J Hematol Oncol 2023: trombopoietik ajanların RKÇ yanıt oranı %70–90. Önceki metindeki \"en az 4 saat ayrı\", \"avatrombopagda besin kısıtlaması yoktur\" ve \"retikülin fibrozu\" ifadeleri kaynağa çekildi."
+      }
     },
     {
       "id": "s15",
       "metin": "31 yaşında, 36 haftalık gebe kadın, gebelik öncesinden bilinen İTP ile izlenmektedir. Kanama yakınması yok. Vajinal doğum planlanıyor ve hasta doğumda epidural analjezi istiyor.\n\nTetkikler:\nTrombosit: 38.000/µL (2 hafta önce 45.000/µL)\nKan basıncı: 118/72 mmHg; proteinüri yok\nKaraciğer enzimleri ve LDH: normal\nPeriferik yayma: şistosit yok\n\nBu hastada doğum öncesi en uygun yaklaşım hangisidir?",
       "secenekler": {
-        "A": "IVIG (ya da düşük doz prednizon) ile trombosit sayısının nöraksiyel anestezi için ≥70.000–80.000/µL'ye yükseltilmesi",
+        "A": "IVIG (ya da kortikosteroid) ile trombosit sayısının nöraksiyel anestezi için ≥70.000/µL’ye yükseltilmesi",
         "B": "Hızlı yanıt için eltrombopag başlanması",
-        "C": "Fetal kafa içi kanamayı önlemek için elektif sezaryen planlanması",
-        "D": "Deksametazon 40 mg/gün × 4 gün ile hızlı yanıt sağlanması",
+        "C": "Mevcut trombosit sayısının nöraksiyel girişim için yeterli kabul edilip ek tedavi verilmemesi",
+        "D": "Mikofenolat mofetil başlanması",
         "E": "Rituksimab 375 mg/m² haftalık uygulanması"
       },
       "dogru": "A",
-      "aciklama_kisa": "Gebelikte İTP'de birinci basamak IVIG ya da prednizondur; vajinal doğum için ≥50.000/µL, nöraksiyel anestezi için ≥70.000–80.000/µL hedeflenir, hızlı yanıt gerektiğinde IVIG tercih edilir.",
-      "aciklama_detay": "Kanaması olmayan ve trombosit sayısı 20.000–30.000/µL'nin üzerinde seyreden gebede 36. haftaya kadar izlem yeterlidir; doğum yaklaştığında hedef, planlanan girişime göre belirlenir: vajinal doğum için ≥50.000/µL, spinal/epidural anestezi için epidural hematom riskini azaltmak amacıyla ≥70.000–80.000/µL.\n\nBirinci basamak ajanlar IVIG ve prednizondur. Prednizon plasentada büyük ölçüde inaktive edilir; deksametazon ise plasentayı geçerek fetüsü etkileyebileceğinden gebelikte kaçınılır. Doğuma kısa süre kala hızlı artış gerektiğinde IVIG (1 g/kg, gerekirse tekrarlanır) öne çıkar.\n\nDoğum şekli obstetrik endikasyonlara göre belirlenir; maternal İTP tek başına sezaryen gerekçesi değildir, çünkü sezaryenin fetal kafa içi kanamayı azalttığı gösterilmemiştir. Fetal skalp elektrodu, skalp kan örneklemesi ve vakum gibi girişimlerden kaçınılır; yenidoğanın trombosit sayısı doğumdan sonra izlenir (anneden geçen IgG ile neonatal trombositopeni olabilir).\n\nTPO-RA'lar gebelikte rutin önerilmez; rituksimab fetal B hücre baskılanması nedeniyle tercih edilmez.",
+      "aciklama_kisa": "Gebelikte İTP tedavisi fiilen kortikosteroid ve IVIG ile yürür; doğum için ≥50.000/µL, nöraksiyel girişim için ≥70.000/µL hedeflenir.",
+      "aciklama_detay": "Gebelikte trombosit sayısının 20.000–30.000/µL aralığında stabil seyretmesi çoğu gebelik için güvenli kabul edilir; kanama bulgusu ve planlanmış girişim yoksa bu aralıkta izlem tek başına yeterlidir. Üçüncü trimesterin sonunda, doğum için ≥50.000/µL tercih edilir.\n\nNöraksiyel anestezi ayrı bir eşik ister: 1524 trombositopenik doğumu kapsayan birleşik bir veri setinde trombosit 70–100 × 10⁹/L olan hastalarda epidural hematom riski %0–0,2 olarak kestirilmiştir ve çok disiplinli bir uzlaşı metni, trombosit ≥70 × 10⁹/L olduğunda nöraksiyel girişim sonrası spinal epidural hematom riskinin düşük olmasının muhtemel olduğu sonucuna varmıştır. Trombosit <50 × 10⁹/L olan hastalarda risk artmış kabul edilir.\n\nGebelikte uygulanan İTP tedavileri eşleştirilmiş kohortlarda neredeyse yalnızca kortikosteroidler ve IVIG'dir. TPO-RA'lar gebelikte güvenlilikleri tam olarak ortaya konmadığı için önerilmez; endikasyon dışı kullanıma dair yeni veriler etkinlik ve güvenlilik açısından destekleyici olsa da bunların karmaşık olgulara ve geç gebeliğe ayrılması gerektiği belirtilmektedir. Rituksimabın ve trombopoietik ajanların gebelikte güvenliliği iyi ortaya konmamıştır; mikofenolat mofetil gebelikte kontrendikedir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Gebelikte birinci basamak IVIG/prednizondur; nöraksiyel anestezi için ≥70.000–80.000/µL hedeflenir.",
-        "B": "YANLIS — TPO-RA'lar gebelikte güvenlilik verisi sınırlı olduğundan rutin kullanılmaz; yalnızca dirençli, yaşamı tehdit eden durumlarda tartışılır.",
-        "C": "YANLIS — Doğum şekli obstetrik endikasyona göre seçilir; sezaryen fetal kafa içi kanamayı azaltmaz.",
-        "D": "YANLIS — Deksametazon plasentayı geçer; gebelikte steroid seçimi prednizondur.",
-        "E": "YANLIS — Rituksimabın etkisi yavaştır ve fetal B hücre baskılanmasına yol açabilir; doğum öncesi hazırlıkta yeri yoktur."
+        "A": "DOĞRU — Gebelikte tedavi fiilen kortikosteroid ve IVIG ile yürür; nöraksiyel girişim için ≥70 × 10⁹/L hedeflenir.",
+        "B": "YANLIŞ — TPO-RA’lar gebelikte güvenlilikleri tam ortaya konmadığı için önerilmez; karmaşık olgulara ve geç gebeliğe ayrılır.",
+        "C": "YANLIŞ — 38.000/µL, doğum için tercih edilen ≥50.000/µL eşiğinin ve nöraksiyel girişim için düşük risk kabul edilen ≥70 × 10⁹/L eşiğinin altındadır.",
+        "D": "YANLIŞ — Mikofenolat mofetil gebelikte kontrendikedir.",
+        "E": "YANLIŞ — Rituksimabın gebelikte güvenliliği iyi ortaya konmamıştır ve etkisi yavaş başlar; doğum öncesi hazırlıkta yeri yoktur."
       },
       "etiketler": [
         "Gebelik",
@@ -452,7 +522,12 @@
         "Doğum Yönetimi"
       ],
       "zorluk": "orta",
-      "kaynak": "MediSea Kanonik İçerik — Gebelikte İmmün İTP Yönetimi; ASH 2019 İTP kılavuzu"
+      "kaynak": "Risk-based and individualised management of bleeding and thrombotic events in adults with immune thrombocytopenia (Eur J Haematol); ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Risk-based and individualised management of bleeding and thrombotic events in adults with immune thrombocytopenia (Eur J Haematol); ASH 2026 Guidelines for Adults with Primary Immune Thrombocytopenia (Blood Adv, doi:10.1182/bloodadvances.2026021269)",
+        "yontem": "Risk-based and individualised management (Eur J Haematol): gebelikte 20–30 × 10⁹/L stabil seyir güvenli, doğum için ≥50 × 10⁹/L tercih; 1524 trombositopenik doğumda 70–100 × 10⁹/L için epidural hematom riski %0–0,2, uzlaşı metni ≥70 × 10⁹/L’de riskin düşük olmasının muhtemel olduğunu söylüyor, <50 × 10⁹/L’de risk artmış; gebelikte tedaviler neredeyse yalnızca kortikosteroid ve IVIG, TPO-RA önerilmiyor. ASH 2026: rituksimab ve trombopoietik ajanların gebelikte güvenliliği iyi ortaya konmamış, MMF gebelikte kontrendike. Önceki kurgudaki \"≥70.000–80.000\" üst eşiği, deksametazonun plasentayı geçmesi, sezaryenin fetal kafa içi kanamayı azaltmaması, fetal skalp elektrodu ve yenidoğan izlemi iddiaları ile \"MediSea Kanonik İçerik\" atfı klasördeki kaynaklarda yok — şıklar ve açıklama yalnızca kaynaktaki ifadelerle yeniden kuruldu."
+      }
     }
   ]
 }
