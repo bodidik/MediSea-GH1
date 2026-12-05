@@ -16,13 +16,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "Olguların %1-5'inde Philadelphia kromozomu konvansiyonel karyotipte görülmez (kriptik/varyant translokasyon); tanı FISH veya kantitatif RT-PCR ile BCR::ABL1 füzyonunun gösterilmesine dayanır.",
-      "aciklama_detay": "Kronik miyeloid lösemi tanısı için BCR::ABL1 füzyonunun gösterilmesi şarttır; t(9;22)(q34;q11) klasik sitogenetik karşılığıdır ancak olguların yaklaşık %1-5'inde füzyon kriptiktir — karmaşık veya maskelenmiş translokasyonlar nedeniyle bantlama yöntemiyle saptanamaz. Bu nedenle klinik ve hematolojik tablo uyumluyken karyotip negatifse tanı FISH veya kantitatif RT-PCR ile aranır; RT-PCR aynı zamanda transkript tipini (e13a2/e14a2 → p210, e1a2 → p190, e19a2 → p230) belirler ve bu bilgi hem izlemin hangi ölçekte yapılacağını hem de tedavisiz remisyon adaylığını etkiler. Bazofili, tüm olgunlaşma evrelerinde granülositoz ve splenomegali klasik üçlüdür ama tanısal değildir; lökosit alkalen fosfataz skoru tarihsel bir testtir ve moleküler tanının yerini almaz. Ayırıcı tanıda BCR::ABL1 negatif tablolar (kronik nötrofilik lösemide CSF3R T618I, atipik kronik miyeloid lösemide SETBP1/ETNK1) ancak füzyon dışlandıktan sonra gündeme gelir.",
+      "aciklama_detay": "KML tanısı Philadelphia (Ph) kromozomunun ve/veya BCR::ABL1'in gösterilmesini gerektirir; BCR::ABL1 her olguda vardır. Ph kromozomu hastaların %90'ından fazlasında saptanır; bir kısmında t(9;14;22) gibi karmaşık translokasyonlar Ph'yi maskeler, bir kısmında da rutin sitogenetikle görülemeyen kriptik yeniden düzenlenmeler vardır. Büyük bir prospektif çalışmada hastaların %15'inde sitogenetik analizde Ph yoktu; bunların bir kısmında BCR::ABL1 metafaz/interfaz FISH ya da RT-PCR ile gösterildi.\n\nUpToDate: KML'den güçlü klinik kuşku varsa karyotip tek başına tanıyı dışlamaya yetmez; bu durumda BCR::ABL1 için FISH zorunludur. BCR::ABL1 RT-PCR ya da FISH ile gösterilebilir. Ticari laboratuvarların RT-PCR testleri çoğunlukla yalnız p210 ve p190 varyantlarını saptar; RT-PCR negatifse füzyon FISH ile dışlanmalıdır. Tanıda kalitatif PCR transkript tipini de belirler.\n\nAyırıcı tanıda BCR::ABL1 negatif tablolar ancak füzyon dışlandıktan sonra düşünülür: kronik nötrofilik lösemide olguların %60'ından fazlasında CSF3R mutasyonu vardır; atipik KML BCR::ABL1 taşımaz. KML'de mutlak bazofili evrensel bir bulgudur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Normal karyotip füzyonu dışlamaz; kriptik olgular FISH/RT-PCR ile yakalanır.",
-        "B": "DOGRU — Kriptik BCR::ABL1 için FISH veya kantitatif RT-PCR yapılmalıdır.",
-        "C": "YANLIS — Lökosit alkalen fosfataz skoru tarihsel bir göstergedir; moleküler doğrulama şarttır.",
-        "D": "YANLIS — Tanı konmadan hedefe yönelik tedavi başlanması ve yanıtla geriye dönük tanı kabul edilemez.",
-        "E": "YANLIS — Kronik nötrofilik lösemi ancak BCR::ABL1 negatifliği gösterildikten sonra düşünülür; ayrıca bazofili ve bu tablo füzyonu güçlü biçimde düşündürür."
+        "A": "YANLIŞ — Normal karyotip KML'yi dışlamaz; kriptik ya da maskelenmiş yeniden düzenlenmeler FISH/RT-PCR ile yakalanır.",
+        "B": "DOĞRU — Güçlü klinik kuşkuda karyotip negatifse BCR::ABL1 için FISH zorunludur; RT-PCR da kullanılabilir.",
+        "C": "YANLIŞ — Tanı BCR::ABL1'in gösterilmesine dayanır; lökosit alkalen fosfataz skoru tanıyı doğrulamaz.",
+        "D": "YANLIŞ — Tanı konmadan hedefe yönelik tedavi başlanması ve yanıtla geriye dönük tanı kabul edilemez.",
+        "E": "YANLIŞ — Kronik nötrofilik lösemi ancak BCR::ABL1 dışlandıktan sonra düşünülür; bazofili KML'nin evrensel bulgusudur."
       },
       "etiketler": [
         "BCR::ABL1",
@@ -32,7 +32,12 @@
         "Tanı"
       ],
       "zorluk": "orta",
-      "kaynak": "Cross ve ark. Leukemia 2023 (European LeukemiaNet laboratuvar önerileri)"
+      "kaynak": "Chronic myeloid leukemia: Pathogenesis, clinical manifestations, and diagnosis. UpToDate (son güncelleme 23 Nis 2025); Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate DX: 'In patients with a high clinical suspicion of CML, karyotyping alone is not adequate to exclude the diagnosis of CML. FISH for BCR::ABL1 is mandatory in such cases'; 'Others have cryptic translocations of 9q34 and 22q11.2 that cannot be identified by routine cytogenetics'; 'if a patient with suspected CML is negative for BCR::ABL1 by RT-PCR… exclude… by FISH'",
+        "yontem": "Drive KML klasöründeki UpToDate metnine karşı okundu; kaynakta olmayan '%1–5 kriptik' sayısı kaynağın oranlarıyla (Ph >%90, prospektif çalışmada %15 Ph-negatif), LAP skoru 'tarihsel test' ve tedavisiz remisyon adaylığı cümleleri çıkarıldı; SETBP1/ETNK1 kaynakta yok, çıkarıldı; doğrulanamayan Cross 2023 künyesi UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s2",
@@ -46,13 +51,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "WHO 2022 akselere fazı kaldırmış ve hastalığı kronik faz ile blastik faz olarak ikiye indirmiştir; ICC 2022 ise %10-19 blast eşiğiyle akselere fazı korumuştur — aynı hasta iki sistemde farklı adlandırılır.",
-      "aciklama_detay": "İki güncel sınıflama bu noktada ayrışır ve ayrışmanın nedeni tedavi çağının değişmesidir. Tirozin kinaz inhibitörleri öncesinde akselere faz, blastik krize geçişin habercisi olarak bağımsız prognostik anlam taşıyordu; günümüzde etkin tedavi altındaki hastalarda bu ara kategorinin ayırt edici gücü zayıflamıştır. WHO 2022 bu gerekçeyle akselere fazı kaldırmış, yalnızca kronik faz (blastik faz ölçütlerini karşılamayan hastalık; blast <%20) ve blastik faz (≥%20 blast veya miyeloid sarkom) tanımlarını bırakmıştır; %10-19 blast, kronik faz içinde yüksek risk özelliği olarak not edilir. ICC 2022 ise %10-19 blast aralığını akselere faz olarak korumaya devam etmiştir. Pratik sonuç: %14 blast oranı olan bir hasta WHO'ya göre kronik faz, ICC'ye göre akselere fazdır. Bu ayrım kâğıt üstünde kalmaz — dirençli hastalık tanımı, allojenik nakil zamanlaması ve çalışma kayıt ölçütleri hangi sistemin kullanıldığına göre değişebilir; bu nedenle raporlarda hangi sınıflamanın esas alındığı açıkça belirtilmelidir. Blastik faz her iki sistemde ortaktır: ≥%20 blast veya ekstramedüller blastik proliferasyon (miyeloid sarkom).",
+      "aciklama_detay": "KML tanı ölçütleri ICC ve WHO 5. baskıda (WHO5) aynıdır; ancak hastalık fazlarının sınıflaması farklıdır.\n\nICC üç faz tanımlar: kronik faz (ileri evre bulgusu yok); akselere faz (en az biri: kanda ya da ilikte %10–19 blast, kanda ≥%20 bazofil, Ph-pozitif hücrelerde ek kromozom anormallikleri — ikinci Ph, trizomi 8, izokromozom 17q, trizomi 19, kompleks karyotip ya da 3q26.2 anormallikleri); blastik faz (en az biri: ≥%20 blast, miyeloid sarkom, immünofenotiple doğrulanmış >%5 lenfoblast).\n\nWHO5 iki faz tanımlar ve akselere fazı kaldırmıştır: kronik faz (blastik faz bulgusu yok) ve blastik faz (≥%20 blast, miyeloid sarkom ya da eşiği tanımlanmamış artmış lenfoblast).\n\nAvrupa LeukemiaNet (ELN) ölçütleri ICC'ye benzer, yalnız blast ölçütü farklıdır (%15–29 blast ya da blast + promiyelosit >%30). Bu nedenle %14 blast oranı ICC'ye göre akselere faz, WHO5'e göre kronik fazdır; ELN'ye göre akselere faz ölçütünü karşılamaz. Raporda hangi sınıflamanın kullanıldığı belirtilmelidir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Blastik faz eşiği her iki sistemde ≥%20 blasttır.",
-        "B": "YANLIS — Akselere faz tanımı yalnızca ICC 2022'de korunmuştur.",
-        "C": "YANLIS — Akselere fazı kaldıran WHO 2022'dir; ICC bu kategoriyi sürdürmektedir.",
-        "D": "DOGRU — WHO 2022'de kronik faz, ICC 2022'de akselere faz olarak sınıflanır.",
-        "E": "YANLIS — Blast oranı faz tanımının temel ölçütüdür; ek anormallikler ilave prognostik bilgi verir."
+        "A": "YANLIŞ — Blastik faz eşiği her iki sistemde ≥%20 blasttır.",
+        "B": "YANLIŞ — Akselere faz yalnız ICC'de korunmuştur; WHO5 bu kategoriyi kaldırmıştır.",
+        "C": "YANLIŞ — Akselere fazı kaldıran WHO5'tir; ICC bu kategoriyi sürdürür.",
+        "D": "DOĞRU — WHO5'te kronik faz, ICC'de (%10–19 blast) akselere faz.",
+        "E": "YANLIŞ — Blast oranı faz tanımının temel ölçütüdür; ek kromozom anormallikleri ICC'de ayrı bir akselere faz ölçütüdür."
       },
       "etiketler": [
         "WHO 2022",
@@ -62,7 +67,12 @@
         "Sınıflama"
       ],
       "zorluk": "orta",
-      "kaynak": "Konu anlatımı (MediSea premium); Apperley ve ark. Leukemia 2025 (European LeukemiaNet önerileri)"
+      "kaynak": "Chronic myeloid leukemia: Pathogenesis, clinical manifestations, and diagnosis. UpToDate (son güncelleme 23 Nis 2025); Accelerated phase chronic myeloid leukemia: Diagnosis and treatment. UpToDate (son güncelleme 15 Ara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate DX: 'Diagnostic criteria for CML are the same in the ICC and WHO5… but the classification of disease phase differs'; ICC AP 'Blasts 10 to 19 percent in blood or marrow'; 'WHO5 categories — Two phases of CML are defined by WHO5; AP was eliminated'; UpToDate AP: ELN 'blasts 15 to 29 percent'",
+        "yontem": "kaynak metnine karşı okundu; kaynakta olmayan '%10–19 blast WHO'da yüksek risk özelliği olarak not edilir' ve 'dirençli hastalık tanımı ile nakil zamanlaması sınıflamaya göre değişir' cümleleri çıkarıldı; ELN farkı eklendi; doğrulanamayan konu anlatımı/Apperley 2025 atfı UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s3",
@@ -76,13 +86,13 @@
       },
       "dogru": "A",
       "aciklama_kisa": "Tirozin kinaz inhibitörü çağında önerilen skor ELTS'tir: yaş, dalak boyutu, periferik blast yüzdesi ve trombosit sayısını kullanır; yaşın olumsuz ağırlığı Sokal'a göre belirgin biçimde daha azdır.",
-      "aciklama_detay": "Sokal ve Hasford skorları interferon ve kemoterapi dönemlerinin verilerinden türetilmişti; bu kohortlarda ileri yaş güçlü bir olumsuz belirteçti. Tirozin kinaz inhibitörleriyle tedavi edilen hastalardan türetilen ELTS (EUTOS Long-Term Survival) skoru ise hastalığa özgü ölümü hedef alır ve aynı dört değişkeni (yaş, kosta kenarını geçen dalak boyutu, periferik kanda blast yüzdesi, trombosit sayısı) kullanmasına karşın yaşa çok daha küçük bir ağırlık verir. Bunun klinik sonucu somuttur: Sokal'a göre yüksek riskli görünen yaşlı hastaların önemli bir kısmı ELTS'e göre düşük risk grubuna düşer ve gereksiz tedavi yoğunlaştırmasından korunur. Güncel öneri, başlangıç risk değerlendirmesinin ELTS ile yapılmasıdır; ek sitogenetik anormalliklerin (yüksek riskli ek anormallikler) varlığı bağımsız olumsuz bilgi ekler. IPSS-R miyelodisplastik sendromlara, IPSET-Tromboz esansiyel trombositemiye özgü skorlardır.",
+      "aciklama_detay": "Sokal, Euro (Hasford), EUTOS ve ELTS skorlarının hepsi KML prognozu için geçerlidir. Sokal ve Hasford skorları, TKİ'nin rutin kullanımından önce tedavi edilen hastaları da içeren veri setlerinden türetilmiştir; Hasford, Sokal'ın klinik özelliklerine eozinofili ve bazofiliyi ekler. ELTS ise TKİ ile tedavi edilen hastaların sağkalım verisinden türetilmiştir ve KML'ye bağlı ölüm olasılığını en iyi ayırt eden skordur. ELTS yaş, dalak boyutu, periferik kan blast yüzdesi ve trombosit sayısına dayanır. Conn's Current Therapy 2026'ya göre eski sitotoksik dönem skorlarıyla (Sokal) karşılaştırıldığında ELTS'te yaşın olumsuz etkisi aynı ölçüde değildir.\n\nSokal, Hasford ve ELTS hastaları düşük, orta ve yüksek risk olarak üçe ayırır. UpToDate ELTS skorunu tercih eder. IPSS-R miyelodisplastik sendromlara, IPSET-Tromboz esansiyel trombositemiye özgü skorlardır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — ELTS skoru; yaş, dalak boyutu, blast yüzdesi ve trombosit sayısı; yaşın ağırlığı daha azdır.",
-        "B": "YANLIS — Sokal skoru tirozin kinaz inhibitörü öncesi dönemden türemiştir; ELTS'ten türetim farkı tam tersidir.",
-        "C": "YANLIS — IPSS-R miyelodisplastik sendromların risk skorudur.",
-        "D": "YANLIS — Revize IPSET-Tromboz esansiyel trombositemide trombotik risk skorudur.",
-        "E": "YANLIS — Hasford skoru daha fazla değişken içerir ve güncel önerilerde ELTS'in yerini almamıştır."
+        "A": "DOĞRU — ELTS: yaş, dalak boyutu, blast yüzdesi ve trombosit sayısı; TKİ dönemi verisinden türetildi, yaşın olumsuz etkisi daha azdır.",
+        "B": "YANLIŞ — Sokal skoru TKİ öncesi dönem verilerini içeren setlerden türetilmiştir.",
+        "C": "YANLIŞ — IPSS-R miyelodisplastik sendromların risk skorudur.",
+        "D": "YANLIŞ — Revize IPSET-Tromboz esansiyel trombositemide trombotik risk skorudur.",
+        "E": "YANLIŞ — Hasford skoru Sokal'ın klinik özelliklerine eozinofili ve bazofiliyi ekler; yalnız lökosit ve hemoglobine dayanmaz."
       },
       "etiketler": [
         "ELTS Skoru",
@@ -92,7 +102,12 @@
         "Yeni Tanı"
       ],
       "zorluk": "kolay",
-      "kaynak": "Apperley ve ark. Leukemia 2025; Iezza ve ark. Cells 2023"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Chronic myeloid leukemia: Pathogenesis, clinical manifestations, and diagnosis. UpToDate (son güncelleme 23 Nis 2025); Rana J, Isaac D. Chronic Leukemias. Conn's Current Therapy 2026:454-460 (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP: 'The ELTS model was derived from survival data that reflected treatment of CML with TKIs, and it provides the best discrimination for the probability of CML-specific death'; DX: 'based on age, spleen size, peripheral blood blast count, and platelet count'; Conn 2026: 'age does not hold such a negative impact in the scoring'",
+        "yontem": "kaynak metinlerine karşı okundu; 'Sokal'a göre yüksek riskli yaşlıların önemli kısmı ELTS'de düşük riske düşer' ve 'yüksek riskli ek anormallikler bağımsız bilgi ekler' cümleleri kaynakta yok, çıkarıldı; E şıkkı gerekçesi Hasford'un kaynaktaki tanımına bağlandı"
+      }
     },
     {
       "id": "s4",
@@ -106,13 +121,13 @@
       },
       "dogru": "C",
       "aciklama_kisa": "6. ayda uluslararası ölçekte BCR::ABL1 >%10 olması tedavi başarısızlığıdır; uyum ve ilaç etkileşimleri doğrulandıktan sonra kinaz alanı mutasyon analizi yapılır ve etkili başka bir tirozin kinaz inhibitörüne geçilir.",
-      "aciklama_detay": "Moleküler izlem eşikleri karar noktalarıdır: 3. ayda uluslararası ölçekte ≤%10, 6. ayda ≤%1, 12. ayda ≤%0.1 (major moleküler yanıt) optimal kabul edilir. 3. ayda >%10 bir uyarıdır ve öncelikle uyum ile ilaç etkileşimleri sorgulanır; 6. ayda hâlâ >%10 olması ise başarısızlık tanımına girer ve tedavi değişikliği gerektirir. Değişiklik öncesinde iki şey yapılır: (1) gerçek nedenin direnç mi uyumsuzluk/etkileşim mi olduğu doğrulanır, (2) BCR::ABL1 kinaz alanı mutasyon analizi istenir — çünkü saptanan mutasyon sonraki ajanın seçimini doğrudan belirler (örneğin T315I varlığında ikinci kuşak ajanlar etkisizdir). Sonrasında ikinci kuşak bir inhibitöre (dasatinib, nilotinib, bosutinib) veya mutasyon profiline göre daha ileri bir ajana geçilir. İmatinib dozunu yükseltmek sınırlı ve geçici yanıt sağlar, günümüzde tercih edilen strateji değildir. Allojenik nakil, kronik fazda ancak birden fazla etkili ajan tükendikten sonra veya blastik fazda gündeme gelir.",
+      "aciklama_detay": "UpToDate'teki ELN yanıt tablosuna göre (birinci basamak TKİ): optimal yanıt 3. ayda BCR::ABL1 ≤%10, 6. ayda <%1, 12. ayda ≤%0,1; uyarı 3. ayda >%10, 6. ayda %1–10, 12. ayda >%0,1–1; başarısızlık 3. ayda tam hematolojik yanıt olmaması, 6. ayda >%10, 12. ayda >%1. Bu hastada 6. ay değeri %14 olduğundan tablo başarısızlıktır ve tedavi değişikliği önerilir.\n\nBeklenen yanıta ulaşamayan hastada önce tedaviye uyum ve olası ilaç etkileşimleri değerlendirilir; yanıt kaybı tedavi değiştirmeden önce tekrar ölçümle doğrulanır. Açık bir neden olmadan (doz kesintisi, uyumsuzluk) yükselen ya da hedefe ulaşmayan değerde TKİ değiştirilir ve ek kromozom anormallikleri için kromozom bantlama ile kinaz alanı mutasyon analizi yapılır; ikinci basamak ajan mutasyona, toksisiteye ve eşlik eden hastalıklara göre seçilir. T315I imatinib, dasatinib, nilotinib ve bosutinibe dirençlidir.\n\nİmatinib 400 mg'a direnç gelişen hastada doz 600–800 mg'a çıkarılabilir; ancak UpToDate, eşlik eden hastalıklar engel olmadıkça ikinci kuşak bir TKİ ya da asiminibi tercih eder. Kronik fazda ilk basamak sonrası seçenekler varken allojenik nakil önerilmez.",
       "secenekAciklamalari": {
-        "A": "YANLIS — 6. ayda optimal yanıt ≤%1'dir; %14 optimal değildir.",
-        "B": "YANLIS — Bu değer uyarı değil başarısızlık aralığındadır; beklemek yanıt kaybını derinleştirir.",
-        "C": "DOGRU — Başarısızlık; mutasyon analizi sonrası etkili başka bir tirozin kinaz inhibitörüne geçilir.",
-        "D": "YANLIS — Doz yükseltme sınırlı fayda sağlar; günümüzde kuşak değişimi tercih edilir.",
-        "E": "YANLIS — Kronik fazda nakil, etkili ilaç seçenekleri tükendikten sonra düşünülür."
+        "A": "YANLIŞ — 6. ayda optimal yanıt <%1'dir; %14 başarısızlık aralığındadır.",
+        "B": "YANLIŞ — 6. ayda >%10 uyarı değil başarısızlıktır; tedavi değişikliği önerilir.",
+        "C": "DOĞRU — Başarısızlık; uyum ve etkileşimler değerlendirilip mutasyon analizi yapılır ve ikinci kuşak TKİ'ye geçilir.",
+        "D": "YANLIŞ — Doz 600–800 mg'a çıkarılabilir, ancak eşlik eden hastalıklar engel olmadıkça ikinci kuşak TKİ ya da asiminib tercih edilir.",
+        "E": "YANLIŞ — Etkili TKİ seçenekleri varken kronik fazda doğrudan nakil önerilmez."
       },
       "etiketler": [
         "Moleküler İzlem",
@@ -122,7 +137,12 @@
         "Kuşak Değişimi"
       ],
       "zorluk": "orta",
-      "kaynak": "Apperley ve ark. Leukemia 2025; Hochhaus ve ark. Leukemia 2020"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Treatment of chronic phase chronic myeloid leukemia after failure of the initial tyrosine kinase inhibitor. UpToDate (son güncelleme 28 May 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP Tablo 6: 6. ay 'Failure… BCR-ABL1 >10 percent'; 'Patients who fail to achieve or sustain the expected response should be evaluated for adherence to treatment and possible drug interactions'; 'kinase domain mutation analysis'; UpToDate L2: 'the dose can be increased to 600 mg or 800 mg… However, we generally favor a 2G TKI or asciminib'",
+        "yontem": "UpToDate metinlerine karşı okundu; 12. ay optimal eşiği tabloya göre yazıldı (≤%0,1), 'doz artışı geçici yanıt sağlar' yerine kaynağın tercihi yazıldı; doğrulanamayan Apperley 2025/Hochhaus 2020 künyeleri UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s5",
@@ -136,13 +156,13 @@
       },
       "dogru": "E",
       "aciklama_kisa": "Dasatinibin çözünürlüğü pH'ya bağımlıdır ve emilimi asidik ortam gerektirir; proton pompası inhibitörleri mide pH'sını yükselterek ilaç maruziyetini belirgin biçimde azaltır ve yanıt kaybına yol açar.",
-      "aciklama_detay": "Yanıt kaybının ayırıcı tanısında ilk sırada uyumsuzluk ve ilaç etkileşimleri gelir; direnç mutasyonu bunlar dışlandıktan sonra aranır. Dasatinib zayıf bazik bir moleküldür ve çözünürlüğü asidik pH'da belirgin şekilde yüksektir; bu nedenle proton pompası inhibitörleriyle birlikte kullanıldığında maruziyet (eğri altındaki alan) ciddi biçimde düşer ve bu etkileşim klinik yanıt kaybına dönüşebilir. Pratik yönetim: proton pompası inhibitörlerinden kaçınmak, gerekiyorsa antasit kullanmak ve antasidi dasatinibden en az 2 saat ayırmak; alternatif olarak asit baskılamasından etkilenmeyen bir tirozin kinaz inhibitörüne geçmek. Benzer bir tuzak nilotinibde gıdadır (yemekle alınırsa maruziyet artar, aç karnına alınması ve alım öncesi/sonrası saat kuralına uyulması gerekir). Ayrıca güçlü CYP3A4 indükleyicileri (rifampisin, karbamazepin, St. John's wort) tüm bu ajanların düzeyini düşürür, güçlü inhibitörler (azol grubu antifungaller, klaritromisin) yükseltir. Mutasyon analizi elbette istenir, ancak düzeltilebilir bir maruziyet sorunu varken doğrudan mutasyona atfetmek erken bir sonuçtur.",
+      "aciklama_detay": "Beklenen yanıtı sürdüremeyen hastada önce tedaviye uyum ve olası ilaç etkileşimleri değerlendirilir; yanıt kaybı tedavi değişikliğinden önce tekrar ölçümle doğrulanır.\n\nDasatinib asidik ortamda en iyi emilir; bu nedenle proton pompası inhibitörlerinden kaçınılmalıdır (UpToDate blastik faz). UpToDate kronik faz konusuna göre dasatinib antasitler, H2 antihistaminikleri ve proton pompası inhibitörleriyle birlikte alınmamalıdır; uzun süreli PPİ gereken hastada dasatinib ve nilotinibden kaçınılır. Mide asidi pH'sından etkilenmeyen bir dasatinib formülasyonu da vardır ve omeprazol ya da H2 reseptör antagonistleriyle (ör. famotidin) birlikte kullanılabilir.\n\nBenzer emilim tuzakları: nilotinibin emilimi gıdayla artar, bu nedenle her dozdan ≥2 saat önce ve ≥1 saat sonra yemek yenmemelidir. Güçlü CYP3A4 indükleyicileri ve inhibitörleri ile St. John's wort da dasatinible birlikte kullanılmamalıdır.\n\nBu hastada düzeltilebilir bir maruziyet sorunu (PPİ) vardır; yanıt kaybı açık bir nedene bağlanamazsa kinaz alanı mutasyon analizi yapılır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Omeprazol bir enzim indükleyicisi değildir; mekanizma metabolizma hızlanması değil emilim azalmasıdır.",
-        "B": "YANLIS — Mutasyon araştırılmalıdır ancak düzeltilebilir bir etkileşim varken kesin atıf yapılamaz.",
-        "C": "YANLIS — Etkileşim plazma düzeyini yükseltmez, DÜŞÜRÜR.",
-        "D": "YANLIS — Etkileşim iyi tanımlanmıştır ve yanıt kaybını açıklayabilir.",
-        "E": "DOGRU — Asit baskılaması dasatinibin emilimini azaltır ve ilaç maruziyetini düşürür."
+        "A": "YANLIŞ — Mekanizma karaciğer metabolizmasının hızlanması değil, asit baskılanmasıyla emilimin azalmasıdır.",
+        "B": "YANLIŞ — Mutasyon analizi düşünülür, ancak düzeltilebilir bir etkileşim varken yanıt kaybı kesin olarak mutasyona bağlanamaz.",
+        "C": "YANLIŞ — PPİ dasatinibin emilimini azaltır, plazma düzeyini yükseltmez.",
+        "D": "YANLIŞ — PPİ ile dasatinib etkileşimi iyi tanımlanmıştır; kılavuz bu birlikte kullanımdan kaçınmayı önerir.",
+        "E": "DOĞRU — Dasatinib asidik ortamda en iyi emilir; PPİ mide pH'sını yükselterek emilimi ve maruziyeti azaltır."
       },
       "etiketler": [
         "Dasatinib",
@@ -152,27 +172,32 @@
         "Emilim"
       ],
       "zorluk": "orta",
-      "kaynak": "Konu anlatımı (MediSea premium); Kantarjian ve ark. Cancer 2025"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Chronic myeloid leukemia-blast phase: Diagnosis and treatment. UpToDate (son güncelleme 4 Kas 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate BP: 'The drug is best absorbed in an acid milieu, so proton-pump inhibitors should be avoided'; UpToDate CP: 'It should not be taken with… antacids, H2 antihistamines, or proton pump inhibitors (PPIs). A formulation unaffected by gastric acid pH is available'; nilotinib 'avoid food ≥2 hours before and ≥1 hour after each dose'",
+        "yontem": "UpToDate metinlerine karşı okundu; kaynakta olmayan 'antasidi en az 2 saat ayır' önerisi kaynağın 'antasitle birlikte alınmamalı' ifadesine çevrildi; 'zayıf baz/eğri altı alan' ayrıntısı ve CYP3A4 ilaç listesi çıkarıldı; doğrulanamayan Kantarjian 2025 künyesi UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s6",
       "metin": "İmatinib ve ardından dasatinib ile tedavi edilen, iki ajanla da yanıt kaybı gelişen hastada BCR::ABL1 kinaz alanı dizi analizinde T315I mutasyonu saptanıyor. Hasta 46 yaşında, kardiyovasküler risk faktörü yok, kronik fazda.\n\nEn uygun tedavi seçeneği hangisidir?",
       "secenekler": {
         "A": "Bosutinib; T315I mutasyonunda en etkili ikinci kuşak ajandır.",
-        "B": "T315I'ye etkili bir ajana geçilmelidir: ponatinib (arteriyel/venöz tromboz riski gözetilerek) veya miristoil cebine bağlanan asiminib; eş zamanlı olarak allojenik nakil için değerlendirme yapılmalıdır.",
+        "B": "T315I'ye etkili bir ajana geçilmelidir: ponatinib (arteriyel tromboz ve karaciğer toksisitesi riski gözetilerek) veya miristoil bölgesine bağlanan asiminib (T315I için daha yüksek doz).",
         "C": "İmatinib dozu 800 mg/güne yükseltilmelidir.",
         "D": "Nilotinibe geçilmelidir; T315I bu ajanla duyarlılığı korur.",
         "E": "Hidroksiüre ile sitoredüksiyon yeterlidir; hedefe yönelik tedavi seçeneği kalmamıştır."
       },
       "dogru": "B",
       "aciklama_kisa": "T315I 'kapı bekçisi' mutasyonu birinci ve ikinci kuşak ajanların tümüne direnç verir; etkili seçenekler ponatinib (vasküler oklüzif olay riski nedeniyle dikkatli doz ve risk değerlendirmesi ile) ve allosterik asiminibdir, eş zamanlı nakil değerlendirmesi yapılır.",
-      "aciklama_detay": "T315I, ABL1 kinaz alanının ATP bağlanma cebindeki 'kapı bekçisi' (gatekeeper) kalıntısını değiştirir; imatinib, dasatinib, nilotinib ve bosutinibin tümü bu değişiklik karşısında etkisizdir. İki yol açıktır. Ponatinib, T315I dahil geniş mutasyon spektrumuna etkili üçüncü kuşak bir inhibitördür; ancak arteriyel ve venöz oklüzif olaylar (miyokard enfarktüsü, inme, periferik arter hastalığı) açısından belirgin risk taşır, bu nedenle kardiyovasküler risk değerlendirmesi, kan basıncı ve lipid kontrolü ile yanıta göre doz azaltma stratejileri kullanılır. Asiminib ise klasik ATP cebi yerine ABL1'in MİRİSTOİL CEBİNE bağlanan allosterik (STAMP) bir inhibitördür; farklı bağlanma yeri sayesinde ATP cebi mutasyonlarından etkilenmez ve T315I taşıyan olgularda etkilidir (bu mutasyon için daha yüksek doz kullanılır). Her iki yol izlenirken, birden fazla ajana direnç gelişmiş genç bir hastada allojenik nakil için donör taraması eş zamanlı başlatılır — zaman kazanmak sonraki basamakta kritik olabilir.",
+      "aciklama_detay": "UpToDate: T315I mutasyonu imatinib, dasatinib, nilotinib ve bosutinibe dirençlidir. T315I'li kronik faz KML'de diğer TKİ'ler ya da allojenik nakil yerine ponatinib veya asiminib önerilir (Grade 2C); ikisi de allojenik nakilden daha az toksiktir ve seçim toksisite ile eşlik eden hastalıklara göre yapılır.\n\n• Ponatinib üçüncü kuşak bir TKİ'dir, T315I dahil birçok kinaz alanı mutasyonuna etkilidir. Önemli kardiyovasküler yan etkiler ve hepatotoksisite taşır; prospektüste arteriyel tromboz ve karaciğer toksisitesi için kutulu uyarı vardır. Başlangıç dozu 45 mg'dır, yan etkileri azaltmak için genellikle en düşük etkili doza indirilir (OPTIC). PACE çalışmasında T315I'li kronik faz hastalarında majör sitogenetik yanıt %72'ydi.\n• Asiminib miristoil bölgesine bağlanan allosterik bir BCR::ABL1 inhibitörüdür; T315I dahil çeşitli mutasyonlara etkilidir. T315I'de doz günde iki kez 200 mg'dır, diğer mutasyonlardaki dozdan yüksektir. T315I'de uzun dönem sonuç verisi sınırlıdır.\n\nRetrospektif bir analizde T315I'li hastalarda ponatinib allojenik nakle göre 48. ayda daha iyi sağkalımla ilişkiliydi.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Bosutinib T315I'de etkisizdir.",
-        "B": "DOGRU — Ponatinib veya asiminib; eş zamanlı allojenik nakil değerlendirmesi.",
-        "C": "YANLIS — Doz yükseltmek T315I direncini aşmaz.",
-        "D": "YANLIS — Nilotinib de T315I karşısında etkisizdir.",
-        "E": "YANLIS — Hedefe yönelik seçenekler tükenmemiştir; ponatinib ve asiminib etkilidir."
+        "A": "YANLIŞ — Bosutinib T315I karşısında etkisizdir.",
+        "B": "DOĞRU — T315I'de ponatinib ya da (yüksek doz) asiminib önerilir; seçim toksisite ve eşlik eden hastalıklara göre yapılır.",
+        "C": "YANLIŞ — İmatinib T315I'ye dirençlidir; doz artışı bu direnci aşmaz.",
+        "D": "YANLIŞ — Nilotinib de T315I karşısında etkisizdir.",
+        "E": "YANLIŞ — Hedefe yönelik seçenekler tükenmemiştir; ponatinib ve asiminib etkilidir."
       },
       "etiketler": [
         "T315I",
@@ -182,7 +207,12 @@
         "Allojenik Nakil"
       ],
       "zorluk": "zor",
-      "kaynak": "Cruz-Rodriguez & Deininger Blood 2025; Costa ve ark. Future Oncol 2025"
+      "kaynak": "Treatment of chronic phase chronic myeloid leukemia after failure of the initial tyrosine kinase inhibitor. UpToDate (son güncelleme 28 May 2025); Overview of the treatment of chronic myeloid leukemia. UpToDate (son güncelleme 3 Kas 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate L2: 'For CP CML with the BCR::ABL1 T315I mutation, we suggest either ponatinib or asciminib rather than other TKIs or allogeneic HCT… the T315I mutation is resistant to imatinib, dasatinib, nilotinib, and bosutinib'; 'We treat with asciminib 200 mg twice daily'; ponatinib 'boxed warning about the significant risk of arterial thrombosis and liver toxicity'",
+        "yontem": "UpToDate metnine karşı okundu; doğru şıktaki 'eş zamanlı allojenik nakil değerlendirmesi' kaynakta yok — kaynak T315I'de ponatinib/asiminibi nakle tercih ediyor; şıktan çıkarıldı; ponatinib riski kaynağa göre (arteriyel tromboz + hepatotoksisite) yazıldı; doğrulanamayan Cruz-Rodriguez 2025/Costa 2025 künyeleri UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s7",
@@ -196,13 +226,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Asiminib, ABL1'in miristoil cebine bağlanarak kinazı otoinhibe (inaktif) konformasyonda kilitleyen allosterik bir inhibitördür; ATP cebine bağlanmadığı için o bölgedeki direnç mutasyonlarından etkilenmez.",
-      "aciklama_detay": "Normal ABL1'de N-terminal miristoil grubu, kinaz alanındaki bir cebe girerek proteini otoinhibe konformasyonda tutar. BCR::ABL1 füzyonunda bu N-terminal bölge kaybolduğu için otoinhibisyon ortadan kalkar ve kinaz sürekli aktif hale gelir. Asiminib boş kalan bu miristoil cebine bağlanır ve otoinhibe konformasyonu farmakolojik olarak yeniden kurar — bu nedenle 'miristoil cebini spesifik hedefleyen' allosterik inhibitör olarak tanımlanır. Mekanizmanın iki pratik sonucu vardır: (1) ATP cebindeki direnç mutasyonlarıyla (T315I dahil) çapraz direnç göstermez, bu yüzden çok basamaklı dirençli olgularda etkilidir; (2) ATP cebine bağlanan ajanların hedef dışı kinaz etkilerinden görece bağımsız bir yan etki profili sunar, ancak izlem gerektiren etkileri (lipaz yüksekliği, hipertansiyon, sitopeniler) vardır. Asiminib önceden tedavi almış olgularda ve yeni tanılı kronik fazda kullanım için onay almıştır. Geniş mutasyon spektrumuna etkili olverembatinib de dirençli olgularda öne çıkan bir seçenektir.",
+      "aciklama_detay": "UpToDate: asiminib, BCR::ABL1'in miristoil bölgesine bağlanarak proteini inaktif konformasyonda kilitleyen allosterik bir inhibitördür; bu, diğer TKİ'lerden farklı bir etki mekanizmasıdır. T315I dahil çeşitli kinaz alanı mutasyonlarına etkilidir. Hematopatoloji kitabı da miristoil cebini hedefleyen yeni bir küçük molekül sınıfının KML tedavisine girdiğini belirtir; Drive'daki BCR-ABL derlemesi asiminibi ATP bağlanma bölgesi yerine miristoil cebine bağlanan STAMP inhibitörü olarak sınıflar.\n\nNormal ABL'de SH3 ve SH2 alanları proteini otoinhibe durumda tutar; BCR::ABL1 füzyonunda bu otoinhibisyonun bozulması kinazın sürekli aktif olmasına katkıda bulunur.\n\nAsiminib kronik faz KML'nin başlangıç tedavisinde de seçeneklerden biridir. Belirgin yan etkileri pankreatit (lipaz yüksekliği), kas-iskelet ağrısı, hipertansiyon, kalp yetersizliği ve QTc uzamasıdır; pankreatit öyküsünde kaçınılır. Her dozdan ≥2 saat önce ve 1 saat sonra yemek yenmemelidir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Asiminib ATP cebine bağlanmaz; ayırt edici özelliği tam olarak budur.",
-        "B": "YANLIS — Bir oligonükleotid tedavisi değildir; protein düzeyinde etkilidir.",
-        "C": "YANLIS — Proteazom inhibitörü değildir.",
-        "D": "DOGRU — Miristoil cebine bağlanan allosterik inhibitör; kinazı inaktif konformasyonda kilitler.",
-        "E": "YANLIS — Kinaz inhibitörüdür; immün aracılı sitotoksisiteye dayanmaz."
+        "A": "YANLIŞ — Asiminib ATP cebine bağlanmaz; ayırt edici özelliği miristoil bölgesine bağlanmasıdır.",
+        "B": "YANLIŞ — Oligonükleotid tedavisi değildir; protein düzeyinde etki eder.",
+        "C": "YANLIŞ — Proteazom inhibitörü değildir.",
+        "D": "DOĞRU — Miristoil bölgesine bağlanan allosterik inhibitör; proteini inaktif konformasyonda kilitler.",
+        "E": "YANLIŞ — Kinaz inhibitörüdür; immün aracılı sitotoksisiteye dayanmaz."
       },
       "etiketler": [
         "Asiminib",
@@ -212,13 +242,18 @@
         "Direnç"
       ],
       "zorluk": "orta",
-      "kaynak": "Costa ve ark. Future Oncol 2025; Cruz-Rodriguez & Deininger Blood 2025"
+      "kaynak": "Treatment of chronic phase chronic myeloid leukemia after failure of the initial tyrosine kinase inhibitor. UpToDate (son güncelleme 28 May 2025); Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Prakash S, Orazi A, Kvasnicka HM. Myeloproliferative Neoplasms. Hematopathology, Bölüm 47:916-952 (ClinicalKey); BCR-ABL: The molecular mastermind behind chronic myeloid leukemia (derleme, Drive KML klasörü)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate L2/AP: 'Asciminib is an allosteric inhibitor of BCR::ABL1 that binds to a myristoyl site and locks the protein in an inactive conformation; this is a different mechanism of action than other TKIs'; UpToDate CP: 'Asciminib – Pancreatitis (lipase elevation), musculoskeletal pain, hypertension, heart failure, prolonged QTc interval'",
+        "yontem": "kaynak metinlerine karşı okundu; 'N-terminal miristoil grubunun kaybıyla otoinhibisyon kalkar' ayrıntısı kaynağın ifadesine (SH3/SH2 aracılı otoinhibisyonun bozulması) indirildi; olverembatinib ve 'ATP cebi ajanlarının hedef dışı etkilerinden bağımsız profil' kaynakta yok, çıkarıldı; yan etki listesi kaynağa göre düzeltildi"
+      }
     },
     {
       "id": "s8",
       "metin": "Dasatinib 100 mg/gün kullanan, major moleküler yanıtta olan 62 yaşında hastada son üç haftada eforla artan nefes darlığı gelişiyor. Ateş yok, enfeksiyon bulgusu yok. Akciğer grafisinde sağda orta miktarda plevral efüzyon; torasentezde eksüdatif, lenfositten zengin sıvı saptanıyor, sitolojik incelemede malign hücre yok, kültürler negatif.\n\nEn uygun yaklaşım hangisidir?",
       "secenekler": {
-        "A": "Dasatinibe bağlı plevral efüzyon düşünülmeli: ilaç geçici olarak kesilmeli, gerekirse diüretik ve kısa süreli kortikosteroid verilmeli; düzelme sonrası azaltılmış dozla sürdürülmeli ya da efüzyon riski daha düşük başka bir TKİ’ye geçilmelidir.",
+        "A": "Dasatinibe bağlı plevral efüzyon düşünülmeli: ilaca ara verilmeli ya da doz azaltılmalı, gerekirse torasentez yapılmalı; plevral efüzyon riski düşük başka bir TKİ'ye geçiş seçenektir.",
         "B": "Efüzyon hastalık progresyonunu gösterir; doğrudan allojenik nakil planlanmalıdır.",
         "C": "Dasatinib dozu yükseltilmeli; efüzyon yetersiz hastalık kontrolünün sonucudur.",
         "D": "Efüzyon dasatinibin bilinen bir etkisi olmadığından yalnızca kardiyak nedenler araştırılmalıdır.",
@@ -226,13 +261,13 @@
       },
       "dogru": "A",
       "aciklama_kisa": "Plevral efüzyon dasatinibin sınıf içi ayırt edici yan etkisidir (%20-30); ilaç kesilir, gerekirse diüretik ve kısa süreli kortikosteroid verilir, düzelmeden sonra azaltılmış dozla devam edilir veya başka bir inhibitöre geçilir.",
-      "aciklama_detay": "Tirozin kinaz inhibitörlerinin ajan bazlı yan etki imzaları tedavi seçimini yönlendirir. Dasatinibin en karakteristik etkisi plevral efüzyondur (kümülatif sıklık %20-30, ileri yaş ve günde iki kez dozlama ile artar); sıvı tipik olarak eksüdatif ve lenfositten zengindir, mekanizmada hedef dışı kinaz inhibisyonuna bağlı lenfatik/geçirgenlik değişiklikleri ve bazı hastalarda görülen büyük granüler lenfositoz rol oynar. Yönetim basamaklıdır: ilacı geçici kesme, semptomatikse diüretik ve kısa süreli kortikosteroid, büyük efüzyonda torasentez; düzelmeden sonra daha düşük dozla yeniden başlama ya da ajan değişimi. Nadir ama ciddi bir diğer etki pulmoner arteriyel hipertansiyondur ve dispnesi efüzyonla açıklanamayan hastada araştırılmalıdır. Karşılaştırma için: imatinib ödem ve kas krampları, nilotinib QT uzaması/arteriyel oklüzif olaylar/hiperglisemi, bosutinib ishal, ponatinib arteriyel-venöz tromboz ve hipertansiyon yapar. Efüzyonun varlığı hastalık progresyonu göstergesi değildir — bu hasta moleküler yanıttadır.",
+      "aciklama_detay": "UpToDate: dasatinib sitopeniler, plevral ve perikardiyal efüzyon, diğer sıvı retansiyonu, QTc uzaması ve kanama ile ilişkilidir. Bazı çalışmalarda dasatinib alan hastaların üçte birine varanında plevral efüzyon (çoğunlukla eksüdatif) gelişmiştir. Efüzyonun diğer nedenleri (hastalık progresyonu, kalp yetersizliği, böbrek işlev bozukluğu, enfeksiyon) araştırılmalıdır. Bazı hastalarda torasentez, göğüs tüpü, plörodez ve/veya TKİ'ye ara verme ya da doz azaltma gerekmiştir. Günde tek doz 100 mg, daha yüksek dozlara göre etkinliği azaltmadan daha az plevral efüzyonla ilişkilidir. 12 aydan uzun süren lenfositoz (T/NK hücre proliferasyonu) hastaların üçte birinde görülür ve bu hastalarda efüzyon daha sıktır.\n\nNefes darlığı, kuru öksürük ya da efüzyonu düşündüren bulguda akciğer grafisi çekilir; ateşli yamalı interstisyel pnömonit enfeksiyonu taklit edebilir. Nadir pulmoner arteriyel hipertansiyon bildirilmiştir; tanı konursa dasatinib kalıcı olarak kesilir. Akciğer hastalığı ya da efüzyon riski olanlarda imatinib, nilotinib, asiminib veya bosutinib tercih edilir.\n\nKarşılaştırma: nilotinib belirgin kardiyovasküler ve arteriyel trombotik risk; bosutinib ishal ve karaciğer testi bozukluğu; ponatinib arteriyel-venöz tromboz ve hipertansiyon. Bu hasta moleküler yanıttadır; efüzyon progresyon göstergesi değildir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — İlaca bağlı efüzyon; ilacı kes, gerekirse diüretik/steroid, sonra azaltılmış doz veya ajan değişimi.",
-        "B": "YANLIS — Efüzyon progresyon göstergesi değildir; hasta moleküler yanıttadır.",
-        "C": "YANLIS — Doz artışı efüzyonu ağırlaştırır.",
-        "D": "YANLIS — Plevral efüzyon dasatinibin en iyi tanımlanmış yan etkisidir.",
-        "E": "YANLIS — Plörodez ilk basamak değildir; sorunun kaynağı ilaçtır ve geri dönüşlüdür."
+        "A": "DOĞRU — İlaca bağlı efüzyon; ara verme ya da doz azaltma, gerekirse torasentez; efüzyon riski düşük TKİ'ye geçiş seçenektir.",
+        "B": "YANLIŞ — Hasta moleküler yanıttadır; efüzyon ilacın bilinen yan etkisidir.",
+        "C": "YANLIŞ — Yüksek dasatinib dozu daha fazla plevral efüzyonla ilişkilidir.",
+        "D": "YANLIŞ — Plevral efüzyon dasatinibin karakteristik yan etkisidir.",
+        "E": "YANLIŞ — Plörodez bazı hastalarda gerekmiştir ama ilk basamak değildir; ilaca ara verme ya da doz azaltma esastır."
       },
       "etiketler": [
         "Dasatinib",
@@ -242,7 +277,12 @@
         "Doz Azaltma"
       ],
       "zorluk": "orta",
-      "kaynak": "Kantarjian ve ark. Cancer 2025; Konu anlatımı (MediSea premium)"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP: 'up to one-third of patients treated with dasatinib developed pleural effusions (most often exudative). Other causes… should be investigated. Some patients have required thoracentesis, chest tube insertion, pleurodesis, and/or interruption or reduction of TKI dose'; '100 mg once daily was associated with a lower incidence of pleural effusion'",
+        "yontem": "UpToDate metnine karşı okundu; doğru şıktaki 'diüretik ve kısa süreli kortikosteroid' kaynakta yok, kaynağın yönetim listesine (ara verme/doz azaltma, torasentez) çevrildi; '%20–30, ileri yaş ve günde iki doz' ve 'büyük granüler lenfositoz' ayrıntısı kaynağın ifadesine indirildi; imatinib karşılaştırma cümlesi çıkarıldı"
+      }
     },
     {
       "id": "s9",
@@ -250,19 +290,19 @@
       "secenekler": {
         "A": "Ponatinib; geniş etkinliği nedeniyle yüksek kardiyovasküler riskli hastada bile ilk tercih olmalıdır.",
         "B": "Nilotinib; hiperglisemi ve vasküler olay riski bu hastada tedavi seçimini etkilemez.",
-        "C": "Vasküler oklüzif olay riski yüksek ajanlardan (nilotinib, ponatinib) kaçınılmalı; güvenlilik profili en iyi olan imatinib (veya uygun bir alternatif) tercih edilmeli ve kardiyovasküler risk etkenleri agresif biçimde yönetilmelidir.",
+        "C": "Kardiyovasküler riski yüksek ajanlardan (nilotinib, ponatinib) kaçınılmalı; imatinib (ya da bosutinib, asiminib gibi daha düşük riskli bir alternatif) tercih edilmeli ve kardiyovasküler risk etkenleri yönetilmelidir.",
         "D": "Tedavi başlanmadan önce allojenik nakil planlanmalıdır.",
         "E": "Hidroksiüre ile izlenmeli; ileri yaşta hedefe yönelik tedavi endike değildir."
       },
       "dogru": "C",
       "aciklama_kisa": "Kronik fazda birinci basamak ajanlar sağkalım açısından benzerdir; bu nedenle seçim eşlik eden hastalıklara göre yapılır — belirgin aterosklerotik hastalıkta nilotinib ve ponatinib gibi vasküler oklüzif olay riski yüksek ajanlardan kaçınılır, güvenlilik profili en iyi ajan tercih edilir.",
-      "aciklama_detay": "Birinci basamakta imatinib ile ikinci kuşak ajanlar benzer sağkalım sunar; ikinci kuşaklar daha hızlı ve derin moleküler yanıt sağlar, dolayısıyla tedavisiz remisyon hedefi öne çıktığında avantajlıdır. Ancak bu avantaj sağkalıma dönüşmediği için seçim büyük ölçüde bir TOKSİSİTE eşleştirme kararıdır. Nilotinib arteriyel oklüzif olaylar, QT uzaması, hiperglisemi ve dislipidemi ile ilişkilidir; ponatinib ise arteriyel ve venöz tromboz açısından en yüksek riski taşır. Bu hastada geçirilmiş miyokard enfarktüsü, periferik arter hastalığı, diyabet ve sigara birlikteliği vardır; bu profilde imatinib (sıvı retansiyonu ve kas krampları ana yan etkileri) ya da vasküler risk yükü düşük bir alternatif tercih edilir. Aynı derecede önemli ikinci adım, tedaviye paralel olarak kan basıncı, lipid, glisemi kontrolü ve sigara bırakma desteğidir — vasküler olay riski hem hastalığın hem de ilacın ötesinde bu etkenlerle belirlenir. Allojenik nakil ve sitoredüktif tek başına tedavi bu hastada endike değildir.",
+      "aciklama_detay": "UpToDate (kronik faz başlangıç tedavisi): birinci basamakta mevcut hastalığı kötüleştirebilecek TKİ'lerden kaçınmak önemlidir. Nilotinib diabetes mellitus, yüksek kardiyovasküler risk ya da pankreatitte kaçınılan ajandır; kardiyak aritmi, koroner arter hastalığı ya da hiperglisemi varlığında imatinib, bosutinib, asiminib veya dasatinib tercih edilir. Nilotinib alanlarda belirgin kardiyovasküler ve arteriyel trombotik yan etki riski vardır; dasatinibde hafif artış, diğer TKİ'lerde çok daha düşük risk bulunur. Hangi TKİ kullanılırsa kullanılsın, yaşlılar ve önceden kardiyovasküler risk etkeni (hipertansiyon, diyabet, hiperlipidemi, sigara) olanlar en yüksek risk altındadır.\n\nPonatinib T315I ya da diğer TKİ'lere direnç gelişen hastalara ayrılır ve arteriyel-venöz tromboz, hipertansiyon ve embolik olaylarla ilişkilidir. Kronik faz KML'de sitotoksik ajanlar, interferon ve allojenik nakil yerine TKİ önerilir (Grade 1A); hidroksiüre yalnız TKİ başlanana dek sitoredüksiyon içindir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Ponatinib birinci basamak standart değildir ve bu risk profilinde en riskli seçenektir.",
-        "B": "YANLIS — Nilotinibin vasküler ve metabolik yan etkileri bu hastada tam olarak belirleyicidir.",
-        "C": "DOGRU — Vasküler riski yüksek ajanlardan kaçınılır, güvenlilik öncelikli ajan seçilir, risk etkenleri yönetilir.",
-        "D": "YANLIS — Kronik fazda birinci basamak nakil endikasyonu yoktur.",
-        "E": "YANLIS — Hedefe yönelik tedavi yaş sınırı tanımaz; hidroksiüre yalnızca geçici sitoredüksiyon aracıdır."
+        "A": "YANLIŞ — Ponatinib dirençli ya da T315I'li hastalara ayrılır ve bu risk profilinde en riskli seçeneklerdendir.",
+        "B": "YANLIŞ — Nilotinib diyabet ve yüksek kardiyovasküler riskte kaçınılan ajandır.",
+        "C": "DOĞRU — Koroner hastalık ve hiperglisemide nilotinibden kaçınılır; imatinib, bosutinib ya da asiminib tercih edilir; risk etkenleri yönetilir.",
+        "D": "YANLIŞ — Kronik fazda birinci basamakta TKİ, allojenik nakle tercih edilir.",
+        "E": "YANLIŞ — Kronik fazda TKİ önerilir; hidroksiüre yalnız geçici sitoredüksiyon aracıdır."
       },
       "etiketler": [
         "Birinci Basamak Seçimi",
@@ -272,7 +312,12 @@
         "Eşlik Eden Hastalık"
       ],
       "zorluk": "orta",
-      "kaynak": "Apperley ve ark. Leukemia 2025; Jabbour & Kantarjian JAMA 2025"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Overview of the treatment of chronic myeloid leukemia. UpToDate (son güncelleme 3 Kas 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP: 'nilotinib is avoided with diabetes mellitus, high cardiovascular risk, or pancreatitis'; 'For patients with cardiac arrhythmias, coronary artery disease, or hyperglycemia, we favor imatinib, bosutinib, asciminib, or dasatinib'; 'Older patients and those with pre-existing cardiovascular risk factors… are at greatest risk, irrespective of the TKI'",
+        "yontem": "UpToDate metnine karşı okundu; 'ikinci kuşaklar sağkalım avantajı sağlamaz, tedavisiz remisyonda avantajlıdır' ve 'QT uzaması/dislipidemi' ayrıntıları kaynağın ifadesine indirildi; doğru şıkka kaynağın alternatifleri yazıldı; doğrulanamayan Apperley 2025/Jabbour 2025 künyeleri UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s10",
@@ -282,17 +327,17 @@
         "B": "Uygundur ve ilaç kesildikten sonra rutin izlem seyrekleştirilebilir; nüks hematolojik bulgularla fark edilir.",
         "C": "Uygun değildir; ilacın kesilebilmesi için en az 15 yıl kesintisiz tedavi süresi şarttır.",
         "D": "Uygundur; başarısızlık oranı %10'un altındadır ve nüks eden hastalarda yeniden yanıt genellikle alınamaz.",
-        "E": "Ölçütleri karşılamaktadır (kronik faz, ≥3-5 yıl kesintisiz tedavi, ≥2 yıl derin moleküler yanıt, ölçülebilir tipik transkript); ilaç kesilebilir ancak sık moleküler izlem şarttır — başarısızlık ~%50 ve nüksler çoğunlukla ilk 6 ayda."
+        "E": "Ölçütleri karşılamaktadır (kronik faz, ≥3 yıl düzenli TKİ, ≥2 yıl süren derin moleküler yanıt); ilaç kesilebilir ancak sık moleküler izlem şarttır — tedavisiz remisyon uygun hastaların yaklaşık %40–50'sinde sürer ve moleküler nükslerin %80'den fazlası ilk 6–8 ayda olur."
       },
       "dogru": "E",
       "aciklama_kisa": "Hasta ölçütleri karşılıyor (kronik faz, ≥3-5 yıl tedavi, ≥2 yıl derin moleküler yanıt, tipik e14a2 transkript); ilaç kesilebilir ama sık moleküler izlem zorunludur — başarısızlık yaklaşık %50'dir ve nüksler çoğunlukla ilk 6 ayda görülür.",
-      "aciklama_detay": "Tedavisiz remisyon, günümüzde tedavinin önemli hedeflerinden biridir ancak dar bir ölçüt kümesine bağlıdır: hastanın yalnızca kronik fazda kalmış olması, en az 3-5 yıl kesintisiz tirozin kinaz inhibitörü kullanmış olması, en az 2 yıl boyunca derin moleküler yanıtta (MR4 veya MR4.5) bulunması ve transkriptin standart uluslararası ölçekte güvenilir biçimde ölçülebilir tipte olması (e13a2/e14a2). Deneme ilaç kesmekle bitmez, izlemle sürer: ilk 6 ayda aylık, sonra 6. aydan 12. aya iki-üç ayda bir, ardından üç ayda bir kantitatif ölçüm yapılır; major moleküler yanıtın kaybı (uluslararası ölçekte >%0.1) tedaviye derhal dönüş ölçütüdür. Sayısal gerçekler iki yönlüdür: girişim yaklaşık yarı olguda başarısız olur ve nükslerin büyük çoğunluğu ilk 6 ayda ortaya çıkar; buna karşın yeniden başlanan tedaviye yanıt genellikle iyidir, bu da denemeyi güvenli kılan asıl unsurdur. İzlem altyapısı ve hasta uyumu garanti edilemiyorsa deneme yapılmamalıdır.",
+      "aciklama_detay": "UpToDate (kronik faz): tedavisiz remisyon (TFR), kronik faz KML'li genç ve orta yaşlı hastaların çoğunda makul bir hedeftir; gebelik isteyen kadınlar ve rahatsız edici yan etkileri olanlar için özellikle önemlidir. TFR denemesi yalnızca kronik fazda olan, ≥2 yıl süren derin moleküler yanıtı bulunan ve ≥3 yıl düzenli TKİ almış hastalarda yapılmalıdır. TKİ süresinin >5 yıl olması daha yüksek başarıyla ilişkili olduğundan ELN, ikinci kuşak TKİ'lerde >4 yıl, imatinibde >5 yıl tedavi önerir. Hastanın yüksek kaliteli moleküler izleme erişimi olmalı ve sık izleme uyum göstermelidir.\n\nİzlem: ilk 6 ayda 6–8 haftada bir, 6–12. aylarda iki ayda bir, sonra 3–6 ayda bir; transkript artarsa sıklık artırılır. Majör moleküler yanıtın kaybı çoğu çalışmada tedaviye dönüş tetiğidir.\n\nBirçok çalışmada TFR uygun hastaların yaklaşık %40–50'sinde sağlanıp sürdürülebilmiştir; imatinib ve ikinci kuşak TKİ'lerde benzer başarı bildirilmiştir. Moleküler nükslerin %80'den fazlası ilacı bıraktıktan sonraki ilk 6–8 ayda olur; ancak >2 yıl sonra geç majör moleküler yanıt kaybı da %14'e varan oranda bildirilmiştir. Conn's Current Therapy 2026'ya göre majör moleküler yanıtı kaybeden hastaların hemen hepsi TKİ'ye hızla yeniden başlanınca yanıtı geri kazanmıştır. Uluslararası ölçek e13a2/e14a2 transkriptlerine dayanır (hastaların yaklaşık %98'i); bu hasta e14a2 taşır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Ölçütler ajan kuşağına değil tedavi süresi, faz ve yanıt derinliğine dayanır.",
-        "B": "YANLIS — İzlem seyrekleştirilemez; ilk 6 ay aylık ölçüm şarttır ve nüks hematolojik bulgu vermeden moleküler düzeyde saptanır.",
-        "C": "YANLIS — Gerekli süre en az 3-5 yıldır; 15 yıl gibi bir ölçüt yoktur.",
-        "D": "YANLIS — Başarısızlık oranı yaklaşık %50'dir ve yeniden yanıt genellikle ALINIR.",
-        "E": "DOGRU — Ölçütler karşılanıyor; sık izlemle deneme yapılabilir, başarısızlık ~%50 ve nüksler çoğunlukla ilk 6 ayda."
+        "A": "YANLIŞ — Ölçütler ajan kuşağına değil faz, tedavi süresi ve yanıt derinliğine dayanır; imatinibde de benzer başarı bildirilmiştir.",
+        "B": "YANLIŞ — İzlem seyrekleştirilmez; ilk 6 ayda 6–8 haftada bir ölçüm yapılır, nüks moleküler düzeyde yakalanır.",
+        "C": "YANLIŞ — Gerekli süre ≥3 yıldır (ELN: imatinibde >5 yıl); 15 yıl gibi bir ölçüt yoktur.",
+        "D": "YANLIŞ — Başarı yaklaşık %40–50'dir; nüks edenlerin hemen hepsi tedaviye dönünce yanıtı geri kazanır.",
+        "E": "DOĞRU — Ölçütler karşılanıyor; sık izlemle deneme yapılabilir; başarı ~%40–50, nükslerin çoğu ilk 6–8 ayda."
       },
       "etiketler": [
         "Tedavisiz Remisyon",
@@ -302,27 +347,32 @@
         "Hasta Seçimi"
       ],
       "zorluk": "orta",
-      "kaynak": "Apperley ve ark. Leukemia 2025; Rinaldi & Winston J Blood Med 2023"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Rana J, Isaac D. Chronic Leukemias. Conn's Current Therapy 2026:454-460 (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP: 'an attempt at TFR should only be undertaken in patients with CP CML who have sustained deep molecular remission for ≥2 years and have reliably taken a TKI for ≥3 years'; 'every six to eight weeks for the first six months, every two months for months 6 through 12'; 'TFR can be achieved and sustained in approximately 40 to 50 percent'; 'More than 80 percent of molecular relapses occur in the first six to eight months'; Conn 2026: 'nearly all were able to regain their response'",
+        "yontem": "UpToDate metnine karşı okundu; 'ilk 6 ayda aylık' izlem kaynağa göre 6–8 haftaya, '~%50 başarısızlık, ilk 6 ay' kaynağın %40–50 ve 6–8 ay rakamlarına düzeltildi; ELN süre önerisi (imatinib >5 yıl) eklendi; doğrulanamayan Apperley 2025/Rinaldi 2023 künyeleri UpToDate ve Conn 2026 ile değiştirildi"
+      }
     },
     {
       "id": "s11",
       "metin": "Tedavisiz remisyon denemesi kapsamında tirozin kinaz inhibitörünü bırakan hastada, kesmeden 3 hafta sonra yaygın kas-eklem ağrıları, omuz ve kalça kuşağında tutukluk başlıyor. BCR::ABL1 hâlâ saptanamaz düzeyde; akut faz reaktanları hafif yüksek, otoantikorlar negatif.\n\nEn olası tanı ve yaklaşım hangisidir?",
       "secenekler": {
         "A": "Hastalık nüksü; derhal tirozin kinaz inhibitörü yeniden başlanmalıdır.",
-        "B": "Tirozin kinaz inhibitörü yoksunluk sendromu; ilacı bırakanların yaklaşık %20-30'unda görülür, genellikle kendiliğinden geriler ve semptomatik tedavi (analjezik, kısa süreli antiinflamatuar, dirençli olguda kısa steroid) uygulanır.",
+        "B": "TKİ yoksunluk sendromu; ilacı bırakanların üçte birine varanında görülür, genellikle hafif ve kendiliğinden sınırlıdır; gerekirse nonsteroid antiinflamatuvar, bazen kısa süreli sistemik glukokortikoid verilir.",
         "C": "Kemik iliği fibrozisi gelişmiştir; kemik iliği biyopsisi ve nakil değerlendirmesi gerekir.",
         "D": "Romatoid artrit tanısı konmalı ve metotreksat başlanmalıdır.",
         "E": "Semptomlar ilaç birikimine bağlıdır; dozun kademeli azaltılmasıyla geçer."
       },
       "dogru": "B",
       "aciklama_kisa": "Tirozin kinaz inhibitörünü bırakanların yaklaşık %20-30'unda polimiyalji benzeri kas-eklem ağrıları görülür (yoksunluk sendromu); moleküler nüks göstergesi değildir, genellikle kendiliğinden geriler ve semptomatik tedavi yeterlidir.",
-      "aciklama_detay": "Tedavisiz remisyon denemesinin en sık ama en az beklenen sorunu, ilaç kesildikten sonraki haftalarda ortaya çıkan polimiyalji benzeri kas-iskelet ağrılarıdır; olguların yaklaşık %20-30'unda görülür, tipik olarak omuz ve kalça kuşağını tutar ve hafif akut faz yanıtı eşlik edebilir. Mekanizma tam aydınlatılmamıştır; hedef dışı kinaz inhibisyonunun (özellikle c-KIT ve PDGFR yolakları) ortadan kalkmasıyla ortaya çıkan bir immün/inflamatuar yeniden düzenlenme öne sürülür. Kritik nokta ayırıcı tanıdır: bu tablo moleküler nüks DEĞİLDİR ve tek başına tedaviye dönme gerekçesi oluşturmaz — dönüş kararı yalnızca moleküler ölçüme (major moleküler yanıtın kaybı, uluslararası ölçekte >%0.1) dayanır. Yönetim semptomatiktir: analjezik, kısa süreli antiinflamatuar, dirençli olguda kısa süreli düşük doz kortikosteroid; semptomlar çoğu hastada haftalar-aylar içinde geriler, bir kısmında daha uzun sürebilir. Hastaya bu olasılık deneme ÖNCESİNDE anlatılmalıdır, aksi halde ağrı nedeniyle plansız ilaç dönüşleri olur.",
+      "aciklama_detay": "UpToDate: TKİ'yi bırakan hastaların üçte birine varanında polimiyalji ve/veya artraljiden oluşan bir yoksunluk sendromu gelişir. Genellikle hafif ve kendiliğinden sınırlıdır; nonsteroid antiinflamatuvar ilaç ya da bazen kısa süreli sistemik glukokortikoid gerekebilir. TFR denemesinden önce mevcut veriler ve yoksunluk sendromu olasılığı hastayla konuşulmalıdır. Conn's Current Therapy 2026 da ilacı bırakanlarda daha sık moleküler test ve yoksunluk sendromu izlemini vurgular.\n\nTedaviye dönüş kararı moleküler ölçüme dayanır: çoğu çalışmada tetik majör moleküler yanıtın kaybıdır (BCR::ABL1 >%0,1). Bu hastada BCR::ABL1 saptanamaz düzeydedir; tablo nüks değildir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Moleküler ölçüm saptanamaz düzeydedir; nüks tanımı moleküler eşiğe dayanır.",
-        "B": "DOGRU — Yoksunluk sendromu; %20-30 sıklık, semptomatik tedavi, moleküler izlemle dönüş kararı.",
-        "C": "YANLIS — Tablo kas-iskelet kaynaklıdır; fibrozis veya nakil gerekçesi yoktur.",
-        "D": "YANLIS — Otoantikorlar negatif ve tablo zamansal olarak ilaç kesilmesine bağlıdır; ayrı bir romatolojik tanı gerektirmez.",
-        "E": "YANLIS — Semptomlar ilaç birikiminden değil ilacın KESİLMESİNDEN kaynaklanır."
+        "A": "YANLIŞ — Moleküler ölçüm saptanamaz düzeydedir; tedaviye dönüş tetiği majör moleküler yanıt kaybıdır.",
+        "B": "DOĞRU — TKİ yoksunluk sendromu; üçte birine varan sıklık, genellikle kendiliğinden sınırlı, NSAİİ ya da kısa glukokortikoid.",
+        "C": "YANLIŞ — Tablo kas-iskelet kaynaklıdır; fibrozis ya da nakil gerekçesi yoktur.",
+        "D": "YANLIŞ — Otoantikorlar negatif ve tablo ilacın kesilmesiyle zamansal olarak ilişkilidir.",
+        "E": "YANLIŞ — Belirtiler ilaç birikiminden değil ilacın kesilmesinden kaynaklanır."
       },
       "etiketler": [
         "Yoksunluk Sendromu",
@@ -332,7 +382,12 @@
         "Semptomatik Tedavi"
       ],
       "zorluk": "zor",
-      "kaynak": "Konu anlatımı (MediSea premium); Rinaldi & Winston J Blood Med 2023"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Rana J, Isaac D. Chronic Leukemias. Conn's Current Therapy 2026:454-460 (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP: 'Up to one-third of patients experience a withdrawal syndrome of polymyalgia and/or arthralgia upon discontinuation of a TKI. This is generally mild and self-limited, but it may require treatment with a nonsteroidal anti-inflammatory drug or occasionally a short course of a systemic glucocorticoid'; 'Loss of MMR was the trigger for restarting therapy in most studies'",
+        "yontem": "UpToDate metnine karşı okundu; '%20–30' sıklığı kaynağa göre 'üçte birine varan' olarak düzeltildi; kaynakta olmayan c-KIT/PDGFR mekanizma önerisi ve 'bir kısmında daha uzun sürer' cümlesi çıkarıldı; doğrulanamayan konu anlatımı/Rinaldi 2023 atfı UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s12",
@@ -341,18 +396,18 @@
         "A": "İmatinib aynı dozda sürdürülmelidir; gebelikte güvenli kabul edilir.",
         "B": "Doz yarıya indirilerek imatinib birinci trimester boyunca sürdürülmelidir.",
         "C": "İkinci kuşak bir ajana geçilmelidir; bunlar plasentayı geçmez.",
-        "D": "Tirozin kinaz inhibitörü kesilmeli (özellikle organogenez dönemi için), sık moleküler izlem yapılmalı; sitoredüksiyon gerekirse interferon-alfa kullanılmalı ve tedaviye dönüş kararı moleküler yanıta göre verilmelidir.",
+        "D": "TKİ kesilmeli, BCR::ABL1 aylık izlenmeli; ilk trimesterde tedavi gerekirse interferon-alfa kullanılmalı ve tedavi kararı moleküler sonuca göre verilmelidir.",
         "E": "Gebelik sonlandırılmalıdır; hastalığın seyri gebelikle bağdaşmaz."
       },
       "dogru": "D",
       "aciklama_kisa": "Tüm tirozin kinaz inhibitörleri teratojeniktir ve özellikle organogenez döneminde kesilmelidir; gebelikte gerekirse plasentayı geçmeyen interferon-alfa kullanılır ve yönetim sık moleküler izleme dayanır.",
-      "aciklama_detay": "Tirozin kinaz inhibitörleri plasentayı geçer ve embriyotoksik/teratojenik etkileri bildirilmiştir; bu nedenle gebelik saptandığında, özellikle organogenez döneminde ilaç kesilir. Yönetim hastanın yanıt derinliğine göre bireyselleştirilir: derin moleküler yanıtta olan bir hastada ilaçsız izlem sıklıkla gebelik boyunca sürdürülebilir; yanıt kaybı gelişirse veya hasta tanı anında gebe ve yüksek lökosit yüküyle başvurduysa, plasentayı geçmeyen interferon-alfa güvenli seçenektir. Lökoferez de sitoredüksiyon için kullanılabilir. Hidroksiüre teratojeniktir, gebelikte tercih edilmez. Bu senaryonun ikinci yarısı planlamadır: doğurganlık çağındaki hastalarda gebelik isteği önceden konuşulmalı, mümkünse derin moleküler yanıt sağlandıktan sonra planlı ilaç kesilmesi tercih edilmeli, emzirme döneminde de ilaç anne sütüne geçtiği için tedaviye dönüş zamanlaması birlikte kararlaştırılmalıdır. Erkek hastalarda ise baba adayı tedavi altındayken gebelik açısından benzer bir kısıt gösterilmemiştir.",
+      "aciklama_detay": "UpToDate (kronik faz): tüm BCR::ABL1 TKİ'leri potansiyel olarak teratojeniktir. TKİ'ler gebelik isteyen kadınlarda ve ilk trimesterde düşük ve fetal anomali oranlarını artırdıkları için kontrendikedir; ikinci ve üçüncü trimesterde güvenlilik iyi tanımlanmamıştır. TKİ altında gebe kalmak ve ilk trimesterde TKİ kullanmak kesinlikle önerilmez; bunun dışında gebelikte izlem ve yönetim için uzlaşı yoktur. UpToDate yazarları BCR::ABL1'i qPCR ile aylık izler ve BCR::ABL1 ≥%1'e yükselirse tedavi başlatır.\n\n• İlk trimester: tedavi gerekirse TKİ ya da hidroksiüre yerine interferon-alfa önerilir (Grade 2C). İnterferon-alfa gebelikte güvenli kabul edilir (pegile interferon plasentayı geçebilir); doğum anomalisi oranını artırmadan kullanılmıştır. Hidroksiüreden de belirsiz riskleri nedeniyle kaçınılmalıdır.\n• Daha ileri gebelik: TKİ'nin anneye yararı fetüse riskiyle tartılır; ELN 2025 interferon-alfa, imatinib, nilotinib ya da lökoferezi kabul edilebilir seçenekler sayar.\n• Emzirme: TKİ anne sütüne geçebileceği için TKİ alırken emzirilmemelidir.\n• Erkekler: TKİ alan erkek hastaların eşlerinde doğumsal anomali riskinde artış gösterilmemiştir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — İmatinib gebelikte güvenli kabul edilmez; teratojenik potansiyeli vardır.",
-        "B": "YANLIS — Doz azaltmak teratojenik riski ortadan kaldırmaz.",
-        "C": "YANLIS — İkinci kuşak ajanlar da plasentayı geçer ve gebelikte önerilmez.",
-        "D": "DOGRU — İlaç kesilir, sık moleküler izlem yapılır, gerekirse interferon-alfa kullanılır.",
-        "E": "YANLIS — Hastalık uygun yönetimle gebelikle bağdaşır; sonlandırma gerekçesi yoktur."
+        "A": "YANLIŞ — TKİ'ler ilk trimesterde kontrendikedir; düşük ve fetal anomali oranlarını artırır.",
+        "B": "YANLIŞ — Doz azaltmak teratojenik riski ortadan kaldırmaz; ilk trimesterde TKİ önerilmez.",
+        "C": "YANLIŞ — Tüm BCR::ABL1 TKİ'leri potansiyel olarak teratojeniktir.",
+        "D": "DOĞRU — TKİ kesilir, aylık moleküler izlem yapılır; ilk trimesterde tedavi gerekirse interferon-alfa.",
+        "E": "YANLIŞ — Uygun izlem ve tedaviyle gebelik sürdürülebilir; sonlandırma gerekçesi yoktur."
       },
       "etiketler": [
         "Gebelik",
@@ -362,7 +417,12 @@
         "Moleküler İzlem"
       ],
       "zorluk": "orta",
-      "kaynak": "Smith ve ark. Br J Haematol 2020; Konu anlatımı (MediSea premium)"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP: 'All BCR::ABL1 TKIs are potentially teratogenic'; 'TKIs are contraindicated in females who seek to become pregnant and in the first trimester'; 'We monitor BCR::ABL1 by qPCR monthly and initiate treatment if BCR::ABL1 increases to ≥1 percent'; 'For CML requiring treatment in the first trimester, we suggest IFN rather than a TKI or hydroxyurea (Grade 2C)'",
+        "yontem": "UpToDate metnine karşı okundu; 'interferon plasentayı geçmez' ifadesi kaynağa göre düzeltildi (pegile IFN geçebilir); 'hidroksiüre teratojeniktir' kaynağın 'belirsiz riskler nedeniyle kaçınılmalı' ifadesine indirildi; aylık izlem ve ≥%1 tedavi eşiği eklendi; doğrulanamayan Smith 2020 künyesi UpToDate ile değiştirildi"
+      }
     },
     {
       "id": "s13",
@@ -376,13 +436,13 @@
       },
       "dogru": "A",
       "aciklama_kisa": "Periferik kan veya kemik iliğinde ≥%20 blast blastik fazı tanımlar; tedavi, mutasyon profiline uygun bir tirozin kinaz inhibitörünün blast hattına göre seçilen yoğun kemoterapiyle birleştirilmesi ve uygun hastada allojenik nakle köprülenmesidir.",
-      "aciklama_detay": "Blastik faz, hem WHO 2022 hem ICC 2022 sınıflamasında ≥%20 blast veya ekstramedüller blastik proliferasyon (miyeloid sarkom) ile tanımlanır ve prognozu kronik fazdan kökten farklıdır. Tedavi üç bileşen üzerine kurulur: (1) mutasyon analizi sonucuna göre seçilmiş, tercihen ikinci/üçüncü kuşak veya allosterik bir tirozin kinaz inhibitörü — tek başına hiçbir ajan yeterli değildir ama omurgayı oluşturur; (2) blast hattına uygun yoğun kemoterapi — miyeloid blastik fazda akut miyeloid lösemi benzeri, lenfoid blastik fazda akut lenfoblastik lösemi benzeri rejimler (lenfoid hatta merkezi sinir sistemi profilaksisi de gerekir); (3) yanıt elde edilen uygun hastada allojenik kök hücre nakli, çünkü ilaçla sağlanan ikinci kronik faz genellikle kalıcı değildir. Ek sitogenetik anormalliklerin varlığı klonal evrimi ve daha kötü prognozu gösterir. İmatinib dozunu yükseltmek, yalnızca sitoredüksiyon veya tirozin kinaz inhibitörünü tümüyle kesmek bu tabloda uygun değildir; tedavisiz remisyon ise yalnızca hiç blastik/ileri faz geçirmemiş, derin yanıtta olan hastalarda gündeme gelir.",
+      "aciklama_detay": "Blastik faz ICC'de ≥%20 blast, miyeloid sarkom ya da immünofenotiple doğrulanmış >%5 lenfoblast; WHO5'te ≥%20 blast, miyeloid sarkom ya da artmış lenfoblast ile tanımlanır. Bazı klinik çalışmalar ve ELN eşiği %30 olarak kullanır.\n\nUpToDate (blastik faz): medikal olarak kırılgan olanlar dışındaki tüm hastalar allojenik nakil uygunluğu ve donör araması için hemen yönlendirilmelidir. Miyeloid blastik fazda TKİ'nin tek başına ya da indüksiyon kemoterapisinin tek başına verilmesi yerine TKİ + indüksiyon kemoterapisi önerilir; bu yaklaşım daha iyi sağkalım ve nakle ulaşma olasılığı sağlar. TKİ remisyon indüksiyonu ve sonrasında kesintisiz verilir. T315I varsa diğer TKİ'ler yerine ponatinib önerilir. İndüksiyonla remisyona giren ve nakle uygun hastada (miyeloid ya da lenfoid blastik faz) uzun dönem sağkalım için en iyi şansı sunduğundan TKİ + konsolidasyon yerine allojenik nakil önerilir; remisyonlar sıklıkla kısa sürdüğü ve ikinci remisyon olasılığı düşük olduğu için remisyonda nakil daha iyi sonuç verir. Nakle uygun olmayan miyeloid blastik fazda TKİ + konsolidasyon kemoterapisi ve ardından süresiz TKİ idamesi önerilir.\n\nTedavisiz remisyon yalnızca kronik fazda, ≥2 yıl derin moleküler yanıtı olan hastalarda denenir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Blastik faz; mutasyona uygun inhibitör + hatta özgü yoğun kemoterapi + uygun hastada allojenik nakil.",
-        "B": "YANLIS — Doz artışı blastik fazda yetersizdir.",
-        "C": "YANLIS — Hidroksiüre yalnızca geçici sitoredüksiyon sağlar; küratif niyetli tedavi gerekir.",
-        "D": "YANLIS — Tirozin kinaz inhibitörü blastik fazda da tedavinin omurgasıdır.",
-        "E": "YANLIS — Tedavisiz remisyon ölçütleri yalnızca kronik fazdan çıkmamış, derin yanıtta hastalar içindir."
+        "A": "DOĞRU — Blastik faz: mutasyona uygun TKİ + indüksiyon kemoterapisi, remisyonda uygun hastada allojenik nakil.",
+        "B": "YANLIŞ — Miyeloid blastik fazda TKİ tek başına değil, indüksiyon kemoterapisiyle birlikte önerilir.",
+        "C": "YANLIŞ — Hidroksiüre yalnız geçici sitoredüksiyon sağlar; indüksiyon tedavisi gerekir.",
+        "D": "YANLIŞ — TKİ blastik fazda indüksiyon ve sonrasında kesintisiz verilir.",
+        "E": "YANLIŞ — Tedavisiz remisyon yalnızca kronik fazda derin yanıtı olan hastalar içindir."
       },
       "etiketler": [
         "Blastik Faz",
@@ -392,7 +452,12 @@
         "Mutasyon Profili"
       ],
       "zorluk": "orta",
-      "kaynak": "Negrin, Schiffer & Atallah, UpToDate — Blastik faz tanı ve tedavisi"
+      "kaynak": "Chronic myeloid leukemia-blast phase: Diagnosis and treatment. UpToDate (son güncelleme 4 Kas 2024); Chronic myeloid leukemia: Pathogenesis, clinical manifestations, and diagnosis. UpToDate (son güncelleme 23 Nis 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate BP: 'For patients with MBP, we suggest a TKI plus induction chemotherapy, rather than a TKI alone or induction chemotherapy alone'; 'For patients with either MBP or LBP who achieve remission with induction therapy, we suggest allogeneic HCT'; 'For patients with BCR::ABL1 T315I, we suggest treatment with ponatinib'",
+        "yontem": "UpToDate metnine karşı okundu (Negrin/Schiffer/Atallah konusu, son güncelleme 4 Kas 2024); 'lenfoid hatta MSS profilaksisi' ve 'ek sitogenetik anormallik klonal evrimi gösterir' cümleleri bu metinde doğrulanamadığından çıkarıldı; ELN %30 eşiği ve nakil zamanlaması eklendi"
+      }
     },
     {
       "id": "s14",
@@ -400,19 +465,19 @@
       "secenekler": {
         "A": "e1a2 transkripti en sık görülen tiptir; klasik kronik miyeloid lösemi fenotipiyle birebir örtüşür.",
         "B": "p190 transkripti indolent seyirli, belirgin nötrofili ile giden bir fenotip oluşturur.",
-        "C": "p190 fenotipi belirgin monositozla seyredip kronik miyelomonositik lösemiyi taklit edebilir; atipik transkript olduğu için standart uluslararası ölçekle güvenilir izlem yapılamaz ve bu olgular tedavisiz remisyon denemesine uygun kabul edilmez.",
-        "D": "Atipik transkriptler standart kantitatif yöntemle sorunsuz izlenir; ek bir laboratuvar düzenlemesi gerekmez.",
+        "C": "p190 belirgin monositoz ve düşük nötrofil/monosit oranıyla seyredip kronik miyelomonositik lösemiyi yakından taklit edebilir; uluslararası ölçek e13a2/e14a2 transkriptleri üzerine kuruludur ve nadir transkriptlerin izlemi için laboratuvarın bu transkripti tanıdığından emin olunmalı ya da başka teknikler (ör. FISH) kullanılmalıdır.",
+        "D": "Nadir transkriptler her laboratuvarın standart kantitatif yöntemiyle sorunsuz izlenir; ek bir laboratuvar düzenlemesi gerekmez.",
         "E": "e1a2 transkripti saptandığında tanı otomatik olarak blastik faz kabul edilir."
       },
       "dogru": "C",
       "aciklama_kisa": "p190 (e1a2) fenotipi belirgin monositozla kronik miyelomonositik lösemiyi taklit edebilir; atipik bir transkript olduğu için standart uluslararası ölçekte izlenemez (transkripte özgü/nested yöntem gerekir) ve bu olgular tedavisiz remisyon adayı sayılmaz.",
-      "aciklama_detay": "Transkript tipi hem fenotipi hem izlem altyapısını belirler. Olguların yaklaşık %95'inde majör kırılma bölgesinden p210 (e13a2 veya e14a2) oluşur ve klasik tablo görülür. p190 (e1a2) daha kısa bir füzyon proteinidir; kronik miyeloid lösemide nadirdir, belirgin monositozla seyredebilir ve kronik miyelomonositik lösemiyi taklit eder — ayrıca Philadelphia kromozomu pozitif akut lenfoblastik löseminin en sık transkriptidir. p230 (e19a2) ise belirgin nötrofili ve indolent, kronik nötrofilik lösemi benzeri bir tablo yapar. Laboratuvar sonucu kritik: uluslararası ölçek (IS) p210 transkriptleri için standardize edilmiştir; atipik transkriptlerde standart kitler ya hiç çoğaltmaz ya da sonucu ölçeğe dönüştürülemez, bu yüzden transkripte özgü primerlerle kurulmuş kantitatif yöntem gerekir ve mutlak değerler bazale göre izlenir. Standart ölçekte güvenilir derin yanıt belgelenemediği için bu olgular tedavisiz remisyon denemesine uygun kabul edilmez. Tedavi yanıtı ise tirozin kinaz inhibitörleriyle korunur — sorun etkinlikte değil ölçmededir.",
+      "aciklama_detay": "BCR'deki kırılma noktası (e1, e13, e14, e19) ABL1 ekzon a2 ile birleşerek dört transkriptten birini oluşturur. KML'de en sık transkriptler e13a2 ve e14a2'dir ve p210 proteinini oluşturur (hastaların yaklaşık %98'i). Olguların %1'inden azında e19a2 p230'u, e1a2 p190'ı oluşturur.\n\n• p190 (e1a2): KML'de nadirdir; Ph-pozitif B hücreli ALL'nin büyük kısmında bulunur. UpToDate'e göre p190 monositoz ve periferik kanda düşük nötrofil/monosit oranı ile ilişkilidir; Hematopatoloji kitabına göre p190'lı KML olguları monositozla seyreder ve KMML'yi yakından taklit eder. Küçük seriler TKİ yanıtı konusunda çelişkili sonuçlar vermiştir.\n• p230 (e19a2): belirgin periferik nötrofili ya da trombositoz gösterebilir; bu bulgu kronik nötrofilik lösemi tanısı koydurmaz. Rutin PCR testlerinin çoğu p230'u saptamadığından izlem için özel düzenleme gerekebilir.\n\nMoleküler yanıt uluslararası ölçekle değerlendirilir. Her laboratuvar nadir transkriptleri tanıyan test sunmaz; alternatif transkripti olan hastaların izlemi için FISH gibi başka teknikler gerekebilir. Faz transkript tipine göre değil, blast oranı ve diğer ölçütlere göre belirlenir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — En sık transkript p210'dur (e13a2/e14a2); e1a2 nadirdir ve fenotipi farklıdır.",
-        "B": "YANLIS — İndolent nötrofilik fenotip p230 (e19a2) ile ilişkilidir.",
-        "C": "DOGRU — Monositoz ile taklit, standart ölçekle izlenemez, tedavisiz remisyon adayı değildir.",
-        "D": "YANLIS — Atipik transkriptler için transkripte özgü kantitatif yöntem kurulması gerekir.",
-        "E": "YANLIS — Transkript tipi faz belirlemez; faz blast oranıyla tanımlanır."
+        "A": "YANLIŞ — En sık transkriptler e13a2/e14a2'dir (p210); e1a2 KML'de nadirdir.",
+        "B": "YANLIŞ — Belirgin nötrofili p230 (e19a2) ile ilişkilidir; p190 monositozla ilişkilidir.",
+        "C": "DOĞRU — p190 monositozla KMML'yi taklit edebilir; nadir transkriptlerin izlemi için laboratuvar düzenlemesi ya da başka teknik gerekir.",
+        "D": "YANLIŞ — Her laboratuvar nadir transkriptleri tanımaz; FISH gibi başka teknikler gerekebilir.",
+        "E": "YANLIŞ — Transkript tipi fazı belirlemez; faz blast oranı ve diğer ölçütlerle tanımlanır."
       },
       "etiketler": [
         "p190 / e1a2",
@@ -422,7 +487,12 @@
         "İzlem Kısıtı"
       ],
       "zorluk": "zor",
-      "kaynak": "Cross ve ark. Leukemia 2023; Konu anlatımı (MediSea premium)"
+      "kaynak": "Chronic myeloid leukemia: Pathogenesis, clinical manifestations, and diagnosis. UpToDate (son güncelleme 23 Nis 2025); Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Prakash S, Orazi A, Kvasnicka HM. Myeloproliferative Neoplasms. Hematopathology, Bölüm 47:916-952 (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate DX: 'p190 is associated with monocytosis and a low neutrophil/monocyte ratio in peripheral blood'; Prakash (Hematopathology): 'The short p190 transcript is also found in rare cases of CML with increased numbers of monocytes that resemble CMML'; UpToDate CP: 'Not all laboratories provide testing that recognizes all rare transcripts, and patients with alternative transcripts require other techniques for monitoring, such as FISH'",
+        "yontem": "kaynak metinlerine karşı okundu; doğru şıktaki 'tedavisiz remisyon denemesine uygun kabul edilmez' iddiası Drive kaynaklarında yok, çıkarıldı; 'standart ölçekle güvenilir izlem yapılamaz' kaynağın 'her laboratuvar tanımaz, başka teknik gerekir' ifadesine indirildi; 'p230 indolent seyir' kaynakta belirsiz olarak geçtiği için düzeltildi; doğrulanamayan Cross 2023 künyesi değiştirildi"
+      }
     },
     {
       "id": "s15",
@@ -432,17 +502,17 @@
         "B": "Doğrudan allojenik kök hücre nakli planlanmalıdır.",
         "C": "Yeni bir tedavisiz remisyon denemesi için 12. aya kadar beklenmelidir.",
         "D": "Yalnızca kemik iliği biyopsisi yapılmalı, tedavi kararı sitogenetik sonuca göre verilmelidir.",
-        "E": "Major moleküler yanıt kaybedilmiştir (uluslararası ölçekte >%0.1); önceki tirozin kinaz inhibitörü gecikmeden yeniden başlanmalıdır — bu hastaların büyük çoğunluğu yeniden derin yanıta ulaşır."
+        "E": "Majör moleküler yanıt kaybedilmiştir (uluslararası ölçekte >%0,1); TKİ gecikmeden yeniden başlanmalıdır — majör moleküler yanıtı kaybedenlerin hemen hepsi tedaviye hızla dönülünce yanıtı geri kazanır."
       },
       "dogru": "E",
       "aciklama_kisa": "Tedavisiz remisyon denemesinde tedaviye dönüş ölçütü major moleküler yanıtın kaybıdır (uluslararası ölçekte >%0.1); bu eşik aşıldığında önceki ajan gecikmeden yeniden başlanır ve hastaların büyük çoğunluğu yeniden derin moleküler yanıta ulaşır.",
-      "aciklama_detay": "Tedavisiz remisyon denemesinin güvenliği, nüksün hematolojik değil MOLEKÜLER düzeyde yakalanmasına dayanır; bu nedenle lökositoz veya semptom beklemek yönteme aykırıdır. Kabul gören dönüş eşiği major moleküler yanıtın kaybıdır, yani uluslararası ölçekte BCR::ABL1 >%0.1. Bu hastada iki ardışık ölçümde artış ve son değerin %0.35 olması eşiğin aşıldığını gösterir; önceki ajan gecikmeden yeniden başlanır. Sonuç genellikle iyidir: yeniden tedavi edilen hastaların büyük bölümü major moleküler yanıta, önemli bir kısmı yeniden derin moleküler yanıta ulaşır — nükslerin çoğunun ilk 6 ayda olması ve yeniden yanıtın yüksek olması, denemeyi kabul edilebilir kılan iki gerçektir. Tedaviye dönen hastada izlem sıklığı yeniden artırılır (ilk aylarda aylık), yanıt geri geldikten sonra rutin üç aylık izleme dönülür. Kemik iliği biyopsisi ve allojenik nakil bu aşamada endike değildir; nakil yalnızca gerçek direnç, ileri faz veya seçenek tükenmesi durumunda gündeme gelir.",
+      "aciklama_detay": "TFR denemesinin güvenliği nüksün hematolojik değil moleküler düzeyde yakalanmasına dayanır; bu nedenle lökositoz ya da belirti beklemek yönteme aykırıdır. UpToDate: çoğu çalışmada tedaviye dönüş tetiği majör moleküler yanıtın (BCR::ABL1 ≤%0,1) kaybıdır; transkript düzeyi artarsa izlem sıklığı artırılır. Moleküler nükslerin %80'den fazlası ilacı bıraktıktan sonraki ilk 6–8 ayda olur.\n\nBu hastada ardışık iki ölçümde artış vardır ve son değer %0,35'tir; eşik aşılmıştır, TKİ gecikmeden yeniden başlanır. Conn's Current Therapy 2026: majör moleküler yanıtı kaybeden hastaların hemen hepsi TKİ'ye hızla yeniden başlanınca yanıtı geri kazanmıştır. Daha önce başarısız olan bir denemeden sonra TFR yine sağlanabilir, ancak ikinci denemede başarı olasılığı daha düşüktür.\n\nKemik iliği incelemesi TKİ direnci, progresyon, displazi ya da açıklanamayan sitopeni olmadıkça seri olarak gerekmez; allojenik nakil bu aşamada endike değildir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Dönüş ölçütü moleküler eşiktir; hematolojik nüksü beklemek yöntemin mantığına aykırıdır.",
-        "B": "YANLIS — Moleküler nüks sonrası standart yaklaşım aynı ajanla tedaviye dönüştür.",
-        "C": "YANLIS — Eşik aşıldıktan sonra beklemek yanıt kaybını derinleştirir.",
-        "D": "YANLIS — Karar kantitatif moleküler ölçüme dayanır; biyopsi bu aşamada gerekli değildir.",
-        "E": "DOGRU — Major moleküler yanıt kaybı; önceki ajan gecikmeden yeniden başlanır, yeniden yanıt olasılığı yüksektir."
+        "A": "YANLIŞ — Dönüş ölçütü moleküler eşiktir; hematolojik nüksü beklemek yönteme aykırıdır.",
+        "B": "YANLIŞ — Moleküler nüks sonrası standart yaklaşım TKİ'ye dönüştür; nakil endikasyonu yoktur.",
+        "C": "YANLIŞ — Eşik aşıldıktan sonra beklemek yanıt kaybını derinleştirir.",
+        "D": "YANLIŞ — Karar kantitatif moleküler ölçüme dayanır; kemik iliği bu aşamada rutin değildir.",
+        "E": "DOĞRU — Majör moleküler yanıt kaybı; TKİ gecikmeden yeniden başlanır, yanıt hemen hep geri kazanılır."
       },
       "etiketler": [
         "Moleküler Nüks",
@@ -452,7 +522,12 @@
         "İzlem"
       ],
       "zorluk": "orta",
-      "kaynak": "Apperley ve ark. Leukemia 2025; Rinaldi & Winston J Blood Med 2023"
+      "kaynak": "Chronic myeloid leukemia in chronic phase: Initial treatment. UpToDate (son güncelleme 12 Mar 2026); Rana J, Isaac D. Chronic Leukemias. Conn's Current Therapy 2026:454-460 (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate CP: 'Loss of MMR was the trigger for restarting therapy in most studies'; 'More than 80 percent of molecular relapses occur in the first six to eight months after stopping'; 'success is less likely with a second TFR trial'; Conn 2026: 'in patients who lost a major molecular response (MMR), nearly all were able to regain their response with prompt resumption of TKI treatment'",
+        "yontem": "kaynak metinlerine karşı okundu; 'büyük kısmı yeniden derin moleküler yanıta ulaşır' iddiası kaynağın 'yanıtı geri kazanır' ifadesine indirildi; 'ilk aylarda aylık izlem' kaynakta yok, 'izlem sıklığı artırılır' yazıldı; doğrulanamayan Apperley 2025/Rinaldi 2023 künyeleri değiştirildi"
+      }
     }
   ]
 }
