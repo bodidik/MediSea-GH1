@@ -47,17 +47,17 @@
         "B": "Hızlı büyüme Graves'in Hashimoto'ya eklenmesiyle açıklanabilir; TRAb ölçülmeli.",
         "C": "Papiller tiroid kanseri; İİAB yapılmalı, PTC'de bu büyüklükte kitleler beklenen bulgudur.",
         "D": "Subakut tiroidit; NSAID tedaviyle kitle gerileyecektir.",
-        "E": "Tiroid lenfoması (büyük olasılıkla diffüz büyük B hücreli lenfoma); öncelikle İİAB veya tru-cut biyopsi yapılmalıdır."
+        "E": "Tiroid lenfoması; doku tanısı için öncelikle İİAB yapılmalıdır."
       },
       "dogru": "E",
-      "aciklama_kisa": "Hashimoto zemininde hızlı büyüyen, sert, ağrılı kitle + servikal LAP + kilo kaybı = TİROİD LENFOMASINI DÜŞÜN. Hashimoto primer tiroid lenfoması için en önemli risk faktörüdür; biyopsi acilen yapılmalıdır.",
-      "aciklama_detay": "Primer tiroid lenfoması; genellikle Hashimoto tiroiditi zemininde gelişen nadir ama agresif bir malignitedir. Olguların büyük çoğunluğu DLBCL (diffüz büyük B hücreli lenfoma) veya MALT lenfoma tipindedir. Klasik sunum: Hashimoto öyküsü + hızlı büyüyen sert kitle + boyun LAP + B semptomları (kilo kaybı, ateş, terleme). İİAB bazen yetersiz kalır; tru-cut/eksizyonel biyopsi gerekebilir. LT4 kitleyi küçültmez — bu hipotiroidizm değil lenfoma.",
+      "aciklama_kisa": "Hashimoto zemininde asimetrik büyüyen kitle, ses kısıklığı ve lenf bezi büyümesi tiroid lenfomasını mutlaka akla getirmelidir; Hashimoto lenfoma için risk faktörüdür. Tiroid lenfoması İİAB'de tanınabilen malign kategoriler arasındadır.",
+      "aciklama_detay": "TEMD Tiroid 2025: Hashimoto tiroiditinin lenfoma gelişimi için risk faktörü olduğu gösterilmiştir; asimetrik bez büyümesi, ağrı, hassasiyet, ses kısıklığı ve lenf nodu gelişiminde tiroid lenfoması mutlaka akla getirilmelidir. Tiroid lenfomasında genellikle çok yüksek anti-TPO titreleri bulunur. Kılavuz ayrıca ilerleyici ve ağrılı büyümenin anaplastik kanser, Riedel tiroiditi ve primer tiroid lenfomasında görülebileceğini; sert, fikse nodül ve servikal lateral LAP'ın maligniteyi düşündürmesi gerektiğini belirtir.\n\nUS'de lenfoma kronik tiroiditten ayırt edilmesi güç bir hipoekoik görünüm verir; bu yüzden tanı görüntülemeyle değil doku örneğiyle konur. Bethesda sisteminde tiroid lenfoması malign (Bethesda VI) sitoloji kategorisinde yer alır (UpToDate, tiroid nodülüne yaklaşım).",
       "secenekAciklamalari": {
-        "A": "YANLIS — LT4 lenfoma kitlesini küçültmez. 6 haftada %8 kilo kaybı + hızlı büyüyen sert kitle malignite işaretleridir.",
-        "B": "YANLIS — TRAb ölçümü burada gereksiz; Graves ve lenfoma birlikteliği son derece nadir, klinik tablo lenfomayla çok daha uyumlu.",
-        "C": "YANLIS — PTC daha yavaş büyür; 6 haftada bu hızdaki büyüme ve ağrı PTC ile uyumsuz. Lenfoma daha olası.",
-        "D": "YANLIS — Subakut tiroiditte diffüz ağrı, ateş, ESR yüksekliği tipiktir; bu hastada belirgin kitle ve LAP var.",
-        "E": "DOGRU — Hashimoto + hızlı büyüyen kitle = tiroid lenfoması olasılığını derhal akla getir; biyopsi acil."
+        "A": "YANLIŞ — Malignite düşündüren bulgular (hızlı, asimetrik büyüme, LAP, kilo kaybı) varken LT4 ile kitleyi küçültmeye çalışmak tanıyı geciktirir; TEMD benign nodüllerde bile LT4 supresyonunu önermez.",
+        "B": "YANLIŞ — Tablo (sert kitle, servikal LAP, kilo kaybı) tirotoksikoz değil malignite düşündürür; TSH 4,8 mU/L ile hipertiroidi de yoktur.",
+        "C": "YANLIŞ — PTK ayırıcı tanıda yer alır ama Hashimoto zemininde hızlı büyüme + LAP + çok yüksek anti-TPO öncelikle lenfomayı düşündürür (TEMD).",
+        "D": "YANLIŞ — Subakut tiroiditte tiroid lojunda hassasiyete ateş, halsizlik ve disfaji eşlik eder (TEMD); burada belirgin kitle ve servikal LAP var.",
+        "E": "DOĞRU — TEMD: Hashimoto zemininde asimetrik büyüme, ses kısıklığı ve lenf nodu gelişiminde tiroid lenfoması mutlaka akla getirilmelidir; lenfoma sitolojide malign (Bethesda VI) kategoride tanınır."
       },
       "etiketler": [
         "Tiroid Lenfoması",
@@ -67,7 +67,12 @@
         "Biyopsi"
       ],
       "zorluk": "orta",
-      "kaynak": "Derringer et al. Am J Surg Pathol 2000; TEMD 2025"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025; UpToDate: Diagnostic approach to and treatment of thyroid nodules in adults; UpToDate: Overview of the clinical utility of ultrasonography in thyroid disease (Sipos)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Tiroid 2025: 'Hashimoto tiroiditinin lenfoma gelişimi için risk faktörü olduğu gösterilmiştir... asimetrik bez büyümesi, ağrı, hassasiyet, ses kısıklığı, lenf nodu gelişimi durumunda, tiroid lenfoması mutlaka akla getirilmelidir'; UpToDate: tiroid lenfoması Bethesda VI kategorisinde",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; kaynakta olmayan 'DLBCL' ve 'tru-cut' ifadeleri çıkarıldı"
+      }
     },
     {
       "id": "s3",
@@ -167,7 +172,12 @@
         "Hashimoto USG"
       ],
       "zorluk": "kolay",
-      "kaynak": "Ralls et al. Radiology 1988; TEMD 2025"
+      "kaynak": "Ralls et al. Radiology 1988; TEMD 2025; UpToDate: Overview of the clinical utility of ultrasonography in thyroid disease (Sipos)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate (Sipos): renkli akım Doppler tedavisiz Graves hastalığını (yüksek kan akımı) Hashimoto tiroiditinden (düşük kan akımı) ayırdı; gri skala bulguları benzerdi. Diffüz düşük ekojenite Graves'te de görülür",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s6",
@@ -197,7 +207,12 @@
         "Malignite Riski"
       ],
       "zorluk": "zor",
-      "kaynak": "Cibas & Ali Thyroid 2017 (Bethesda System); Trimboli et al. Thyroid 2020"
+      "kaynak": "Cibas & Ali Thyroid 2017 (Bethesda System); Trimboli et al. Thyroid 2020; UpToDate: Evaluation and management of thyroid nodules with indeterminate cytology in adults (Ross)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate (Ross): AUS (Bethesda III) içinde onkositik (Hürthle) atipi ve lenfositik atipi alt grupları var; onkositik atipi nodüler Hashimoto tiroiditinde görülür. Meta-analizde malignite Bethesda III genelinde %29, onkositik atipide %13. Tekrar İİAB ve moleküler test önerilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'Hashimoto zemininde risk düşebilir' ifadesi kaynakta onkositik atipinin düşük malignite oranı (%13 / %29) üzerinden destekleniyor, doğrudan Hashimoto karşılaştırması yok"
+      }
     },
     {
       "id": "s7",
@@ -236,53 +251,59 @@
     },
     {
       "id": "s8",
-      "metin": "Otuz beş yaşında Hashimoto tiroiditi tanılı kadın hasta, rutin tiroid USG'sinde 1.8 cm sağ lob nodülü saptandı. İİAB sonucu papiller tiroid karsinomu (PTC) ile uyumlu. Hastaya cerrahi planlanıyor.\n\nHT zemininde gelişen PTC olgularının, HT olmaksızın gelişen PTC olgularıyla karşılaştırıldığında genel olarak nasıl bir prognoz beklenmektedir?",
+      "metin": "Otuz beş yaşında Hashimoto tiroiditi tanılı kadın hasta, rutin tiroid USG'sinde 1.8 cm sağ lob nodülü saptandı. İİAB sonucu papiller tiroid karsinomu (PTC) ile uyumlu. Hastaya cerrahi planlanıyor.\n\nTEMD Tiroid 2025'e (DSÖ 2022 sınıflaması) göre aşağıdaki papiller tiroid karsinomu (PTK) alt tiplerinden hangisi NEREDEYSE HER ZAMAN kronik lenfositik tiroidit (Hashimoto tiroiditi) zemininde gelişir?",
       "secenekler": {
-        "A": "HT zeminindeki PTC daha saldırgandır; BRAF V600E mutasyonu daha sık, santral lenf nodu metastazı daha fazla ve genel sağkalım daha kötüdür.",
-        "B": "HT ile PTC birlikteliğinde prognoz değişmez; HT tümör biyolojisini etkilemez.",
-        "C": "HT zeminindeki PTC daha iyi prognozludur; tümör daha küçük, santral metastaz daha nadir, BRAF V600E mutasyon sıklığı belirgin az ve sağkalım daha olumludur. HT'nin tümör mikroçevresi koruyucu bariyer işlevi görür.",
-        "D": "HT zemininde PTC geliştiğinde mutlaka daha agresif cerrahi yapılmalıdır; profilaktik santral boyun diseksiyonu standarttır.",
-        "E": "Hashimoto tiroiditi, PTC riskini azalttığından bu İİAB sonucu artefakttır; tekrar biyopsi yapılmalıdır."
+        "A": "Uzun hücreli PTK",
+        "B": "Hobnail PTK",
+        "C": "Warthin benzeri PTK",
+        "D": "Solid trabeküler PTK",
+        "E": "Enkapsüle PTK"
       },
       "dogru": "C",
-      "aciklama_kisa": "HT zemininde gelişen PTC: tümör küçük, santral metastaz nadir, BRAF V600E az, prognoz iyi. HT tümör mikroçevresi (lenfosit infiltrasyonu) tümöre karşı bariyer oluşturur — 'iki keskinli kılıç' konsepti.",
-      "aciklama_detay": "Hashimoto tiroiditi ve PTC ilişkisi epidemiyolojik açıdan 'iki keskinli kılıç' olarak tanımlanır. HT kronik inflamasyon ve TSH yüksekliği yoluyla PTC gelişim riskini artırır. Ancak tümör oluştuktan sonra HT'nin immün mikroçevresi (TIL — tümör infiltre eden lenfositler) tümörün ilerlemesini frenler. HT zemininde gelişen PTC'de: boyut daha küçük, santral lenf nodu metastazı daha nadir, ekstratiroidal yayılım az, BRAF V600E mutasyonu daha seyrek, sağkalım daha iyi. Prognoz farkı cerrahi genişliği değiştirmez — standart kılavuz önerileri uygulanır.",
+      "aciklama_kisa": "Warthin benzeri PTK, lenfosit ve plazma hücrelerinden zengin papiller korlara sahip onkositik hücrelerle kaplı papillalardan oluşur ve neredeyse her zaman Hashimoto tiroiditi zemininde gelişir (TEMD 2025).",
+      "aciklama_detay": "TEMD Tiroid 2025'in DSÖ 2022 sınıflamasına dayanan patoloji bölümü PTK alt tiplerini sayar. İkisi kronik lenfositik tiroiditle bağlantılıdır:\n\n• Warthin benzeri PTK: tükürük bezinin Warthin tümörüne benzer; lenfosit ve plazma hücrelerinden zengin papiller korlar, onkositik hücrelerle kaplı papillalar. Neredeyse her zaman kronik lenfositik tiroidit zemininde gelişir.\n• Diffüz sklerozan PTK: çocuk ve genç erişkinlerde; yaygın lenfatik permeasyon, yoğun skleroz, çok sayıda psammoma cisimciği ve zeminde kronik lenfositik tiroidit. Kılavuzun US bölümü de US'de ayrı lezyon olmadan görülen mikrokalsifikasyonların sıklıkla Hashimoto zemininde gelişen bu alt tipte görülebileceğini belirtir.\n\nHashimoto ile PTK arasındaki genel ilişki konusunda kılavuz temkinlidir: ilişki olduğunu söyleyen yayınların yanında tersini savunan yayınlar da vardır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — HT zeminindeki PTC daha agresif değil, daha az agresiftir; BRAF V600E daha az sıklıkta görülür.",
-        "B": "YANLIS — HT tümör biyolojisini anlamlı biçimde etkiler; prognoz farklıdır.",
-        "C": "DOGRU — HT tümör mikroçevresi koruyucu etkisi → daha iyi prognoz. 'İki keskinli kılıç' konsepti.",
-        "D": "YANLIS — Prognoz avantajı cerrahi yaklaşımı değiştirmez; profilaktik santral diseksiyonu rutin önerilmez.",
-        "E": "YANLIS — HT ve PTC birlikteliği gerçektir; İİAB sonucunu HT varlığıyla göz ardı etmek hatalıdır."
+        "A": "YANLIŞ — Uzun hücreli PTK, yüksekliği genişliğinin en az üç katı olan hücrelerin tümörün en az %30'unu oluşturmasıyla tanımlanır; kılavuz Hashimoto zemini ile ilişkilendirmez.",
+        "B": "YANLIŞ — Hobnail PTK, apikal yüzeyden taşan çekirdekleriyle (kabara çivisi görünümü) tanınan agresif bir alt tiptir; Hashimoto zemini tanımında yoktur.",
+        "C": "DOĞRU — TEMD 2025: Warthin benzeri PTK neredeyse her zaman kronik lenfositik tiroidit (Hashimoto tiroiditi) zemininde meydana gelir.",
+        "D": "YANLIŞ — Solid trabeküler PTK çocuklarda yaygındır ve radyasyon maruziyeti ile ilişkilidir; Hashimoto zemini ile değil.",
+        "E": "YANLIŞ — Enkapsüle PTK kalın fibröz kapsülle sarılmış klasik PTK'dır; tanımı Hashimoto zemini içermez."
       },
       "etiketler": [
-        "PTC + Hashimoto",
-        "Tümör Mikroçevresi",
-        "BRAF V600E",
-        "İki Keskinli Kılıç",
-        "Prognoz"
+        "endokrinoloji",
+        "tiroid",
+        "Hashimoto tiroiditi",
+        "papiller tiroid karsinomu",
+        "PTK alt tipleri",
+        "DSÖ 2022"
       ],
       "zorluk": "orta",
-      "kaynak": "Boi et al. J Endocrinol Invest 2015; Resende de Paiva et al. Thyroid 2017"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Tiroid 2025, PTK'nin histolojik alt tipleri: 'Warthin benzeri PTK ... Neredeyse her zaman, kronik lenfositik tiroidit (Hashimoto tiroiditi) zemininde meydana gelir'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; eski soru (HT zemininde PTK prognozu, BRAF sıklığı) kaynakta bulunmadığı için yeniden yazıldı — TEMD ilişkinin tartışmalı olduğunu söylüyor"
+      }
     },
     {
       "id": "s9",
       "metin": "Hashimoto tiroiditi patogenezinde Th1/Th17 polarizasyonu ve Treg hücre disfonksiyonu anahtar rol oynar.\n\nAşağıdaki sitokin-mekanizma eşleşmelerinden hangisi YANLIŞTIR?",
       "secenekler": {
-        "A": "IFN-γ → tirositlerde Fas ekspresyonu artışı → apoptozis",
-        "B": "IL-1β + TNF-α → tiroid hücrelerinde FasL upregülasyonu → ölüm reseptörü yolağı aktivasyonu",
-        "C": "Perforin + Granzim B → CD8+ T hücrelerden salgılanır → doğrudan membran hasarı",
+        "A": "IFN-γ → tiroid folikül hücrelerinde MHC sınıf II molekülü ekspresyonunun uyarılması",
+        "B": "IL-1β → tirositlerde Fas ekspresyonu → Fas ligand–Fas etkileşimiyle apoptozis",
+        "C": "CD4+ Th17 hücreleri → IL-17 ve TNF-α salgılanması",
         "D": "Anti-TPO antikorları → plasentayı geçer → fetal tiroid bezini direkt uyarır ve neonatal hipertiroidi yapar",
-        "E": "ROS + HIF-1α → oksidatif stres amplifikasyonu → inflamatuar sürecin şiddetlenmesi"
+        "E": "CD4+CD25+Foxp3 Treg hücreleri → IL-10 ve IL-35 salgılanması; Hashimoto'da sayıları azalmış olabilir"
       },
       "dogru": "D",
-      "aciklama_kisa": "Anti-TPO antikorları plasentayı geçmez (ya çok az geçer) ve fetal tiroid bezini uyarmaz — TRAb (TSH reseptör antikoru) geçer ve Graves hastalığında fetal hipertiroidi yapar. Anti-TPO neonatal hipertiroidiye neden olmaz.",
-      "aciklama_detay": "Anti-TPO antikorları tiroid peroksidaz enzimine karşı gelişen IgG antikorlarıdır. IgG plasentayı geçebilir; ancak Anti-TPO fetal tiroid bezini stimüle etmez — TPO hücre içi bir enzimdir, TSH reseptörü gibi uyarılabilir yüzey reseptörü değildir. Fetal hipertiroidi TRAb (TSH reseptör uyarıcı antikor) ile olur — bu Graves hastalığının belirtecidir. Seçenekler A, B, C ve E gerçek Hashimoto patogenez mekanizmalarını doğru tanımlamaktadır.",
+      "aciklama_kisa": "Anti-TPO antikorları poliklonaldir ve plasentayı geçebilir, ancak fetal tiroidi uyarıp neonatal hipertiroidi yapmaz; fetal tiroid işlevini etkileyen TSH reseptör antikorlarıdır (uyarıcı ya da bloke edici).",
+      "aciklama_detay": "UpToDate'in Hashimoto patogenezi metnine göre:\n\n• Tiroid hücre ölümü hastalığın merkezindedir. Antijen sunan hücreler ve Th1 hücrelerinden gelen sitokinler (ör. IL-1) tirositlerde işlevsel Fas ve Fas ligand ekspresyonunu uyarır; IL-1β ile Fas uyarılmış hücreler Fas ligand taşıyan hücrelerle karşılaşınca apoptoza gider.\n• IFN-γ tiroid folikül hücrelerinde MHC sınıf II moleküllerinin ekspresyonunu uyarır.\n• T hücre alt grupları ve örnek sitokinleri: Th1 → IL-2, IFN-γ; Th2 → IL-4, IL-5; Th17 → IL-17, TNF-α; CD4+CD25+Foxp3 Treg → IL-10, IL-35; CD8+ → IFN-γ, TNF-α. Hashimoto hastalarında Treg sayısı azalmış olabilir.\n• Tg ve TPO antikorları poliklonaldir, çoğunlukla IgG1 ya da IgG3'tür ve plasentayı geçebilir; ancak bunlar T hücre hasarına ikincil bir olgudur. Fetal tiroid işlevini etkileyen, plasentayı geçen uyarıcı ve bloke edici TSH reseptör antikorlarıdır.\n\nBu nedenle D şıkkındaki 'anti-TPO fetal tiroidi uyarır, neonatal hipertiroidi yapar' eşleşmesi yanlıştır.",
       "secenekAciklamalari": {
-        "A": "DOĞRU mekanizma — yanlış DEĞİL. IFN-γ tirositlerde Fas ekspresyonunu artırır.",
-        "B": "DOĞRU mekanizma — yanlış DEĞİL. IL-1β + TNF-α ölüm reseptörü yolağını aktive eder.",
-        "C": "DOĞRU mekanizma — yanlış DEĞİL. CD8+ T hücrelerden salınan perforin/granzim doğrudan membran hasarı verir.",
-        "D": "YANLIŞ MEKANİZMA — bu DOĞRU CEVAP. Anti-TPO fetal hipertiroidi yapmaz; bunu yapan TRAb'dir.",
-        "E": "DOĞRU mekanizma — yanlış DEĞİL. ROS + HIF-1α inflamasyonu amplifikasyonu."
+        "A": "DOĞRU eşleşme — yanlış DEĞİL. IFN-γ tiroid folikül hücrelerinde MHC sınıf II ekspresyonunu uyarır.",
+        "B": "DOĞRU eşleşme — yanlış DEĞİL. IL-1β tirositlerde Fas'ı uyarır; Fas ligand–Fas etkileşimi apoptoza yol açar.",
+        "C": "DOĞRU eşleşme — yanlış DEĞİL. Th17 hücrelerinin örnek sitokinleri IL-17 ve TNF-α'dır.",
+        "D": "YANLIŞ eşleşme — bu DOĞRU CEVAP. Anti-TPO plasentayı geçebilir ama fetal tiroidi uyarmaz; fetal tiroid işlevini etkileyen TSH reseptör antikorlarıdır.",
+        "E": "DOĞRU eşleşme — yanlış DEĞİL. Treg hücreleri IL-10 ve IL-35 salgılar; Hashimoto hastalarında sayıları azalmış olabilir."
       },
       "etiketler": [
         "İmmünopatogenez",
@@ -292,7 +313,12 @@
         "Fas/FasL"
       ],
       "zorluk": "zor",
-      "kaynak": "Stassi & De Maria Nat Rev Immunol 2002; TEMD 2025"
+      "kaynak": "UpToDate: Pathogenesis of Hashimoto's thyroiditis (chronic autoimmune thyroiditis)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Hashimoto patogenezi: Tablo 2 (T hücre alt grupları ve sitokinleri), 'Thyroid cell apoptosis' (IL-1 → Fas), IFN-γ → MHC sınıf II, 'Both blocking and stimulating types of TSH receptor antibodies may cross the placenta'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; kaynakta olmayan perforin/granzim ve ROS/HIF-1α şıkları kaynaktaki eşleşmelerle değiştirildi; 'anti-TPO plasentayı geçmez' ifadesi kaynakla çeliştiği için düzeltildi"
+      }
     },
     {
       "id": "s10",
@@ -331,33 +357,39 @@
     },
     {
       "id": "s11",
-      "metin": "Primer hipotiroidi veya diferansiye tiroid kanseri nüks önleme tedavisi nedeniyle levotiroksin (L-T4) replasman/süpresyon tedavisi alan yetişkin bir hastada, izlem sırasında saptanan düşük TSH ve/veya yüksek serbest T4 (sT4) düzeylerinin biyokimyasal değerlendirilmesi, doz titrasyonu ilkeleri ve laboratuvar etkileşimleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+      "metin": "Primer hipotiroidi nedeniyle levotiroksin (L-T4) kullanan 48 yaşında bir kadın hastanın kontrolünde TSH baskılanmış, sT4 yüksek saptanıyor. Hasta ayrıca saç ve tırnak için reçetesiz biyotin (5–10 mg/gün) takviyesi kullandığını söylüyor.\n\nTEMD Tiroid 2025'e göre bu hastanın izlemi ve L-T4 doz ayarlaması ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
       "secenekler": {
-        "A": "Primer hipotiroidi nedeniyle L-T4 alan ve TSH düzeyi hafif subnormal (0.05 – 0.3 mU/L) saptanan bir hastada, aşırı tedavinin derecesini netleştirmek için mutlaka serbest T4 düzeyi ölçülmeli ve doz %50 oranında azaltılmalıdır.",
-        "B": "Reçetesiz satılan biyotin (5–10 mg/gün) takviyeleri alan bireylerde, biyotinillenmiş antikor içeren ticari immünölçüm yöntemlerine bağlı gelişen yalancı tirotoksikoz tablosunun (yalancı düşük TSH, yalancı yüksek sT4) ortadan kalkması için tiroid testleri biyotin kesildikten 12 saat sonra tekrarlanmalıdır.",
-        "C": "Diferansiye tiroid kanseri nedeniyle TSH süpresyon tedavisi (hedef TSH <0.05 mU/L) alan bir hastada serbest T4 hafif yüksek saptandığında, TSH hedefini korumak mümkün olmasa dahi L-T4 dozu derhal yarı yarıya (%50) azaltılarak serbest T4 normal aralığın alt sınırına çekilmelidir.",
-        "D": "Primer hipotiroidi takibinde L-T4 kullanan bir hastada TSH <0.05 mU/L ve serbest T4 düzeyi referans aralığı ortalamasının iki katı (örneğin normal aralığı 0.9–1.9 ng/dL olan bir testte sT4: 2.8 ng/dL) saptandığında, hedef orta-normal (mid-normal) serbest T4 seviyesine ulaşmak için L-T4 dozu %50 oranında azaltılabilir ve TSH 6 ila 8 hafta sonra yeniden değerlendirilmelidir.",
-        "E": "Gebelerde 2. ve 3. trimesterlarda bağlayıcı protein (TBG) değişimlerine bağlı olarak otomatize serbest T4 ölçümleri ile TSH arasında çelişki saptandığında, tanıyı doğrulamak amacıyla serbest T3 tek başına yeterlidir; Total T4 ölçümü yapılması kontrendikedir."
+        "A": "Primer hipotiroidide L-T4 doz ayarlaması için sabah TSH ölçümü yetersizdir; her kontrolde serbest T3 de ölçülmelidir.",
+        "B": "Biyotinin yol açtığı test girişimini dışlamak için tiroid testleri biyotin kesildikten 12 saat sonra tekrarlanmalıdır.",
+        "C": "Yeni L-T4 dozunun yeterliliği doz değişikliğinden 1–2 hafta sonra ölçülen TSH ile değerlendirilir.",
+        "D": "Girişim dışlandıktan sonra aşırı tedavi doğrulanırsa doz 12,5–25 µg/gün azaltılır ve yeni dozun yeterliliği 6–8 hafta sonra TSH ile değerlendirilir.",
+        "E": "Hasta 70 yaşın üzerinde olsaydı da TSH hedefi 0,4–2,5 mU/L olarak korunmalıydı."
       },
       "dogru": "D",
-      "aciklama_kisa": "TSH <0.05 mU/L ve sT4 referans ortalamasının iki katı ise L-T4 dozu %50 azaltılabilir; her doz değişiminden 6–8 hafta sonra TSH ve sT4 tekrarlanır.",
-      "aciklama_detay": "Primer hipotiroidizm ve tiroid kanseri izleminde levotiroksin (L-T4) tedavisinin titrasyonu, serbest T4 ve TSH düzeylerinin birlikte yorumlanmasını gerektirir.\n\nPrimer hipotiroidi tedavisi gören hastalarda TSH <0.05 mU/L olarak aşırı baskılandığında ve serbest T4 düzeyi normal referans aralığı ortalamasının iki katına çıktığında (örneğin 0.9–1.9 ng/dL referans aralığında sT4: 2.8 ng/dL), aşırı tedaviyi düzeltmek ve hedef orta-normal serbest T4 seviyesine ulaşmak için L-T4 dozunun %50 oranında azaltılması gerekebilir. Yapılan tüm doz ayarlamalarından 6 ila 8 hafta sonra ilave doz ihtiyacını belirlemek amacıyla TSH (ve sT4) düzeyleri tekrarlanmalıdır.",
+      "aciklama_kisa": "Önce biyotin girişimi dışlanır (biyotin en az 2 gün kesilip test tekrarlanır). Aşırı tedavi gerçekse L-T4 dozu 12,5–25 µg/gün adımlarla değiştirilir ve doz değişiminden 6–8 hafta sonra TSH ölçülür.",
+      "aciklama_detay": "TEMD Tiroid 2025:\n\n• Biyotin girişimi: yüksek doz biyotin (5–10 mg/gün) alanlarda biyotin-streptavidin ayırma sistemi kullanan yöntemlerde sT4 yalancı yüksek, TSH yalancı düşük ölçülür ve yanlışlıkla hipertiroidi tanısı konabilir. Biyotin kullanan hastalarda testler biyotin en az 2 gün kesildikten sonra istenmelidir.\n• İzlem testi: primer hipotiroidi nedeniyle L-T4 alan hastanın takibinde sabah TSH düzeyi doz ayarlaması için yeterlidir.\n• Doz ayarlaması: gerekirse 12,5–25 µg/gün doz artımı ya da azaltımı yapılır; doz değişiminden 6–8 hafta sonra TSH ölçülerek yeni dozun yeterliliği araştırılır. Uygun doza ulaşıldıktan sonra izlem 6–12 ayda bir TSH ile yapılır.\n• TSH hedefi: genç ve orta yaşlılarda 0,4–2,5 mU/L, yaşlılarda (≥65–70 yaş) 3–6 mU/L, çok yaşlılarda (>80–85 yaş) ≤10 mU/L.",
       "secenekAciklamalari": {
-        "A": "YANLIS — L-T4 alan primer hipotiroidi hastalarında TSH hafif subnormal (0.05 – 0.3 mU/L) saptandığında serbest T4 ölçümü yapılması gerekli değildir. Bu vakalarda L-T4 dozunun günde 12 ila 25 mcg azaltılması genellikle yeterli olmaktadır.",
-        "B": "YANLIS — Reçetesiz satılan ve yüksek doz biyotin (5-10 mg) içeren takviyeler, biyotinillenmiş antikor kullanan ticari immünölçüm kitlerinde etkileşime yol açarak yalancı TSH düşüklüğü ve yalancı serbest T4/T3 yüksekliği oluşturur. Bu etkileşimin ortadan kalkması için tiroid testleri biyotin takviyesi kesildikten en az 2 gün (48 saat) sonra tekrarlanmalıdır; 12 saat yetersizdir.",
-        "C": "YANLIS — Tiroid kanserinde TSH süpresyonu (hedef TSH <0.05 mU/L) hedeflendiğinde serbest T4 hafif yüksek seyredebilir. Eğer serbest T4 sadece hafif yüksekse, TSH'yi hedefte tutarken L-T4 dozunu azaltmak mümkün olmayabilir. Doz indirimi yalnızca serbest T4 çok yüksek olduğunda ve TSH hedefini koruyabilecek en düşük doza çekilecek şekilde planlanır.",
-        "D": "DOGRU — TSH <0.05 mU/L ve sT4 referans ortalamasının iki katı ise doz %50 azaltılabilir; kontrol 6–8 hafta sonra yapılır.",
-        "E": "YANLIS — Gebeliğin 2. ve 3. trimesterlarında bağlayıcı proteinlerdeki (TBG) değişimler ve diğer faktörler nedeniyle otomatize serbest T4 ölçümleri güvensiz olabilir. Serbest T4 ölçümü ile TSH arasında çelişki saptandığında tanıyı netleştirmek için Total T4 düzeyinin de ölçülmesi önerilmektedir."
+        "A": "YANLIŞ — TEMD: primer hipotiroidi nedeniyle L-T4 alan hastanın takibinde sabah TSH düzeyi doz ayarlaması için yeterlidir.",
+        "B": "YANLIŞ — TEMD: biyotin kullanan hastalarda testler biyotin en az 2 gün kesildikten sonra istenmelidir; 12 saat yetmez.",
+        "C": "YANLIŞ — TEMD: yeni dozun yeterliliği doz değişiminden 6–8 hafta sonra TSH ölçülerek araştırılır.",
+        "D": "DOĞRU — TEMD: gerekirse 12,5–25 µg/gün doz artımı-azaltımı yapılır; doz değişiminden 6–8 hafta sonra TSH ölçülür.",
+        "E": "YANLIŞ — TEMD: yaşlılarda (≥65–70 yaş) TSH hedefi 3–6 mU/L'dir; 0,4–2,5 mU/L genç ve orta yaşlılar içindir."
       },
       "etiketler": [
-        "L-T4 Titrasyonu",
-        "TSH Süpresyonu",
-        "Primer Hipotiroidi",
-        "Biyotin İnterferansı",
-        "Doz Azaltma"
+        "endokrinoloji",
+        "tiroid",
+        "levotiroksin",
+        "doz ayarlaması",
+        "biyotin girişimi",
+        "TSH hedefi"
       ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Lab Interpretation: Low TSH and high free T4 in adults; High free T4 in adults"
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Tiroid 2025: 'gerekirse 12.5-25 μg/gün doz artımı-azaltımı yapılmalıdır'; 'Doz değişiminden 6-8 hafta sonra TSH ölçülerek yeni dozun yeterliliği araştırılır'; biyotin kullananlarda testler biyotin en az 2 gün kesildikten sonra; yaşlılarda TSH hedefi 3-6 mU/L",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; eski soru ('%50 doz azaltma', UpToDate Lab Interpretation) eldeki kaynaklarda bulunmadığı için yeniden yazıldı"
+      }
     },
     {
       "id": "s12",
@@ -422,7 +454,12 @@
         "Tedavi Sırası"
       ],
       "zorluk": "orta",
-      "kaynak": "Endocrine Society 2016 Primer Adrenal Yetmezlik Kılavuzu (Bornstein ve ark.); Chaker ve ark. Lancet 2017"
+      "kaynak": "Endocrine Society 2016 Primer Adrenal Yetmezlik Kılavuzu (Bornstein ve ark.); Chaker ve ark. Lancet 2017",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Adrenal 2025: acil kan örnekleri (kortizol, ACTH, aldosteron, PRA) hemen alınır, sonuç beklenmeden tedaviye başlanır; otoimmün primer adrenal yetmezlikte tiroid hastalığı eşlik edebilir (PGS tip II); birden fazla hormon eksikliğinde glukokortikoid tiroid hormonundan önce başlanır. TEMD Tiroid 2025: adrenal yetmezlik eşlik ediyorsa önce glukokortikoid, sonra tiroid hormonu",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'önce glukokortikoid' sırası kılavuzlarda santral/çoklu eksiklik için açıkça yazılı, primer adrenal yetmezlik + Hashimoto için aynı ilke uygulanıyor"
+      }
     },
     {
       "id": "s14",
@@ -487,7 +524,12 @@
         "Dışlama Tanısı"
       ],
       "zorluk": "zor",
-      "kaynak": "Graus ve ark. Lancet Neurol 2016 (otoimmün ensefalit tanı yaklaşımı); Konu anlatımı (MediSea premium)"
+      "kaynak": "Graus ve ark. Lancet Neurol 2016 (otoimmün ensefalit tanı yaklaşımı); Konu anlatımı (MediSea premium); UpToDate: Hashimoto encephalopathy (Rubin; son güncelleme 16 Oca 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate (Rubin): diğer ensefalopati nedenleri dışlanmış, antitiroid antikoru yüksek hastada başlangıçta glukokortikoid denemesi önerilir (Grade 2C); bildirilen hastaların %65'inde başlangıçta yüksek doz IV metilprednizolon verildi; hastaların %90–98'i glukokortikoide yanıt verir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "h1",
