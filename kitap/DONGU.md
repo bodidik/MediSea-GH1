@@ -1208,3 +1208,14 @@ Kullanıcı: "Endokrinoloji kitabımızı var olan kaynaklarla tekrar düzelteli
 - Çıkarıldı (okunan kaynaklarda yok): "inferno / tiroid infernosu" (kitapta 8 yerde, Kısım 2, 3, 9 dahil), "Plummer etkisi", "ATİ genellikle 6–8 hafta", "Graves'te üfürüm".
 - Taşma: s. 6 / 9 / 10 ilk yamada taştı, kısaltmayla sığdı (boşluk 8,5 / 1,6 / 10,3 mm). **Ölçüm notu:** Edge başsız kip artık `--dump-dom` ve ekran görüntüsünde BOŞ dönüyor (`olcum.cjs` "ÖLÇÜM YOK"); aynı betik Chrome yoluyla çalışıyor (`C:/Program Files/Google/Chrome/Application/chrome.exe`).
 - Sıradaki: Kısım 2 hipotiroidi/Hashimoto (amiral: hipotiroidi-hashimoto-miksoedem, hipotiroidizm-anasayfa-sistemik-etkiler, mutsuz-hipotiroidi-kombine-tedavi, hashimoto-ensefaliti, he-vs-miksodem-psikozu, riedel-tiroiditi, otiroid-hasta-sendromu-ntis), sonra Kısım 3 gebelik ve Kısım 9 Graves (s. 75–87; RAI-orbitopati kutusu TEMD'e dayanıyor, UpToDate CAS ölçütüyle karşılaştırılacak).
+
+## Tur 95 — Amiral eşitlemesi: Kısım 2 hipotiroidi/Hashimoto (s. 15–25) (5 Ara 2026)
+
+Kaynak: TEMD Tiroid 2025 metni + amiral sayfalar (hipotiroidi-hashimoto-miksoedem, hipotiroidizm-anasayfa, mutsuz-hipotiroidi, hashimoto-ensefaliti, he-vs-miksodem-psikozu). 47 değişiklik, taşma yok (s. 15–25 boşluk 2,2–51 mm).
+- Haşitoksikoz: "antitiroid verilmez, beta bloker yeter" → TEMD: uyarıcı TRAb ile hipertiroidi (RAIU ↑), sonra lenfositik yıkım (s. 15, 16, 18).
+- Anti-TPO %90–95 / Anti-Tg %60–80 (kaynaksız) → TEMD ifadesi; kadın 4–10 kat → 7–8 kat; LT4 1,5–1,7 → 1,6 µg/kg (rezidü işlevde 1,2–1,6); tru-cut çıkarıldı, TEMD lenfoma bayrakları; Riedel tanısı kalın iğne/açık biyopsi.
+- s. 19: TIA RR, SERCA2, Kv1.1/migren, resmetirom/MASLD, "1–3 yıl", "yaş/10" çıkarıldı; SKH'de TRUST/Feller/Lyko + ETA 2013 denemesi, Kaynaklar arası fark notu.
+- s. 21: LT3 2 doza bölünür; RR 15,54 → ETA RR 1,19; aylık EKG/DEXA uzman görüşü; tepe ↔ dip sT3; "plasentayı geçmez" → veri yok; TEMD/ATA ↔ ETA/2021 uzlaşı farkı.
+- s. 22: glukokortikoid LT4'ten ÖNCE değil BİRLİKTE (önce yalnız santral + adrenal yetmezlikte); mortalite TEMD %20–50 · Harrison %20–40.
+- s. 23: miksödem psikozu yüzdeleri (91/78/52/36/73/75/93/53/37…) kaynaksız, çıkarıldı; HE tiroid durumu, nöbet, BOS, EEG, steroid yanıtı (Mattozzi 2020) ve Valencia-Sanchez 2021 ile.
+- Sıradaki: Kısım 3 gebelik.
