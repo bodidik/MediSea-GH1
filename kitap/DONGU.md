@@ -1236,3 +1236,11 @@ Kaynak: amiral sayfalar (cushing-sendromu-genetik-ve-inovasyonlar, siddetli-cush
 - KDM1A "ailede multipl miyelom, rektal kanser" → bir ailede taşıyıcılarda miyelom/MGUS; kadın ≥4 kat → 3–8 kat (UpToDate, Cushing hastalığı); ektopik ACTH'de hipokalemi >%90 → >%95 (The Adrenal Cortex); "en sık küçük hücreli akciğer Ca" okunan metinde yok, çıkarıldı.
 - Şiddetli Cushing: etomidat 0,02–0,05 → uzlaşı 0,02–0,04 · UpToDate 0,04–0,05 · TEMD 0,025–0,1; osilodrostat "%26–54, LINC" ve HT → hipokortizolizm olayı %51 (Aust Prescr 2025); "sinerji" çıkarıldı; DMAH "aylarca" → remisyondan sonra ~3 ay; "agresif IV K", "insülin infüzyonu" ve "mifepriston dirençli psikozda hayat kurtarıcı" kesinlikleri kaldırıldı.
 - Sıradaki: Kısım 5 MEN.
+
+## Tur 98 — Amiral eşitlemesi: Kısım 5 MEN (s. 45–53) (5 Ara 2026)
+
+Kaynak: altı MEN1 amiral sayfası (men1-sendromu, 2025 kılavuz değişimleri, gastrinoma, insülinoma, NF-pNET, ektopik Cushing) ve onların "eski sürümde düzeltilenler" listeleri. 32 değişiklik, taşma yok.
+- PHPT "50 yaşa dek %95–100" → 50 yaşta ≥%75, ömür boyu ~%95–100; gastrinoma %30–40 → ~%60 ZES/hipergastrinemi; NF-pNET %70–90 → "en sık"; deri %85–90/%70/%30 → %64/%62/%17 (seriler %22–88); insülinoma multifokal %30–86 → %30'a dek.
+- Hipofiz "daha büyük, invaziv, dirençli" ve prolaktinoma %40–45 / NF %35–40 → 2025 verisi sporadiğe benzer, PRL %54–62, NF %14–31 (Halperin 2025); çocukta Cushing hastalığı "daha sık" → yalnız öneri (Chin 2025); timik NET "hemen hepsi sigara" yumuşatıldı.
+- PHPT + gastrinoma "önce paratiroidektomi" → sıra ekip kararı; pNET cerrahi ölçütünden Ki-67 >%10, yılda >%20/>5 mm, kanal dilatasyonu ve "≥2 cm'de >%30 metastaz" çıkarıldı (kaynakta sayı yok); kolin PET "%100" ve hERG mekanizması çıkarıldı; insülinoma tanı eşikleri → ilke; "DOTATATE yanlış odağa götürür" → SSTR-PET gizli primeri bulmada önerilir; gastrinoma kürü Manoharan ↔ UpToDate farkı; meme taraması yöntemi kaynakta yok.
+- Sıradaki: Kısım 6 osteoporoz.
