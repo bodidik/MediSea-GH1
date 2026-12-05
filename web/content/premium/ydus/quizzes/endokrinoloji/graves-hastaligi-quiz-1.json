@@ -758,35 +758,37 @@
     },
     {
       "id": "n24",
-      "metin": "Aktif, orta-şiddetli Graves orbitopatisi nedeniyle teprotumumab tedavisi planlanan 52 yaşında erkek hastanın tip 2 diyabeti var.\n\nTeprotumumab hakkında doğru ifade hangisidir?",
+      "metin": "Yeni tanı Graves hipertiroidisi olan 58 yaşında erkek hasta, günde bir paket sigara içiyor. Belirtileri 8 aydır sürüyor; TSH reseptör antikoru (TRAb) yüksek titrede. Klinik Aktivite Skoru 1/7, proptozis yok. Total kolesterol 230 mg/dL, LDL 150 mg/dL; statin kullanmıyor.\n\nBu hastada Graves orbitopatisinin (GO) risk etkenleri ile ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "A": "TSH reseptörüne bağlanan bir küçük molekül antagonistidir",
-        "B": "IGF-1 reseptörüne bağlanan tam insan IgG1 monoklonal antikorudur; önemli yan etkisi hiperglisemidir ve daha çok önceden diyabeti olanları etkiler",
-        "C": "Etkisini B hücrelerini (CD20) yok ederek gösterir",
-        "D": "Proptozise etkisi yoktur; yalnızca Klinik Aktivite Skorunu düşürür",
-        "E": "Diyabetli hastalarda kan şekerini düşürdüğü için tercih edilir"
+        "A": "GO kadınlarda daha sık olduğundan erkek cinsiyet, gelişirse daha hafif seyir öngörür",
+        "B": "Aktif sigara içimi, uzun süreli hipertiroidi belirtileri, CAS ≥1 ve yüksek TRAb titresi GO gelişiminin bağımsız öngördürücüleridir; ileri yaş ve erkek cinsiyet daha ağır seyirle ilişkilidir",
+        "C": "Yüksek total ve LDL kolesterol GO ile ilişkili bulunmamıştır; statin kullanımı riski değiştirmez",
+        "D": "Sigaranın etkisi yalnızca GO gelişimiyle sınırlıdır; immünomodülatör tedavinin etkinliğini etkilemez",
+        "E": "Radyoaktif iyot TRAb titresini düşürdüğü için GO riskini azaltır"
       },
       "dogru": "B",
-      "aciklama_kisa": "Teprotumumab: anti-IGF-1R tam insan IgG1; ~3 mm proptozis azalması; yan etkisi hiperglisemi (%7, özellikle diyabetlilerde).",
-      "aciklama_detay": "Orbital fibroblastlarda TSH reseptörü ile IGF-1 reseptörü birlikte çalışır ve hyaluronik asit üretimini ve yağ dokusu artışını uyarır. Teprotumumab bu ikinci reseptörü hedefler.\n\nDeGroot'a göre teprotumumab, IGF-1R'nin hücre dışı bölümüne bağlanan tam insan IgG1 blokör antikorudur ve reseptörün yüzeyden neredeyse tamamen içeri alınıp yıkılmasını sağlar. Çalışmalarda yanıt hızlı (çoğu yanıtlıda 6. haftada) ve belirgindi: ortalama 3 mm proptozis azalması, tek duvar dekompresyonla karşılaştırılabilir. Tek önemli yan etki %7 hastada görülen hiperglisemiydi; daha çok önceden diyabeti olanlarda görüldü ve antidiyabetik ilaç ayarıyla kolayca yönetildi.",
+      "aciklama_kisa": "EUGOGO'nun dört bağımsız öngördürücüsü: aktif sigara, uzun süreli hipertiroidi belirtileri, CAS ≥1 ve yüksek TRAb. İleri yaş ve erkek cinsiyet daha ağır GO ile ilişkilidir; yüksek kolesterol riski artırır, statin kullanımı azaltır.",
+      "aciklama_detay": "DeGroot (Lee & Kahaly, Graves' Orbitopathy — Risk Factors): EUGOGO'nun çok merkezli ileriye dönük çalışması Graves hipertiroidili hastalarda GO gelişiminin dört bağımsız öngördürücüsünü tanımlamıştır: aktif sigara içimi, hipertiroidi belirtilerinin uzun sürmesi, CAS'ın en az 1 olması ve yüksek TSH-R antikor titresi.\n\nYaş ve cinsiyet: GO kadınlarda daha sıktır (kadın/erkek 3.7:1), ancak oran hastalık ağırlaştıkça küçülür (hafif 9.3:1, orta 3.2:1, ağır 1.4:1); erkek cinsiyetin daha ağır hastalıkla ilişkisi iyi bilinir ve erkeklerde sigaranın daha yaygın olması bunu kısmen açıklayabilir. İleri başlangıç yaşı daha ağır tutulum ve distiroid optik nöropati gelişimiyle ilişkilidir.\n\nSigara: GO'lu Graves hastalarında sigara içenler daha fazladır, sigara içenlerde GO daha ağırdır, sigara immünomodülatör tedavinin etkinliğini azaltır ve RAİ sonrası GO ilerlemesi ya da yeni gelişme riskini artırır. Bırakmak proptozis ve diplopi gelişimini azaltabilir.\n\nRAİ: GO ilerlemesi ya da yeni gelişme riskini 4 kat artırır; TRAb titresini 4–5 kat yükseltir, tepe 3. ayda olur ve 1 yılda tedavi öncesi düzeye döner.\n\nKolesterol ve statin: total kolesterol >191 mg/dL ve LDL >118.4 mg/dL, GO gelişme riskinde sırasıyla %47 ve %28 artışla ilişkili bulunmuştur; 60 günden uzun statin kullanımı GO riskinde %40 azalmayla ilişkilidir, statin dışı lipit düşürücüler koruyucu değildir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Teprotumumab bir monoklonal antikordur ve hedefi IGF-1 reseptörüdür.",
-        "B": "DOGRU — DeGroot GO: teprotumumab IGF-1R'nin hücre dışı bölümüne bağlanan tam insan IgG1 blokör antikorudur. Klinik çalışmalardaki tek önemli yan etkisi hastaların %7'sinde görülen ve daha çok önceden diyabeti olanları etkileyen hiperglisemidir.",
-        "C": "YANLIS — B hücrelerini hedefleyen ilaç rituksimabdır; teprotumumabın hedefi IGF-1R'dir.",
-        "D": "YANLIS — DeGroot'a göre ortalama 3 mm proptozis azalması sağlar; bu, tek duvar orbital dekompresyonla karşılaştırılabilir.",
-        "E": "YANLIS — Tersine, hiperglisemi yapar ve daha çok önceden diyabeti olanları etkiler."
+        "A": "YANLIS — GO kadınlarda daha sıktır, ancak erkek cinsiyet daha AĞIR hastalıkla ilişkilidir; kadın/erkek oranı ağır GO'da 1.4:1'e iner.",
+        "B": "DOGRU — DeGroot GO: EUGOGO'nun dört bağımsız öngördürücüsü aktif sigara, uzun süreli hipertiroidi belirtileri, CAS ≥1 ve yüksek TRAb titresidir; ileri yaş ve erkek cinsiyet daha ağır hastalıkla ilişkilidir.",
+        "C": "YANLIS — Total kolesterol >191 mg/dL ve LDL >118.4 mg/dL, GO riskinde %47 ve %28 artışla ilişkilidir; 60 günden uzun statin kullanımı riski %40 azaltır.",
+        "D": "YANLIS — Sigara GO'yu ağırlaştırır, immünomodülatör tedavinin etkinliğini azaltır ve RAİ sonrası ilerleme riskini artırır.",
+        "E": "YANLIS — RAİ TRAb titresini 4–5 kat artırır ve GO ilerlemesi ya da yeni gelişme riskini 4 kat yükseltir."
       },
       "etiketler": [
-        "Teprotumumab",
         "Orbitopati",
-        "IGF-1R"
+        "Risk Etkenleri",
+        "Sigara",
+        "TRAb",
+        "Statin"
       ],
       "zorluk": "zor",
       "kaynak": "DeGroot's Endocrinology, Graves' Orbitopathy bölümü (Lee & Kahaly)",
       "dogrulama": {
         "tarih": "2026-12-05",
-        "kaynak": "DeGroot GO, 'Teprotumumab. Pathophysiological basis and mechanisms of actions' + klinik etkinlik paragrafı",
-        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+        "kaynak": "DeGroot GO, Risk Factors: EUGOGO dört bağımsız öngördürücü ('current smoking, longer duration of hyperthyroid symptoms, clinical activity score (CAS) of at least 1, and high TSH-R–Ab titer'); kadın/erkek 3.7:1, hafif 9.3:1, ağır 1.4:1; sigaranın dört olumsuz etkisi; RAİ 4 kat; TC >191 / LDL >118.4 → %47 / %28; statin >60 gün %40 azalma",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu; soru s10 ile aynı konuyu (teprotumumab) sorduğu için risk etkenleri konusuyla yeniden yazıldı"
       }
     },
     {
