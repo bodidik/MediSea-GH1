@@ -541,17 +541,17 @@
         "A": "USP8 mutasyonu EGFR'nin lizozomal yıkımını hızlandırır, EGFR sinyali azalır ve tümör büyümesi yavaşlar.",
         "B": "USP8 mutasyonu PKA katalitik alt biriminin düzenleyici alt birimden ayrılmasına neden olarak cAMP'den bağımsız aktivasyon sağlar.",
         "C": "USP8 mutasyonu doğrudan ACTH reseptörünü aktive ederek adrenal bezde otonom kortizol üretimine yol açar.",
-        "D": "USP8 mutasyonu EGFR'nin yıkımdan kurtulup hücre zarına geri dönmesini (recycling) sağlar; EGFR sinyali aşırı aktifleşerek POMC transkripsiyonunu artırır. Bu tümörlerde SSTR5 ekspresyonu yüksek olduğundan pasireotide daha iyi yanıt beklenir.",
+        "D": "USP8 mutasyonu EGFR'nin lizozomal yıkımdan kurtulup hücre zarına geri dönmesini (recycling) sağlar; EGFR sinyali artarak POMC transkripsiyonunu uyarır. Bu tümörlerde SSTR5 ekspresyonu daha yüksek bulunmuştur.",
         "E": "USP8 mutasyonu yalnızca ektopik ACTH sendromu yapan nöroendokrin tümörlerde görülür, hipofizer adenomlarda saptanmaz."
       },
       "dogru": "D",
-      "aciklama_kisa": "USP8 bir deubikuitinazdır; mutasyonla EGFR yıkımdan kurtulup hücre zarına geri döner → EGFR sinyali artar → POMC/ACTH sentezi artar. USP8 mutasyonlu tümörlerde SSTR5 ekspresyonu yüksektir → pasireotide iyi yanıt.",
-      "aciklama_detay": "Kortikotrop adenomların yaklaşık %40-50'sinde USP8 geninde somatik mutasyon bulunur. USP8, reseptörlerin lizozomal yıkımını düzenleyen bir deubikuitinaz enzimidir. Mutasyon sonucu EGFR yıkımdan kurtularak hücre zarına geri döner (recycling); EGFR sinyal yolağı aşırı aktifleşir ve bu durum POMC mRNA transkripsiyonunu ve ACTH sentezini uyarır. USP8 mutasyonlu tümörlerde SSTR5 (somatostatin reseptör tip 5) ekspresyonu daha yüksektir; bu nedenle pasireotid tedavisine daha iyi yanıt verebilirler. PRKACA mutasyonu (seçenek B'deki PKA mekanizması) adrenal adenomlarla ilişkilidir, USP8 ile karıştırılmamalıdır.",
+      "aciklama_kisa": "USP8 bir deubikuitinazdır; aktive edici mutasyonla EGFR lizozomal yıkımdan kurtulur ve hücre zarına geri döner → EGFR sinyali artar → POMC transkripsiyonu uyarılır. USP8 mutasyonlu tümörlerde SSTR5 ekspresyonu daha yüksektir; pasireotide daha iyi yanıt verip vermedikleri ise henüz gösterilmemiştir.",
+      "aciklama_detay": "Tabarin ve Corcuff (Cushing Disease): 677 hastalık bir meta-analizde kortikotropinomalı kadınların yaklaşık %32'sinde, erkeklerin %14'ünde somatik USP8 mutasyonu bulunmuştur; diğer hipofiz tümörü alt tiplerinde bu mutasyon saptanmamıştır, Nelson tümörlerinde de sıktır.\n\nUSP8, yıkım için işaretleyen ubikuitin etiketini kaldıran bir deubikuitinazdır. Fosforile USP8 14-3-3 proteinine bağlanır ve bu bağlanma aktivitesini baskılar; mutant USP8 14-3-3'e bağlanamaz ve aktif kalır. Kortikotroplarda önemli hedefi EGFR'dir: aktive edici USP8 mutasyonları EGFR'yi lizozomal yıkımdan kurtarır, reseptör ekspresyonu ve hücre içi sinyal artar, EGFR de POMC transkripsiyonunu çeşitli yolaklarla uyarır. EGFR yolağının rolü gefitinib gibi EGFR inhibitörlerinin kullanımına kapı açar.\n\nUSP8 mutasyonlu kortikotropinomalarda SSTR5 ekspresyonu yabanıl tip tümörlere göre daha yüksek bulunmuştur; ancak bu tümörlerin SSTR5 agonisti pasireotide daha iyi yanıt verip vermediği henüz gösterilmemiştir.\n\nPRKACA (PKA katalitik alt birimi) mutasyonları ise kortizol salgılayan adrenal adenomlarla ilişkilidir (TEMD Adrenal 2025: yaklaşık %45).",
       "secenekAciklamalari": {
         "A": "YANLIS — Tam tersi: mutasyon EGFR yıkımını AZALTIR, sinyali ARTIRIR.",
-        "B": "YANLIS — Bu mekanizma PRKACA mutasyonuna (adrenal adenom) aittir, USP8'e değil.",
+        "B": "YANLIŞ — PKA katalitik alt biriminin (PRKACA) mutasyonları kortizol salgılayan adrenal adenomlara aittir, USP8'e değil.",
         "C": "YANLIS — USP8 ACTH reseptörünü değil, EGFR yolağını etkiler; adrenal değil hipofizer patoloji.",
-        "D": "DOGRU — EGFR recycling artışı → POMC/ACTH artışı; SSTR5↑ → pasireotid duyarlılığı.",
+        "D": "DOĞRU — Aktive edici USP8 mutasyonu EGFR'yi lizozomal yıkımdan kurtarır, EGFR sinyali POMC transkripsiyonunu uyarır; bu tümörlerde SSTR5 ekspresyonu daha yüksektir.",
         "E": "YANLIS — USP8 mutasyonu spesifik olarak kortikotrop (hipofizer) adenomlarda tanımlanmıştır."
       },
       "etiketler": [
@@ -562,7 +562,12 @@
         "Pasireotid"
       ],
       "zorluk": "zor",
-      "kaynak": "Reincke et al. Nat Genet 2015; Perez-Rivas et al. J Clin Endocrinol Metab 2015"
+      "kaynak": "Tabarin A, Corcuff JB. Cushing Disease (ClinicalKey, Endocrinology bölüm 7); TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Tabarin (Cushing Disease): 'Activating USP8 mutations rescue the EGF receptor from lysosomal degradation, thus increasing both receptor expression and intracellular signaling'; EGFR POMC transkripsiyonunu uyarır; USP8 mutasyonlularda SSTR5 ekspresyonu artmış, pasireotide daha iyi yanıt 'remains to be demonstrated'; sıklık kadın %32, erkek %14",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'pasireotide daha iyi yanıt beklenir' ve '%40–50' ifadeleri kaynakla çeliştiği için düzeltildi"
+      }
     },
     {
       "id": "s3",
@@ -837,7 +842,12 @@
         "Kortikotrop Adenom"
       ],
       "zorluk": "orta",
-      "kaynak": "Assié et al. J Clin Endocrinol Metab 2007; Reincke et al. Pituitary 2015"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Tabarin A, Corcuff JB. Cushing Disease (ClinicalKey, Endocrinology bölüm 7)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022: Nelson sendromu bilateral adrenalektominin en önemli komplikasyonu olan hipofizer rezidü tümör progresyonudur (%0–34); bası bulguları ve artan ACTH'ye bağlı ciltte pigmentasyon artışı; cerrahiden 6 ay sonra başlayarak 3–6 ayda bir ACTH ve yıllık MRG. Tabarin: bilateral adrenalektomi sonrası kortikotrop tümör progresyonu %10–40, ortalama 2–3 yılda",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s11",
@@ -867,7 +877,12 @@
         "Cerrahi Yaklaşım"
       ],
       "zorluk": "orta",
-      "kaynak": "ESE/ENSAT 2018 adrenokortikal karsinom kılavuzu; Nieman LK. Establishing the cause of Cushing syndrome. UpToDate"
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Adrenal 2025 AKK: radyolojide düzensiz şekil, çap >4 cm, nekroz/heterojenite, BT'de >10–20 HU; 'Adrenal biyopsi benign/malign ayırımını yapmada yetersizdir ve kitlenin kanaması ve ekimine neden olabilir, dolayısıyla AKK tanısında biyopsinin yeri yoktur'; biyopsi ya da cerrahi öncesi mutlaka feokromositoma dışlanır; ENSAT evrelemesi; R0 rezeksiyon, standart öneri açık cerrahi",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; ESE/ENSAT 2018 PDF'i klasörlerde yok, kaynak TEMD Adrenal 2025 ile değiştirildi"
+      }
     },
     {
       "id": "s12",
@@ -985,8 +1000,8 @@
         "E": "Yıllarca süren yüksek kortizol nedeniyle adrenal yetmezlik beklenmez; yakınmalar glukokortikoid çekilme sendromudur ve replasman gerekmez"
       },
       "dogru": "D",
-      "aciklama_kisa": "Transsfenoidal cerrahi sonrası ilk günlerde sabah kortizolünün <2 µg/dL'ye düşmesi başarılı rezeksiyonun ve remisyonun en güçlü erken göstergesidir. Normal kortikotroplar uzun süre baskılandığından sekonder adrenal yetmezlik gelişir; glukokortikoid replasmanı gerekir ve aks çoğunlukla 6–18 ayda toparlanır.",
-      "aciklama_detay": "Cushing hastalığında adenomdan salgılanan ACTH'nin yarattığı kronik hiperkortizolizm, sağlam kortikotrop hücreleri uzun süre baskılar. Adenom tamamen çıkarıldığında ACTH ve kortizol hızla düşer; postoperatif ilk günlerde sabah serum kortizolünün <2 µg/dL olması (TEMD Hipofiz 2022: ilk hafta <2 µg/dL) yüksek olasılıkla remisyonu gösterir ve nüks riskinin düşük olduğunu öngörür. Bu tablo aynı zamanda sekonder adrenal yetmezlik demektir: halsizlik, bulantı, hipotansiyon ve taşikardi adrenal krize ilerleyebileceğinden glukokortikoid (hidrokortizon) replasmanı hemen başlanır, hastaya stres dozu ve acil durum eğitimi verilir. Replasman, HPA aksı toparlanana dek (çoğunlukla 6–18 ay) sürdürülür ve sabah kortizolü ya da uyarı testleriyle izlenerek kademeli azaltılır. Aldosteron salgısı esas olarak renin-anjiyotensin sistemine bağlı olduğundan sekonder adrenal yetmezlikte mineralokortikoid replasmanı gerekmez. Replasman dozuna rağmen eklem ağrısı, halsizlik, deride soyulma gibi glukokortikoid çekilme bulguları görülebilir; bu durum replasmanı gereksiz kılmaz. Remisyondaki hastada da nüks yıllar sonra gelişebildiğinden uzun süreli izlem gerekir.",
+      "aciklama_kisa": "Transsfenoidal cerrahi sonrası ilk günlerde sabah kortizolünün <2 µg/dL'ye düşmesi başarılı rezeksiyonun ve remisyonun en güçlü erken göstergesidir. Normal kortikotroplar uzun süre baskılandığından sekonder adrenal yetmezlik gelişir; glukokortikoid replasmanı gerekir ve aks aylar içinde toparlanır.",
+      "aciklama_detay": "Cushing hastalığında adenomdan salgılanan ACTH'nin yarattığı kronik hiperkortizolizm, sağlam kortikotrop hücreleri uzun süre baskılar. Adenom tamamen çıkarıldığında ACTH ve kortizol hızla düşer; postoperatif ilk günlerde sabah serum kortizolünün <2 µg/dL olması (TEMD Hipofiz 2022: ilk hafta <2 µg/dL) yüksek olasılıkla remisyonu gösterir ve nüks riskinin düşük olduğunu öngörür. Bu tablo aynı zamanda sekonder adrenal yetmezlik demektir: halsizlik, bulantı, hipotansiyon ve taşikardi adrenal krize ilerleyebileceğinden glukokortikoid (hidrokortizon) replasmanı hemen başlanır, hastaya stres dozu ve acil durum eğitimi verilir. Replasman (hidrokortizon 12–15 mg/m², iki-üç doza bölünmüş, son doz en geç 17.00'de) HPA aksı toparlanana dek sürdürülür; Endocrine Society önerisine göre 3 ayda bir sabah dozundan önce kortizol ölçülür, kortizol ≥200 nmol/L olunca kısa ACTH testi yapılır (Tabarin, Cushing Disease). Aldosteron salgısı esas olarak renin-anjiyotensin sistemine bağlı olduğundan sekonder adrenal yetmezlikte mineralokortikoid replasmanı gerekmez. Ameliyat sonrası aylarda halsizlik, baş dönmesi, eklem ve kas ağrıları gibi çekilme sendromu bulguları görülebilir ve 1 yıla dek sürebilir; bu durum replasmanı gereksiz kılmaz. Adrenal krizler remisyonun erken döneminde, HPA aksı en çok baskılıyken olur. Remisyondaki hastada da nüks yıllar sonra gelişebildiğinden uzun süreli izlem gerekir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Tablo kalıcı değil, geri dönüşlü baskılanmadır; sekonder adrenal yetmezlikte aldosteron korunur, fludrokortizon gerekmez.",
         "B": "YANLIS — Çok düşük postoperatif kortizol rezidü tümörü değil, tam rezeksiyonu düşündürür; rezidü hastalıkta kortizol yüksek kalır.",
@@ -1002,7 +1017,12 @@
         "Glukokortikoid Replasmanı"
       ],
       "zorluk": "orta",
-      "kaynak": "Nieman et al. J Clin Endocrinol Metab 2015 (Endocrine Society tedavi kılavuzu); Nieman LK. Overview of the treatment of Cushing syndrome. UpToDate"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Tabarin A, Corcuff JB. Cushing Disease (ClinicalKey, Endocrinology bölüm 7)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022: remisyon cerrahi sonrası ilk haftada kortizolün <2 µg/dL'ye inmesi. Tabarin (Cushing Disease): hipokortizolemik hastaya hidrokortizon 12–15 mg/m²; glukokortikoide 'bağımlı' oldukları ve adrenal yetmezlik konusunda eğitim; adrenal krizler remisyonun erken döneminde; çekilme sendromu 1 yıla dek; 3 ayda bir sabah kortizolü ile aks izlemi",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; '6–18 ay' süresi kaynakta yoktu, çıkarıldı"
+      }
     }
   ]
 }
