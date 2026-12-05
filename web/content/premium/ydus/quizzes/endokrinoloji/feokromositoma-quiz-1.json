@@ -583,14 +583,14 @@
         "E": "Plazma katekolaminleri eşzamanlı ölçülmediğinden test geçersizdir ve tekrarlanmalıdır"
       },
       "dogru": "A",
-      "aciklama_kisa": "Klonidin sempatik sinir uçlarından kaynaklanan salınımı baskılar, tümörün otonom salınımını baskılamaz. Normetanefrinin normale inmesi ve %40'ın üzerinde düşmesi (burada %62) yalancı pozitifliği gösterir.",
-      "aciklama_detay": "Normal üst sınırın 2 katından az tek metabolit yüksekliğinde klonidin baskılama testi yalancı pozitiflikleri ayırır. Klonidin santral α2 agonisttir; sempatik tonusu ve nöronal norepinefrin salınımını azaltır. PPGL'de ise normetanefrin büyük ölçüde tümör içindeki katekolaminin sürekli metabolizmasından geldiği için baskılanmaz. Plazma normetanefrini ile yapılan testte PPGL lehine ölçütler: 3. saatte değerin referans üst sınırının üzerinde kalması veya bazale göre %40'tan az düşmesi. Bu hastada değer 0.45 nmol/L'ye inmiş (%62 düşüş), iki ölçütün ikisi de karşılanmamış; tablo sempatik aktivasyonla (dirençli hipertansiyon, olası uyku apnesi) uyumludur.\n\nKlinik inci: Eski yöntem plazma katekolamini ile yapılırdı; normetanefrin temelli test daha güvenilirdir çünkü normetanefrin yarı ömrü daha uzundur ve anlık stres dalgalanmasından az etkilenir. Dirençli hipertansiyonun diğer nedenleri (primer aldosteronizm, uyku apnesi) ayrıca aranmalıdır.",
+      "aciklama_kisa": "Klonidin sinir uçlarından nöronal katekolamin salınımını baskılar, feokromositomanın salgısını etkilemez. Normetanefrinin normale inmesi yalancı pozitifliği gösterir; normal klonidin yanıtı feokromositomayı etkin biçimde dışlar.",
+      "aciklama_detay": "Klonidin santral etkili bir α2-adrenerjik agonisttir; normalde nöronlardan katekolamin salınımını baskılar ama feokromositomadan katekolamin salgısını etkilemez (Endocrine Hypertension). Test, plazma katekolamin ve metanefrinlerinin yalancı pozitif yükselmelerini feokromositomadan ayırmak için geliştirilmiştir.\n\nLaboratory Evaluation of Endocrine Hypertension: sonuçlar kesin değilse normal bir klonidin baskılama yanıtı feokromositomayı etkin biçimde dışlar. Algoritmada yalnız normetanefrin yüksek olduğunda klonidin testi yapılır; normetanefrin baskılanırsa feokromositoma olası değildir ve inceleme durur, baskılanmazsa anatomik lokalizasyona (BT/MRG) geçilir. Klonidin 70 kg için 0.3 mg verilir, kan 3 saat sonra yeniden alınır; klonidin belirgin hipotansiyon yapabildiği için öncesinde antihipertansifler gözden geçirilir, diüretik, antidepresan ve adrenoseptör blokerleri sonucu bozabilir.\n\nBu hastada normetanefrin 1.20'den 0.45 nmol/L'ye, yani referans aralığına inmiştir: baskılanma vardır, tablo nöronal (sempatik) kaynaklı yükselmeyle uyumludur. Dirençli hipertansiyonun diğer nedenleri ayrıca aranmalıdır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Baskılanma %40'ın üzerinde ve 3. saat değeri referans aralığında; iki ölçüt de PPGL aleyhine. Görüntüleme gereksizdir, hipertansiyonun diğer nedenleri aranır.",
+        "A": "DOGRU — Normetanefrin klonidinle referans aralığına inmiştir; normal klonidin yanıtı feokromositomayı etkin biçimde dışlar ve inceleme burada durur. Hipertansiyonun diğer nedenleri aranır.",
         "B": "YANLIS — Yorum tersine çevrilmiş: otonom tümör salınımı klonidinle baskılanmaz. Baskılanma sempatik (nöronal) kaynağı gösterir.",
-        "C": "YANLIS — Hasta testi bozan ilaç almıyor; test yorumlanabilir. Glukagon uyarı testi düşük duyarlılığı ve hipertansif kriz riski nedeniyle artık önerilmez.",
+        "C": "YANLIS — Hasta testi bozan ilaç almıyor; test yorumlanabilir. Glukagon gibi uyarı testleri, katekolamin ve metanefrin ölçüm yöntemlerindeki ilerlemeyle bırakılmıştır.",
         "D": "YANLIS — Paragangliyomalar da otonom salgılar ve klonidinle baskılanmaz; baskılanma lokalizasyon için gerekçe olmaz.",
-        "E": "YANLIS — Güncel test plazma normetanefrini üzerinden yorumlanır; katekolamin ölçümü zorunlu değildir."
+        "E": "YANLIS — Test plazma normetanefrini üzerinden yorumlanabilir; eşzamanlı katekolamin ölçümü zorunlu değildir."
       },
       "etiketler": [
         "klonidin baskılama testi",
@@ -599,7 +599,12 @@
         "yalancı pozitiflik"
       ],
       "zorluk": "zor",
-      "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.)"
+      "kaynak": "Laboratory Evaluation of Endocrine Hypertension (ClinicalKey); Endocrine Hypertension (Williams Textbook of Endocrinology, bölüm 14)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Laboratory Evaluation of Endocrine Hypertension: 'a normal response to the clonidine suppression test will effectively rule out PHEO'; algoritma: NMN yüksek → klonidin → baskılanma → 'STOP here; PHEO unlikely'; 0.3 mg/70 kg, 3 saat sonra kan. Endocrine Hypertension: klonidin nöronal salınımı baskılar, feokromositoma salgısını etkilemez",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; '%40 düşüş' ölçütü, eski yöntem/yarı ömür incisi ve glukagon testinin 'düşük duyarlılık' gerekçesi eldeki kaynaklarda yoktu, çıkarıldı"
+      }
     },
     {
       "id": "s4",
@@ -816,28 +821,33 @@
         "A": "Biyokimyasal kür doğrulandığı için rutin izlem gerekmez",
         "B": "Ömür boyu yıllık 68Ga-DOTATATE PET/BT",
         "C": "İlk 5 yıl 6 ayda bir kontrastlı abdomen BT, sonra izlemin sonlandırılması",
-        "D": "En az 10 yıl yıllık plazma veya idrar metanefrin ölçümü ve KB izlemi",
+        "D": "Ömür boyu yıllık plazma veya idrar metanefrin ölçümü ve KB izlemi",
         "E": "Yalnızca atak tarzı semptom tekrarlarsa metanefrin ölçümü"
       },
       "dogru": "D",
-      "aciklama_kisa": "Benign görünen, tam rezeke edilmiş sporadik feokromositomada da nüks ve metastaz yıllar sonra gelişebilir; tüm hastalar en az 10 yıl yıllık biyokimyasal izlemde tutulur, yüksek riskliler ömür boyu.",
-      "aciklama_detay": "Feokromositomada malignite histolojiyle güvenilir biçimde öngörülemez; tanım metastaz (kromafin dokunun normalde bulunmadığı bölgede tümör) varlığına dayanır. ESE 2016 izlem kılavuzu, opere edilen tüm PPGL hastalarında en az 10 yıl yıllık plazma veya idrar metanefrin ölçümü önerir; genç yaş, germline mutasyon, büyük tümör ve/veya paragangliyoma gibi yüksek riskli durumlarda ömür boyu izlem önerilir. Endocrine Society 2014 kılavuzu da yıllık biyokimyasal testle ömür boyu izlem önerir. Rutin görüntüleme, biyokimya normal olduğu sürece gerekmez; biyokimyasal yükselme olursa ya da başlangıçta biyokimyasal olarak sessiz tümörde görüntüleme devreye girer.\n\nKlinik inci: Kür değerlendirmesi için ilk ölçüm operasyondan 2-6 hafta sonra yapılır; daha erken ölçüm cerrahi stresin katekolamin etkisiyle yanıltabilir.",
+      "aciklama_kisa": "Tam rezeke edilmiş, benign görünen sporadik feokromositomada da nüks ve metastaz yıllar sonra gelişebilir; TEMD tüm hastalarda ömür boyu izlem önerir.",
+      "aciklama_detay": "TEMD Adrenal 2025: metastaz tanısı kromafin dokunun bulunmadığı organlarda gösterilmesiyle konur. Bütün feokromositoma ve paragangliomalar potansiyel olarak metastaz riski taşır; hastaların yaklaşık %10–20'sinde tanıdan yıllar sonra bile metastaz gelişebilir, bu nedenle bütün hastalar için ömür boyu takip önerilir. Postoperatif 3–8. haftalar arasında plazma veya idrar metanefrinleri ölçülür, 6. ay ve 1. yılda tekrarlanır; genel kabul gören görüş, uzun dönemde rekürrens ve metastatik hastalık riski nedeniyle takibin ömür boyu olmasıdır. Takip görüntülemeleri özellikle yüksek riskli hastalıkta ve nonsekretuar tümörlerde planlanır.\n\nUpToDate (Treatment of pheochromocytoma in adults): nüks oranı %3–16'dır ve nüksler, metastatik hastalık dahil, onlarca yıl sonra olabilir; nüks eden sporadik hastaların %29'unda nüks 10 yıllık izlemden sonra saptanmış, metastaz ilk cerrahiden 53 yıl sonrasına dek görülmüştür. Bu nedenle görünüşte kür sağlanmış hastalar dahil herkese uzun dönem izlem önerilir; biyokimyasal olarak sessiz hastalıkta 1–2 yılda bir görüntüleme gerekebilir.\n\nMetastaz risk etkenleri (TEMD): feokromositomada >5 cm, paragangliomada >4 cm, yüksek Ki-67 ya da mitotik indeks, damar invazyonu, ekstra-adrenal yerleşim, SDHB mutasyonu, genç yaş, postoperatif sürekli yüksek katekolamin.",
       "secenekAciklamalari": {
         "A": "YANLIS — Postoperatif normal metanefrin yalnızca o anki kürü gösterir; nüks ve metastaz onlarca yıl sonra ortaya çıkabilir.",
         "B": "YANLIS — Biyokimyasal olarak aktif tümörde metanefrin yeterince duyarlıdır; ömür boyu yıllık PET gereksiz radyasyon ve maliyettir.",
-        "C": "YANLIS — Sık BT gereksiz radyasyon demektir ve 5 yılda sonlandırmak geç nüksleri kaçırır.",
-        "D": "DOGRU — Tüm hastalar için en az 10 yıl yıllık biyokimyasal izlem; genç, mutasyon taşıyan, büyük tümörlü ya da paragangliyomalı hastalarda ömür boyu.",
+        "C": "YANLIS — Rutin görüntüleme özellikle yüksek riskli ve nonsekretuar tümörlerde planlanır; 5 yılda izlemi sonlandırmak geç nüksleri kaçırır.",
+        "D": "DOGRU — TEMD: metastaz yıllar sonra bile gelişebildiğinden bütün hastalarda ömür boyu takip; biyokimyasal testler (plazma veya idrar metanefrinleri) ile.",
         "E": "YANLIS — Nüks ve metastazlar uzun süre asemptomatik kalabilir; semptoma dayalı izlem yetersizdir."
       },
       "etiketler": [
         "postoperatif izlem",
         "nüks",
         "metanefrin",
-        "ESE 2016",
+        "TEMD 2025",
         "uzun dönem takip"
       ],
       "zorluk": "kolay",
-      "kaynak": "ESE 2016 opere PPGL uzun dönem izlem kılavuzu (Plouin ve ark.); Endocrine Society 2014 PPGL kılavuzu"
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025; UpToDate: Treatment of pheochromocytoma in adults",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Adrenal 2025 4.7 İzlem: '%10-20 hastada tanıdan yıllar sonra bile metastaz gelişebilir. Bu nedenle bütün hastalar için ömür boyu takip önerilmektedir'; postoperatif 3–8. hafta, 6. ay, 1. yıl metanefrin. UpToDate: nüks %3–16, onlarca yıl sonra; 'we suggest long-term monitoring in all patients, even those apparently cured'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; ESE 2016 'en az 10 yıl' kılavuzu klasörlerde yok ve TEMD ile çelişiyordu, doğru şık TEMD'ye göre 'ömür boyu' yapıldı"
+      }
     },
     {
       "id": "s11",
@@ -920,14 +930,14 @@
         "E": "123I-MIBG sintigrafisi ile lokalizasyon ve doğum sonrasına kadar cerrahinin ertelenmesi"
       },
       "dogru": "A",
-      "aciklama_kisa": "Gebelikte feokromositoma, gebeliğe bağlı hipertansiyonla karışan ve anne-fetüs ölüm riski yüksek bir durumdur. Lokalizasyon radyasyonsuz MRG ile yapılır; alfa blokaj sonrası, tercihen 24. haftadan önce laparoskopik adrenalektomi uygulanır.",
-      "aciklama_detay": "20. haftadan önce başlayan, atak tarzı, proteinürisiz hipertansiyon preeklampsiden çok feokromositomayı düşündürür; biyokimyasal tanı plazma serbest metanefrinleriyle konur (gebelik bu testleri anlamlı etkilemez). Görüntüleme gadolinyumsuz MRG ile yapılır; iyonlaştırıcı radyasyon ve radyonüklid çalışmalar kaçınılır. Tedavi gebe olmayanla aynı mantıkla alfa blokajla (doksazosin ya da fenoksibenzamin), ardından gerekirse beta blokajla sürer. Tanı ilk iki trimesterde konursa, uterus büyüklüğü cerrahiyi zorlaştırmadan önce (genellikle 24. haftadan önce) laparoskopik adrenalektomi önerilir. Üçüncü trimesterde tanı konursa medikal tedavi sürdürülür; doğum sezaryenle, isteğe bağlı olarak eşzamanlı ya da sonrasında adrenalektomi ile planlanır; vajinal doğum ve travay katekolamin krizine yol açabilir.\n\nKlinik inci: Plasentadaki COMT ve MAO yıkımı fetüse geçen katekolamini sınırlar; fetal risk asıl olarak maternal hipertansif kriz ve uteroplasental hipoperfüzyondan kaynaklanır.",
+      "aciklama_kisa": "20. haftadan önce, atak tarzı, proteinürisiz hipertansiyon feokromositomayı düşündürür. Lokalizasyon kontrastsız MRG ile yapılır, tanı konar konmaz alfa blokaj başlanır; gebelikte cerrahi yapılacaksa en güvenli dönem ikinci trimesterdir.",
+      "aciklama_detay": "TEMD Adrenal 2025 (Gebelik ve Feokromositoma): 20. gebelik haftasından önce hipertansiyon, paroksismal ataklar, terleme, çarpıntı ya da baş ağrısı, proteinüri ve ödem yokluğu feokromositomayı düşündürür. Tanı plazma veya 24 saatlik idrarda katekolamin metabolitleriyle konur; normalin üst sınırının 2 katından yüksek değerler tanı koydurur. Lokalizasyon için USG ve kontrastsız MRG kullanılır; gebelikte BT, MIBG sintigrafisi ve PET-BT kontrendikedir.\n\nMedikal tedavi doksazosin ya da fenoksibenzamin ile α-blokajla başlar ve tanı konar konmaz başlanmalıdır; taşikardi varsa en az 1 hafta α-blokaj sonrası β1-seçici bloker eklenir, gerekirse nifedipin. Labetalol ve metildopa rutin olarak önerilmez.\n\nCerrahi zamanlaması tartışmalıdır: eskiden 24. haftadan önce ya da doğumdan sonra çıkarılması önerilirdi; son çalışmalar gebelik sırasında cerrahinin doğum sonrasına göre faydasını göstermemiştir ve zamanlama vaka bazında belirlenir. Gebelik sırasında cerrahi yapılacaksa ikinci trimester en güvenli dönemdir; laparoskopi tercih edilir. Yeterli α-blokaj ve epidural analjezi altında vajinal doğumun da güvenli olabileceği bildirilmiştir.\n\nKaynak notu: Bu hastada 17. haftada tanı konmuş, katekolaminler belirgin yüksektir; seçeneklerden kaynakla tam uyumlu olan A'dır. TEMD, cerrahinin doğum sonrasına bırakılmasını da kabul edilebilir bir seçenek olarak sunar.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Radyasyonsuz lokalizasyon, alfa blokajla hazırlık ve ikinci trimesterde minimal invaziv cerrahi, anne ve fetüs için en güvenli yoldur.",
-        "B": "YANLIS — Uygun medikal hazırlıkla gebelik korunabilir; sonlandırma ilk tercih değildir ve kendisi de katekolamin krizini tetikleyebilir.",
+        "A": "DOGRU — TEMD: lokalizasyon kontrastsız MRG ile, tedavi α-blokajla başlar; gebelik sırasında cerrahi yapılacaksa ikinci trimester en güvenli dönemdir ve laparoskopi tercih edilir.",
+        "B": "YANLIS — TEMD: katekolamin fazlalığı tedavi edildiğinde maternal ve fetal sonuçlar iyidir; tedavi α-blokajla yapılır, gebeliğin sonlandırılması önerilmez.",
         "C": "YANLIS — Gebelikte iyonlaştırıcı radyasyondan kaçınılır; alfa blokaj olmadan beta bloker başlamak hipertansif krize yol açabilir.",
-        "D": "YANLIS — Labetalol yeterli alfa blokajı sağlamaz; tedavi edilmemiş feokromositomada vajinal doğum ve travay yüksek maternal-fetal mortaliteyle ilişkilidir.",
-        "E": "YANLIS — Radyonüklid çalışmalar gebelikte kontrendikedir; 17. haftada cerrahiyi doğum sonrasına ertelemek hastayı aylarca kriz riskine bırakır."
+        "D": "YANLIS — TEMD: labetalol ve metildopa rutin olarak önerilmez; tedavinin temeli α-blokajdır.",
+        "E": "YANLIS — TEMD: gebelikte MIBG sintigrafisi kontrendikedir; lokalizasyon kontrastsız MRG ile yapılır."
       },
       "etiketler": [
         "gebelikte feokromositoma",
@@ -937,7 +947,12 @@
         "ikinci trimester"
       ],
       "zorluk": "zor",
-      "kaynak": "Konu anlatımı (MediSea premium) ve güncel kılavuzlar"
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Adrenal 2025 11.4: Tablo 11.2 (20. haftadan önce hipertansiyon, paroksismal semptom, proteinüri yokluğu); kontrastsız MRG, BT/MIBG/PET kontrendike; α-blokaj tanı konar konmaz; 'Labetalol ve metildopa kullanımı rutin olarak önerilmemektedir'; 'Gebelik sırasında cerrahi yapılacaksa ikinci trimester tümörü çıkarmak için en güvenli zaman olarak kabul edilir'; laparoskopi tercih",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'tercihen 24. haftadan önce cerrahi önerilir', 'vajinal doğum krize yol açar' ve plasental COMT/MAO incisi TEMD ile çelişiyor ya da kaynakta yoktu, TEMD ifadesiyle değiştirildi"
+      }
     },
     {
       "id": "s14",
@@ -986,13 +1001,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "MEN2'de feokromositoma varsa, boyun cerrahisinin anestezisi sırasında hipertansif kriz riskini ortadan kaldırmak için önce alfa blokaj ve adrenalektomi yapılır; tiroidektomi ikinci basamaktır.",
-      "aciklama_detay": "RET kodon 634 (ATA yüksek risk) MEN2A ile uyumludur: medüller tiroid kanseri, feokromositoma ve primer hiperparatiroidi. ATA 2015 MTC kılavuzu, MEN2'de tiroid ya da başka herhangi bir cerrahiden önce feokromositomanın biyokimyasal olarak aranmasını ve varsa önce feokromositomanın (uygun alfa blokajla) çıkarılmasını önerir. Tanınmamış ya da hazırlıksız feokromositoma anestezi indüksiyonunda ölümcül krize yol açabilir. MEN2 feokromositomaları PNMT eksprese ettiği için adrenerjik fenotip gösterir (metanefrin baskın). Tek taraflı tümörde tek taraflı adrenalektomi yapılır; kontralateral bezde tümör gelişme riski yüksek olduğundan korteks koruyucu yaklaşım da seçenektir ve kalan bez izlenir.\n\nKlinik inci: Kalsitonin ve CEA düzeyleri, lateral boyun ve uzak metastaz araştırmasının kapsamını belirler; ailedeki birinci derece akrabalara RET kaskad testi önerilir.",
+      "aciklama_detay": "RET kodon 634 MEN2A ile uyumludur: MTK (%100), feokromositoma (%50), paratiroid neoplazisi (%5–20) (TEMD Tiroid 2025, Tablo 18.1). TEMD Tiroid 2025: tiroidde multifokal tümör ve ailede MTK herediter MTK açısından uyarıcıdır; onkogen analizi olmasa dahi bu olguların cerrahi öncesi feokromositoma açısından mutlaka araştırılması önerilir ve feokromositoma tanısı kesinleşen olgularda cerrahi öncelik feokromositomadadır. Kalıtsal MTK'li hastalar feokromositoma ve hiperparatiroidizm açısından değerlendirilir; MTK'nin cerrahisi total tiroidektomi ve santral lenf nodu diseksiyonudur.\n\nTanınmamış feokromositoma anestezi ve cerrahi sırasında hipertansif atağa yol açar (TEMD Adrenal 2025); cerrahi öncesi α-blokajla hazırlık yapılır. MEN2 feokromositomalarında metanefrin (epinefrin metaboliti) yüksektir (UpToDate). MEN2'de olguların %30'unda bilateral hastalık vardır ve tek taraflı hastalığı olanların %50'sinde 10 yıl içinde karşı tarafta tümör gelişir; bilateral >2 cm tümörde tam bilateral adrenalektomi düşünülür, parsiyel adrenalektomide kalan bezde nüks riski ve yıllık izlem gereği hastaya anlatılır (UpToDate, Treatment of pheochromocytoma).",
       "secenekAciklamalari": {
         "A": "YANLIS — Tedavi edilmemiş feokromositomayla tiroidektomi, anestezi ve cerrahi sırasında ölümcül hipertansif kriz riski taşır.",
         "B": "YANLIS — Eşzamanlı cerrahi bazı merkezlerde yapılabilse de alfa blokaj olmadan hiçbir PPGL cerrahisi planlanmaz.",
-        "C": "YANLIS — Kontralateral adrenal normalken profilaktik bilateral total adrenalektomi ömür boyu steroid bağımlılığı getirir; önerilmez.",
-        "D": "DOGRU — Alfa blokaj ile hazırlık, önce adrenalektomi, ardından MTC cerrahisi; ATA 2015 önerisidir.",
-        "E": "YANLIS — Lokal ya da bölgesel MTC'nin tedavisi cerrahidir; tirozin kinaz inhibitörleri ilerleyici metastatik hastalık içindir."
+        "C": "YANLIS — Kontralateral bez normalken tam bilateral adrenalektomi ömür boyu glukokortikoid ve mineralokortikoid replasmanı gerektirir; bilateral adrenalektomi bilateral >2 cm tümörde düşünülür.",
+        "D": "DOGRU — TEMD Tiroid 2025: feokromositoma tanısı kesinleşen olgularda cerrahi öncelik feokromositomadadır; α-blokajla hazırlık sonrası adrenalektomi, ardından total tiroidektomi ve santral diseksiyon.",
+        "E": "YANLIS — Lokal ya da bölgesel MTK'nin tedavisi cerrahidir (total tiroidektomi ve santral diseksiyon)."
       },
       "etiketler": [
         "MEN2A",
@@ -1002,7 +1017,12 @@
         "feokromositoma"
       ],
       "zorluk": "orta",
-      "kaynak": "ATA 2015 medüller tiroid kanseri kılavuzu"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025; TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025; UpToDate: Pheochromocytoma and paraganglioma in genetic disorders; UpToDate: Treatment of pheochromocytoma in adults",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Tiroid 2025: 'Onkogen analizi olmasa dahi, bu olguların cerrahi öncesi feokromositoma açısından mutlaka araştırılması önerilir. Feokromositoma tanısı kesinleşen olgularda ise cerrahi öncelik feokromositomada olmalıdır'; MTK cerrahisi total tiroidektomi + santral diseksiyon. UpToDate: MEN2'de bilateral %30, kontralateral %50/10 yıl, bilateral >2 cm'de tam bilateral adrenalektomi",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; ATA 2015 PDF'i klasörlerde yok, kaynak TEMD Tiroid 2025 ile değiştirildi; 'korteks koruyucu yaklaşım' ve vandetanib gerekçesi çıkarıldı"
+      }
     }
   ]
 }
