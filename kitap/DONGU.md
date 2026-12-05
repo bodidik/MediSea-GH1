@@ -1244,3 +1244,9 @@ Kaynak: altı MEN1 amiral sayfası (men1-sendromu, 2025 kılavuz değişimleri, 
 - Hipofiz "daha büyük, invaziv, dirençli" ve prolaktinoma %40–45 / NF %35–40 → 2025 verisi sporadiğe benzer, PRL %54–62, NF %14–31 (Halperin 2025); çocukta Cushing hastalığı "daha sık" → yalnız öneri (Chin 2025); timik NET "hemen hepsi sigara" yumuşatıldı.
 - PHPT + gastrinoma "önce paratiroidektomi" → sıra ekip kararı; pNET cerrahi ölçütünden Ki-67 >%10, yılda >%20/>5 mm, kanal dilatasyonu ve "≥2 cm'de >%30 metastaz" çıkarıldı (kaynakta sayı yok); kolin PET "%100" ve hERG mekanizması çıkarıldı; insülinoma tanı eşikleri → ilke; "DOTATATE yanlış odağa götürür" → SSTR-PET gizli primeri bulmada önerilir; gastrinoma kürü Manoharan ↔ UpToDate farkı; meme taraması yöntemi kaynakta yok.
 - Sıradaki: Kısım 6 osteoporoz.
+
+## Tur 99 — Amiral eşitlemesi: Kısım 6 osteoporoz (s. 55–62) (5 Ara 2026)
+
+Kaynak: TEMD Osteoporoz 2025 metni (Drive `osteoporoz/OSTEPOROZ_nisan2025.pdf`) + amiral sayfalar (osteoporoz-ana-sayfa, osteoporoz-tedavisi). Kitap bu kısımda TEMD'e sadık çıktı: Tip I/II ayrımı, GFR 30–35 kontrendikasyonu, FRAX %3/%20, teriparatid ömür boyu 24 ay TEMD metninde birebir var — amiral sayfaların "çıkarıldı" dediği maddeler UpToDate'e dayanıyordu, TEMD'de duruyor. Bu yüzden TEMD ifadesi korunup yalnız kaynaklar arası fark eklendi. 6 değişiklik, taşma yok.
+- FRAX eşiği: TEMD ↔ UpToDate "ABD eşiği, başka ülke FRAX sitesinden" (s. 55, 57); ilaç tatili "düşük-orta riskte"; denosumab rebound kırıkları son dozdan 8–16 ay sonra (UpToDate); teriparatid 24 ay (TEMD) ↔ UpToDate uzatılabilir, osteosarkom yalnız sıçanda; erkekte T-skoru referansı DSÖ/ISCD/TEMD kadın ↔ UpToDate erkek, Tercih sizin.
+- Sıradaki: Kısım 7 SGLT2.
