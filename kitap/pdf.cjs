@@ -24,7 +24,7 @@ const aralik = ai0 > 0 ? process.argv[ai0 + 1].split("-").map(Number) : null;
 let girdi = kaynak;
 if (aralik && !process.argv.includes("--tam")) {
   const metin = fs.readFileSync(kaynak, "utf8");
-  const parcalar = metin.split(/(?=<section class="sayfa)/);
+  const parcalar = metin.split(/(?=<section (?:data-s="\d+" )?class="sayfa)/);
   const bas = parcalar[0];                       // <head> ve gövde başlangıcı
   const sayfalar = parcalar.slice(1);
   const sonParca = sayfalar[sayfalar.length - 1];
@@ -77,7 +77,7 @@ if (boyut < 5000) { console.error("PDF şüpheli küçük: " + boyut + " bayt");
 console.log("PDF  " + pdf + "  (" + Math.round(boyut / 1024) + " KB)");
 
 if (process.argv.includes("--onizleme")) {
-  const sayfaSayisi = (fs.readFileSync(girdi, "utf8").match(/<section class="sayfa/g) || []).length;
+  const sayfaSayisi = (fs.readFileSync(girdi, "utf8").match(/<section (?:data-s="\d+" )?class="sayfa/g) || []).length;
   // Parça kipinde belge 1'den başlar; dosya adında özgün sayfa numarasını koru
   const kaydirma = girdi !== kaynak ? Math.max(1, aralik[0]) - 1 : 0;
   const [bas, son] = girdi !== kaynak ? [1, sayfaSayisi]

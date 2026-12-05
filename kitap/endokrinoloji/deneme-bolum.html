@@ -235,6 +235,9 @@ ol.tekrar li b { display: block; font: 600 8pt/1.3 var(--sans); color: var(--bra
 .temd-izgara.iki { grid-template-columns: 1fr 1fr; }
 .temd-izgara .kutu { margin: 0; }
 .nu { text-transform: none; letter-spacing: 0; }
+/* kutu başlığı artık tür etiketi değil, içeriğin kendisi: cümle düzeni, sarınca okunur satır aralığı (6 Ara 2026) */
+.kutu .ad { font: 700 7pt/1.15 var(--dar); letter-spacing: .01em; text-transform: none; align-items: flex-start; margin-bottom: 1mm; }
+.kutu .ad::before { margin-top: .5mm; }
 </style>
 </head>
 <body>
@@ -1268,7 +1271,7 @@ ol.tekrar li b { display: block; font: 600 8pt/1.3 var(--sans); color: var(--bra
       <div class="kutu temd"><div class="ad">Kime ne?</div><p>Hipotiroidi şüphesi: TSH + sT4. Hipertiroidi şüphesi: TSH + sT4 + <b>sT3</b>. Yorumda o anki durum (stres, kronik hastalık, yoğun bakım) ve ilaç öyküsü mutlaka hesaba katılır.</p></div>
       <div class="kutu temd"><div class="ad">TSH ölçümü</div><p>3. kuşak yöntemde duyarlılık &lt;0,01 mIU/L; 2. kuşak (~0,1) normale yakın bozukluğu ayıramaz. Sirkadiyen ritim nedeniyle <b>sabah</b> ölçülür.</p></div>
       <div class="kutu temd"><div class="ad">Yaş</div><p>TSH üst sınırı <b>yaşla artar</b>: kararda yaşa göre aralık. Genç erişkinde üst sınır 4 mIU/L. Santral hipotiroidiyi kaçırmamak için taramaya sT4 eklenebilir.</p></div>
-      <div class="kutu temd"><div class="ad">ST4 ölçümü</div><p>Tek adımlı direkt ölçüm bazen yanıltır. Karar verilemiyorsa altın standart <b>equilibrium diyaliz</b> ya da LC-MS/MS. Total T4’ün günlük pratikte yeri sınırlı.</p></div>
+      <div class="kutu temd"><div class="ad">sT4 ölçümü</div><p>Tek adımlı direkt ölçüm bazen yanıltır. Karar verilemiyorsa altın standart <b>equilibrium diyaliz</b> ya da LC-MS/MS. Total T4’ün günlük pratikte yeri sınırlı.</p></div>
       <div class="kutu temd"><div class="ad">Antikorlar</div><p>OİTH için <b>anti-TPO</b> çoğu kez yeterli. Anti-Tg yalnız anti-TPO negatif OİTH’de ve DTK izleminde Tg ile birlikte.</p></div>
       <div class="kutu temd"><div class="ad">TRAb</div><p>Graves tanısında TFT ile birlikte tanısal. Ayrıca ötiroid Graves, pretibial miksödem, orbitopati ayırıcı tanısı, gebe Graves (neonatal risk) ve ATİ sonrası remisyon öngörüsü.</p></div>
       <div class="kutu temd"><div class="ad">Tiroglobulin</div><p>DTK izlemi dışında yalnız <b>faktisyöz tirotoksikozda</b> (düşük Tg) kullanılır; nodülde kanser tanısında değeri yok.</p></div>
@@ -1302,7 +1305,7 @@ ol.tekrar li b { display: block; font: 600 8pt/1.3 var(--sans); color: var(--bra
     </table>
   </div>
 
-  <div class="kutu inci"><div class="ad">Nodülde biyopsi ve belirsiz sitoloji</div><p>Karar boyuttan değil <b>US risk sınıfından</b> (ACR-TIRADS ya da ATA) çıkar. Saf kistik nodülde malignite &lt;%1: biyopsi yok. TR5’te eşik ≥10 mm; daha küçükse ekstratiroidal uzanım, trakea/rekürren komşuluğu ya da şüpheli lenf nodunda yapılır. Bethesda III–IV’te ThyroSeq v3 ya da Afirma GSC gibi moleküler paneller gereksiz tanısal lobektomiyi önler.</p></div>
+  <div class="kutu inci"><div class="ad">Biyopsi, belirsiz sitoloji</div><p>Karar boyuttan değil <b>US risk sınıfından</b> (ACR-TIRADS ya da ATA) çıkar. Saf kistik nodülde malignite &lt;%1: biyopsi yok. TR5’te eşik ≥10 mm; daha küçükse ekstratiroidal uzanım, trakea/rekürren komşuluğu ya da şüpheli lenf nodunda yapılır. Bethesda III–IV’te ThyroSeq v3 ya da Afirma GSC gibi moleküler paneller gereksiz tanısal lobektomiyi önler.</p></div>
 
   <div class="folyo"><span>MediSea Hızlı Bakış · Endokrinoloji</span><b>13</b></div>
 </section>
@@ -4550,7 +4553,7 @@ ol.tekrar li b { display: block; font: 600 8pt/1.3 var(--sans); color: var(--bra
   </div>
 
   <div class="temd-izgara">
-      <div class="kutu temd"><div class="ad">EGFR eşikleri</div><p>Antidiyabetik etki <b>eGFR &lt;45</b>’te azalır. Dapagliflozin KY/KBH endikasyonunda 25–45 arasında glisemik etkisi yetersiz kalabilir, <b>&lt;25’te başlanmaz</b>; empagliflozin 45–60’ta antidiyabetik amaçla başlanmaz (alan 10 mg ile sürdürür), KY endikasyonunda &lt;20’de başlanmaz.</p></div>
+      <div class="kutu temd"><div class="ad">eGFR eşikleri</div><p>Antidiyabetik etki <b>eGFR &lt;45</b>’te azalır. Dapagliflozin KY/KBH endikasyonunda 25–45 arasında glisemik etkisi yetersiz kalabilir, <b>&lt;25’te başlanmaz</b>; empagliflozin 45–60’ta antidiyabetik amaçla başlanmaz (alan 10 mg ile sürdürür), KY endikasyonunda &lt;20’de başlanmaz.</p></div>
       <div class="kutu temd"><div class="ad">Son dönem böbrek</div><p>eGFR <b>&lt;15</b> ya da diyalizde: TEMD insülin dışında hiçbir antihiperglisemik ilaç önermiyor (D). Metformin &lt;30’da kontrendike, 30–45’te başlanmaz.</p></div>
       <div class="kutu temd"><div class="ad">Öneri düzeyi</div><p>KV olay öyküsü olan hastada bazı GLP-1 RA ve SGLT2 inhibitörlerinin kardiyovasküler faydası <b>kanıtlanmıştır (A)</b>; SGLT2 inhibitörleri kronik böbrek hastalığında renal sonlanımları da iyileştiriyor.</p></div>
   </div>
@@ -4571,7 +4574,7 @@ ol.tekrar li b { display: block; font: 600 8pt/1.3 var(--sans); color: var(--bra
 
   <div class="iki-sutun">
     <div>
-      <div class="kutu kural"><div class="ad">EGFR dip</div><p>Başlangıçtaki akut eGFR düşüşü glomerül içi basıncın geçici, fizyolojik azalmasıdır; %30’a dek ilaç <b>kesilmez</b>, daha büyük düşüşte kes ve AKI araştır; uzun vadede KBH ilerlemesi yavaşlar.</p></div>
+      <div class="kutu kural"><div class="ad">eGFR dip</div><p>Başlangıçtaki akut eGFR düşüşü glomerül içi basıncın geçici, fizyolojik azalmasıdır; %30’a dek ilaç <b>kesilmez</b>, daha büyük düşüşte kes ve AKI araştır; uzun vadede KBH ilerlemesi yavaşlar.</p></div>
       <div class="kutu tuzak"><div class="ad">Post-MI</div><p>“SGLT2i MI sonrası MACE’i azaltır.” EMPACT-MI ve DAPA-MI’de iskemik olaylar azalmadı; fayda kalp yetersizliğiyle sınırlı.</p></div>
     </div>
     <div>
@@ -4792,10 +4795,10 @@ ol.tekrar li b { display: block; font: 600 8pt/1.3 var(--sans); color: var(--bra
       </div>
     </div>
     <div>
-      <div class="kutu kural"><div class="ad">SGLT2i alan hastada keton ve kan gazı</div><p>SGLT2 inhibitörü alan hastada halsizlik, bulantı-kusma ve karın ağrısı: glukoz normal bile olsa <b>keton ve kan gazı</b>.</p></div>
+      <div class="kutu kural"><div class="ad">SGLT2i’de keton ve kan gazı</div><p>SGLT2 inhibitörü alan hastada halsizlik, bulantı-kusma ve karın ağrısı: glukoz normal bile olsa <b>keton ve kan gazı</b>.</p></div>
       <div class="kutu inci"><div class="ad">Diyaliz</div><p>Kılavuz eşiği eGFR ≥20; ancak dapagliflozin diyalizle atılmadığı ve birikmediği için evre 5 KBH ve periton diyalizinde endikasyon dışı kullanımda fayda bildirildi.</p></div>
       <div class="kutu tuzak"><div class="ad">Amputasyon sinyali ve ayak muayenesi</div><p>Amputasyon sinyali kanagliflozinden geldi; sınıf meta-analizinde artış yok, ama UpToDate her vizitte ayak muayenesi ister: ayak ülseri ve PAH’ta hepsinde dikkat.</p></div>
-      <div class="kutu spot"><div class="ad">En sık genital mantar, en tehlikeli öglisemik DKA</div>
+      <div class="kutu spot"><div class="ad">Genital mantar ve öglisemik DKA</div>
         <div class="spotlar">
           <p>En sık yan etki genital mantar enfeksiyonu; en tehlikelisi öglisemik DKA.</p>
           <p>Hemoglobin artışı sekonder polisitemi düzeyine çıkabilir.</p>
