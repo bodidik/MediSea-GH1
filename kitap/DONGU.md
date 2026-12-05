@@ -1295,3 +1295,6 @@ Ek (Tur 112): kutu başlıklarındaki "TEMD · / TEMD 2022 · " önekleri (138) 
 
 ## Tur 113 — Üslup: hipopitüitarizmde tanı ve HPA testleri anlatıya (6 Ara 2026)
 "Hipopitüitarizmde tanı" karar sayfası → "Hipopitüitarizmde tanı: ikili ölçüm" (öykü, aks aks bazal ölçüm, santral hipotiroidi ve postmenopozal gonadotropin tuzağı, sabah kortizolü ve 4 hafta zamanlaması, ACTH eksikliği ↔ Addison). "HPA aksını test etmek" karar sayfası anlatıya çevrildi (İTT, kosintropin 250/1 µg, glukagon eşikleri, eşik yakınında karar); iki sayfada tekrarlanan öykü, bazal ölçüm, sabah kortizolü ve İTT anlatımı tek yerde kaldı. Taşma yok.
+
+## Tur 114 — Üslup: replasman ve yaşlı hasta (6 Ara 2026)
+"Hormon replasmanı" başvuru sayfası ile "TEMD replasman tablosu · yaşlı hasta" aynı dozları iki kez veriyordu. İlki "Hormon replasmanı: sıra hayat kurtarır" anlatısı oldu (glukokortikoid önce, enfeksiyon mekanizması ve stres dozu, tiroid/gonad/GH, DI'nin maskesi, DHEA-S, steroide bağlı santral yetmezlik + CYP3A4), doz tablosu tek kopya. İkincisi "Yaşlıda hipopitüitarizm" anlatısı (hiponatremi, test seçimi, doz farkları); GH glukagon eşiğindeki iki bölüm farkı buraya taşındı, GH sayfasındaki kopya silindi. "TEMD'nin özetinden" kutusu s. 130 anlatısında zaten vardı, çıkarıldı. Taşma yok.
