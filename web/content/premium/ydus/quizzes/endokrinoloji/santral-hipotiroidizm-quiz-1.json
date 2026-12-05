@@ -189,7 +189,7 @@
       },
       "dogru": "A",
       "aciklama_kisa": "Santral hipotiroidili gebede sT4 gebeliğe özgü referansın üst çeyreğinde tutulmalıdır (TSH kullanılmaz). sT4 1.05 ng/dL referansın alt yarısında → doz artışı gerekir.",
-      "aciklama_detay": "Gebelikte tiroid hormon ihtiyacı artar (plasental T4 metabolizması, anne-fetus T4 transferi); normal gebelerde de LT4 dozu yaklaşık %25–50 artırılır. Santral hipotiroidili gebelerde TSH kullanılamadığından doz ayarlaması yalnızca sT4'e göre yapılır. Hedef: sT4 gebeliğe özgü normal referans aralığının üst çeyreğinde (upper quartile; TEMD 2025 de %25–50 doz artışıyla aynı hedefi verir, Johannsson ve Ragnarsson orta-üst bölüm der). Bu hastada sT4 1.05 ng/dL, 0.80–1.60 aralığının alt yarısında; üst çeyrek >1.35 ng/dL. Fetal tiroid hormona bağımlı nörolojik gelişim için annenin sT4 yeterli düzeyde olmalı.",
+      "aciklama_detay": "Gebelikte tiroid hormon ihtiyacı artar (plasental T4 metabolizması, anne-fetus T4 transferi); normal gebelerde de LT4 dozu yaklaşık %25–50 artırılır. Santral hipotiroidili gebelerde TSH kullanılamadığından doz ayarlaması yalnızca sT4'e göre yapılır. Hedef: sT4 gebeliğe özgü normal referans aralığının üst çeyreğinde (upper quartile; TEMD 2025 de %25–50 doz artışıyla aynı hedefi verir, Johannsson ve Ragnarsson orta-üst bölüm der). Bu hastada sT4 1.05 ng/dL, 0.80–1.60 aralığının alt yarısında; üst çeyrek >1.35 ng/dL. Fetal tiroid hormona bağımlı nörolojik gelişim için annenin sT4 yeterli düzeyde olmalı.\n\nKaynaklar arası fark: ETA 2018 santral hipotiroidide genel hedefi 'FT4 orta değerin üzerinde' (bu hastada >1,20 ng/dL) olarak verir ve gebeliği doz artırma gerektiren durumlar arasında sayar; 'üst çeyrek' eşiğini vermez. Bu hastada sT4 iki ölçüte göre de hedefin altındadır. Tercih sizin.",
       "secenekAciklamalari": {
         "A": "DOGRU — Santral hipotiroidili gebede sT4 üst çeyrekte tutulması kılavuz önerisidir. sT4 1.05 ng/dL referansın altında — doz artırılmalıdır.",
         "B": "YANLIS — Gebelikte santral hipotiroidide TSH takibi kullanılmaz. TSH'ı normalize etmeye çalışmak dozu azaltır; bu fetüs için yetersiz T4 anlamına gelir.",
@@ -205,7 +205,12 @@
         "TSH Kullanılmaz"
       ],
       "zorluk": "zor",
-      "kaynak": "Persani et al. Eur Thyroid J 2018 (ETA kılavuzu); Alexander et al. Thyroid 2017"
+      "kaynak": "Persani et al. Eur Thyroid J 2018 (ETA kılavuzu); Alexander et al. Thyroid 2017",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ETA 2018 Öneri 32: gebelikte L-T4 dozu artırılmalı, 4–6 hafta sonra FT4 (ve TSH) ölçülür; Öneri 26–27: hedef FT4 orta değerin üzerinde, TSH başlangıçta düşükse izlemde işe yaramaz. 'Üst çeyrek' hedefi ETA'da geçmez",
+        "yontem": "doz artışı ve TSH'nin kullanılmaması kaynağın kendi metnine karşı okundu; 'üst çeyrek' eşiği ETA'da yok"
+      }
     },
     {
       "id": "s7",
@@ -235,7 +240,12 @@
         "YBÜ"
       ],
       "zorluk": "orta",
-      "kaynak": "Economidou et al. Hormones 2011; Persani et al. Eur Thyroid J 2018 (ETA kılavuzu)"
+      "kaynak": "Economidou et al. Hormones 2011; Persani et al. Eur Thyroid J 2018 (ETA kılavuzu)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ETA 2018 Öneri 12: izole düşük FT3/T3 santral hipotiroidiyi değil tiroid dışı hastalığı (ya da deiyodinasyon kusurunu) gösterir. 'İkame önerilmez' kısmı ETA'da ayrıca geçmez",
+        "yontem": "tanı kısmı kaynağın kendi metnine karşı okundu; tedavi kısmı ETA'da yok"
+      }
     },
     {
       "id": "s8",
@@ -284,7 +294,7 @@
       },
       "dogru": "B",
       "aciklama_kisa": "Yaşlı ve koroner hastada santral hipotiroidi: glukokortikoid zaten verilmiş, L-T4 düşük dozla (0.25–0.5 µg/kg) başlanır, 3–4 haftada bir artırılır; izlem TSH ile değil sT4 ve klinikle yapılır.",
-      "aciklama_detay": "TEMD Hipofiz Kılavuzu'nun yaşlanma bölümüne göre yaşlıda santral hipotiroidi tanısı düşük sT4 ile konur; serbest T3 ölçümü ve TRH testi gerekmez. ACTH eksikliği varsa L-T4 ancak yeterli glukokortikoid replasmanından sonra başlanır — bu hastada hidrokortizon zaten başlanmış. L-T4 0.25–0.5 µg/kg ile başlanır, 3–4 haftada bir artırılarak 1.2–1.6 µg/kg tam doza çıkılır; fazla doz kemik kaybı ve atriyal fibrilasyon riskini artırır. Koroner arter hastalığı ve paroksismal AF, tam dozla başlamamak için ek gerekçedir (anjina, iskemi, AF tetiklenmesi). Santral hipotiroidide TSH doz ayarında kullanılamaz: sT4 normale geldiğinde TSH çoğu hastada 0.5 mU/L altına iner ve bu 'aşırı doz' anlamına gelmez; yaşa özgü TSH hedefleri (3–6 mU/L) yalnızca primer hipotiroidi içindir. Yaşlıda hedef sT4, gençteki gibi zorla üst yarıya itilmez; klinik ve komorbiditeye göre daha temkinli tutulur.",
+      "aciklama_detay": "TEMD Hipofiz Kılavuzu'nun yaşlanma bölümüne göre yaşlıda santral hipotiroidi tanısı düşük sT4 ile konur; serbest T3 ölçümü ve TRH testi gerekmez. ACTH eksikliği varsa L-T4 ancak yeterli glukokortikoid replasmanından sonra başlanır — bu hastada hidrokortizon zaten başlanmış. L-T4 0.25–0.5 µg/kg ile başlanır, 3–4 haftada bir artırılarak 1.2–1.6 µg/kg tam doza çıkılır; fazla doz kemik kaybı ve atriyal fibrilasyon riskini artırır. Koroner arter hastalığı ve paroksismal AF, tam dozla başlamamak için ek gerekçedir (anjina, iskemi, AF tetiklenmesi). Santral hipotiroidide TSH doz ayarında kullanılamaz: sT4 normale geldiğinde TSH çoğu hastada 0.5 mU/L altına iner ve bu 'aşırı doz' anlamına gelmez; yaşa özgü TSH hedefleri (3–6 mU/L) yalnızca primer hipotiroidi içindir. Yaşlıda hedef sT4, gençteki gibi zorla üst yarıya itilmez; klinik ve komorbiditeye göre daha temkinli tutulur.\n\nKaynaklar arası fark: TEMD 2022 tam dozu 1,2–1,6 µg/kg/gün verir; ETA 2018 (Öneri 24) 60 yaş üstünde ya da kalp hastalığında hedef dozu 1,0–1,2 µg/kg/gün önerir ve yeterliliği başlangıçtan 6–8 hafta sonra FT4 ile değerlendirir. Tercih sizin.",
       "secenekAciklamalari": {
         "A": "YANLIS — 1.6 µg/kg tam doz genç-orta yaş hasta içindir; 76 yaşında, koroner hastalığı ve AF'si olan hastada iskemi ve aritmi riski nedeniyle doz kademeli artırılır. Ayrıca TSH'nin baskılanması santral hipotiroidide yeterliliğin ölçütü değildir.",
         "B": "DOGRU — Glukokortikoid replasmanı sağlanmış yaşlı hastada 0.25–0.5 µg/kg ile başlayıp 3–4 haftada bir artırmak ve sT4 ile izlemek TEMD önerisidir.",
@@ -300,7 +310,12 @@
         "sT4 İzlemi"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Kılavuzu 2022 (Yaşlanma ve Hipofiz); Paragliola RM ve ark. Treating Hypopituitarism in the Over 65s. Clin Interv Aging 2023"
+      "kaynak": "TEMD Hipofiz Kılavuzu 2022 (Yaşlanma ve Hipofiz); Paragliola RM ve ark. Treating Hypopituitarism in the Over 65s. Clin Interv Aging 2023; Persani L ve ark. 2018 ETA Guidelines on the Diagnosis and Management of Central Hypothyroidism. Eur Thyroid J 2018;7:225–237",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 (Yaşlanma ve Hipofiz): 'L-tiroksin düşük dozlarda başlanır (0.25-0.5 μg/kg), doz 3-4 haftada bir yavaş artırılarak tam doza (1.2-1.6 μg/kg) çıkılır'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s10",
@@ -464,7 +479,12 @@
         "Sheehan Sendromu"
       ],
       "zorluk": "orta",
-      "kaynak": "Persani L ve ark. 2018 ETA Santral Hipotiroidi Kılavuzu (Eur Thyroid J 2018)"
+      "kaynak": "Persani L ve ark. 2018 ETA Santral Hipotiroidi Kılavuzu (Eur Thyroid J 2018)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ETA 2018 Öneri 26: kan sabah dozundan önce ya da L-T4'ten en az 4 saat sonra alınmalı; Öneri 34: aşırı tedavi ancak L-T4 kan alındıktan sonra içildiyse düşünülür",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s15",
@@ -493,7 +513,12 @@
         "Hipofiz Makroadenomu"
       ],
       "zorluk": "zor",
-      "kaynak": "Persani L ve ark. 2018 ETA Santral Hipotiroidi Kılavuzu (Eur Thyroid J 2018); TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025"
+      "kaynak": "Persani L ve ark. 2018 ETA Santral Hipotiroidi Kılavuzu (Eur Thyroid J 2018); TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ETA 2018 Öneri 13: FT4 normalin alt çeyreğine düşerse, özellikle aynı yöntemle önceki değere göre >%20 düşüş ve düşük/normal TSH varsa santral hipotiroidi düşünülmeli",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "c1",
