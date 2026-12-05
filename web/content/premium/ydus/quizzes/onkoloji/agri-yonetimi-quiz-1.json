@@ -184,19 +184,19 @@
       "metin": "Aktif kemoterapi gören evre IV kolon kanserli 64 yaşında erkek hastaya orta-şiddetli kanser ağrısı nedeniyle ilk kez oral uzun etkili morfin (30 mg/gün) başlanması planlanıyor.\n\nASCO kılavuzuna göre opioid ilişkili konstipasyonun (OIC) önlenmesi, izlenmesi ve tedavisi ile ilgili hangisi doğrudur?",
       "secenekler": {
         "A": "Opioid başlanırken laksatif profilaksisine gerek yoktur; yalnızca 3 günden uzun süren konstipasyon gelişirse laksatif eklenmelidir.",
-        "B": "OIC önlenmesinde tek başına stimülan laksatif (senna) etkilidir; dokuzat (dışkı yumuşatıcı) eklenmesinin senna'ya ek bir fayda sağlamadığı gösterilmiştir.",
+        "B": "Periferik etkili mü-opioid reseptör antagonistleri (PAMORA; naldemedin, metilnaltrekson), konvansiyonel laksatiflere yanıt veren hafif konstipasyonda ilk tercihtir.",
         "C": "OIC tedavisinde birinci basamakta doğrudan sistemik nalokson (oral 40 mg/gün) başlanmalı ve tüm laksatifler kesilmelidir.",
-        "D": "Periferik etkili mü-opioid reseptör antagonistleri (PAMORA; naldemedin, metilnaltrekson), konvansiyonel laksatiflere yanıt veren hafif konstipasyonda ilk tercihtir.",
+        "D": "OIC önlenmesinde tek başına stimülan laksatif (senna) etkilidir; dokuzat (dışkı yumuşatıcı) eklenmesinin senna'ya ek bir fayda sağlamadığı gösterilmiştir.",
         "E": "PAMORA'lar (metilnaltrekson, naldemedin, naloksegol) yalnızca opioid dışı nedenlere bağlı konstipasyonda etkilidir."
       },
-      "dogru": "B",
+      "dogru": "D",
       "aciklama_kisa": "ASCO: opioid başlanırken her zaman profilaktik bağırsak rejimi başlanır. Senna tek başına etkilidir, dokuzat eklemek gerekmez. PAMORA'lar konstipasyonun asıl nedeni opioid ise etkilidir.",
       "aciklama_detay": "ASCO Kılavuzu (Paice ve ark. 2022): Opioid tedavisi başlanırken her zaman profilaktik bağırsak rejimi başlanmalıdır. Önleme: günlük senna (dokuzatla ya da dokuzatsız), hedefe göre titre edilir. Opioide bağlı konstipasyonu önleme stratejilerini inceleyen çalışmalar, stimülan laksatif sennanın dışkı yumuşatıcı dokuzat eklenmeden etkili kontrol sağladığını düşündürmektedir.\n\nTedavi: konstipasyon geliştiğinde magnezyum bazlı ürünler ve bisakodil gibi laksatifler kullanılır. PAMORA'lar (periferik etkili mü-opioid reseptör antagonistleri: metilnaltrekson, naldemedin, naloksegol) konstipasyonun asıl nedeni opioid ise etkilidir; bu ilaçlara erişim çoğu kez sigorta engeline takılır.",
       "secenekAciklamalari": {
         "A": "YANLIŞ — Profilaktik bağırsak rejimi opioidle eş zamanlı başlanır. Konstipasyona tolerans gelişmediği için beklemek uygun değildir.",
-        "B": "DOĞRU — Senna tek başına etkilidir; dokuzat eklemenin ek fayda sağlamadığı gösterilmiştir.",
+        "B": "YANLIŞ — ASCO'da birinci basamak profilaktik senna ve gerekirse laksatiflerdir; PAMORA'lar konstipasyonun asıl nedeni opioid olduğunda devreye girer.",
         "C": "YANLIŞ — ASCO'ya göre tedavi laksatiflerle (magnezyum bazlı ürünler, bisakodil) başlar; opioid nedenli konstipasyonda periferik etkili antagonistler (PAMORA) kullanılır.",
-        "D": "YANLIŞ — ASCO'da birinci basamak profilaktik senna ve gerekirse laksatiflerdir; PAMORA'lar konstipasyonun asıl nedeni opioid olduğunda devreye girer.",
+        "D": "DOĞRU — Senna tek başına etkilidir; dokuzat eklemenin ek fayda sağlamadığı gösterilmiştir.",
         "E": "YANLIŞ — ASCO: PAMORA'lar konstipasyonun asıl nedeni opioid ise etkilidir."
       },
       "etiketler": [
@@ -289,19 +289,19 @@
       "metin": "Metastatik prostat kanseri nedeniyle enzalutamid alan 68 yaşında erkek hastaya kemik metastazlarına bağlı şiddetli ağrı için uzun etkili oral oksikodon başlanmıştır. Doz kademeli artırılmasına rağmen ağrı kontrol edilemiyor ve hastada terleme, uykusuzluk, taşikardi ve diyare gibi opioid yoksunluk belirtileri gelişiyor.\n\nİlaç etkileşim mekanizmaları düşünüldüğünde bu tablonun temel nedeni hangisidir?",
       "secenekler": {
         "A": "Enzalutamidin CYP2D6'yı bloke ederek oksikodonun aktif metaboliti oksimorfona dönüşümünü tamamen durdurması.",
-        "B": "Enzalutamidin güçlü bir CYP3A4 indükleyicisi olarak oksikodon metabolizmasını hızlandırıp plazma düzeylerini dramatik olarak düşürmesi.",
+        "B": "Oksikodon ile enzalutamid arasında renal tübüler atılım düzeyinde kompetitif yarışma gelişmesi.",
         "C": "Enzalutamidin P-glikoproteini inhibe ederek oksikodonun kan-beyin bariyerini geçişini engellemesi.",
-        "D": "Oksikodon ile enzalutamid arasında renal tübüler atılım düzeyinde kompetitif yarışma gelişmesi.",
+        "D": "Enzalutamidin güçlü bir CYP3A4 indükleyicisi olarak oksikodon metabolizmasını hızlandırıp plazma düzeylerini dramatik olarak düşürmesi.",
         "E": "Enzalutamidin mü-opioid reseptöründe doğrudan antagonist etkiyle oksikodonu reseptörden sökmesi."
       },
-      "dogru": "B",
+      "dogru": "D",
       "aciklama_kisa": "Enzalutamid CYP3A4 indükleyicisidir; CYP3A4'e bağımlı oksikodonun plazma düzeyini düşürür, analjezi azalır ya da kaybolur ve yoksunluk gelişebilir.",
       "aciklama_detay": "Clinically significant drug-drug interactions involving opioid analgesics (Expert Opin Drug Metab Toxicol 2025): Güçlü CYP3A4 inhibitörleri ve indükleyicileri, metabolizması büyük ölçüde CYP3A4'e bağlı opioidlerin klinik etkisini değiştirebilir. Bu opioidlerin CYP3A4 indükleyicileriyle birlikte kullanımı analjezinin azalmasına ya da kaybına ve/veya opioid yoksunluk belirtilerine yol açabilir; güçlü CYP3A4 inhibitörleriyle birlikte kullanımı ise ciddi opioid yan etkilerine neden olabilir.\n\nDerlenen olgularda farmakokinetik etkileşimlerin ikisi dışında hepsi CYP3A4 indüksiyonu (on olgu) ya da inhibisyonundan (üç olgu) kaynaklanmış, uygulanan opioidin plazma düzeyini sırasıyla düşürmüş ya da yükseltmiştir. İndükleyiciler arasında enzalutamid, rifampin ve fosfenitoin vardır. Enzalutamidle oksikodon alan olgularda ağrı artmış ya da tedavi yetersiz kalmış; CYP3A4 indüksiyonunda yüksek doz oksikodona rağmen yetersiz kalan ağrı, morfine geçildikten sonra kontrol altına alınmıştır.",
       "secenekAciklamalari": {
         "A": "YANLIŞ — Tablo CYP2D6 blokajıyla değil, CYP3A4 indüksiyonuyla açıklanır.",
-        "B": "DOĞRU — Güçlü CYP3A4 indüksiyonu oksikodonun yıkımını hızlandırır ve plazma düzeyini düşürür; sonuç analjezi kaybı ve yoksunluktur.",
+        "B": "YANLIŞ — Tablo metabolik düzeyde, CYP3A4 indüksiyonuyla açıklanır; renal tübüler yarışma bu tabloyu açıklamaz.",
         "C": "YANLIŞ — Tablonun açıklaması P-gp değil, CYP3A4 indüksiyonudur.",
-        "D": "YANLIŞ — Tablo metabolik düzeyde, CYP3A4 indüksiyonuyla açıklanır; renal tübüler yarışma bu tabloyu açıklamaz.",
+        "D": "DOĞRU — Güçlü CYP3A4 indüksiyonu oksikodonun yıkımını hızlandırır ve plazma düzeyini düşürür; sonuç analjezi kaybı ve yoksunluktur.",
         "E": "YANLIŞ — Enzalutamidin mü-opioid reseptöründe antagonist etkisi yoktur. Etkileşim metabolik düzeydedir (CYP3A4 indüksiyonu)."
       },
       "etiketler": [
@@ -324,21 +324,21 @@
       "id": "s10",
       "metin": "İleri evre akciğer kanseri ve yaygın akciğer metastazları olan 71 yaşında kadın hastada, optimal bronkodilatör ve oksijen tedavisine rağmen istirahatte şiddetli nefes darlığı (refrakter dispne) var.\n\n2023 Int J Clin Oncol meta-analizi ve uluslararası palyatif bakım kılavuzlarına göre kansere bağlı refrakter dispnede opioid kullanımıyla ilgili hangisi doğrudur?",
       "secenekler": {
-        "A": "Sistemik morfin, refrakter dispneyi hafifletmede plaseboya kıyasla istatistiksel olarak anlamlı derecede etkilidir (SMD −0,43).",
+        "A": "Transdermal fentanil bant akut dispne krizlerinin tedavisinde ilk basamak seçenektir.",
         "B": "Nebülize morfin, sistemik morfine göre dispne kontrolünde çok daha yüksek etki ve kanıt düzeyine sahiptir.",
         "C": "Düşük doz sistemik opioid titrasyonu yapılan dispneik kanser hastalarında hayatı tehdit eden solunum depresyonu ve hiperkapni riski %50'nin üzerindedir.",
         "D": "Dispne tedavisinde ilk tercih tek başına yüksek doz IV midazolamdır.",
-        "E": "Transdermal fentanil bant akut dispne krizlerinin tedavisinde ilk basamak seçenektir."
+        "E": "Sistemik morfin, refrakter dispneyi hafifletmede plaseboya kıyasla istatistiksel olarak anlamlı derecede etkilidir (SMD −0,43)."
       },
-      "dogru": "A",
+      "dogru": "E",
       "aciklama_kisa": "Int J Clin Oncol 2023 meta-analizi: plasebo kontrollü 7 çalışmanın birleşik analizinde opioidler kanser hastasında refrakter dispneyi anlamlı olarak azaltmıştır (SMD −0.43; %95 GA −0.75 ile −0.12).",
       "aciklama_detay": "Opioids for the management of dyspnea in cancer patients (Int J Clin Oncol 2023): Opioidler kanser hastalarında dispnenin farmakolojik tedavisinde yaygın kullanılır ve birçok kılavuzda birinci basamak farmakolojik tedavi olarak önerilir; sistemik morfinin yararı geniş biçimde bildirilmiştir. Toplam 326 hastayı değerlendiren 12 RKÇ seçilmiş, hastaların yaklaşık %40'ında akciğer tümörü (primer ya da metastaz) vardır. Plasebo kontrollü yedi çalışmanın birleşik analizinde dispne üzerindeki etki anlamlıdır: SMD −0.43 (%95 GA −0.75 ile −0.12).\n\nUygulama yolu: Morfin inhalasyonunu değerlendiren yalnız bir RKÇ vardır ve inhalasyon yolu birleşik analizlere girememiştir; yani nebülize morfinin sistemik morfinden üstün olduğuna dair kanıt yoktur.",
       "secenekAciklamalari": {
-        "A": "DOĞRU — Sistemik opioidler refrakter dispnede plasebodan anlamlı derecede etkilidir (SMD −0,43).",
+        "A": "YANLIŞ — Kaynakta transdermal fentanil akut dispne krizinde ilk basamak olarak geçmez; fentanil çalışmaları çoğunlukla 6 dakika yürüme testi gibi efor dispnesini değerlendirmiştir.",
         "B": "YANLIŞ — Morfin inhalasyonunu değerlendiren yalnız bir RKÇ vardır ve birleşik analizlere girememiştir; sistemik morfinden üstünlüğüne dair kanıt yoktur.",
         "C": "YANLIŞ — Meta-analizde opioidler birinci basamak farmakolojik tedavi olarak önerilir; '%50'nin üzerinde solunum depresyonu' gibi bir bulgu bildirilmemiştir.",
         "D": "YANLIŞ — Kılavuzlar opioidleri birinci basamak farmakolojik tedavi olarak önerir; benzodiazepinler yalnız iki çalışmada karşılaştırma kolu olmuştur.",
-        "E": "YANLIŞ — Kaynakta transdermal fentanil akut dispne krizinde ilk basamak olarak geçmez; fentanil çalışmaları çoğunlukla 6 dakika yürüme testi gibi efor dispnesini değerlendirmiştir."
+        "E": "DOĞRU — Sistemik opioidler refrakter dispnede plasebodan anlamlı derecede etkilidir (SMD −0,43)."
       },
       "etiketler": [
         "onkoloji",
@@ -396,20 +396,20 @@
       "metin": "Sırt ağrısı ve kemik metastazları olan 82 yaşında kadın hastada (eGFR 25 mL/dk, serum kreatinin 2,1 mg/dL) kronik opioid tedavisi planlanıyor.\n\nGeriatrik popülasyonda opioid kullanımı ve güvenliği üzerine öneriler dikkate alındığında hangisi YANLIŞTIR?",
       "secenekler": {
         "A": "Geriatrik hastada opioid tedavisinde 'düşük dozla başla, yavaş titre et' ilkesi uygulanmalıdır.",
-        "B": "eGFR <30 mL/dk olan bu yaşlı hastada idame tedavide morfin ve kodein ilk tercih edilecek en güvenli opioidlerdir.",
+        "B": "Transdermal buprenorfin (5 mcg/saat), renal metabolit birikimi riskinin düşük olması nedeniyle güvenli bir başlangıç seçeneğidir.",
         "C": "Sedasyon, kognitif bozulma, düşme riski ve ilaç etkileşimleri yakından izlenmeli; proaktif laksatif rejim başlanmalıdır.",
         "D": "Opioidlerin benzodiazepin veya gabapentinoidlerle birlikte reçete edilmesi somnolans, solunum depresyonu ve aşırı doz riskini belirgin biçimde artırır.",
-        "E": "Transdermal buprenorfin (5 mcg/saat), renal metabolit birikimi riskinin düşük olması nedeniyle güvenli bir başlangıç seçeneğidir."
+        "E": "eGFR <30 mL/dk olan bu yaşlı hastada idame tedavide morfin ve kodein ilk tercih edilecek en güvenli opioidlerdir."
       },
-      "dogru": "B",
+      "dogru": "E",
       "aciklama_kisa": "Böbrek yetmezliği olan yaşlıda morfin ve kodein aktif metabolit birikimi nedeniyle kaçınılacak ilaçlardır. Buprenorfin, fentanil ve metadon daha güvenlidir.",
       "aciklama_detay": "Opioids to Treat Chronic Pain in the Older Adult (2024 uzlaşı derlemesi): Klinisyen 'düşük dozla başla, yavaş titre et' ilkesini izlemeli, metabolizması öngörülebilir opioidleri seçmeli (böbrek yetmezliğinde renal atılan aktif metabolit oluşturanlardan kaçınmalı) ve konstipasyon, sedasyon, konfüzyon, düşme ve ilaç etkileşimleri açısından yakından izlemelidir.\n\nBöbrek işlevi: Morfin M6G ve M3G'ye metabolize olur; böbrek yetmezliğinde birikimleri sedasyon, deliryum, miyoklonus ve solunum depresyonu riskini artırır. Kodein de morfin kaynaklı metabolitlere dönüştüğü için aynı kaygıyı taşır. Buna karşılık buprenorfin ağırlıkla safrayla atılır ve farmakokinetiği böbrek yetmezliğinde görece sabittir; fentanil inaktif bileşiklere yıkılır; metadonun aktif metaboliti yoktur ama yarı ömrü çok değişkendir. Hemodiyalizde buprenorfin, fentanil ve metadon diyalizden çok az etkilenir.\n\nBirlikte reçete: benzodiazepin ve diğer sedatif SSS depresanlarının opioidlerle birlikte reçetelenmesinden mümkünse kaçınılmalı, kaçınılmazsa izlem yoğunlaştırılmalıdır; gabapentinoidler dahil tüm SSS etkili maddeler gözden geçirilir. Derlemenin başlangıç dozu tablosunda transdermal buprenorfin 5 µg/saat yer alır.",
       "secenekAciklamalari": {
         "A": "DOĞRU İFADE — Yaşlıda değişen farmakokinetik nedeniyle düşük dozla başlanır, yavaş titre edilir.",
-        "B": "YANLIŞ İFADE (cevap) — eGFR <30 mL/dk'da morfin ve kodein metabolit birikimi ve nörotoksisite nedeniyle kaçınılacak ilaçlardır.",
+        "B": "DOĞRU İFADE — Buprenorfin ağırlıkla safrayla atılır, böbrek yetmezliğinde farmakokinetiği görece sabittir; derlemenin tablosunda transdermal 5 µg/saat başlangıç dozu yer alır.",
         "C": "DOĞRU İFADE — Sedasyon, bilişsel bozulma, düşme ve etkileşimler izlenir; proaktif laksatif rejim başlanır.",
         "D": "DOĞRU İFADE — Gabapentinoid ve benzodiazepin kombinasyonları düşme ve solunum depresyonu riskini artırır.",
-        "E": "DOĞRU İFADE — Buprenorfin ağırlıkla safrayla atılır, böbrek yetmezliğinde farmakokinetiği görece sabittir; derlemenin tablosunda transdermal 5 µg/saat başlangıç dozu yer alır."
+        "E": "YANLIŞ İFADE (cevap) — eGFR <30 mL/dk'da morfin ve kodein metabolit birikimi ve nörotoksisite nedeniyle kaçınılacak ilaçlardır."
       },
       "etiketler": [
         "onkoloji",
@@ -680,18 +680,18 @@
         "A": "Ameliyat sonrası akut cerrahi ağrıda tek başına refleksoloji yüksek kanıt düzeyiyle morfinin yerini alır.",
         "B": "Kemoterapiye bağlı nöropatide (KİPN) hidroterapi birinci basamak standart tedavidir.",
         "C": "Palyatif bakımdaki kanser hastalarında masaj terapisi solunum durmasına yol açtığı için kesinlikle kontrendikedir.",
-        "D": "Aromataz inhibitörüne bağlı eklem ağrılarında akupunktur, orta kanıt düzeyi ve güçlü öneriyle önerilen tablodur.",
+        "D": "Aromataz inhibitörüne bağlı eklem ağrısında akupunktur, orta (intermediate) kanıt kalitesi ve orta güçte öneriyle sunulması gereken ('should be offered') bir yöntemdir.",
         "E": "Prosedürel ağrılarda klinik hipnozun faydasız olduğu ve anksiyeteyi artırdığı gösterilmiştir."
       },
       "dogru": "D",
-      "aciklama_kisa": "SIO-ASCO 2022'de aromataz inhibitörüne bağlı artraljide akupunktur orta kanıt düzeyi ve güçlü öneriyle yer alır. Masaj palyatif bakımda, klinik hipnoz prosedürel ağrıda desteklenir.",
-      "aciklama_detay": "SIO-ASCO 2022 entegratif onkoloji kılavuzunda, meme kanseri hastalarında aromataz inhibitörüne bağlı artraljide akupunktur (ve elektroakupunktur) güçlü kanıt ve orta etki büyüklüğüyle önerilmektedir. Akupunkturun genel kas-iskelet ağrıları ve palyatif bakımda da faydası gösterilmiştir.\n\nDiğer yöntemler:\n• Refleksoloji ve hidroterapi: KİPN ya da akut cerrahi ağrıda güçlü kanıt yoktur. KİPN'de güçlü kanıtlı tek medikal ajan duloksetindir.\n• Masaj: Palyatif bakımda kas sertliğini azaltmak, gevşeme sağlamak ve ağrı algısını hafifletmek için güvenle önerilir (yararı zararından fazla).\n• Klinik hipnoz: Prosedürel (girişimsel) ağrıda ağrı ve anksiyeteyi azaltmada kanıta dayalı olarak desteklenir (orta kesinlik).\n\nSitedeki kanser ağrısı sayfalarına göre akupunktur, egzersiz, masaj, TENS, bilişsel davranışçı terapi (BDT), mindfulness ve fizik tedavi modaliteleri multimodal ağrı şemasına entegre edilmelidir. Bu yöntemler farmakolojik tedavinin yerine geçmez, onu tamamlar.",
+      "aciklama_kisa": "ASCO/SIO 2022, Öneri 1.1: aromataz inhibitörüne bağlı eklem ağrısında akupunktur sunulmalıdır (kanıt kalitesi orta, öneri gücü orta). Diğer önerilerin çoğu 'sunulabilir' düzeyindedir.",
+      "aciklama_detay": "UpToDate (Rehabilitative and integrative therapies for pain in patients with cancer, son güncelleme 2 Nis 2024) 2022 ASCO/SIO kılavuzunun önerilerini aktarır; kanıt kalitesi çoğu girişimde düşük-orta, önerilerin çoğu zayıf ya da orta güçtedir.\n\n• Öneri 1.1: Meme kanserinde aromataz inhibitörüne bağlı eklem ağrısında akupunktur SUNULMALIDIR (yarar zarardan fazla; kanıt kalitesi orta; öneri gücü orta). Aynı ağrıda yoga sunulabilir (düşük; zayıf).\n• Öneri 1.4: Sistemik tedavi sırasında ağrıda refleksoloji ya da akupresür sunulabilir.\n• Öneri 1.8–1.9: Kemoterapiye bağlı periferik nöropatide akupunktur, refleksoloji ya da akupresür sunulabilir (düşük kanıt; zayıf öneri).\n• Öneri 1.10: Tedavi ya da tanısal girişim sırasındaki ağrıda hipnoz sunulabilir (orta; orta).\n• Öneri 1.11–1.12: Kanser cerrahisi ya da girişimlerde akupunktur/akupresür, cerrahi ağrıda müzik terapisi sunulabilir (düşük; zayıf).\n• Öneri 1.13: Palyatif bakım ve hospis döneminde ağrıda masaj sunulabilir (orta; orta).",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Refleksoloji akut cerrahi ağrıda morfinin yerini alacak kanıta sahip değildir.",
-        "B": "YANLIŞ — KİPN'de hidroterapi için güçlü kanıt yoktur; güçlü kanıtlı ajan duloksetindir.",
-        "C": "YANLIŞ — Masaj palyatif bakımda güvenle önerilen bir yöntemdir.",
-        "D": "DOĞRU — Aromataz inhibitörü artraljisinde akupunktur orta kanıt ve güçlü öneriyle önerilir.",
-        "E": "YANLIŞ — Klinik hipnoz prosedürel ağrı ve anksiyetede kanıta dayalı olarak desteklenir."
+        "A": "YANLIŞ — Refleksoloji sistemik tedavi sırasındaki ağrı için 'sunulabilir'; cerrahi ağrıda öneriler akupunktur/akupresür ve müzik terapisidir (düşük kanıt), hiçbiri morfinin yerine geçmez.",
+        "B": "YANLIŞ — KİPN için kılavuzun önerileri akupunktur ve refleksoloji/akupresürdür (düşük kanıt, zayıf öneri); hidroterapi birinci basamak değildir.",
+        "C": "YANLIŞ — Palyatif bakım ve hospiste ağrıda masaj sunulabilir (orta kanıt, orta öneri).",
+        "D": "DOĞRU — Öneri 1.1: AI'ya bağlı eklem ağrısında akupunktur sunulmalıdır (kanıt orta, öneri orta).",
+        "E": "YANLIŞ — Girişim sırasındaki ağrıda hipnoz sunulabilir (kanıt orta, öneri orta)."
       },
       "etiketler": [
         "onkoloji",
@@ -701,7 +701,12 @@
         "SIO-ASCO"
       ],
       "zorluk": "kolay",
-      "kaynak": "UpToDate — Rehabilitative and integrative therapies for pain in patients with cancer; SIO-ASCO Guideline 2022"
+      "kaynak": "UpToDate — Rehabilitative and integrative therapies for pain in patients with cancer (son güncelleme 2 Nis 2024); ASCO/SIO kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate tablo: 'Recommendation 1.1. Acupuncture should be offered to patients experiencing AI-related joint pain in breast cancer (… Evidence quality: Intermediate; Strength of recommendation: Moderate)'; 1.4, 1.8–1.13",
+        "yontem": "kaynağın kendi metnine karşı okundu; doğru şık 'güçlü öneri' diyordu, kaynakta öneri gücü ORTA — şık metni düzeltildi; kaynakta olmayan 'KİPN'de güçlü kanıtlı tek ajan duloksetin' ve 'sitedeki' paragrafı çıkarıldı"
+      }
     },
     {
       "id": "s21",
@@ -714,14 +719,14 @@
         "E": "Uzun etkili enjektabl buprenorfin kesildikten sonra ilacın plazma ve idrarda saptanma süresi en fazla 24 saattir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Geleneksel indüksiyonda buprenorfin, hasta objektif olarak hafif-orta yoksunluğa girdiğinde (COWS en az 5–12) başlanır. Böylece reseptörden sökülecek tam agonist kalmaz ve presipite yoksunluk önlenir.",
-      "aciklama_detay": "Buprenorfin mü-opioid reseptörlerinde yüksek afiniteli bir parsiyel agonisttir. Vücutta tam agonist opioidler (morfin, oksikodon, fentanil) varken verilirse onları reseptörden hızla söker ve şiddetli presipite yoksunluğa yol açar. Bu nedenle geleneksel indüksiyonda hastanın tam agonistten uzak kalıp hafif-orta yoksunluğa girmesi şarttır. Bu durum objektif olarak COWS skorunun 5–12 ya da üzerinde olmasıyla belgelenir.\n\nCOWS (Klinik Opiat Yoksunluk Ölçeği) hem subjektif hem objektif bulguları puanlar: nabız, terleme, pupil çapı, kemik/eklem ağrısı, rinore/lakrimasyon, GİS huzursuzluğu, tremor, esneme, anksiyete ve piloereksiyon.\n\nYoksunluk gelişmeden (COWS <5) verilen buprenorfin masif presipite yoksunluk krizini tetikler. Bu durum yalnızca mikro-indüksiyon (Bern) tekniğinde çok küçük dozlarla aşılır. Sitedeki Buprenorfin Rotasyonu sayfasına göre mikro-indüksiyonda tam agonist kesilmeden ve azaltılmadan çok düşük doz buprenorfin eklenir. Çok küçük dozlar reseptörlerin yalnızca küçük bir bölümünü işgal ettiği için presipite yoksunluk yapmaz. Doz günler içinde artırıldıkça reseptörler kademeli olarak buprenorfinle doyar ve terapötik düzeye ulaşınca tam agonist kesilir.\n\nUzun etkili enjektabl buprenorfin kesildikten sonra dokularda biriken ilacın temizlenmesi uzun sürer; ilaç plazma ve idrarda 12 aya kadar saptanabilir.",
+      "aciklama_kisa": "Buprenorfin mü reseptörüne yüksek afiniteli parsiyel agonisttir; diğer agonistleri reseptörden söker ve yoksunluk başlatabilir. Bu yüzden indüksiyon hafif-orta yoksunlukta yapılır: COWS 5–12 hafif yoksunluğun objektif kanıtıdır.",
+      "aciklama_detay": "UpToDate (Opioid use disorder: Pharmacologic management, son güncelleme 12 Oca 2026):\n\n• Mekanizma: yüksek afiniteli parsiyel agonist olarak diğer agonistleri mü reseptöründen söker ve yoksunluk başlatabilir.\n• Yoksunluğun değerlendirilmesi: başlangıçta terleme, tremor, piloereksiyon, irritabilite ya da esneme gibi erken yoksunluk bulguları gözlenir; Klinik Opiat Yoksunluk Ölçeği (COWS) kullanılır ve COWS 5–12 hafif yoksunluğun objektif kanıtı sayılır. Ölçek dinlenme nabzı gibi gözlenen bulguları içerir.\n• Düşük doz başlangıç (mikrodozlama): tam agonist sürerken sık aralıklı küçük dozlarla (ör. 0,5–1 mg) başlanan bir indüksiyon yöntemidir.\n• Acil servis: agresif indüksiyon (başlangıç 4–8 mg, ≤32 mg'a kadar) yoksunluğu hafifletip buprenorfini kabul etmeyi ve ayaktan tedaviye geçişi kolaylaştırabilir; 391 hastalık seride solunum depresyonu, sedasyon ya da başka ciddi yan etki bildirilmemiştir.\n• Uzun etkili form: en az 4–6 ay kullanılan uzatılmış salımlı buprenorfin kesildikten sonra plazma ve idrar düzeyleri 12 ay ya da daha uzun saptanabilir.",
       "secenekAciklamalari": {
-        "A": "DOĞRU — Geleneksel indüksiyon objektif hafif-orta yoksunlukta (COWS en az 5–12) başlatılır.",
-        "B": "YANLIŞ — Yoksunluk yokken (COWS <5) verilen buprenorfin masif presipite yoksunluğu tetikler; bu ancak mikro-indüksiyonda çok küçük dozlarla aşılır.",
-        "C": "YANLIŞ — COWS nabız, terleme, pupil çapı, tremor ve piloereksiyon gibi objektif bulguları da puanlar.",
-        "D": "YANLIŞ — Kaynakta acil serviste yüksek doz indüksiyonun mortaliteyi ya da tedaviye katılımı olumsuz etkilediğine dair bir bulgu yoktur.",
-        "E": "YANLIŞ — Uzun etkili enjektabl buprenorfin kesildikten sonra plazma ve idrarda 12 aya kadar saptanabilir."
+        "A": "DOĞRU — İndüksiyon hafif-orta yoksunlukta başlatılır; COWS 5–12 hafif yoksunluğun objektif kanıtıdır.",
+        "B": "YANLIŞ — Buprenorfin diğer agonistleri reseptörden söküp yoksunluk başlatabilir; geleneksel indüksiyon yoksunluk bulguları ortaya çıkınca yapılır.",
+        "C": "YANLIŞ — COWS terleme, tremor, piloereksiyon, esneme ve dinlenme nabzı gibi gözlenen bulguları da içerir.",
+        "D": "YANLIŞ — Acil serviste agresif indüksiyon yoksunluğu hafifletip tedaviye geçişi kolaylaştırabilir; 391 hastalık seride ciddi yan etki bildirilmemiştir.",
+        "E": "YANLIŞ — En az 4–6 ay kullanılan uzatılmış salımlı buprenorfin kesildikten sonra plazma ve idrarda 12 ay ya da daha uzun saptanabilir."
       },
       "etiketler": [
         "onkoloji",
@@ -731,57 +736,66 @@
         "presipite yoksunluk"
       ],
       "zorluk": "orta",
-      "kaynak": "UpToDate — Opioid use disorder: Pharmacologic management"
+      "kaynak": "UpToDate — Opioid use disorder: Pharmacologic management (son güncelleme 12 Oca 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate OUD: 'A COWS score of 5 to 12 is considered objective evidence of mild opioid withdrawal'; 'displaces other agonists… potentially precipitates withdrawal'; acil servis 4–8 mg, ≤32 mg, 'No cases of respiratory depression or sedation or other serious adverse events'; XR 'detectable plasma and urine levels… for 12 months or longer'",
+        "yontem": "kaynağın kendi metnine karşı okundu; 'SAMHSA', 'Bern tekniği' ve 'sitedeki Buprenorfin Rotasyonu sayfası' anlatımı çıkarıldı, mikrodozlama kaynak cümlesiyle yazıldı; kaynak yılı eklendi"
+      }
     },
     {
       "id": "s22",
-      "metin": "NCCN Kanser Sağkalımı Kılavuzu, kanser ağrısının multimodal yönetiminde aerobik ve direnç egzersizlerini güçlü biçimde önermektedir.\n\nEgzersizin kanser hastalarında analjezik etkilerinin altında yatan temel hücresel ve nörokimyasal mekanizmalarla ilgili hangisi doğrudur?",
+      "metin": "Erişkin kanser ağrısında farklı egzersiz türlerini (aerobik, orta yoğunlukta sürekli antrenman, yüksek yoğunluklu interval antrenman, direnç, zihin-beden egzersizi ve kapsamlı egzersiz programı) karşılaştıran 2025 sistematik derleme ve ağ meta-analizi yayımlanmıştır.\n\nBu çalışmanın bulgularıyla ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "A": "Terapötik egzersiz pro-inflamatuvar TNF-α düzeyini 100 kat artırarak spinal kordda masif nöroinflamasyon oluşturur.",
-        "B": "Egzersiz, kemoterapi ve radyoterapinin antitümoral etkisini tamamen bloke eder ve ağrı eşiğini düşürür.",
-        "C": "Aerobik egzersizin kanser ağrısı üzerindeki tek etkisi plasebo yanıtıdır; hiçbir fizyolojik veya hümoral değişiklik oluşturmaz.",
-        "D": "Egzersiz sırasında kas dokusundan salınan laktat mü-opioid reseptörlerini kalıcı olarak bloke ederek opioid analjezisini engeller.",
-        "E": "Egzersiz, endojen beta-endorfin, anti-inflamatuvar sitokinler (IL-10, IL-1ra) ve endokanabinoidlerin (anandamid) salınımını artırarak endojen inen ağrı inhibisyon yollarını aktive eder."
+        "A": "NCCN Sağkalım kılavuzu kanser ağrısında farmakolojik olmayan girişimleri önermez; egzersiz yalnızca deneysel bir yöntemdir.",
+        "B": "Ağ meta-analizi yalnızca 5 küçük çalışmaya dayanır ve hiçbir egzersiz türü olağan bakımdan üstün bulunmamıştır.",
+        "C": "Zihin-beden egzersizi ağrı şiddetinde en etkili yöntem bulunmuş, ağrının günlük yaşama etkisini ise azaltmamıştır.",
+        "D": "Kanıt yüksek kaliteli ve kesin bulunmuş; yazarlar ek çalışmaya gerek olmadığı sonucuna varmıştır.",
+        "E": "Kapsamlı egzersiz programı ağrı şiddetini, zihin-beden egzersizi ise ağrının günlük yaşama etkisini (ağrı etkilenimi) azaltmada olağan bakımdan üstün bulunmuştur."
       },
       "dogru": "E",
-      "aciklama_kisa": "Egzersiz endojen opioid, endokanabinoid ve anti-inflamatuvar mediatör salınımını artırır. İnen inhibitör yolları aktive ederek omurilik arka boynuzunda nosiseptif iletimi baskılar.",
-      "aciklama_detay": "Moleküler ve sistematik derleme verilerine göre (Heliyon 2024) aerobik ve direnç egzersizleri, endojen opioid peptitlerin (beta-endorfin, enkefalin), endokanabinoidlerin (anandamid, 2-AG) ve anti-inflamatuvar miyokin/sitokinlerin (IL-10, IL-1ra) sistemik ve santral salınımını uyarır.\n\nBu nörokimyasal salınım, periakuaduktal gri madde (PAG) ve rostral ventromedial medulla (RVM) kaynaklı inen inhibitör yolları aktive eder. Bu yollar omurilik arka boynuzunda nosiseptif iletimi baskılar.\n\nEgzersiz ayrıca pro-inflamatuvar sitokinleri (TNF-α, IL-1β) baskılar ve nöroinflamasyonu hafifletir. Kanser hastalarında yorgunluğu, uyku bozukluğunu ve ağrı krizlerini azaltarak onkolojik tedavilerin tolerabilitesini ve yaşam kalitesini artırır.\n\nSitedeki kanser ağrısı sayfalarına göre egzersiz; akupunktur, bilişsel davranışçı terapi ve fizik tedavi modaliteleriyle birlikte multimodal ağrı şemasına entegre edilmesi gereken entegratif ve rehabilitatif yaklaşımlardandır.",
+      "aciklama_kisa": "41 RKÇ (3537 hasta): kapsamlı egzersiz programı (CEP) ağrı şiddetinde (SMD −1,96; SUCRA %97,9), zihin-beden egzersizi ağrı etkileniminde (SMD −0,65; SUCRA %83,8) olağan bakımdan üstün. Çalışmaların sayısı ve kalitesi sınırlı.",
+      "aciklama_detay": "Wang J ve ark. (J Pain Symptom Manage 2025;69:82) — Bayesçi ağ meta-analizi:\n\n• Kapsam: 41 RKÇ, 3537 kanser ağrılı hasta; altı egzersiz türü (aerobik, orta yoğunlukta sürekli antrenman, yüksek yoğunluklu interval antrenman, direnç, zihin-beden egzersizi, kapsamlı egzersiz programı).\n• Ağrı şiddeti: kapsamlı egzersiz programı olağan bakımdan daha etkili (SMD −1,96; %95 GA −3,47 ile −0,44; SUCRA %97,9).\n• Ağrı etkilenimi: zihin-beden egzersizi olağan bakımdan üstün (SMD −0,65; %95 GA −1,21 ile −0,09; SUCRA %83,8); diğer karşılaştırmalarda anlamlı fark yok.\n• Sınırlılık: dahil edilen çalışmaların sayısı ve kalitesi sınırlı olduğundan sonuçların daha yüksek kaliteli çalışmalarla doğrulanması gerekir.\n• Bağlam: NCCN Sağkalım kılavuzu (2019) kanser ağrısında egzersiz, fizik tedavi, bilişsel davranışçı, psikososyal ve manevi girişimleri önerir. Direnç egzersizinin ağrısı olan ve olmayan kişilerde endojen ağrı inhibisyon mekanizmalarını etkinleştirdiği gösterilmiştir.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Egzersiz pro-inflamatuvar sitokinleri (TNF-α, IL-1β) baskılar ve nöroinflamasyonu hafifletir.",
-        "B": "YANLIŞ — Egzersiz onkolojik tedavilerin tolerabilitesini ve yaşam kalitesini artırır.",
-        "C": "YANLIŞ — Egzersizin analjezik etkisinin endojen opioid, endokanabinoid ve sitokin düzeyinde ölçülebilir nörokimyasal temeli vardır.",
-        "D": "YANLIŞ — Egzersiz endojen opioid sistemini baskılamaz, aksine aktive eder.",
-        "E": "DOĞRU — Endojen opioid, endokanabinoid ve anti-inflamatuvar mediatörler, PAG–RVM kaynaklı inen inhibitör yolları aktive eder."
+        "A": "YANLIŞ — NCCN Sağkalım kılavuzu kanser ağrısında egzersiz dahil farmakolojik olmayan girişimleri önerir.",
+        "B": "YANLIŞ — Analiz 41 RKÇ ve 3537 hastaya dayanır; CEP ve zihin-beden egzersizi olağan bakımdan üstün bulunmuştur.",
+        "C": "YANLIŞ — Ağrı şiddetinde en etkili CEP'tir; zihin-beden egzersizi ağrı etkileniminde üstün bulunmuştur.",
+        "D": "YANLIŞ — Yazarlar çalışmaların sayısı ve kalitesinin sınırlı olduğunu, sonuçların doğrulanması gerektiğini belirtir.",
+        "E": "DOĞRU — CEP ağrı şiddetinde (SMD −1,96), zihin-beden egzersizi ağrı etkileniminde (SMD −0,65) olağan bakımdan üstündür."
       },
       "etiketler": [
-        "onkoloji",
-        "kanser ağrısı",
-        "egzersiz",
-        "endojen opioid",
-        "inen inhibisyon"
+        "Egzersiz",
+        "Ağ meta-analizi",
+        "Entegratif tedavi",
+        "Kanser ağrısı"
       ],
       "zorluk": "kolay",
-      "kaynak": "Effects of Exercise in Adults With Cancer Pain — Heliyon 2024; NCCN Survivorship Guidelines"
+      "kaynak": "Wang J, Lv M, Li H ve ark. Effects of Exercise in Adults With Cancer Pain: A Systematic Review and Network Meta-Analysis. J Pain Symptom Manage 2025;69:82",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "JPSM 2025 özet: 'Forty-one studies… 3537 patients'; 'CEP… [SMD = -1.96…] (SUCRA = 97.9%)'; 'Mind-body exercise… pain interference [SMD = -0.65…] (SUCRA = 83.8%)'; 'limited number and quality of the included studies'; NCCN Survivorship 2019 önerisi",
+        "yontem": "kaynağın kendi metnine karşı okundu; künye yanlıştı (Heliyon 2024 değil JPSM 2025) ve doğru şıktaki beta-endorfin/IL-10/anandamid/PAG–RVM mekanizmaları kaynakta yoktu — soru kaynağın bulgularıyla yeniden yazıldı"
+      }
     },
     {
       "id": "s23",
       "metin": "Meme kanseri nedeniyle aksiller lenf nodu diseksiyonu ve radyoterapi öyküsü olan 65 yaşında kadın hastanın ipsilateral kolunda 5 yıldır stabil seyreden hafif lenfödem var. Son 3 haftada aynı kolda ani başlayan ve hızla ilerleyen şiddetli ağrı, morumsu nodüler cilt lezyonları ve nöropatik yanma yakınmasıyla başvuruyor.\n\nLenfödemli bir ekstremitede yeni gelişen şiddetli/progresif ağrıda öncelikli yaklaşım ve şüphelenilmesi gereken nadir sekonder malignite hangisidir?",
       "secenekler": {
         "A": "Ağrı lenfödemin doğal seyridir; tetkik gerekmez, yalnızca lenfatik masaj artırılmalıdır.",
-        "B": "Tablo derhal tümör nüksü, derin doku enfeksiyonu veya kronik lenfödem zemininde gelişen nadir bir anjiyosarkom olan Stewart-Treves sendromu açısından yeniden değerlendirilmeli; görüntüleme ve biyopsi yapılmalıdır.",
+        "B": "Yeni başlayan şiddetli ya da ilerleyici ağrı tümör nüksü, enfeksiyon ya da ikincil bir malignite (ör. kronik lenfödem zemininde gelişen anjiyosarkom: Stewart-Treves sendromu) düşündürür ve hasta yeniden değerlendirilmelidir.",
         "C": "Derhal yüksek doz IV kortikosteroid verilip tüm klinik takipler sonlandırılmalıdır.",
         "D": "Bu tablo tipik bir brakiyal pleksus avülsiyonudur; elektromiyografi yapılmadan kol cerrahi olarak ampute edilmelidir.",
         "E": "Lenfödem zeminindeki ağrılar yalnızca psikojeniktir; antidepresan başlanıp hasta eve gönderilmelidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Kronik lenfödemli ekstremitede yeni, şiddetli ve progresif ağrı alarm bulgusudur. Tümör nüksü, ağır enfeksiyon ve Stewart-Treves anjiyosarkomu araştırılır; görüntüleme ve biyopsi gerekir.",
-      "aciklama_detay": "UpToDate'in kanser ağrısına genel bakış kaynağına göre kronik lenfödemli bir ekstremitede yeni başlayan, şiddetli ya da progresif ağrı bir alarm bulgusudur (kırmızı bayrak). Bu tablo şunları düşündürmelidir:\n1. Bölgesel tümör nüksü ya da metastatik pleksus basısı,\n2. Ağır doku enfeksiyonu (selülit/lenfanjit),\n3. Uzun süreli kronik lenfödem zemininde gelişen ve mortalitesi yüksek kutanöz anjiyosarkom: Stewart-Treves sendromu.\n\nAcil radyolojik değerlendirme (MRG/USG) ve şüpheli lezyonlardan biyopsi yapılmalıdır. Bu vakadaki morumsu nodüler cilt lezyonları biyopsi gerektiren bulgulardır. Ağrının lenfödemin doğal seyri sayılıp geçiştirilmesi hayati tanıları geciktirir.\n\nSitedeki kanser ağrısı sayfalarındaki genel ilke de aynıdır: akut ya da kontrolsüz şiddetli ağrıyla başvuran hastada, analjezik titrasyonundan önce ya da onunla eş zamanlı olarak altta yatan acil nedenler (nöral doku tehdidi, enfeksiyon, tromboembolik olaylar) dışlanmalıdır.",
+      "aciklama_kisa": "Lenfödemli ekstremitede yeni başlayan şiddetli ya da ilerleyici ağrı tümör nüksü, enfeksiyon ya da ikincil malignite (ör. Stewart-Treves sendromu) düşündürür ve yeniden değerlendirme gerektirir.",
+      "aciklama_detay": "UpToDate (Overview of cancer pain: General principles of management and pain syndromes, son güncelleme 9 Tem 2025):\n\n• Lenfödem meme ya da omuza veya pelvise radyoterapiden sonra gelişebilir; en sık belirtiler ağırlık hissi, cilt değişiklikleri ve rahatsızlık ya da ağrıdır.\n• Bazı hastalarda pleksusta gerilme hasarı ya da sinir sıkışma sendromları gelişir ve nöropatik ağrıya yol açar.\n• Lenfödemli bir ekstremitede YENİ başlayan şiddetli ya da ilerleyici ağrı tümör nüksü, enfeksiyon ya da ikincil bir malignite (ör. Stewart-Treves sendromu) düşündürür ve yeniden değerlendirme gerektirir.\n• Neoplastik ile radyasyona bağlı brakiyal pleksopati ayrımı belirti, bulgu ve elektrodiyagnostik bulgularla düşünülür; görüntülemeyle, bazen biyopsiyle doğrulanır. Radyasyona bağlı pleksopati genellikle neoplastik pleksopatiden daha az ağrılıdır.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Yeni, şiddetli ya da progresif ağrı lenfödemin doğal seyri değil, alarm bulgusudur.",
-        "B": "DOĞRU — Nüks/pleksus basısı, ağır enfeksiyon ve Stewart-Treves sendromu araştırılır; görüntüleme ve biyopsi yapılır.",
-        "C": "YANLIŞ — Tanı konmadan steroid verilip izlemin sonlandırılması hayati tanıları geciktirir.",
-        "D": "YANLIŞ — Tablo tanısal değerlendirme gerektirir; tanı konmadan amputasyon kabul edilemez.",
-        "E": "YANLIŞ — Organik nedenler dışlanmadan ağrıyı psikojenik kabul etmek tanı gecikmesine yol açar."
+        "A": "YANLIŞ — Yeni başlayan şiddetli ya da ilerleyici ağrı lenfödemin doğal seyri sayılmaz; yeniden değerlendirme gerektirir.",
+        "B": "DOĞRU — Tümör nüksü, enfeksiyon ya da ikincil malignite (Stewart-Treves) düşündürür; yeniden değerlendirme gerekir.",
+        "C": "YANLIŞ — Tablo nüks, enfeksiyon ya da ikincil malignite açısından yeniden değerlendirme gerektirir; izlemi sonlandırmak tanıyı geciktirir.",
+        "D": "YANLIŞ — Brakiyal pleksopati belirti, bulgu ve elektrodiyagnostik bulgularla düşünülür, görüntülemeyle ya da biyopsiyle doğrulanır; tanısız girişim yapılmaz.",
+        "E": "YANLIŞ — Kaynak bu tabloyu organik nedenler (nüks, enfeksiyon, ikincil malignite) açısından yeniden değerlendirmeyi ister."
       },
       "etiketler": [
         "onkoloji",
@@ -792,7 +806,12 @@
         "brakiyal pleksopati"
       ],
       "zorluk": "kolay",
-      "kaynak": "UpToDate — Overview of cancer pain: General principles of management and pain syndromes"
+      "kaynak": "UpToDate — Overview of cancer pain: General principles of management and pain syndromes (son güncelleme 9 Tem 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate: 'The new onset of severe or progressive pain in a lymphedematous limb suggests tumor recurrence, infection, or a secondary malignancy (eg, Stewart-Treves syndrome) and requires re-evaluation'; pleksopati tanısı 'confirmed by imaging, or in some cases, by biopsy'",
+        "yontem": "kaynağın kendi metnine karşı okundu; doğru şıktaki 'görüntüleme ve biyopsi yapılmalıdır' kaynakta 'yeniden değerlendirme' — şık kaynak cümlesine çekildi; 'metastatik pleksus basısı', 'MRG/USG' ve 'sitedeki' paragrafı çıkarıldı; kaynak yılı eklendi"
+      }
     },
     {
       "id": "s24",
@@ -805,14 +824,14 @@
         "E": "Akut ağrıda buprenorfin kesilip hastaya yalnızca yüksek doz oral parasetamol verilmelidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Güncel yaklaşım buprenorfini KESMEMEKTİR. İdame sürdürülür, akut ağrı için üzerine titre edilmiş tam agonist ve multimodal analjezi eklenir.",
-      "aciklama_detay": "Yakın zamana kadar buprenorfin alan hastada akut ağrının tedavi edilemeyeceği yönünde yanlış bir klinik varsayım vardı. Güncel kanıtlar ve rehberler, akut cerrahi ya da travmatik ağrı geliştiğinde buprenorfinin KESİLMEDEN sürdürülmesini önerir.\n\nBuprenorfin reseptörlerin tamamını doyurmaz. İdame sürdürülürken üzerine eklenen kısa etkili tam agonistler (IV morfin, fentanil vb.) ek reseptör aktivasyonu sağlayarak etkili analjezi oluşturur. Sitedeki Buprenorfin Rotasyonu sayfasına göre buprenorfinin yüksek afinitesi, uygun dozdaki tam agonistin analjezik yanıtını engellemez. Aynı ilke buprenorfin idamesindeki kanser hastasının kırılma ağrısı için de geçerlidir.\n\nPerioperatif dönem: Cerrahiye giden ya da hastaneye yatırılan, buprenorfin kullanan hastalarda (opioid kullanım bozukluğu öyküsü olanlar dahil) buprenorfinin sürdürülmesi önerilir. Sürdürülen hastalarda postoperatif toplam opioid ihtiyacının ve nüks riskinin azaldığı gösterilmiştir.\n\nDiğer seçenekler:\n• Buprenorfini kesmek hastayı akut yoksunluğa ve kontrolsüz ağrı krizine sokar.\n• Rejyonal ve nöroaksiyel bloklar (epidural, sinir blokları) buprenorfin kullanan hastalarda son derece etkili ve önerilen multimodal bileşenlerdir.",
+      "aciklama_kisa": "Buprenorfin diğer uzun etkili opioidler gibi sürdürülür. Tam agonistler buprenorfin alan hastada ağrıyı başarıyla tedavi eder; tipik dozlarla başlanıp etkiye göre artırılır, multimodal yaklaşım kullanılır.",
+      "aciklama_detay": "ClinicalKey — Acute Pain Management in Adults (güncelleme 19 Nis 2024):\n\n• Buprenorfin ürünleri, alımında belirgin bir kesinti (48–72 saat) olmadıkça diğer uzun etkili opioidler gibi sürdürülür. Opioid kullanım bozukluğu için buprenorfin alanlarda, bağımlılığın dengesinin bozulmasını önlemek için ilaç sürdürülmelidir.\n• Önceki varsayımların aksine buprenorfin alan hastada ağrı yeterince tedavi edilebilir: her hastada olduğu gibi multimodal yaklaşım kullanılır, tam agonist opioidler başarıyla kullanılabilir; tipik dozlarla başlanıp opioid-toleran hastada olduğu gibi etkiye göre artırılır.\n• Yüksek doz buprenorfin alan ve buprenorfin altında postoperatif ağrısı zor kontrol edilmiş hastalarda, mü reseptörü kullanılabilirliğini artırmak için doz günde 16 mg ya da altına indirilebilir; dozu 6–8 saatte bir bölmek analjezik pencereden daha iyi yararlanır.\n• Son dozdan 48–72 saatten uzun süre geçmiş ve tam agonist verilmişse orta-yüksek doz buprenorfine dönüş yoksunluk başlatabilir; yeniden indüksiyon ya da mikroindüksiyon gerekir.\n• Bölgesel anestezi (özellikle epidural ya da periferik sinir kateterleri) için anestezi ya da akut ağrı ekibine danışılır.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Buprenorfini kesmek akut yoksunluk ve kontrolsüz ağrı krizine yol açar. Tam agonistler buprenorfin üzerine etkili analjezi sağlar.",
-        "B": "DOĞRU — Buprenorfin sürdürülür, akut ağrı için titre edilmiş tam agonist ve multimodal analjezi eklenir.",
-        "C": "YANLIŞ — Rejyonal ve nöroaksiyel bloklar bu hastalarda etkili ve önerilen bileşenlerdir.",
-        "D": "YANLIŞ — Buprenorfin sürdürülmelidir; nalokson ile 'temizleme' bir tedavi stratejisi değildir ve yoksunluk tetikler.",
-        "E": "YANLIŞ — Buprenorfinin kesilmesi yoksunluğa yol açar ve tek başına parasetamol şiddetli postoperatif ağrıda yetersizdir."
+        "A": "YANLIŞ — Buprenorfin sürdürülür; tam agonistler buprenorfin alan hastada ağrıyı başarıyla tedavi edebilir.",
+        "B": "DOĞRU — Buprenorfin diğer uzun etkili opioidler gibi sürdürülür; tam agonistler tipik dozla başlanıp etkiye göre artırılır, multimodal yaklaşım kullanılır.",
+        "C": "YANLIŞ — Kaynak bölgesel anestezi (epidural ya da periferik sinir kateterleri) için anestezi/akut ağrı ekibine danışılmasını önerir.",
+        "D": "YANLIŞ — Önerilen yaklaşım buprenorfinin sürdürülmesidir; nalokson bir analjezi stratejisi değildir.",
+        "E": "YANLIŞ — Buprenorfin sürdürülür; şiddetli ağrıda tam agonistlerle multimodal analjezi kullanılır."
       },
       "etiketler": [
         "onkoloji",
@@ -822,27 +841,32 @@
         "multimodal analjezi"
       ],
       "zorluk": "orta",
-      "kaynak": "ClinicalKey — Pain Management in the Critically Ill Adult Patient; Acute Pain Management in Adults"
+      "kaynak": "ClinicalKey — Acute Pain Management in Adults (güncelleme 19 Nis 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ClinicalKey: 'Buprenorphine products should be continued similarly to any other long-acting opioid, unless there has been a significant disruption… (48-72 hours)'; 'Full agonist opioids can be successfully used to treat pain'; 'Start at typical doses and increase based on effect'; '≤16 mg per day'; bölgesel anestezi danışması",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta olmayan 'toplam opioid ihtiyacı ve nüks azalır', 'sitedeki Buprenorfin Rotasyonu sayfası' ve kanser kırılma ağrısı genellemesi çıkarıldı; kaynak tek dosyaya indirildi ve yılı eklendi"
+      }
     },
     {
       "id": "s25",
       "metin": "Buprenorfin, moleküler yapısı ve reseptör etkileşim profiliyle klasik tam agonist opioidlerden (morfin, oksikodon, fentanil) ayrılan sentetik bir ajandır.\n\nBuprenorfinin reseptör düzeyindeki etki mekanizmaları ve klinik yansımalarıyla ilgili hangisi YANLIŞTIR?",
       "secenekler": {
-        "A": "Mü-opioid reseptöründe parsiyel agonist, delta ve kappa reseptörlerinde antagonist, NOP (nosiseptin) reseptöründe zayıf parsiyel agonisttir.",
-        "B": "Yüksek lipofilitesi ve belirgin reseptör afinitesi nedeniyle analjezik potensi morfinden çok daha yüksektir.",
-        "C": "Oddi sfinkteri tonusunu artırıcı etkisi morfine göre çok daha belirgindir; bu nedenle biliyer kolikte kesinlikle kontrendikedir.",
-        "D": "Solunum depresyonunda tavan etkisi (ceiling effect) bulunduğu için yüksek dozlarda dahi ölümcül apne riski tam agonistlere göre belirgin şekilde düşüktür.",
-        "E": "Schedule II opioidlere göre daha az kötüye kullanım potansiyeline sahip olup ABD'de Schedule III sınıfındadır."
+        "A": "Mü reseptöründe parsiyel agonist, delta ve kappa reseptörlerinde antagonisttir.",
+        "B": "Farmakokinetiği nedeniyle böbrek yetmezliği olan kanser ağrılı hastalarda özellikle uygun olabilir.",
+        "C": "Oddi sfinkteri tonusunu morfinden çok daha belirgin artırır; bu nedenle biliyer kolikte kesinlikle kontrendikedir.",
+        "D": "Solunum depresyonunda tavan etkisi vardır.",
+        "E": "Diğer mü agonistlerine göre kötüye kullanım potansiyeli düşüktür; analjezik tolerans ve konstipasyon daha azdır."
       },
       "dogru": "C",
-      "aciklama_kisa": "Buprenorfinin Oddi sfinkteri tonusuna etkisi tam agonistlerden DAHA AZDIR. Pankreatobiliyer ağrıda kontrendike değildir. Diğer ifadeler buprenorfinin farmakolojisini doğru tanımlar.",
-      "aciklama_detay": "Buprenorfinin önemli klinik avantajlarından biri, Oddi sfinkteri tonusu üzerindeki olumsuz etkisinin morfin ve diğer tam agonistlere göre belirgin derecede az olmasıdır. Bu nedenle pankreatobiliyer ağrılarda ve biliyer spazmda güvenle kullanılabilir; kontrendike değildir.\n\nDoğru ifadelerin dayanağı (kaynak ve sitedeki Buprenorfin Rotasyonu sayfası):\n• Reseptör profili: Mü reseptöründe yüksek afiniteli ama düşük intrinsik aktiviteli parsiyel agonist, kappa ve delta reseptörlerinde antagonisttir. Mü reseptörüne morfinden çok daha yüksek afiniteyle bağlanır.\n• Tavan etkisi: Solunum depresyonunda belirgin tavan etkisi vardır; yüksek dozlarda bile ölümcül apne riski belirgin düşüktür. Analjezide ise klinik olarak anlamlı bir tavan etkisi gözlenmez.\n• Kötüye kullanım: Bağımlılık ve kötüye kullanım riski tam agonistlerden düşüktür; ABD'de Schedule III sınıfındadır.\n• Diğer avantajlar: Tam agonistlere göre daha az analjezik tolerans, konstipasyon, sedasyon ve bilişsel bozukluk yapar. Metabolitleri büyük oranda safra/feçesle atıldığı için böbrek yetmezliğinde doz ayarı gerektirmez.\n• Kardiyak güvenlik: Metadona göre anlamlı QTc uzaması ve Torsades riski belirgin düşüktür. Yine de FDA etiketine göre transdermal formda 20 mcg/saat, bukkal formda 900 mcg/12 saat aşılmamalıdır.",
+      "aciklama_kisa": "NCCN 2025: buprenorfinin Oddi sfinkterine ETKİSİ YOKTUR. Kötüye kullanım potansiyeli, analjezik tolerans ve konstipasyon daha azdır; solunum depresyonunda tavan etkisi vardır; böbrek yetmezliğinde özellikle uygun olabilir.",
+      "aciklama_detay": "NCCN Adult Cancer Pain, Sürüm 2.2025 (JNCCN 2025;23[7]):\n\n• Buprenorfinin diğer opioidlere göre olası üstünlükleri: kötüye kullanım potansiyelinin düşük olması, daha az analjezik tolerans ve daha az konstipasyon; Oddi sfinkterine etkisi yoktur.\n• Solunum depresyonunda tavan etkisi vardır; daha az bilişsel bozulma ve fiziksel bağımlılık, daha hafif yoksunluk belirtileri yapabilir.\n• Farmakokinetiği nedeniyle böbrek yetmezliği olan kanser ağrılı hastalarda özellikle uygun olabilir.\n• Parsiyel mü agonisti olduğundan yüksek doz opioid alan kişiye verilirse yoksunluk başlatabilir. FDA, QTc kaygısıyla transdermal dozu en fazla 20 mcg/saat ile sınırlamayı önerir.\n\nReseptör profili (ClinicalKey — Opioids for Cancer Pain): buprenorfin parsiyel mü agonisti ve delta ile kappa antagonistidir.",
       "secenekAciklamalari": {
-        "A": "DOĞRU İFADE — Mü reseptöründe parsiyel agonist; kappa ve delta reseptörlerinde antagonist.",
-        "B": "DOĞRU İFADE — Mü reseptörüne morfinden çok daha yüksek afiniteyle bağlanır ve yüksek lipofiliktir.",
-        "C": "YANLIŞ İFADE (cevap) — Oddi sfinkteri tonusuna etkisi tam agonistlerden AZDIR; biliyer ağrıda kontrendike değildir.",
-        "D": "DOĞRU İFADE — Solunum depresyonunda tavan etkisi vardır; ölümcül apne riski belirgin düşüktür.",
-        "E": "DOĞRU İFADE — Kötüye kullanım riski tam agonistlerden düşüktür; ABD'de Schedule III sınıfındadır."
+        "A": "DOĞRU İFADE — Parsiyel mü agonisti, delta ve kappa antagonistidir.",
+        "B": "DOĞRU İFADE — Farmakokinetiği nedeniyle böbrek yetmezliğinde özellikle uygun olabilir.",
+        "C": "YANLIŞ İFADE (cevap) — NCCN 2025'e göre buprenorfinin Oddi sfinkterine etkisi yoktur.",
+        "D": "DOĞRU İFADE — Solunum depresyonunda tavan etkisi vardır.",
+        "E": "DOĞRU İFADE — Kötüye kullanım potansiyeli düşük, analjezik tolerans ve konstipasyon daha azdır."
       },
       "etiketler": [
         "onkoloji",
@@ -852,7 +876,12 @@
         "tavan etkisi"
       ],
       "zorluk": "kolay",
-      "kaynak": "Chapter 6 — Opioids: Buprenorphine Pharmacodynamics & Tapering Protocols"
+      "kaynak": "NCCN Clinical Practice Guidelines: Adult Cancer Pain, Version 2.2025. J Natl Compr Canc Netw 2025;23(7); ClinicalKey — Opioids for Cancer Pain",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "NCCN 2025: 'lower potential for misuse, less analgesic tolerance, and less constipation… with no effects on the sphincter of Oddi'; 'ceiling effect on respiratory depression'; 'especially appropriate… renal impairment'; ClinicalKey: 'partial mu-agonist and delta- and kappa-antagonist'",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta bulunmayan NOP agonizması, 'morfinden yüksek potens', Schedule III ve 'Chapter 6' künyesi çıkarıldı; şıklar NCCN cümleleriyle yeniden kuruldu, cevap C korundu"
+      }
     }
   ]
 }
