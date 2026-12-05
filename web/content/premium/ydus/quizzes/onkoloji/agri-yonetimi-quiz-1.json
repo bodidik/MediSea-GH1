@@ -368,23 +368,23 @@
     },
     {
       "id": "s13",
-      "metin": "Mide kanseri ve yaygın kemik metastazı olan 52 yaşında erkek hastada uyluk ve pelviste kemik yıkımına bağlı şiddetli künt ağrının yanı sıra bacağa yayılan, elektrik çarpması benzeri saplayıcı nöropatik ağrı ve belirgin anksiyete var. Opioid tedavisine koanaljezik eklenmesi planlanıyor.\n\nMide kanseri kemik metastazına bağlı refrakter ağrı yönetimi literatürü ışığında hangisi en doğrudur?",
+      "metin": "Mide kanseri ve yaygın kemik metastazı olan 52 yaşında erkek hastada uyluk ve pelviste kemik yıkımına bağlı şiddetli künt ağrının yanı sıra bacağa yayılan, elektrik çarpması benzeri saplayıcı nöropatik ağrı ve belirgin anksiyete var. Opioid tedavisine koanaljezik eklenmesi planlanıyor.\n\nBu hastanın ağrı tedavisiyle ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "A": "Kemik metastazı ağrısında inflamatuvar ve osteoklastik süreci baskılamak için selektif COX-2 inhibitörü (selekoksib) eklenmesi opioid ihtiyacını ve yan etkilerini azaltmada etkilidir.",
+        "A": "Selekoksib kemik metastazı ağrısında yalnızca ateş düşürücü etki gösterir; opioid doz artışına bağlı yan etkileri etkilemez.",
         "B": "Kemik metastazında tek başına morfin tüm nöropatik ve somatik bileşenleri tamamen çözer; koanaljeziğe gerek yoktur.",
-        "C": "Nöropatik saplayıcı ağrı ve anksiyetesi olan bu hastada presinaptik kalsiyum kanallarını etkileyen gabapentinoidlerin (gabapentin/pregabalin) duygudurum düzenleyici koanaljeziklerle kombinasyonu multimodal fayda sağlar.",
-        "D": "Mide kanserli hastalarda tüm NSAİİ ve COX-2 inhibitörleri gastrointestinal kanama riski nedeniyle evrensel olarak kontrendikedir.",
-        "E": "Hem A hem C doğrudur."
+        "C": "Gabapentinin opioidlerle ciddi ilaç etkileşimi olduğundan bu hastada kullanılmamalıdır.",
+        "D": "Doksepin gibi bir trisiklik antidepresanın opioidle (ör. sufentanil) birlikte kullanımı serotonin sendromu riski taşımaz.",
+        "E": "Ağrı karma tiptedir; farklı mekanizmalı ilaçlar birleştirilir: inflamatuvar bileşene selekoksib, nöropatik bileşene voltaja bağımlı kalsiyum kanalının α2δ alt birimine bağlanan gabapentin eklenir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Kemik metastazı ağrısı nosiseptif-inflamatuvar ve nöropatik bileşenler içerdiği için multimodal tedavi gerekir. Selekoksib inflamatuvar bileşeni, gabapentinoid ise nöropatik bileşeni hedefler.",
-      "aciklama_detay": "Mide kanseri kemik metastazlarında ağrı hem nosiseptif/inflamatuvar (kemik yıkımı, prostaglandin artışı) hem de nöropatik (sinir invazyonu/basısı) mekanizmalar içerir. Bu yüzden iki bileşen ayrı ayrı hedeflenir:\n\n1. Selekoksib (COX-2 inhibitörü): Kemik metastazı alanındaki PGE2 sentezini ve osteoklastik aktiviteyi baskılayarak opioid doz artışını ve opioid yan etkilerini azaltır.\n2. Gabapentinoidler (gabapentin/pregabalin): Voltaj kapılı kalsiyum kanallarının α2δ alt birimine bağlanarak nöropatik saplayıcı ağrıyı kontrol altına alır. Eş zamanlı anksiyetesi olan hastada antidepresan/gabapentinoid kombinasyonu hem ağrıyı hem psikolojik stresi modüle eder.\n\nSitedeki kanser ağrısı sayfalarına göre kanserin neden olduğu kemik ağrısında (CIBP) mekanizma karmaşıktır. NSAİİ'ler, kortikosteroidler (deksametazon; inflamasyonu ve periostal ödemi azaltır), bisfosfonatlar (zoledronik asit) ve denosumab kombinasyon halinde kullanılır. Ağrılı kemik metastazlarında tek ya da fraksiyone palyatif radyoterapi analjezinin temel taşlarındandır. Nöropatik bileşende birinci basamak gabapentinoidler ve SNRI'lar (duloksetin) yer alır.\n\nNSAİİ'ler böbrek veya GİS kontrendikasyonu yoksa kullanılır. Mide kanserinde bu kontrendikasyonlar bireysel olarak değerlendirilir; evrensel bir yasak yoktur.",
+      "aciklama_kisa": "Kemik metastazı ağrısı nosiseptif, inflamatuvar ve nöropatik özellikleri birlikte taşıyan karma ağrıdır; farklı mekanizmalı ilaçlarla kombine tedavi gerekir. Selekoksib inflamatuvar bileşeni, gabapentin nöropatik bileşeni hedefler.",
+      "aciklama_detay": "Wang ve ark. (Medicine 2024, mide kanseri kemik metastazı olgusu ve literatür derlemesi): kemik metastazı ağrısı anormal kemik metabolizması, çevre doku mikroçevresindeki değişiklikler, nosiseptör aktivasyonu, sinir basısı ve tümör büyümesinin yol açtığı hasarı içerir; bu nedenle sıklıkla nosiseptif, inflamatuvar ve nöropatik özellikleri olan karma ağrıdır ve farklı mekanizmalı ilaçlarla kombine analjezi gerektirir.\n\nSelekoksib COX-2'yi seçici olarak inhibe ederek inflamatuvar prostaglandin yapımını önler. Klinik çalışmalarda diklofenak ya da selekoksibin opioidlerle birlikte kemik metastazı ağrısını belirgin biçimde kontrol ettiği ve selekoksibin opioid doz artışına bağlı yan etkileri hafiflettiği gösterilmiştir.\n\nNöropatik ağrıda kılavuzlar trisiklik antidepresanları ve antikonvülzanları birinci basamak önerir; antikonvülzanlar özellikle yırtılır, elektrik çarpması benzeri ve yanıcı ağrıda kullanılır. Bu öneriler daha çok kanser dışı nöropatik ağrı verisine dayanır. Gabapentinin etkisi presinaptik voltaja bağımlı kalsiyum kanallarının α2δ alt biriminin antagonizmasıyla açıklanır; bilinen ilaç etkileşimi yoktur ve iyi tolere edilir. Olguda ağrı özellikleri ve anksiyete nedeniyle gabapentin ve doksepin eklenmiştir.\n\nUyarı: Opioidler, özellikle başka serotonerjik ilaçlarla birlikte serotonin toksisitesine yol açabilir (FDA 2016). Olguda sufentanil ve doksepinle serotonin sendromu gelişmiş, iki ilaç kesilmiştir.",
       "secenekAciklamalari": {
-        "A": "DOĞRU — Selekoksib PGE2 ve osteoklastik aktiviteyi baskılayarak opioid ihtiyacını ve yan etkilerini azaltır. Ancak E daha kapsamlıdır.",
-        "B": "YANLIŞ — Ağrı karma mekanizmalıdır; koanaljezikler multimodal tedavinin parçasıdır.",
-        "C": "DOĞRU — Gabapentinoidler α2δ alt birimi üzerinden nöropatik ağrıyı azaltır; anksiyetede ek yarar sağlar. Ancak E daha kapsamlıdır.",
-        "D": "YANLIŞ — NSAİİ'ler böbrek/GİS kontrendikasyonu yoksa kullanılır; evrensel bir kontrendikasyon yoktur.",
-        "E": "DOĞRU (cevap) — A ve C birlikte karma kemik metastazı ağrısının iki bileşenini hedefleyen multimodal yaklaşımı tanımlar."
+        "A": "YANLIS — Selekoksib COX-2 inhibisyonuyla inflamatuvar prostaglandin yapımını önler ve analjezik etki gösterir; opioid doz artışına bağlı yan etkileri hafiflettiği gösterilmiştir.",
+        "B": "YANLIS — Kemik metastazı ağrısı karma tiptedir ve farklı mekanizmalı ilaçlarla kombine tedavi gerektirir.",
+        "C": "YANLIS — Kaynağa göre gabapentinin bilinen ilaç etkileşimi yoktur ve iyi tolere edilir.",
+        "D": "YANLIS — Opioidler başka serotonerjik ilaçlarla birlikte serotonin toksisitesine yol açabilir; olguda sufentanil ve doksepinle serotonin sendromu gelişmiştir.",
+        "E": "DOGRU — Karma ağrıda farklı mekanizmalı ilaçlar birleştirilir: selekoksib inflamatuvar bileşeni, α2δ alt birimine bağlanan gabapentin nöropatik bileşeni hedefler."
       },
       "etiketler": [
         "onkoloji",
@@ -395,7 +395,12 @@
         "multimodal analjezi"
       ],
       "zorluk": "orta",
-      "kaynak": "Analgesic treatment for refractory cancer pain caused by gastric cancer bone metastasis"
+      "kaynak": "Wang D, Jiang T, Zheng L ve ark. Analgesic treatment for refractory cancer pain caused by gastric cancer bone metastasis: a case report and literature review. Medicine 2024;103(28)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Wang ve ark. 2024: 'bone metastasis-associated cancer pain often manifests as a mixed pain type… requiring combined analgesic treatment with drugs with different mechanisms'; selekoksib COX-2, opioid yan etkilerini hafifletir; gabapentin α2δ antagonizması, 'no known drug-drug interactions'; opioid + serotonerjik ilaç → serotonin sendromu (sufentanil + doksepin)",
+        "yontem": "kaynağın kendi metnine karşı okundu; 'Hem A hem C doğrudur' biçimi iki şıkkı DOĞRU bırakıyordu (S4), soru tek doğru şıklı olarak yeniden yazıldı; kaynakta olmayan 'NSAİİ mide kanserinde evrensel kontrendike değil' ve deksametazon/bisfosfonat/radyoterapi cümleleri çıkarıldı"
+      }
     },
     {
       "id": "s14",
