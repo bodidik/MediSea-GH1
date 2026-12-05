@@ -763,18 +763,18 @@
       "id": "y24",
       "metin": "Hipofiz yetmezliğinde gonadotropin eksikliği tanısı ile ilgili TEMD 2022 bilgisi hangisidir?",
       "secenekler": {
-        "A": "Menstrüel siklusu düzenli kadında hipofiz-gonad ekseni mutlaka test edilmelidir",
-        "B": "Postmenopozal kadında yüksek olması beklenen gonadotropinlerin düşük bulunması gonadotropin yetersizliğini düşündürür",
+        "A": "Postmenopozal kadında yüksek olması beklenen gonadotropinlerin düşük bulunması gonadotropin yetersizliğini düşündürür",
+        "B": "Menstrüel siklusu düzenli kadında hipofiz-gonad ekseni mutlaka test edilmelidir",
         "C": "Tanı için GnRH uyarı testi rutin olarak gereklidir",
         "D": "Erkekte düşük testosteronla birlikte YÜKSEK LH santral hipogonadizmi gösterir",
         "E": "Gonadal hormonlar ölçülürken prolaktin ölçümü gereksizdir"
       },
-      "dogru": "B",
+      "dogru": "A",
       "aciklama_kisa": "Santral hipogonadizm: düşük T/E2 + düşük/uygunsuz normal LH-FSH; postmenopozda 'normal' FSH bile anormal; PRL de ölçülür (TEMD 2022).",
       "aciklama_detay": "TEMD 2022 tanı kriteri: erkekte düşük testosteron, premenopozal kadında düşük östradiol ile birlikte düşük ya da uygunsuz normal gonadotropinler.\n\nMenopozdan sonra yumurtalıklar çalışmadığı için FSH/LH çok yükselmelidir; postmenopozal kadında 'normal' ya da düşük gonadotropin hipofiz yetmezliğinin duyarlı bir ipucudur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — TEMD 2022: menstrüel siklusu normal olan kadında hipofiz-gonad ekseninin değerlendirilmesine gerek yoktur.",
-        "B": "DOGRU — TEMD 2022: postmenopozal kadınlarda yüksek olması beklenen gonadotropin düzeylerinin düşük saptanması gonadotropin yetersizliğini düşündürür.",
+        "A": "DOGRU — TEMD 2022: postmenopozal kadınlarda yüksek olması beklenen gonadotropin düzeylerinin düşük saptanması gonadotropin yetersizliğini düşündürür.",
+        "B": "YANLIS — TEMD 2022: menstrüel siklusu normal olan kadında hipofiz-gonad ekseninin değerlendirilmesine gerek yoktur.",
         "C": "YANLIS — TEMD 2022: rutin pratikte gonadotropin eksikliği tanısında stimülasyon testleri artık kullanılmamaktadır.",
         "D": "YANLIS — Yüksek LH primer (testiküler) hipogonadizmi gösterir; santralde LH düşük ya da uygunsuz normaldir.",
         "E": "YANLIS — TEMD 2022: hiperprolaktinemi bir hipogonadizm nedenidir; PRL de ölçülmelidir."
@@ -832,19 +832,19 @@
       "secenekler": {
         "A": "Aldosteron eksikliğine bağlı renal tuz kaybı vardır; tedavinin temeli fludrokortizondur.",
         "B": "Hiponatreminin ana nedeni hipotiroididir; önce levotiroksin başlanmalı, ardından hidrokortizon eklenmelidir.",
-        "C": "Kortizol eksikliği AVP üzerindeki baskıyı kaldırıp SIADH benzeri tablo yapar; tedavi glukokortikoiddir ve sodyum hızla yükselebileceğinden yakından izlenmelidir.",
+        "C": "Kortizol eksikliği göreceli uygunsuz ADH fazlalığıyla SIADH benzeri tablo yapar; tedavi glukokortikoiddir ve kronik hiponatremide sodyum 24 saatte 8 mEq/L'den fazla yükseltilmemelidir.",
         "D": "Tablo primer SIADH'dir; tolvaptan başlanmalı, hormon replasmanına gerek yoktur.",
         "E": "Sıvı kısıtlaması tek başına yeterlidir; glukokortikoid sodyumu daha da düşürür."
       },
       "dogru": "C",
-      "aciklama_kisa": "Sheehan sendromunda övolemik hiponatreminin ana nedeni santral kortizol eksikliğidir: AVP salgısı artar, serbest su atılımı bozulur. Hidrokortizon verilince su diürezi başlar; ozmotik demiyelinizasyon için sodyum yakından izlenir.",
-      "aciklama_detay": "Doğumda masif kanama, ardından agalakti ve amenore Sheehan sendromunu düşündürür; tanı yıllarca gecikebilir ve hiponatremi sık başvuru nedenidir. Santral adrenal yetmezlikte renin-anjiyotensin-aldosteron sistemi korunur; tuz kaybı ve hiperkalemi beklenmez (K normal). Kortizol normalde AVP salgısını baskılar; eksikliğinde CRH ile birlikte AVP salgısı artar, ayrıca kortizol eksikliği renal serbest su atılımını bozar. Sonuç: övolemik, idrarı uygunsuz konsantre, idrar Na'sı yüksek, SIADH ile ayırt edilemeyen bir tablo. Bu nedenle 'SIADH' tanısından önce adrenal yetmezlik ve hipotiroidi dışlanmalıdır. Hipotiroidi de katkıda bulunabilir ama ana etken kortizol eksikliğidir. Tedavi: hidrokortizon (semptomatik ağır hiponatremide stres dozu) ve ardından levotiroksin. Kortizol yerine konunca AVP baskılanır, su diürezi başlar ve sodyum 24 saatte güvenli sınırın üzerinde yükselebilir; kronik hiponatremide ozmotik demiyelinizasyonu önlemek için sodyum sık ölçülür, gerekirse desmopressin ve dekstrozlu sıvıyla düzeltme hızı sınırlanır.",
+      "aciklama_kisa": "Sheehan sendromunda övolemik hiponatreminin önemli nedeni santral kortizol eksikliğidir (göreceli uygunsuz ADH fazlalığı). Tedavi glukokortikoiddir; kronik hiponatremide düzeltme 24 saatte 8 mEq/L'yi aşmamalıdır.",
+      "aciklama_detay": "Doğumda masif kanama, ardından emzirememe ve amenore Sheehan sendromunu düşündürür. Sheehan sendromlu hastaların %21–59'unda hiponatremi görülür; acil serviste hiponatremik hastanın ayırıcı tanısında akılda tutulmalıdır. Hem kortizol eksikliği hem hipotiroidi hiponatremiyle ilişkilidir (Sheehan syndrome, a current approach).\n\nSantral adrenal yetmezlikte hiponatremi sıktır ve muhtemelen göreceli uygunsuz ADH fazlalığına bağlıdır; hiperkalemi yalnız primer adrenal yetmezlikte, mineralokortikoid eksikliğine bağlı olarak görülür (Central Adrenal Insufficiency). TEMD de minerokortikoid sentezi ACTH ile düzenlenmediğinden sekonder adrenal yetmezlikte aldosteron eksikliği görülmediğini, hiponatremiyle birlikte hiperkalemi varlığının primer adrenal yetmezliği düşündürmesi gerektiğini belirtir. SIADH tanısı için adrenal yetmezlik dışlanmalıdır; düşük kortizol adrenal yetmezliği doğrular ve SIADH'yi dışlar. TEMD'nin SIADH tanımında da hipotiroidi ve adrenal yetmezlik öyküsünün olmaması koşuldur.\n\nTedavi glukokortikoid replasmanıdır. TEMD: hiponatremi düzeltilirken ozmotik demiyelinizasyondan sakınılmalı, kronik hiponatremide artış 24 saatte 8 mEq/L'yi aşmamalıdır.",
       "secenekAciklamalari": {
         "A": "YANLIS — Santral (sekonder) adrenal yetmezlikte aldosteron salgısı RAAS ile korunur; tuz kaybı ve hiperkalemi beklenmez, fludrokortizon gerekmez.",
         "B": "YANLIS — Hipotiroidinin katkısı ikincildir; asıl önemlisi, ACTH eksikliği olan hastada levotiroksini glukokortikoidden önce vermek adrenal krizi tetikleyebilir.",
-        "C": "DOGRU — Kortizol eksikliğine bağlı uygunsuz AVP salgısı; tedavi glukokortikoid replasmanıdır ve su diürezine bağlı aşırı hızlı düzelme açısından sodyum yakından izlenir.",
-        "D": "YANLIS — Adrenal yetmezlik ve hipotiroidi dışlanmadan SIADH tanısı konamaz; tolvaptan altta yatan kortizol eksikliğini gidermez ve bu hastada aşırı hızlı düzelme riski taşır.",
-        "E": "YANLIS — Sıvı kısıtlaması kortizol eksikliğini düzeltmez; glukokortikoid sodyumu düşürmez, tersine serbest su atılımını düzelterek yükseltir."
+        "C": "DOGRU — Santral adrenal yetmezlikte hiponatremi göreceli uygunsuz ADH fazlalığına bağlıdır; tedavi glukokortikoiddir ve kronik hiponatremide düzeltme 24 saatte 8 mEq/L'yi aşmamalıdır.",
+        "D": "YANLIS — SIADH tanısı için adrenal yetmezlik dışlanmalıdır; bu hastada düşük kortizol adrenal yetmezliği doğrular ve SIADH'yi dışlar.",
+        "E": "YANLIS — Sıvı kısıtlaması kortizol eksikliğini düzeltmez; tedavi glukokortikoid replasmanıdır."
       },
       "etiketler": [
         "Sheehan Sendromu",
@@ -854,7 +854,12 @@
         "Ozmotik Demiyelinizasyon"
       ],
       "zorluk": "zor",
-      "kaynak": "Snyder PJ. Clinical manifestations of hypopituitarism. UpToDate; son güncelleme 8 May 2026; TEMD Hipofiz Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Central Adrenal Insufficiency (ClinicalKey); Sheehan syndrome, a current approach to a dormant disease",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Central Adrenal Insufficiency: hiponatremi 'likely relates to relative inappropriate antidiuretic hormone excess'; hiperkalemi yalnız primerde; 'To diagnose SIADH, adrenal insufficiency needs to be excluded'. Sheehan syndrome: hiponatremi %21–59, kortizol eksikliği ve hipotiroidi ilişkili. TEMD 2022: sekonder AY'de aldosteron eksikliği yok; kronik hiponatremide artış 24 saatte 8 mEq/L'yi aşmamalı",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'hidrokortizonla sodyum hızla yükselir, desmopressin/dekstrozla sınırla' ve 'CRH ile birlikte AVP' ifadeleri eldeki kaynaklarda yoktu, C şıkkı TEMD'nin düzeltme sınırıyla yeniden yazıldı"
+      }
     },
     {
       "id": "s12",
@@ -867,14 +872,14 @@
         "E": "Lenfositik hipofizit; hidrokortizon replasmanı başlanmalı ve kitle bulgusu olmadığı için cerrahi yapılmadan izlenmelidir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Peripartum dönem + önce ACTH eksikliği + simetrik yoğun kontrastlanan bez ve kalın sap = lenfositik hipofizit. Kitle etkisi yoksa tedavi hormon replasmanı ve izlemdir; spontan gerileme sıktır.",
-      "aciklama_detay": "Lenfositik hipofizit primer hipofizitlerin yaklaşık üçte ikisidir, kadınlarda daha sıktır ve kadın hastaların yarısından fazlasında gebeliğin son dönemi ya da lohusalıkta ortaya çıkar. Kanama veya hipotansiyonla komplike olmamış bir gebelikte gelişen hipofiz yetmezliği ve kitle boyutuyla orantısız hormon kaybı tanıyı destekler. Hormon kaybı sırası ayırıcıdır: adenomda ilk GH, en son ACTH etkilenir; hipofizitte ise ilk eksilen ACTH'dir. MRG'de simetrik suprasellar büyüme, yoğun homojen kontrast tutulumu, kalın sap, sağlam sella tabanı ve dural kontrast tutulumu (dural kuyruk) tipiktir. TEMD'ye göre spontan remisyon olabildiğinden kitle bulgusu olmayan hasta eksik hormonları yerine konarak izlenir; görme alanı bozukluğu, kraniyal sinir tutulumu ya da analjeziğe dirençli baş ağrısında ilk basamak yüksek doz glukokortikoiddir (ör. prednizolon 1 mg/kg/gün). Cerrahi tanı belirsizliği ya da tedaviye dirençli kitle etkisi için ayrılır. Emzirmede hidrokortizon güvenlidir. Hipofizit sonrası ACTH eksikliği kalıcı olabileceğinden izlemde aks yeniden değerlendirilir.",
+      "aciklama_kisa": "Gebeliğin son dönemi/erken lohusalık + ilk kaybedilen aksın ACTH olması + simetrik yoğun kontrastlanan bez ve kalın sap = lenfositik hipofizit. Kitle etkisi yoksa eksik hormon yerine konur ve izlenir; spontan remisyon olabilir.",
+      "aciklama_detay": "TEMD Hipofiz 2022: genç, gebe ya da postpartum kadınlarda hipofizitten şüphelenilir. Lenfositik hipofizitte en erken ve ilk bulgu ACTH eksikliğidir, bunu FSH, LH ve TSH izler; hipofiz adenomunda ise ilk eksilen GH'dir, ACTH genellikle en son etkilenir. MR'da simetrik suprasellar büyüme, yoğun ve homojen kontrast tutulumu, sap kalınlaşması, sağlam sella tabanı ve nörohipofiz parlak noktasının kaybı görülür; dural kontrast artışı da bulgular arasındadır.\n\nLymphocytic Hypophysitis (ClinicalKey): olguların %72'si kadındır; gebelik ilişkisi eski serilerde %57, güncel serilerde %15–20'dir. Gebelikle ilişkili olguların %56'sı gebelik sırasında ve çoğu (%68.7) üçüncü trimesterde başlar; doğum sonrası başlayanların çoğu ilk ayda ortaya çıkar.\n\nTedavi (TEMD): spontan remisyon olabildiğinden semptomatik ekstrasellar büyümesi ya da önemli hipoadrenalizm belirtisi olmayan hastalar eksik hormonları yerine konarak dikkatle izlenir. Glukokortikoidler görme alanı bozukluğu, kraniyal sinir tutulumu ve analjeziklere yanıtsız şiddetli baş ağrısında birinci basamaktır (ClinicalKey: prednizon/prednizolon başlangıç dozu 20 mg/gün ile 1 mg/kg/gün arası). Hipofiz biyopsisi kesin tanıda altın standarttır, ancak ilk incelemelerden sonra tanı net değilse yapılır.",
       "secenekAciklamalari": {
         "A": "YANLIS — Ani başlangıç, çok şiddetli baş ağrısı ve kanama bulgusu yok; MRG simetrik ve homojen kontrastlanan inflamatuar bir tablo gösteriyor. Görme korunmuşken acil cerrahi endikasyonu yoktur.",
         "B": "YANLIS — Sheehan sendromu doğumda ağır kanama/hipotansiyon gerektirir ve MRG bezin büyümesini değil, nekroz ve sonrasında boş sellayı gösterir. Ayrıca ACTH eksikliği varken yalnızca levotiroksin başlamak adrenal krize yol açabilir.",
         "C": "YANLIS — Emziren kadında prolaktin 42 ng/mL fizyolojik sınırdadır; prolaktinoma ACTH eksikliği ve bu MRG görünümünü açıklamaz.",
-        "D": "YANLIS — Tipik klinik ve MRG bulgularıyla tanı konabilir; kitle etkisi olmayan hastada biyopsi gereksiz risk taşır ve hipofiz işlevini kalıcı bozabilir.",
-        "E": "DOGRU — Kitle etkisi olmayan lenfositik hipofizitte eksik hormonların (burada hidrokortizon) yerine konması ve izlem önerilir; cerrahi gerekmez."
+        "D": "YANLIS — TEMD: biyopsi invazivdir ve ilk incelemelerden sonra tanı net değilse yapılır; tipik klinik ve MR bulgularıyla kitle etkisi olmayan hastada gerekmez.",
+        "E": "DOGRU — TEMD: semptomatik ekstrasellar büyüme yoksa eksik hormonlar (burada hidrokortizon) yerine konup izlenir; spontan remisyon olabilir."
       },
       "etiketler": [
         "Lenfositik Hipofizit",
@@ -884,7 +889,12 @@
         "Sheehan Ayırıcı Tanısı"
       ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Kılavuzu 2022 (Hipofizitler); Yamamoto M, Takahashi Y. Pituitary-Immune Interface. In: The Pituitary. Elsevier; 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Lymphocytic Hypophysitis (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Bölüm 5: gebe/postpartum kadında şüphe; LnH'de ilk ACTH eksikliği, adenomda ilk GH; MR simetrik büyüme, homojen kontrast, sap kalınlaşması, dural kontrast; spontan remisyon nedeniyle semptomatik büyüme yoksa izlem; biyopsi tanı net değilse. Lymphocytic Hypophysitis: %72 kadın, gebelik ilişkisi %57 → %15–20, %68.7 üçüncü trimester, postpartum çoğu ilk ay",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'primer hipofizitlerin üçte ikisi', 'kadınların yarısından fazlası gebelikte', 'emzirmede hidrokortizon güvenli' ifadeleri kaynakta yoktu; Yamamoto bölümü klasörlerde yok, kaynaktan çıkarıldı"
+      }
     },
     {
       "id": "s13",
@@ -893,17 +903,17 @@
         "A": "Ateşli hastalıkta doz değiştirilmemeli; yalnızca bol sıvı alınmalıdır.",
         "B": "Steroid enfeksiyonu ağırlaştırabileceği için ateşli günlerde hidrokortizon kesilmelidir.",
         "C": "Stres dozu yalnızca ameliyat için gereklidir; kusma ya da ishalde oral dozun iki katına çıkarılması yeterlidir.",
-        "D": "38 °C üzeri ateşte günlük doz 2–3 katına çıkarılmalı; kusma nedeniyle ilaç alınamıyorsa 100 mg hidrokortizon kas içine yapılıp acile başvurulmalıdır.",
+        "D": "Ateşli hastalıkta günlük doz 2–3 katına çıkarılmalı; kusma nedeniyle ilaç alınamıyorsa kas içi hidrokortizon enjeksiyonu yapılıp acile başvurulmalıdır.",
         "E": "Tedaviye fludrokortizon eklenirse hastalık günlerinde doz artışına gerek kalmaz."
       },
       "dogru": "D",
-      "aciklama_kisa": "Hastalık günü kuralları: ateşli hastalıkta hidrokortizon dozu 2–3 kat artırılır; kusma/ishal nedeniyle oral alınamıyorsa parenteral hidrokortizon (100 mg IM) yapılır ve acile başvurulur. Hasta kimlik kartı ya da künye taşır.",
-      "aciklama_detay": "Santral adrenal yetmezlikli hasta strese kortizol artışıyla yanıt veremez; adrenal kriz ölümlerinin önemli kısmı hastalık günlerinde yetersiz doz artışından kaynaklanır. Endocrine Society 2016 hipofiz yetmezliği kılavuzu ve TEMD Hipofiz Kılavuzu hastaya hastalık günü eğitimi verilmesini önerir: ateşli (≥38 °C) ya da ciddi hastalıkta günlük doz 2–3 katına çıkarılır ve iyileşince 2–3 gün içinde olağan doza dönülür. Kusma veya ishal oral emilimi güvenilmez kılar; bu durumda evde bulundurulan hidrokortizon (100 mg) kas içine yapılır ve hasta acil servise başvurur. Büyük cerrahi, doğum ya da yoğun bakım gerektiren hastalıkta parenteral stres dozu (ör. 100 mg IV, ardından 50 mg 6 saatte bir ya da 200 mg/gün infüzyon) gerekir. Hasta hastalığını gösteren kimlik kartı ya da künye taşımalı, yakınları da enjeksiyon konusunda eğitilmelidir. Sekonder adrenal yetmezlikte aldosteron korunduğundan fludrokortizon gerekmez ve stres yanıtında yeri yoktur.",
+      "aciklama_kisa": "Hastalık günü kuralları: hastalık sırasında hidrokortizon 3 gün ya da belirtiler düzelene dek 2–3 katına çıkarılır; kusma nedeniyle oral alınamıyorsa kas içi steroid enjeksiyon seti kullanılır. Hasta uyarı bileziği taşır.",
+      "aciklama_detay": "Central Adrenal Insufficiency (ClinicalKey): santral adrenal yetmezlikli hastaya hastalık günü stratejileri öğretilmeli, hastalanırsa ya da cerrahi/girişim geçirecekse eylem planı verilmelidir. Hastalık sırasında hidrokortizon 3 gün boyunca ya da belirtiler düzelene dek iki ya da üç katına çıkarılır. Kusan ve oral ilaç alamayan hastanın kullanması için kas içi steroid enjeksiyon seti reçete edilir ve kullanımı öğretilir; tüm hastalara tıbbi uyarı bileziği taşımaları önerilir. Adrenal krizde hidrokortizon 100 mg IV, ardından 6 saatte bir 50 mg IV (ya da 200 mg/24 saat infüzyon) ve ilk saatte 1 L serum fizyolojik verilir.\n\nTEMD Hipofiz 2022: replasmanda öncelikle hidrokortizon (15–20 mg/gün), gerekirse sabah 10, öğle 5, akşamüstü 5 mg olarak üç doza bölünür. Sekonder adrenal yetmezlikte minerokortikoid sentezi ACTH ile düzenlenmediğinden aldosteron eksikliği görülmez; fludrokortizon gerekmez.",
       "secenekAciklamalari": {
         "A": "YANLIS — Ateşli hastalıkta kortizol ihtiyacı artar; dozun artırılmaması adrenal krizin başlıca nedenidir.",
         "B": "YANLIS — Fizyolojik replasman bağışıklığı baskılamaz; kesilmesi en tehlikeli hatadır ve krize yol açar.",
-        "C": "YANLIS — Stres dozu ateşli hastalık için de gereklidir. Kusma ya da ishal varken oral doz emilmez; iki kat oral doz güvenli değildir, parenteral hidrokortizon gerekir.",
-        "D": "DOGRU — Ateşte 2–3 kat oral doz, oral alınamıyorsa 100 mg IM hidrokortizon ve acile başvuru; kimlik kartı/künye.",
+        "C": "YANLIS — Doz artışı ateşli hastalık için de gereklidir; kusma varken oral doz güvenilmez, kas içi steroid enjeksiyonu kullanılır.",
+        "D": "DOGRU — Hastalıkta 2–3 kat oral doz (3 gün ya da belirtiler düzelene dek), oral alınamıyorsa kas içi steroid enjeksiyonu ve acile başvuru; uyarı bileziği.",
         "E": "YANLIS — Santral adrenal yetmezlikte aldosteron salgısı korunur, fludrokortizon endike değildir ve glukokortikoid stres dozunun yerini tutmaz."
       },
       "etiketler": [
@@ -913,27 +923,32 @@
         "Adrenal Kriz Önlemi"
       ],
       "zorluk": "orta",
-      "kaynak": "Fleseriu M ve ark. Endocrine Society Hipofiz Yetmezliğinde Hormon Replasmanı Kılavuzu 2016; TEMD Hipofiz Kılavuzu 2022"
+      "kaynak": "Central Adrenal Insufficiency (ClinicalKey); TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Central Adrenal Insufficiency: 'In times of illness, hydrocortisone should be doubled or tripled for 3 days or until symptoms improve'; 'intramuscular steroid injection kit to be used if patients are vomiting and cannot take oral medications'; medical alert bracelet; krizde 100 mg IV + 50 mg/6 saat. TEMD 2022: sekonder AY'de aldosteron eksikliği yok",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; '38 °C eşiği', '100 mg IM' dozu ve 'kriz ölümlerinin önemli kısmı' ifadesi kaynakta yoktu, şık ve açıklamadan çıkarıldı; Endocrine Society 2016 PDF'i klasörlerde yok"
+      }
     },
     {
       "id": "s14",
       "metin": "Yirmi altı yaşında erkek hasta, 3 hafta önce trafik kazasında orta-ağır travmatik beyin hasarı geçirmiş; taburculuk öncesi endokrin değerlendirmesi isteniyor. Hemodinamisi stabil, Na: 138 mEq/L, idrar miktarı normal.\n\nSabah kortizolü: 16.8 µg/dL\nsT4: 0.76 ng/dL (hafif ↓), TSH: 0.9 mU/L\nTotal testosteron: 180 ng/dL ↓, LH: 1.6 IU/L\nIGF-1: yaşa göre alt sınırda\n\nBu hastada en uygun yaklaşım hangisidir?",
       "secenekler": {
-        "A": "Adrenal aks yeterlidir; tiroid, gonad ve GH aksları akut hastalıktan etkilenebildiği için taburculuk sonrası 3. ve 6. aylarda yeniden değerlendirilmelidir.",
+        "A": "Adrenal aks yeterlidir; tiroid, gonad ve GH aksları akut hastalıktan geçici etkilenebildiği için 6. ayda (GH eksikliği için en az 1 yıl sonra) yeniden değerlendirilmelidir.",
         "B": "Kalıcı santral hipogonadizm gelişmiştir; testosteron replasmanı hemen başlanmalıdır.",
         "C": "Erişkin GH eksikliği tanısı konup GH replasmanı başlanmalıdır.",
         "D": "Hidrokortizon replasmanı başlanmalı, ardından levotiroksin eklenmelidir.",
         "E": "Akut dönemde hipofiz testleri anlamsız olduğundan hiçbir aks değerlendirilmemeli, ilk değerlendirme 5. yılda yapılmalıdır."
       },
       "dogru": "A",
-      "aciklama_kisa": "Travmatik beyin hasarının akut döneminde yalnızca hayatı tehdit eden ACTH ve AVP eksiklikleri aranıp tedavi edilir. Gonad, tiroid ve GH aksları kritik hastalıktan geçici etkilenir; kalıcılık 3. ve 6. aylarda yeniden test edilerek gösterilir.",
-      "aciklama_detay": "Travmatik beyin hasarı ve anevrizmal subaraknoid kanama hipopitüitarizmin önemli ve tanıda sıkça atlanan nedenleridir. Akut dönemde ACTH eksikliği (hipotansiyon, hiponatremi, hipoglisemi) ve AVP eksikliği (poliüri, hipernatremi) hayatı tehdit ettiğinden hemen taranır ve tedavi edilir. Buna karşılık kritik hastalık, stres ve ilaçlar (opioid, glukokortikoid, dopamin) gonadotropin, TSH ve GH aksını geçici olarak baskılar; bu dönemdeki düşük testosteron, hafif düşük sT4 ve düşük-normal IGF-1 kalıcı eksikliği göstermez ve çoğu kendiliğinden düzelir. Bu nedenle bu akslar taburculuk sonrası 3. ve 6. aylarda (kalıcılık kuşkusunda 12. ayda) yeniden değerlendirilir; GH eksikliği tanısı için dinamik test, iyileşme tamamlandıktan sonra yapılır. Bu hastada sabah kortizolü 15 µg/dL üzerindedir; TEMD'ye göre HPA aksı yeterli kabul edilir, glukokortikoid gerekmez. Hafif düşük sT4 belirgin semptom yoksa kısa aralıkla tekrarlanır.",
+      "aciklama_kisa": "Orta-ağır kafa travmasında ön hipofiz işlevi akut dönemde ve 6. ayda değerlendirilir. Kritik hastalıkta GH, gonad ve tiroid akslarındaki baskılanma geçici olabilir; GH eksikliği için en uygun değerlendirme zamanı travmadan en az 1 yıl sonradır.",
+      "aciklama_detay": "Hypopituitarism (ClinicalKey): orta-ağır kafa travması geçiren tüm hastalarda ön hipofiz işlevi akut dönemde ve 6. ayda değerlendirilmelidir. Ağır hastalıkta fonksiyonel hipopitüitarizm düşük GH, hipogonadizm ve santral hipotiroidi yapabilir; bunlar geçicidir ve akut stres geçince düzelebilir. Travmatik beyin hasarı olguların %30–40'ında hipopitüitarizme yol açabilir, en sık GH eksikliği (gonad işlev bozukluğuyla ya da onsuz); eksikliklerin çoğu bir yıl içinde düzelir (Hypopituitarism — patofizyoloji).\n\nGrowth Hormone Deficiency in Adults: travma sonrası GH eksikliği özellikle ilk 12 ayda geçici olabilir; GH eksikliğini değerlendirmek için en uygun zaman travmadan en az 1 yıl sonrasıdır.\n\nTEMD Hipofiz 2022: akut kritik hastalıklar (sepsis, kafa travmasının akut fazı) fonksiyonel hipopitüitarizm nedenidir; travmatik beyin hasarı sonrası kronik dönemde (en erken 6 ay–1 yıl) %10–20 hipopitüitarizm, en sık GH, FSH/LH ve ACTH eksikliği. Sabah 8–9'da bazal kortizol 15 µg/dL ve üzerindeyse HPA aksı normaldir; bu hastada 16.8 µg/dL ile glukokortikoid gerekmez.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Akut dönemde ACTH ve AVP taranır (burada normal); diğer akslar geçici etkilenebildiğinden 3. ve 6. aylarda yeniden değerlendirilir.",
+        "A": "DOGRU — HPA aksı yeterli (kortizol ≥15 µg/dL); diğer akslar kritik hastalıkta geçici baskılanabildiği için 6. ayda, GH eksikliği en az 1 yıl sonra yeniden değerlendirilir.",
         "B": "YANLIS — Kritik hastalık ve travma sonrası hipogonadotropik tablo sıklıkla geçicidir; kalıcılığı gösterilmeden testosteron başlanmaz.",
-        "C": "YANLIS — Akut dönemde IGF-1 ve GH aksı güvenilir değerlendirilemez; erişkin GH eksikliği tanısı dinamik testle ve iyileşmeden sonra konur.",
-        "D": "YANLIS — Sabah kortizolü 16.8 µg/dL ile HPA aksı yeterlidir; gereksiz glukokortikoid yan etki ve aks baskılanmasına yol açar.",
-        "E": "YANLIS — ACTH ve AVP eksiklikleri akut dönemde hayatı tehdit eder ve mutlaka değerlendirilmelidir; diğer akslar için de yıllarca beklenmez, 3.–6. aylarda test edilir."
+        "C": "YANLIS — Travma sonrası GH eksikliği ilk 12 ayda geçici olabilir; değerlendirme için en uygun zaman en az 1 yıl sonrasıdır.",
+        "D": "YANLIS — TEMD: sabah kortizolü 15 µg/dL ve üzerinde HPA aksı normaldir; bu hastada glukokortikoid gerekmez.",
+        "E": "YANLIS — Orta-ağır kafa travmasında ön hipofiz işlevi akut dönemde de değerlendirilir; yıllarca beklenmez, 6. ayda yeniden test edilir."
       },
       "etiketler": [
         "Travmatik Beyin Hasarı",
@@ -942,7 +957,12 @@
         "Sabah Kortizolü"
       ],
       "zorluk": "orta",
-      "kaynak": "Snyder PJ. Causes of hypopituitarism. UpToDate; son güncelleme 8 May 2026; Konu anlatımı (MediSea) — Hipofiz Yetmezliği: Özel Klinik Durumlar"
+      "kaynak": "Hypopituitarism (ClinicalKey); Hypopituitarism — patofizyoloji (ClinicalKey); Growth Hormone Deficiency in Adults (ClinicalKey); TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Hypopituitarism (ClinicalKey): 'All patients sustaining moderate to severe head injury should undergo assessment of anterior pituitary function during the acute phase and at 6 mo'; fonksiyonel düşük GH/hipogonadizm/santral hipotiroidi geçici; 'Many deficiencies resolve within a year'. GHD in Adults: ilk 12 ayda geçici olabilir, değerlendirme en az 1 yıl sonra. TEMD 2022: kortizol ≥15 µg/dL HPA normal",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; '3. ve 6. aylar', akut AVP taraması ve ilaç listesi kaynakta bu biçimde yoktu, şık ve açıklama kaynağın takvimiyle (akut faz, 6. ay, GH için ≥1 yıl) yeniden yazıldı"
+      }
     },
     {
       "id": "s15",
