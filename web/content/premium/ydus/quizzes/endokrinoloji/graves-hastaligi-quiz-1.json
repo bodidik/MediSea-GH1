@@ -1,66 +1,793 @@
 {
   "id": "quiz-endo-graves-001",
-  "baslik": "Graves Hastalığı — Soru Seti 1",
+  "baslik": "Graves Hastalığı — Soru Seti",
   "branch": "endokrinoloji",
   "topic": "graves-hastaligi",
   "sorular": [
     {
-      "id": "s1",
-      "metin": "34 yaşında kadın hasta, aşikar Graves hipertiroidisi ve orta derecede diffüz guatr nedeniyle değerlendiriliyor. Tanı anında serbest T4: 3.8 ng/dL ve serum TRAb: 14 IU/L saptanıyor. Hastaya ilk basamak antitiroid ilaç (ATD) tedavisi başlanması planlanıyor. ATD tedavisi kesildikten sonra gelişebilecek nüks (rekürrens) riskini baseline aşamada en doğru şekilde öngörmek ve özellikle orta risk grubundaki hastalarda tedavi stratejisini (uzatılmış ATD idamesi veya ablasyon yönelimi) kişiselleştirmek amacıyla klinik ve genetik parametreleri entegre eden GREAT+ (Graves' Recurrent Events After Therapy Plus) skoru hesaplanmak isteniyor.\n\nKlasik klinik ve biyokimyasal parametrelere (yaş, guatr boyutu, tanı anındaki fT4 ve TRAb düzeyleri) ek olarak, GREAT+ skorlama sistemine dahil edilen genetik risk belirteçleri aşağıdakilerden hangisinde doğru verilmiştir?",
+      "id": "n1",
+      "metin": "28 yaşında kadın; 2 aydır çarpıntı, kilo kaybı ve sıcağa tahammülsüzlük. Muayenede diffüz, ağrısız guatr var; göz bulgusu ve nodül yok. TSH <0,01 mU/L, serbest T4 yüksek. Klinik tablo etiyolojiyi kesinleştirmiyor.\n\nTirotoksikozun nedenini belirlemek için bu aşamada yapılacak en uygun test hangisidir?",
       "secenekler": {
-        "A": "HCP5 (rs3094228) ve CTLA4 (rs231775)",
-        "B": "PTPN22 (rs2476601) ve HLA alelleri (DRB1*03, DQA1*05, DQB1*02)",
-        "C": "TSHR (rs2239610) ve TG (E33SNP)",
-        "D": "CD40 (rs745307) ve FCRL3 varyantları",
-        "E": "DNMT1 (rs2228612) ve TNF-alfa (−238G>A)"
+        "A": "Serum tiroglobulin düzeyi",
+        "B": "TSH reseptör antikoru (TRAb) ölçümü",
+        "C": "Tiroid ince iğne aspirasyon biyopsisi",
+        "D": "Boyun bilgisayarlı tomografisi",
+        "E": "Yalnız serum total T3 ölçümü"
       },
       "dogru": "B",
-      "aciklama_kisa": "GREAT+ skoru, klinik parametrelere immün düzenleyici PTPN22 (rs2476601) gen polimorfizmi ile HLA alellerinin (DRB1*03, DQA1*05 ve DQB1*02) genotiplenerek eklenmesiyle elde edilir.",
-      "aciklama_detay": "Graves hipertiroidisinde antitiroid ilaç (ATD) tedavisi sonrasında hastaların yaklaşık %50-60'ında nüks gelişmektedir. Nüks riskini öngörmede tekil klinik parametrelerin duyarlılığı sınırlı olduğundan multifaktöriyel skorlama sistemleri geliştirilmiştir.\n\nGREAT Skoru (Klinik Model): Hastanın yaşı, guatr boyutu, tanı anındaki serum serbest T4 (fT4) ve TSH reseptör antikor (TRAb) düzeylerini içerir.\n\nGREAT+ Skoru (Genomik İyileştirilmiş Model): Klinik parametrelere immün düzenleyici PTPN22 (rs2476601) gen polimorfizmi ile HLA alellerinin (DRB1*03, DQA1*05 ve DQB1*02) genotiplenerek eklenmesiyle elde edilir. GREAT+ skoru, özellikle klinik skorlamayla orta risk (Class II) grubunda kalan hastaların yaklaşık üçte birinde (%33) risk sınıflandırmasını değiştirerek tedavi stratejisinin bireyselleştirilmesine doğrudan katkı sağlar.",
+      "aciklama_kisa": "Etiyoloji belirsizse TRAb, RAIU ya da Doppler ultrasonda kan akımı (ATA 2016 Öneri 1).",
+      "aciklama_detay": "ATA 2016 Öneri 1'e göre tirotoksikozun nedeni mutlaka belirlenmelidir. Klinik ve ilk biyokimya tanıyı koydurmuyorsa, olanaklara göre üç yoldan biri seçilir: TRAb ölçümü, RAIU ya da ultrasonda tiroid kan akımı. Klinik tablo toksik adenom ya da toksik multinodüler guatrı düşündürüyorsa ayrıca sintigrafi çekilir.\n\nGraves'te RAIU paterni, eşlik eden nodül ya da fibrozis yoksa diffüzdür. Ağrısız tiroiditte ise RAIU düşüktür ve TRAb negatiftir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — HCP5 (rs3094228) intronik varyantı, Graves hastalığına yatkınlık ve özellikle pediatrik/erken başlama yaşı (POGD) ile doza bağımlı olarak ilişkilidir. CTLA4 (rs231775) ise hipertiroidi şiddeti ve nüks ile ilişkili bulunsa da GREAT+ algoritmasının doğrudan bileşeni değildir.",
-        "B": "DOGRU — GREAT+ Skoru (Genomik İyileştirilmiş Model): Klinik parametrelere immün düzenleyici PTPN22 (rs2476601) gen polimorfizmi ile HLA alellerinin (DRB1*03, DQA1*05 ve DQB1*02) genotiplenerek eklenmesiyle elde edilir.",
-        "C": "YANLIS — TSHR (rs2239610) ve Tiroglobulin (TG E33SNP) gen polimorfizmleri, tanı anındaki yüksek TRAb ve hormon düzeyleriyle (hipertiroidinin bazal şiddeti) ilişkilendirilmiştir ancak GREAT+ skorunda yer almaz.",
-        "D": "YANLIS — CD40 genotip varyantları (ör. rs745307), hedefe yönelik tedavilerden anti-CD40 monoklonal antikoru (Iscalimab) yanıtını öngörmede önem taşıyan farmakogenetik belirteçlerdir; nüks skorlama sisteminde kullanılmaz.",
-        "E": "YANLIS — DNMT1 (DNA metiltransferaz 1) rs2228612 GG genotipi ve küresel DNA hipometilasyonu, ATD tedavisine dirençli/yanıtsız olgularla ilişkilidir. TNF-alfa varyantları ise daha çok orbitopati geliştirme riskiyle incelenmiştir."
+        "A": "YANLIS — Tiroglobulin, Graves'i öteki tirotoksikoz nedenlerinden ayırmak için Öneri 1'deki testlerden biri değildir.",
+        "B": "DOGRU — ATA 2016 Öneri 1: tanı klinikle belli değilse etiyoloji için TRAb ölçümü, radyoaktif iyot tutulumu (RAIU) ya da ultrasonda tiroid kan akımı kullanılabilir. Şıklar arasında bu üçünden yalnız TRAb var.",
+        "C": "YANLIS — Nodül yokken biyopsinin tirotoksikoz etiyolojisinde yeri yoktur; nodül bulunursa ötiroid hastadaki nodül kılavuzuna göre değerlendirilir (Öneri 33).",
+        "D": "YANLIS — BT etiyolojiyi ayırt etmez; ayrıca iyotlu kontrast sonraki radyoaktif iyot tutulumunu ve tedavisini bozar.",
+        "E": "YANLIS — T3 tirotoksikozun şiddetini gösterir, nedenini göstermez."
       },
       "etiketler": [
-        "GREAT+ Skoru",
-        "Nüks Riski",
-        "PTPN22",
-        "HLA",
-        "Antitiroid İlaç"
+        "Tanı",
+        "TRAb",
+        "RAIU"
       ],
-      "zorluk": "zor"
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 1 + metin (RAIU paterni)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
     },
     {
-      "id": "s2",
-      "metin": "Medikal tedaviye rağmen serbest tiroid hormon düzeyleri tam olarak kontrol altına alınamamış aşikar Graves hipertiroidisi olan 45 yaşında kadın hastaya, elektif-acil koşullarda intraoperatif reküren laringeal sinir (RLN) nöromonitörizasyonu eşliğinde total tiroidektomi planlanmaktadır. Anestezi ve endokrinoloji ekipleri preoperatif ve intraoperatif anestezik/endokrinolojik yönetim parametrelerini değerlendirmektedir.\n\nBu hastanın perioperatif anestezik yönetimi, fizyopatolojik yanıtları ve olası intraoperatif komplikasyonları ile ilgili kaynak verileri doğrultusunda aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+      "id": "n2",
+      "metin": "31 yaşında kadın, doğumdan 4 ay sonra çarpıntı ve sinirlilik şikâyetiyle başvuruyor. Bebeğini emziriyor. Tiroid hafif büyük ve ağrısız. TSH baskılı, serbest T4 yüksek; göz bulgusu yok.\n\nBu hastada bir sonraki en uygun adım hangisidir?",
       "secenekler": {
-        "A": "Hipertiroidik durumlarda uçucu inhalasyon anesteziklerinin Minimum Alveoler Konsantrasyon (MAC) gereksinimi belirgin şekilde artmıştır.",
-        "B": "Intraoperatif reküren laringeal sinir (RLN) monitörizasyonu yapılacak hastaların anestezi idamesi boyunca sürekli nöromüsküler blokör (kas gevşetici) infüzyonu sürdürülmelidir.",
-        "C": "Önceden bilinen hipertiroidi öyküsü olmayan ve intraoperatif dönemde şiddetli hipertermi, hemodinamik instabilite ve mental durum değişikliği gelişen bir hastada laboratuvar onayı alınana kadar şüpheli klinik tabloda Malign Hipertermi krizi yönetimi (dantrolen uygulaması ve inhalasyon anesteziklerinin kesilmesi) uygulanabilir.",
-        "D": "Retrosternal veya dev guatrlı hastalarda direkt laringoskopide zor entübasyonu öngören en güçlü tiroide spesifik faktör guatrın ağırlığı ve sternum arkasına uzanım miktarıdır.",
-        "E": "Hipertiroidik hastalarda anestezi indüksiyonu sırasında gelişen hipotansiyonun tedavisinde primer olarak katekolamin salınımını uyaran epedrin gibi indirekt etkili ajanlar tercih edilmelidir."
+        "A": "Radyoaktif iyot tedavisi planlanır",
+        "B": "Tanı beklenmeden yüksek doz metimazol başlanır",
+        "C": "Doğum sonrası yıkıcı tiroiditi Graves hastalığından ayırmak için TRAb ölçülür",
+        "D": "Total tiroidektomi planlanır",
+        "E": "Tiroiditi düşündüğü için hiçbir tetkik ve tedavi yapılmaz"
       },
       "dogru": "C",
-      "aciklama_kisa": "Intraoperatif tiroid fırtınası Malign Hipertermi tablosunu taklit edebilir; tanısı doğrulanmamış olguda iki protokolün eş zamanlı yürütülmesi akılcı ve önerilen yaklaşımdır.",
-      "aciklama_detay": "Tiroid hastalığı olan vakalarda perioperatif anestezik yönetim, hormon yüksekliğinin sistemik hemodinamik etkileri ve cerrahiye özgü komplikasyonlar (havayolu, RLN yaralanması, tiroid fırtınası) nedeniyle özel bir dikkat gerektirir.\n\nIntraoperatif dönemde gelişen tiroid fırtınası; hipertermi, belirgin taşikardi ve santral sinir sistemi bulguları ile Malign Hipertermi (MH) tablosunu taklit edebilir ve bu iki klinik durumun anestezi altında birbirinden ayrılması oldukça güçtür. Önceden hipertiroidi tanısı bulunmayan ve laboratuvar doğrulaması henüz yapılmamış olgularda bu tür bir kriz geliştiğinde, tiroid fırtınası tedavisine ek olarak Malign Hipertermi kriz protokolünün de (potantik inhalasyon anesteziklerinin kesilmesi ve iv dantrolen verilmesi) eş zamanlı yürütülmesi akılcı ve önerilen bir yaklaşımdır.",
+      "aciklama_kisa": "Doğum sonrası tirotoksikozda önce tiroidit ile Graves ayrılır; TRAb yokluğu tiroiditi destekler (Öneri 96).",
+      "aciklama_detay": "Doğum sonrası dönemde tirotoksikozun iki sık nedeni ağrısız (yıkıcı) tiroidit ve Graves hastalığıdır. Tedavileri tamamen farklıdır: tiroiditte semptom kontrolü (beta bloker, Öneri 97), Graves'te tionamid ya da kalıcı tedavi.\n\nATA 2016 metnine göre ağrısız tiroiditte RAIU düşüktür, ultrasonda doku heterojen ve kan akımı azalmıştır, TRAb yoktur. Bu hasta emzirdiği için radyoaktif iyot tedavisi kesin kontrendikedir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Sanılanın aksine hipertiroidi, güncel inhalasyon anesteziklerinin Minimum Alveoler Konsantrasyon (MAC) gereksinimini ARTIRMAZ. Ancak hipertiroidik hastalarda artmış kardiyak debi nedeniyle inhalasyon anesteziklerinin alım ve dağılım dinamikleri değiştiği için indüksiyon süresi gecikebilir.",
-        "B": "YANLIS — Cerrahi sırasında intraoperatif reküren laringeal sinir (RLN) nöromonitörizasyonu kullanılacaksa, vokal kord elektrot yanıtlarının doğru değerlendirilebilmesi için anestezi idamesi sırasında nöromüsküler blokör (kas gevşetici) kullanımından kesinlikle kaçınılmalıdır. İntübasyonda süksinilkolin gibi çok kısa etkili ajanlar veya sugammadaks ile etkisi hızla geri çevrilebilen rokuronyum tercih edilmelidir.",
-        "C": "DOGRU — Intraoperatif dönemde gelişen tiroid fırtınası; hipertermi, belirgin taşikardi ve santral sinir sistemi bulguları ile Malign Hipertermi (MH) tablosunu taklit edebilir ve bu iki klinik durumun anestezi altında birbirinden ayrılması oldukça güçtür.",
-        "D": "YANLIS — Tiroidektomi hastalarında yapılan çok merkezli meta-analizlerde, direkt laringoskopide zor entübasyonu öngören tek tiroide spesifik faktörün trakeal deviasyon olduğu saptanmıştır. Obstrüktif bulgu vermeyen dev veya substernal guatrlarda bezin boyutu ya da substernal uzanımı tek başına zor entübasyonu öngörmede yetersizdir ve standart havayolu yönetimini sıklıkla değiştirmez.",
-        "E": "YANLIS — Hipertiroidik hastaların sempatik sinir sistemine ve katekolaminlere duyarlılığının artmış olabileceği kabul edilir. Bu nedenle intraoperatif hipotansiyon geliştiğinde epedrin gibi nöronal depolardan katekolamin salınımını uyaran indirekt ajanlar yerine, doğrudan alfa-1 agonist etki gösteren fenilefrin gibi direkt etkili vazokonstriktörlerin tercih edilmesi önerilmektedir."
+        "A": "YANLIS — Emzirme radyoaktif iyot tedavisinin kesin kontrendikasyonlarından biridir (ATA 2016). Ayrıca tanı henüz konmamıştır.",
+        "B": "YANLIS — Yıkıcı tiroiditte hormon sentezi artmamıştır; tionamid hedefsizdir. Önce neden ayırt edilir.",
+        "C": "DOGRU — ATA 2016 Öneri 96: doğum sonrası tirotoksikozda yıkıcı tiroiditi Graves'ten ayıracak seçici tetkikler yapılmalı. Kılavuz metnine göre TRAb yokluğu (düşük RAIU ve azalmış kan akımıyla birlikte) ağrısız tiroiditi Graves'ten ayırır.",
+        "D": "YANLIS — Tanı konmadan kalıcı tedavi düşünülmez.",
+        "E": "YANLIS — Ayrım şarttır; semptomatik tiroidit hastasında da beta bloker önerilir (ATA 2016 Öneri 97)."
       },
       "etiketler": [
-        "Perioperatif Yönetim",
-        "Total Tiroidektomi",
-        "Tiroid Fırtınası",
-        "Malign Hipertermi",
-        "RLN Monitörizasyonu"
+        "Postpartum",
+        "Tiroidit",
+        "TRAb",
+        "Emzirme"
       ],
-      "zorluk": "zor"
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 96, 97 + metin (ağrısız tiroidit ayırımı; RAI kesin kontrendikasyonları)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n3",
+      "metin": "64 yaşında erkek; yeni tanı Graves hipertiroidisi. Çarpıntı ve el titremesi var, istirahat nabzı 112/dk. Koroner arter hastalığı öyküsü mevcut.\n\nSemptom kontrolü için ATA 2016 kılavuzunun önerisi hangisidir?",
+      "secenekler": {
+        "A": "Semptomlar tionamidle kendiliğinden geçeceği için ek tedavi verilmemesi",
+        "B": "Rutin digoksin başlanması",
+        "C": "Rutin oral glukokortikoid başlanması",
+        "D": "Kalsiyum kanal blokerinin ilk seçenek olarak başlanması",
+        "E": "Beta-adrenerjik bloker başlanması"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Semptomatik tirotoksikozda beta bloker; özellikle yaşlı, nabız >90/dk ya da kardiyovasküler hastalık (Öneri 2).",
+      "aciklama_detay": "ATA 2016 Öneri 2 güçlü bir öneridir: semptomatik tirotoksikozu olan her hastaya beta bloker verilir. Öncelikli gruplar yaşlılar, istirahat nabzı 90/dk'nın üzerinde olanlar ve kardiyovasküler hastalığı olanlardır.\n\nRadyoaktif iyot geçici bir hormon artışı yapabildiği için, komplikasyon riski yüksek hastada semptomsuz olsa bile beta bloker düşünülmelidir (Öneri 4).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Tionamidin etkisi haftalar alır; bu süre boyunca beta bloker önerilir (Öneri 2).",
+        "B": "YANLIS — Kılavuzun semptom kontrolü önerisi beta blokerdir.",
+        "C": "YANLIS — Glukokortikoid tiroid fırtınasında çok yönlü tedavinin parçasıdır (Öneri 35); rutin semptom kontrolünde yeri yoktur.",
+        "D": "YANLIS — Kılavuzun ilk önerisi beta blokerdir.",
+        "E": "DOGRU — ATA 2016 Öneri 2: semptomatik tirotoksikozda beta bloker önerilir; özellikle yaşlılarda, istirahat nabzı 90/dk'nın üzerinde olanlarda ve kardiyovasküler hastalığı olanlarda."
+      },
+      "etiketler": [
+        "Beta bloker",
+        "Semptom kontrolü"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 2 ve 4",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n4",
+      "metin": "35 yaşında kadın; aşikâr Graves hipertiroidisi. Serbest T4 normalin üst sınırının 2,5 katı. Hasta antitiroid ilaç tedavisini seçiyor.\n\nATA 2016 kılavuzunun kaba rehberine göre metimazolün başlangıç günlük dozu hangi aralıktadır?",
+      "secenekler": {
+        "A": "30–40 mg/gün",
+        "B": "2,5–5 mg/gün",
+        "C": "5–10 mg/gün",
+        "D": "10–20 mg/gün",
+        "E": "60–80 mg/gün"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Metimazol başlangıç dozu: sT4 1–1,5× → 5–10 mg; 1,5–2× → 10–20 mg; 2–3× → 30–40 mg.",
+      "aciklama_detay": "ATA 2016 metnine göre metimazol dozu tirotoksikozun şiddetine göre seçilir, çünkü düşük doz ötiroidiyi sağlamaz, gereğinden yüksek doz ise yan etkiyi artırır:\n• serbest T4 üst sınırın 1–1,5 katı: 5–10 mg/gün\n• 1,5–2 katı: 10–20 mg/gün\n• 2–3 katı: 30–40 mg/gün\n\nAynı kılavuzdaki karşılaştırmada deri reaksiyonları yüksek doz metimazolde (30 mg/gün), düşük doza (15 mg/gün) göre daha sıktı.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — ATA 2016 metni: serbest T4 üst sınırın 2–3 katı ise başlangıç metimazol dozu 30–40 mg/gün.",
+        "B": "YANLIS — Bu doz idame ya da çok hafif tablo içindir; başlangıç rehberinde yer almaz.",
+        "C": "YANLIS — Serbest T4 üst sınırın 1–1,5 katı olduğunda önerilen dozdur.",
+        "D": "YANLIS — Serbest T4 üst sınırın 1,5–2 katı olduğunda önerilen dozdur.",
+        "E": "YANLIS — Kaba rehberin en üst basamağı 30–40 mg/gün'dür."
+      },
+      "etiketler": [
+        "Metimazol",
+        "Doz"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni, 'rough guide to initial MMI daily dosing'",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n5",
+      "metin": "Graves hipertiroidisinde antitiroid ilaç olarak hemen her hastada metimazol tercih edilir.\n\nATA 2016 kılavuzuna göre propiltiourasilin (PTU) tercih edildiği durum hangisidir?",
+      "secenekler": {
+        "A": "Çocuk hastalar",
+        "B": "65 yaş üstü hastalar",
+        "C": "Gebeliğin üçüncü üç ayı",
+        "D": "Gebeliğin ilk üç ayı",
+        "E": "Metimazolle agranülositoz gelişen hasta"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "PTU üç durumda: gebeliğin ilk üç ayı, tiroid fırtınası, metimazole minör reaksiyon + RAI/cerrahi reddi (Öneri 13).",
+      "aciklama_detay": "Metimazol daha uzun etkilidir ve PTU gibi fulminan karaciğer nekrozu yapmaz. Bu yüzden ATA 2016 Öneri 13'e göre üç istisna dışında her hastada metimazol kullanılır:\n1. Gebeliğin ilk üç ayı (metimazol embriyopatisi)\n2. Tiroid fırtınası\n3. Metimazole minör reaksiyon gösterip RAI ya da cerrahiyi kabul etmeyen hasta\n\nÇocuklarda PTU genelde kullanılmamalıdır (Öneri 64).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Çocuklarda metimazol kullanılır; PTU genelde kullanılmamalıdır (Öneri 59 ve 64).",
+        "B": "YANLIS — Yaş, PTU tercih nedeni değildir.",
+        "C": "YANLIS — İlk üç aydan sonra başlanacaksa metimazol kullanılır (Öneri 80).",
+        "D": "DOGRU — ATA 2016 Öneri 13: metimazol hemen her hastada kullanılır; istisnalar gebeliğin ilk üç ayı, tiroid fırtınası ve metimazole minör reaksiyon gösterip RAI ya da cerrahiyi reddeden hastalardır.",
+        "E": "YANLIS — Ciddi yan etkiden sonra öteki tionamide geçmek çapraz reaksiyon riski nedeniyle kontrendikedir."
+      },
+      "etiketler": [
+        "PTU",
+        "Metimazol",
+        "Gebelik"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 13, 59, 64, 80",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n6",
+      "metin": "Graves hipertiroidisi nedeniyle 6 haftadır metimazol 20 mg/gün kullanan 42 yaşında kadın; 1 gündür 38,7 °C ateş ve boğaz ağrısıyla başvuruyor.\n\nBu hastada yapılması gereken hangisidir?",
+      "secenekler": {
+        "A": "Ampirik antibiyotik başlanır, metimazole devam edilir",
+        "B": "Metimazol kesilir ve hemen diferansiyelli lökosit sayımı yapılır",
+        "C": "Metimazol yerine PTU'ya geçilir",
+        "D": "Metimazol dozu yarıya indirilir",
+        "E": "Bir sonraki planlı kontrolde rutin tam kan sayımına bakılır"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Tionamid alan hastada ateş ya da farenjit → ilaç kesilir, diferansiyelli lökosit sayımı hemen yapılır (Öneri 14, 16).",
+      "aciklama_detay": "Agranülositoz tionamidlerin en tehlikeli yan etkisidir. ATA 2016'da aktarılan bir seride vakaların %72'si ilk 60 günde, %85'i ilk 90 günde gelişti.\n\nRutin lökosit izlemi için kanıt yetersizdir (Öneri 17). Bu yüzden güvenlik ağı hastanın eğitimidir: ateş, boğaz ağrısı ya da ağız yarası olursa ilacı bırakıp hekime başvurur ve diferansiyelli sayım yapılır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Agranülositoz dışlanmadan ilaca devam etmek tehlikelidir.",
+        "B": "DOGRU — ATA 2016 Öneri 14: hasta ateş ya da farenjitte ilacı bırakıp hekime başvurmalıdır. Öneri 16: antitiroid ilaç alan her hastada ateşli hastalıkta ve farenjit başlangıcında diferansiyelli lökosit sayımı yapılmalıdır.",
+        "C": "YANLIS — Agranülositozda öteki tionamid çapraz reaksiyon riski nedeniyle kontrendikedir; önce sayım yapılır.",
+        "D": "YANLIS — Agranülositoz dozla yönetilmez; ilaç kesilir ve sayım yapılır.",
+        "E": "YANLIS — Ateş ve farenjitte sayım beklemeden hemen yapılır (Öneri 16)."
+      },
+      "etiketler": [
+        "Agranülositoz",
+        "Yan etki",
+        "Metimazol"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 14, 16, 17 + metin [E3]",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n7",
+      "metin": "Graves hastalığı nedeniyle metimazol alan 45 yaşında erkekte, tedavinin 7. haftasında mutlak nötrofil sayısı 300/mm³ bulunuyor.\n\nBu hastanın bundan sonraki antitiroid yönetimi için doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Nötrofil düzelince metimazol daha düşük dozla yeniden başlanır",
+        "B": "PTU güvenle başlanabilir, çünkü iki ilaç arasında çapraz reaksiyon yoktur",
+        "C": "Propiltiourasile geçmek kontrendikedir; kalıcı tedavi (RAI ya da cerrahi) planlanır",
+        "D": "Metimazole antihistaminikle devam edilir",
+        "E": "Agranülositoz tanımı için nötrofil sayısının 1000/mm³ altına inmesi gerekir; bu hasta sınırdadır"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Agranülositoz (MNS <500) sonrası öteki tionamid kontrendike (çapraz reaksiyon); kalıcı tedavi düşünülür.",
+      "aciklama_detay": "ATA 2016'ya göre agranülositoz, mutlak nötrofil sayısının 500'ün altına inmesidir. Ciddi bir yan etkiden sonra öteki tionamide geçilmez, çünkü metimazol ile PTU arasında çapraz reaksiyon riski vardır.\n\nAyrımı iyi bilmek gerekir: minör deri reaksiyonunda ilaca antihistaminikle devam edilebilir ya da öteki ilaca geçilebilir (Öneri 20). Ciddi yan etkide bu seçenek yoktur; geriye radyoaktif iyot ya da cerrahi kalır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Agranülositozdan sonra aynı ilaç yeniden verilmez; ATA 2016 metnine göre risk yeniden başlamayla tekrarlayabilir.",
+        "B": "YANLIS — Kılavuz çapraz reaksiyon nedeniyle öteki tionamidi kontrendike sayar.",
+        "C": "DOGRU — ATA 2016: metimazol ya da PTU ile agranülositoz ya da başka ciddi yan etki gelişen hastada öteki ilacın kullanımı çapraz reaksiyon riski nedeniyle kontrendikedir.",
+        "D": "YANLIS — Antihistaminik yalnızca minör deri reaksiyonu içindir (Öneri 20).",
+        "E": "YANLIS — ATA 2016 agranülositozu mutlak nötrofil sayısı <500 olarak tanımlar; 300 bu tanımın içindedir."
+      },
+      "etiketler": [
+        "Agranülositoz",
+        "Çapraz reaksiyon",
+        "PTU"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni [E3], [E7] ve Öneri 20",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n8",
+      "metin": "Antitiroid ilaçların karaciğer yan etkileriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Metimazolün tipik hepatotoksisitesi fulminan hepatoselüler nekrozdur",
+        "B": "Antitiroid ilaç alan her hastada aylık rutin karaciğer testi izlemi kanıta dayalı olarak önerilir",
+        "C": "PTU ile görülen karaciğer hasarı yalnızca tedavinin ikinci yılından sonra gelişir",
+        "D": "Transaminaz yükselmesi metimazolde PTU'dan daha sıktır",
+        "E": "PTU, karaciğer nakli gerektirebilen fulminan hepatik nekroz yapabilir; metimazol hepatotoksisitesi tipik olarak kolestatiktir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "PTU → fulminan hepatik nekroz (nakil gerekebilir); metimazol → tipik olarak kolestaz (ATA 2016 [E4]).",
+      "aciklama_detay": "ATA 2016'da hepatotoksisite tionamidlerin ikinci majör yan etkisi olarak geçer. Metimazolde tablo tipik olarak kolestatiktir. PTU ise ölümcül olabilen fulminan hepatik nekroz yapabilir ve bazı hastalarda karaciğer nakli gerekmiştir; FDA uyarısının nedeni budur.\n\nRutin karaciğer testi izlemi için yeterli bilgi yoktur (Öneri 19). Kaşıntılı döküntü, sarılık, açık renkli dışkı, koyu idrar, karın ağrısı ya da bulantı gelişirse testler yapılır (Öneri 18). Ciddi yan etkiler çoğunlukla ilk 3 ayda ortaya çıkar.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Fulminan nekroz PTU'ya özgüdür; metimazolde tablo tipik olarak kolestatiktir.",
+        "B": "YANLIS — Öneri 19: rutin karaciğer testi izlemi için yeterli bilgi yoktur. Testler semptom varsa yapılır (Öneri 18).",
+        "C": "YANLIS — Karaciğer yetmezliği ve agranülositoz çoğunlukla tedavinin ilk 3 ayında gelişir (ATA 2016).",
+        "D": "YANLIS — Karşılaştırmalı çalışmada hepatotoksisite PTU'da daha sıktı.",
+        "E": "DOGRU — ATA 2016 [E4]: metimazol hepatotoksisitesi tipik olarak kolestatik (hepatoselüler de görülebilir); PTU ölümcül olabilen fulminan hepatik nekroz yapabilir ve bazı hastalarda nakil gerekmiştir."
+      },
+      "etiketler": [
+        "Hepatotoksisite",
+        "PTU",
+        "Metimazol"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni [E4] + Öneri 18, 19",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n9",
+      "metin": "Uzun süredir PTU kullanan Asya kökenli 38 yaşında kadında artralji, purpurik deri lezyonları ve mikroskobik hematüri gelişiyor.\n\nBu tablo ve ilaç ilişkisi hakkında doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Bu yan etki, öteki tionamid yan etkileri gibi tedavinin ilk haftalarında ortaya çıkar",
+        "B": "PTU, miyeloperoksidaz hedefli pANCA pozitif küçük damar vaskülitine yol açabilir ve bu risk tedavi süresi uzadıkça artar",
+        "C": "PTU alan hastalarda ANCA pozitifliği, klinik vaskülit gelişeceğini kesin olarak gösterir",
+        "D": "ANCA vasküliti yalnızca metimazolle bildirilmiştir",
+        "E": "Bu hastada hedef antijen tipik olarak proteinaz-3'tür"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "PTU → pANCA (MPO) pozitif küçük damar vasküliti; risk süreyle artar, Asya kökenlilerde sık; ANCA pozitifliği ≠ vaskülit.",
+      "aciklama_detay": "ATA 2016'ya göre PTU ve nadiren metimazol pANCA pozitif küçük damar vasküliti ve ilaca bağlı lupus yapabilir. Agranülositoz ve hepatotoksisite erken dönemde görülürken vaskülit riski tedavi uzadıkça artar.\n\nHedef antijen tipik olarak miyeloperoksidazdır. Bildirimlerin çoğu Asya'dandır. PTU alanların %40'ına kadarında ANCA pozitifleşir ama büyük çoğunlukta klinik vaskülit gelişmez; yani pozitiflik tek başına tanı değildir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — ATA 2016: vaskülit riski erken yan etkilerin aksine tedavi süresiyle artar.",
+        "B": "DOGRU — ATA 2016: PTU ve nadiren metimazol pANCA pozitif küçük damar vasküliti yapabilir. Öteki yan etkilerin aksine risk tedavi süresiyle artar; hedef antijen tipik olarak miyeloperoksidazdır ve Asya kökenlilerde daha sıktır.",
+        "C": "YANLIS — PTU alanların %40'ına kadarında ANCA pozitifleşir ama büyük çoğunlukta klinik vaskülit gelişmez.",
+        "D": "YANLIS — Daha çok PTU ile, nadiren metimazolle bildirilmiştir.",
+        "E": "YANLIS — ATA 2016'ya göre hedef antijen tipik olarak granülosit miyeloperoksidazıdır."
+      },
+      "etiketler": [
+        "Vaskülit",
+        "ANCA",
+        "PTU"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni, 'Other adverse effects' (pANCA vasküliti)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n10",
+      "metin": "Yeni tanı Graves hipertiroidisi olan 30 yaşında kadına metimazol başlanacak.\n\nATA 2016 kılavuzuna göre tedavi başlamadan önce istenmesi önerilen tetkikler hangisidir?",
+      "secenekler": {
+        "A": "Yalnızca TSH",
+        "B": "Kemik iliği aspirasyonu",
+        "C": "Haftalık lökosit sayımı programı ve tek başına böbrek fonksiyon testleri",
+        "D": "Diferansiyelli tam kan sayımı ve bilirubin ile transaminazları içeren karaciğer profili",
+        "E": "ANCA ve antinükleer antikor"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Tionamid öncesi: diferansiyelli tam kan sayımı + karaciğer profili (Öneri 15).",
+      "aciklama_detay": "Başlangıç değerleri, sonradan gelişen nötropeni ya da transaminaz yükselmesinin ilaçtan mı yoksa hastalığın kendisinden mi kaynaklandığını ayırmaya yarar. Tirotoksikoz tek başına hafif nötropeni ve karaciğer testi bozukluğu yapabilir.\n\nATA 2016 Öneri 15 başlangıçta diferansiyelli tam kan sayımı ve karaciğer profili önerir. Rutin lökosit izlemi için kanıt yetersizdir (Öneri 17).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Başlangıç güvenlik tetkikleri kan sayımı ve karaciğer profilidir.",
+        "B": "YANLIS — Rutin başlangıç tetkiki değildir.",
+        "C": "YANLIS — Rutin lökosit izlemi için yeterli kanıt yoktur (Öneri 17); başlangıç tetkiki kan sayımı ve karaciğer profilidir.",
+        "D": "DOGRU — ATA 2016 Öneri 15: tedaviden önce diferansiyelli lökosit sayımını içeren tam kan sayımı ve bilirubin ile transaminazları içeren karaciğer profili önerilir.",
+        "E": "YANLIS — Rutin başlangıç tetkiki değildir."
+      },
+      "etiketler": [
+        "Metimazol",
+        "İzlem"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 15, 17",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n11",
+      "metin": "Graves hipertiroidisi için metimazolle 16 aydır ötiroid izlenen 33 yaşında kadın, ilacı ne zaman bırakabileceğini soruyor.\n\nATA 2016 kılavuzuna göre doğru yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Ötiroidiye ulaşıldıktan 1 ay sonra ilaç kesilir",
+        "B": "İlaç kesilmeden önce TRAb ölçümünün yararı yoktur",
+        "C": "Tedavi yaklaşık 12–18 ay sürdürülür; TSH ve TRAb o sırada normalse ilaç kesilir",
+        "D": "TRAb yüksek kalsa bile 18. ayda ilaç mutlaka kesilir",
+        "E": "Metimazol ömür boyu sürdürülmelidir; kesme denemesi yapılmaz"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Metimazol ~12–18 ay; kesmeden önce TSH + TRAb; normalse kes (Öneri 21, 22).",
+      "aciklama_detay": "ATA 2016 Öneri 22'ye göre metimazol yaklaşık 12–18 ay verilir. Bu sürenin sonunda TSH ve TRAb normalse ilaç kesilir. TRAb normalse remisyon şansı daha yüksektir (Öneri 21).\n\nUpToDate'te aktarılan randomize çalışmada karbimazolün 6 ve 18 ay verildiği iki grupta, kesildikten sonraki 2 yıldaki nüks oranları %58 ve %38'di. 12–18 aylık kürle remisyon sağlanamazsa, 10 yıl ve üzeri uzun süreli metimazolün etkili ve güvenli olduğu gösterilmiştir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Remisyon oranları 18 aydan kısa tedavide daha düşüktür (UpToDate); kılavuz 12–18 ay önerir.",
+        "B": "YANLIS — Öneri 21: kesmeden önce TRAb ölçülmesi önerilir.",
+        "C": "DOGRU — ATA 2016 Öneri 22: metimazol yaklaşık 12–18 ay sürdürülür, o sırada TSH ve TRAb normalse kesilir. Öneri 21: ilacı kesmeden önce TRAb ölçümü önerilir; normal düzey remisyon olasılığının yüksek olduğunu gösterir.",
+        "D": "YANLIS — TRAb yüksekse uzun süreli tedaviye devam ya da kalıcı tedavi düşünülür; uzun süreli metimazol etkili ve güvenli bulunmuştur (UpToDate).",
+        "E": "YANLIS — Kılavuz 12–18 ay sonunda kesme değerlendirmesi önerir."
+      },
+      "etiketler": [
+        "Tedavi süresi",
+        "TRAb",
+        "Remisyon"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421; UpToDate — Thionamides in the treatment of Graves' disease (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 21, 22; UpToDate Thionamides, 'Methimazole as primary therapy'",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n12",
+      "metin": "Graves hipertiroidisi olan hastalarda radyoaktif iyot (RAI) tedavisi düşünülüyor.\n\nAşağıdaki hastalardan hangisinde RAI, ATA 2016 kılavuzuna göre kabul edilebilir bir seçenektir?",
+      "secenekler": {
+        "A": "Hafif aktif orbitopatisi olan ve orbitopatinin kötüleşmesi için risk faktörü taşımayan hasta",
+        "B": "Aktif, orta-şiddetli orbitopatisi olan hasta",
+        "C": "Emziren hasta",
+        "D": "Eşlik eden tiroid kanseri şüphesi olan hasta",
+        "E": "Radyasyon güvenlik önlemlerine uyamayacak hasta"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "RAI kesin kontrendikasyonları: gebelik, emzirme, tiroid kanseri ya da şüphesi, güvenlik önlemlerine uyamama; aktif orta-şiddetli orbitopatide önerilmez.",
+      "aciklama_detay": "ATA 2016'ya göre RAI'nin kesin kontrendikasyonları şunlardır: gebelik, emzirme, eşlik eden tiroid kanseri ya da kanser şüphesi, radyasyon güvenlik önlemlerine uyamama. 4–6 ay içinde gebelik planlayan kadında dikkatle kullanılır.\n\nOrbitopatide karar aktivite ve şiddete göre verilir: aktif orta-şiddetli ya da görmeyi tehdit eden orbitopatide RAI önerilmez (Öneri 107). Hafif aktif, risk faktörsüz orbitopatide üç tedavi de kabul edilebilir (Öneri 104). Risk faktörü varsa RAI'ye steroid koruması eklenir (Öneri 106).",
+      "secenekAciklamalari": {
+        "A": "DOGRU — ATA 2016 Öneri 104: hafif aktif orbitopatisi olup risk faktörü bulunmayan hastada RAI, antitiroid ilaç ve tiroidektomi eşit kabul edilebilir seçeneklerdir (Öneri 105'e göre glukokortikoid koruması düşünülebilir).",
+        "B": "YANLIS — Öneri 107: aktif orta-şiddetli ya da görmeyi tehdit eden orbitopatide RAI önerilmez.",
+        "C": "YANLIS — Emzirme RAI'nin kesin kontrendikasyonudur.",
+        "D": "YANLIS — Tiroid kanseri ya da kanser şüphesi kesin kontrendikasyondur.",
+        "E": "YANLIS — Kesin kontrendikasyondur; önlemlere uyulamıyorsa başka tedavi seçilmelidir (Öneri 10)."
+      },
+      "etiketler": [
+        "RAI",
+        "Kontrendikasyon",
+        "Orbitopati"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni (RAI kesin kontrendikasyonları) + Öneri 10, 104, 105, 107",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n13",
+      "metin": "26 yaşında kadın; Graves hipertiroidisi için radyoaktif iyot tedavisi planlanıyor. Düzenli adet görüyor ve gebelik planı olmadığını söylüyor.\n\nATA 2016 kılavuzuna göre tedaviden önce yapılması gereken hangisidir?",
+      "secenekler": {
+        "A": "Hasta gebelik olmadığını söylediği için test gerekmez",
+        "B": "Gebelik testi RAI'den 2 hafta önce bir kez yapılır",
+        "C": "Gebelik testi yalnızca adet düzensizliği varsa istenir",
+        "D": "RAI'den hemen sonra gebelik testi yapılır",
+        "E": "Tedaviden önceki 48 saat içinde gebelik testi yapılıp negatif olduğu doğrulanır"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "RAI'den önceki 48 saat içinde gebelik testi; negatif sonucu tedaviyi veren hekim doğrular (Öneri 9).",
+      "aciklama_detay": "Gebelik RAI'nin kesin kontrendikasyonudur, çünkü fetal tiroid radyoaktif iyodu tutar. ATA 2016 Öneri 9 bu yüzden doğurganlık çağındaki her kadında tedaviden önceki 48 saat içinde gebelik testi ister. Testi tedaviyi veren hekim istemeli ve negatif sonucu kendisi doğrulamalıdır.\n\nTedaviden sonra hastaya radyasyon güvenliği önlemleri yazılı olarak verilmelidir (Öneri 10).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Öneri 9 doğurganlık çağındaki her kadın için testi şart koşar; beyan yetmez.",
+        "B": "YANLIS — Test tedaviden önceki 48 saat içinde yapılır.",
+        "C": "YANLIS — Doğurganlık çağındaki her kadında istenir.",
+        "D": "YANLIS — Amaç fetüsü korumaktır; test tedaviden önce yapılır.",
+        "E": "DOGRU — ATA 2016 Öneri 9: doğurganlık çağındaki her kadında RAI'den önceki 48 saat içinde gebelik testi yapılmalı; tedaviyi veren hekim testi istemeli ve negatif sonucu doğrulamalıdır."
+      },
+      "etiketler": [
+        "RAI",
+        "Gebelik testi"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 9, 10",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n14",
+      "metin": "72 yaşında, koroner arter hastalığı ve atriyal fibrilasyonu olan erkek hastaya Graves hipertiroidisi için radyoaktif iyot (RAI) tedavisi planlanıyor.\n\nBu hastada RAI çevresindeki antitiroid ilaç yönetimi için ATA 2016 kılavuzunun önerisi hangisidir?",
+      "secenekler": {
+        "A": "Metimazol RAI günü de kesilmeden sürdürülür",
+        "B": "RAI öncesi metimazolle ön tedavi düşünülür; metimazol RAI'den 2–3 gün önce kesilir ve RAI'den 3–7 gün sonra yeniden başlanması düşünülür",
+        "C": "Metimazol RAI'den 6 hafta önce kesilir ve sonra hiç başlanmaz",
+        "D": "Yüksek riskli hastada ön tedavi yapılmaz, çünkü RAI hormon düzeylerini hiç artırmaz",
+        "E": "Ön tedavide PTU tercih edilir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Yüksek riskli hastada: RAI öncesi metimazol, RAI'den 2–3 gün önce kes, 3–7 gün sonra yeniden başla (Öneri 5, 6).",
+      "aciklama_detay": "RAI tiroid dokusunu yıkarken depolanmış hormonu salar ve hipertiroidiyi geçici olarak ağırlaştırabilir (Öneri 4). Yaşlı ve kardiyovasküler hastalığı olan hastada bu risklidir.\n\nATA 2016 bu hastalar için üç adım önerir: beta bloker (Öneri 2, 4), RAI öncesi metimazolle ön tedavi ve metimazolü RAI'den 2–3 gün önce kesme (Öneri 5), RAI'den 3–7 gün sonra yeniden başlamayı düşünme (Öneri 6). Eşlik eden hastalıklar da RAI'den önce optimize edilir (Öneri 7).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Öneri 5'e göre metimazol RAI'den 2–3 gün önce kesilir.",
+        "B": "DOGRU — ATA 2016 Öneri 5: hipertiroidinin kötüleşmesiyle komplikasyon riski yüksek hastada RAI öncesi metimazolle ön tedavi düşünülmeli, metimazol RAI'den 2–3 gün önce kesilmelidir. Öneri 6: bu hastalarda metimazolün RAI'den 3–7 gün sonra yeniden başlanması düşünülmelidir.",
+        "C": "YANLIS — Kılavuz 2–3 gün önce kesip 3–7 gün sonra yeniden başlamayı önerir.",
+        "D": "YANLIS — Öneri 4: RAI geçici bir hormon artışı yapabilir; ön tedavi bu yüzden düşünülür.",
+        "E": "YANLIS — Öneri 5'teki ön tedavi ilacı metimazoldür."
+      },
+      "etiketler": [
+        "RAI",
+        "Ön tedavi",
+        "Yaşlı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 4, 5, 6, 7",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n15",
+      "metin": "Graves hipertiroidisi nedeniyle radyoaktif iyot (RAI) alan 48 yaşında kadının izlemi planlanıyor.\n\nATA 2016 kılavuzuna göre doğru izlem hangisidir?",
+      "secenekler": {
+        "A": "İlk kontrolde yalnızca TSH yeterlidir",
+        "B": "İlk kontrol 1 yıl sonra yapılır",
+        "C": "İlk 1–2 ayda serbest T4, total T3 ve TSH ölçülür; 6 ay sonunda hipertiroidi sürüyorsa ikinci RAI önerilir",
+        "D": "Hipertiroidi 3. ayda sürüyorsa her hastaya hemen ikinci doz verilir",
+        "E": "RAI sonrası hipotiroidi bir tedavi başarısızlığıdır"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "RAI sonrası 1–2. ayda sT4 + T3 + TSH, 6 ay 4–6 haftada bir; 6. ayda süren hipertiroidi → yeniden RAI (Öneri 11, 12).",
+      "aciklama_detay": "ATA 2016 Öneri 8'e göre Graves'te RAI tek seferde, hastayı hipotiroid yapacak yeterlikte verilir (ortalama 10–15 mCi). Hipotiroidi başarısızlık değil, hedeftir.\n\nİzlem (Öneri 11): ilk 1–2 ayda serbest T4, total T3 ve TSH; sonra 6 ay boyunca ya da hasta hipotiroid olup replasmanla stabil olana kadar 4–6 haftada bir. TSH aylarca baskılı kalabildiği için tek başına güvenilmez. 6. ayda hipertiroidi sürüyorsa yeniden RAI önerilir; 3. ayda yanıtı çok az olan seçilmiş hastalarda ek doz düşünülebilir (Öneri 12).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — RAI sonrası TSH aylarca baskılı kalabilir; Öneri 11 serbest T4 ve total T3'ü de ister.",
+        "B": "YANLIS — İlk kontrol 1–2 ay içindedir; 6 ay boyunca 4–6 haftada bir izlenir.",
+        "C": "DOGRU — ATA 2016 Öneri 11: RAI'den sonraki ilk 1–2 ayda serbest T4, total T3 ve TSH bakılır; 6 ay boyunca 4–6 haftada bir izlenir. Öneri 12: 6. ayda hipertiroidi sürüyorsa yeniden RAI önerilir.",
+        "D": "YANLIS — İkinci doz kural olarak 6. ayda; 3. ayda yalnızca yanıtı çok az seçilmiş hastalarda düşünülebilir (Öneri 12).",
+        "E": "YANLIS — Öneri 8: RAI dozu hastayı hipotiroid yapacak şekilde seçilir; hipotiroidi amaçlanan sonuçtur."
+      },
+      "etiketler": [
+        "RAI",
+        "İzlem"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 8, 11, 12",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n16",
+      "metin": "Graves hastalığı nedeniyle total tiroidektomi yapılan 70 kg ağırlığında, 40 yaşında kadın.\n\nATA 2016 kılavuzuna göre ameliyat sonrası tiroid hormonu yönetimi hangisidir?",
+      "secenekler": {
+        "A": "Levotiroksin TSH yükselene kadar başlanmaz",
+        "B": "Metimazol ameliyattan sonra 6 ay sürdürülür",
+        "C": "Levotiroksin 25 µg/gün başlanır ve 1 yıl sonra kontrol edilir",
+        "D": "Kiloya uygun levotiroksin (yaklaşık 1,6 µg/kg/gün) başlanır, TSH 6–8 hafta sonra ölçülür",
+        "E": "Beta bloker ameliyattan sonra ani olarak kesilir"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Tiroidektomi sonrası: L-tiroksin 1,6 µg/kg, TSH 6–8. haftada; ATD ameliyatta kesilir, beta bloker azaltılarak bırakılır (Öneri 30, 31).",
+      "aciklama_detay": "ATA 2016'ya göre Graves'te cerrahi seçilirse yapılacak ameliyat total ya da totale yakın tiroidektomidir (Öneri 27). Hasta ameliyata ötiroid getirilir ve hemen öncesinde iyot içeren preparat verilir (Öneri 24). Kalsiyum ve 25-OH D vitamini önceden değerlendirilir (Öneri 25).\n\nAmeliyattan sonra antitiroid ilaç kesilir, beta bloker azaltılarak bırakılır (Öneri 30). Kiloya uygun L-tiroksin (1,6 µg/kg; yaşlılarda biraz daha az) başlanır ve TSH 6–8 hafta sonra ölçülür (Öneri 31).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Total tiroidektomiden sonra hipotiroidi kaçınılmazdır; replasman hemen başlar.",
+        "B": "YANLIS — Öneri 30: antitiroid ilaç ameliyat sırasında kesilir.",
+        "C": "YANLIS — Genç ve sağlıklı hastada doz kiloya göre seçilir (1,6 µg/kg); kontrol 6–8 haftadadır.",
+        "D": "DOGRU — ATA 2016 Öneri 31: tiroidektomiden sonra kiloya uygun dozda (1,6 µg/kg) L-tiroksin başlanır (yaşlılar biraz daha az ister), TSH ameliyattan 6–8 hafta sonra ölçülür.",
+        "E": "YANLIS — Öneri 30: beta bloker ameliyattan sonra azaltılarak kesilir."
+      },
+      "etiketler": [
+        "Tiroidektomi",
+        "Levotiroksin"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 24, 25, 27, 30, 31",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n17",
+      "metin": "48 yaşında kadın; tedavi edilmemiş Graves hastalığı zemininde pnömoni sonrası 40,2 °C ateş, ajitasyon, nabız 160/dk (atriyal fibrilasyon) ve kalp yetersizliği bulgularıyla yoğun bakıma alınıyor. Burch-Wartofsky puanı 60.\n\nBu hastanın tedavisiyle ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Tanı için Burch-Wartofsky puanının 25'in altında olması gerekir",
+        "B": "Antitiroid ilaç olarak metimazol PTU'ya tercih edilir",
+        "C": "Tanı laboratuvar eşiğine göre konur; klinik bulgular tanıda belirleyici değildir",
+        "D": "Soğutma için aspirin tercih edilir",
+        "E": "İnorganik iyot, antitiroid ilaç verildikten en az 1 saat sonra başlanmalıdır"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Fırtına klinik tanıdır; BWPS ≥45 agresif tedavi; PTU tercih; iyot ATD'den ≥1 saat sonra; asetaminofenle soğutma (Öneri 13, 34, 35).",
+      "aciklama_detay": "ATA 2016 Öneri 34'e göre tiroid fırtınası tanısı, sistemik dekompansasyon bulguları olan ağır tirotoksik hastada klinik olarak konur ve tanısal bir puanlama sistemi yardımcı olarak kullanılır. Burch-Wartofsky puanı 45 ve üzeri olan hastalar agresif tedavi gerektirir; 25–44 arasında karar klinik yargıya bırakılır.\n\nTedavi çok yönlüdür (Öneri 35): beta bloker, antitiroid ilaç (PTU tercih edilir, Öneri 13), inorganik iyot, kortikosteroid, asetaminofen ve soğutucu battaniyeyle soğutma, sıvı, beslenme ve yoğun bakım desteği. İyot, antitiroid ilaçtan en az 1 saat sonra başlanır; önce verilirse yeni hormon sentezi için substrat olur.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Öneri 34: puanı 45 ve üzeri olan hastalarda agresif tedavi gerekir; 25–44 arası klinik yargıya bırakılır.",
+        "B": "YANLIS — Öneri 13: tiroid fırtınası PTU'nun tercih edildiği durumlardan biridir.",
+        "C": "YANLIS — Öneri 34: fırtına tanısı sistemik dekompansasyon bulguları olan ağır tirotoksik hastada KLİNİK olarak konur.",
+        "D": "YANLIS — Öneri 35 soğutmada asetaminofen ve soğutucu battaniye sayar. UpToDate (Thyroid storm): aspirin serum serbest T4 düzeyini artırabileceği için yerine asetaminofen kullanılmalıdır.",
+        "E": "DOGRU — ATA 2016 tiroid fırtınası tedavi tablosu: iyot antitiroid ilaçtan en az 1 saat sonra başlanır. Öneri 35: tedavi beta bloker, antitiroid ilaç, inorganik iyot, kortikosteroid, soğutma ve destek tedavisini içeren çok yönlü bir yaklaşımdır."
+      },
+      "etiketler": [
+        "Tiroid fırtınası",
+        "Burch-Wartofsky",
+        "İyot"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421; UpToDate — Thyroid storm (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Thyroid storm (asetaminofen/aspirin); ATA 2016 Öneri 13, 34, 35 + tiroid fırtınası tedavi tablosu ('Do not start until 1 hour after antithyroid drugs')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n18",
+      "metin": "71 yaşında kadın; rutin kontrolde üç ay arayla iki ölçümde TSH 0,05 mU/L; serbest T4 ve total T3 normal. Yakınması yok. Kemik mineral yoğunluğu ölçümünde osteoporoz saptanmış.\n\nATA 2016 kılavuzuna göre doğru yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Semptom olmadığı için yalnızca izlenir",
+        "B": "Subklinik hipertiroidi tedavi edilmelidir",
+        "C": "Yalnızca serbest T4 yükselirse tedavi düşünülür",
+        "D": "Tedavi yalnızca TSH ölçülemeyecek kadar düşükse (<0,01) düşünülür",
+        "E": "Etiyolojiye bakılmaksızın her hastaya radyoaktif iyot verilir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Kalıcı TSH <0,1 + (≥65 yaş, kardiyak risk, osteoporoz, ya da semptom) → subklinik hipertiroidi tedavi edilir (Öneri 73).",
+      "aciklama_detay": "ATA 2016 subklinik hipertiroidide kararı iki eksene göre verir: TSH düzeyi ve hastanın riski.\n• TSH kalıcı <0,1: 65 yaş ve üzeri, kardiyak risk ya da hastalık, osteoporoz, östrojen ya da bisfosfonat almayan postmenopozal kadın, semptom varsa → tedavi ÖNERİLİR (Öneri 73). Risksiz, 65 yaş altı asemptomatik hastada → tedavi düşünülmeli (Öneri 74).\n• TSH 0,1 ile normalin alt sınırı arasında: 65 yaş ve üzeri, kalp hastalığı, osteoporoz ya da semptom varsa → tedavi düşünülmeli (Öneri 75). 65 yaş altı, risksiz, asemptomatik hasta → izlenebilir (Öneri 76).\n\nBu hasta hem 65 yaşın üzerinde hem osteoporozlu, TSH de kalıcı olarak <0,1.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Asemptomatik izlem, TSH 0,1 mU/L ile normalin alt sınırı arasında olan, 65 yaşından genç ve kalp hastalığı ya da osteoporozu olmayan hasta içindir (Öneri 76).",
+        "B": "DOGRU — ATA 2016 Öneri 73: TSH kalıcı olarak <0,1 mU/L ise 65 yaş ve üzeri herkeste, kardiyak risk faktörü, kalp hastalığı ya da osteoporozu olanlarda, östrojen ya da bisfosfonat almayan postmenopozal kadınlarda ve hipertiroidi semptomu olanlarda tedavi önerilir.",
+        "C": "YANLIS — Subklinik hipertiroidide serbest T4 tanım gereği normaldir; karar TSH düzeyine, yaşa ve risk faktörlerine göre verilir.",
+        "D": "YANLIS — Kılavuzun eşiği kalıcı olarak <0,1 mU/L'dir.",
+        "E": "YANLIS — Öneri 77: tedavi etiyolojiye göre, aşikâr hipertiroidideki ilkelerle planlanır."
+      },
+      "etiketler": [
+        "Subklinik hipertiroidi",
+        "Yaşlı",
+        "Osteoporoz"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 73–77",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n19",
+      "metin": "38 yaşında erkek; rutin tetkikte iki ölçümde TSH 0,25 mU/L (normalin alt sınırı 0,4), serbest T4 ve total T3 normal. Yakınması, kalp hastalığı ve osteoporozu yok.\n\nATA 2016 kılavuzuna göre en uygun yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Metimazol başlanır",
+        "B": "Radyoaktif iyot tedavisi verilir",
+        "C": "Etiyoloji araştırılmadan ve tedavi verilmeden izlenebilir",
+        "D": "Acil tiroid sintigrafisi ve TRAb istenir",
+        "E": "Beta bloker ve metimazol birlikte başlanır"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "TSH 0,1 ile normalin alt sınırı arası + <65 yaş + risksiz + asemptomatik → izlem (Öneri 76).",
+      "aciklama_detay": "ATA 2016 Öneri 76'ya göre TSH hafif düşük (0,1 ile normalin alt sınırı arası) olan, 65 yaşından genç, kalp hastalığı ve osteoporozu olmayan asemptomatik hasta etiyolojisi araştırılmadan ve tedavi verilmeden izlenebilir. Tedavi ve araştırma, yaş ve risk arttıkça ve TSH 0,1'in altına indikçe gündeme gelir (Öneri 73–75).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu risk grubunda tedavi önerilmez (Öneri 76).",
+        "B": "YANLIS — Bu risk grubunda tedavi önerilmez.",
+        "C": "DOGRU — ATA 2016 Öneri 76: TSH kalıcı olarak normalin alt sınırının altında ama 0,1 mU/L'nin üzerindeyse, kalp hastalığı ya da osteoporozu olmayan 65 yaş altı asemptomatik hasta etiyoloji araştırılmadan ve tedavi verilmeden izlenebilir.",
+        "D": "YANLIS — Öneri 76 bu hastada etiyolojinin araştırılmasını gerekli görmez.",
+        "E": "YANLIS — Asemptomatik, risksiz hastada tedavi gerekmez."
+      },
+      "etiketler": [
+        "Subklinik hipertiroidi",
+        "İzlem"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 73–76",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n20",
+      "metin": "29 yaşında kadın; Graves hastalığı nedeniyle metimazol kullanırken gebe kaldığını öğreniyor. Gebeliğin 6. haftasında.\n\nGebelikte antitiroid ilaç kullanımı hakkında doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Metimazole ilk üç ayda maruziyet aplasia cutis ve koanal atrezi gibi doğumsal kusurlarla ilişkilidir; ilk üç ayda tedavi gerekiyorsa PTU kullanılır",
+        "B": "Gebelikte metimazol ve PTU'nun hiçbir teratojenik etkisi yoktur",
+        "C": "Gebelik boyunca hedef, anne serbest T4 düzeyini referans aralığın ortasının altında tutmaktır",
+        "D": "Erken gebelikte hCG'ye bağlı geçici TSH baskılanması antitiroid ilaçla tedavi edilir",
+        "E": "İkinci üç aya geçildiğinde PTU'dan metimazole geçmek kontrendikedir"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "İlk üç ay PTU (metimazol embriyopatisi: aplasia cutis, koanal atrezi %2–4); sonrası metimazol; en düşük dozla anne T4 üst sınırda (Öneri 80, 88, 89).",
+      "aciklama_detay": "ATA 2016'ya göre gebelikteki Graves hipertiroidisinde antitiroid ilaç kullanılır. İlk üç ayda PTU, ilk üç aydan sonra başlanacaksa metimazol tercih edilir (Öneri 80). İlk üç ayda PTU kullanan hasta ikinci üç ayın başında metimazole geçebilir ya da PTU'ya devam edebilir (Öneri 88).\n\nNedeni metimazol embriyopatisidir: maruz kalan çocukların %2–4'ünde aplasia cutis, koanal atrezi, özofagus ve öteki bağırsak atrezileri, karın duvarı kusurları ile göz, kalp ve idrar yolu malformasyonları bildirilmiştir.\n\nGebelik saptanınca hasta 24 saat içinde hekimine başvurmalıdır (Öneri 85). Doz, anne hormonlarını referans aralığın üst sınırında ya da hafifçe üzerinde tutacak en düşük dozdur; amaç fetal hipotiroididen kaçınmaktır (Öneri 89).",
+      "secenekAciklamalari": {
+        "A": "DOGRU — ATA 2016: metimazole maruz kalan çocukların %2–4'ünde aplasia cutis, koanal atrezi, özofagus atrezisi gibi kusurlar görülebilir. Öneri 80: ilk üç ayda antitiroid tedavi gerekiyorsa PTU, sonrasında başlanacaksa metimazol kullanılır.",
+        "B": "YANLIS — Metimazol embriyopatisi tanımlanmıştır (%2–4).",
+        "C": "YANLIS — Öneri 89: en düşük etkili dozla anne tiroid hormonları referans aralığın üst sınırında ya da hafifçe üzerinde tutulur.",
+        "D": "YANLIS — Öneri 79: hCG'ye bağlı geçici TSH baskılanması antitiroid ilaçla tedavi edilmez.",
+        "E": "YANLIS — Öneri 88: ikinci üç ayın başında metimazole geçilebilir ya da PTU'ya devam edilebilir."
+      },
+      "etiketler": [
+        "Gebelik",
+        "Metimazol embriyopatisi",
+        "PTU"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni (MMI teratojenitesi) + Öneri 79, 80, 85, 88, 89",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n21",
+      "metin": "32 yaşında kadın; 3 yıl önce Graves hastalığı için radyoaktif iyot almış, şimdi levotiroksinle ötiroid. 8 haftalık gebe.\n\nATA 2016 kılavuzuna göre TRAb izlemi hakkında doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Anne levotiroksinle ötiroid olduğu için TRAb ölçümü gereksizdir",
+        "B": "TRAb yalnızca doğumdan sonra ölçülür",
+        "C": "TRAb ölçümü yalnızca anne hipertiroidiyse anlamlıdır",
+        "D": "Annenin ötiroid olmasına bakılmaksızın TRAb ilk üç ayda ölçülür, yüksekse 18–22. haftada tekrarlanır",
+        "E": "Tek ölçüm yeterlidir; yüksek bulunsa da tekrarlanmaz"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "RAI ya da cerrahi sonrası gebede TRAb ilk üç ayda; yüksekse 18–22. haftada, o zaman da yüksekse gebelik sonunda (Öneri 93, 95).",
+      "aciklama_detay": "Bu soru sınavlarda sık kurulan bir tuzaktır: kalıcı tedavi görmüş ve şimdi levotiroksinle ötiroid olan anne. Anne ötiroid olsa da TRAb dolaşımda kalabilir, plasentayı geçer ve fetal tirotoksikoz yapabilir.\n\nATA 2016 Öneri 93 bu yüzden TRAb'nin ilk üç ayda duyarlı bir yöntemle ölçülmesini, yüksekse 18–22. haftada tekrarlanmasını ister. 18–22. haftada da yüksekse gebeliğin sonlarında yeniden ölçülür (Öneri 95). Gebeyken antitiroid ilaç alan ya da Graves tanısı gebelikte konan hastalar için de aynı izlem geçerlidir (Öneri 94).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Kalıcı tedaviden sonra TRAb yıllarca sürebilir ve plasentayı geçerek fetal tirotoksikoz yapabilir; Öneri 93 ölçümü ister.",
+        "B": "YANLIS — Ölçüm ilk üç ayda ve gerekirse 18–22. haftada yapılır.",
+        "C": "YANLIS — Fetal risk, annenin tiroid fonksiyonundan bağımsız olarak TRAb'den gelir.",
+        "D": "DOGRU — ATA 2016 Öneri 93: gebelikten önce RAI ya da tiroidektomiyle tedavi edilmiş Graves hastalarında TRAb ilk üç aydaki tiroid testleriyle birlikte duyarlı bir yöntemle ölçülür; yüksekse 18–22. haftada tekrarlanır.",
+        "E": "YANLIS — Yüksekse 18–22. haftada tekrarlanır; o zaman da yüksekse gebeliğin sonlarında yeniden ölçülür (Öneri 95)."
+      },
+      "etiketler": [
+        "Gebelik",
+        "TRAb",
+        "Fetal tirotoksikoz"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 93, 94, 95",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n22",
+      "metin": "Sigara içen 39 yaşında erkek; yeni tanı Graves hipertiroidisi, göz bulgusu yok. Eşi de evde sigara içiyor.\n\nOrbitopati riskini azaltmak için ATA 2016 kılavuzunun önerisi hangisidir?",
+      "secenekler": {
+        "A": "Göz bulgusu olmadığı için sigara konusunda girişim gerekmez",
+        "B": "Yalnızca aktif içicilik risklidir; pasif içicilik orbitopati riskini etkilemez",
+        "C": "Her sigara içen Graves hastasına profilaktik oral prednizon başlanır",
+        "D": "Orbitopati riskini sıfırlamak için hemen tiroidektomi yapılır",
+        "E": "Sigarayı bırakması önerilir, yapılandırılmış bir bırakma programına yönlendirilir ve pasif içiciliğin de riski artırdığı anlatılır"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Graves'te sigara bıraktırılır, yapılandırılmış programa yönlendirilir; pasif içicilik de orbitopati riskini artırır (Öneri 100).",
+      "aciklama_detay": "Sigara Graves orbitopatisi için en güçlü değiştirilebilir risk faktörüdür. ATA 2016 Öneri 100'e göre her Graves hastasına sigarayı bırakması önerilir ve yapılandırılmış bir programa yönlendirilir. Pasif içicilik de riski artırdığı için sorgulanmalıdır.\n\nAynı bölümde hipertiroidinin hızla düzeltilmesi de orbitopatiyi korumak için önerilir (Öneri 99). Göz bulgusu olmayan sigara içicide RAI'ye profilaktik steroid eklenmesi için kanıt yetersizdir (Öneri 103).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Sigara orbitopati gelişmesinin de risk faktörüdür; öneri her Graves hastası içindir.",
+        "B": "YANLIS — Öneri 100'e göre pasif içicilik de riski artırır.",
+        "C": "YANLIS — Göz bulgusu olmayan ve RAI alan sigara içicilerde profilaktik steroid için kanıt yetersizdir (Öneri 103).",
+        "D": "YANLIS — Tiroidektomi orbitopati riskini sıfırlamaz; değiştirilebilir ana risk faktörü sigaradır.",
+        "E": "DOGRU — ATA 2016 Öneri 100: Graves hastalarına sigarayı bırakmaları önerilmeli ve yapılandırılmış programa yönlendirilmelidir; aktif ve pasif içicilik orbitopati riskini artırdığı için pasif maruziyet de sorgulanıp hastaya anlatılmalıdır."
+      },
+      "etiketler": [
+        "Orbitopati",
+        "Sigara"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 99, 100, 103",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n23",
+      "metin": "Graves hipertiroidisi olan 44 yaşında kadın; göz muayenesinde hafif aktif orbitopati var. Sigara içiyor ve TRAb düzeyi çok yüksek. Hasta kalıcı tedavi olarak radyoaktif iyodu (RAI) tercih ediyor.\n\nATA 2016 kılavuzuna göre doğru yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Hafif orbitopatide RAI kesin olarak kontrendikedir",
+        "B": "Steroid koruması gerekmez; risk faktörleri RAI sonrası orbitopati seyrini etkilemez",
+        "C": "RAI'ye glukokortikoid koruması eşlik etmelidir",
+        "D": "RAI'den sonra hipotiroidiye izin verilir ve geç düzeltilir",
+        "E": "Orbitopati nedeniyle RAI dozu yarıya indirilir"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Hafif aktif orbitopati + risk faktörü (sigara, yüksek TRAb) + RAI → glukokortikoid koruması (Öneri 106).",
+      "aciklama_detay": "ATA 2016'da RAI ile orbitopati ilişkisi aktivite, şiddet ve risk faktörlerine göre basamaklanır:\n• Orbitopati yok, sigara içmiyor: üç tedavi de eşit (Öneri 101).\n• Hafif aktif orbitopati, risk faktörü yok: üç tedavi de eşit (Öneri 104); RAI seçilirse steroid düşünülebilir (Öneri 105).\n• Hafif orbitopati + risk faktörü: RAI'ye steroid koruması önerilir (Öneri 106).\n• Aktif orta-şiddetli ya da görmeyi tehdit eden orbitopati: RAI önerilmez (Öneri 107).\n\nDeGroot'a göre standart koruma rejimi, RAI'den 1–3 gün sonra başlanan oral prednizondur (0,4–0,5 mg/kg/gün; 4 hafta, sonra 8 haftada azaltılarak kesilir).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — RAI'nin önerilmediği durum aktif orta-şiddetli ya da görmeyi tehdit eden orbitopatidir (Öneri 107); hafif orbitopatide RAI bir seçenektir.",
+        "B": "YANLIS — Yüksek TRAb ve sigara kötüleşme riskini artırır; Öneri 106 bu durumda koruma önerir.",
+        "C": "DOGRU — ATA 2016 Öneri 106: hafif orbitopatisi olup RAI ile tedavi edilen hastada orbitopatinin kötüleşmesi için risk faktörü (yüksek TRAb, sigara) varsa steroid koruması önerilir.",
+        "D": "YANLIS — Geç düzeltilen RAI sonrası hipotiroidi orbitopati için risk faktörüdür; ötiroidi hızla sağlanmalıdır (Öneri 99).",
+        "E": "YANLIS — Graves'te RAI, hastayı hipotiroid yapacak yeterli dozda tek seferde verilir (Öneri 8)."
+      },
+      "etiketler": [
+        "Orbitopati",
+        "RAI",
+        "Steroid profilaksisi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421; DeGroot's Endocrinology, Graves' Orbitopathy bölümü (Lee & Kahaly)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 8, 99, 101, 104–107; DeGroot GO, glukokortikoid profilaksisi tablosu",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "n24",
+      "metin": "Aktif, orta-şiddetli Graves orbitopatisi nedeniyle teprotumumab tedavisi planlanan 52 yaşında erkek hastanın tip 2 diyabeti var.\n\nTeprotumumab hakkında doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "TSH reseptörüne bağlanan bir küçük molekül antagonistidir",
+        "B": "IGF-1 reseptörüne bağlanan tam insan IgG1 monoklonal antikorudur; önemli yan etkisi hiperglisemidir ve daha çok önceden diyabeti olanları etkiler",
+        "C": "Etkisini B hücrelerini (CD20) yok ederek gösterir",
+        "D": "Proptozise etkisi yoktur; yalnızca Klinik Aktivite Skorunu düşürür",
+        "E": "Diyabetli hastalarda kan şekerini düşürdüğü için tercih edilir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Teprotumumab: anti-IGF-1R tam insan IgG1; ~3 mm proptozis azalması; yan etkisi hiperglisemi (%7, özellikle diyabetlilerde).",
+      "aciklama_detay": "Orbital fibroblastlarda TSH reseptörü ile IGF-1 reseptörü birlikte çalışır ve hyaluronik asit üretimini ve yağ dokusu artışını uyarır. Teprotumumab bu ikinci reseptörü hedefler.\n\nDeGroot'a göre teprotumumab, IGF-1R'nin hücre dışı bölümüne bağlanan tam insan IgG1 blokör antikorudur ve reseptörün yüzeyden neredeyse tamamen içeri alınıp yıkılmasını sağlar. Çalışmalarda yanıt hızlı (çoğu yanıtlıda 6. haftada) ve belirgindi: ortalama 3 mm proptozis azalması, tek duvar dekompresyonla karşılaştırılabilir. Tek önemli yan etki %7 hastada görülen hiperglisemiydi; daha çok önceden diyabeti olanlarda görüldü ve antidiyabetik ilaç ayarıyla kolayca yönetildi.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Teprotumumab bir monoklonal antikordur ve hedefi IGF-1 reseptörüdür.",
+        "B": "DOGRU — DeGroot GO: teprotumumab IGF-1R'nin hücre dışı bölümüne bağlanan tam insan IgG1 blokör antikorudur. Klinik çalışmalardaki tek önemli yan etkisi hastaların %7'sinde görülen ve daha çok önceden diyabeti olanları etkileyen hiperglisemidir.",
+        "C": "YANLIS — B hücrelerini hedefleyen ilaç rituksimabdır; teprotumumabın hedefi IGF-1R'dir.",
+        "D": "YANLIS — DeGroot'a göre ortalama 3 mm proptozis azalması sağlar; bu, tek duvar orbital dekompresyonla karşılaştırılabilir.",
+        "E": "YANLIS — Tersine, hiperglisemi yapar ve daha çok önceden diyabeti olanları etkiler."
+      },
+      "etiketler": [
+        "Teprotumumab",
+        "Orbitopati",
+        "IGF-1R"
+      ],
+      "zorluk": "zor",
+      "kaynak": "DeGroot's Endocrinology, Graves' Orbitopathy bölümü (Lee & Kahaly)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "DeGroot GO, 'Teprotumumab. Pathophysiological basis and mechanisms of actions' + klinik etkinlik paragrafı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
     },
     {
       "id": "s3",
@@ -87,9 +814,16 @@
         "TSHR / IGF-1R",
         "CAS",
         "Sigara",
-        "Proptozis"
+        "Proptozis",
+        "İleri düzey"
       ],
-      "zorluk": "zor"
+      "zorluk": "zor",
+      "kaynak": "DeGroot's Endocrinology, Graves' Orbitopathy bölümü (Lee & Kahaly)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "DeGroot GO: TSH-R/IGF-1R çapraz etkileşimi; CAS ≥3/7 aktif",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s4",
@@ -116,10 +850,16 @@
         "Graves Tiroiditi",
         "Hürthle Hücresi",
         "Psammoma",
-        "Metastaz Yolu"
+        "Metastaz Yolu",
+        "İleri düzey"
       ],
       "zorluk": "zor",
-      "kaynak": "Underwood's Pathology; DeGroot's Endocrinology, Graves Disease bölümü (histopatoloji)"
+      "kaynak": "Underwood's Pathology; DeGroot's Endocrinology, Graves Disease bölümü (histopatoloji)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "DeGroot Graves Disease histopatoloji ('germinal centers is uncommon') + ClinicalKey Hyperthyroid Disorders",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s5",
@@ -146,97 +886,16 @@
         "TSAb",
         "A Alt Birimi",
         "Iscalimab",
-        "ATX-GD-59"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s6",
-      "metin": "46 yaşında kadın hasta; her iki gözde öne doğru fırlama (proptozis), çift görme (diplopi) ve göz çevresinde dolgunluk şikayetleriyle başvuruyor. Yapılan muayenede bilateral üst kapak retraksiyonu ve kısıtlı göz hareketleri saptanıyor. Çekilen orbital bilgisayarlı tomografi (BT) ve manyetik rezonans görüntülemede (MRG) ekstraoküler kasların (EOM) gövde (belly) kısımlarında genişleme izlenirken, tendon yapışma yerlerinin (insertion) korunduğu (sparing) tespit ediliyor.\n\nGraves Orbitopatisinin (Tiroid Göz Hastalığı - GED) klinik ve radyolojik değerlendirmesi, MRG sekans özellikleri ve radyolojik ayırıcı tanıları ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "İdiyopatik Orbital İnflamasyon (İOİ / orbital psödötümör), Graves orbitopatisinin aksine sıklıkla ekstraoküler kasların tendon yapışma yerlerini (tendinous insertions) de kapsar ve ağrılı inflamatuvar seyir gösterir.",
-        "B": "3 Tesla MRG'de uygulanan Dixon-T2 ağırlıklı görüntüleme (Dixon-T2WI), inflamasyonlu ekstraoküler kasları saptamada konvansiyonel T1 ve T2 sekanslarına kıyasla daha düşük duyarlılığa ancak daha yüksek özgüllüğe sahiptir.",
-        "C": "Graves orbitopatisine bağlı gelişen Kompresif Optik Nöropatide (KON), görme alanındaki bozulmayı (mean deviation - MD) en güçlü öngören radyolojik parametre inferior rektus kasının alanındaki artıştır.",
-        "D": "Orbital lenfoma vakalarında ekstraoküler kas tutulumu tipik olarak bilateral, ağrısız ve tendon yapışma yerlerinin korunduğu homojen bir tutulum paterni gösterir.",
-        "E": "BT incelemesinde Hounsfield Ünitesi (HU) yoğunluk ölçümlerinde, ekstraoküler kaslardaki yağ infiltrasyonuna bağlı olarak Graves hastalarının kas densitesi sağlıklı kontrollere göre belirgin derecede daha yüksek (daha pozitif HU) saptanır."
-      },
-      "dogru": "A",
-      "aciklama_kisa": "Graves orbitopatisinde kas gövdesi genişler, tendon yapışma yerleri korunur (tendon sparing); İdiyopatik Orbital İnflamasyonda ise tendon yapışma yerleri de tutulur ve tablo ağrılıdır.",
-      "aciklama_detay": "Graves Orbitopatisi (GED), erişkinlerde en sık görülen orbital patolojidir. Klinik tanının doğrulanması, hastalık aktivitesinin değerlendirilmesi ve ayırıcı tanıların yapılması aşamasında BT ve MRG kilit rol oynar.\n\nİdiyopatik Orbital İnflamasyon (İOİ / orbital psödötümör), ekstraoküler kas tutulumu yapan hastalıkların radyolojik ayırıcı tanısında öne çıkar. Graves orbitopatisinde kas gövdesi (belly) genişlerken tendon yapışma yerleri karakteristik olarak korunur (tendon sparing). Buna karşılık İOİ'de inflamatuvar süreç ekstraoküler kasların tendon yapışma yerlerini de tutar (tendon involvement); retro-bulber yağ dokusuna, sklera-göz küresi bileşkesine ve kavernöz sinüse doğru uzanım gösterebilen ağrılı bir tablo oluşturur.",
-      "secenekAciklamalari": {
-        "A": "DOGRU — Graves orbitopatisinde tendon yapışma yerleri korunurken, İdiyopatik Orbital İnflamasyonda tendon yapışma yerleri de tutulur; retro-bulber yağ dokusuna, sklera-göz küresi bileşkesine ve kavernöz sinüse uzanabilen ağrılı bir tablodur.",
-        "B": "YANLIS — 3 Tesla MRG'de Dixon-T2WI sekansı, Graves orbitopatisinde inflamasyonlu ekstraoküler kasların tespiti açısından konvansiyonel T1, T2 ve yağ baskılı T2WI sekanslarına kıyasla hem daha yüksek duyarlılığa (%100 vs. %94.7) hem de daha yüksek özgüllüğe (%71.2 vs. %68.5) sahiptir. Ayrıca artefakt oluşturma oranı belirgin derecede düşüktür.",
-        "C": "YANLIS — Kompresif Optik Nöropati (KON) gelişen Graves hastalarında BT ve MRG'de yapılan çok değişkenli regresyon analizleri; görme alanı bozulmasını (mean deviation - MD) toplam kas alanından veya inferior rektustan ziyade süperior rektus-levatör kas kompleksinin alanındaki artışın bağımsız ve en güçlü şekilde öngördüğünü göstermiştir.",
-        "D": "YANLIS — Primer orbital lenfomalar ekstraoküler kasları tuttuğunda sunum tipik olarak tek taraflı (unilateral) ve ağrısızdır; Graves'in aksine tendon yapışma yerlerinde kalınlaşma ve tendon tutulumu eşlik eder.",
-        "E": "YANLIS — Ekstraoküler kaslardaki yağ infiltrasyonu Hounsfield Ünitesi (HU) densitesini düşürür (yağ dokusu negatif HU değerine sahiptir). Bu nedenle GED hastalarının ekstraoküler kas HU densitesi (−40.4 HU), sağlıklı kontrollerin kas densitesine (−34.8 HU) kıyasla anlamlı derecede daha düşük (daha negatif) ölçülür."
-      },
-      "etiketler": [
-        "Graves Orbitopatisi",
-        "Orbital Görüntüleme",
-        "Tendon Sparing",
-        "Dixon-T2WI",
-        "Ayırıcı Tanı"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s7",
-      "metin": "Graves orbitopatisinin (GED) klinik derecelendirme ve aktivite skorlama sistemleri (CAS, EUGOGO, NO SPECS, VISA), radyolojik görüntüleme sekansları (BT ve MRG) ve ayırıcı tanıya giren diğer orbital patolojiler ile ilgili kaynak verileri doğrultusunda aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Clinical Activity Score (CAS) sisteminde periorbital inflamasyona ait 7 parametrelik ilk değerlendirmede skorun ≥4 olması, kortikosteroid tedavisinin etkinliğini öngörmede %80 pozitif tahmin değerine (PPV) sahiptir.",
-        "B": "VISA derecelendirme sisteminde inflamasyon parametreleri üzerinden 10 puanlık ölçekte skorun ≥3 olması, progresif inflamasyonu gösterir ve agresif immunomodülatör tedavi gerektirir.",
-        "C": "Graves orbitopatili hastalarda üst göz kapağı retraksiyonu (upper eyelid retraction) yaklaşık %40 oranında görülür ve primer olarak izole inferior rektus kası büyümesi ile korelasyon gösterir.",
-        "D": "Primer orbital lenfoma vakalarında ekstraoküler kas tutulumu tipik olarak bilateral, ağrısız ve tendon yapışma yerlerinin korunduğu (tendon sparing) bir patern sergiler.",
-        "E": "3 Tesla MRG'de uygulanan Dixon-T2 ağırlıklı görüntüleme (Dixon-T2WI), konvansiyonel T1 ve T2 sekanslarına kıyasla inflamasyonlu ekstraoküler kasları saptamada daha düşük duyarlılığa sahiptir."
-      },
-      "dogru": "A",
-      "aciklama_kisa": "İlk başvuruda CAS ≥4 olması, kortikosteroid tedavisinin başarısını öngörmede %80 pozitif tahmin değerine (ve %64 negatif tahmin değerine) sahiptir.",
-      "aciklama_detay": "Graves orbitopatisinde (GED) hastalık aktivitesinin değerlendirilmesi, tedavi stratejisinin belirlenmesi ve radyolojik ayırıcı tanıların yapılması klinik süreçlerin temelini oluşturur.\n\nClinical Activity Score (CAS), periorbital yumuşak doku inflamasyonuna ait 7 farklı klinik belirti ve semptomu puanlayan ikili bir skorlama sistemidir. İlk başvuru değerlendirmesinde CAS puanının 4 ve üzerinde (≥4) olması, uygulanacak immünosüpresif kortikosteroid tedavisinin başarısını öngörmede %80 pozitif tahmin değerine (PPV) ve %64 negatif tahmin değerine (NPV) sahiptir.",
-      "secenekAciklamalari": {
-        "A": "DOGRU — İlk başvuru değerlendirmesinde CAS ≥4, kortikosteroid tedavisinin başarısını öngörmede %80 PPV ve %64 NPV taşır.",
-        "B": "YANLIS — VISA (Vision, Inflammation, Strabismus, Appearance) sisteminde 10 üzerinden hesaplanan inflamasyon skorunda, puanın 4'ün altında (<4) olması durumunda hastalar konservatif izlenir; puanın 5 ve üzerinde (≥5) olması progresif inflamasyonu gösterir ve daha agresif bir medikal rejimi gerektirir.",
-        "C": "YANLIS — Graves orbitopatili hastaların %80'inden fazlasında üst göz kapağı retraksiyonu gelişir. Bu bulgu izole inferior rektus ile değil, süperior rektus-levatör kas kompleksinin büyümesi ile doğrudan korelasyon gösterir. (İnferior rektus genel olarak en sık büyüyen kas kabul edilse de izole süperior rektus-levatör kompleksi tutulumu hastaların %30'unda görülür).",
-        "D": "YANLIS — Orbital lenfomada ekstraoküler kas tutulumu genellikle tek taraflı (unilateral) ve ağrısızdır; Graves'in aksine tendon kalınlaşması ve tendon yapışma yerlerinin tutulumu eşlik eder.",
-        "E": "YANLIS — 3 Tesla MRG'de uygulanan Dixon-T2WI sekansı, konvansiyonel T1, T2 ve yağ baskılı T2WI sekanslarına kıyasla inflamasyonlu ekstraoküler kasları saptamada daha yüksek duyarlılığa (%100 vs. %94.7) ve daha yüksek özgüllüğe (%71.2 vs. %68.5) sahiptir. Ayrıca artefakt gösterme oranı anlamlı derecede daha düşüktür."
-      },
-      "etiketler": [
-        "CAS",
-        "VISA",
-        "NO SPECS",
-        "Kapak Retraksiyonu",
-        "Graves Orbitopatisi"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s8",
-      "metin": "Gebe olmayan 38 yaşında kadın hasta, 3 aydır devam eden aşırı halsizlik, kilo kaybı, çarpıntı ve sıcağa tahammülsüzlük şikayetleriyle başvuruyor. Muayenede diffüz guatr saptanıyor. Laboratuvarda TSH: <0.01 mU/L, sT4: 2.8 ng/dL (normal üst sınırının ~2 katı, orta-şiddetli hipertiroidi) ve TRAb (TSH reseptör antikoru) pozitif tespit ediliyor. Göz muayenesinde hafif kapak retraksiyonu dışında orta-şiddetli aktif orbitopati saptanmıyor.\n\nGebe olmayan erişkinlerde Graves hipertiroidisinin tedavi seçenekleri, ilaç dozajları, seyir ve izlem ilkeleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Gebe olmayan erişkinlerde metimazol ile ötiroidizme ulaşma süresi propiltiourasille (PTU) karşılaştırıldığında belirgin şekilde daha uzundur; bu nedenle hızlı hormonal kontrol gerektiren vakalarda ilk tercih PTU olmalıdır.",
-        "B": "Karbimazol, vücutta metimazole metabolize olan bir ön-ilaç olup eşdeğer metimazol düzeyi elde etmek için gereken karbimazol dozu metimazol dozundan %40 daha düşüktür (10 mg karbimazol ~15 mg metimazole denktir).",
-        "C": "Metimazol tedavisinin 6. ayından sonra serum TSH düzeyi halen baskılı (<0.01 mU/L) seyreden hastaların, 1-2 yıllık antitiroid tedavi tamamlandıktan sonra ilaç kesildiğinde kalıcı remisyona girme olasılığı son derece düşüktür.",
-        "D": "Graves hipertiroidisi tedavisi sonrasında hastaların kilo alma eğilimi ile ilgili olarak; radyoaktif iyot (RAI) tedavisi sonrası hipotiroidi gelişen hastalar, antitiroid ilaçla tedavi edilenlere kıyasla belirgin şekilde daha az kilo alırlar.",
-        "E": "Antitiroid ilaç (tionamid) tedavisi başlanan hastaların izleminde, tedavi başlangıcından 2-4 hafta sonra ölçülen serum TSH düzeyi ötiroidiye yanıtı değerlendirmede en duyarlı biyokimyasal parametredir."
-      },
-      "dogru": "C",
-      "aciklama_kisa": "6 aydan uzun tedaviye rağmen TSH'nin baskılı kalması, 1-2 yıl sonunda ilaç kesildiğinde kalıcı remisyon ihtimalinin çok düşük olduğunu öngörür.",
-      "aciklama_detay": "Gebe olmayan erişkinlerde Graves hipertiroidisinin yönetimi; antitiroid ilaçlar (tionamidler), radyoaktif iyot (RAI) ablasyonu ve cerrahi (total/yakın total tiroidektomi) olmak üzere üç ana tedavi seçeneğini kapsar.\n\nAntitiroid ilaç (tionamid) tedavisi alan hastalarda 6 aydan uzun süren tedaviye rağmen serum TSH düzeylerinin halen baskılı kalması, ilacın 1-2 yıl sonunda kesilmesini takiben hastanın kalıcı remisyona girme ihtimalinin son derece düşük olduğunu öngörür. Benzer şekilde, 1 yılı aşkın tedaviye rağmen serum TRAb / TSI düzeylerinin yüksek kalması da ilaç kesildikten sonra nüks riskinin yüksek olduğunu gösterir.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Klinik çalışmalarda metimazol ile ötiroidi durumuna (normal sT4 ve sT3) ulaşma süresi ortalama 5.8 hafta iken, PTU ile bu süre 16.8 haftadır. Metimazol, ötiroidiyi PTU'ya kıyasla belirgin şekilde daha hızlı sağladığı, günde tek doz kullanılabildiği ve hepatotoksisite riski daha düşük olduğu için gebeliğin 1. trimesterı dışındaki tüm vakalarda primer tercihtir.",
-        "B": "YANLIS — Karbimazol vücutta metimazole dönüşür; ancak eşdeğer metimazol dozu sağlamak için gereken karbimazol miktarı metimazol dozundan yaklaşık %40 daha YÜKSEKTİR. Örneğin, 10 mg karbimazol yaklaşık 6 mg metimazole denktir.",
-        "C": "DOGRU — 6 aydan uzun tedaviye rağmen TSH'nin baskılı kalması kalıcı remisyon ihtimalinin çok düşük olduğunu öngörür; 1 yılı aşkın tedaviye rağmen TRAb/TSI yüksekliği de nüks riskini gösterir.",
-        "D": "YANLIS — Hipertiroidi tedavisi sonrasında kilo alımı sık görülür (erkeklerde ortalama 8 kg, kadınlarda 5.5 kg). Ancak sanılanın aksine, radyoaktif iyot (RAI) tedavisi sonrasında hipotiroidi gelişen hastalar, antitiroid ilaçla tedavi edilenlere kıyasla anlamlı derecede DAHA FAZLA kilo almaktadır.",
-        "E": "YANLIS — Antitiroid ilaç tedavisi veya RAI sonrasında serum TSH düzeyleri hasta ötiroid hale geldikten sonra bile haftalarca (bazen aylarca) baskılı kalmaya devam edebilir. Bu nedenle erken dönem izlemde TSH düzeylerine güvenilmemeli; tedaviye yanıt ve doz ayarlaması birincil olarak serum serbest T4 (sT4) ve total T3 düzeyleri üzerinden yapılmalıdır."
-      },
-      "etiketler": [
-        "Antitiroid İlaç",
-        "Remisyon Öngörüsü",
-        "Metimazol vs PTU",
-        "Karbimazol",
-        "İzlem"
+        "ATX-GD-59",
+        "İleri düzey"
       ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Graves' hyperthyroidism in nonpregnant adults: Overview of treatment"
+      "kaynak": "DeGroot's Endocrinology, Graves Disease bölümü (TSAb: kappa hafif zincir, IgG1 kısıtlılığı)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "DeGroot Graves Disease: 'TSAb are high affinity and usually show restriction to the κ light-chain and the IgG1 subclass… clinical disease manifests itself quickly'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s9",
@@ -263,10 +922,16 @@
         "Glukokortikoid Profilaksisi",
         "ATA 2016",
         "ETA 2018",
-        "Graves Orbitopatisi"
+        "Graves Orbitopatisi",
+        "İleri düzey"
       ],
       "zorluk": "zor",
-      "kaynak": "DeGroot's Endocrinology (Lee & Kahaly, Graves' Orbitopathy); ATA 2016 · ETA 2018"
+      "kaynak": "DeGroot's Endocrinology (Lee & Kahaly, Graves' Orbitopathy); ATA 2016 · ETA 2018",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "DeGroot GO, 'Glucocorticoid prophylaxis indications' tablosu (ATA 2016 ↔ ETA 2018)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s10",
@@ -293,130 +958,16 @@
         "IGF-1R",
         "Biyolojik Tedavi",
         "Tokilizumab",
-        "Rituksimab"
+        "Rituksimab",
+        "İleri düzey"
       ],
       "zorluk": "zor",
-      "kaynak": "DeGroot's Endocrinology (Lee & Kahaly, Graves' Orbitopathy)"
-    },
-    {
-      "id": "s11",
-      "metin": "Graves hastalığında konvansiyonel 12–18 aylık antitiroid ilaç (ATD) tedavisi sonrasında yaklaşık %50 oranında tirotoksikoz nüksü gözlenmesi nedeniyle, son yıllarda uzun süreli antitiroid ilaç kullanımı (LT-ATD / Long-term Thionamide, ≥5 yıl / ≥60 ay) ön plana çıkmıştır.\n\nGraves hastalığında uzun süreli antitiroid ilaç (LT-ATD) tedavisinin etkinliği, güvenliliği, TRAb dinamikleri ve radyoaktif iyot (RAI) ablasyonu ile karşılaştırmalı sonuçları hakkında aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Konvansiyonel 12–18 aylık tedavi sonrası nüks oranının yüksek olmasına karşın, metimazol tedavisinin 24 ayı (2 yılı) aşacak şekilde uzatılması vaskülit ve agranülositoz gibi majör yan etki riskini 5 kat artırdığından kılavuzlarca kesin olarak kontrendike kabul edilir.",
-        "B": "Graves hastalığında düşük doz metimazol tedavisinin kesintisiz olarak ≥5 yıl (≥60 ay) boyunca sürdürülmesi (LT-ATD), hastaların %80'inden fazlasında kalıcı biyokimyasal remisyon (kür) sağlar; ilaç yan etkilerinin neredeyse tamamı tedavinin ilk yılında ortaya çıktığı için uzun dönem metimazol kullanımı radyoaktif iyota (RAI) kıyasla kalıcı hipotiroidiyi önleme, lipid profili ve kardiyovasküler parametreler açısından daha üstün klinik sonuçlar sunar.",
-        "C": "18 aylık metimazol tedavisi sonunda serum TRAb (TSH reseptör antikoru) düzeyi ≥0.9 IU/L saptanan hastaların tamamında ilaç derhal kesilmeli ve hasta doğrudan radyoaktif iyot ablasyonuna sevk edilmelidir.",
-        "D": "65 yaş üstü subklinik hipertiroidisi (TSH <0.1 mIU/L) olan hastalarda yapılan 5 yıllık randomize kontrollü çalışmada, radyoaktif iyot (RAI) alanların %94'ü ötiroid kalırken, metimazol (MMI) alanların %66'sında kalıcı hipotiroidi ve replasman ihtiyacı gelişmiştir.",
-        "E": "Çocuk ve adolesan Graves hastalarında uzun süreli metimazol kullanımı (≥5 yıl) yetişkinlere kıyasla nüks riskini engellemediği için çocukluk çağı Graves vakalarında 12. aydan sonra cerrahi veya RAI tek standart seçenektir."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "Metimazolün kesintisiz ≥60 ay sürdürülmesi hastaların %80'inden fazlasında kalıcı remisyon sağlar; majör yan etkilerin %96.5'i ilk yılda çıkar ve LT-ATD, RAI'ye kıyasla kalıcı hipotiroidiyi önler.",
-      "aciklama_detay": "Graves hastalığının tıbbi tedavisinde konvansiyonel 12–18 aylık tionamid kullanımını takiben hastaların yaklaşık %50'sinde tirotoksikoz nüksü gelişmektedir. Son klinik araştırmalar ve biyokimyasal izlem verileri, antitiroid ilaç tedavisinin 5 yıl ve üzerine uzatılmasının (LT-ATD) hem erişkinlerde hem de çocuklarda kalıcı remisyon oranlarını belirgin şekilde artırdığını ve ablasyon tedavilerine güvenli bir alternatif oluşturduğunu göstermektedir.\n\nMetimazol (MMI) tedavisinin kesintisiz olarak en az 60 ay (≥5 yıl) sürdürülmesi, ilaç kesildikten sonra hastaların %80'inden fazlasında kalıcı biyokimyasal remisyon sağlamaktadır. Tionamidlere bağlı majör yan etkilerin %96.5'i tedavinin ilk 1 yılı içinde ortaya çıkmaktadır; 1. yıldan sonra ek majör toksisite riski neredeyse yok denecek kadar düşüktür. Ayrıca RAI ve cerrahi ablasyon hastaların büyük çoğunluğunda ömür boyu levotiroksin tedavisi gerektiren kalıcı hipotiroidiye yol açarken; uzun süreli metimazol tedavisi kalıcı hipotiroidiyi önlemekte, daha stabil TSH düzeyleri sağlamakta, lipid profili, ekokardiyografik parametreler ve nöropsikolojik testlerde RAI'ye göre daha üstün sonuçlar sunmaktadır.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Konvansiyonel 12–18 aylık tedavi sonrası nüks oranı %50 civarındadır. Ancak tionamidlerin 2 yılı veya 5 yılı aşan uzun süreli kullanımı kontrendike değildir. Aksine, 1 yıldan uzun süreli ATD kullanan 1660 hastanın değerlendirildiği çalışmada görülen 141 advers olayın yalnızca 5'i (%3.5) 1. yıldan sonra meydana gelmiştir.",
-        "B": "DOGRU — ≥60 aylık kesintisiz metimazol hastaların %80'inden fazlasında kalıcı remisyon sağlar; majör yan etkiler ilk yılda toplanır ve LT-ATD, RAI'ye kıyasla kalıcı hipotiroidiyi önlemek dahil daha üstün klinik sonuçlar verir.",
-        "C": "YANLIS — 18 aylık metimazol tedavisi sonunda hastaların %80–90'ında serum TRAb düzeyi hâlen ≥0.9 IU/L seyredebilir. Bu durumda ilaç derhal kesilip hasta ablasyona yönlendirilmemeli; metimazol tedavisi en az 5 yıla (≥60 ay) tamamlanacak şekilde uzatılmalıdır. Çünkü hastaların yaklaşık %40'ında TRAb düzeylerinin kademeli olarak düşüp normale dönmesi 5-6 yıla kadar sürebilmektedir.",
-        "D": "YANLIS — 65 yaş ve üzeri subklinik hipertiroidisi olan 306 hastayı içeren 5 yıllık randomize kontrollü çalışmada; RAI uygulanan hastaların %66'sında kalıcı hipotiroidi gelişerek levotiroksin replasmanı gerekmiş, buna karşın düşük doz metimazol alan hastaların %94'ü ötiroid kalmıştır (şıktaki oranlar terstir).",
-        "E": "YANLIS — Juvenil (çocuk ve adolesan) Graves hastalarında da uzun süreli metimazol kullanımı (ortalama 5-8 yıl) oldukça etkilidir. 56 çocuk hastanın incelendiği RCT çalışmasında, 4 yıllık takip sonunda nüks oranı konvansiyonel grupta %67 iken, uzun süreli MMI grubunda yalnızca %12 olarak saptanmıştır."
-      },
-      "etiketler": [
-        "Uzun Süreli ATD",
-        "LT-MMI",
-        "Remisyon",
-        "RAI Karşılaştırması",
-        "Juvenil Graves"
-      ],
-      "zorluk": "zor",
-      "kaynak": "Azizi et al. — Long-term thionamide antithyroid treatment of Graves' disease (Best Pract Res Clin Endocrinol Metab, 2023)"
-    },
-    {
-      "id": "s12",
-      "metin": "Graves hipertiroidisinde antitiroid ilaç (ATD) tedavisinin süresi, TSH reseptör antikoru (TRAb) kinetiği, 24 yıla varan çok uzun süreli metimazol (LT-MMI) kullanımı ve güncel klinik yönetim algoritmaları ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "18 aylık metimazol tedavisi sonunda ölçülen serum TRAb düzeyi 0.9 ila 4.4 IU/L arasında saptanan hastaların tamamında ilaç kesildiğinde nüks gelişmez; bu aralık tam immünolojik remisyonu gösterir.",
-        "B": "5 yılı aşan uzun süreli metimazol tedavisinde serum TRAb takibi tanısal değerini yitirir; çünkü serum TRAb düzeyleri 2. yıldan sonra hiçbir zaman 1.7 IU/L seviyesinin altına inmez.",
-        "C": "24 yıla varan kesintisiz çok uzun süreli metimazol (LT-MMI) tedavisinde hastaların günlük ilaç ihtiyacı zamanla artış gösterir ve 20. yılda ortalama günlük idame dozu 15 mg/gün seviyesine yükselir.",
-        "D": "Jüvenil (çocuk ve adolesan) Graves hastalarında 5 yıllık kesintisiz metimazol tedavisi tamamlandıktan sonra ilacın kesilmesini takiben 4. yıldaki nüks oranı %67 ile konvansiyonel tedavi alanlardan daha yüksek saptanmıştır.",
-        "E": "Graves hastalarında TSH reseptör antikorlarının (TRAb) kademeli olarak düşüp normale dönmesi hastaların yaklaşık %40'ında 5 ila 6 yıla kadar uzayabildiği için; 18 aylık standart tedavi sonunda TRAb ≥0.9 IU/L saptanan %80–90'lık hasta grubunda metimazol tedavisinin en az 5 yıla (≥60 ay) tamamlanması önerilmektedir."
-      },
-      "dogru": "E",
-      "aciklama_kisa": "Hastaların ~%40'ında TRAb'nin normale dönmesi 5–6 yıl sürer; 18. ayda TRAb ≥0.9 IU/L kalan %80–90'lık grupta tedavi ≥60 aya tamamlanmalıdır.",
-      "aciklama_detay": "Graves hastalığının immünopatojenik temeli olan TSH reseptör antikorları (TRAb), hastalığın aktivitesi ve antitiroid ilaç kesilmesi sonrasındaki nüks riski ile doğrudan ilişkilidir. Konvansiyonel 12–18 aylık tedaviler sonrasında görülen yüksek nüks oranlarının temel nedeni, antikor kinetiğinin hastaların önemli bir kısmında bu süre içinde henüz normale dönmemiş olmasıdır.\n\nUzun süreli izlem çalışmalarında (Okamura ve ark.), Graves hastalarının yaklaşık %40'ında serum TRAb düzeylerinin 5 ila 6 yıl boyunca dalgalanma gösterdiği ve kademeli olarak düşerek ancak 6. yıldan sonra normale döndüğü gösterilmiştir. Bu nedenle geliştirilen yeni klinik yönetim algoritmasına göre; 18 aylık antitiroid ilaç kullanımı sonrasında yapılan değerlendirmede hastaların sadece %10–20'sinde TRAb <0.9 IU/L seviyesine inmekte (bu grupta ilaç kesilebilir), %80–90'lık büyük grupta ise TRAb ≥0.9 IU/L olarak yüksek kalmaktadır. TRAb düzeyi yüksek seyreden bu grupta ilacın kesilmesi yerine tedavinin kesintisiz olarak en az 5 yıla (≥60 ay) tamamlanması önerilmektedir.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Carella ve arkadaşlarının 2. kuşak ölçümlerle yaptığı analizde; 18 aylık metimazol tedavisi sonunda serum TRAb düzeyi <0.9 IU/L olan hastaların tamamı remisyonda kalırken, TRAb düzeyi 0.9 ila 4.4 IU/L arasında olan hastalarda ilaç kesildikten sonra %53 oranında nüks saptanmıştır (TRAb >4.4 IU/L olanlarda nüks %85'tir).",
-        "B": "YANLIS — Çok uzun süreli metimazol tedavisinde serum TRAb titreleri zamanla düşmeye devam eder; başlangıçta ortalama 15 IU/mL olan TRAb düzeyi 2. yılda 1.2 IU/mL'ye, 8. yılda 1.1 IU/mL'ye, 24. yılda ise 0.9 IU/mL'ye gerilemiştir. Ayrıca tedavinin 6. yılından sonra hiçbir hastada serum TRAb düzeyi 1.7 IU/mL üzerinde saptanmamıştır.",
-        "C": "YANLIS — 24 yıla varan kesintisiz metimazol tedavisinde günlük ihtiyaç artmaz, kademeli olarak düşer. Ortalama günlük doz 1. yılda 5.4 mg iken; 8. yılda 3.2 mg, 16. yılda 3.2 mg ve 24. yılda 2.8 mg seviyesine geriler. 24. yılda hastaların önemli bir kısmı günde ≤2.5 mg veya haftada 2-6 kez 1.25–2.5 mg idame dozlarıyla ötiroid kalmaktadır.",
-        "D": "YANLIS — Jüvenil Graves hastalarında yapılan randomize kontrollü çalışmada (Azizi ve ark.); ilaç kesildikten 4 yıl sonraki nüks oranı konvansiyonel (18–24 ay) grupta %67 iken, uzun süreli grupta yalnızca %12 olarak bulunmuştur.",
-        "E": "DOGRU — TRAb'nin normale dönmesi hastaların ~%40'ında 5–6 yıl sürebilir; 18. ayda TRAb ≥0.9 IU/L kalan %80–90'lık grupta tedavi ≥60 aya tamamlanmalıdır."
-      },
-      "etiketler": [
-        "TRAb Kinetiği",
-        "LT-MMI",
-        "Nüks Öngörüsü",
-        "İdame Dozu",
-        "Juvenil Graves"
-      ],
-      "zorluk": "zor",
-      "kaynak": "Azizi et al. — Long-term thionamide antithyroid treatment of Graves' disease (Best Pract Res Clin Endocrinol Metab, 2023)"
-    },
-    {
-      "id": "s13",
-      "metin": "Graves hastalığında (GD) antitiroid ilaç (ATD) tedavisi alan olgularda tedavi süresinin uzatılması, nüks riskini öngören klinik ve genetik skorlama sistemleri (GREAT ve GREAT+), uzun dönem metimazol (LT-MMI) kullanımının radyoaktif iyot (RAI) ile karşılaştırmalı klinik sonuçları ve hedefe yönelik kombinasyon tedavileri değerlendirilmektedir.\n\nGraves hastalığının medikal yönetimi ve remisyon öngörü parametreleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "GREAT (Graves Recurrent Events After Therapy) skorlama sisteminde hastalar yalnızca aile öyküsü ve sigara kullanımına göre sınıflandırılır; yaş, tiroid hacmi veya TSH reseptör antikoru (TRAb) düzeyleri bu skora dahil edilmez.",
-        "B": "Uzun süreli metimazol (LT-MMI) tedavisi gören hastalarda advers etki oranı %80'in üzerinde olup majör yan etkilerin (agranülositoz, hepatotoksisite) %90'ı tedavinin 3. yılından sonra gelişir.",
-        "C": "Graves hastalığında antitiroid ilaç (ATD) tedavisinin 24 ayın ötesinde uzatıldığı vakalarda, 24 aydan sonraki her ilave bir yıllık tedavi süresi kalıcı remisyon oranında %16'lık bir artış sağlar; 5 ila 10 yıl (60–120 ay) uzun dönem metimazol alanlarda nüks oranı 48. ayda %15 iken, kısa dönem (18–24 ay) alanlarda %51'dir.",
-        "D": "Nüks eden diffüz toksik guatrlı olgularda uzun süreli ATD kullanımı radyoaktif iyot (RAI) ile karşılaştırıldığında; duygudurum, kognitif fonksiyonlar ve kardiyak parametreler açısından RAI tedavisi LT-ATD'ye belirgin üstünlük gösterir.",
-        "E": "Metimazol tedavisine haftalık 10 mg düşük doz metotreksat (MTX) eklenmesi, TRAb antikor düzeylerinin normale dönme süresini uzatır ve ilaç kesilme (discontinuation) oranlarını belirgin şekilde düşürür."
-      },
-      "dogru": "C",
-      "aciklama_kisa": "24 ayın ötesindeki her ilave yıl kalıcı remisyonu %16 artırır; 60–120 ay tedavi alanlarda 48. ay nüksü %15, 18–24 ay alanlarda %51'dir.",
-      "aciklama_detay": "Graves hastalığında konvansiyonel 12–18 aylık antitiroid ilaç (ATD) tedavisi sonrasında nüks oranlarının %20 ile %70 arasında seyretmesi, tedavinin 24 ayın ötesine (5-10 yıl) uzatılması konseptini ön plana çıkarmıştır.\n\nUzun dönem ATD tedavisi alan hastaların metaanaliz ve klinik izlem sonuçlarına göre, 24 aylık ATD kullanımının ötesinde her ilave 1 yıllık tedavi süresi kalıcı remisyon oranında %16'lık bir artış sağlamaktadır. 302 Graves hastasının dahil edildiği randomize çalışmada, metimazolü 18–24 ay alan grupta ilaç kesildikten sonra 12. ve 48. aylardaki nüks oranları sırasıyla %43 ve %51 iken; 60–120 ay (5–10 yıl) alan grupta nüks oranları 12. ayda yalnızca %8 ve 48. ayda %15 olarak saptanmıştır.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — GREAT skorlama sistemi klinik parametreler olarak yaş, guatr boyutu/tiroid hacmi, serum serbest T4 ve TBI/TRAb düzeylerini temel alır. GREAT+ skoru ise bu klinik parametrelere ilaveten genetik belirteçleri (PTPN22 ve HLA değişimleri) ekleyerek nüks riskini (Sınıf I'de %12-34 iken Sınıf III'te %53-74) öngörür.",
-        "B": "YANLIS — Uzun dönem ATD tedavisinde toplam advers etki oranı %80 değil, %19.1 civarındadır ve bunların büyük çoğunluğu döküntü, mide intoleransı ve artralji gibi hafif yan etkilerden oluşur. Şiddetli/majör reaksiyonlar hastaların yalnızca %1.5'inde görülür ve agranülositoz vakalarının neredeyse tamamı tedavinin ilk 3 ayı içinde ortaya çıkar.",
-        "C": "DOGRU — 24 ayın ötesindeki her ilave yıl kalıcı remisyon oranını %16 artırır; 60–120 ay tedavi alanlarda 48. ayda nüks %15, 18–24 ay alanlarda %51'dir.",
-        "D": "YANLIS — Nüks eden diffüz toksik guatrlı hastalarda yapılan karşılaştırmalı çalışmalarda; uzun süreli antitiroid ilaç tedavisi radyoaktif iyota kıyasla duygudurum, kognitif fonksiyonlar, kardiyak fonksiyonlar ve tiroid disfonksiyonu gelişme sıklığı açısından RAI'den DAHA ÜSTÜN bulunmuştur.",
-        "E": "YANLIS — Metimazol tedavisine haftalık 10 mg düşük doz metotreksat eklenmesi, immunomodülatör etki göstererek yalnız MMI kullanımına kıyasla TRAb düzeylerinin daha HIZLI gerilemesini ve daha yüksek oranda ilacın başarıyla kesilmesini sağlamıştır."
-      },
-      "etiketler": [
-        "GREAT / GREAT+",
-        "Tedavi Süresi",
-        "Remisyon Artışı",
-        "Metotreksat Kombinasyonu",
-        "LT-ATD vs RAI"
-      ],
-      "zorluk": "zor",
-      "kaynak": "Management Aspects of Medical Therapy in Graves Disease (PMC, 2024/2025)"
-    },
-    {
-      "id": "s14",
-      "metin": "Otoimmün tiroid hastalıklarının (Graves-Basedow hastalığı ve Hashimoto tiroiditi) hücresel ve moleküler patogenezi, immün sistem ve tiroid dokusuna özgü yatkınlık genleri (HLA-DR3, PTPN22, CD40, CTLA-4, FOXP3, TSHR, Tg), epigenetik modifikasyonlar ve çevresel tetikleyiciler ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "PTPN22 genindeki C1858T tek nükleotid polimorfizmi (SNP), kodon 620'de arjinin-triptofan (R620W) değişimine yol açarak lenfoid spesifik tirozin fosfataz (LYP) fonksiyonunu değiştirir; T ve B lenfosit reseptör sinyallemesini etkileyerek özellikle Kafkas popülasyonunda otoimmün tiroid hastalığı riskini artırır.",
-        "B": "TSHR geninin 1. intronunda yer alan rs179247 ve rs12101255 polimorfizmleri, yalnızca periferik tiroid dokusundaki hormon sentezini etkiler; timus içi TSHR ekspresyon düzeyini ve otoreaktif T lenfositlerinin santral tolerans (negatif seleksiyon) süreçlerini etkilemez.",
-        "C": "Besinsel iyot fazlalığının tiroid otoimmünitesini tetikleme mekanizmasında, tiroglobulin (Tg) molekülünün üç boyutlu yapısında hiçbir değişiklik gerçekleşmez ve Tg'nin antijenik potansiyeli azalır.",
-        "D": "CTLA-4 (CD152) molekülü, T lenfosit aktivasyonunun erken evresinde B7 ligandına bağlanarak CD28 molekülü ile sinerjik ko-stimülatör etki gösterir ve otoreaktif T lenfosit proliferasyonunu doğrudan uyarır.",
-        "E": "FOXP3 gen polimorfizmleri, düzenleyici T lenfositlerin (Treg) mutlak sayısal miktarını %90 oranında düşürerek etki gösterir; Treg hücrelerinin immünosüpresif baskılama fonksiyon kapasitesinde herhangi bir bozulmaya yol açmaz."
-      },
-      "dogru": "A",
-      "aciklama_kisa": "PTPN22 C1858T (R620W), LYP enzim aktivitesini modüle ederek T/B hücre reseptör sinyallemesini etkiler ve özellikle Kafkas popülasyonunda AITD riskini artırır.",
-      "aciklama_detay": "Otoimmün tiroid hastalıkları (AITD); genetik yatkınlık, epigenetik mekanizmalar (DNA metilasyonu, histon modifikasyonları, mikroRNA'lar) ve çevresel faktörlerin (iyot, enfeksiyonlar, sigara vb.) etkileşimi sonucu immün toleransın bozulmasıyla ortaya çıkar.\n\nPTPN22 geni (kromozom 1p13.3-p13.1), lenfoid spesifik tirozin fosfataz (LYP) proteinini kodlar. Bu genin 1858. nükleotidindeki sitozin-timidin değişimi (C1858T), kodon 620'de arjinin yerine triptofan geçmesine (R620W) neden olur. Bu varyant, LYP enzim aktivitesini modüle ederek T ve B hücre reseptör sinyallemesini, periferik Treg genişlemesini ve otoreaktif B hücrelerinin periferik kaçışını etkiler. PTPN22 R620W SNP'si, Asyalıların aksine özellikle Kafkas ve karışık ırk popülasyonlarında otoimmün tiroid hastalığı riskini belirgin şekilde artırır.",
-      "secenekAciklamalari": {
-        "A": "DOGRU — PTPN22 C1858T (R620W) varyantı LYP enzim aktivitesini modüle eder; T/B hücre reseptör sinyallemesini, periferik Treg genişlemesini ve otoreaktif B hücrelerinin kaçışını etkileyerek özellikle Kafkas popülasyonunda riski artırır.",
-        "B": "YANLIS — TSHR geninin (14q31) 1. intronundaki rs179247 ve rs12101255 polimorfizmleri Graves riskinde anahtar rol oynar. Bu intronik SNP'ler; alternatif splicing ile çözünür TSHR izoformlarının (ST4/ST5) sentezini artırmanın yanı sıra timustaki TSHR mRNA ekspresyon seviyesini modüle eder; bu da TSHR antijenine karşı santral toleransı ve otoreaktif T lenfosit klonlarının timik negatif seleksiyonunu doğrudan etkiler.",
-        "C": "YANLIS — Aşırı iyot alımı, reaktif oksijen türlerinin uyardığı proteoliz ve iyotlanma artışı yoluyla tiroglobulin molekülünün üç boyutlu yapısını değiştirir. Bu durum, Tg üzerindeki gizli (kriptik) epitopların açığa çıkmasına, molekülün antijenitesinin artmasına ve otoreaktif T lenfositlerinin TPO/Tg antikor üretimini tetiklemesine yol açar.",
-        "D": "YANLIS — CTLA-4 (CD152), T lenfosit aktivasyonunu baskılayan inhibitör bir moleküldür. Antijen sunan hücreler üzerindeki B7 ligandına bağlanmak için ko-stimülatör CD28 molekülü ile yarışır. CTLA-4 fonksiyonu veya ekspresyonu azaldığında T lenfosit üzerindeki negatif frenleme kalkar ve kontrolsüz otoreaktif T lenfosit yanıtı gelişir.",
-        "E": "YANLIS — FOXP3 gen varyasyonlarında temel sorun, Treg hücrelerinin mutlak sayısal eksikliğinden ziyade immünosüpresif baskılama fonksiyonlarındaki yetersizliktir. FOXP3 asetilasyonundaki ve delesyonlarındaki bozukluklar, otoreaktif T hücrelerinin Treg baskılamasına direnç göstermesine ve immün tolerans kaybına zemin hazırlar."
-      },
-      "etiketler": [
-        "İmmünogenetik",
-        "PTPN22",
-        "CTLA-4",
-        "FOXP3",
-        "TSHR İntron 1"
-      ],
-      "zorluk": "zor",
-      "kaynak": "Molecular Mechanisms in Autoimmune Thyroid Disease (PMC)"
+      "kaynak": "DeGroot's Endocrinology (Lee & Kahaly, Graves' Orbitopathy)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "DeGroot GO, teprotumumab klinik etkinlik ('mean reduction of 3 mm, comparable to single-wall orbital decompression')",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s15",
@@ -443,10 +994,16 @@
         "Postpartum Rebound",
         "TRAb Kinetiği",
         "Oligoklonalite",
-        "Nötral Antikorlar"
+        "Nötral Antikorlar",
+        "İleri düzey"
       ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Pathogenesis of Graves' disease"
+      "kaynak": "UpToDate — Pathogenesis of Graves' disease",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Pathogenesis, 'Pregnancy' ('Up to 30 percent of young females give a history of pregnancy in the 12 months before the onset')",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     }
   ]
 }
