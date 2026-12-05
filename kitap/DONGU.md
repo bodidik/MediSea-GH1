@@ -1311,3 +1311,6 @@ Karar sayfası (s. 144) → "Primer hiperparatiroidizm: bir ayar kayması" (set-
 
 ## Tur 118 — Üslup: hiperkalsemik kriz ve aç kemik anlatıya (6 Ara 2026)
 Başvuru sayfası → "Hiperkalsemik kriz, aç kemik, böbrek hastasında PTH": salin/kalsitonin/zoledronatın zaman ölçekleri ve neden birlikte başlandığı, loop diüretiği kuralı, 8 mg zoledronat, paratiroid krizi (%1–2, ort. Ca 17,5), aç kemik sıklığı ve risk sırası, hipomagnezeminin rolü, diyalizde ameliyat ölçütleri ve nakil zamanlaması (12–18 ay). Kalsitonin sıklığı UpToDate 6–12 ↔ TEMD 6–8 saat korundu. Kaynak: amiral sayfa hiperparatiroidizm. Taşma yok.
+
+## Tur 119 — Üslup: hipokalsemi karar sayfası anlatıya (6 Ara 2026)
+"Hipokalsemi ve hipoparatiroidizm" → "Hipokalsemi: PTH yok mu, işlemiyor mu?" (gerçek düşüklük, magnezyumun işlevsel hipoparatiroidizmi, PTH–fosfor okuması, akut IV kalsiyum, tiroidektomi sonrası 6 ↔ 12 ay farkı, ADH1 ayar noktası ve genetik tanı, sendromlar tablosu). Yalnız kitaptaki doğrulanmış içerik yeniden düzenlendi; "Ca normale çıkarılırsa nefrokalsinoz" cümlesi s. 150'deki kutuyla tekrar olacağı için girmedi. Taşma yok.
