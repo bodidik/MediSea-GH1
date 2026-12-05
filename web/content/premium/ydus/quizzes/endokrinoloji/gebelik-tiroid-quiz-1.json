@@ -12,17 +12,17 @@
         "B": "TSH baskılanmış, bu subklinik hipertiroidizme uyumludur; 6 hafta sonra kontrol yeterlidir ve gebelik izlemi yoğunlaştırılmalıdır.",
         "C": "TRAb negatif olsa da Graves hastalığı dışlanamaz; 4 hafta sonra TRAb tekrar ölçülmelidir.",
         "D": "TSH 0.18 mU/L ile trimester referans aralığının içindedir; bu fizyolojik hCG kaynaklı TSH baskılanmasıdır, tedavi gerekmez.",
-        "E": "Bulantı semptomuna hCG etkisi de katkıda bulunabilir; metoklopramid ile semptomatik tedavi yeterlidir, tiroid tedavisi gerekmez."
+        "E": "Graves hastalığı ile tiroidit ayrımı için tiroid sintigrafisi yapılmalıdır."
       },
       "dogru": "D",
-      "aciklama_kisa": "İlk trimesterde hCG TSH reseptörünü uyarır → TSH fizyolojik olarak düşer. TSH 0.18 trimester referansının içinde (0.1–2.5), sT4 normal, TRAb negatif, semptom yok → tamamen fizyolojik.",
-      "aciklama_detay": "1. trimesterde hCG zirvesi TSH'ı baskılar; sağlıklı gebelerin %20'sinde TSH alt sınırın altına inebilir. Bu fizyolojik bir bulgudur ve Graves hastalığından ayrılması kritiktir. Graves'te TRAb pozitif, guatr veya oftalmopati olabilir, semptomlar belirgindir. Bu hastada TSH trimester referansının içinde, TRAb negatif, sT4 normal, semptom yok — müdahale gerekmez. PTU başlamak gereksiz, hatta fetüs için zararlı olur.",
+      "aciklama_kisa": "İlk trimesterde hCG'nin tiroid uyarıcı etkisi TSH'yi düşürür; sağlıklı gebelerde TSH alt sınırı 0,03–0,1 mU/L'ye iner. TSH bu aralıkta ve sT4 normalse tedavi gerekmez.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipertiroidi): hCG gebeliğin 10–12. haftalarında zirve yapar; TSH ile beta alt birimi benzer olduğundan zayıf tiroid uyarıcı etkisi vardır. Popülasyon çalışmalarında ilk trimesterde sağlıklı gebelerde TSH referansının alt sınırı 0,03–0,1 mU/L arasındadır. Gebeliğin geçici tirotoksikozu normal fizyolojik bir bulgu kabul edilir; gerçek subklinik hipertiroidi de genellikle olumsuz gebelik sonuçlarıyla ilişkili değildir ve tedavi gerektirmez. Tiroid fonksiyon testleri trimestere özgü referans aralıklarıyla yorumlanır.\n\nGraves'i düşündüren bulgular guatr, oftalmopati ve TRAb pozitifliğidir (TRAb Graves hastalarının %96–97'sinde pozitif). Gebede radyonüklid görüntüleme kontrendikedir. ATA 2017 (Öneri 40): ilk trimesterde baskılanmış TSH görülünce öykü, fizik muayene ve sT4/TT4 değerlendirilir; TRAb ve TT3 nedeni aydınlatmaya yardımcı olabilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — TSH trimester referansının içinde; sT4 normal; semptom yok. PTU gereksiz ve fetüse zarar verir.",
-        "B": "YANLIS — TSH trimester referans aralığının içinde (0.18 > 0.10); subklinik hipertiroidizm tanımı yanlış.",
-        "C": "YANLIS — TRAb negatif + klinik bulgu yok + TSH trimester referansı içinde = Graves dışlanabilir. Rutin TRAb tekrarına endikasyon yok.",
-        "D": "DOGRU — Fizyolojik hCG kaynaklı TSH baskılanması, trimester referansı içinde → tedavi gerektirmez.",
-        "E": "YANLIS — Seçenek E içeriği olarak doğru gözükse de soru tiroid yaklaşımı üzerine; metoklopramid ek tedavi olabilir ama sorunun odağı 'tiroid tedavisi gerekir mi' — cevap B'dir."
+        "A": "YANLIŞ — TSH trimester aralığında, sT4 normal; tedavi gerekmez. Gereksiz ATİ fetüsü de ilaca maruz bırakır.",
+        "B": "YANLIŞ — TSH trimestere özgü aralığın içindedir (alt sınır 0,03–0,1 mU/L); subklinik hipertiroidi tanımı uymaz.",
+        "C": "YANLIŞ — TRAb negatif, guatr ve oftalmopati yok, testler fizyolojik değişimle uyumlu; Graves için ek araştırma gerekmez.",
+        "D": "DOĞRU — hCG kaynaklı fizyolojik TSH düşüklüğü; trimester aralığında ve sT4 normal, tedavi gerekmez.",
+        "E": "YANLIŞ — Gebelikte radyonüklid görüntüleme kontrendikedir."
       },
       "etiketler": [
         "Gestasyonel Fizyoloji",
@@ -31,7 +31,12 @@
         "Graves Ayırımı"
       ],
       "zorluk": "kolay",
-      "kaynak": "TEMD 2025; Alexander et al. Thyroid 2017"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipertiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'ilk trimesterde sağlıklı gebe kadınlarda TSH için referans aralığının alt sınırı 0,03 ila 0,1 mU/L'; 'Gebeliğin geçici tirotoksikozu normal bir fizyolojik bulgu'; 'hamile kadınlarda radyonüklid görüntüleme kontrendikedir'; ATA 2017 Öneri 40",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta olmayan '%20 gebe' oranı çıkarıldı; E şıkkının açıklaması 'cevap B'dir' diyordu (bozuk) — şık kaynak cümlesine (radyonüklid kontrendike) dayanan çeldiriciyle değiştirildi"
+      }
     },
     {
       "id": "s2",
@@ -44,14 +49,14 @@
         "E": "Graves hastalığı dışlanamaz; TRAb tekrar ölçülmeli, bu sürede metimazol başlanmalıdır."
       },
       "dogru": "A",
-      "aciklama_kisa": "TRAb negatif + guatr/oftalmopati yok + hCG çok yüksek + hiperemezis = GTT. ATİ verilmez; destek tedavisi ve 14–18. haftada kendiliğinden düzelme beklenir.",
-      "aciklama_detay": "GTT, birinci trimesterde aşırı yüksek hCG'nin TSH reseptörünü aşırı uyarması sonucu gelişir. Hiperemezis Gravidarum ile sık birliktelik gösterir. Guatr, oftalmopati ve TRAb pozitifliği yoktur — bunlar Graves'i düşündürür. GTT'de antitiroid ilaç verilmez: mekanizma yeni sentez değil, aşırı uyarımdır; ATİ yararlı olmaz. Tedavi: IV hidrasyon, antiemetik, semptomatik. 14–18. haftalarda hCG düştükçe kendiliğinden düzelir.",
+      "aciklama_kisa": "Gestasyonel geçici tirotoksikoz / hiperemezis gravidarum: destek tedavisi (sıvı, antiemetik); antitiroid ilaç önerilmez. hCG düştükçe 14–18. haftalarda düzelir.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipertiroidi): Gestasyonel geçici tirotoksikoz hCG zirvesinde (10–12. haftalar civarı) ortaya çıkar; hCG üretimi düştükçe 14–18. gebelik haftalarında belirtiler ve tiroid hiperfonksiyonu normale gelir. Hiperemezis gravidarum gebeliğin erken döneminde %5 ya da daha fazla kilo kaybıyla giden bulantı-kusma sendromudur; bu kadınlarda hCG daha yüksek ve tiroid uyarıcı etkisi daha fazladır, bazılarında sT4 yüksektir. Diğer nedenlerden ayıran özellikler: bulantı-kusmanın varlığı; guatr, oftalmopati ve taşikardi, hiperdefekasyon, kas güçsüzlüğü, titreme gibi bulguların yokluğu.\n\nTedavi: geçici gestasyonel tirotoksikoz/hiperemezis gravidarumda dehidratasyonun düzeltilmesi ve antiemetik gibi destek tedavisi önerilir, antitiroid ilaç önerilmez. Aşikâr hipertiroidi birkaç haftadan fazla ya da ilk trimesterden sonra sürerse muhtemelen hCG aracılı değildir.\n\nMetimazol ilk trimesterde aplasia cutis, koanal/özofageal atrezi, karın duvarı defektleri gibi doğumsal bozukluklarla ilişkilidir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Klasik GTT + Hiperemezis tablosu. ATİ kontrendike; destek tedavisi ver.",
-        "B": "YANLIS — TRAb negatif, guatr yok, hiperemezis var → GTT. Graves için PTU endikasyonu yoktur.",
-        "C": "YANLIS — GTT'de ATİ hiç başlanmaz; 'düşük doz' da olsa doğru değil.",
-        "D": "YANLIS — sT4 belirgin yüksek, TSH sıfır — bu aşikar tirotoksikoz, subklinik değil.",
-        "E": "YANLIS — 1. trimesterde metimazol (MMI) metimazol embriyopatisi riski taşır. TRAb negatif + klinik Graves bulgusu yok → başlamak hatalı."
+        "A": "DOĞRU — GTT + hiperemezis gravidarum: destek tedavisi; antitiroid ilaç önerilmez.",
+        "B": "YANLIŞ — TRAb negatif, guatr ve oftalmopati yok, bulantı-kusma baskın: tablo hCG aracılıdır.",
+        "C": "YANLIŞ — Geçici gestasyonel tirotoksikozda antitiroid ilaç önerilmez; düşük doz da gerekmez.",
+        "D": "YANLIŞ — TSH saptanamaz düzeyde ve sT4 belirgin yüksek: subklinik değil aşikâr tirotoksikozdur.",
+        "E": "YANLIŞ — Graves bulguları yok; ilk trimesterde metimazol doğumsal bozukluklarla ilişkilidir."
       },
       "etiketler": [
         "GTT",
@@ -61,7 +66,12 @@
         "hCG"
       ],
       "zorluk": "kolay",
-      "kaynak": "TEMD 2025; Ross et al. Thyroid 2016"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipertiroidi)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'Geçici gestasyonel tirotoksikoz/hiperemezis gravidarum durumunda dehidratasyonun düzeltilmesi, antiemetik tedavi gibi destek tedavisi önerilirken, antitiroid ilaç tedavisi (ATD) önerilmemektedir'; '14 ila 18. gebelik haftalarında… normale gelir'; hiperemezisi ayıran özellikler",
+        "yontem": "kaynağın kendi metnine karşı okundu; 'ATİ kontrendike' ifadesi kaynaktaki 'önerilmez'e çekildi; Drive'da metni olmayan Ross 2016 atfı yerine TEMD bırakıldı"
+      }
     },
     {
       "id": "s3",
@@ -74,14 +84,14 @@
         "E": "16. haftadan sonra PTU'dan metimazole (MMI) geçilmeli (PTU 100 mg = MMI 5 mg oranıyla); PTU'nun uzun süreli kullanımı fulminan karaciğer yetmezliği riski taşır."
       },
       "dogru": "E",
-      "aciklama_kisa": "1. trimester: PTU tercih (MMI embriyopati riski). 16. haftadan sonra: PTU → MMI geç (PTU fulminan hepatit riski). 1:20 dönüşüm: PTU 100 mg = MMI 5 mg.",
-      "aciklama_detay": "PTU ve MMI'nin gebelikte kullanımı trimestere göre değişir. Organogenez döneminde (1. tri) MMI metimazol embriyopatisine (aplasia cutis, koanal atrezi, omfalosel) neden olabileceğinden PTU tercih edilir. Ancak PTU'nun uzun süreli kullanımında fulminan karaciğer yetmezliği riski bulunduğundan, 16. haftadan sonra MMI'ye geçilmesi kılavuz önerisidir. Dönüşüm oranı: PTU 100 mg → MMI 5 mg (1:20). 'Blok ve replasman' gebelikte kesinlikle kontrendike — ATİ plasentayı geçer, LT4 geçemez, fetus hipotiroid olur.",
+      "aciklama_kisa": "TEMD 2025: ilk trimesterde PTU, 16. haftadan sonra annede karaciğer yetmezliği riskini azaltmak için MMI önerilir; geçişte yaklaşık 1:20 oran (MMI 5 mg = PTU 2×50 mg). ATA 2017 16. hafta sonrası geçiş için öneri yapmaz.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipertiroidi): Her iki ilaçla doğumsal defekt riski artabildiğinden mümkünse ilk trimesterde ilaçtan kaçınılır; tedavi gerekliyse ilk trimesterde PTU, 16. haftadan sonra annede karaciğer yetmezliği riskini azaltmak için MMI önerilir. Geçişte yaklaşık 1:20 doz oranı kullanılır (ör. MMI 5 mg/gün = PTU günde iki kez 50 mg). MMI aplasia cutis, koanal/özofageal atrezi, umbilikosel dahil karın duvarı defektleri, göz, üriner sistem ve ventriküler septal defektlerle; PTU ise yüz-boyun kistleri ve idrar yolu anormallikleri gibi hafif defektlerle ilişkilidir.\n\nBlok-replasman: plasenta ATİ'ye kolayca geçirgen, anneye verilen levotiroksine geçirgen değildir; gebeliğin ikinci yarısında blok-replasman genellikle fetal guatr ve hipotiroidiye yol açar. Graves gebeliğin ileri dönemlerinde (özellikle 3. trimester) TRAb azaldıkça hastaların %20–30'unda ATİ kesilebilir.\n\nKaynaklar arası fark: ATA 2017 (Öneri 47d) 16. haftadan sonra ATİ gerekiyorsa PTU'ya devam mı MMI'ye geçiş mi yapılacağının belirsiz olduğunu, iki ilacın da olası yan etkileri ve geçişin kontrolü gevşetebilmesi nedeniyle geçiş konusunda öneri yapılamayacağını belirtir. TEMD 2025 ise 16. haftadan sonra MMI önerir. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — PTU uzun süreli fulminan hepatit riski taşır; 16. haftadan sonra MMI'ye geçilmesi önerilir.",
-        "B": "YANLIS — Karbimozol aktif halde MMI'ye dönüşür; embriyopati riski MMI ile aynıdır. 1. trimesterde karbimozol da kullanılmamalıdır.",
-        "C": "YANLIS — Graves gebeliğin 2. yarısında kısmen remisyona girebilir; ancak ATİ'yi kesmek güvenli değil, özellikle aktif hastalıkta.",
-        "D": "YANLIS — Blok ve replasman gebelikte kesinlikle kontrendike. ATİ plasentayı geçer, LT4 geçemez → fetal hipotiroid + guatr.",
-        "E": "DOGRU — Klasik PTU→MMI geçiş kuralı. 16. haftadan sonra PTU kesilir, 1:20 oranıyla MMI başlanır."
+        "A": "YANLIŞ — TEMD 2025, 16. haftadan sonra annede karaciğer yetmezliği riskini azaltmak için MMI önerir.",
+        "B": "YANLIŞ — Karbimazol MMI ile aynı sınıftadır; TEMD ilk trimesterde PTU önerir, karbimazolü en güvenli seçenek saymaz.",
+        "C": "YANLIŞ — ATİ ancak gebeliğin ileri döneminde, TRAb azaldıkça hastaların %20–30'unda kesilebilir; 'genellikle' remisyon yanlıştır.",
+        "D": "YANLIŞ — Plasenta ATİ'yi geçirir, levotiroksini geçirmez; blok-replasman fetal guatr ve hipotiroidiye yol açar.",
+        "E": "DOĞRU — TEMD 2025: 16. haftadan sonra MMI; geçişte yaklaşık 1:20 oran (PTU 100 mg ≈ MMI 5 mg)."
       },
       "etiketler": [
         "Graves Gebelik",
@@ -91,37 +101,49 @@
         "Metimazol Embriyopatisi"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD 2025; Ross et al. Thyroid 2016"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipertiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'ilk trimesterde PTU önerilmekte ve 16. haftadan sonra annede karaciğer yetmezliği riskini azaltmak adına MMI önerilmektedir… yaklaşık 1:20'lik bir doz oranı'; blok-replasman ve %20–30 kesilebilme; ATA 2017 Öneri 47d (geçiş için öneri yok)",
+        "yontem": "kaynağın kendi metnine karşı okundu; TEMD ile ATA 2017 arasındaki fark 'Kaynaklar arası fark' notuyla eklendi; Drive'da metni olmayan Ross 2016 atfı çıkarıldı"
+      }
     },
     {
       "id": "s4",
-      "metin": "Otuz beş yaşında kadın hasta, 14 ay önce doğum yapmış. Son 3 aydır yorgunluk, soğuk intoleransı ve 5 kg kilo alımı şikayetleriyle başvuruyor. Gebelik öncesinde tiroid hastalığı öyküsü yok.\n\nTetkikler:\nTSH: 12.4 mU/L ↑\nsT4: 0.61 ng/dL ↓\nAnti-TPO: 840 IU/mL ↑ (N: <35)\n\nBu hastanın en olası tanısı nedir ve ne önerilmelidir?",
+      "metin": "Otuz beş yaşında kadın hasta, 5 ay önce doğum yapmış ve bebeğini emziriyor. Son 6 haftadır yorgunluk, soğuk intoleransı ve kilo alımı şikayetleriyle başvuruyor. Gebelik öncesinde tiroid hastalığı öyküsü yok; doğumdan sonraki 2. ayda birkaç hafta süren çarpıntı yakınması olmuş.\n\nTetkikler:\nTSH: 12.4 mU/L ↑\nsT4: 0.61 ng/dL ↓\nAnti-TPO: 840 IU/mL ↑ (N: <35)\n\nBu hastanın en olası tanısı nedir ve ne önerilmelidir?",
       "secenekler": {
-        "A": "Gebelik sonrası gelişen Hashimoto tiroiditi; LT4 başlanmalı ve ömür boyu kullanılacağı söylenmelidir.",
-        "B": "Postpartum tiroidit — hipotiroidi fazı; bu olguların %70–80'i 6–12 ayda ötiroidiye döner. LT4 başlanabilir, ancak 6–12 ayda doz azaltılarak tiroid fonksiyonu yeniden değerlendirilmelidir.",
-        "C": "Postpartum tiroidit ile primer Hashimoto ayırımı yapılamaz; tiroid sintigrafisi yapılmalıdır.",
-        "D": "Anti-TPO yüksek olduğundan bu tablo Hashimoto tiroiditi ile uyumludur; kalıcı hipotiroid olarak tedavi planlanmalıdır.",
-        "E": "Postpartum dönemde subklinik hipotiroidi tedavi gerekmez; yalnızca izlem önerilir."
+        "A": "Gebelik sonrası başlayan Hashimoto tiroiditidir; LT4 başlanmalı ve ömür boyu kullanılacağı söylenmelidir.",
+        "B": "Postpartum tiroiditin hipotiroid fazıdır; semptomatik ve emziren bu hastada LT4 başlanmalı, yaklaşık 12 ay sonra tedavinin kesilmesi denenmelidir.",
+        "C": "Postpartum tiroidit ile Graves hastalığının ayrımı için tiroid sintigrafisi yapılmalıdır.",
+        "D": "Postpartum tiroidit geçici olduğundan hipotiroid fazda hiçbir koşulda LT4 verilmez; yalnızca izlenir.",
+        "E": "Emzirme süresince levotiroksin kontrendike olduğundan tedavi sütten kesmeye kadar ertelenmelidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Doğumdan 14 ay sonra hipotiroidi + yüksek Anti-TPO = postpartum tiroidit hipotiroidi fazı. Olguların %70–80'i remisyona girer; LT4 geçici başlanır, 6–12 ayda yeniden değerlendirilir.",
-      "aciklama_detay": "PPT trifazik seyreder: tirotoksikoz (1–4. ay) → hipotiroidi (4–8. ay) → ötiroid (6–12. ay). Bu hasta 14. ayda hipotiroidi fazında. Anti-TPO pozitifliği PPT için tanısal destek sağlar (PPT otoimmün zeminli). Kalıcı hipotiroidi riski %20–30; bu nedenle LT4 başlanır ama 12. ayda doz azaltılarak test edilir. Primer Hashimoto ile PPT'yi ayırt etmek için sintigrafi gerekmez — klinik seyir ve Anti-TPO tanıyı destekler.\n\n**Kaynaklar arası fark:** Bu soru TEMD 2025 temel alınarak hazırlanmıştır. ATA 2017 gebelik ve postpartum tiroid kılavuzu ile Stagnaro-Green (Thyroid 2011) ise postpartum tiroiditi doğumu izleyen İLK 12 AY içinde ortaya çıkan tiroid disfonksiyonu olarak tanımlar; bu tanıma göre doğumdan 14 ay sonra saptanan anti-TPO pozitif hipotiroidi, postpartum tiroiditten çok primer otoimmün (Hashimoto) hipotiroidi lehine değerlendirilir. Tercih sizin.",
+      "aciklama_kisa": "Doğumdan sonraki ilk yıl içinde, tirotoksik fazı izleyen anti-TPO pozitif hipotiroidi: postpartum tiroiditin hipotiroid fazı. Semptomatik ya da emziren kadında LT4 başlanır; 12 ay sonra kesilmesi denenir.",
+      "aciklama_detay": "TEMD 2025 (Tiroiditler): Postpartum tiroidit doğumdan sonraki ilk 1 yıl içinde tiroidin otoimmün hasarıyla ortaya çıkar, gebeliklerin yaklaşık %8–10'unda görülür. Tirotoksik faz 2–3 ayda düzelir; hipotiroid fazda kuru cilt, halsizlik, yorgunluk, üşüme görülebilir, TSH ve anti-TPO yüksek olabilir. TSH ve otoantikor titresi ne kadar yüksekse kalıcı hipotiroidi riski o kadar fazladır. Kalıcı hipotiroidi gelişirse replasman verilir.\n\nATA 2017: LT4 semptomatik hipotiroid postpartum tiroiditte düşünülmeli; gebe kalmaya çalışan ya da EMZİREN hipotiroid kadınlarda da başlanmalıdır (Öneri 89). LT4 başlanırsa 12 ay sonra kesilmesi denenir; aktif olarak gebelik deneyen ya da gebe kadında azaltılmaz (Öneri 90). Hipotiroid fazı başlangıçta düzelen kadınların %10–50'si sonradan kalıcı hipotiroidi geliştirir.\n\nGraves ayrımı için TRAb bakılır; laktasyon nedeniyle gerekmedikçe sintigrafi yapılmaz (TEMD).",
       "secenekAciklamalari": {
-        "A": "YANLIS — 'Ömür boyu kullanılacağı söylenmelidir' hatalı; PPT'de olguların çoğu remisyona girer, kalıcı LT4 kararı erken verilmemeli.",
-        "B": "DOGRU — PPT hipotiroidi fazı; LT4 başla, 6–12 ayda yeniden değerlendir.",
-        "C": "YANLIS — Sintigrafi PPT-Hashimoto ayırımı için rutin önerilmez; klinik seyir yeterli.",
-        "D": "YANLIS — Anti-TPO yüksekliği hem PPT hem Hashimoto'da görülür; tek başına 'kalıcı hipotiroidi' kararı aldırmaz.",
-        "E": "YANLIS — TSH 12.4 mU/L + sT4 düşük = aşikar hipotiroidi; tedavi gerekmektedir."
+        "A": "YANLIŞ — Doğumdan sonraki ilk yıl içinde tirotoksik fazı izleyen hipotiroidi postpartum tiroidittir; tedavi 12 ay sonra kesilmesi denenerek planlanır, 'ömür boyu' kararı erken verilmez.",
+        "B": "DOĞRU — PPT hipotiroid fazı; semptomatik ve emziren kadında LT4 başlanır, 12 ay sonra kesilmesi denenir.",
+        "C": "YANLIŞ — Hasta hipotiroid fazdadır; ayrıca laktasyonda gerekmedikçe sintigrafi yapılmaz, Graves ayrımı TRAb ile yapılır.",
+        "D": "YANLIŞ — ATA 2017: semptomatik, gebelik deneyen ya da emziren hipotiroid kadında LT4 başlanmalıdır.",
+        "E": "YANLIŞ — Emziren kadında hipotiroidi tedavi edilmelidir; laktasyon LT4'e engel değildir."
       },
       "etiketler": [
         "Postpartum Tiroidit",
         "PPT",
         "Hipotiroidi Fazı",
         "Anti-TPO",
-        "Geçici vs Kalıcı"
+        "Geçici vs Kalıcı",
+        "Postpartum tiroidit",
+        "Emzirme"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD 2025; Stagnaro-Green et al. Thyroid 2011"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Tiroiditler); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'postpartum tiroidit doğumdan sonraki ilk 1 yıl içinde… ortaya çıkmaktadır'; 'Graves hastalığından ayırt etmek için TSH reseptör antikoru bakılmalıdır… laktasyon olduğu için… sintigrafisi yapılmamalıdır'; ATA 2017 Öneri 89 ('LT4 should also be started in hypothyroid women… breastfeeding') ve Öneri 90 ('discontinuation… after 12 months')",
+        "yontem": "kaynağın kendi metnine karşı okundu; eski vinyet doğumdan 14 AY sonraydı — TEMD ve ATA postpartum tiroiditi ilk 1 yılla sınırladığından doğru şık kendi kaynağıyla çelişiyordu; vinyet 5. aya çekildi, şıklar ATA Öneri 89–90 ve TEMD cümleleriyle yeniden kuruldu; kaynakta olmayan '%70–80 ötiroidiye döner' oranı ve Stagnaro-Green 2011 atfı çıkarıldı"
+      }
     },
     {
       "id": "s5",
@@ -134,14 +156,14 @@
         "E": "TRAb yalnızca aktif Graves hastalığında yüksek olur; RAI tedavisi görmüş hastada Graves remisyondadır ve TRAb negatiftir."
       },
       "dogru": "A",
-      "aciklama_kisa": "RAI/tiroidektomi sonrası Graves hastaları TRAb üretmeye devam edebilir — yıllarca pozitif kalır. TRAb plasenta geçer → fetal hipertiroidi. 18–22. haftada TRAb ölç; yüksekse USG takibi.",
-      "aciklama_detay": "Graves hastalığında otoimmünite bitmez — tiroid ablate edilse bile B lenfositler TRAb üretmeye devam edebilir. Bu antikorlar plasentayı geçerek fetal tiroid bezini uyarır → fetal hipertiroidi, guatr, taşikardi, kalp yetmezliği. Daha önce RAI veya tiroidektomi geçirmiş Graves hastalarında da TRAb ölçümü gereklidir. Titreleri yüksekse 18–22. haftadan itibaren ultrasonla fetal guatr ve kardiyak ritim takibi yapılır.",
+      "aciklama_kisa": "Daha önce RAI ya da cerrahiyle ablasyon yapılmış Graves öyküsünde erken gebelikte TRAb ölçülür; yüksekse 18–22. haftada tekrarlanır. TRAb >3 kat ise fetal izlem (USG ile kalp hızı, fetal guatr) yapılır.",
+      "aciklama_detay": "ATA 2017:\n• Öneri 52: Daha önce ablasyonla (radyoiyot ya da cerrahi) tedavi edilmiş Graves öyküsünde erken gebelikte maternal TRAb ölçülmesi önerilir; erken gebelikte yüksekse 18–22. haftalarda tekrarlanır; saptanamaz ya da düşükse yeniden ölçüm gerekmez.\n• Öneri 39: Yeterli tedavi edilen hipotiroidide anne tiroid testleri dışında fetal test gerekmez; istisna 131I ya da cerrahiyle etkili tedavi edilmiş Graves'li kadınlardır — bunlarda TRAb izlenir.\n• Öneri 53: Gebeliğin herhangi bir döneminde TRAb normal üst sınırın 3 katından yüksekse fetal izlem yapılır (ultrasonla kalp hızı vb.).\n\nTEMD 2025: TRAb plasentayı etkili biçimde geçer; fetal tiroid işlevsel olduğunda TRAb'a yanıt vererek fetal tiroid hormon fazlalığına yol açar. TRAb'ın plasentayı geçmesine bağlı fetal hipertiroidi tipik olarak 18–20. haftada ya da sonrasında gelişir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — RAI sonrası Graves'te TRAb takibi kritiktir. Fetal hipertiroidi TRAb kaynaklıdır.",
-        "B": "YANLIS — LT4 replasmanı fetal hipotiroidiye değil, yetersiz dozla ötiroid kalınamamasına neden olabilir. Asıl risk TRAb kaynaklı fetal hipertiroidizm.",
-        "C": "YANLIS — RAI tiroid bezini ablate eder ama otoimmüniteyi (B hücre TRAb üretimini) durdurmaz.",
-        "D": "YANLIS — Bu hasta yalnızca LT4 almıyor; Graves öyküsü var, TRAb riski devam eder.",
-        "E": "YANLIS — TRAb, Graves remisyonda da pozitif kalabilir; remisyon semptomların değil tiroid hormonunun normale dönmesini ifade eder."
+        "A": "DOĞRU — Ablasyon sonrası Graves'te TRAb ölçülür; yüksekse fetal izlem (USG ile kalp hızı, fetal guatr) yapılır.",
+        "B": "YANLIŞ — Yeterli LT4 tedavisi alan gebede fetal test gerekmez; bu hastada asıl risk TRAb kaynaklı fetal hipertiroididir.",
+        "C": "YANLIŞ — Ablasyon TRAb'ı sıfırlamaz; ATA ablasyon sonrası Graves öyküsünde TRAb ölçümünü önerir.",
+        "D": "YANLIŞ — ATA'nın 'fetal test gerekmez' kuralının istisnası tam olarak ablasyonla tedavi edilmiş Graves'tir.",
+        "E": "YANLIŞ — Ablasyon sonrası da TRAb yüksek olabilir; bu yüzden ölçülmesi önerilir."
       },
       "etiketler": [
         "Graves Gebelik",
@@ -151,7 +173,12 @@
         "Fetal İzlem"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD 2025; Ross et al. Thyroid 2016; Laurberg et al. Eur J Endocrinol 2014"
+      "kaynak": "Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89; TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipertiroidi)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2017 Öneri 52 ('past history of GD treated with ablation… TRAb is recommended… repeat testing… weeks 18–22'), Öneri 39 (istisna: 131I/cerrahi sonrası Graves), Öneri 53 (TRAb >3 kat → fetal izlem); TEMD 2025: TRAb plasentayı geçer, fetal hipertiroidi 18–20. hafta",
+        "yontem": "kaynağın kendi metnine karşı okundu; Drive'da metni olmayan Ross 2016 ve Laurberg 2014 atıfları çıkarıldı; E açıklamasındaki kaynaksız 'remisyon tanımı' cümlesi kaldırıldı"
+      }
     },
     {
       "id": "s6",
@@ -160,18 +187,18 @@
         "A": "TSH kontrol edilmeli; TSH yükselmişse doz artırılacak, normal ise değişiklik gerekmez.",
         "B": "Gebe kalındıktan sonra doz artışı ancak TSH 2.5 mU/L'nin üzerine çıkınca yapılabilir.",
         "C": "Gebelikte LT4 dozunu değiştirmek güvenli değildir; mevcut doz korunmalı.",
-        "D": "Gebe kaldığı öğrenilir öğrenilmez LT4 dozu artırılmalı (%25–50 veya haftanın 2 günü çift doz); ardından 4 haftada bir TSH kontrolü yapılmalı.",
+        "D": "Gebe kaldığı öğrenilir öğrenilmez LT4 dozu artırılmalı (günlük dozun %25–30 artırılması ya da haftanın 2 günü çift doz); ardından ilk 24 haftada 4 haftada bir TSH bakılmalıdır.",
         "E": "Anti-TPO pozitif olduğundan LT4 dozu ikiye katlanmalıdır."
       },
       "dogru": "D",
-      "aciklama_kisa": "Gebe kalır kalınmaz (TSH beklemeden) LT4 dozunu %25–50 artır. Gebelik tiroid hormon ihtiyacını hemen artırır; gecikme fetal nörolojik gelişimi riske atar.",
-      "aciklama_detay": "Gebelik başlar başlamaz tiroid hormon ihtiyacı artar (artan TBG, plasental T4 metabolizması, anne-fetus T4 transferi). Doz artışı için TSH yükselene kadar beklemek hatalıdır — ilk trimester, fetal nörolojik gelişim için en kritik dönemdir. Pratik uygulama: haftanın 2 günü çift doz (7'lik doza 2 ekle = 9 günlük). Ardından 4 haftada bir TSH kontrolü, hedef 0.4–2.5 mU/L. Doz iki katına çıkarmak aşırıdır.",
+      "aciklama_kisa": "TEMD: gebelik doğrulanır doğrulanmaz LT4 artırılır — haftanın iki günü çift doz (≈%29) ya da günlük dozda %25–30 artış. İlk 24 haftada 4 haftada bir TSH.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipotiroidi): Normal gebelikte tiroid hormon salınımında %30–50 artış olur; bu nedenle LT4 alan hipotiroid annede doz artırılmalıdır. Gebelik doğrulanır doğrulanmaz, fetal riskler gözetilerek LT4 artırılır. Uygun yaklaşım haftanın iki günü günlük dozun iki katını vermektir (günlük %29'luk artışa denk); diğer yaklaşım günlük dozun %25–30 artırılmasıdır. Ablasyon yapılmış (cerrahi ya da RAI) kadınlarda artış ihtiyacı Hashimoto'ya göre daha yüksektir. İlk 24 haftada takip 4 haftada birdir; hedef TSH'nin trimestere özgü değerlere göre normalize edilmesidir. Gebelikte ihtiyaçtan fazla LT4 erken doğumla ilişkilidir.\n\nATA 2017 (Öneri 36): LT4 alan hipotiroid hasta şüpheli ya da kesin gebelikte dozunu kendisi yaklaşık %20–30 artırmalı ve hekimine hemen haber vermelidir; bir yol haftada iki ek tablettir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — TSH beklemek geciktirir; ilk trimesterde fetal risk artar. Doz artışı proaktif yapılmalı.",
-        "B": "YANLIS — TSH 2.5 eşiği beklenmez; artan ihtiyaç gebeliğin başından itibaren vardır.",
-        "C": "YANLIS — Gebelikte doz artışı güvenlidir ve gereklidir.",
-        "D": "DOGRU — Gebe kalır kalınmaz aksiyon al; %25–50 artış veya haftanın 2 günü çift doz.",
-        "E": "YANLIS — Anti-TPO durumu doz miktarını belirlemez; standart %25–50 artış her LT4 kullanan gebe için geçerlidir."
+        "A": "YANLIŞ — TEMD: gebelik doğrulanır doğrulanmaz doz artırılır; TSH yükselmesi beklenmez.",
+        "B": "YANLIŞ — Artış ihtiyacı gebeliğin başından vardır; doz TSH eşiği beklenmeden artırılır.",
+        "C": "YANLIŞ — Gebelikte hormon salınımı %30–50 artar; LT4 dozunun artırılması gerekir.",
+        "D": "DOĞRU — Haftanın 2 günü çift doz ya da %25–30 artış; ilk 24 haftada 4 haftada bir TSH.",
+        "E": "YANLIŞ — Dozu ikiye katlamak önerilmez; ihtiyaçtan fazla LT4 erken doğumla ilişkilidir."
       },
       "etiketler": [
         "LT4 Doz Artışı",
@@ -181,7 +208,12 @@
         "Fetal Nöroloji"
       ],
       "zorluk": "kolay",
-      "kaynak": "TEMD 2025; Alexander et al. Thyroid 2017"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipotiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'haftanın iki günü, günlük dozun iki katının önerilmesi… %29'luk… Bir diğer yaklaşım da günlük dozun %25-30 oranında artırılmasıdır'; 'ilk 24 haftalık dönemde… dört haftada bir'; ATA 2017 Öneri 36 (%20–30)",
+        "yontem": "kaynağın kendi metnine karşı okundu; doğru şıktaki '%25–50' kaynağa göre '%25–30'a düzeltildi (TEMD %25–50'yi yalnız santral hipotiroidi için verir); kaynakta olmayan '0.4–2.5 hedefi' çıkarıldı"
+      }
     },
     {
       "id": "s7",
@@ -194,14 +226,14 @@
         "E": "İİAB gebeliğin her döneminde güvenle yapılabilir; şüpheli nodülde (TIRADS 5) biyopsi geciktirilmemeli."
       },
       "dogru": "E",
-      "aciklama_kisa": "İİAB gebelikte kontrendike değildir; TIRADS 5 nodülde biyopsi gebe olmayan ile aynı endikasyona göre yapılır. Sintigrafi ve RAI ise gebelikte kesinlikle kontrendike.",
-      "aciklama_detay": "Gebelikte tiroid nodülü değerlendirmesinde endikasyonlar gebe olmayanla aynıdır. İİAB güvenli; USG eşliğinde gebeliğin her döneminde yapılabilir. Sintigrafi/RAI ise fetüse iyonizan radyasyon verir — kesinlikle kontrendike. İİAB sonucu diferansiye tiroid kanseri çıkarsa: çoğu DTK yavaş seyirlidir, cerrahi doğum sonrasına ertelenebilir. Hızlı büyüme veya ileri lokal invazyon varsa 2. trimester cerrahi için en güvenli dönem.",
+      "aciklama_kisa": "TEMD: gebelikte nodüle yaklaşım gebe olmayanlar gibidir; biyopsi endikasyonu varsa gebelik haftasından bağımsız kontrendikasyon yoktur. Radyonüklid yöntemlerden kaçınılır.",
+      "aciklama_detay": "TEMD 2025 (Gebelikte tiroid nodülleri): Tiroid nodüllerine yaklaşım gebe olmayanlar gibidir. Radyonüklid tanı ve tedavi yöntemlerinden kaçınılır. Nodül için biyopsi endikasyonu varsa fetüsün gestasyon haftasından bağımsız olarak işleme kontrendikasyon yoktur; gebelik sitoloji sonuçlarını etkilemez. İndetermine sitolojide US takibi sürdürülür ve cerrahi kararı doğum sonrasına bırakılır; birinci ya da ikinci trimesterde malign sitolojide ikinci trimesterde cerrahi önerilir.\n\nATA 2017: TSH'si baskılanmamış gebede yeni saptanan nodülde İİAB genellikle önerilir; hangi nodülün biyopsi gerektirdiği ultrason örüntüsüne göre belirlenir (Öneri 58). Gebelikte radyonüklid sintigrafi ya da radyoiyot tutulum ölçümü yapılmamalıdır (Öneri 59).",
       "secenekAciklamalari": {
-        "A": "YANLIS — İİAB gebeliğin her döneminde yapılabilir; ertelemek gerekmez.",
-        "B": "YANLIS — Nodül boyutu tek başına cerrahi endikasyonu değildir; İİAB ile histoloji önce belirlenmeli. Agresif DTK kanıtı olmadan hemen cerrahi önerilmez.",
-        "C": "YANLIS — Malignite riski gebelikte azalmaz; değerlendirme geciktirilmez.",
-        "D": "YANLIS — Tiroid sintigrafisi radyoaktif ajan kullanır; gebelikte kesinlikle kontrendike.",
-        "E": "DOGRU — İİAB gebelikte güvenlidir ve TIRADS 5 nodülde beklenmeden yapılmalıdır."
+        "A": "YANLIŞ — Biyopsi endikasyonu varsa gebelik haftasından bağımsız olarak yapılabilir.",
+        "B": "YANLIŞ — Önce sitoloji gerekir; boyut tek başına cerrahi kararı değildir.",
+        "C": "YANLIŞ — TEMD: nodüle yaklaşım gebe olmayanlar gibidir; endikasyon varsa biyopsi ertelenmez.",
+        "D": "YANLIŞ — Gebelikte radyonüklid sintigrafi yapılmaz.",
+        "E": "DOĞRU — İİAB gebeliğin her döneminde yapılabilir; şüpheli nodülde geciktirilmez."
       },
       "etiketler": [
         "Tiroid Nodülü Gebelik",
@@ -211,7 +243,12 @@
         "DTK Gebelik"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD 2025; Haugen et al. Thyroid 2016"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelikte tiroid nodülleri); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'Eğer nodül için biyopsi endikasyonu varsa, fetüsün gestasyonel haftasından bağımsız olarak işlem için herhangi bir kontrendikasyon bulunmamaktadır'; 'Radyonüklid tanı ve tedavi yöntemlerinden kaçınmak gereklidir'; ATA 2017 Öneri 58–59",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta olmayan 'DTK çoğu yavaş seyirli, cerrahi doğuma ertelenir' genellemesi TEMD'nin trimestere göre cümlesiyle değiştirildi; Drive'da metni olmayan Haugen 2016 atfı çıkarıldı"
+      }
     },
     {
       "id": "s8",
@@ -219,19 +256,19 @@
       "secenekler": {
         "A": "Gebelikte tionamid tedavisinin birincil hedefi maternal serum TSH düzeyini trimester spesifik normal referans aralığına getirmektir; TSH baskılı kaldığı sürece ilaç dozu kademeli olarak artırılmalıdır.",
         "B": "Metimazol (MMI) veya Karbimazol (CBZ) kullanımına bağlı gelişen teratojenik organ anomalileri (aplazya kutis, koanal/özofagus atrezisi, omfalosel, VSD) için kritik risk penceresi gebeliğin 6. ila 10. haftaları arasıdır; Propiltiourasil (PTU) ise teratojenik etki göstermeyen tamamen güvenli seçenektir.",
-        "C": "Gebelikte maternal serbest T4 düzeyinin gebe olmayan referans aralığının üst sınırında veya hemen üzerinde (at or just above the upper normal nonpregnant range) tutulması; fötal hipotiroidi ve iatrojenik fötal guatr gelişme riskini en aza indiren temel terapötik hedeftir.",
+        "C": "Maternal serbest T4 düzeyinin trimestere özgü referans aralığının üst sınırında ya da hemen üzerinde tutulması, fetüsün aşırı tedavisini (fetal hipotiroidi ve guatr) önlemenin temel hedefidir.",
         "D": "Gebelikte antitiroid ilaç yan etkilerini ve doz dalgalanmalarını engellemek amacıyla yüksek doz Metimazol ile birlikte Levotiroksin eklendiği \"Block-and-Replace\" (blok ve replasman) rejimi en güvenli kombinasyon stratejisidir.",
         "E": "Maternal TRAb düzeylerinin gebelik boyunca yükselmesi fötal tiroid üzerinde etkisizdir; çünkü IgG yapısındaki maternal antikorlar plasenta bariyerini geçemez."
       },
       "dogru": "C",
-      "aciklama_kisa": "Gebelikte amaç anneyi hafif subklinik hipertiroidi tablosunda tutmaktır: maternal serbest T4, gebe olmayan referans aralığının üst sınırında veya hemen üzerinde, en düşük etkili tionamid dozuyla idame edilir.",
-      "aciklama_detay": "Gebelikte Graves hastalığının klinik ve farmakolojik yönetimi; maternal hipertiroidi komplikasyonları (preeklampsi, erken doğum, kalp yetmezliği) ile fötal iatrojenik hipotiroidi/guatr riskleri arasındaki hassas dengenin korunmasını gerektirir.\n\nGebelikte antitiroid ilaç (tionamid) tedavisinde temel amaç, anneyi hafif subklinik hipertiroidi tablosunda tutmaktır. Tionamidler plasentadan serbestçe geçerek fötal tiroid bezinde birikir ve yüksek dozlarda fötal hipotiroidi ile havayolu obstrüksiyonuna yol açabilecek fötal guatra neden olur. Bu nedenle maternal serbest T4 düzeyi, gebe olmayan referans aralığının üst sınırında veya hemen üzerinde tutulacak en düşük etkili tionamid dozuyla idame edilmelidir.",
+      "aciklama_kisa": "TEMD/ATA: en düşük etkili ATİ dozuyla maternal sT4 trimestere özgü aralığın üst sınırında ya da hemen üzerinde tutulur; fetal tiroid ATİ'ye daha duyarlı olduğundan anne ötiroid yapılınca fetüs aşırı tedavi edilir.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipertiroidi): TRAb, ATİ'ler ve maternal tiroid hormonlarının çoğu plasentayı geçer. Tüm ATİ'ler fetüste anneye göre daha güçlü etki gösterir; anne ötiroid yapıldığında fetüs genellikle aşırı tedavi edilir. Bu yüzden amaç maternal sT4'ü trimestere özgü normal aralığın üst sınırında ya da hemen üzerinde tutmaktır; trimestere özgü sT4 yoksa TT4 ve TT3 gebelik dışı aralığın 1,5 katında tutulur. TSH referansın altında (yaklaşık 0,1–0,3 mU/L) tutulur. Mümkün olan en düşük ATİ dozu kullanılır. Plasenta ATİ'ye geçirgen, levotiroksine değildir; gebeliğin ikinci yarısında blok-replasman genellikle fetal guatr ve hipotiroidiye yol açar.\n\nATA 2017: MMI ile ilişkili defektler (aplasia cutis, koanal/özofageal atrezi, karın duvarı defektleri, göz, üriner sistem, VSD) erken gebelikte maruz kalan çocukların %2–4'ünü etkiler, özellikle 6–10. haftalarda; PTU'ya maruz kalanların %2–3'ünde yüz-boyun kistleri ve idrar yolu anormallikleri gelişmiştir. TRAb gebeliğin herhangi bir döneminde normal üst sınırın 3 katından yüksekse fetal izlem yapılır (Öneri 53).",
       "secenekAciklamalari": {
-        "A": "YANLIS — Gebelikte antitiroid ilaç dozlamasında serum TSH düzeyini tamamen normale getirmeye çalışmak ciddi bir klinik hatadır. Gebelerde serum TSH düzeyi haftalarca/aylarca baskılı kalabilir; TSH'yi normale getirmek için ilaç dozunun artırılması fötal aşırı tedaviye ve derin fötal hipotiroidiye yol açar.",
-        "B": "YANLIS — Metimazol / Karbimazol embriyopatisi için en hassas teratojenik zaman aralığı organojenez dönemi olan gebeliğin 6. ila 10. haftalarıdır. Ancak sanılanın aksine PTU da tamamen teratojenden ari değildir. PTU kullanımı; MMI'ye kıyasla daha hafif seyirli olmakla birlikte, preauriküler sinüs/kistler ve üriner sistem malformasyonları riskinde artış ile ilişkilidir. Bu nedenle ilk trimesterda PTU tercih edilse de mümkün olan en düşük doz kullanılmalıdır.",
-        "C": "DOGRU — Maternal serbest T4'ün gebe olmayan referans aralığının üst sınırında veya hemen üzerinde tutulması, fötal hipotiroidi ve iatrojenik fötal guatr riskini en aza indiren temel terapötik hedeftir.",
-        "D": "YANLIS — Gebelikte \"Block-and-Replace\" tedavisi kesinlikle KONTRENDİKEDİR. Çünkü tionamidler plasentadan fötusa çok kolay geçerken, dışarıdan verilen levotiroksinin plasental geçişi son derece kısıtlıdır. Bu durum anne ötiroid görünürken fötusun ağır iatrojenik hipotiroidi ve guatr geliştirmesine yol açar.",
-        "E": "YANLIS — Maternal TRAb (IgG1 yapısında) plasentadan kolayca geçer. Özellikle gebeliğin herhangi bir döneminde maternal serum TRAb düzeylerinin normal üst sınırının 3 katından fazla olması fötal/neonatal tirotoksikoz açısından doğrudan risk oluşturur ve 2. ila 3. trimesterda yakın fötal ultrasonografik takip (fötal kalp hızı, kemik olgunlaşması ve fötal guatr takibi) gerektirir."
+        "A": "YANLIŞ — TSH referansın altında (yaklaşık 0,1–0,3 mU/L) tutulur; TSH'yi normale getirmek için doz artırmak fetüsü aşırı tedavi eder.",
+        "B": "YANLIŞ — MMI defektleri özellikle 6–10. haftalarda görülür, ancak PTU da %2–3 oranında yüz-boyun kisti ve idrar yolu anormallikleriyle ilişkilidir; 'tamamen güvenli' değildir.",
+        "C": "DOĞRU — Maternal sT4 trimestere özgü aralığın üst sınırında ya da hemen üzerinde tutulur.",
+        "D": "YANLIŞ — Plasenta ATİ'yi geçirir, levotiroksini geçirmez; blok-replasman fetal guatr ve hipotiroidiye yol açar.",
+        "E": "YANLIŞ — TRAb plasentayı geçer; >3 kat yüksekse fetal izlem gerekir."
       },
       "etiketler": [
         "Gebelikte Graves",
@@ -241,27 +278,32 @@
         "TRAb Geçişi"
       ],
       "zorluk": "zor",
-      "kaynak": "Williams Textbook of Endocrinology — Hyperthyroid Disorders"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipertiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'tedavinin amacı, maternal FT4 seviyesini timestere özgü normal aralığın üst sınırında veya hemen üzerinde tutmaktır… TSH… yaklaşık 0.1-0.3'; blok-replasman cümlesi; ATA 2017: MMI %2–4 (6–10. hafta), PTU %2–3, Öneri 48b, Öneri 53",
+        "yontem": "kaynağın kendi metnine karşı okundu; doğru şıktaki 'gebe OLMAYAN referans aralığı' TEMD'nin 'trimestere özgü' ifadesine çekildi; Drive'da metni bulunmayan 'Williams' künyesi yerine TEMD ve ATA 2017 kondu"
+      }
     },
     {
       "id": "s9",
       "metin": "31 yaşında, 10 haftalık gebe kadın hasta; boyunda sol tarafta ele gelen kitle şikayetiyle başvuruyor. Yapılan tiroid ultrasonografisinde sol lobda 22x18 mm boyutunda, mikrokalsifikasyonlar içeren, düzensiz sınırlı ve hipoekojen solid nodül tespit ediliyor. Serum TSH düzeyi: 1.2 mU/L (normal trimester aralığında) saptanıyor. Hastaya uygulanan ultrasonografi rehberliğinde ince iğne aspirasyon biyopsisi (İABİ) sonucu \"Papiller Tiroid Kanseri (Bethesda Kategori VI)\" olarak raporlanıyor.\n\nGebelikte saptanan tiroid nodülleri ve diferansiye tiroid kanserinin (DTC) klinik seyri, cerrahi zamanlaması, TSH süpresyon hedefleri ve izlem ilkeleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
       "secenekler": {
-        "A": "Gebelikte tanı konulan diferansiye tiroid kanserleri maternal hormonların etkisiyle aşırı agresif bir seyir gösterdiğinden, gebeliğin kaçıncı haftasında olursa olsun ilk 48 saat içinde acil tiroidektomi yapılmalıdır; cerrahinin postpartum döneme ertelenmesi 20 yıllık nüks ve mortalite oranlarını belirgin şekilde artırır.",
-        "B": "Gebelikte saptanan biyopsi kanıtlı diferansiye tiroid kanserlerinde, hastalığın genellikle indolent seyri nedeniyle tiroidektominin postpartum döneme ertelenmesi 20 yıllık nüks veya uzak metastaz riski üzerinde olumsuz bir etki yaratmaz; ancak cerrahisi ertelenen gebelerde serum TSH düzeyini 0.1 ila 2.0 mU/L aralığında tutacak TSH süpresyon tedavisi uygulanmalı (Grade 2C) ve hasta her trimesterda ultrasonografi ile izlenmelidir. İlerleyici büyüme veya yaygın lenf nodu metastazı nedeniyle gebelikte cerrahi zorunlu hale gelirse en güvenli zaman penceresi 2. trimesterdir.",
-        "C": "Gebelikte tiroid nodülü saptanan hastalarda nodülün otonom fonksiyonunu ve malignite olasılığını değerlendirmek amacıyla 1. trimester sonunda düşük doz radyoaktif iyot (123-I veya 131-I) sintigrafisi güvenle uygulanabilir.",
-        "D": "TPO antikorları pozitif fakat ötiroid (TSH ≤4.0 mU/L) olan gebelerde TSH takibi yapılmasına gerek yoktur; çünkü bu hastaların gebelik boyunca subklinik hipotiroidizme ilerleme riski %0'dır ve postpartum tiroidit gelişmez.",
-        "E": "Gebelikte cerrahi tiroidektomi uygulanan kadınlarda maternal ve endokrinolojik komplikasyon oranları (maternal hipoparatiroidi, hipokalsemi, rekürren laringeal sinir hasarı) gebe olmayan bireylerle birebir aynıdır (%4'e karşı %4) ve cerrahın vaka hacminden etkilenmez."
+        "A": "Gebelikte tanı konan diferansiye tiroid kanserinde gebelik haftasından bağımsız olarak ilk 48 saatte acil tiroidektomi yapılmalıdır.",
+        "B": "Erken gebelikte saptanan papiller kanser ultrasonla izlenir; 24–26. haftadan önce belirgin büyürse ya da sitolojik olarak malign servikal lenf nodu varsa gebelikte cerrahi düşünülür, gebelik ortasına kadar stabil kalırsa cerrahi doğum sonrasına ertelenebilir.",
+        "C": "Nodülün fonksiyonunu ve malignite olasılığını değerlendirmek için 1. trimester sonunda düşük doz radyoiyot sintigrafisi güvenle yapılabilir.",
+        "D": "Anti-TPO pozitif fakat ötiroid gebelerde gebelik boyunca TSH izlemine gerek yoktur.",
+        "E": "Gebelikte indetermine sitolojili nodüllerde moleküler test rutin olarak önerilir."
       },
       "dogru": "B",
-      "aciklama_kisa": "DTC indolent seyrettiği için tiroidektomi postpartuma ertelenebilir; ertelenen olguda TSH 0.1–2.0 mU/L aralığında tutulur ve her trimesterda USG yapılır. Zorunlu cerrahi için en güvenli pencere 2. trimesterdir.",
-      "aciklama_detay": "Gebelikte tiroid hastalıklarının, tiroid nodüllerinin ve tiroid kanserinin yönetimi; fetal organojenez, maternal-fetal hormon transferi ve gebeliğe özgü fizyolojik adaptasyonlar dikkate alınarak yürütülür.\n\nDiferansiye tiroid kanseri (DTC) gebelikte saptandığında, hastalığın indolent doğası göz önüne alınarak maternal ve fetal cerrahi komplikasyonları en aza indirmek amacıyla tiroidektomi sıklıkla postpartum döneme ertelenir. Retrospektif kohort çalışmalarında cerrahinin doğum sonrasına ertelenmesinin 20 yıllık takipte nüks veya uzak metastaz riskini artırmadığı gösterilmiştir. Cerrahisi ertelenen olgularda kılavuzlar serum TSH düzeyini 0.1 ila 2.0 mU/L arasında tutacak TSH süpresyon tedavisini ve her trimesterda ultrasonografik izlemi önermektedir (Grade 2C). Hızlı nodüler büyüme, obstrüksiyon veya belirgin servikal lenf nodu metastazı gelişimi gibi nadir durumlarda gebelikte cerrahi kaçınılmaz olursa, non-obstetrik ve tiroid cerrahisi için en güvenli zaman aralığı 2. trimesterdir.",
+      "aciklama_kisa": "ATA 2017 Öneri 64: erken gebelikte saptanan PTK ultrasonla izlenir; 24–26. haftadan önce belirgin büyüme ya da malign servikal lenf nodu varsa gebelikte cerrahi, stabilse doğum sonrası. Cerrahi yapılmazsa TSH >2 ise 0,3–2,0 mU/L'de tutmak makul olabilir.",
+      "aciklama_detay": "ATA 2017 (Soru 72, Öneri 64): Erken gebelikte saptanan papiller tiroid kanseri ultrasonla izlenir. 24–26. haftadan önce belirgin büyürse (hacimde %50 ve iki boyutta çapta %20) ya da sitolojik olarak malign servikal lenf nodları varsa gebelikte cerrahi düşünülür. Hastalık gebelik ortasına kadar stabil kalırsa ya da gebeliğin ikinci yarısında tanı konursa cerrahi doğum sonrasına ertelenebilir. Cerrahi yapılmazsa TSH baskılamanın prognoza etkisi bilinmez; TSH >2 mU/L ise gebeliğin geri kalanında TSH'yi 0,3–2,0 mU/L'de tutacak tiroid hormonu başlamak makul olabilir. Medüller ve anaplastik kanserde gecikme sonucu olumsuz etkileyeceğinden cerrahi güçlü biçimde düşünülür (Öneri 65).\n\nDiğer ATA önerileri: gebelikte radyonüklid sintigrafi ya da radyoiyot tutulumu yapılmaz (Öneri 59); indetermine nodülde moleküler test önerilmez (Öneri 63); TPOAb/TgAb pozitif ötiroid gebelerde TSH gebelik ortasına kadar yaklaşık 4 haftada bir ve 30. hafta civarında en az bir kez ölçülür (Öneri 33). TEMD 2025: anti-TPO pozitif ötiroid kadında gebelikte TSH yükselme riski %20'dir.\n\nKaynaklar arası fark: TEMD 2025 (Gebelikte tiroid nodülleri), birinci ya da ikinci trimesterde malign sitoloji elde edilirse ikinci trimesterde cerrahi önerir; ATA 2017 ise erken gebelikte saptanan PTK'yi ultrasonla izlemeyi ve yalnız belirgin büyüme ya da malign lenf nodunda gebelikte cerrahiyi önerir. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Diferansiye tiroid kanserinin gebelikte saptanması acil tiroidektomi endikasyonu oluşturmaz. Uzun dönemli (20 yıllık) izlem çalışmalarında cerrahinin postpartum döneme ertelenmesinin genel prognozu ve sağkalımı olumsuz etkilemediği saptanmıştır.",
-        "B": "DOGRU — Cerrahi postpartuma ertelenebilir; ertelenen olguda TSH 0.1–2.0 mU/L hedefiyle süprese edilir, her trimesterda USG yapılır ve zorunlu cerrahi için en güvenli pencere 2. trimesterdir.",
-        "C": "YANLIS — Gebelikte radyonüklid tiroid sintigrafisi (123-I, 131-I veya Technetium-99m) KESİNLİKLE KONTRENDİKEDİR. Fetal tiroid dokusu 10-12. haftadan itibaren iyodu konsantre etme yeteneği kazandığından radyoizotoplar fetal tiroid ablasyonuna ve konjenital hipotiroidizme yol açar.",
-        "D": "YANLIS — Ötiroid olup TPO antikoru pozitif olan gebe kadınlar, gebelik sırasında subklinik hipotiroidi geliştirme (%20 vakada) ve postpartum dönemde postpartum tiroidit geliştirme açısından yüksek risk altındadır. Bu nedenle ilaçsız izlenen TPO pozitif gebelerde TSH düzeyi 1. trimesterda 4 haftada bir ve 2./3. trimesterda en az bir kez kontrol edilmelidir.",
-        "E": "YANLIS — Gebelikte gerçekleştirilen tiroid cerrahilerinde maternal komplikasyon (%11'e karşı %4) ve endokrin spesifik komplikasyon oranları (maternal hipoparatiroidi, hipokalsemi, rekürren laringeal sinir hasarı: %16'ya karşı %8) gebe olmayan kadınlara kıyasla anlamlı derecede daha yüksektir. Bu nedenle 2. trimesterda zorunlu cerrahi gerektiğinde operasyon yüksek vaka hacmine sahip uzman tiroid cerrahları tarafından yapılmalıdır."
+        "A": "YANLIŞ — ATA 2017: erken gebelikte PTK ultrasonla izlenir; stabil hastalıkta cerrahi doğum sonrasına ertelenebilir.",
+        "B": "DOĞRU — ATA 2017 Öneri 64: US izlemi; 24–26. haftadan önce belirgin büyüme ya da malign lenf nodunda gebelikte cerrahi, stabilse doğum sonrası.",
+        "C": "YANLIŞ — Gebelikte radyonüklid sintigrafi ya da radyoiyot tutulumu yapılmamalıdır (ATA Öneri 59).",
+        "D": "YANLIŞ — Antikor pozitif ötiroid gebede TSH gebelik ortasına kadar yaklaşık 4 haftada bir ölçülür; TEMD'ye göre TSH yükselme riski %20'dir.",
+        "E": "YANLIŞ — ATA Öneri 63: gebelikte indetermine nodüllerde moleküler test önerilmez."
       },
       "etiketler": [
         "Gebelikte Tiroid Kanseri",
@@ -271,7 +313,12 @@
         "Sintigrafi Kontrendikasyonu"
       ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Overview of thyroid disease and pregnancy"
+      "kaynak": "Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89; TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelikte tiroid nodülleri; Gebelik ve kronik tiroidit)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2017 Öneri 64 ('PTC detected in early pregnancy should be monitored sonographically. If it grows substantially before 24–26 weeks… surgery should be considered… if the disease remains stable… deferred until after delivery'), Soru 72 (TSH 0,3–2,0), Öneri 33, 59, 63; TEMD 2025 malign sitoloji → 2. trimester cerrahi",
+        "yontem": "kaynağın kendi metnine karşı okundu; eski doğru şıktaki '20 yıllık nüks', 'TSH 0,1–2,0 Grade 2C', 'her trimesterda USG' ve E'deki '%11/%4, %16/%8' oranları Drive kaynaklarında bulunamadı — soru ATA Öneri 64 ile yeniden kuruldu; TEMD ile çelişki 'Kaynaklar arası fark' notuyla eklendi; kaynakta olmayan UpToDate künyesi çıkarıldı"
+      }
     },
     {
       "id": "s10",
@@ -279,19 +326,19 @@
       "secenekler": {
         "A": "TSH 10 mU/L'nin altında olduğundan tedavi gerekmez; 4 hafta sonra TSH tekrarlanmalıdır.",
         "B": "Önce tiroid ultrasonografisi yapılmalı; nodül yoksa tedavi gerekmez.",
-        "C": "Anti-TPO pozitif subklinik hipotiroidi vardır; levotiroksin başlanmalı (ör. 50 µg/gün) ve ilk yarıda 4 haftada bir TSH izlenmelidir.",
+        "C": "Anti-TPO pozitif subklinik hipotiroidi vardır; levotiroksin başlanmalı ve ilk 24 haftada 4 haftada bir TSH izlenmelidir.",
         "D": "Anti-TPO pozitifliği için selenyum desteği başlanmalı, levotiroksine gerek yoktur.",
         "E": "Fetal beyne daha hızlı ulaştığı için levotiroksin yerine liyotironin (T3) tercih edilmelidir."
       },
       "dogru": "C",
-      "aciklama_kisa": "İlk trimesterde TSH üst sınırı 2.5 mU/L (trimester aralığı yoksa 4.0). TSH 4.8 + sT4 normal = subklinik hipotiroidi; anti-TPO pozitifse LT4 önerilir.",
-      "aciklama_detay": "TEMD 2025 gebelikte TSH üst sınırını ilk trimesterde 2.5, ikinci ve üçüncü trimesterde 3.0 mU/L alır; trimestere özgü aralık yoksa 4.0 mU/L kullanılır. Bu hastada TSH her iki ölçüte göre de yüksektir, sT4 normaldir: subklinik hipotiroidi. TEMD'ye göre gebelikte subklinik hipotiroidide LT4 kararını anti-TPO belirler: antikor pozitifse LT4 önerilir, çünkü randomize çalışmalarda obstetrik riski (düşük, erken doğum) azaltmıştır; antikor negatifse karar tartışmalıdır ve TSH ≥10 mU/L olduğunda tartışmasız tedavi edilir. Başlangıçta düşük-orta doz yeterlidir, TSH ilk 24 haftada 4 haftada bir izlenir; hedef trimestere özgü aralığın alt yarısıdır. Fetüs yaklaşık 10–12. haftaya kadar tiroid hormonu için anneye bağımlıdır ve fetal beyin T3'ü yerel olarak T4'ten üretir; bu yüzden tek uygun ajan levotiroksindir.",
+      "aciklama_kisa": "TEMD: gebelikte subklinik hipotiroidi TSH 2,5–10 mU/L ve normal sT4'tür. Anti-TPO pozitifse LT4 önerilir (RKÇ'lerde obstetrik riski azaltmış); negatifse karar tartışmalıdır.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipotiroidi): Gebelikte TSH üst referans sınırı ilk trimesterde 2,5, ikinci ve üçüncü trimesterde 3,0 mU/L'dir; trimestere özgü üst sınır verilemiyorsa >4,0 mU/L alınır. Subklinik hipotiroidi TSH 2,5–10 mU/L ve normal sT4'tür; TSH >10 mU/L sT4'ten bağımsız olarak aşikâr hipotiroidi kabul edilir. TPO antikoru pozitif subklinik hipotiroidide gebelik komplikasyon riski daha yüksektir. Randomize plasebo kontrollü çalışmalarda LT4 anti-TPO pozitif subklinik hipotiroidide obstetrik riskleri azaltmıştır; bu grupta LT4 önerilmelidir. Antikor negatif subklinik hipotiroidide tedavi gerekliliği tartışmalıdır. TSH >2,5 mU/L olan gebede TPO antikorları ölçülür. İlk 24 haftada takip 4 haftada birdir.\n\nATA 2017: Gebelikte hipotiroidinin önerilen tedavisi oral LT4'tür; T3 ya da kurutulmuş tiroid preparatları kullanılmamalıdır (Öneri 31). Selenyum desteğine ilişkin veriler çelişkilidir; TPOAb pozitif gebelerde rutin selenyum desteği desteklenmez.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Gebelikte 10 mU/L eşiği aşikâr hipotiroidi sınırıdır; subklinik hipotiroidide tedavi kararı anti-TPO'ya göre verilir. Anti-TPO pozitif hastada beklemek obstetrik riski sürdürür.",
-        "B": "YANLIS — Ultrasonografi tedavi kararını belirlemez; karar TSH düzeyi ve anti-TPO durumuna göre verilir.",
-        "C": "DOGRU — Anti-TPO pozitif subklinik hipotiroidide TEMD LT4 önerir; TSH ilk 24 haftada 4 haftada bir izlenir.",
-        "D": "YANLIS — Selenyumun gebelikte hipotiroidiyi önlediği ya da tedavi ettiği gösterilmemiştir; LT4'ün yerini tutmaz.",
-        "E": "YANLIS — Fetal beyin T3'ü dolaşımdaki anne T4'ünden yerel deiyodinasyonla üretir; T3 preparatları anne T4'ünü sağlamaz. Gebelikte tek ajan levotiroksindir."
+        "A": "YANLIŞ — 10 mU/L aşikâr hipotiroidi eşiğidir; TSH 2,5–10 ile normal sT4 subklinik hipotiroididir ve anti-TPO pozitifse LT4 önerilir.",
+        "B": "YANLIŞ — Tedavi kararı TSH ve anti-TPO durumuna göre verilir; ultrasonografi bu kararı belirlemez.",
+        "C": "DOĞRU — Anti-TPO pozitif subklinik hipotiroidide TEMD LT4 önerir; ilk 24 haftada 4 haftada bir TSH.",
+        "D": "YANLIŞ — ATA 2017: veriler çelişkili olduğundan TPOAb pozitif gebelerde rutin selenyum desteği desteklenmez.",
+        "E": "YANLIŞ — ATA 2017 Öneri 31: gebelikte LT4 kullanılır; T3 preparatları kullanılmamalıdır."
       },
       "etiketler": [
         "Gebelikte Subklinik Hipotiroidi",
@@ -300,7 +347,12 @@
         "Levotiroksin"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipotiroidi); Alexander et al. Thyroid 2017"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipotiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: TSH üst sınırı 2,5 / 3,0 / yoksa >4,0; 'Subklinik hipotiroidizm serum TSH düzeyi 2,5-10 mU/L'; 'LT4 tedavisinin anti-TPO pozitif subklinik hipotiroidide obstetrik riskleri azalttığı gösterilmiştir. Bu nedenle bu grup hastalarda LT4 tedavisi önerilmelidir'; ATA 2017 Öneri 31 ve selenyum paragrafı",
+        "yontem": "kaynağın kendi metnine karşı okundu; doğru şıktaki kaynaksız '50 µg/gün' örneği, açıklamadaki 'alt yarı hedefi' ve 'fetüs 10–12. haftaya kadar bağımlı / fetal beyin T3'ü yerel üretir' cümleleri çıkarıldı"
+      }
     },
     {
       "id": "s11",
@@ -313,14 +365,14 @@
         "E": "Rutin levotiroksin önerilmez; öncelikle iyot eksikliği düşünülerek günlük iyot desteği başlanmalı (tuz kısıtlayan gebede 200–250 µg/gün) ve laktasyon sonuna kadar sürdürülmelidir."
       },
       "dogru": "E",
-      "aciklama_kisa": "İzole maternal hipotiroksinemi (TSH normal, sT4 düşük): LT4'ün obstetrik ya da nörogelişimsel yararı gösterilmemiş. Türkiye'de önce iyot eksikliği düşünülür ve iyot desteği verilir.",
-      "aciklama_detay": "İzole hipotiroksinemi; TSH normalken sT4'ün gebelik referansının alt 2.5–5. persantilinde olmasıdır. Randomize çalışmalarda gebelikte başlanan LT4, çocukta IQ ya da nörogelişimsel sonuçları ve erken doğum, preeklampsi gibi obstetrik sonuçları iyileştirmemiştir; bu nedenle rutin LT4 önerilmez. Ülkemiz iyot yetersizliğinin sürdüğü bir bölgedir: İstanbul'da gebelerin büyük çoğunluğunda idrar iyot düzeyi yetersiz bulunmuştur. TEMD 2025, gebeye idrar iyodu ölçülmeksizin, tuz tüketimi ve yaşadığı bölgeye göre günde 100–300 µg iyot desteğini; tuzu kısıtlanan gebede 200–250 µg/gün iyodu önerir. Destek gebelik planlanınca başlar, laktasyon bitene kadar sürer. İzole hipotiroksinemi görüldüğünde ilk düşünülecek neden iyot eksikliğidir. Gebelik gibi TBG'nin arttığı bir durumda sT4 immünoölçümleri de yanıltıcı olabilir; sınırda uyumsuzlukta total T4 (gebe olmayan üst sınırın 1.5 katı) yardımcıdır.",
+      "aciklama_kisa": "TEMD: izole hipotiroksinemi (TSH normal, sT4 gebelik normlarının 2,5. persantilinin altında) için rutin LT4 önerilmez; ülkemizde önce iyot eksikliği düşünülür ve iyot desteği verilir. Tuzu kısıtlanan gebede 200–250 µg/gün.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipotiroidi): İzole hipotiroksinemi, gebelik normlarına göre 2,5. persantil altında sT4 ile normal TSH'dir. Erken doğum, makrozomi, gestasyonel diyabetle ilişkilendirilse de nörogelişimsel etkileri tartışmalıdır; LT4 tedavisinin yararına dair yeterli kanıt yoktur ve mevcut veri rutin LT4 önermez. Bu kadınlara öncelikle optimal iyot desteği yapılması konusunda uzmanlar hemfikirdir.\n\nTEMD 2025 (İyot eksikliği): Ülkemizde gebelerde hâlâ ciddi oranda iyot eksikliği vardır (İstanbul'da 3543 gebede median idrar iyodu 77 µg/L, gebelerin %90'ında yetersiz). Gebe ve laktasyondaki kadınlar günde 100–150 µg, tuzun kısıtlandığı gebede ise 200–250 µg/gün iyot desteği almalıdır. Destek gebelik planlanınca başlar, gebelik ve laktasyon tamamlanıncaya kadar sürer. TEMD önerisi: 'Ülkemizde gebelikte izole hipotiroksinemi varlığında iyot eksikliği düşünülmeli ve öncelikle iyot desteği verilmelidir.'\n\nSantral hipotiroidisi olan gebede değerlendirme TSH ile değil sT4 ile yapılır; bu hastada hipofiz hastalığını düşündüren bulgu yoktur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — İzole hipotiroksinemide rutin LT4'ün yararı gösterilmemiştir; TEMD ve ATA bunu önermez.",
-        "B": "YANLIS — Gebelikte TSH normal, sT4 hafif düşük tablonun olağan açıklaması izole hipotiroksinemidir (iyot eksikliği, TBG artışının ölçüme etkisi). Hipofiz hastalığını düşündüren başka bulgu yoktur.",
-        "C": "YANLIS — Kombinasyon tedavisinin gebelikte yeri yoktur; fetal beyin anne T4'üne gereksinim duyar ve izole hipotiroksinemide hormon tedavisi zaten önerilmez.",
-        "D": "YANLIS — Hormon tedavisi gerekmese de iyot desteği gereklidir; özellikle tuz kısıtlayan gebede iyot alımı belirgin yetersizdir.",
-        "E": "DOGRU — Rutin LT4 yerine iyot desteği; tuzu kısıtlanan gebede 200–250 µg/gün, laktasyon sonuna kadar."
+        "A": "YANLIŞ — TEMD: izole hipotiroksinemide rutin LT4 önerilmez; yararına dair yeterli kanıt yoktur.",
+        "B": "YANLIŞ — Ülkemizde gebede izole hipotiroksinemide önce iyot eksikliği düşünülür; hipofiz hastalığını düşündüren bulgu yoktur.",
+        "C": "YANLIŞ — İzole hipotiroksinemide hormon tedavisi rutin önerilmez; kombinasyon tedavisinin gebelikte yeri yoktur (ATA: T3 preparatları kullanılmamalı).",
+        "D": "YANLIŞ — Hormon tedavisi gerekmese de iyot desteği verilmelidir.",
+        "E": "DOĞRU — Rutin LT4 yerine iyot desteği; tuzu kısıtlanan gebede 200–250 µg/gün, laktasyon bitene kadar."
       },
       "etiketler": [
         "İzole Hipotiroksinemi",
@@ -329,7 +381,12 @@
         "TEMD 2025"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (İyot eksikliği; Gebelik ve hipotiroidi)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (İyot eksikliği; Gebelik ve hipotiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'mevcut veri rutin LT4 tedavisini önermemektedir'; 'gebede tuzun kısıtlandığı durumlarda ise 200-250 mcg/gün iyot desteği'; 'Desteğe gebelik planlandığında başlanıp… laktasyon tamamlanıncaya kadar'; 'izole hipotiroksinemi varlığında iyot eksikliği düşünülmeli ve öncellikle iyot desteği verilmelidir'",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta olmayan '2,5–5. persantil', 'IQ RKÇ' ve 'total T4 1,5 kat ölçüm' cümleleri çıkarıldı; İstanbul verisi kaynaktaki sayıyla yazıldı"
+      }
     },
     {
       "id": "s12",
@@ -342,14 +399,14 @@
         "E": "Metimazol kesilmeli ve 12. gebelik haftasında radyoaktif iyot ile kesin tedavi planlanmalıdır."
       },
       "dogru": "A",
-      "aciklama_kisa": "Düşük dozla uzun süredir ötiroid, TRAb negatif, guatrsız Graves hastası yeni gebe kalmışsa organogenez döneminde her türlü ATİ'den kaçınmak için ilaç kesilir ve 1–2 haftada bir TFT izlenir.",
-      "aciklama_detay": "TEMD 2025: Graves'i olup ötiroid seyreden ve düşük doz alan (MMI 5–10 mg/gün ya da PTU 100–200 mg/gün) yeni gebede antitiroid ilacın kesilmesi düşünülebilir; kesilirse tiroid testleri 1–2 haftada bir yapılır. Nüks olasılığını düşüren özellikler bu hastada bir aradadır: 18 aydan uzun tedavi, düşük idame dozu, TRAb negatifliği, guatr yokluğu. Organogenez (yaklaşık 6–10. haftalar) teratojenite açısından en kritik dönem olduğundan, ilacı kesmek fetüsü her iki ATİ'nin riskinden de korur. Nüks olursa ilk trimesterde PTU, 16. haftadan sonra 1:20 oranla MMI kullanılır. Nüks riskinin yüksek olduğu durumlarda (yüksek TRAb, büyük guatr, yakın zamanda ötiroidi) ilaç kesilmez, PTU'ya geçilir.",
+      "aciklama_kisa": "TEMD/ATA: ötiroid, düşük doz (MMI 5–10 mg/gün ya da PTU 100–200 mg/gün) alan yeni gebede tüm ATİ'leri kesmek düşünülebilir; kesilirse tiroid testleri ve muayene 1–2 haftada bir yapılır.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipertiroidi): Graves tanılı, ötiroid, düşük doz MMI (5–10 mg/gün) ya da PTU (100–200 mg/gün) alan yeni gebede olası teratojenik etkiler nedeniyle tüm antitiroid ilaçları kesmek düşünülebilir. Karar hastalık öyküsü, bez boyutu, son tiroid testleri, TRAb, hastalık süresi ve diğer klinik etkenlerle verilir. İlaç kesilince maternal tiroid testleri ve muayene 1–2 haftada bir yapılır; ötiroid kalırsa 2. ve 3. trimesterde aralık 2–4 haftaya uzatılabilir. Tirotoksikoz riski yüksek gebelerde (ATİ altında hipertiroid olmak ya da ötiroidi için >5–10 mg/gün MMI veya >100–200 mg/gün PTU gerekmesi) ATİ'ye devam edilmesi gerekebilir; tedavi gerekirse ilk trimesterde PTU önerilir.\n\nATA 2017: MMI ile ilişkili defektler erken gebelikte maruz kalan çocukların %2–4'ünde, özellikle 6–10. haftalarda görülür. Gebelikte radyonüklid görüntüleme ve radyoiyot kontrendikedir (TEMD).",
       "secenekAciklamalari": {
-        "A": "DOGRU — Düşük riskli, düşük dozla ötiroid Graves'te gebelik saptanınca ATİ kesilip 1–2 haftada bir TFT izlenmesi TEMD önerisidir.",
-        "B": "YANLIS — Metimazol embriyopatisi (aplasia cutis, koanal/özofageal atrezi, omfalosel) doza bağlıdır ama düşük dozda da tanımlanmıştır; organogenez döneminde MMI sürdürülmez.",
-        "C": "YANLIS — Nüks riski yüksek olsaydı makul olurdu; ancak bu hastada ilacın kesilebilme olasılığı yüksektir. PTU'nun da (daha hafif) doğumsal anomali ve maternal hepatotoksisite riski vardır; gereksiz ATİ maruziyetinden kaçınmak daha uygundur.",
-        "D": "YANLIS — 5. haftadaki maruziyet embriyopatiyi kesinleştirmez; mutlak risk düşüktür ve gebeliğin sonlandırılması için gerekçe değildir.",
-        "E": "YANLIS — Radyoaktif iyot gebelikte kesinlikle kontrendikedir; fetal tiroid 10–12. haftadan itibaren iyot tutar ve ablasyona uğrar."
+        "A": "DOĞRU — Düşük dozla ötiroid Graves'te gebelik saptanınca ATİ kesilip 1–2 haftada bir tiroid testi yapılması TEMD ve ATA önerisidir.",
+        "B": "YANLIŞ — MMI defektleri özellikle 6–10. haftalarda görülür; düşük dozla ötiroid hastada ilacı kesmek düşünülür.",
+        "C": "YANLIŞ — PTU'ya devam, tirotoksikoz riski yüksek hastalar içindir (ATİ altında hipertiroidi ya da yüksek doz gereksinimi); bu hasta düşük riskli.",
+        "D": "YANLIŞ — Kaynaklar gebelikte ilacı kesmeyi ve izlemi önerir; maruziyet gebeliği sonlandırma gerekçesi olarak geçmez.",
+        "E": "YANLIŞ — Gebelikte radyonüklid uygulamalar kontrendikedir."
       },
       "etiketler": [
         "Graves Hastalığı",
@@ -359,7 +416,12 @@
         "PTU"
       ],
       "zorluk": "zor",
-      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipertiroidi); Alexander et al. Thyroid 2017"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipertiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'Graves hastalığı tanılı, ötiroid olan, düşük dozda MMI (5-10 mg/gün) veya PTU (100-200 mg/gün) alan ve yeni hamile bir kadında… tüm antitiroid ilaçları kesmek düşünülebilir… her 1-2 haftada bir'; yüksek risk tanımı; ATA 2017 Öneri 46–47, MMI %2–4",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta olmayan '18 aydan uzun tedavi nüksü düşürür' ve 'yüksek riskte PTU'ya geçilir' genellemeleri kaynak cümlesine çekildi"
+      }
     },
     {
       "id": "s13",
@@ -372,14 +434,14 @@
         "E": "Tablo Graves hastalığıdır; postpartum dönemde ilk seçenek radyoaktif iyot tedavisidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Postpartum tirotoksikozda asıl soru: yıkıcı postpartum tiroidit mi, Graves mi? Emziren annede sintigrafi yerine TRAb bakılır; yakınmalar propranololle kontrol edilir. PPT'de ATİ etkisizdir.",
-      "aciklama_detay": "İlk trimesterde tiroid antikoru pozitif olan kadında postpartum tiroidit riski %33–50'dir; tirotoksik faz tipik olarak doğumdan sonraki 1–4. aylarda görülür. Ancak Graves hastalığı da postpartum dönemde sıklıkla alevlenir ve tedavileri tamamen farklıdır: PPT yıkıcı bir tiroidittir, yeni hormon sentezi olmadığı için antitiroid ilaç etkisizdir; Graves'te ATİ gerekir. TEMD 2025'e göre ayrım için TRAb bakılır; emzirme sürdüğü için sintigrafi gerekmedikçe yapılmaz. Graves'i düşündüren ipuçları: T3/T4 oranının yüksekliği (>20, total değerlerle), belirgin guatr, orbitopati, Doppler'de artmış kanlanma. Tirotoksik yakınmalar için emzirmeyle uyumlu propranolol önerilir. Graves doğrulanırsa emzirme sırasında MMI ≤20 mg/gün ya da PTU ≤300 mg/gün güvenle kullanılabilir. Perteknetat sintigrafisi zorunlu olursa emzirmeye yaklaşık 12 saat ara verilmesi yeterlidir; I-131 ise emzirmeyi pratikte sonlandırır.",
+      "aciklama_kisa": "Postpartum tirotoksikozda Graves ayrımı için TRAb bakılır; laktasyonda gerekmedikçe sintigrafi yapılmaz. Tirotoksik fazda emzirmeyle uyumlu beta-bloker (propranolol) verilir; ATİ postpartum tiroiditte önerilmez.",
+      "aciklama_detay": "TEMD 2025 (Tiroiditler): İlk trimesterde tiroid antikoru pozitif olanlarda postpartum tiroidit riski %33–50'dir. Graves'ten ayırt etmek için TSH reseptör antikoru bakılmalıdır; laktasyon nedeniyle ayırıcı tanıda gerekmedikçe sintigrafi yapılmaz. Graves'te guatr daha belirgindir, orbitopati vardır, T3/T4 oranı >20'dir; ultrasonda heterojenite ve Doppler'de artmış kan akımı Graves'i düşündürür. Tirotoksik fazda beta-blokerler, özellikle laktasyonda kullanılabildiği için propranolol önerilir.\n\nATA 2017: Postpartum tiroiditin tirotoksik fazında semptomatik kadınlar emzirmeyle uyumlu bir beta-blokerle (propranolol ya da metoprolol) en düşük dozda tedavi edilir (Öneri 86); ATİ'ler önerilmez (Öneri 87). Emziren kadında ATİ gerekirse MMI en fazla 20 mg/gün, PTU en fazla 450 mg/gün verilebilir (Öneri 79). Laktasyonda 131I kontrendikedir; Tc-99m perteknetat verilirse test günü süt sağılıp atılır (Öneri 77).",
       "secenekAciklamalari": {
-        "A": "YANLIS — I-131 anne sütüne geçer ve bebeğin tiroidinde birikir; iyot izotoplarıyla yapılan incelemeden sonra emzirme pratikte sona erer. Tanı için önce TRAb yeterlidir.",
-        "B": "DOGRU — TRAb ile Graves ayrılır; propranolol emzirmeyle uyumludur. PPT'de ATİ etkisiz olduğundan sonuç gelmeden başlanmaz.",
-        "C": "YANLIS — Anti-TPO pozitifliği Graves'te de sıktır, ayırıcı değildir. PPT'de metimazol etkisizdir, yalnızca yan etki riski getirir.",
-        "D": "YANLIS — Emzirme döneminde MMI ≤20 mg/gün ve PTU ≤300 mg/gün güvenlidir; emzirmenin kesilmesi gerekmez.",
-        "E": "YANLIS — Tanı henüz kesin değildir; ayrıca emziren annede radyoaktif iyot emzirmenin kesilmesini ve bebekle yakın temasın kısıtlanmasını gerektirir, ilk seçenek değildir."
+        "A": "YANLIŞ — ATA Öneri 77: 131I laktasyonda kontrendikedir; ayrım için önce TRAb bakılır.",
+        "B": "DOĞRU — TRAb ile Graves ayrılır; propranolol emzirmeyle uyumludur; postpartum tiroiditte ATİ önerilmez.",
+        "C": "YANLIŞ — Anti-TPO tek başına ayırıcı değildir; Graves ayrımı TRAb ile yapılır. Postpartum tiroiditte ATİ önerilmez.",
+        "D": "YANLIŞ — ATA Öneri 79: emzirmede MMI ≤20 mg/gün ve PTU ≤450 mg/gün verilebilir; emzirmenin kesilmesi gerekmez.",
+        "E": "YANLIŞ — Tanı henüz kesin değil; ayrıca 131I laktasyonda kontrendikedir."
       },
       "etiketler": [
         "Postpartum Tiroidit",
@@ -389,7 +451,12 @@
         "Propranolol"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Tiroiditler); Alexander et al. Thyroid 2017"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Tiroiditler); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: '%33-50'; 'Graves hastalığından ayırt etmek için TSH reseptör antikoru bakılmalıdır… laktasyon olduğu için… sintigrafisi yapılmamalıdır'; 'T3/T4 oranı… > 20'; propranolol; ATA 2017 Öneri 77, 79 (MMI 20 / PTU 450), 86, 87",
+        "yontem": "kaynağın kendi metnine karşı okundu; PTU emzirme tavanı 300 → ATA'daki 450 mg/gün olarak düzeltildi; kaynakta olmayan 'perteknetatta 12 saat ara' ATA'nın 'test günü süt atılır' ifadesine çekildi"
+      }
     },
     {
       "id": "s14",
@@ -402,14 +469,14 @@
         "E": "Postpartum tiroidit riski nedeniyle doz iki katına çıkarılmalıdır."
       },
       "dogru": "D",
-      "aciklama_kisa": "Doğumdan sonra LT4 ihtiyacı hızla gebelik öncesi düzeye iner: gebelik öncesi doza dönülür, 6. haftada TSH bakılır. Levotiroksin emzirmeyle uyumludur.",
-      "aciklama_detay": "Gebelikteki doz artışı; TBG artışı, plasental deiyodinaz aktivitesi, dağılım hacmindeki büyüme ve fetüse T4 aktarımı nedeniyledir. Bu etkenler doğumla birlikte ortadan kalkar. TEMD 2025: doğumdan sonra gebelik öncesi doza dönülür ve yaklaşık 6. haftada TSH ölçülür. Gebelik dozunun sürdürülmesi iatrojenik tirotoksikoza (çarpıntı, uykusuzluk, emzirmeyi olumsuz etkileyebilen anksiyete) yol açar. Levotiroksin fizyolojik bir hormondur, anne sütüne klinik olarak anlamlı miktarda geçmez; emzirme sırasında kesilmez. Not: gebelikte LT4'e yeni başlanmış subklinik hipotiroidili (özellikle anti-TPO negatif, düşük dozlu) kadınlarda doğumdan sonra ilacın kesilip yeniden değerlendirilmesi de bir seçenektir; bu hasta ise gebelik öncesinden beri tedavi gerektiren Hashimoto hipotiroidisidir.",
+      "aciklama_kisa": "TEMD ve ATA 2017: doğumdan sonra LT4 gebelik öncesi doza indirilir ve yaklaşık 6. haftada TSH ölçülür.",
+      "aciklama_detay": "TEMD 2025 (Gebelik ve hipotiroidi): Doğum gerçekleştikten sonra tiroid hormon dozu gebelik öncesi doza azaltılmalı ve postpartum 6. haftada TSH kontrolü yapılmalıdır.\n\nATA 2017: Gebelikteki artmış LT4 ihtiyacı gebeliğin kendisinden kaynaklanır; doğumdan sonra doz gebelik öncesi düzeye indirilir ve yaklaşık 6 hafta sonra TSH ölçülür (Öneri 37). Bir çalışmada Hashimoto'lu kadınların yarısından fazlası doğum sonrası otoimmün alevlenme nedeniyle gebelik öncesi dozdan daha yükseğine ihtiyaç duymuştur. Gebelikte LT4'e başlanan bazı kadınlar doğumdan sonra ilaca gerek duymayabilir, özellikle doz ≤50 µg/gün ise kesmeye adaydır (Öneri 38). Emziren kadında subklinik ve aşikâr hipotiroidi süt üretimi ve salınımını olumsuz etkilediği için tedavi edilmelidir (Öneri 75).",
       "secenekAciklamalari": {
-        "A": "YANLIS — Emzirme LT4 ihtiyacını artırmaz; gebelik dozu doğumdan sonra aşırı replasmana yol açar.",
-        "B": "YANLIS — Levotiroksin emzirmeyle tam uyumludur; kesilirse anne hipotiroid olur ve süt üretimi de olumsuz etkilenebilir.",
-        "C": "YANLIS — Doz ihtiyacı doğumla hemen düşer; 6 ay beklemek aylarca sürecek aşırı replasman demektir.",
-        "D": "DOGRU — TEMD: doğumdan sonra gebelik öncesi doza dönülür, 6. haftada TSH kontrol edilir.",
-        "E": "YANLIS — Postpartum tiroidit bu hastada zaten var olan hipotiroidinin ilaç ihtiyacını iki katına çıkarmaz; doz artışı gerekçesizdir."
+        "A": "YANLIŞ — Doğumdan sonra doz gebelik öncesi düzeye indirilir; emzirme gebelik dozunu sürdürmeyi gerektirmez.",
+        "B": "YANLIŞ — ATA Öneri 75: emziren kadında hipotiroidi süt üretimini olumsuz etkilediğinden tedavi edilmelidir.",
+        "C": "YANLIŞ — Doz doğumdan sonra gebelik öncesi düzeye indirilir ve TSH yaklaşık 6. haftada ölçülür, 6 ay beklenmez.",
+        "D": "DOĞRU — TEMD ve ATA: gebelik öncesi doza dönülür, yaklaşık 6. haftada TSH.",
+        "E": "YANLIŞ — Kaynakların önerisi gebelik öncesi doza dönüp 6. haftada TSH bakmaktır; dozu ikiye katlamak önerilmez."
       },
       "etiketler": [
         "Postpartum Dönem",
@@ -418,27 +485,32 @@
         "Emzirme"
       ],
       "zorluk": "kolay",
-      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipotiroidi)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Gebelik ve hipotiroidi); Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: 'Doğum gerçekleştikten sonra, tiroid hormon dozu gebelik öncesi doza azaltılmalı ve postpartum 6. haftada TSH kontrolü yapılmalıdır'; ATA 2017 Öneri 37, 38, 75",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta olmayan 'LT4 süte anlamlı geçmez' ve 'iatrojenik tirotoksikoz emzirmeyi etkiler' cümleleri ATA'nın emzirme önerisiyle değiştirildi"
+      }
     },
     {
       "id": "s15",
       "metin": "Yirmi sekiz yaşında kadın, bir yıl içinde gebelik planlıyor. Graves hastalığı nedeniyle 26 aydır metimazol kullanıyor; iki kez doz azaltma denemesinde nüks gelişmiş. Tiroid belirgin diffüz büyük (tahmini 60 g); orbitopati yok.\n\nTetkikler (metimazol 10 mg/gün altında):\nsT4: normal, TSH: 0.3 mU/L\nTRAb: normal üst sınırın 6 katı\n\nGebelik öncesi kesin tedavi seçimi için en uygun öneri hangisidir?",
       "secenekler": {
-        "A": "Radyoaktif iyot uygulanmalı; ötiroidi sağlanır sağlanmaz, tedaviden bir ay sonra gebe kalınabilir.",
+        "A": "Radyoaktif iyot uygulanmalı; tedaviden bir ay sonra gebe kalınabilir.",
         "B": "Radyoaktif iyot uygulanmalı; TRAb tedaviden sonra hızla düşeceğinden fetal risk ortadan kalkar.",
         "C": "Total tiroidektomi tercih edilmelidir; RAI sonrası TRAb aylarca yükselip yıllarca yüksek kalabilir ve gebelikte fetal-neonatal hipertiroidi riskini artırır.",
         "D": "Metimazol aynı dozla sürdürülmeli, gebelik boyunca ilaç değiştirilmemelidir.",
         "E": "Blok-replasman rejimine (metimazol + levotiroksin) geçilmeli ve gebelik boyunca bu tedavi sürdürülmelidir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Yüksek TRAb'lı, büyük guatrlı ve tekrarlayan nükslü Graves hastası gebelik planlıyorsa kesin tedavide cerrahi öne çıkar: RAI TRAb'ı artırır ve yüksek TRAb plasentayı geçerek fetüsü etkiler.",
-      "aciklama_detay": "Gebelik planlayan Graves hastasında kesin tedavinin amacı gebeliği hem ötiroid hem de mümkün olduğunca düşük TRAb düzeyiyle karşılamaktır. RAI sonrası TRAb tipik olarak birkaç ay yükselir ve yıllarca yüksek kalabilir; IgG yapısındaki TRAb plasentayı geçerek fetal hipertiroidi, fetal guatr ve neonatal tirotoksikoza yol açabilir. Tiroidektomiden sonra ise TRAb aylar içinde giderek düşer. ATA 2016 hipertiroidi ve 2017 gebelik kılavuzları, TRAb düzeyi yüksek olup gebelik planlayan kadında cerrahiyi tercih nedeni sayar; büyük guatr (bu hastada ~60 g) ve tekrarlayan nüks cerrahiyi ayrıca destekler. RAI seçilseydi gebelik en az 6 ay (tercihen 12 ay) ertelenmeliydi. Tiroidektomiden sonra LT4 dozu gebelik öncesi TSH 0.4–2.5 mU/L hedefine göre ayarlanır, gebe kalınınca derhal artırılır; TRAb gebelikte yine izlenir, çünkü geçmiş Graves öyküsünde fetal risk sürebilir.",
+      "aciklama_kisa": "ATA 2016: tiroidektomiden sonra TRAb çoğu kez azalır ya da kaybolur, RAI'den sonra ise geçici olarak artar; bu, önümüzdeki yıllarda gebe kalabilecek yüksek TRAb'lı kadında cerrahi lehine bir gerekçedir.",
+      "aciklama_detay": "ATA 2016 hipertiroidi kılavuzu: Yüksek doz ATİ ile ötiroid olan ve gebelik planlayan Graves'li kadınlarda gebelikten önce kesin tedavi düşünülmelidir (Öneri 82). Tiroidektomi sıklıkla dolaşımdaki TRAb'ın azalması ya da kaybolmasıyla izlenir; RAI ise sıklıkla TRAb'da geçici artışa yol açar. Bu, önümüzdeki yıllarda gebe kalabilecek yüksek TRAb titreli kadınlarda —özellikle 1 yıl içinde planlayanlarda— cerrahi lehine bir gerekçedir; ancak gebelik sonucuna etkisi çalışılmamıştır ve cerrahi ile RAI'nin diğer yarar-zararlarıyla tartılmalıdır. RAI, gebeliği RAI'den 6 aydan sonra (tiroid hormonları normalse) planlayan kadınlarda tercih edilebilecek durumlar arasında sayılır.\n\nTEMD 2025: plasenta ATİ'ye geçirgen, levotiroksine değildir; gebeliğin ikinci yarısında blok-replasman genellikle fetal guatr ve hipotiroidiye yol açar. Tiroidektomi sonrası TRAb hemen değil kademeli olarak kaybolur; cerrahi öncesi yüksek TRAb izole fetal hipertiroidi riskini gösterir ve gebelikte izlenir. ATA 2017 Öneri 52: ablasyon öyküsünde erken gebelikte TRAb ölçülür.",
       "secenekAciklamalari": {
-        "A": "YANLIS — RAI sonrası gebelik en az 6 ay (tercihen 12 ay) ertelenmelidir; bir ay yetersizdir. Ayrıca yüksek TRAb'lı hastada RAI, TRAb'ı daha da artırır.",
-        "B": "YANLIS — Tersine; RAI sonrası TRAb aylarca yükselir ve yıllarca pozitif kalabilir. Fetal risk sürer.",
-        "C": "DOGRU — Yüksek TRAb, büyük guatr ve nüks öyküsüyle gebelik planlayan hastada total tiroidektomi en uygun kesin tedavidir.",
-        "D": "YANLIS — Gebelik boyunca metimazol ilk trimesterde embriyopati riski taşır; kesin tedavi sağlanmadan gebe kalmak hem maternal hem fetal riski sürdürür.",
-        "E": "YANLIS — Blok-replasman gebelikte kontrendikedir: ATİ plasentayı geçerken LT4 çok az geçer, fetüs hipotiroid ve guatrlı olur."
+        "A": "YANLIŞ — ATA 2016: RAI, gebeliği RAI'den 6 aydan SONRA planlayan kadında seçenektir; bir ay yetersizdir. Ayrıca RAI TRAb'ı geçici olarak artırır.",
+        "B": "YANLIŞ — RAI sonrası TRAb düşmez, geçici olarak artar.",
+        "C": "DOĞRU — Yüksek TRAb'lı ve gebelik planlayan kadında tiroidektomi lehine gerekçe: cerrahi sonrası TRAb azalır, RAI sonrası artar.",
+        "D": "YANLIŞ — ATA 2016 Öneri 82: yüksek doz ATİ gerektiren ve gebelik planlayan kadında gebelikten önce kesin tedavi düşünülmelidir.",
+        "E": "YANLIŞ — Plasenta ATİ'yi geçirir, levotiroksini geçirmez; gebelikte blok-replasman fetal guatr ve hipotiroidiye yol açar."
       },
       "etiketler": [
         "Graves Hastalığı",
@@ -448,7 +520,12 @@
         "Radyoaktif İyot"
       ],
       "zorluk": "zor",
-      "kaynak": "Ross et al. Thyroid 2016; Alexander et al. Thyroid 2017; TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025"
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-421; Alexander EK ve ark. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315-89; TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016: 'Thyroidectomy is often followed by a decrease or disappearance of TRAb… whereas RAI is often followed by a transient increase in TRAb. This increase is a potential argument in favor of surgical thyroidectomy in women with high TRAb titers'; Öneri 82; RAI 'pregnancy… in more than 6 months'; TEMD blok-replasman ve tiroidektomi sonrası TRAb",
+        "yontem": "kaynağın kendi metnine karşı okundu (ATA 2016 Drive graves klasöründe); kaynakta olmayan 'tercihen 12 ay', 'TRAb yıllarca yüksek kalır' ve 'TSH 0,4–2,5' cümleleri çıkarıldı; A şıkkındaki 'ötiroidi sağlanır sağlanmaz' ibaresi sadeleştirildi"
+      }
     }
   ]
 }
