@@ -1314,3 +1314,6 @@ Başvuru sayfası → "Hiperkalsemik kriz, aç kemik, böbrek hastasında PTH": 
 
 ## Tur 119 — Üslup: hipokalsemi karar sayfası anlatıya (6 Ara 2026)
 "Hipokalsemi ve hipoparatiroidizm" → "Hipokalsemi: PTH yok mu, işlemiyor mu?" (gerçek düşüklük, magnezyumun işlevsel hipoparatiroidizmi, PTH–fosfor okuması, akut IV kalsiyum, tiroidektomi sonrası 6 ↔ 12 ay farkı, ADH1 ayar noktası ve genetik tanı, sendromlar tablosu). Yalnız kitaptaki doğrulanmış içerik yeniden düzenlendi; "Ca normale çıkarılırsa nefrokalsinoz" cümlesi s. 150'deki kutuyla tekrar olacağı için girmedi. Taşma yok.
+
+## Tur 120 — Üslup: T2DM ilaç basamakları anlatıya; Kısım 14 protokolleri bilerek kaldı (6 Ara 2026)
+"Tip 2 diyabette ilaç basamakları" karar sayfası anlatıya çevrildi (HbA1c yolu, komorbiditenin seçtiği ikinci ilaç, bazal insülin titrasyonu ve aşırı bazalizasyon; eGFR/güvenlik eşikleri tabloda kaldı — USLUP kural 4). Karar: Kısım 14'ün DKA/HHD, insülin-hipoglisemi, sensör/pompa ve obezite sayfaları acil ya da günlük protokol; adım ve tablo düzeni orada okunurluğu artırıyor, anlatıya çevrilmedi. Yalnız kutu başlıkları ve sınav dili (Tur 112) uygulandı.
