@@ -1219,3 +1219,20 @@ Kaynak: TEMD Tiroid 2025 metni + amiral sayfalar (hipotiroidi-hashimoto-miksoede
 - s. 22: glukokortikoid LT4'ten ÖNCE değil BİRLİKTE (önce yalnız santral + adrenal yetmezlikte); mortalite TEMD %20–50 · Harrison %20–40.
 - s. 23: miksödem psikozu yüzdeleri (91/78/52/36/73/75/93/53/37…) kaynaksız, çıkarıldı; HE tiroid durumu, nöbet, BOS, EEG, steroid yanıtı (Mattozzi 2020) ve Valencia-Sanchez 2021 ile.
 - Sıradaki: Kısım 3 gebelik.
+
+## Tur 96 — Amiral eşitlemesi: Kısım 3 gebelik ve tiroid (s. 27–35) (5 Ara 2026)
+
+Kaynak: TEMD Tiroid 2025 (gebelikte hipotiroidi/hipertiroidi, postpartum tiroidit) + amiral sayfalar (gebelik-ve-tiroid-yonetimi, gebelikte-hipertiroidizm/hipotiroidizm-yonetimi, gebelik-transient-tirotoksikoz, kılavuz karşılaştırması) ve onların "eski sürümde düzeltilenler" listeleri. 25 değişiklik, taşma yok.
+- Postpartum tiroidit kalıcı hipotiroidi %20–30 → TEMD %5 (%20–30 sessiz tiroiditin oranı; s. 28, 31); Anti-TPO+ riski %50 → %33–50.
+- LT4 artışı "%25–50, hedef 0,4–2,5" → TEMD: haftada 2 gün çift doz (≈%29) ya da %25–30; %25–50 yalnız santralde.
+- Kaynaksız çıkarıldı: MMI embriyopatisi %2–4, neonatal hipertiroidi %1–5, fetal taşikardi eşiği istatistiği, TRAb 18–22 / 30–34. hf takvimi (→ Nguyen 2022: başta ve 18. hf), cerrahi 14–24. hf, emzirme dozları (MMI ≤20 / PTU ≤300), "RAI sonrası en az 6 ay" (→ TEMD 4–6 ay · Patzek 6 ay), "liyotironin plasentayı geçmez", "İnferno" (Kısım 1 taramasında büyük harf İ kaçmıştı).
+- PTU↔MMI "100–150 ≈ 5–10" ve "1:15–20" → TEMD 1:20 (MMI 5 = PTU 2×50); blok-replasman "kontrendike" → TEMD: tek endikasyon izole fetal hipertiroidi; GTT "olumsuz sonuçla ilişkisiz" → ağır hiperemeziste düşük doğum ağırlığı; hiperemezis %50–60 → Goodwin 1992 TSH %60 baskılı; preop "Lugol/SSKI" → β-bloker + KI 50–100 mg/gün.
+- Sıradaki: Kısım 4 Cushing.
+
+## Tur 97 — Amiral eşitlemesi: Kısım 4 Cushing (s. 37–44) (5 Ara 2026)
+
+Kaynak: amiral sayfalar (cushing-sendromu-genetik-ve-inovasyonlar, siddetli-cushing-sendromu-ileri-okuma, men1-ektopik-cushing-sendromu) ve onların düzeltme listeleri; Drive `Cushing S/` (The Adrenal Cortex, UpToDate Causes / Epidemiology / Establishing / Medical therapy). 21 değişiklik, taşma yok.
+- USP8 %40–50 → ~%40 (Williams 15); "USP8 → SSTR5 → pasireotide iyi yanıt" (açılış kuralı, mekanizma zinciri, pasireotid satırı, kendini sına) ve gefitinib/lapatinib/RA-9 kaynaksız, çıkarıldı.
+- KDM1A "ailede multipl miyelom, rektal kanser" → bir ailede taşıyıcılarda miyelom/MGUS; kadın ≥4 kat → 3–8 kat (UpToDate, Cushing hastalığı); ektopik ACTH'de hipokalemi >%90 → >%95 (The Adrenal Cortex); "en sık küçük hücreli akciğer Ca" okunan metinde yok, çıkarıldı.
+- Şiddetli Cushing: etomidat 0,02–0,05 → uzlaşı 0,02–0,04 · UpToDate 0,04–0,05 · TEMD 0,025–0,1; osilodrostat "%26–54, LINC" ve HT → hipokortizolizm olayı %51 (Aust Prescr 2025); "sinerji" çıkarıldı; DMAH "aylarca" → remisyondan sonra ~3 ay; "agresif IV K", "insülin infüzyonu" ve "mifepriston dirençli psikozda hayat kurtarıcı" kesinlikleri kaldırıldı.
+- Sıradaki: Kısım 5 MEN.
