@@ -242,7 +242,12 @@
         "Cochrane"
       ],
       "zorluk": "orta",
-      "kaynak": "Cochrane Database of Systematic Reviews 2023 (CD014915): Cannabis-based medicines for cancer pain"
+      "kaynak": "Cochrane Database of Systematic Reviews 2023 (CD014915): Cannabis-based medicines for cancer pain",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Cochrane CD014915 (2023): 14 çalışma, 1823 katılımcı; 'moderate-certainty evidence that oromucosal nabiximols and THC are ineffective in relieving moderate-to-severe opioid-refractory cancer pain'; ortalama ağrı SMD −0.19 (−0.40 ile 0.02); nabilon ve CBD yağı düşük kesinlikte etkisiz; sinir sistemi yan etkileri %25.7'ye karşı %10.4 (RD 0.11, %95 GA 0.05–0.17)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s8",
@@ -256,10 +261,10 @@
       },
       "dogru": "A",
       "aciklama_kisa": "2024 meta-analizinde (35 RKÇ, 2279 hasta) ketamin VAS ağrı skorunu, 24 saatlik PCA basma sayısını ve opioid tüketimini azaltmıştır. Sedasyonu anlamlı artırmamış, opioid yan etkilerini azaltmıştır.",
-      "aciklama_detay": "35 randomize kontrollü çalışmayı ve 2279 hastayı kapsayan 2024 meta-analizine göre ketamin VAS ağrı skorlarını anlamlı ölçüde düşürmüş, 24 saatlik PCA basma sayısını ve toplam morfin/opioid gereksinimini istatistiksel olarak anlamlı düzeyde azaltmıştır.\n\nUygulama yolu: Alt grup analizlerinde en belirgin analjezik üstünlük epidural (PCEA) yolla sağlanmıştır. Epidural ve IV yollar subkutan yola göre daha etkilidir.\n\nYan etkiler:\n• Ramsay sedasyon skorlarında ketamin alan ve almayan gruplar arasında anlamlı fark bulunmamıştır; ketamin derin sedasyona yol açmamıştır.\n• Ketamin opioid dozunu düşürdüğü için (opioid koruyucu etki) bulantı, kusma, konstipasyon, kaşıntı ve solunum depresyonu ketamin grubunda kontrol grubuna göre daha az görülmüştür.\n• Ketaminin bilinen hızlı antidepresan etkisiyle uyumlu olarak Hamilton Depresyon Ölçeği (HAMD) skorlarında iyileşme saptanmıştır.\n\nSitedeki kanser ağrısı sayfalarında da düşük doz ketamin, santral sensitizasyonu ve opioid toleransını kırmak amacıyla refrakter ağrıda koadjuvan olarak yer alır.",
+      "aciklama_detay": "J Pain Symptom Manage 2024 meta-analizi (35 RKÇ, 2279 kanser ağrılı hasta): ketamin ağrı şiddetini anlamlı olarak azaltmıştır; alt grup analizinde tedavi bitiminden sonraki iki günde VAS skorlarını belirgin düşürmüş, hasta kontrollü epidural analjeziyle (PCEA) verilen ketamin etkili bulunmuştur. Ketamin 24 saatlik PCA basma sayısını ve morfin dozunu anlamlı olarak azaltmıştır.\n\nYan etkiler: ketamin Ramsay sedasyon skorunu değiştirmemiştir. Bulantı-kusma, konstipasyon, kaşıntı, letarji, idrar retansiyonu, halüsinasyon ve solunum depresyonu ketamin grubunda anlamlı olarak daha az görülmüştür. Ketamin kontrol grubuna göre Hamilton Depresyon Ölçeği (HAMD) skorunu düşürmüş ve depresif belirtileri hafifletmiştir.\n\nUygulama yolu: Makale en uygun uygulama yolunun hâlâ bilinmediğini belirtir; ameliyat sonrası analjezide IV ketaminin subkutan yoldan daha uygun olduğuna dair kanıt aktarır.",
       "secenekAciklamalari": {
         "A": "DOĞRU — Ketamin 24 saatlik PCA basma sayısını ve toplam morfin tüketimini anlamlı ölçüde azaltmıştır.",
-        "B": "YANLIŞ — En belirgin analjezik üstünlük epidural (PCEA) yolla sağlanmıştır; epidural ve IV yollar subkutan yoldan daha etkilidir.",
+        "B": "YANLIŞ — Alt grup analizinde PCEA ile verilen ketamin etkili bulunmuştur; makale ameliyat sonrası analjezide IV yolun subkutan yoldan daha uygun olduğuna dair kanıt aktarır.",
         "C": "YANLIŞ — Ramsay sedasyon skorlarında gruplar arasında anlamlı fark yoktur.",
         "D": "YANLIŞ — Opioid koruyucu etki nedeniyle bulantı, kusma ve konstipasyon ketamin grubunda daha AZ görülmüştür.",
         "E": "YANLIŞ — HAMD skorlarında iyileşme saptanmıştır."
@@ -272,7 +277,12 @@
         "opioid koruyucu"
       ],
       "zorluk": "orta",
-      "kaynak": "Efficacy and Safety of Ketamine to Treat Cancer Pain: Systematic Review and Meta-Analysis — J Pain Symptom Manage 2024"
+      "kaynak": "Efficacy and Safety of Ketamine to Treat Cancer Pain: Systematic Review and Meta-Analysis — J Pain Symptom Manage 2024",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Efficacy and Safety of Ketamine to Treat Cancer Pain, J Pain Symptom Manage 2024;67:e185–e210: 35 çalışma, 2279 hasta; 'ketamine could significantly reduce the number of patient-controlled analgesia (PCA) compressions within 24 hours and morphine dosage. Ketamine could not decrease Ramsay sedation score'; yan etkiler azaldı; HAMD azaldı; PCEA etkili",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'epidural ve IV subkutandan daha etkili' genellemesi ve 'sitedeki' atıf çıkarıldı"
+      }
     },
     {
       "id": "s9",
@@ -285,13 +295,13 @@
         "E": "Enzalutamidin mü-opioid reseptöründe doğrudan antagonist etkiyle oksikodonu reseptörden sökmesi."
       },
       "dogru": "B",
-      "aciklama_kisa": "Enzalutamid güçlü CYP3A4 indükleyicisidir. Oksikodonun yıkımını hızlandırır, plazma düzeyini düşürür; analjezi çöker ve yoksunluk gelişir. Çare glukuronidasyonla metabolize olan bir opioide rotasyondur.",
-      "aciklama_detay": "Mekanizma: Oksikodon ve fentanil esas olarak CYP3A4 enzimi üzerinden inaktif metabolitlerine dönüştürülür. Enzalutamid güçlü bir CYP3A4 indükleyicisidir; fosfenitoin, rifampisin ve karbamazepin de bu gruptadır. Kronik enzalutamid alan hastada CYP3A4 aktivitesi belirgin artar. Bunun sonucunda eş zamanlı verilen oksikodon ya da fentanilin yarılanma ömrü ve eğri altı alanı (EAA) %80'e varan oranlarda düşebilir. Analjezik etki çöker; hasta hem yetersiz analjezi hem de akut opioid yoksunluk tablosu yaşar.\n\nKlinik çözüm: CYP3A4 indükleyicisi alan hastada CYP3A4'e bağımlı opioidler (oksikodon, fentanil, metadon) yerine, metabolizması glukuronidasyon (UGT) üzerinden yürüyen opioidlere geçilmelidir: morfin, hidromorfon, oksimorfon veya tapentadol (opioid rotasyonu).\n\nTers yön de önemlidir: Sitedeki metadon sayfasında belirtildiği gibi CYP3A4 inhibitörleri (ör. vorikonazol, klaritromisin) metadon metabolizmasını baskılayıp plazma düzeyini artırabilir.",
+      "aciklama_kisa": "Enzalutamid CYP3A4 indükleyicisidir; CYP3A4'e bağımlı oksikodonun plazma düzeyini düşürür, analjezi azalır ya da kaybolur ve yoksunluk gelişebilir.",
+      "aciklama_detay": "Clinically significant drug-drug interactions involving opioid analgesics (Expert Opin Drug Metab Toxicol 2025): Güçlü CYP3A4 inhibitörleri ve indükleyicileri, metabolizması büyük ölçüde CYP3A4'e bağlı opioidlerin klinik etkisini değiştirebilir. Bu opioidlerin CYP3A4 indükleyicileriyle birlikte kullanımı analjezinin azalmasına ya da kaybına ve/veya opioid yoksunluk belirtilerine yol açabilir; güçlü CYP3A4 inhibitörleriyle birlikte kullanımı ise ciddi opioid yan etkilerine neden olabilir.\n\nDerlenen olgularda farmakokinetik etkileşimlerin ikisi dışında hepsi CYP3A4 indüksiyonu (on olgu) ya da inhibisyonundan (üç olgu) kaynaklanmış, uygulanan opioidin plazma düzeyini sırasıyla düşürmüş ya da yükseltmiştir. İndükleyiciler arasında enzalutamid, rifampin ve fosfenitoin vardır. Enzalutamidle oksikodon alan olgularda ağrı artmış ya da tedavi yetersiz kalmış; CYP3A4 indüksiyonunda yüksek doz oksikodona rağmen yetersiz kalan ağrı, morfine geçildikten sonra kontrol altına alınmıştır.",
       "secenekAciklamalari": {
         "A": "YANLIŞ — Tablo CYP2D6 blokajıyla değil, CYP3A4 indüksiyonuyla açıklanır.",
         "B": "DOĞRU — Güçlü CYP3A4 indüksiyonu oksikodonun yıkımını hızlandırır ve plazma düzeyini düşürür; sonuç analjezi kaybı ve yoksunluktur.",
         "C": "YANLIŞ — Tablonun açıklaması P-gp değil, CYP3A4 indüksiyonudur.",
-        "D": "YANLIŞ — Oksikodon esas olarak CYP3A4 üzerinden metabolize edilir. Renal tübüler yarışma bu tabloyu açıklamaz.",
+        "D": "YANLIŞ — Tablo metabolik düzeyde, CYP3A4 indüksiyonuyla açıklanır; renal tübüler yarışma bu tabloyu açıklamaz.",
         "E": "YANLIŞ — Enzalutamidin mü-opioid reseptöründe antagonist etkisi yoktur. Etkileşim metabolik düzeydedir (CYP3A4 indüksiyonu)."
       },
       "etiketler": [
@@ -303,7 +313,12 @@
         "enzalutamid"
       ],
       "zorluk": "orta",
-      "kaynak": "Clinically significant drug-drug interactions involving opioid analgesics used for pain — Expert Opin Drug Metab Toxicol 2025"
+      "kaynak": "Clinically significant drug-drug interactions involving opioid analgesics used for pain — Expert Opin Drug Metab Toxicol 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Expert Opin Drug Metab Toxicol 2025: 'Concomitant use of these opioids and CYP3A4 inducers may result in diminished/failure of analgesia and/or opioid withdrawal symptoms'; indüksiyon olguları arasında enzalutamid + oksikodon (ağrı artışı); oksikodondan morfine geçişle ağrı kontrolü",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; '%80'e varan EAA düşüşü' ve glukuronidasyonla yıkılan opioid listesi (hidromorfon, oksimorfon, tapentadol) kaynakta yoktu, çıkarıldı; 'sitedeki' metadon atfı çıkarıldı"
+      }
     },
     {
       "id": "s10",
@@ -316,14 +331,14 @@
         "E": "Transdermal fentanil bant akut dispne krizlerinin tedavisinde ilk basamak seçenektir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Sistemik opioidler (özellikle oral/parenteral morfin) kanserle ilişkili refrakter dispnede plasebodan anlamlı derecede etkilidir (SMD −0,43). Nebülize morfin önerilmez, benzodiazepin yalnızca ek ajandır.",
-      "aciklama_detay": "2023'te yayımlanan sistematik derleme ve meta-analiz 12 RKÇ'yi ve 300'ü aşkın hastayı kapsar. Sistemik opioidlerin (özellikle oral/parenteral morfin) kanser hastalarında refrakter dispneyi azaltmada plaseboya göre anlamlı derecede etkili olduğu gösterilmiştir (SMD −0,43; %95 GA −0,75 ile −0,12).\n\nUygulama yolu: Nebülize morfinin salin inhalasyonuna üstünlüğü gösterilememiştir. Kılavuzlar nebülize morfini önermez, sistemik yolu (oral/SC/IV) vurgular.\n\nGüvenlik: Düşük dozla başlanıp dispne şiddetine göre dikkatle titre edilen sistemik opioidlerin son dönem kanser hastalarında solunum depresyonuna ya da yaşam süresinde kısalmaya yol açmadığı gösterilmiştir.\n\nİlk tercih ve diğer ajanlar: İlk tercih düşük doz sistemik morfindir (opioid-naiv hastada 1–5 mg oral morfin, 4 saatte bir). Benzodiazepinler yalnızca opioidle kontrol edilemeyen eş zamanlı anksiyetede ek ajan olarak kullanılır. Transdermal fentanil bantlar yavaş salınımlı olduğu için akut dispne krizinde kullanılmaz.",
+      "aciklama_kisa": "Int J Clin Oncol 2023 meta-analizi: plasebo kontrollü 7 çalışmanın birleşik analizinde opioidler kanser hastasında refrakter dispneyi anlamlı olarak azaltmıştır (SMD −0.43; %95 GA −0.75 ile −0.12).",
+      "aciklama_detay": "Opioids for the management of dyspnea in cancer patients (Int J Clin Oncol 2023): Opioidler kanser hastalarında dispnenin farmakolojik tedavisinde yaygın kullanılır ve birçok kılavuzda birinci basamak farmakolojik tedavi olarak önerilir; sistemik morfinin yararı geniş biçimde bildirilmiştir. Toplam 326 hastayı değerlendiren 12 RKÇ seçilmiş, hastaların yaklaşık %40'ında akciğer tümörü (primer ya da metastaz) vardır. Plasebo kontrollü yedi çalışmanın birleşik analizinde dispne üzerindeki etki anlamlıdır: SMD −0.43 (%95 GA −0.75 ile −0.12).\n\nUygulama yolu: Morfin inhalasyonunu değerlendiren yalnız bir RKÇ vardır ve inhalasyon yolu birleşik analizlere girememiştir; yani nebülize morfinin sistemik morfinden üstün olduğuna dair kanıt yoktur.",
       "secenekAciklamalari": {
         "A": "DOĞRU — Sistemik opioidler refrakter dispnede plasebodan anlamlı derecede etkilidir (SMD −0,43).",
-        "B": "YANLIŞ — Nebülize morfinin salin inhalasyonuna üstünlüğü gösterilememiştir ve kılavuzlar bu yolu önermez.",
-        "C": "YANLIŞ — Dikkatle titre edilen düşük doz sistemik opioid solunum depresyonu ya da yaşam süresinde kısalma ile ilişkili bulunmamıştır.",
-        "D": "YANLIŞ — İlk tercih düşük doz sistemik morfindir. Benzodiazepin yalnızca eş zamanlı anksiyetede ek ajandır.",
-        "E": "YANLIŞ — Transdermal fentanil yavaş salınımlıdır ve akut dispne krizinde kullanılmaz."
+        "B": "YANLIŞ — Morfin inhalasyonunu değerlendiren yalnız bir RKÇ vardır ve birleşik analizlere girememiştir; sistemik morfinden üstünlüğüne dair kanıt yoktur.",
+        "C": "YANLIŞ — Meta-analizde opioidler birinci basamak farmakolojik tedavi olarak önerilir; '%50'nin üzerinde solunum depresyonu' gibi bir bulgu bildirilmemiştir.",
+        "D": "YANLIŞ — Kılavuzlar opioidleri birinci basamak farmakolojik tedavi olarak önerir; benzodiazepinler yalnız iki çalışmada karşılaştırma kolu olmuştur.",
+        "E": "YANLIŞ — Kaynakta transdermal fentanil akut dispne krizinde ilk basamak olarak geçmez; fentanil çalışmaları çoğunlukla 6 dakika yürüme testi gibi efor dispnesini değerlendirmiştir."
       },
       "etiketler": [
         "onkoloji",
@@ -333,7 +348,12 @@
         "semptom yönetimi"
       ],
       "zorluk": "kolay",
-      "kaynak": "Opioids for the management of dyspnea in cancer patients — Int J Clin Oncol 2023"
+      "kaynak": "Opioids for the management of dyspnea in cancer patients — Int J Clin Oncol 2023",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Int J Clin Oncol 2023: 12 RKÇ, 326 hasta; 'The integrated analysis of opioids included seven trials, all of which were placebo-controlled. The effect on dyspnea was significant with a standardized mean difference of −0.43 (95% CI −0.75 to −0.12)'; opioidler birinci basamak; morfin inhalasyonu tek RKÇ, birleşik analize girmedi",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; açıklamadaki 'solunum depresyonu/yaşam süresi kısalması yok', '1–5 mg oral morfin 4 saatte bir' ve 'kılavuzlar nebülize morfini önermez' ifadeleri kaynakta bulunamadı, çıkarıldı"
+      }
     },
     {
       "id": "s11",
@@ -346,14 +366,14 @@
         "E": "Hidrasyon durumu değerlendirilmeli; kontrendikasyon yoksa renal metabolit eliminasyonunu desteklemek için IV hidrasyon sağlanmalıdır."
       },
       "dogru": "C",
-      "aciklama_kisa": "OIN'de opioid dozunu artırmak tabloyu kötüleştirir; ani tam doz nalokson ise ağrı krizi ve sempatik deşarj yaratır. Doğru yaklaşım doz azaltımı veya rotasyon, hidrasyon ve gerekirse benzodiazepindir.",
-      "aciklama_detay": "Opioid ilişkili nörotoksisitede (OIN: miyoklonus, deliryum, hiperaljezi) opioid dozunu artırmak tabloyu ağırlaştırır ve nörotoksisiteyi tırmandırır. Ani tam doz nalokson ise şiddetli ağrı krizine, masif sempatik deşarja ve akciğer ödemine yol açabilir.\n\nMekanizma: Böbrek yetmezliğinde (eGFR <30 mL/dk) morfin ve kodein gibi ilaçların aktif metabolitleri böbrekten atılamaz ve birikir. Bunlar morfin-3-glukuronid (M3G: nörotoksik, miyoklonus ve hiperaljezi yapıcı) ve morfin-6-glukuronid (M6G: güçlü sedatif ve analjezik) metabolitleridir. Sonuç şiddetli nörotoksisite, sedasyon ve solunum depresyonudur.\n\nTedavi:\n1. Miyoklonik sıçramalar için benzodiazepin (klonazepam, lorazepam) verilir.\n2. Nörotoksik opioidin dozu düşürülür ya da metaboliti böbrekten atılmayan bir opioide rotasyon yapılır. Sitedeki rotasyon sayfalarına göre böbrek yetmezliğinde öne çıkan opioidler buprenorfin, fentanil ve metadondur.\n3. Renal klirensi desteklemek için hidrasyon optimize edilir.\n\nMiyoklonus ve deliryum, opioid rotasyonu gerektiren başlıca yan etkiler arasındadır. Kanser hastalarının yaklaşık %20–40'ında rotasyon gerekir. Rotasyondan sonra hasta sedasyon, miyoklonus, deliryum ve halüsinasyon açısından izlenmeye devam eder.",
+      "aciklama_kisa": "Opioid ilişkili nörotoksisitede doz artırmak doğru değildir; diğer nedenler dışlanır, böbrek işlevi değerlendirilir, başka bir opioide geçilir, metabolitleri atmak için kısa süreli hidrasyon düşünülür, miyoklonusta düşük doz klonazepam ya da lorazepam denenebilir.",
+      "aciklama_detay": "Mekanizma (Opioids to Treat Chronic Pain in the Older Adult, 2024): Morfin, analjezik ve solunum baskılayıcı etkisini koruyan morfin-6-glukuronide (M6G) ve nöroeksitatör etkilerle ilişkili morfin-3-glukuronide (M3G) metabolize olur. Böbrek yetmezliğinde bu metabolitlerin birikimi opioid etkilerini uzatır; sedasyon, deliryum, miyoklonus ve solunum depresyonu riskini artırır. Buprenorfin ağırlıkla safrayla atılır, fentanil inaktif bileşiklere yıkılır, metadonun aktif metaboliti yoktur.\n\nYönetim (ClinicalKey, Opioids for Cancer Pain — ASCO önerileri): diğer nedenleri dışla ve böbrek işlevini değerlendir (kötü böbrek işlevi opioid ya da metabolitlerinin birikimine ve nörotoksisiteye yol açabilir), mümkünse diğer ilaçları kes, başka bir opioide geç, haloperidol düşün, metabolitleri atmak için kısa süreli hidrasyon düşün.\n\nMiyoklonus (UpToDate, Prevention and management of side effects): opioid nörotoksisitesiyle birlikte görülebilir; tedavi düşünülürse düşük doz klonazepam (0.5 mg oral, 6–8 saatte bir) ya da lorazepam (0.5–1 mg, 2–3 saatte bir) denenir; opioid rotasyonu da seçenektir.",
       "secenekAciklamalari": {
         "A": "DOĞRU İFADE — Böbrek yetmezliğinde M3G (nörotoksik) ve M6G (sedatif/analjezik) birikimi OIN'in temel mekanizmasıdır.",
         "B": "DOĞRU İFADE — Miyoklonus için benzodiazepin (klonazepam, lorazepam) eklenebilir.",
-        "C": "YANLIŞ İFADE (cevap) — Doz artırmak nörotoksisiteyi tırmandırır. Ani tam doz nalokson ağrı krizi, sempatik deşarj ve akciğer ödemi yaratabilir.",
-        "D": "DOĞRU İFADE — Fentanil, buprenorfin veya metadona rotasyon metabolit birikimini durdurur.",
-        "E": "DOĞRU İFADE — Hidrasyon renal metabolit eliminasyonunu destekler."
+        "C": "YANLIŞ İFADE (cevap) — Nörotoksisitede önerilen yol başka bir opioide geçmek, hidrasyon ve diğer nedenleri düzeltmektir; doz artırmak önerilmez.",
+        "D": "DOĞRU İFADE — Renal yolla aktif metabolit biriktirmeyen opioidler (buprenorfin, fentanil, metadon) böbrek yetmezliğinde daha uygundur; nörotoksisitede başka bir opioide geçilir.",
+        "E": "DOĞRU İFADE — ASCO: metabolitleri atmak için kısa süreli hidrasyon düşünülür."
       },
       "etiketler": [
         "onkoloji",
@@ -364,7 +384,12 @@
         "opioid rotasyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "UpToDate — Prevention and management of side effects in patients receiving opioids for chronic pain"
+      "kaynak": "UpToDate — Prevention and management of side effects in patients receiving opioids for chronic pain; ClinicalKey — Opioids for Cancer Pain (ASCO/NCCN önerileri); Opioids to Treat Chronic Pain in the Older Adult (2024)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate yan etkiler: miyoklonusta 'clonazepam (0.5 mg orally every six to eight hours) or lorazepam (0.5 to 1 mg …)'; ClinicalKey Opioids for Cancer Pain (ASCO): 'assess renal function …', 'switch to another opioid', 'consider short course of hydration to clear metabolites'; Older Adult 2024: M6G/M3G birikimi böbrek yetmezliğinde sedasyon, deliryum, miyoklonus",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'ani tam doz nalokson akciğer ödemi' ve 'hastaların %20–40'ında rotasyon' ifadeleri kaynakta yoktu, çıkarıldı"
+      }
     },
     {
       "id": "s12",
@@ -378,13 +403,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "Böbrek yetmezliği olan yaşlıda morfin ve kodein aktif metabolit birikimi nedeniyle kaçınılacak ilaçlardır. Buprenorfin, fentanil ve metadon daha güvenlidir.",
-      "aciklama_detay": "Yaşlı ve böbrek yetmezliği (eGFR <30 mL/dk) olan hastalarda morfin, kodein ve meperidin birikim ve nörotoksisite riski nedeniyle kaçınılması ya da çok büyük dikkatle kullanılması gereken ilaçlardır. Morfinin M3G/M6G metabolitleri ve kodeinin aktif metabolitleri böbrekten atılamaz. Bu hastalarda buprenorfin, fentanil ve metadonun metabolitleri renal yolla atılmadığı için çok daha güvenli seçeneklerdir.\n\nBuprenorfin bu bağlamda öne çıkar (sitedeki Buprenorfin Rotasyonu sayfası): Esas olarak karaciğerde metabolize edilir, metabolitleri büyük oranda safra/feçesle atılır. Nörotoksik aktif renal metaboliti olmadığından kronik böbrek yetmezliği ve diyaliz hastalarında doz ayarı gerektirmeyen ilk seçenek opioidler arasındadır. Solunum depresyonunda tavan etkisi vardır; tam agonistlere göre daha az konstipasyon, sedasyon ve bilişsel bozukluk yapar. Transdermal form 5 mcg/saat ile başlar.\n\nDiğer ifadeler: Yaşlıda değişen farmakokinetik (yağ dokusunda artış, su oranında azalma, karaciğer/böbrek klirensinde düşüş) nedeniyle 'düşük dozla başla, yavaş titre et' ilkesi geçerlidir. Gabapentinoid ve benzodiazepin kombinasyonları düşme ve solunum depresyonu riskini artırır. Rutin laksatif kullanımı sürdürülmelidir.",
+      "aciklama_detay": "Opioids to Treat Chronic Pain in the Older Adult (2024 uzlaşı derlemesi): Klinisyen 'düşük dozla başla, yavaş titre et' ilkesini izlemeli, metabolizması öngörülebilir opioidleri seçmeli (böbrek yetmezliğinde renal atılan aktif metabolit oluşturanlardan kaçınmalı) ve konstipasyon, sedasyon, konfüzyon, düşme ve ilaç etkileşimleri açısından yakından izlemelidir.\n\nBöbrek işlevi: Morfin M6G ve M3G'ye metabolize olur; böbrek yetmezliğinde birikimleri sedasyon, deliryum, miyoklonus ve solunum depresyonu riskini artırır. Kodein de morfin kaynaklı metabolitlere dönüştüğü için aynı kaygıyı taşır. Buna karşılık buprenorfin ağırlıkla safrayla atılır ve farmakokinetiği böbrek yetmezliğinde görece sabittir; fentanil inaktif bileşiklere yıkılır; metadonun aktif metaboliti yoktur ama yarı ömrü çok değişkendir. Hemodiyalizde buprenorfin, fentanil ve metadon diyalizden çok az etkilenir.\n\nBirlikte reçete: benzodiazepin ve diğer sedatif SSS depresanlarının opioidlerle birlikte reçetelenmesinden mümkünse kaçınılmalı, kaçınılmazsa izlem yoğunlaştırılmalıdır; gabapentinoidler dahil tüm SSS etkili maddeler gözden geçirilir. Derlemenin başlangıç dozu tablosunda transdermal buprenorfin 5 µg/saat yer alır.",
       "secenekAciklamalari": {
         "A": "DOĞRU İFADE — Yaşlıda değişen farmakokinetik nedeniyle düşük dozla başlanır, yavaş titre edilir.",
         "B": "YANLIŞ İFADE (cevap) — eGFR <30 mL/dk'da morfin ve kodein metabolit birikimi ve nörotoksisite nedeniyle kaçınılacak ilaçlardır.",
         "C": "DOĞRU İFADE — Sedasyon, bilişsel bozulma, düşme ve etkileşimler izlenir; proaktif laksatif rejim başlanır.",
         "D": "DOĞRU İFADE — Gabapentinoid ve benzodiazepin kombinasyonları düşme ve solunum depresyonu riskini artırır.",
-        "E": "DOĞRU İFADE — Buprenorfin renal birikim yapmaz; transdermal 5 mcg/saat uygun bir başlangıçtır."
+        "E": "DOĞRU İFADE — Buprenorfin ağırlıkla safrayla atılır, böbrek yetmezliğinde farmakokinetiği görece sabittir; derlemenin tablosunda transdermal 5 µg/saat başlangıç dozu yer alır."
       },
       "etiketler": [
         "onkoloji",
@@ -394,7 +419,12 @@
         "opioid seçimi"
       ],
       "zorluk": "kolay",
-      "kaynak": "Opioids to Treat Chronic Pain in the Older Adult — 2024 Review"
+      "kaynak": "Opioids to Treat Chronic Pain in the Older Adult — 2024 Review",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Opioids to Treat Chronic Pain in the Older Adult 2024: 'start low, go slow … avoid those that form active, renally cleared metabolites in kidney impairment'; M6G/M3G birikimi; kodein aynı kaygı; buprenorfin safra yolu; 'Avoid co-prescription of benzodiazepines and other sedating CNS depressants'; transdermal buprenorfin 5 µg/h tabloda",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; meperidin, 'diyalizde doz ayarı gerektirmeyen ilk seçenek' ve 'sitedeki' atıflar çıkarıldı"
+      }
     },
     {
       "id": "s13",
