@@ -29,6 +29,8 @@ const yeni = parca.map((s, i) => {
     const sp = sp1 || sp2, b = b1 || b2;
     return yan === "sol" ? `<div class="folyo">${b}${sp}</div>` : `<div class="folyo">${sp}${b}</div>`;
   });
+  // sonra etiketi yeni numaraya çek: bir sonraki koşumda "s. N" bugünkü numaraya göre yazılmış olur
+  s = s.replace(/^<section (?:data-s="\d+" )*/, `<section data-s="${i + 1}" `);
   return s;
 }).join("");
 let tum = (bas + yeni)
