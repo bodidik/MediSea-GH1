@@ -5,6 +5,502 @@
   "topic": "feokromositoma",
   "sorular": [
     {
+      "id": "p1",
+      "metin": "Feokromositomada klasik semptom üçlüsü (baş ağrısı, terleme, çarpıntı) ile ilgili TEMD 2025 bilgisi hangisidir?",
+      "secenekler": {
+        "A": "Olguların %90'ından fazlasında bulunur; yokluğu tanıyı dışlar",
+        "B": "Klasik üçlü olguların yalnızca %40–50'sinde bulunur; insidentalomada ve genetik taramayla bulunanlarda olmayabilir",
+        "C": "Hipertansiyon olguların ancak %20'sinde görülür",
+        "D": "Noradrenerjik fenotipte tipik olarak epizodik hipertansiyon ve hiperglisemi görülür",
+        "E": "Kan basıncı normal olan hastada feokromositoma düşünülmez"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Klasik üçlü yalnız %40–50; hipertansiyon %80–90; %15–40 normotansif (TEMD 2025).",
+      "aciklama_detay": "Feokromositoma 'büyük taklitçi'dir. Ayırt edici özellik sürekli ya da paroksismal hipertansiyondur. Fenotip salgılanan katekolamine göre değişir:\n• Adrenerjik (epinefrin): epizodik hipertansiyon, taşikardi, anksiyete, hiperglisemi.\n• Noradrenerjik (norepinefrin): sürekli hipertansiyon, baş ağrısı, ortostatik hipotansiyon.\n• Dopaminerjik: genellikle asemptomatik, büyük ya da metastatik tümörle ilişkili olabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: üçlü yalnızca %40–50'de vardır; yokluğu tanıyı dışlamaz.",
+        "B": "DOGRU — TEMD 2025 §4.3: klasik semptom üçlüsü vakaların yalnızca %40–50'sinde mevcuttur; adrenal insidentalomalı hastalarda, fonksiyonel olmayan tümörlerde veya genetik taramayla tespit edilenlerde klasik semptomlar olmayabilir.",
+        "C": "YANLIS — TEMD 2025 Tablo 4.1: hipertansiyon (sürekli ya da paroksismal) en yaygın özelliktir, olguların %80–90'ında vardır.",
+        "D": "YANLIS — Bu adrenerjik (epinefrin) fenotiptir; noradrenerjik fenotip genellikle sürekli hipertansiyon, baş ağrısı ve ortostatik hipotansiyon yapar.",
+        "E": "YANLIS — TEMD 2025: hastaların %15–40'ında, özellikle katekolamin salgılamayan paragangliomalarda, kan basıncı normal olabilir."
+      },
+      "etiketler": [
+        "Klinik",
+        "Klasik üçlü",
+        "Fenotip"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.3 (üçlü %40–50, normotansif %15–40) + Tablo 4.1 (fenotipler, hipertansiyon %80–90)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p2",
+      "metin": "Aşağıdaki hastalardan hangisinde TEMD 2025 listesine göre feokromositoma araştırması için bir endikasyon YOKTUR?",
+      "secenekler": {
+        "A": "İdiyopatik dilate kardiyomiyopatisi olan 38 yaşında erkek",
+        "B": "Anestezi indüksiyonunda açıklanamayan hipertansif atak geçiren hasta",
+        "C": "Adrenal insidentaloması saptanan hasta",
+        "D": "Tek bir ölçümde 150/95 mmHg bulunan, ilk kez tek ilaçla iyi kontrol edilen 55 yaşında, ek özelliği olmayan hipertansif",
+        "E": "Gastrik stromal tümör ve pulmoner kondroma öyküsü olan genç kadın"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Feo taraması: hiperadrenerjik atak, dirençli HT, genç HT, ailede Feo/MEN2/VHL/NF1, insidentaloma, anestezi/işlemde atak, idiyopatik DKMP, Carney triadı (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025'e göre araştırılması gerekenler:\n• Hiperadrenerjik ataklar\n• Dirençli hipertansiyon, genç yaşta hipertansiyon\n• Ailede feokromositoma ya da MEN2, VHL, NF1\n• Adrenal insidentaloma\n• Anestezi, entübasyon, cerrahi, gebelik, anjiyografi sırasında hipertansif atak ve açıklanamayan şok\n• İdiyopatik dilate kardiyomiyopati\n• Gastrik stromal tümör ya da pulmoner kondroma öyküsü (Carney triadı)",
+      "secenekAciklamalari": {
+        "A": "DOGRU —  Listede var: idiyopatik dilate kardiyomiyopati.",
+        "B": "DOGRU —  Listede var: anestezi, entübasyon, cerrahi, gebelik, anjiyografi sırasında hipertansif atak ve açıklanamayan şok.",
+        "C": "DOGRU —  Listede var: adrenal insidentaloma (lipitten fakir, >10 HU kitlede özellikle).",
+        "D": "YANLIS — TEMD 2025'in 'Kimler feokromositoma için araştırılmalıdır?' listesinde tek ilaçla kontrol edilen, ek özelliği olmayan orta yaş esansiyel hipertansiyon yoktur; diğer dört durum listededir.",
+        "E": "DOGRU —  Listede var: Carney triadı (GIST + pulmoner kondroma + paraganglioma)."
+      },
+      "etiketler": [
+        "Tarama endikasyonu",
+        "Feokromositoma"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.3, 'Kimler feokromositoma için araştırılmalıdır?' listesi",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p3",
+      "metin": "Feokromositoma şüphesinde ilk biyokimyasal tarama testi ve tanı için anlamlı kabul edilen düzey hangisidir?",
+      "secenekler": {
+        "A": "Plazma serbest metanefrinleri ya da 24 saatlik idrar fraksiyone metanefrinleri; normalin üst sınırının 2 katı ve üzeri anlamlıdır",
+        "B": "Plazma epinefrin ve norepinefrin; üst sınırın üzerindeki her değer tanı koydurur",
+        "C": "İdrar vanililmandelik asit (VMA)",
+        "D": "Serum kromogranin A ilk basamak testtir",
+        "E": "Plazma metanefrinleri; üst sınırın 1,2 katı tanı için yeterlidir, tekrar gerekmez"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Tarama: plazma serbest ya da 24 saat idrar fraksiyone metanefrin; ≥2× ÜSS anlamlı, <2× belirsiz → tekrar (TEMD 2025).",
+      "aciklama_detay": "Metanefrinler katekolaminlerin tümör içinde sürekli üretilen metabolitleridir; katekolaminlerin aralıklı salınımından etkilenmedikleri için daha duyarlıdır.\n\nTEMD 2025: düşük olasılıkta iki testin duyarlılığı benzerdir; yüksek riskli hastada plazma serbest metanefrinleri daha duyarlıdır. 2 kattan az yükseklikte test tekrarlanır. Dopamin salgılayan tümörde dopamin ve 3-metoksitiramin ölçülür; artmış 3-metoksitiramin metastatik hastalık için duyarlı bir belirteçtir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025 §4.5.1: taramada önerilen testler plazma serbest metanefrinleri ve 24 saatlik idrar fraksiyone metanefrinleridir; metanefrin ve normetanefrin için üst sınırın 2 katı ve üzerindeki değerler FPGL tanısı için anlamlıdır.",
+        "B": "YANLIS — TEMD 2025: katekolamin ölçümü yanlış pozitifliğe yol açabilir; yalnız dopamin salgılayan tümör şüphesinde kullanılır.",
+        "C": "YANLIS — Duyarlılığı düşük eski bir testtir; güncel taramada önerilmez.",
+        "D": "YANLIS — TEMD 2025: CgA alternatif testtir, diğer nöroendokrin tümörlerde ve böbrek yetmezliğinde de artar.",
+        "E": "YANLIS — TEMD 2025: 2 kattan az yükseklik belirsiz (indetermine) kabul edilir ve test tekrarlanır."
+      },
+      "etiketler": [
+        "Metanefrin",
+        "Tarama",
+        "Biyokimyasal tanı"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.5.1 (tarama testleri, '2 kat ve üzerinde … anlamlıdır', '2 katından daha az … indetermine')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p4",
+      "metin": "Feokromositoma şüphesiyle plazma serbest metanefrin ölçümü planlanıyor.\n\nTEMD 2025'e göre örnek alımı ve hazırlıkla ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Örnek oturur pozisyonda, hasta laboratuvara girer girmez alınmalıdır",
+        "B": "Test günü kafein ve sigara serbesttir",
+        "C": "Kan, önceden yerleştirilmiş kateterden, hasta en az 30 dakika sırtüstü yattıktan sonra alınmalıdır",
+        "D": "Trisiklik antidepresan kesilmeden ölçüm yapılabilir; sonucu etkilemez",
+        "E": "Akut ağır hastalık sırasında ölçüm en güvenilir sonucu verir"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Plazma metanefrini: ≥30 dk sırtüstü, önceden takılmış kateter; kafein/nikotin/alkol yok; etkileyen ilaçlar 5–14 gün önce kesilir (TEMD 2025).",
+      "aciklama_detay": "Yanlış yükseklik yapan ilaçlar (TEMD 2025): trisiklik antidepresanlar, dopamin içeren ilaçlar (kabergolin), kokain, SSRI/SNRI, alfa blokerler, fenoksibenzamin, MAO inhibitörleri, sempatomimetikler (amfetamin, albuterol).\n\nTestlerin negatif prediktif değeri yüksektir: hipertansif ve semptomatik hastada normal sonuç tanıdan büyük ölçüde uzaklaştırır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Oturur ya da ayakta pozisyon sempatik aktiviteyi artırır ve yanlış pozitifliğe yol açar.",
+        "B": "YANLIS — TEMD 2025: test günü alkol, nikotin ve kafeinden kaçınılmalıdır.",
+        "C": "DOGRU — TEMD 2025 §4.5.1: plazma metanefrin ölçümü için kan alırken ideali en az 30 dakika sırtüstü yatar pozisyonda iken önceden yerleştirilen kateterden örnek alınmasıdır.",
+        "D": "YANLIS — TEMD 2025: trisiklik antidepresanlar yanlış yüksekliğe neden olur; ilaçlar yarı ömrüne göre 5–14 gün önce kesilmelidir.",
+        "E": "YANLIS — TEMD 2025: akut hastalık durumları yanlış pozitif sonuca yol açabilir."
+      },
+      "etiketler": [
+        "Metanefrin",
+        "Örnek alımı",
+        "Yanlış pozitif"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.5.1 (30 dk sırtüstü, kafein/nikotin/alkol, ilaç listesi, 5–14 gün, akut hastalık)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p5",
+      "metin": "Bilinmeyen feokromositoması olan bir hastada aşağıdaki ilaçlardan hangisinin hipertansif krizi TETİKLEMESİ BEKLENMEZ?",
+      "secenekler": {
+        "A": "Metoklopramid",
+        "B": "Glukokortikoidler",
+        "C": "Alfa blokaj olmadan verilen β bloker",
+        "D": "İyonik iyotlu kontrast madde",
+        "E": "Doksazosin"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Tetikleyiciler: β bloker (α'sız), metoklopramid, glukokortikoid, TCA, MAOİ, opiatlar, iyonik kontrast, tiramin, anestezi (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025 Tablo 4.2 atak başlatıcıları:\n• Spontan: anestezi indüksiyonu, operasyon, emosyonel stres, doğum, mesane paragangliomasında miksiyon/kateterizasyon.\n• Pozisyon: eğilme, egzersiz, yük kaldırma, defekasyon, batın palpasyonu.\n• Diyet: tiramin zengini gıdalar (peynir, şarap, bira).\n• İlaçlar: histamin, morfin/opiatlar, droperidol, amfetamin, glukagon, metoklopramid, iyonik kontrast, kokain, trisiklik antidepresan, MAO inhibitörü, dekonjestan, β bloker.",
+      "secenekAciklamalari": {
+        "A": "DOGRU —  TEMD 2025 Tablo 4.1 ve 4.2: metoklopramid hipertansif krizi tetikleyen ilaçlardandır.",
+        "B": "DOGRU —  TEMD 2025 Tablo 4.1: glukokortikoidler hipertansif krizi tetikleyebilir.",
+        "C": "DOGRU —  TEMD 2025: yeterli α blokaj yapılmadan β bloker başlanması hipertansif krizi tetikleyebilir.",
+        "D": "DOGRU —  TEMD 2025 Tablo 4.2: iyonik kontrastlar atak başlatıcılar arasındadır.",
+        "E": "YANLIS — Doksazosin selektif α1 blokerdir; TEMD 2025'te feokromositoma hazırlığında kullanılan ilaçlardandır, krizi tetikleyen ilaçlar arasında yer almaz. Soru 'BEKLENMEZ' diye sorduğu için cevap budur."
+      },
+      "etiketler": [
+        "Hipertansif kriz",
+        "Tetikleyici ilaçlar"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Tablo 4.1 (β bloker, metoklopramid, glukokortikoid) + Tablo 4.2 (atak başlatıcılar) + §4.6 (α'sız β bloker)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p6",
+      "metin": "Biyokimyasal olarak kanıtlanmış feokromositomada adrenal BT bulgularıyla ilgili TEMD 2025 bilgisi hangisidir?",
+      "secenekler": {
+        "A": "Kontrastsız BT'de dansite 10 HU'nun üzerindedir (genellikle 30–40) ve kontrast yıkanması adenomdan düşüktür",
+        "B": "Kontrastsız dansite tipik olarak 10 HU'nun altındadır",
+        "C": "Kontrastlı BT kesinlikle kontrendikedir",
+        "D": "Mutlak yıkanma tipik olarak %80'in üzerindedir",
+        "E": "MRG'de T2'de karaciğere göre hipointenstir"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Feo BT: kontrastsız >10 HU (genelde 30–40), düşük yıkanma; MRG T2 'ampul' parlaklığı. <10 HU → Feo dışlanır (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025'e göre feokromositomalar vasküler tümörlerdir; hemorajik, kistik ya da nekrotik alanlar içeren heterojen görünüm sıktır, ~%10'unda kalsifikasyon olur.\n\nMRG: T2'de karaciğere göre belirgin hiperintens; lipitten fakir olduğu için in-faz/karşıt-faz sekanslarda sinyal düşüşü olmaz. Metastatik ve baş-boyun paragangliomalarında, gebe ve çocuklarda, kalıtsal sendromların izleminde MRG tercih edilir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025 §4.5.2: kontrastsız BT'de dansite 10 Hounsfield üstündedir (genellikle 30–40); feokromositomada kontrast verildikten 10 dakika sonra yıkanma, adrenal adenomların aksine, düşük kalır (mutlak yıkanma <%60, göreli <%40).",
+        "B": "YANLIS — Bu lipitten zengin adenom özelliğidir; TEMD 2025 algoritmasına göre <10 HU kitlede feokromositoma dışlanır.",
+        "C": "YANLIS — TEMD 2025: iyonik kontrast krizi tetikleyebileceği için işlem öncesi α blokajı sağlanmalı; noniyonik kontrastın güvenli olabileceği belirtilir.",
+        "D": "YANLIS — Yüksek yıkanma adenom özelliğidir; feokromositomada yıkanma düşüktür.",
+        "E": "YANLIS — TEMD 2025: klasik bulgu T2'de karaciğere göre belirgin hiperintens 'ampul' (light bulb) görünümüdür."
+      },
+      "etiketler": [
+        "BT",
+        "Hounsfield",
+        "Görüntüleme"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.5.2 (>10 HU, yıkanma <%60/<%40, MRG T2 hiperintens) + Şekil 4.1 (HU<10 ise Feo dışlanır)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p7",
+      "metin": "Gebe bir kadında biyokimyasal olarak feokromositoma tanısı konuyor.\n\nTümörün lokalizasyonu için tercih edilen görüntüleme yöntemi hangisidir?",
+      "secenekler": {
+        "A": "123I-MIBG sintigrafisi",
+        "B": "Kontrastlı abdomen BT",
+        "C": "68Ga-DOTATATE PET/BT",
+        "D": "Gadolinyumsuz manyetik rezonans görüntüleme",
+        "E": "Glukagon uyarı testi ardından BT"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Gebede Feo: gadolinyumsuz MRG; MIBG ve uyarı testleri güvenli değil (UpToDate, TEMD 2025).",
+      "aciklama_detay": "Gebelikte feokromositoma nadirdir ama ana ve fetüs için ölümcül olabilir: paroksismal hipertansiyon plasenta dekolmanına, ardından gelen hipotansif ataklar fetal hipoksiye yol açabilir. Sırtüstü yatınca büyüyen uterusun tümöre basısı paradoks supin hipertansiyon yapabilir.\n\nTanı gebe olmayanlarda olduğu gibi idrar ve plazma metanefrinleriyle konur.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — UpToDate: MIBG sintigrafisi gebelikte güvenli kabul edilmez.",
+        "B": "YANLIS — Radyasyon nedeniyle gebede tercih edilmez.",
+        "C": "YANLIS — Radyasyon içerir; gebelikte kullanılmaz.",
+        "D": "DOGRU — UpToDate: gebe kadında tercih edilen görüntüleme gadolinyumsuz MRG'dir; uyarı testleri ve MIBG sintigrafisi gebelikte güvenli kabul edilmez. TEMD 2025: gebelerde MRG tercih edilen yöntemdir.",
+        "E": "YANLIS — Uyarı testleri gebelikte güvenli değildir ve krizi tetikleyebilir."
+      },
+      "etiketler": [
+        "Gebelik",
+        "MRG",
+        "Görüntüleme"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Young WF Jr. Clinical presentation and diagnosis of pheochromocytoma. UpToDate (erişim 2026); TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Diagnosis, 'Pheochromocytoma in pregnancy' ('MRI without gadolinium is the imaging test of choice'); TEMD 2025 §4.5.2",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p8",
+      "metin": "Feokromositoma/paragangliomaların genetik kümeleri ile ilgili TEMD 2025 bilgisi hangisidir?",
+      "secenekler": {
+        "A": "Küme 2 (RET, NF1, TMEM127, MAX) tümörleri çoğunlukla adrenal dışı ve noradrenerjiktir",
+        "B": "Küme 1 (psödohipoksi: SDHx, VHL, EPAS1, FH) tümörleri çoğunlukla adrenal dışıdır, noradrenerjiktir ve hipertansiyon süreklidir",
+        "C": "En sık küme Küme 3'tür (%50–60)",
+        "D": "MEN2'deki RET mutasyonu noradrenerjik fenotip verir",
+        "E": "Küme 3 tümörleri en az agresif gruptur"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Küme 1 psödohipoksi (SDHx/VHL/EPAS1/FH): adrenal dışı, noradrenerjik, sürekli HT, agresif. Küme 2 kinaz (RET/NF1/TMEM127/MAX): adrenal, adrenerjik, epizodik (TEMD 2025).",
+      "aciklama_detay": "Genetik küme biyokimyasal fenotipi belirler: VHL ve SDHx tümörlerinde feniletanolamin N-metiltransferaz ekspresyonu düşüktür, bu yüzden norepinefrin (normetanefrin) üretirler. RET ve NF1 tümörleri epinefrin (metanefrin) üretir.\n\nBu ayrım görüntülemeyi de yönlendirir: SDHx'te 68Ga-DOTATATE PET, Küme 2 ve VHL/EPAS1'de 18F-DOPA PET ilk seçilecek fonksiyonel görüntülemedir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: Küme 2 tümörler çoğunlukla adrenalde, adrenerjik fenotipte, epizodik semptomlu ve genelde daha az agresiftir.",
+        "B": "DOGRU — TEMD 2025 §4.4: Küme 1 tümörler çoğunlukla ekstra-adrenal yerleşimlidir ve noradrenerjik biyokimyasal fenotipe sahiptir; hipertansiyon süreklidir; metastaz ve rekürrens riskinden dolayı yakın takip gerekir.",
+        "C": "YANLIS — TEMD 2025: Küme 2 %50–60, Küme 1 %10–15, Küme 3 (Wnt: CSDE1, MAML3) %5–10.",
+        "D": "YANLIS — TEMD 2025 Tablo 4.3: RET adrenerjik profildedir.",
+        "E": "YANLIS — TEMD 2025: MAML3 füzyonu ilişkili FPGL'ler daha agresiftir ve metastaz riski fazladır."
+      },
+      "etiketler": [
+        "Genetik",
+        "Küme",
+        "Biyokimyasal fenotip"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.4 (Küme 1/2/3 tanımları ve oranları) + Tablo 4.3",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p9",
+      "metin": "Otuz bir yaşında erkekte paraaortik 6 cm paraganglioma rezeke ediliyor. Ailede genç yaşta ölüm öyküsü var.\n\nTEMD 2025'e göre bu hastayla ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Genetik analize SDHD ile başlanır, çünkü SDHD en sık boyun altı paraganglioma nedenidir",
+        "B": "Patoloji raporunda PASS skoru düşükse metastaz riski yoktur ve izlem gerekmez",
+        "C": "Paragangliomada metastaz riski feokromositomadan düşüktür",
+        "D": "SDHx mutasyonu yalnız feokromositoma riski taşır, başka tümör riski yoktur",
+        "E": "Boyun altı paraganglioma olduğundan genetik analize SDHB ile başlanır; SDHB metastaz ve kötü prognoz açısından yüksek risklidir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Paraganglioma: hepsine genetik; baş-boyun → SDHD/SDHC, boyun altı → SDHB; SDHB = metastaz riski (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025 metastaz risk faktörleri: büyük tümör (feokromositoma >5 cm, paraganglioma >4 cm), yüksek Ki-67 ya da mitotik indeks, damar invazyonu, adrenal dışı yerleşim, SDHB mutasyonu, genç yaş, ameliyat sonrası süren yüksek katekolamin.\n\nSDHx mutasyonlu hastalarda yıllık biyokimya normal olsa bile 2–3 yılda bir görüntüleme (öncelikle MRG, gerekirse 68Ga-DOTA PET) şarttır, çünkü tümörler sessiz ve multifokal olabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: SDHD ve SDHC baş-boyun yerleşiminde ilk bakılan genlerdir.",
+        "B": "YANLIS — TEMD 2025: patolojik skorlar metastazı öngörmede yeterli değildir; malignite ancak metastaz varlığıyla konur ve tüm hastalara ömür boyu izlem önerilir.",
+        "C": "YANLIS — TEMD 2025: malignite riski paragangliomalarda (özellikle SDHB'de) daha yüksektir.",
+        "D": "YANLIS — TEMD 2025: SDHx germline mutasyonu olanlar renal hücreli kanser ve GIST açısından da risk altındadır.",
+        "E": "DOGRU — TEMD 2025: paraganglioma saptanan tüm hastalara mutasyon analizi yapılmalı; baş-boyun yerleşiminde SDHD ve SDHC, boyun altı yerleşimde SDHB ile başlanır. SDHB alt tipi malignite gelişimi ve kötü prognoz açısından yüksek risklidir; metastatik FPGL'lerin ~%40–45'inden SDHB sorumludur."
+      },
+      "etiketler": [
+        "SDHB",
+        "Paraganglioma",
+        "Metastaz"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.4 (SDHB %40–45, baş-boyun SDHD/SDHC, boyun altı SDHB, RCC/GIST) + §4.6 metastaz risk faktörleri",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p10",
+      "metin": "Kalıtsal sendromlar ve feokromositoma eşleştirmelerinden hangisi TEMD 2025'e göre DOĞRUDUR?",
+      "secenekler": {
+        "A": "MEN2B — feokromositoma, medüller tiroid kanseri ve primer hiperparatiroidizm",
+        "B": "Von Hippel-Lindau — olguların %80'inde feokromositoma, metastaz riski yüksek",
+        "C": "Nörofibromatozis tip 1 — feokromositoma sıklıkla bilateral ve metastaz riski yüksek; kafe-o-le lekeleri, aksiller çillenme, Lisch nodülleri",
+        "D": "MEN2A — RET proto-onkogeninde inaktive edici mutasyon",
+        "E": "Ailesel paraganglioma sendromu — otozomal resesif geçiş"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "MEN2A: Feo + MTK + HPT; MEN2B: Feo + MTK + nöroma + marfanoid; VHL: %10–20 Feo, düşük metastaz; NF1: bilateral, yüksek metastaz (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025 'Eşlik Eden Sendromlar':\n• MEN2 (RET aktivasyonu): feokromositoma sıklıkla bilateral, metastaz riski düşük.\n• VHL: retina ve SSS hemanjioblastomları, renal hücreli karsinom, pankreatik nöroendokrin tümör, epididim kistadenomu; FPGL için yıllık biyokimyasal tarama.\n• Ailesel FPGL (SDHB, SDHC, SDHD, SDHA, SDHAF2): otozomal dominant; SDHB yüksek riskli.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: primer hiperparatiroidizm MEN2A bileşenidir; MEN2B'de mukokutanöz nöroma, ganglionöroma ve marfanoid yapı vardır.",
+        "B": "YANLIS — TEMD 2025: VHL'de feokromositoma ~%10–20 olguda gelişir ve metastaz riski düşüktür.",
+        "C": "DOGRU — TEMD 2025: NF1'de feokromositoma sıklıkla bilateraldir ve metastatik hastalık riski yüksektir; sendromda kutanöz/pleksiform nörofibrom, kafe-o-le lekeleri, inguinal/aksiller çillenme, Lisch nodülü, optik sinir gliomu ve kemik lezyonları görülür.",
+        "D": "YANLIS — TEMD 2025: MEN2'de RET proto-onkogen AKTİVASYONU vardır.",
+        "E": "YANLIS — TEMD 2025: SDHx mutasyonlarına bağlı ailesel FPGL otozomal dominant geçiş gösterir."
+      },
+      "etiketler": [
+        "Kalıtsal sendromlar",
+        "NF1",
+        "MEN2",
+        "VHL"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.4 'Eşlik Eden Sendromlar' (MEN2A/2B, VHL %10–20, NF1, ailesel FPGL otozomal dominant)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p11",
+      "metin": "Sol adrenal feokromositoması olan 47 yaşında kadına laparoskopik adrenalektomi planlanıyor; KB 168/100 mmHg, nabız 88/dk.\n\nTEMD 2025'e göre ameliyat öncesi hazırlık hangisidir?",
+      "secenekler": {
+        "A": "Önce metoprolol başlanır, 2–3 gün sonra doksazosin eklenir",
+        "B": "Labetalol tek başına yeterlidir",
+        "C": "Hazırlık gerekmez; KB ameliyatta IV ilaçlarla kontrol edilir",
+        "D": "Doksazosin düşük dozda başlanır, hedef KB <110–120/80 mmHg olana dek 2–3 günde bir artırılır; ortalama 10–14 günde blokaj sağlanır",
+        "E": "Ameliyat öncesi sıvı kısıtlanır"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Hazırlık: önce α bloker (doksazosin/prazosin/fenoksibenzamin), hedef <110–120/80, 10–14 gün; taşikardide 2–3 gün sonra β; yetmezse KKB; sıvı (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025 hazırlık algoritması: α bloker → taşikardi varsa β bloker (α'dan 2–3 gün sonra) → KB hâlâ yüksekse kalsiyum kanal blokeri → gerekirse α-metil tirozin. Ameliyattan 1–3 gün önce yatış, sıvı replasmanı; tüm antihipertansiflerin son dozu operasyon sabahı alınır.\n\nPrazosin ve doksazosin, fenoksibenzaminin maliyeti ve ulaşılabilirlik sorunu ile benzer etkinlikleri nedeniyle ön plandadır; daha az refleks taşikardi ve ameliyat sonrası daha az hipotansiyon yaparlar.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: yeterli α blokaj yapılmadan β bloker başlanması hipertansif krizi tetikleyebilir; β bloker α blokajdan 2–3 gün SONRA ve yalnız taşikardi varsa eklenir.",
+        "B": "YANLIS — TEMD 2025: labetalol ve karvedilol yeterli α blokaj yapılmadan verilmemelidir.",
+        "C": "YANLIS — Hazırlığın amacı intraoperatif katekolamin krizini önlemektir; atlanmaz.",
+        "D": "DOGRU — TEMD 2025: α blokerler düşük dozda başlanıp hedef kan basıncına (<110–120/80 mmHg) ulaşılana dek doz 2–3 günde bir 1–2 mg artırılarak titre edilir; ortalama 10–14 günlük tedavi ile hedeflenen α blokaj sağlanır.",
+        "E": "YANLIS — TEMD 2025: kronik vazokonstriksiyon volümü daraltır; ameliyat öncesinden başlayarak %0,9 NaCl ile volüm genişletilir."
+      },
+      "etiketler": [
+        "Preoperatif hazırlık",
+        "Alfa bloker",
+        "Doksazosin"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6 'Medikal Tedavi' + Şekil 4.2 + selektif α bloker ve β bloker paragrafları",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p12",
+      "metin": "Alfa ve beta blokaja rağmen kan basıncı kontrol edilemeyen, karaciğer metastazlarına radyofrekans ablasyon planlanan metastatik feokromositomalı hastaya α-metil tirozin ekleniyor.\n\nBu ilaçla ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Dopa dekarboksilazı inhibe eder ve santral yan etkisi yoktur",
+        "B": "Postsinaptik α1 reseptörlerini nonkompetitif bloke eder",
+        "C": "Birinci basamak tek ajan olarak önerilir",
+        "D": "Noradrenalin aracılı kalsiyum akımını inhibe eder",
+        "E": "Tirozin hidroksilazı bloke ederek katekolamin sentezini önler; kan-beyin bariyerini geçtiği için sedasyon, ekstrapiramidal belirti ve depresyon yapabilir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "α-Metil tirozin: tirozin hidroksilaz ↓ → katekolamin sentezi ↓; ek ilaç; santral yan etkiler (TEMD 2025).",
+      "aciklama_detay": "Katekolamin sentez yolu: tirozin → (tirozin hidroksilaz, hız kısıtlayıcı) → DOPA → dopamin → norepinefrin → (PNMT) → epinefrin.\n\nTEMD 2025'e göre α-metil tirozin, rezeksiyon güç olacaksa (malign feokromositoma) ya da destrüktif tedavi planlanıyorsa (hepatik metastazların radyofrekans ablasyonu gibi) α ve β bloker ile kombine edilebilir. Başlangıç dozu 12 saatte bir 250 mg'dir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Hedef enzim tirozin hidroksilazdır (hız kısıtlayıcı basamak); santral yan etkileri belirgindir.",
+        "B": "YANLIS — Bu fenoksibenzaminin mekanizmasıdır.",
+        "C": "YANLIS — TEMD 2025: yeterli α ve β blokaj sağlanamadığında eklenen bir ilaçtır.",
+        "D": "YANLIS — Bu kalsiyum kanal blokerlerinin mekanizmasıdır.",
+        "E": "DOGRU — TEMD 2025: α-metil tirozin tirozin hidroksilaz enzimini bloke ederek katekolamin sentezini önler; yeterli α ve β blokaj sağlanamayan durumlarda ya da destrüktif tedavi planlandığında kullanılır; kan-beyin bariyerini kolay geçtiği için sedasyon, somnolans, ekstrapiramidal belirtiler, kâbus, anksiyete ve depresyona neden olabilir."
+      },
+      "etiketler": [
+        "α-Metil tirozin",
+        "Metastatik feokromositoma",
+        "Medikal tedavi"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6 'Tirozin Hidroksilaz İnhibitörleri' paragrafı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p13",
+      "metin": "Rezeke edilen 4 cm adrenal feokromositomada patolojik PASS skoru yüksek bulunuyor; görüntülemede uzak odak yok.\n\nMalign feokromositoma tanısıyla ilgili TEMD 2025 bilgisi hangisidir?",
+      "secenekler": {
+        "A": "Malignite tanısı yalnızca metastaz varlığıyla, yani kromaffin dokunun normalde bulunmadığı organlarda gösterilmesiyle konur",
+        "B": "Yüksek PASS skoru tek başına malignite tanısı koydurur",
+        "C": "En sık metastaz yeri beyindir",
+        "D": "Benign histolojide izlem 1 yıl sonra bırakılır",
+        "E": "Metastatik hastalıkta primer tümör hiçbir koşulda çıkarılmaz"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Malignite = metastaz (kromaffin dokunun olmadığı organda); PASS/GAPP yetmez; ömür boyu izlem (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: feokromositomada kemik ve lenf nodu, paragangliomada karaciğer metastazı daha sıktır. İnoperabl/metastatik hastalıkta seçenekler: 131I-MIBG (özellikle yumuşak doku metastazları), 177Lu-DOTATATE, CVD kemoterapisi (siklofosfamid, vinkristin, dakarbazin; %50'ye varan parsiyel remisyon), tirozin kinaz inhibitörleri ve kemik ağrısında eksternal RT. Ablatif tedavi öncesi de α blokaj gerekir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025: çeşitli patolojik skorlama sistemleri (PASS, GAPP) kullanılsa da yalnızca metastaz varlığı ile malign feokromositoma ya da paraganglioma tanısı konulabilir; metastaz tanısı kromaffin dokunun, kromaffin dokunun olmadığı organlarda gösterilmesiyle konur.",
+        "B": "YANLIS — TEMD 2025: patolojik skorlar prognozu ve metastaz gelişimini öngörmede tam yeterli değildir.",
+        "C": "YANLIS — TEMD 2025: en sık yayılım yerleri lenf nodları, kemikler, karaciğer ve akciğerdir.",
+        "D": "YANLIS — TEMD 2025: %10–20 hastada tanıdan yıllar sonra bile metastaz gelişebilir; tüm hastalar için ömür boyu takip önerilir.",
+        "E": "YANLIS — TEMD 2025: metastatik feokromositomada tümöral dokunun mümkün olduğunca cerrahi çıkarılması ilk seçenektir."
+      },
+      "etiketler": [
+        "Malign feokromositoma",
+        "Metastaz",
+        "PASS"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6 'Metastatik Feokromositoma' (yalnız metastaz varlığı, yayılım yerleri, ömür boyu takip, cerrahi ilk seçenek)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p14",
+      "metin": "Feokromositoma nedeniyle laparoskopik adrenalektomi yapılan hastanın ameliyat sonrası yönetimiyle ilgili TEMD 2025 bilgisi hangisidir?",
+      "secenekler": {
+        "A": "Ameliyattan sonra kan basıncı her hastada kalıcı olarak hemen normale döner",
+        "B": "Erken dönemde (6–8 hafta) biyokimya normalse yine de rutin BT gerekir",
+        "C": "Katekolamin vazokonstriksiyonu kalktığı için sıvı ihtiyacı artar; hipotansiyon ve hipoglisemi açısından yakın izlem gerekir",
+        "D": "Postoperatif dönemde hiperglisemi beklenir, kan şekeri izlemi gerekmez",
+        "E": "Sporadik olgularda biyokimyasal izlem gerekmez"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Postop: volüm (hipotansiyon), kan şekeri (hipoglisemi), 6–8 haftada biyokimya; HT 4–8 hafta sürebilir; yıllık tarama (TEMD 2025).",
+      "aciklama_detay": "Ameliyat sonrası hipotansiyon, yıllardır daralmış damar yatağının katekolamin kesilince genişlemesinden kaynaklanır; tedavisi sıvıdır. UpToDate'e göre hipoglisemi, katekolaminlerin insülin salgısı üzerindeki baskısının kalkmasıyla olguların %10–15'inde görülür ve glukoz infüzyonuyla önlenir.\n\nTEMD 2025: ilk 5 yılda %1–5 nüks olabilir; SDHx mutasyonu, adrenal dışı yerleşim ve >5 cm tümörde nüks riski yüksektir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: bazı hastalarda 4–8 hafta hipertansiyon sürebilir; vasküler yapısal değişiklik nedeniyle kalıcı da olabilir.",
+        "B": "YANLIS — TEMD 2025: cerrahi sonrası erken dönemde (6–8 hafta) biyokimya normale dönerse görüntülemeye gerek yoktur.",
+        "C": "DOGRU — TEMD 2025: katekolamin fazlalığının neden olduğu vazokonstriktör etki operasyon sonrası ortadan kalkacağı için sıvı ihtiyacı artmıştır; postoperatif dönemde hipovolemi ve hipotansiyon açısından yakın izlem yapılmalıdır. Geçici hipoglisemi riski olduğundan kan şekeri izlenmelidir.",
+        "D": "YANLIS — TEMD 2025: geçici hipoglisemi riski vardır; kan şekeri izlenmelidir.",
+        "E": "YANLIS — TEMD 2025: uzun takipte sporadik vakalara yıllık biyokimyasal tarama yapılır."
+      },
+      "etiketler": [
+        "Postoperatif bakım",
+        "Hipotansiyon",
+        "Hipoglisemi",
+        "İzlem"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025); Young WF Jr. Treatment of pheochromocytoma in adults. UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6 (salin, hipotansiyon, hipoglisemi, HT 4–8 hafta) + §4.5.2 (6–8 hafta biyokimya, yıllık tarama, %1–5 nüks); UpToDate Treatment (hipoglisemi %10–15)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "p15",
+      "metin": "Genetik değerlendirmede germline RET mutasyonu saptanan feokromositomalı hastada ameliyat öncesi ek odak taraması planlanıyor.\n\nTEMD 2025'e göre ilk seçilmesi gereken fonksiyonel görüntüleme yöntemi hangisidir?",
+      "secenekler": {
+        "A": "68Ga-DOTATATE PET/BT",
+        "B": "18F-DOPA PET/BT",
+        "C": "123I-MIBG sintigrafisi",
+        "D": "18F-FDG PET/BT",
+        "E": "Tc-99m sestamibi sintigrafisi"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Fonksiyonel görüntüleme genetiğe göre: SDHx → 68Ga-DOTATATE; RET/NF1/MAX, VHL, EPAS1 → 18F-DOPA; MIBG yalnız teranostik amaçla (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025 fonksiyonel görüntüleme endikasyonları: tüm paragangliomalar, >5 cm feokromositoma, nüks ve metastatik hastalık, SDHx gibi bilinen mutasyonların izlemi, radyonüklid tedavi uygunluğu.\n\nMetastatik FPGL'de duyarlılık: 68Ga-DOTA-SSA %93, 18F-FDOPA %80, 18F-FDG %74, MIBG %38. 18F-FDOPA özellikle Küme 2 ve baş-boyun PGL'de yüksek tutulum gösterir. FDG, SDHD gibi düşük metabolik aktiviteli tümörlerde yanlış negatif verebilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: SDHx mutasyonlarında ve baş-boyun paragangliomalarında ilk tercihtir; RET'te alternatiftir.",
+        "B": "DOGRU — TEMD 2025: genetiği bilinen vakalarda SDHx mutasyonları için 68Ga-DOTA PET-BT; Küme 2 (NF1, RET, MAX), EPAS1 ve VHL mutasyonlarında ise 18F-DOPA PET/BT en duyarlı ve ilk seçilmesi gereken fonksiyonel görüntüleme yöntemidir.",
+        "C": "YANLIS — TEMD 2025: ilk tercih fonksiyonel görüntüleme olarak önerilmez; yalnız 131I-MIBG tedavisi düşünülen inoperabl/metastatik hastalarda kullanılır.",
+        "D": "YANLIS — TEMD 2025: yüksek metabolik aktiviteli metastatik Küme 1 (SDHB, VHL) tümörlerinde tercih edilir.",
+        "E": "YANLIS — Paratiroid görüntülemesinde kullanılır; feokromositomada yeri yoktur."
+      },
+      "etiketler": [
+        "Fonksiyonel görüntüleme",
+        "18F-DOPA",
+        "RET",
+        "Genetik"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.5.2 (genetiği bilinen vakalarda ilk seçilecek yöntem) + Tablo 4.4",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
       "id": "s1",
       "metin": "32 yaşında erkek hasta, son 6 aydır haftada 2-3 kez tekrarlayan, yaklaşık 15-20 dakika süren şiddetli baş ağrısı, çarpıntı, aşırı terleme ve kan basıncının ani olarak 210/110 mmHg seviyelerine fırlaması şikayetleriyle endokrinoloji polikliniğine başvuruyor. VKİ 23.5 kg/m², nabız 92 vuru/dakika. Babasının annesi (babaannesi) 40'lı yaşlarındayken bilateral karotis cisimciği tümörü (baş-boyun paragangliyoması) nedeniyle opere edilmiştir; babası ise herhangi bir tümöral kitle saptanmaksızın tamamen sağlıklıdır. Plazma serbest normetanefrin: 2.8 nmol/L (Referans supine: <0.66 nmol/L). Plazma serbest metanefrin: 0.18 nmol/L (Referans supine: <0.30 nmol/L). Plazma 3-metoksitiramin (3-MT): 0.48 nmol/L (Referans supine: <0.12 nmol/L). Kontrastsız/kontrastlı abdomen BT'de sol paraaortik alanda, organ of Zuckerkandl hizasında, kontrastsız kesitlerde 38 HU dansiteye sahip, kontras sonrası yoğun ve heterojen boyanan 4.2 cm ekstraadrenal paragangliyoma ile uyumlu kitle saptanıyor. Hastaya germline genetik test planlanmıştır. Bu klinik tablo, soygeçmiş, biyokimyasal ve radyolojik bulgular göz önüne alındığında, en olası germline mutasyon ve klinik yönetim ile ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
@@ -24,9 +520,22 @@
         "D": "YANLIS — VHL mutasyonu Küme 1 kapsamında olup PNMT eksprese etmez; noradrenerjik fenotip (normetanefrin yüksekliği) gösterir, adrenalin üretemez. Ayrıca VHL tümörleri sıklıkla sürrenal feokromositoma yerleşimlidir, ekstraadrenal nadir görülür.",
         "E": "YANLIS — 3-MT yüksekliği DBH enziminin aşırı aktivasyonunu değil, aksine yetersizliğini/aktivite azalmasını yansıtır. DBH dopamini norepinefrine dönüştüremediğinde dopamin birikir ve 3-MT'ye metabolize olur. 3-MT yüksekliği SDHx ilişkili tümörlerde ve dediferansiye/metastatik tümörlerde malignite riskiyle ilişkili klinik bir alarm bulgusudur."
       },
-      "etiketler": ["SDHD", "maternal imprinting", "paragangliyoma", "3-metoksitiramin", "noradrenerjik fenotip", "organ of Zuckerkandl", "genetik geçiş"],
+      "etiketler": [
+        "SDHD",
+        "maternal imprinting",
+        "paragangliyoma",
+        "3-metoksitiramin",
+        "noradrenerjik fenotip",
+        "organ of Zuckerkandl",
+        "genetik geçiş"
+      ],
       "zorluk": "zor",
-      "kaynak": "Familial Paraganglioma Type 1 (SDHD); Wang et al. 2023 meta-analiz"
+      "kaynak": "Familial Paraganglioma Type 1 (SDHD); Wang et al. 2023 meta-analiz; Pheochromocytoma and paraganglioma in genetic disorders. UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Genetic disorders: SDHD 'maternal imprinting' (anneden geçince hastalık görülmez, babadan geçince yüksek penetrans)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s2",
@@ -48,9 +557,20 @@
         "D": "YANLIS — Tanı konmamış hastaya alfa blokaj ve fonksiyonel görüntüleme gereksizdir; ayrıca TCA'lar MIBG tutulumunu da (NET blokajı ile) azaltır.",
         "E": "YANLIS — VMA'nın duyarlılığı fraksiyone metanefrinlerden belirgin düşüktür ve tanısal algoritmada yeri yoktur; TCA etkisini de ortadan kaldırmaz."
       },
-      "etiketler": ["metanefrin", "yalancı pozitiflik", "trisiklik antidepresan", "biyokimyasal tanı", "preanalitik"],
+      "etiketler": [
+        "metanefrin",
+        "yalancı pozitiflik",
+        "trisiklik antidepresan",
+        "biyokimyasal tanı",
+        "preanalitik"
+      ],
       "zorluk": "orta",
-      "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.)"
+      "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.); TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.5.1: trisiklik antidepresan yanlış yükseklik; ilaç yarı ömrüne göre 5–14 gün önce kesilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s3",
@@ -72,7 +592,12 @@
         "D": "YANLIS — Paragangliyomalar da otonom salgılar ve klonidinle baskılanmaz; baskılanma lokalizasyon için gerekçe olmaz.",
         "E": "YANLIS — Güncel test plazma normetanefrini üzerinden yorumlanır; katekolamin ölçümü zorunlu değildir."
       },
-      "etiketler": ["klonidin baskılama testi", "normetanefrin", "dirençli hipertansiyon", "yalancı pozitiflik"],
+      "etiketler": [
+        "klonidin baskılama testi",
+        "normetanefrin",
+        "dirençli hipertansiyon",
+        "yalancı pozitiflik"
+      ],
       "zorluk": "zor",
       "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.)"
     },
@@ -96,9 +621,20 @@
         "D": "YANLIS — Görüntüleme özellikleri benign olsa da otonom kortizol salgısı her hastada aranmalıdır; ayrıca bu lezyon için kontrol BT önerilmez.",
         "E": "DOGRU — ≤10 HU homojen lezyonda feokromositoma olasılığı ihmal edilebilir; hormonal değerlendirme 1 mg DST ile sınırlıdır."
       },
-      "etiketler": ["adrenal insidentaloma", "kontrastsız BT dansitesi", "Hounsfield", "1 mg DST", "ESE/ENSAT 2023"],
+      "etiketler": [
+        "adrenal insidentaloma",
+        "kontrastsız BT dansitesi",
+        "Hounsfield",
+        "1 mg DST",
+        "ESE/ENSAT 2023"
+      ],
       "zorluk": "zor",
-      "kaynak": "ESE/ENSAT 2023 adrenal insidentaloma kılavuzu"
+      "kaynak": "ESE/ENSAT 2023 adrenal insidentaloma kılavuzu; TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Şekil 4.1: kontrastsız BT'de HU<10 ise feokromositoma dışlanır",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s5",
@@ -120,9 +656,20 @@
         "D": "DOGRU — Yeterli alfa blokajdan sonra (en az 2-3 gün) taşikardi kardiyoselektif beta blokerle kontrol edilir; bu hastada zamanlama ve endikasyon uygundur.",
         "E": "YANLIS — KB hedefteyken ek vazodilatör gereksizdir; dihidropiridin refleks taşikardiyi artırır. Kalsiyum kanal blokeri, alfa blokaja rağmen KB kontrolsüz kalırsa eklenir."
       },
-      "etiketler": ["preoperatif hazırlık", "alfa blokaj", "beta blokaj", "doksazosin", "refleks taşikardi"],
+      "etiketler": [
+        "preoperatif hazırlık",
+        "alfa blokaj",
+        "beta blokaj",
+        "doksazosin",
+        "refleks taşikardi"
+      ],
       "zorluk": "orta",
-      "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.)"
+      "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.); TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6: taşikardide yeterli α blokajı takip eden 2–3. günde β bloker (metoprolol 25 mg/12 saat)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s6",
@@ -144,9 +691,19 @@
         "D": "YANLIS — Presinaptik α2 blokajı fenoksibenzamin gibi non-selektif alfa blokerlerin özelliğidir; propranololün α reseptör etkisi yoktur.",
         "E": "YANLIS — Propranolol MAO veya COMT enzimlerini inhibe etmez; MAO inhibitörleri ayrı bir tetikleyici ilaç grubudur."
       },
-      "etiketler": ["karşılanmayan alfa uyarısı", "beta bloker", "feokromositoma krizi", "pulmoner ödem"],
+      "etiketler": [
+        "karşılanmayan alfa uyarısı",
+        "beta bloker",
+        "feokromositoma krizi",
+        "pulmoner ödem"
+      ],
       "zorluk": "kolay",
-      "kaynak": "Konu anlatımı (MediSea premium) ve Endocrine Society 2014 PPGL kılavuzu"
+      "kaynak": "Konu anlatımı (MediSea premium) ve Endocrine Society 2014 PPGL kılavuzu; TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6: yeterli α blokaj olmadan β bloker hipertansif krizi tetikleyebilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s7",
@@ -168,9 +725,20 @@
         "D": "YANLIS — Klonidin santral sempatik salınımı azaltır, tümörün otonom salgısını etkilemez; oral etkisi de acil için yavaştır.",
         "E": "YANLIS — Oral ACE inhibitörünün etkisi yavaş ve öngörülemezdir; katekolamin aracılı vazokonstriksiyonu hedeflemez."
       },
-      "etiketler": ["hipertansif kriz", "fentolamin", "nitroprussid", "tümör manipülasyonu", "acil yönetim"],
+      "etiketler": [
+        "hipertansif kriz",
+        "fentolamin",
+        "nitroprussid",
+        "tümör manipülasyonu",
+        "acil yönetim"
+      ],
       "zorluk": "orta",
-      "kaynak": "Konu anlatımı (MediSea premium) ve Endocrine Society 2014 PPGL kılavuzu"
+      "kaynak": "Konu anlatımı (MediSea premium) ve Endocrine Society 2014 PPGL kılavuzu; TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6: intraoperatif/perioperatif hipertansif krizde fentolamin 2,5–5 mg IV bolus",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s8",
@@ -192,9 +760,20 @@
         "D": "YANLIS — SPECT tabanlı pentetreotid sintigrafisi, PET tabanlı 68Ga-SSA görüntülemeye göre belirgin daha düşük çözünürlük ve duyarlılığa sahiptir.",
         "E": "DOGRU — SDHx taşıyıcılarında ve metastatik PPGL'de birinci tercih 68Ga-DOTA-SSA PET/BT'dir."
       },
-      "etiketler": ["SDHB", "fonksiyonel görüntüleme", "68Ga-DOTATATE", "metastatik PPGL", "paragangliyoma"],
+      "etiketler": [
+        "SDHB",
+        "fonksiyonel görüntüleme",
+        "68Ga-DOTATATE",
+        "metastatik PPGL",
+        "paragangliyoma"
+      ],
       "zorluk": "orta",
-      "kaynak": "EANM/SNMMI 2019 PPGL görüntüleme kılavuzu"
+      "kaynak": "EANM/SNMMI 2019 PPGL görüntüleme kılavuzu; TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.5.2: metastatik FPGL'de 68Ga-DOTA-SSA duyarlılığı %93 (en yüksek); SDHx'te ilk tercih",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s9",
@@ -216,9 +795,19 @@
         "D": "YANLIS — IGF-2 aracılı (non-adacık hücreli tümör) hipoglisemi büyük mezenkimal tümörlerde görülür; tümör zaten çıkarılmıştır.",
         "E": "YANLIS — Ateş, taşikardi ve enfeksiyon bulgusu yok; postoperatif 3. saatte sepsis beklenmez."
       },
-      "etiketler": ["postoperatif hipoglisemi", "rebound hiperinsülinemi", "adrenalektomi", "postoperatif izlem"],
+      "etiketler": [
+        "postoperatif hipoglisemi",
+        "rebound hiperinsülinemi",
+        "adrenalektomi",
+        "postoperatif izlem"
+      ],
       "zorluk": "orta",
-      "kaynak": "Konu anlatımı (MediSea premium) ve güncel kılavuzlar"
+      "kaynak": "Konu anlatımı (MediSea premium) ve güncel kılavuzlar; Young WF Jr. Treatment of pheochromocytoma in adults. UpToDate (erişim 2026); TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Treatment: postoperatif hipoglisemi, 'removal of catecholamine suppression of insulin secretion', glukoz infüzyonu; TEMD 2025 §4.6",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s10",
@@ -240,7 +829,13 @@
         "D": "DOGRU — Tüm hastalar için en az 10 yıl yıllık biyokimyasal izlem; genç, mutasyon taşıyan, büyük tümörlü ya da paragangliyomalı hastalarda ömür boyu.",
         "E": "YANLIS — Nüks ve metastazlar uzun süre asemptomatik kalabilir; semptoma dayalı izlem yetersizdir."
       },
-      "etiketler": ["postoperatif izlem", "nüks", "metanefrin", "ESE 2016", "uzun dönem takip"],
+      "etiketler": [
+        "postoperatif izlem",
+        "nüks",
+        "metanefrin",
+        "ESE 2016",
+        "uzun dönem takip"
+      ],
       "zorluk": "kolay",
       "kaynak": "ESE 2016 opere PPGL uzun dönem izlem kılavuzu (Plouin ve ark.); Endocrine Society 2014 PPGL kılavuzu"
     },
@@ -264,9 +859,20 @@
         "D": "YANLIS — Somatik analiz tümörün biyolojisini açıklar ama hastanın ve akrabalarının kalıtsal riskini belirlemez; germline testin yerini tutmaz.",
         "E": "YANLIS — Akraba taraması ancak hastada patojenik varyant saptandıktan sonra hedefli (kaskad) biçimde yapılır; akrabaların biyokimyasının negatif olması taşıyıcılığı dışlamaz."
       },
-      "etiketler": ["germline genetik test", "çoklu gen paneli", "sporadik feokromositoma", "küme 2", "adrenerjik fenotip"],
+      "etiketler": [
+        "germline genetik test",
+        "çoklu gen paneli",
+        "sporadik feokromositoma",
+        "küme 2",
+        "adrenerjik fenotip"
+      ],
       "zorluk": "orta",
-      "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.)"
+      "kaynak": "Endocrine Society 2014 feokromositoma ve paraganglioma kılavuzu (Lenders ve ark.); TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.4: FPGL tanısı alan bütün hastalar genetik analiz açısından değerlendirilmelidir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s12",
@@ -288,9 +894,20 @@
         "D": "YANLIS — Fonksiyonel feokromositomanın kesin tedavisi cerrahidir; uzun süreli medikal tedavi kriz ve kardiyovasküler olay riskini ortadan kaldırmaz.",
         "E": "DOGRU — Herediter bilateral feokromositomada korteks koruyucu adrenalektomi, steroid bağımsızlığını korurken tümörleri tedavi eder."
       },
-      "etiketler": ["VHL", "bilateral feokromositoma", "korteks koruyucu adrenalektomi", "noradrenerjik fenotip", "cerrahi"],
+      "etiketler": [
+        "VHL",
+        "bilateral feokromositoma",
+        "korteks koruyucu adrenalektomi",
+        "noradrenerjik fenotip",
+        "cerrahi"
+      ],
       "zorluk": "zor",
-      "kaynak": "Konu anlatımı (MediSea premium) ve Endocrine Society 2014 PPGL kılavuzu"
+      "kaynak": "Konu anlatımı (MediSea premium) ve Endocrine Society 2014 PPGL kılavuzu; TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 4: Feokromositoma ve Paraganglioma (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §4.6: bilateral feokromositomada adrenal yetmezlik riskini azaltmak için korteks koruyucu cerrahi; çoğu vakada laparoskopik",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s13",
@@ -312,7 +929,13 @@
         "D": "YANLIS — Labetalol yeterli alfa blokajı sağlamaz; tedavi edilmemiş feokromositomada vajinal doğum ve travay yüksek maternal-fetal mortaliteyle ilişkilidir.",
         "E": "YANLIS — Radyonüklid çalışmalar gebelikte kontrendikedir; 17. haftada cerrahiyi doğum sonrasına ertelemek hastayı aylarca kriz riskine bırakır."
       },
-      "etiketler": ["gebelikte feokromositoma", "MRG", "alfa blokaj", "cerrahi zamanlama", "ikinci trimester"],
+      "etiketler": [
+        "gebelikte feokromositoma",
+        "MRG",
+        "alfa blokaj",
+        "cerrahi zamanlama",
+        "ikinci trimester"
+      ],
       "zorluk": "zor",
       "kaynak": "Konu anlatımı (MediSea premium) ve güncel kılavuzlar"
     },
@@ -336,9 +959,20 @@
         "D": "YANLIS — Beta bloker profilaksisi riski azaltmaz, alfa blokaj olmadan krizi ağırlaştırabilir; asıl gereken biyokimyasal dışlamadır.",
         "E": "YANLIS — MIBG metastaz ile feokromositomayı ayırmada ilk yöntem değildir; biyokimyasal test daha basit ve daha duyarlıdır."
       },
-      "etiketler": ["adrenal biyopsi", "adrenal metastaz", "feokromositoma dışlama", "metanefrin", "ESE/ENSAT 2023"],
+      "etiketler": [
+        "adrenal biyopsi",
+        "adrenal metastaz",
+        "feokromositoma dışlama",
+        "metanefrin",
+        "ESE/ENSAT 2023"
+      ],
       "zorluk": "kolay",
-      "kaynak": "ESE/ENSAT 2023 adrenal insidentaloma kılavuzu"
+      "kaynak": "ESE/ENSAT 2023 adrenal insidentaloma kılavuzu; Young WF Jr. Clinical presentation and diagnosis of pheochromocytoma. UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Diagnosis: 'Image-guided needle biopsy of suspected pheochromocytoma … should be avoided' (20 hastanın 14'ünde komplikasyon)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s15",
@@ -360,7 +994,13 @@
         "D": "DOGRU — Alfa blokaj ile hazırlık, önce adrenalektomi, ardından MTC cerrahisi; ATA 2015 önerisidir.",
         "E": "YANLIS — Lokal ya da bölgesel MTC'nin tedavisi cerrahidir; tirozin kinaz inhibitörleri ilerleyici metastatik hastalık içindir."
       },
-      "etiketler": ["MEN2A", "RET", "medüller tiroid kanseri", "cerrahi sıralama", "feokromositoma"],
+      "etiketler": [
+        "MEN2A",
+        "RET",
+        "medüller tiroid kanseri",
+        "cerrahi sıralama",
+        "feokromositoma"
+      ],
       "zorluk": "orta",
       "kaynak": "ATA 2015 medüller tiroid kanseri kılavuzu"
     }
