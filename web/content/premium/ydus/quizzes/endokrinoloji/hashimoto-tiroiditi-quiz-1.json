@@ -32,7 +32,12 @@
         "ATİ Verilmez"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD 2025; Swain et al. Best Pract Res Clin Endocrinol Metab 2019"
+      "kaynak": "TEMD 2025; Swain et al. Best Pract Res Clin Endocrinol Metab 2019",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Tiroiditler: haşitoksikoz — başlangıçta uyarıcı TSHRAb ile hipertiroidi, sonra lenfositik yıkımla hipotiroidi",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s2",
@@ -92,7 +97,12 @@
         "İzlem"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD 2025; Garber et al. Thyroid 2012"
+      "kaynak": "TEMD 2025; Garber et al. Thyroid 2012",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Subklinik hipotiroidi: tedavide fikir birliği yok; antikor (−) ve TSH <10'da 1–2 yılda normale dönebilir; TSH >10'da tedavide fikir birliği",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s4",
@@ -122,7 +132,12 @@
         "Emilim Bozukluğu"
       ],
       "zorluk": "zor",
-      "kaynak": "Collins et al. Thyroid 2012; TEMD 2025"
+      "kaynak": "Collins et al. Thyroid 2012; TEMD 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tedavi: H. pylori gastriti, atrofik gastrit, çölyak hastalığında doz gereksinmesi artabilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s5",
@@ -212,7 +227,12 @@
         "Otoimmünite"
       ],
       "zorluk": "orta",
-      "kaynak": "Carella et al. Eur J Endocrinol 2004; TEMD 2025"
+      "kaynak": "Carella et al. Eur J Endocrinol 2004; TEMD 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025: interferon-α tiroid antikor gelişimini artıran ilaçlar arasında; hipotiroidi yapan ilaçlar (immün disregülasyon)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s8",
@@ -302,7 +322,12 @@
         "Titrasyon"
       ],
       "zorluk": "kolay",
-      "kaynak": "Garber et al. Thyroid 2012; TEMD 2025"
+      "kaynak": "Garber et al. Thyroid 2012; TEMD 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tedavi: >60 yaş KAH varsa 12,5–25 µg/gün ile başla; doz ayarı TSH ile, değişiklikten 6–8 hafta sonra",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s11",
@@ -362,7 +387,12 @@
         "TSH İzlemi"
       ],
       "zorluk": "orta",
-      "kaynak": "ATA 2017 Gebelik ve Doğum Sonrası Tiroid Hastalıkları Kılavuzu (Alexander ve ark. Thyroid 2017)"
+      "kaynak": "ATA 2017 Gebelik ve Doğum Sonrası Tiroid Hastalıkları Kılavuzu (Alexander ve ark. Thyroid 2017); TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Gebelikte hipotiroidi: haftada iki gün dozun iki katı (~%29) ya da günlük dozun %25–30 artırılması",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s13",
@@ -422,7 +452,12 @@
         "Hashimoto"
       ],
       "zorluk": "zor",
-      "kaynak": "ATA 2014 Hipotiroidi Tedavi Kılavuzu (Jonklaas ve ark. Thyroid 2014)"
+      "kaynak": "ATA 2014 Hipotiroidi Tedavi Kılavuzu (Jonklaas ve ark. Thyroid 2014); TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Miksödem koması: IV T4 200–400 mcg yükleme; adrenal yetmezlik dışlanana dek stres dozu glukokortikoid",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s15",
@@ -453,6 +488,498 @@
       ],
       "zorluk": "zor",
       "kaynak": "Graus ve ark. Lancet Neurol 2016 (otoimmün ensefalit tanı yaklaşımı); Konu anlatımı (MediSea premium)"
+    },
+    {
+      "id": "h1",
+      "metin": "TEMD 2025'e göre iyot eksikliği OLMAYAN bölgelerde hipotiroidinin en sık nedeni hangisidir?",
+      "secenekler": {
+        "A": "Şiddetli iyot eksikliği",
+        "B": "Tiroid cerrahisi sonrası",
+        "C": "Kronik otoimmün (Hashimoto) tiroidit",
+        "D": "Santral hipotiroidi",
+        "E": "Subakut granülomatöz tiroidit"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "İyot yeterli bölgede en sık hipotiroidi nedeni Hashimoto; dünyada şiddetli iyot eksikliği (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: kronik otoimmün tiroidit kadında erkeğe göre 7–8 kat sıktır. Hipotiroidi tanısı konan her olguda neden araştırılmalıdır: sessiz tiroiditin geçici hipotiroidisi tedavi gerektirmeyebilir, ilaca bağlı olanda ilacı kesmek yetebilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Dünya genelinde en sık nedendir; soru iyot eksikliği olmayan bölgeyi soruyor.",
+        "B": "YANLIS — Önemli bir nedendir ama en sık değildir.",
+        "C": "DOGRU — TEMD 2025: dünyada hipotiroidinin en sık nedeni şiddetli iyot eksikliğidir; iyot eksikliği olmayan bölgelerde en sık neden kronik otoimmün tiroidittir (Hashimoto).",
+        "D": "YANLIS — TEMD 2025: hipotiroidi olgularının %99'u primerdir.",
+        "E": "YANLIS — Genellikle geçici hipotiroidi yapar."
+      },
+      "etiketler": [
+        "Hashimoto tiroiditi",
+        "Hipotiroidi",
+        "Etiyoloji"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi ('Iyot eksikliği olmayan bölgelerde en çok görülen neden ise kronik otoimmun tiroidittir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h2",
+      "metin": "Primer hipotiroidi düşünülen bir hastada TEMD 2025'e göre İLK istenecek test ve sonraki adım hangisidir?",
+      "secenekler": {
+        "A": "Serum TSH; yüksekse TSH serbest T4 ile birlikte tekrarlanır",
+        "B": "Serbest T3",
+        "C": "Anti-TPO",
+        "D": "Tiroid sintigrafisi",
+        "E": "Total T4"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Primer hipotiroidi: önce TSH; yüksekse TSH + sT4 tekrarı; neden için anti-TPO (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: aşikâr hipotiroidide TSH yüksek, sT4 düşük; subklinikte TSH yüksek, sT4 normaldir. sT4 düşükken TSH'nin düşük ya da normal olması santral hipotiroidiyi düşündürür.\n\nHipertiroidi tedavisi (ATİ, cerrahi, RAİ) sonrası TSH baskılanması aylarca sürebileceğinden bu dönemde sT4 daha değerlidir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025: primer hipotiroidi düşünülen olguda ilk test serum TSH'dir; yüksek bulunursa TSH tekrarı ile birlikte serbest T4'e bakılır.",
+        "B": "YANLIS — TEMD 2025: sT3 deiyodinaz kompansasyonu nedeniyle derin hipotiroidiye dek normal kalır; tanıda ilk test değildir.",
+        "C": "YANLIS — Etiyoloji testidir; primer hipotiroidi tanısı konduktan sonra istenir.",
+        "D": "YANLIS — Hipotiroidi tanısında yeri yoktur.",
+        "E": "YANLIS — Bağlayıcı protein değişikliklerinden etkilenir; ilk test değildir."
+      },
+      "etiketler": [
+        "Hipotiroidi",
+        "Tanı",
+        "TSH"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tanı ('ilk istenecek test serum TSH ... yüksek olarak bulunduğunda ... TSH düzeyinin tekrarı ile birlikte serum serbest T4')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h3",
+      "metin": "Primer hipotiroidi tanısı konan hastada otoimmün etiyolojiyi göstermek için TEMD 2025'in önerdiği test hangisidir?",
+      "secenekler": {
+        "A": "TSH reseptör antikoru (TRAb)",
+        "B": "Tiroglobulin düzeyi",
+        "C": "Kalsitonin",
+        "D": "Anti-TPO (tiroid peroksidaz antikoru)",
+        "E": "Radyoaktif iyot tutulumu"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Primer hipotiroidide neden için anti-TPO; ayrıca başlangıçta en az bir kez tiroid USG (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025 Şekil 7.1: primer aşikâr ya da subklinik hipotiroidi saptanan tüm hastalar en azından tedavi başında bir kez USG ile değerlendirilmelidir.\n\nAnti-TPO genel toplumun yaklaşık %10'unda yüksek titrede pozitif bulunabilir; pozitiflik ilerleme riskini artırır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Graves hastalığı ve gebelikte fetal risk değerlendirmesinde kullanılır.",
+        "B": "YANLIS — Diferansiye tiroid kanseri izleminde kullanılır.",
+        "C": "YANLIS — Medüller tiroid kanseri belirtecidir.",
+        "D": "DOGRU — TEMD 2025: primer hipotiroidi tanısı konduktan sonra otoimmün kökenli düşünülen olgularda etiyoloji için anti-TPO ölçümü önerilir.",
+        "E": "YANLIS — Tirotoksikozun ayırıcı tanısında kullanılır."
+      },
+      "etiketler": [
+        "Hashimoto tiroiditi",
+        "Anti-TPO",
+        "Tanı"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tanı ('etiyolojik nedeni belirlemek için ... anti-TPO ölçümü önerilmektedir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h4",
+      "metin": "TEMD 2025'e göre levotiroksin replasmanında TSH hedefleriyle ilgili DOĞRU eşleşme hangisidir?",
+      "secenekler": {
+        "A": "Her yaşta 0,1–0,5 mU/L",
+        "B": "Genç ve orta yaşta 0,4–2,5 mU/L; ≥65–70 yaşta 3–6 mU/L; >80–85 yaşta ≤10 mU/L",
+        "C": "Genç ve orta yaşta 3–6 mU/L; yaşlıda 0,4–2,5 mU/L",
+        "D": "Her yaşta 4–10 mU/L",
+        "E": "TSH hedefi yoktur; yalnız sT4 izlenir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "LT4'te TSH hedefi: genç 0,4–2,5 · ≥65–70 yaş 3–6 · >80–85 yaş ≤10 (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: LT4 alanların yaklaşık %20'sinde aşırı doz bildirilmiştir; kardiyovasküler, kemik ve duygudurum yan etkileri nedeniyle aşırı dozdan kaçınılmalıdır. Uygun doza ulaşıldıktan sonra izlem 6–12 ayda bir TSH ile yapılır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu baskılayıcı düzeydir; kanser dışı replasmanda aşırı tedavidir.",
+        "B": "DOGRU — TEMD 2025: TSH hedefi yaşa göre değişir — genç ve orta yaşta 0,4–2,5; yaşlıda (≥65–70) 3–6; çok yaşlıda (>80–85) ≤10 mU/L.",
+        "C": "YANLIS — Yaş grupları ters verilmiştir.",
+        "D": "YANLIS — Genç hastada bu yetersiz replasmandır.",
+        "E": "YANLIS — Bu santral hipotiroidi içindir; primer hipotiroidide hedef TSH'dir."
+      },
+      "etiketler": [
+        "Hipotiroidi",
+        "Levotiroksin",
+        "TSH hedefi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tedavi ('Genç ve orta yaşlılarda TSH hedefi 0,4-2,5 ... Yaşlılarda ... 3-6 ... Çok yaşlılarda (>80-85 yaş) TSH ≤10')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h5",
+      "metin": "Kısmi tiroid rezervi olan 35 yaşında, 65 kg, kalp hastalığı olmayan kadında aşikâr Hashimoto hipotiroidisi saptanıyor. TEMD 2025'e göre başlangıç yaklaşımı hangisidir?",
+      "secenekler": {
+        "A": "12,5 µg/gün ile başlayıp haftada bir artırılır",
+        "B": "Tedavi gerekmez; 6 ay izlenir",
+        "C": "LT3 (liyotironin) monoterapisi",
+        "D": "3 µg/kg/gün yükleme dozu",
+        "E": "Planlanan tam dozla (yaklaşık 1,2–1,6 µg/kg/gün) başlanabilir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Gençte LT4 tam dozla (1,2–1,6 µg/kg) başlanır; >60 yaş KAH yoksa 50 µg, KAH varsa 12,5–25 µg (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: tiroid dokusu hiç olmayanlarda ve santral hipotiroidide daha yüksek doz (100–250 µg/gün) gerekebilir. Doz ayarlaması 4–8 haftalık aralıklarla TSH ile yapılır; doz değişikliğinden sonra yeni ölçüm için 6–8 hafta beklenir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu yaklaşım koroner hastalığı olan yaşlılar içindir.",
+        "B": "YANLIS — TEMD 2025: aşikâr hipotiroidi tanısı alan tüm vakalar LT4 almalıdır.",
+        "C": "YANLIS — Tedavinin temeli LT4'tür; T3 ve tiroid ekstresi kullanılmamalıdır.",
+        "D": "YANLIS — Tiroid dokusu olmayanlarda bile gereken dozun üzerindedir; tirotoksikoz yapar.",
+        "E": "DOGRU — TEMD 2025: kısmi tiroid rezervi olanlarda ortalama ihtiyaç 1,2–1,6 µg/kg/gün'dür (yaklaşık 75–100 µg); genç hastalarda planlanan tam dozla başlanabilir."
+      },
+      "etiketler": [
+        "Hipotiroidi",
+        "Levotiroksin",
+        "Doz"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tedavi ('başlangıçta ortalama ihtiyaç 1.2-1.6 µg/kg ... Genç hastalarda planlanan tam dozla tedaviye başlanabilir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h6",
+      "metin": "Levotiroksin kullanan hastaya demir sülfat ve kalsiyum karbonat başlanıyor. TEMD 2025'e göre bu ilaçlarla levotiroksin arasında en az ne kadar süre bırakılmalıdır?",
+      "secenekler": {
+        "A": "15 dakika",
+        "B": "30 dakika",
+        "C": "1 saat",
+        "D": "4 saat",
+        "E": "Ara gerekmez"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "LT4: öğünden ≥30 dk önce aç karna; demir/kalsiyumla ≥4 saat ara; yeni ilaçtan 6–8 hafta sonra TSH (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: LT4 bazı durumlarda gece yatarken, son yemekten 3–4 saat sonra boş mideye de alınabilir. Mümkünse başlangıçtaki ticari preparatla devam edilmeli.\n\nH. pylori gastriti, atrofik gastrit ve çölyak hastalığında doz gereksinimi artabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Emilimi bozan ilaçlar için çok kısadır.",
+        "B": "YANLIS — Bu, LT4'ün öğünden önce alınma süresidir.",
+        "C": "YANLIS — Demir ve kalsiyum için yetersizdir.",
+        "D": "DOGRU — TEMD 2025: tiroid hormonu ile birlikte demir sülfat, kalsiyum karbonat gibi ilaçlar kullanılacaksa en az 4 saat ara bırakılmalıdır.",
+        "E": "YANLIS — Demir ve kalsiyum LT4 emilimini azaltır."
+      },
+      "etiketler": [
+        "Hipotiroidi",
+        "Levotiroksin",
+        "İlaç etkileşimi"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tedavi ('demir sülfat, kalsiyum karbonat ... en az 4 saat ara bırakılmalıdır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h7",
+      "metin": "Hashimoto hipotiroidisi nedeniyle günde 225 µg levotiroksin kullanan, 70 kg hastada TSH hâlâ 9 mU/L. TEMD 2025'e göre ilk akla gelmesi gereken hangisidir?",
+      "secenekler": {
+        "A": "Tiroid hormon direnci",
+        "B": "Hasta uyumsuzluğu ya da emilim sorunu",
+        "C": "Santral hipotiroidi gelişimi",
+        "D": "Dozu her ay 50 µg artırmak",
+        "E": "LT3 eklemek"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "LT4 >200 µg/gün'e rağmen TSH yüksek → uyumsuzluk ya da emilim sorunu (çölyak, atrofik gastrit, H. pylori, ilaç) (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: malabsorpsiyon, barsak rezeksiyonu ve bariyatrik cerrahi sonrası LT4'ün yumuşak jel kapsül ve likit formlarının daha yararlı olabileceğine yönelik yayınlar vardır.\n\nEmilimi azaltanlar: kalsiyum karbonat, sukralfat, demir sülfat, raloksifen, PPI'lar, sevelamer, lantan karbonat, krom.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Nadir bir durumdur; önce sık nedenler (uyum, emilim) dışlanır.",
+        "B": "DOGRU — TEMD 2025: günlük doz 200 µg üzerine çıkan olgularda uygun TSH sağlanamadıysa hasta uyumsuzluğu veya emilim sorunları düşünülmelidir.",
+        "C": "YANLIS — Santral hipotiroidide TSH yükselmez.",
+        "D": "YANLIS — Önce nedeni bulmak gerekir; körlemesine artış aşırı doz riskini artırır.",
+        "E": "YANLIS — Kombinasyonun üstünlüğüne dair kanıt yetersizdir ve sorunu çözmez."
+      },
+      "etiketler": [
+        "Hipotiroidi",
+        "Levotiroksin",
+        "Malabsorpsiyon"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tedavi ('Günlük doz 200 µg üzerine çıkan olgularda ... hasta uyumsuzluğu veya emilim sorunları düşünülmelidir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h8",
+      "metin": "TSH'si hedefte olmasına karşın yorgunluk yakınması süren levotiroksin kullanıcısı için TEMD 2025'in tutumu hangisidir?",
+      "secenekler": {
+        "A": "Tüm hastalara rutin LT3 eklenmelidir",
+        "B": "Domuz tiroid ekstresine geçilmelidir",
+        "C": "LT3+LT4 kombinasyonunun üstünlüğüne dair kanıt yetersizdir; tiroid ekstresi ve T3 kullanılmamalıdır",
+        "D": "TSH <0,1 mU/L olacak şekilde doz artırılmalıdır",
+        "E": "LT4 kesilip semptomlar izlenmelidir"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Uygun TSH'ye rağmen semptom (%5–10): LT3+LT4 üstünlüğü kanıtlanmamış; ekstre ve T3 kullanılmaz (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: hasta, TSH normale gelse bile bazı klinik değişikliklerin düzelmesinin birkaç ay sürebileceği konusunda bilgilendirilmelidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Kanıt yetersizdir; rutin ekleme önerilmez.",
+        "B": "YANLIS — TEMD 2025: tiroid ekstresi kullanılmamalıdır.",
+        "C": "DOGRU — TEMD 2025: LT4 alanların %5–10'unda uygun TSH'ye karşın semptomlar sürer; T3+T4 kombinasyonunun LT4'e üstünlüğüne yönelik kanıt yetersizdir. Tiroid ekstresi ve T3 kullanılmamalıdır.",
+        "D": "YANLIS — Aşırı doz kardiyovasküler ve kemik yan etkileri yapar.",
+        "E": "YANLIS — Aşikâr hipotiroidide LT4 kesilmez."
+      },
+      "etiketler": [
+        "Hipotiroidi",
+        "Kombinasyon tedavisi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Hipotiroidi tedavi ('T3+T4 kombine tedavisinin LT4 tedavisine üstün olduğuna yönelik kanıtlar yetersizdir. Tiroid ekstresi ve T3 kullanılmamalıdır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h9",
+      "metin": "TEMD 2025'e göre subklinik hipotiroidinin aşikâr hipotiroidiye ilerleme riskini artıran iki etken hangisidir?",
+      "secenekler": {
+        "A": "Erkek cinsiyet ve genç yaş",
+        "B": "Düşük sT3 ve yüksek rT3",
+        "C": "Kış mevsimi ve obezite",
+        "D": "Anti-Tg negatifliği ve guatr yokluğu",
+        "E": "Başlangıç TSH'sinin yüksekliği (>12–15 mU/L) ve anti-TPO pozitifliği"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Subklinik → aşikâr hipotiroidi: yıllık %2–4; risk TSH >12–15 ve anti-TPO (+) ile artar (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: kümülatif hipotiroidi insidansı %33–55'tir. Tedavi kararı net olmadığında anti-TPO ve tiroid USG yönetimde yararlıdır.\n\nSubklinik hipotiroidi tanısından önce TSH, sT4 ile birlikte tekrarlanmalıdır; TSH'nin geçici yükseldiği durumlar (tiroid dışı hastalıktan iyileşme, tiroiditlerin iyileşme dönemi, kış, BKİ >40, makroTSH, tedavi edilmemiş adrenal yetmezlik) dışlanmalıdır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Kadın cinsiyet ve ileri yaş daha sık ilişkilidir; ilerlemenin kılavuzda adı geçen belirleyicileri bunlar değildir.",
+        "B": "YANLIS — Tiroid dışı hastalığın bulgularıdır.",
+        "C": "YANLIS — TSH'yi fizyolojik ya da geçici olarak yükseltebilir; ilerleme belirleyicisi değildir.",
+        "D": "YANLIS — İlerlemeyi artırmaz.",
+        "E": "DOGRU — TEMD 2025: aşikâr hipotiroidiye ilerleme riski başlangıçtaki TSH (>12–15 mU/L olduğunda artar) ve anti-TPO varlığıyla ilişkilidir; yıllık ilerleme %2–4'tür."
+      },
+      "etiketler": [
+        "Subklinik hipotiroidi",
+        "Prognoz",
+        "Anti-TPO"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Subklinik Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Subklinik hipotiroidi ('ilerleme riski, başlangıçtaki serum TSH konsantrasyonu (TSH>12-15 mU/L olduğunda artar) ve tiroid otoantikor (anti-TPO) varlığı')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h10",
+      "metin": "Rutin kontrolde TSH 6,8 mU/L, sT4 normal, anti-TPO negatif bulunan asemptomatik 40 yaşında kadın için TEMD 2025'e göre DOĞRU ifade hangisidir?",
+      "secenekler": {
+        "A": "Antikor negatif ve TSH <10 olan olgularda TSH 1–2 yıl içinde kendiliğinden normale dönebilir",
+        "B": "Hemen tam doz LT4 başlanmalıdır",
+        "C": "Yıllık aşikâr hipotiroidiye ilerleme %20–30'dur",
+        "D": "Tanı için tek TSH ölçümü yeterlidir",
+        "E": "Tiroid sintigrafisi yapılmalıdır"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Subklinik hipotiroidi + anti-TPO (−) + TSH <10 → 1–2 yılda kendiliğinden normale dönebilir (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: subklinik hipotiroidili hastaların çoğunda TSH <10 mU/L'dir ve asemptomatiktir. TSH >10 mU/L olduğunda kardiyovasküler hastalık ve kalp yetmezliği riskiyle ilişki daha belirgindir.\n\nİnfertilite ya da ovulatuar disfonksiyonda TSH için ilk trimester referansı (0,1–2,5 mU/L) kullanılır.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025: subklinik hipotiroidide spontan iyileşme olasılığı vardır; antitiroid antikorları negatif, TSH <10 mIU/L olan vakalarda tanıdan sonraki 1–2 yılda TSH'nin normale gerilediği izlenebilir.",
+        "B": "YANLIS — TEMD 2025: subklinik hipotiroidinin tedavisi konusunda fikir birliği yoktur; TSH >10'da tedavide fikir birliği vardır.",
+        "C": "YANLIS — Yıllık ilerleme %2–4'tür.",
+        "D": "YANLIS — Tanıdan önce TSH, sT4 ile birlikte tekrarlanmalıdır.",
+        "E": "YANLIS — Subklinik hipotiroidide sintigrafinin yeri yoktur."
+      },
+      "etiketler": [
+        "Subklinik hipotiroidi",
+        "Doğal seyir"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Subklinik Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Subklinik hipotiroidi ('Antitiroid antikorları negatif, TSH düzeyi <10 mIU/L olan vakalarda ... 1-2 yıl içinde TSH düzeylerinin normale gerilediği izlenebilir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h11",
+      "metin": "Subklinik hipotiroidisi için tedavi kararı verilen hastalarda TEMD 2025'in tanımladığı iki başlangıç yaklaşımı hangisidir?",
+      "secenekler": {
+        "A": "Yaşlı ve kardiyovasküler hastada 25–50 µg/gün; genç Hashimoto hastasında tam replasmanın altında 1,0 µg/kg/gün; TSH 6 haftada bir",
+        "B": "Herkese 1,6 µg/kg/gün tam doz; TSH yıllık",
+        "C": "Herkese 100 µg/gün; TSH 2 haftada bir",
+        "D": "Yaşlıda 1,0 µg/kg, gençte 25 µg; TSH 6 ayda bir",
+        "E": "LT3 25 µg/gün ile başlanır; sT3 izlenir"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Subklinik hipotiroidi LT4: yaşlı/KVH 25–50 µg; genç Hashimoto 1,0 µg/kg; TSH 6 haftada bir (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: subklinik hipotiroidide kardiyovasküler riski azaltmak için LT4'ün yararı gösterilmemiştir; tedavi kararı TSH düzeyi, yaş, semptomlar, anti-TPO, gebelik planı ve komorbiditeye göre bireyselleştirilir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025: özellikle yaşlı ve kardiyovasküler hastalık öyküsü olanlarda 25–50 mcg/gün düşük doz; genç ve Hashimoto tiroiditi olan olgularda tam replasmanın altında (1,0 mcg/kg/gün) bir dozla başlanır. TSH 6 hafta aralıklarla kontrol edilerek doz titre edilir.",
+        "B": "YANLIS — Subklinik hipotiroidide tam replasman gerekmez; titrasyon 6 haftada bir yapılır.",
+        "C": "YANLIS — Doz kişiye göre seçilir; 2 hafta TSH'nin dengeye gelmesi için kısadır.",
+        "D": "YANLIS — Gruplar ters verilmiştir; titrasyon aralığı da yanlıştır.",
+        "E": "YANLIS — Tedavinin temeli LT4'tür."
+      },
+      "etiketler": [
+        "Subklinik hipotiroidi",
+        "Levotiroksin",
+        "Doz"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Subklinik Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Subklinik hipotiroidi tedavi ('yaşlı ... 25-50 mcg/gün ... genç ve Hashimoto tiroiditi olan olgularda ... 1.0 mcg/kg/gün ... 6 hafta aralıklarla')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h12",
+      "metin": "Gebeliğin 9. haftasında TSH ile taranan kadında TSH 3,4 mU/L bulunuyor. TEMD 2025'e göre bir sonraki adım hangisidir?",
+      "secenekler": {
+        "A": "Hiçbir şey yapmamak",
+        "B": "Doğrudan aşikâr hipotiroidi tanısıyla tam doz LT4",
+        "C": "Anti-TPO ölçmek ve gerekirse tedavi başlamak",
+        "D": "Tiroid sintigrafisi",
+        "E": "Gebelik sonrasına dek izlemek"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Gebede TSH: ≤2,5 → bir şey yapma; >2,5 → anti-TPO; >4 → sT4; >10 → sT4'ten bağımsız aşikâr hipotiroidi (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: gebelikte tanı için trimestere özgü TSH referansları kullanılır. Subklinik hipotiroidi gebelikte TSH 2,5–10 mU/L ve normal sT4'tür; TPO pozitifliği komplikasyon riskini artırır.\n\nTEMD 2025: randomize çalışmalarda LT4'ün anti-TPO pozitif subklinik hipotiroidide obstetrik riski azalttığı gösterilmiştir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu yalnız TSH ≤2,5 mU/L için geçerlidir.",
+        "B": "YANLIS — Aşikâr hipotiroidi için sT4 düşüklüğü ya da TSH >10 gerekir.",
+        "C": "DOGRU — TEMD 2025: TSH ile taranan gebede TSH trimestere özgü alt sınır ile 2,5 mU/L arasındaysa bir şey yapmaya gerek yoktur; TSH >2,5 mU/L ise TPO antikorları ölçülür ve gerekliyse tedavi başlanır; TSH >4 ise sT4 ölçülür.",
+        "D": "YANLIS — Gebelikte kontrendikedir.",
+        "E": "YANLIS — Anti-TPO pozitif subklinik hipotiroidi gebelik komplikasyonlarını artırır; değerlendirme ertelenmez."
+      },
+      "etiketler": [
+        "Gebelik",
+        "Subklinik hipotiroidi",
+        "Tarama"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Gebelikte Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Gebelikte hipotiroidi ('Serum TSH >2,5 mU/L ise TPO antikorlarını ölçülür ve gerekliyse tedavi başlanır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h13",
+      "metin": "Gebeliğin 14. haftasında sT4 gebelik normlarının 2,5. persentilinin altında, TSH normal bulunan kadın (izole hipotiroksinemi) için TEMD 2025'in tutumu hangisidir?",
+      "secenekler": {
+        "A": "Hemen tam doz LT4 başlanmalıdır",
+        "B": "Gebelik sonlandırılmalıdır",
+        "C": "LT3 başlanmalıdır",
+        "D": "Metimazol başlanmalıdır",
+        "E": "Rutin LT4 tedavisi önerilmez; iyot durumu ve tiroid otoantikorları bilinmelidir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Gebelikte izole hipotiroksinemi (sT4 <%2,5, TSH normal): rutin LT4 önerilmez; iyot ve otoantikor durumu bilinmeli (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: izole hipotiroksinemi gebelikte nispeten sıktır; erken doğum, makrozomi ve gestasyonel diyabetle ilişkilendirilmiştir, nörogelişim üzerine etkisi tartışmalıdır.\n\nTSH >10 mU/L olan gebe, T4'ten bağımsız aşikâr hipotiroidi kabul edilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Rutin tedavi önerilmez.",
+        "B": "YANLIS — Böyle bir öneri yoktur.",
+        "C": "YANLIS — Gebelikte LT3 kullanılmaz; fetüse T4 geçişi önemlidir.",
+        "D": "YANLIS — Hipertiroidi yoktur.",
+        "E": "DOGRU — TEMD 2025: izole hipotiroksineminin LT4 ile tedavisinin yararına dair yeterli kanıt yoktur ve mevcut veri rutin LT4'ü önermez; gebenin iyot durumu ve tiroid otoantikor pozitifliği bilinmelidir."
+      },
+      "etiketler": [
+        "Gebelik",
+        "İzole hipotiroksinemi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Gebelikte Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Gebelikte hipotiroidi ('mevcut veri rutin LT4 tedavisini önermemektedir ... iyot durumu ve tiroid otoantikor pozitifliği bilinmelidir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h14",
+      "metin": "Gebeliğin 8. haftasında TSH 5,6 mU/L, sT4 normal ve anti-TPO pozitif bulunan kadın için TEMD 2025'e göre en uygun yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Tedavi gerekmez, doğumdan sonra değerlendirilir",
+        "B": "LT4 tedavisi başlanmalıdır",
+        "C": "Selenyum tek başına yeterlidir",
+        "D": "Yalnızca 3 ay sonra TSH tekrarlanır",
+        "E": "Prednizolon başlanır"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Gebelikte anti-TPO (+) subklinik hipotiroidi → LT4 önerilir; antikor negatifte veriler çelişkili (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: aşikâr hipotiroidide preeklampsi, plasenta dekolmanı, prematürite, düşük doğum ağırlığı, doğum sonrası kanama ve çocukta bilişsel bozukluk görülebilir; en erken ve etkili biçimde tedavi edilmelidir.\n\nGebelik saptanınca LT4 alan hipotiroid kadında doz artırılır: haftada iki gün günlük dozun iki katı (yaklaşık %29) ya da günlük dozun %25–30 artırılması.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Anti-TPO pozitif subklinik hipotiroidide obstetrik risk artmıştır; tedavi önerilir.",
+        "B": "DOGRU — TEMD 2025: randomize plasebo kontrollü çalışmalarda LT4'ün anti-TPO pozitif subklinik hipotiroidide obstetrik riskleri azalttığı gösterilmiştir; bu grupta LT4 önerilmelidir.",
+        "C": "YANLIS — Selenyum LT4'ün yerini almaz.",
+        "D": "YANLIS — Gebelikte tedavi ertelenmez.",
+        "E": "YANLIS — Otoimmün tiroiditte glukokortikoid tedavisi yoktur."
+      },
+      "etiketler": [
+        "Gebelik",
+        "Subklinik hipotiroidi",
+        "Anti-TPO"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Gebelikte Hipotiroidi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Gebelikte hipotiroidi ('LT4 tedavisinin anti-TPO pozitif subklinik hipotiroidide obstetrik riskleri azalttığı gösterilmiştir. Bu nedenle bu grup hastalarda LT4 tedavisi önerilmelidir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h15",
+      "metin": "TEMD 2025'e göre Hashimoto tiroiditinin atrofik ve guatrlı formları hangi HLA alelleriyle ilişkilendirilmiştir?",
+      "secenekler": {
+        "A": "Atrofik form HLA-DR5, guatrlı form HLA-DR3",
+        "B": "Her iki form HLA-B27",
+        "C": "Atrofik form HLA-DQ2, guatrlı form HLA-DQ8",
+        "D": "Atrofik form HLA-DR3, guatrlı form HLA-DR5",
+        "E": "Her iki form HLA-DR4"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Hashimoto: atrofik form HLA-DR3, guatrlı form HLA-DR5; genetik: CTLA-4, PTPN22, Tg geni (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025: Hashimoto genetik zeminde çevresel etkenlerle tetiklenen otoimmün hastalıktır; CTLA-4, PTPN22, zinc-finger ve Tg gen farklılıklarıyla ilişkilidir. Çevresel etkenler: viral enfeksiyonlar, amiodaron, interferon-α, IL-2, selenyum eksikliği, sigara, kronik hepatit C, uzun süreli iyot maruziyeti.\n\nEn sık eşlik eden otoimmün hastalıklar kronik atrofik gastrit (%2,8), vitiligo (%2,7) ve romatoid artrittir (%2,4).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Eşleşme ters verilmiştir.",
+        "B": "YANLIS — HLA-B27 spondiloartropatilerle ilişkilidir.",
+        "C": "YANLIS — Bunlar çölyak hastalığıyla ilişkili alellerdir.",
+        "D": "DOGRU — TEMD 2025: Hashimoto tiroiditinin atrofik formunda HLA-DR3, guatr ile seyreden formunda HLA-DR5 ilişkisi saptanmıştır.",
+        "E": "YANLIS — Kılavuzda bu formlar için HLA-DR4 bildirilmez."
+      },
+      "etiketler": [
+        "Hashimoto tiroiditi",
+        "Patogenez",
+        "HLA"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (Türkiye Endokrinoloji ve Metabolizma Derneği), Tiroiditler — Hashimoto tiroiditi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 Tiroiditler — Hashimoto ('atrofik formunda HLA-DR3, guatr ile seyreden formunda HLA-DR5 ilişkisi')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
     }
   ]
 }
