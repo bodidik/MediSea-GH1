@@ -1266,3 +1266,12 @@ Kaynak: TEMD Adrenal 2025 (Drive Adrenal bez/AdrenalKilavuz2025.pdf) metni. Kita
 
 ## Tur 104 — Kısım 11 (erkek ve transplantasyon osteoporozu) kaynaklarla eşitlendi (5 Ara 2026)
 Kaynak: amiral erkek-osteoporozu ve nakil sayfalarının "düzeltilenler" ve fark listeleri (TEMD 2025, UpToDate Yu/nakil, Williams). 20 değişiklik: kaynakta adıyla geçmeyen doku transglutaminaz ve "en sık iyatrojenik" sıralaması çıkarıldı; PPI neden tablosunda değil; kırık/boy kaybı TEMD'de görüntüleme ölçütü; TRT ölçütü TEMD diliyle; denosumab böbrekte "seçenek (B)", ADT'de "öncelikli" değil kırık kanıtı. Fark notları: tarama yaşı, D vitamini (800–1500 ↔ 600–800), kırıksız kemik ajanı eşiği (T <−3,5 ↔ ≤−3,0), T-skoru referansı, nakilde Ca/D ve KrKl <30–35. Taşma yok.
+
+## Tur 105 — Kısım 12 (hipofiz) kaynaklarla eşitlendi (5 Ara 2026)
+Kaynak: yedi amiral hipofiz sayfasının "düzeltilenler" ve fark listeleri (TEMD 2022, Williams, Melmed, Goldman-Cecil, ES 2011, UpToDate). 16 değişiklik: sap etkisinde PRL 25–150, nadiren >150; AVP ve oksitosin iki çekirdekte birden; kavernöz sinüs içeriğinden V1/V2 çıkarıldı; dinamik MR'da "adenom erken fazda hipointens", KMT5A/SRPK1/VEGF/FGFR-4/PTTG/MMP-9 yolakları, "pegvisomant IGF-1'i en güçlü düşüren", "pasireotid SSTR5 afinitesi", "uyku apnesi en sık", "gebelikte iki kat büyür" kaynaksız → çıkarıldı/düzeltildi; PRRT yerleşik değil, gelecekteki seçenek; kabergolin direnci "%50" değil "anlamlı küçülme" (ES); kolonoskopi fark notu (TEMD 3–5 yıl ↔ Williams). Taşma: s. 122 kolonoskopi kutusu bir kez taştı, kısaltıldı, taşma yok.
+
+## Tur 106 — Kısım 13 (paratiroid) kaynaklarla eşitlendi (5 Ara 2026)
+Kaynak: amiral hiperparatiroidizm fark tablosu (5. Çalıştay, TEMD 2023, UpToDate, Davidson 2027). 5 değişiklik: karsinom oranı ters atfedilmişti (UpToDate ≤%1–2 · TEMD <%1); idrar Ca ölçütüne TEMD >400 + taş riski farkı (iki yerde); kalsitonin yetersiz yanıtta 8 IU/kg ve sıklık farkı. Taşma yok.
+
+## Tur 107 — Kısım 14 (diyabet ve obezite) TEMD DM 2026 ile karşılaştırıldı (5 Ara 2026)
+Örneklenen sayılar birebir tuttu (öglisemik DKA %2,6–3,2, SGLT2i 1–3 gün, >%1,5 kuralı, <%30 kreatinin, >0,5 IU/kg, TIR >%70 / 16 sa 48 dk, gebelikte 63–140, yaşlı <%8,0–8,5). Tek değişiklik: ameliyat öncesi haftalık GLP-1 RA satırına Kısım 8 fark notuna gönderme. Ayrıca Kısım 5'teki erkek osteoporozu neden satırından (s. ~4389) "en sık iyatrojenik" ve PPİ çıkarıldı (Tur 104 ile tutarlı). Tüm kitap ölçüldü: taşma yok.
