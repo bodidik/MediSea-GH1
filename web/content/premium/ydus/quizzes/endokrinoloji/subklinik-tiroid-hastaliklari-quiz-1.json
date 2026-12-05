@@ -68,7 +68,12 @@
         "TSH referans aralığı"
       ],
       "zorluk": "zor",
-      "kaynak": "MediSea Kanonik İçerik — Endokrinoloji / Subklinik Tiroid Hastalıkları"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Tiroid 2025 Bölüm 8 (subklinik hipotiroidi): 'Bir çalışmada 70 yaş üzeri bireylerde yaşa göre TSH referans aralıkları kullanıldığında prevelans %29.6’dan % 3’e düşmüştür'; yaşla TSH üst sınırı artar",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s3",
@@ -134,7 +139,12 @@
         "diferansiye tiroid kanseri"
       ],
       "zorluk": "orta",
-      "kaynak": "MediSea Kanonik İçerik — Endokrinoloji / Subklinik Tiroid Hastalıkları"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Tiroid 2025 Bölüm 10: 'Eksojen subklinik hipertiroidi, endojen subklinik hipertiroididen çok daha yaygındır'; Tablo 10.1 ekzojen nedenler: aşırı tiroid hormonu replasmanı, diferansiye tiroid kanserinde tirotropin supresyon tedavisi",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s5",
