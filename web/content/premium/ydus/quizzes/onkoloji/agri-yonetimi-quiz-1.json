@@ -16,13 +16,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "Tam agonistten buprenorfine geçişte presipite yoksunluğu önlemek için mevcut opioid önce oral MEDD ≤30 mg/gün düzeyine (yalnızca kısa etkili formlarla) indirilir, sonra buprenorfin başlanır.",
-      "aciklama_detay": "NCCN 2025 Erişkin Kanser Ağrısı Kılavuzuna göre opioid-toleran hastada tam agonistten buprenorfine geçerken presipite yoksunluk riskini azaltmak için mevcut opioid dozu, buprenorfin başlamadan önce oral MEDD ≤30 mg/gün düzeyine indirilmelidir. Bu dönemde yalnızca kısa etkili (immediate-release) formlar kullanılır. Kronik tam agonist alan hastada indüksiyondan önce 24 saati kapsayan uzun etkili opioidler kesilmeli ya da deneyimli uzmanlar düşük doz başlangıç (mikro-indüksiyon) stratejisi uygulamalıdır.\n\nNeden? Buprenorfin mü reseptörlerinde yüksek afiniteli ama düşük intrinsik aktiviteli bir parsiyel agonisttir ve reseptöre morfinden çok daha yüksek afiniteyle bağlanır. Tam agonist alan hastada opioid aniden kesilip doğrudan yüksek doz buprenorfine geçilirse ('stop-start'), buprenorfin tam agonisti reseptörden hızla söker. Sonuç akut presipite yoksunluk krizi ve şiddetli ağrı alevlenmesidir.\n\nNCCN 2025 / MASCC kademeli dönüşüm şeması (sitedeki Buprenorfin Rotasyonu sayfası):\n• MEDD <30 mg/gün: transdermal 5 mcg/saat ya da bukkal 75 mcg günde 1–2 kez.\n• MEDD 30–80 mg/gün: opioid yaklaşık 7 günde ≤30 mg/gün düzeyine azaltılır, bir sonraki doz zamanında 10 mcg/saat bant başlanır; bukkal karşılığı 150 mcg 12 saatte bir.\n• MEDD 81–160 mg/gün (bu hasta, 120 mg): transdermal formla yeterli analjezi sağlanamayabilir; bukkal karşılığı 300 mcg 12 saatte bir.\n• MEDD >160 mg/gün: transdermal bant önerilmez; alternatif analjezik ya da ağrı/palyatif bakım konsültasyonu düşünülür.\nQTc uyarısı nedeniyle transdermal formda 20 mcg/saat, bukkal formda 900 mcg/12 saat aşılmamalıdır.\n\nMikro-indüksiyon (Bern yöntemi), mevcut opioidin kesilmesinin ağrı krizi ya da yoksunluk riski taşıdığı hastalarda tercih edilir. Tam agonist kesilmeden çok düşük doz buprenorfin eklenir ve günler içinde artırılır; terapötik düzeye ulaşınca tam agonist kesilir.",
+      "aciklama_detay": "NCCN Adult Cancer Pain v2.2025 (PAIN-G): FDA önerisine göre opioid yoksunluğu riskini azaltmak için mevcut opioidin dozu, buprenorfin başlanmadan önce günde en fazla 30 mg oral morfin eşdeğerine (yalnızca kısa etkili formlar) indirilir; buprenorfin dönüşümünde deneyimli olanlar başka doz stratejileri önerebilir. Buprenorfin başlanırken saat başı verilen ve uzun etkili opioidlerin tümü kesilir.\n\nNeden? Buprenorfin parsiyel mü-agonisttir; analjezik etkide tavan etkisi vardır ve yoksunluk belirtilerini tetikleyebilir. NCCN 'tam agonist alan opioid-toleran hastada buprenorfinin ani başlanması akut opioid yoksunluğunu tetikleyebilir' uyarısını yapar.\n\nBuprenorfinin olası üstünlükleri (NCCN): diğer güçlü opioidlere göre daha düşük kötüye kullanım potansiyeli, daha az analjezik tolerans ve konstipasyon, solunum depresyonunda tavan etkisi; farmakokinetiği nedeniyle böbrek yetmezliğinde özellikle uygun olabilir.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Ani kesip doğrudan buprenorfine geçmek ('stop-start') presipite yoksunluk ve ağrı alevlenmesi riski taşır. Ayrıca 20 mcg/saat transdermal formun önerilen en yüksek dozudur, başlangıç dozu değildir.",
+        "A": "YANLIŞ — Tam agonist alan opioid-toleran hastada buprenorfinin ani başlanması akut yoksunluğu tetikleyebilir; NCCN önce dozun ≤30 mg/gün MEDD'ye indirilmesini önerir.",
         "B": "DOĞRU — NCCN 2025'e göre geçişten önce opioid dozu oral MEDD ≤30 mg/gün düzeyine (yalnızca kısa etkili formlar) indirilir.",
-        "C": "YANLIŞ — Mevcut tam agonist dozu sürerken buprenorfin eklemek presipite yoksunluğu tetikleyebilir. Ayrıca 900 mcg/12 saat bukkal formun aşılmaması gereken üst sınırıdır, başlangıç dozu değildir.",
+        "C": "YANLIŞ — Mevcut tam agonist dozu sürerken buprenorfin eklemek akut yoksunluğu tetikleyebilir; NCCN saat başı ve uzun etkili opioidlerin kesilmesini önerir.",
         "D": "YANLIŞ — Kılavuzun ilk basamağı doz azaltımıdır. Tam agonist alan hastaya doğrudan yüksek doz buprenorfin presipite yoksunluk riski taşır.",
-        "E": "YANLIŞ — Kılavuzda 72 saatlik washout ya da nalokson provokasyonu yer almaz. İlk basamak MEDD ≤30 mg/gün düzeyine azaltım ya da deneyimli ellerde mikro-indüksiyondur."
+        "E": "YANLIŞ — Kılavuzda 72 saatlik washout ya da nalokson provokasyonu yer almaz; ilk basamak dozun ≤30 mg/gün MEDD'ye (kısa etkili formlarla) indirilmesidir."
       },
       "etiketler": [
         "onkoloji",
@@ -32,7 +32,12 @@
         "opioid rotasyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "NCCN Clinical Practice Guidelines in Oncology: Adult Cancer Pain, Version 2.2025"
+      "kaynak": "NCCN Clinical Practice Guidelines in Oncology: Adult Cancer Pain, Version 2.2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "NCCN Adult Cancer Pain v2.2025, PAIN-G 16: 'decreasing the dose of the current opioid to no more than 30 mg/day PO MEDD (immediate-release only) before starting buprenorphine'; 'Discontinue all around-the-clock and long-acting opioids'; 'Abrupt initiation of buprenorphine in an opioid-tolerant patient receiving full agonist opioid may precipitate acute opioid withdrawal'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; MEDD bantlarına göre doz şeması, QTc tavan dozları ve Bern mikro-indüksiyon ayrıntısı NCCN metninde bulunamadı, çıkarıldı"
+      }
     },
     {
       "id": "s2",
@@ -46,10 +51,10 @@
       },
       "dogru": "C",
       "aciklama_kisa": "2025 uluslararası kılavuzu dönüşüm oranlarının 'eş-analjezik' olarak adlandırılmamasını, güvenli başlangıç dozu sağlayan parametreler olarak görülmesini ve ardından bireysel titrasyon yapılmasını vurgular.",
-      "aciklama_detay": "2025 MASCC-ASCO-AAHPM-HPNA-NICSO kılavuz paneli, önerilen dönüşüm oranlarının 'doğrudan eş-analjezik' olarak adlandırılmaması gerektiğini vurgulamıştır. Bu oranlar yalnızca yoksunluk ve toksisite (aşırı doz ya da yetersiz doz) riskini sınırlayan güvenli bir başlangıç dozu parametresi sunar. Hedeflenen analjeziye ulaşmak için hasta bazında bireyselleştirilmiş takip ve titrasyon şarttır.\n\nPanel, çapraz tolerans kaybı gerekçesiyle yapılan klasik otomatik %25–50'lik ampirik doz azaltımını da desteklememektedir. Gerekçe, bu azaltımın yetersiz tedaviye, ağrı krizine ve yoksunluğa yol açabilmesidir. Bireysel klinik değerlendirme öne çıkarılmıştır.\n\nPanelde en az %75 uzlaşıyla kabul edilen oranlardan bazıları (sitedeki 2025 Konsensüs sayfası):\n• Oral morfin → oral oksikodon: 1,5:1 (uzlaşı %89,4).\n• Oral morfin → oral hidromorfon: 5:1.\n• Subkutan → intravenöz (aynı opioid): 1:1 (uzlaşı %91,6).\n\nDönüşüm sonrası izlem: Kısa etkili opioidlerde kararlı duruma 24–48 saatte ulaşılır; bu süreden önce sabit doz artışı yapılmaz. Hasta hem yetersiz doz (huzursuzluk, uykusuzluk) hem de toksisite (sedasyon, miyoklonus, deliryum, halüsinasyon) açısından izlenir. Kırılma ağrısı için kurtarma dozu günlük MEDD'nin %10–15'idir.",
+      "aciklama_detay": "MASCC-ASCO-AAHPM-HPNA-NICSO Opioid Dönüşüm Kılavuzu (2025): Uzman Paneli opioid dönüşümünü (rotasyon ya da değiştirme) opioidin ya da uygulama yolunun/formülasyonun değiştirilmesi olarak tanımlar. Önerilen dönüşüm oranları bu hasta grubunda yoksunluğu ve toksisiteyi sınırlayan güvenli bir doz verir, ancak 'eş-analjezik' olarak düşünülmemeli ve öyle adlandırılmamalıdır; en iyi analjezi ve daha az yan etki için ek ayarlamalar büyük olasılıkla gerekecektir.\n\nPanel dönüşüm oranı ile eş-analjezik oran arasındaki ayrımda uzlaşmıştır: dönüşüm oranları öncelikle güvenli uygulamaya odaklanır, analjezi ikincil hedeftir ve hastaya göre doz ayarı gerekir. Otomatik doz azaltımları, fentanille ilgili dönüşüm oranları ve iki yönlü oran farkları uzlaşıya ulaşamayan taslak öneriler arasındadır. Metadonun yalnızca uzmanlarca reçetelenmesi gerektiği de kabul edilmiştir.",
       "secenekAciklamalari": {
         "A": "YANLIŞ — Panel oranların doğrudan eş-analjezik sayılmaması gerektiğini vurgular. Hesaplanan doz bir başlangıç noktasıdır ve titrasyonla bireyselleştirilir.",
-        "B": "YANLIŞ — Rutin %25–50'lik ampirik azaltım, yetersiz tedavi ve ağrı krizi/yoksunluk riski nedeniyle desteklenmemektedir.",
+        "B": "YANLIŞ — Otomatik doz azaltımı panelde uzlaşıya ulaşamayan taslak öneriler arasındadır; zorunlu bir kural değildir.",
         "C": "DOĞRU — Oranlar güvenli başlangıç dozu parametresidir; ardından kişiselleştirilmiş titrasyon gerekir.",
         "D": "YANLIŞ — Uzlaşılan oral morfin : oral oksikodon oranı 1,5:1'dir.",
         "E": "YANLIŞ — Panelde subkutan ile intravenöz yol (aynı opioid) arasındaki oran 1:1'dir; dozu otomatik 3 katına çıkarma kuralı yoktur."
@@ -62,7 +67,12 @@
         "titrasyon"
       ],
       "zorluk": "orta",
-      "kaynak": "MASCC-ASCO-AAHPM-HPNA-NICSO Guideline: Opioid Conversion in Adults With Cancer (2025)"
+      "kaynak": "MASCC-ASCO-AAHPM-HPNA-NICSO Guideline: Opioid Conversion in Adults With Cancer (2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Opioid Conversion in Adults With Cancer (2025): 'The recommended opioid conversion ratios provide a safe dose that limits withdrawal and toxicity for this population but should not be considered or referred to as \"equianalgesic.\" Further adjustments are likely to be needed'; 'Draft recommendations that did not reach consensus included conversion ratios involving fentanyl, automatic reductions in opioid doses'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; açıklamadaki tekil oran/uzlaşı yüzdeleri, kararlı durum ve kurtarma dozu ayrıntıları ile 'sitedeki' atıfları çıkarıldı; 'panel otomatik azaltımı desteklemez' ifadesi kaynaktaki 'uzlaşıya ulaşamadı' ile değiştirildi"
+      }
     },
     {
       "id": "s3",
@@ -72,17 +82,17 @@
         "B": "Ağrının erken döneminde (tanısal EUS sırasında) yapılan EUS-CPN, opioid yetersizliğini beklemeye kıyasla daha iyi ağrı kontrolü ve daha az opioid tüketimi sağlar.",
         "C": "EUS-CPN sonrası geçici diyare ve hipotansiyon sempatik blokajın beklenen fizyolojik sonuçlarıdır; hipotansiyon IV hidrasyonla yönetilir.",
         "D": "EUS-CGN, EUS-CPN ile kombine edildiğinde toplam sağkalımı istatistiksel olarak anlamlı düzeyde uzatır.",
-        "E": "Çölyak pleksus nörolizinde nöral yıkım için sıklıkla lokal anestezikle birlikte mutlak alkol (%70–100) enjekte edilir."
+        "E": "Çölyak pleksus nörolizinde nöral yıkım için mutlak (dehidrate) alkol, lokal anestezik (bupivakain) ile karıştırılarak enjekte edilir."
       },
       "dogru": "D",
-      "aciklama_kisa": "Çölyak ganglion nörolizinin (EUS-CGN) eklenmesi ya da tek başına uygulanması sağkalımı uzatmaz; bazı çalışmalarda daha kısa sağkalımla ilişkili bulunmuştur (HR 1,49).",
-      "aciklama_detay": "Klinik çalışmalarda ve randomize araştırmalarda, çölyak ganglion nörolizinin (EUS-CGN) çölyak pleksus nörolizine (EUS-CPN) eklenmesinin ya da tek başına uygulanmasının EUS-CPN'ye kıyasla sağkalımı uzatmadığı gösterilmiştir. Bazı çalışmalarda CGN daha kısa sağkalım süreleriyle ilişkili bulunmuştur (HR 1,49).\n\nDiğer ifadeler doğrudur:\n• Etkinlik: EUS-CPN hastaların %50–80'inde 2–3 ay süreyle etkili ağrı kontrolü sağlar.\n• Zamanlama: Erken dönemde uygulanması, opioid yetersizliğini beklemeye göre opioid tüketimini azaltmada daha üstündür.\n• Güvenlik: Hipotansiyon ve diyare sempatik blokaja bağlı, sık görülen ve yönetilebilir yan etkilerdir.\n• Ajan: Nöral yıkım için sıklıkla lokal anestezikle birlikte mutlak alkol kullanılır.\n\nSitedeki kanser ağrısı sayfalarında da bu yöntem WHO 4. basamak girişimsel tedaviler arasında yer alır. Pankreas, mide ve üst abdominal organ tümörlerine bağlı viseral ağrıda EUS, BT veya skopi rehberliğinde alkol/fenol ile yapılan çölyak pleksus/splanknik nörolizi, ağrı skorlarını ve sistemik opioid ihtiyacını belirgin düzeyde düşürür.",
+      "aciklama_kisa": "UpToDate: çölyak ganglion nörolizi, çölyak pleksus nörolizine kıyasla 12. haftada ağrı yanıtında fark yaratmamış, daha KISA sağkalımla ilişkili bulunmuştur (5.6 ile 10.5 ay; HR 1.49).",
+      "aciklama_detay": "UpToDate (Endoscopic ultrasound-guided celiac plexus interventions for pain related to pancreatic disease):\n• Etkinlik: Çalışmalar ve meta-analizler EUS rehberliğinde çölyak pleksus nörolizinin hastaların %50–80'inde yaklaşık 2–3 ay pankreas kanseri ağrısını hafiflettiğini bildirmiştir.\n• Zamanlama: Erken sevk, opioidlerle ağrı kontrolü başarısız olana dek beklemeye göre daha iyi ağrı kontrolü ve daha az opioid tüketimiyle ilişkilidir.\n• Güvenlik: Geçici diyare ve hipotansiyon, bağırsak ve damarlara sempatik desteğin kesilmesinin sık görülen sonuçlarıdır; hipotansiyon riskini azaltmak için işlemden önce IV kristaloid verilir.\n• Ajan: Dehidrate alkol (20 mL) ile %0.25 bupivakain (4 mL) karışımı enjekte edilir.\n• Çölyak ganglion nörolizi: Veriler karışıktır. Rezeke edilemeyen pankreas kanserli 110 hastalık çalışmada ganglion nörolizi, pleksus nörolizine göre 12. haftada ağrı yanıtında ve yan etkilerde fark yaratmamış, ancak daha kısa sağkalımla ilişkili bulunmuştur (5.6 ile 10.5 ay; HR 1.49, %95 GA 1.02–2.19).",
       "secenekAciklamalari": {
         "A": "DOĞRU İFADE — EUS-CPN hastaların %50–80'inde 2–3 ay süreyle etkili ağrı kontrolü sağlar.",
         "B": "DOĞRU İFADE — Erken dönemde uygulanan EUS-CPN, opioid tüketimini azaltmada daha üstündür.",
         "C": "DOĞRU İFADE — Hipotansiyon ve diyare sempatik blokaja bağlı sık ve yönetilebilir yan etkilerdir.",
-        "D": "YANLIŞ İFADE (cevap) — CGN sağkalımı uzatmaz; bazı çalışmalarda daha kısa sağkalımla ilişkili bulunmuştur (HR 1,49).",
-        "E": "DOĞRU İFADE — Nörolitik ajan olarak sıklıkla lokal anestezikle birlikte mutlak alkol kullanılır."
+        "D": "YANLIŞ İFADE (cevap) — Çölyak ganglion nörolizi sağkalımı uzatmamış, aksine pleksus nörolizine göre daha kısa sağkalımla ilişkili bulunmuştur (HR 1.49).",
+        "E": "DOĞRU İFADE — UpToDate: dehidrate alkol bupivakainle (5:1) karıştırılarak enjekte edilir."
       },
       "etiketler": [
         "onkoloji",
@@ -92,7 +102,12 @@
         "girişimsel ağrı tedavisi"
       ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Endoscopic ultrasound-guided celiac plexus interventions for pain related to pancreatic disease"
+      "kaynak": "UpToDate — Endoscopic ultrasound-guided celiac plexus interventions for pain related to pancreatic disease (son güncelleme 28 May 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate EUS celiac plexus: 'effective for alleviating pancreatic cancer pain in 50 to 80 percent of patients for approximately two to three months'; erken sevk daha iyi ağrı kontrolü; 'Transient diarrhea and hypotension are common manifestations of the interruption of the sympathetic supply'; dehidrate alkol 20 mL + bupivakain %0.25 4 mL; ganglion nörolizi 'shorter survival time (5.6 versus 10.5 months; hazard ratio 1.49, 95% CI 1.02–2.19)'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; E şıkkındaki '%70–100' oranı kaynakta yoktu, çıkarıldı; 'sitedeki' WHO 4. basamak atfı çıkarıldı"
+      }
     },
     {
       "id": "s4",
@@ -106,7 +121,7 @@
       },
       "dogru": "C",
       "aciklama_kisa": "Uzun yaşam beklentili sağkalanlarda geri dönüşümsüz nöroablatif girişimler yerine geri dönüşümlü nöromodülasyon (PNS, SCS) tercih edilir.",
-      "aciklama_detay": "Uzun yaşam beklentisine sahip kanser sağkalanlarında kordotomi ya da dorsal kök lezyonlaması gibi geri dönüşümsüz nöroablatif cerrahiler kalıcı nörolojik defisit ve doku hasarı riski taşır. Bu nedenle ilk planda tercih edilmezler. Güncel nöroşirürjik yaklaşımda, fonksiyonel iyileşme sağlayan ve geri dönüşümlü olan periferik sinir stimülasyonu (PNS) ya da spinal kord stimülasyonu (SCS) gibi nöromodülasyon yöntemleri ön plana çıkmaktadır.\n\nSitedeki kanser ağrısı sayfaları da aynı ayrımı yapar:\n• Post-cerrahi nöropatik ağrılarda SCS kullanılır.\n• Perkütan kordotomi, unilateral refrakter gövde/ekstremite ağrısında (örneğin mezotelyoma) uygulanabilen ablatif bir seçenektir. DREZ lezyonlama da lokalize refrakter ağrılarda değerlendirilir.\n• Sistemik ilaçlara dirençli yaygın ağrıda intratekal ilaç pompaları (morfin, bupivakain, klonidin, zikonotid) seçenektir.\n\nSağkalanlarda opioid kullanımına da sınırlı yaklaşılır. Remisyondaki ya da stabil seyreden sağkalanlarda opioid dozu kademeli azaltılır; yoksunluk sendromu ve ağrı nüksü yakından izlenir.",
+      "aciklama_detay": "Neurosurgical Techniques for Chronic Pain in Adult Cancer Survivors (Stereotact Funct Neurosurg 2025): Nöromodülasyon ve fonksiyonel nöroşirürji, kanser sağkalanlarında çok yönlü ağrı tedavisinin temel bileşenleri olarak giderek daha fazla kabul görmektedir. Mastektomi sonrası ağrı sendromu meme kanseri sağkalanlarının yaklaşık %28.2'sini etkiler. Periferik sinir stimülasyonu (PNS) adlandırılmış bir periferik sinire doğrudan elektrik uyarısı verir ve özellikle cerrahi sonrası ortaya çıkan fokal nöropatik ağrı sendromlarında esnek ve değerli bir seçenektir; spinal kord stimülasyonu (SCS) kronik ağrıda en yaygın kullanılan nöromodülasyon tekniğidir.\n\nNöroablatif girişimler (anterolateral kordotomi, DREZ lezyonu, singulotomi, trigeminal nükleotraktotomi, mezensefalotomi) belirli ağrı yollarını hedef alıp yok eder. Uzun yaşam beklentili sağkalanlarda küçük komplikasyonların bile önemli sonuçları olabileceğinden risk-yarar değerlendirmesi özellikle önemlidir; kordotomi gibi geri dönüşümsüz işlemler düşünüldüğünde etik konsültasyon gerekebilir ve ortak karar verme esastır.",
       "secenekAciklamalari": {
         "A": "YANLIŞ — Kordotomi geri dönüşümsüzdür ve kalıcı defisit riski taşır. Unilateral refrakter ağrıda (ör. mezotelyoma) düşünülür; uzun yaşam beklentili sağkalanda ilk tercih değildir.",
         "B": "YANLIŞ — Dorsal kök lezyonlaması geri dönüşümsüz nöroablatif bir girişimdir ve sağkalanda ilk planda tercih edilmez.",
@@ -122,7 +137,12 @@
         "nöroşirürji"
       ],
       "zorluk": "orta",
-      "kaynak": "Neurosurgical Techniques for Chronic Pain in Adult Cancer Survivors — Stereotact Funct Neurosurg 2025"
+      "kaynak": "Neurosurgical Techniques for Chronic Pain in Adult Cancer Survivors — Stereotact Funct Neurosurg 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Neurosurgical Techniques for Chronic Pain in Adult Cancer Survivors 2025: PNS 'a flexible and valuable option in managing focal neuropathic pain syndromes, particularly those arising after surgery'; postmastektomi ağrısı ~%28.2; 'risk-benefit evaluation is particularly important in cancer survivors with long life expectancy'; 'When irreversible procedures like cordotomy … are being considered, an ethics consultation may be warranted'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; açıklamadaki 'sitedeki' intratekal pompa ve opioid azaltma paragrafları çıkarıldı"
+      }
     },
     {
       "id": "s5",
@@ -135,8 +155,8 @@
         "E": "OPRM1 yalnızca karaciğer parankim hücrelerinde eksprese edilir."
       },
       "dogru": "A",
-      "aciklama_kisa": "A118G (Asn40Asp) hücre dışı N-terminal bölgede bir N-glikozilasyon alanını ortadan kaldırır. Çin popülasyonunda G-alleli daha YÜKSEK opioid ihtiyacıyla ilişkilidir; Avrupa kökenlilerde ilişki tutarsızdır.",
-      "aciklama_detay": "OPRM1 geninin ekzon 1'indeki A118G polimorfizmi (rs1799971), guanin ikamesi sonucu Asn40Asp amino asit değişimine ve hücre dışı N-terminal bölgede bir N-glikozilasyon alanının kaybına yol açar. Değişiklik ilacın düzeyini etkileyen bir enzimde değil, mü-opioid reseptörünün kendisindedir.\n\nEtnik farklılıklar belirgindir. Çin popülasyonundaki çalışmalarda G-alleli taşıyıcıları (AG/GG) daha yüksek opioid doz ihtiyacı göstermiştir. Avrupa kökenli popülasyonlarda ise bu ilişki değişken ya da anlamsız bulunmuştur. Bu nedenle bir popülasyonda elde edilen farmakogenetik bulgu diğerine doğrudan genellenemez.",
+      "aciklama_kisa": "A118G (Asn40Asp) hücre dışı N-terminal bölgedeki olası bir N-glikozilasyon alanının kaybına yol açar. Çin'de yapılan çalışmaların hepsinde AG/GG genotipi AA'ya göre anlamlı derecede DAHA YÜKSEK opioid dozuyla ilişkili bulunmuştur.",
+      "aciklama_detay": "OPRM1 118A>G ve metadon yanıtı (Scientific Reports): OPRM1, opioidlerin farmakodinamiğiyle ilişkili en çok çalışılan farmakogendir. Ekzon 1'deki A118G polimorfizminde (rs1799971) adenozin yerine guanozin gelmesi asparajinden aspartata amino asit değişimine (Asn40Asp) yol açar; bunun mü-opioid reseptörünün hücre dışı N-terminal bölgesindeki olası bir N-bağlı glikozilasyon alanının kaybına neden olduğu düşünülmektedir. Değişiklik ilacı yıkan bir enzimde değil, reseptörün kendisindedir.\n\n118G alleli çoğu popülasyonda minör alleldir; sıklığı Afrikalı Amerikalı örneklemlerde %4, Asya örneklemlerinde %40–60'tır. İleri evre kanser ağrısında A118G ile opioid yanıtı arasındaki ilişkiye dair sonuçlar çelişkili görünmektedir: Çin'de yapılan çalışmaların hepsinde AG ve GG genotipleri AA'ya göre anlamlı derecede daha yüksek opioid dozuyla ilişkilidir; Avrupa kökenli popülasyonlardaki çalışmalar ise bu ilişkiyi göstermemiştir.",
       "secenekAciklamalari": {
         "A": "DOĞRU — Asn40Asp değişimi hücre dışı N-terminal bölgede bir N-glikozilasyon alanının kaybına yol açar.",
         "B": "YANLIŞ — Etnik farklılık belirgindir: Çin popülasyonunda ilişki gösterilmiş, Avrupa kökenlilerde değişken ya da anlamsız bulunmuştur.",
@@ -152,7 +172,12 @@
         "metadon"
       ],
       "zorluk": "zor",
-      "kaynak": "The effects of OPRM1 118A>G on methadone response in pain management in advanced cancer at end of life — Scientific Reports"
+      "kaynak": "Haupt LM, Haywood A ve ark. The effects of OPRM1 118A>G on methadone response in pain management in advanced cancer at end of life. Sci Rep 2024;14:3411",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "The effects of OPRM1 118A>G on methadone response (Scientific Reports): '(Asn40Asp), which is thought to result in the loss of a putative N-linked glycosylation site in the extracellular N-terminal domain of the μ-opioid receptor'; 'all studies conducted in China showed the AG and GG genotypes to be associated with a significantly higher opioid dose than AA'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s6",
@@ -162,17 +187,17 @@
         "B": "OIC önlenmesinde tek başına stimülan laksatif (senna) etkilidir; dokuzat (dışkı yumuşatıcı) eklenmesinin senna'ya ek bir fayda sağlamadığı gösterilmiştir.",
         "C": "OIC tedavisinde birinci basamakta doğrudan sistemik nalokson (oral 40 mg/gün) başlanmalı ve tüm laksatifler kesilmelidir.",
         "D": "Periferik etkili mü-opioid reseptör antagonistleri (PAMORA; naldemedin, metilnaltrekson), konvansiyonel laksatiflere yanıt veren hafif konstipasyonda ilk tercihtir.",
-        "E": "Trombositopenisi (PLT <20.000/mcL) olan hastada OIC geliştiğinde ilk müdahale rektal süpozituvar veya lavmandır."
+        "E": "PAMORA'lar (metilnaltrekson, naldemedin, naloksegol) yalnızca opioid dışı nedenlere bağlı konstipasyonda etkilidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Opioid başlanan her kanser hastasında eş zamanlı profilaktik bağırsak rejimi başlanır. Senna tek başına etkilidir, dokuzat eklemek fayda katmaz. PAMORA'lar laksatife dirençli OIC içindir.",
-      "aciklama_detay": "ASCO kılavuzu, opioid tedavisi başlanan tüm kanser hastalarında eş zamanlı profilaktik bağırsak rejimi başlanmasını önerir. Opioidler gastrointestinal sistemdeki mü reseptörlerini uyararak motiliteyi azaltır ve sekresyonları kurutur. Bu yan etkiye tolerans gelişmez; bu yüzden konstipasyonun ortaya çıkması beklenmeden profilaktik müdahale gerekir.\n\nASCO kanıt sentezine göre OIC profilaksisinde stimülan laksatif senna tek başına etkilidir. Klinik çalışmalarda senna'ya dokuzat eklenmesinin ek fayda sağlamadığı ve bağırsak hareketlerini anlamlı biçimde artırmadığı gösterilmiştir.\n\nTedavi basamakları:\n• Konvansiyonel laksatifler (senna, polietilen glikol, bisakodil) ilk basamaktır.\n• Periferik etkili mü-opioid reseptör antagonistleri (PAMORA: naldemedin, metilnaltrekson, naloksegol), konvansiyonel laksatiflere dirençli OIC'de ya da özel endikasyonlarda ikinci/üçüncü basamakta kullanılır. Bu ajanlar kan-beyin bariyerini geçmez.\n• Sistemik nalokson santral sinir sistemine geçerek analjeziyi bozabilir ve yoksunluk tetikleyebilir; bu yüzden OIC tedavisinde kullanılmaz.\n\nÖzel durum: Trombositopenik ya da nötropenik kanser hastalarında rektal süpozituvar, lavman ve rektal muayene kanama ve bakteriyel translokasyon/sepsis riski nedeniyle kontrendikedir.\n\nRutin laksatif kullanımı opioid rotasyonundan sonra da sürdürülür.",
+      "aciklama_kisa": "ASCO: opioid başlanırken her zaman profilaktik bağırsak rejimi başlanır. Senna tek başına etkilidir, dokuzat eklemek gerekmez. PAMORA'lar konstipasyonun asıl nedeni opioid ise etkilidir.",
+      "aciklama_detay": "ASCO Kılavuzu (Paice ve ark. 2022): Opioid tedavisi başlanırken her zaman profilaktik bağırsak rejimi başlanmalıdır. Önleme: günlük senna (dokuzatla ya da dokuzatsız), hedefe göre titre edilir. Opioide bağlı konstipasyonu önleme stratejilerini inceleyen çalışmalar, stimülan laksatif sennanın dışkı yumuşatıcı dokuzat eklenmeden etkili kontrol sağladığını düşündürmektedir.\n\nTedavi: konstipasyon geliştiğinde magnezyum bazlı ürünler ve bisakodil gibi laksatifler kullanılır. PAMORA'lar (periferik etkili mü-opioid reseptör antagonistleri: metilnaltrekson, naldemedin, naloksegol) konstipasyonun asıl nedeni opioid ise etkilidir; bu ilaçlara erişim çoğu kez sigorta engeline takılır.",
       "secenekAciklamalari": {
         "A": "YANLIŞ — Profilaktik bağırsak rejimi opioidle eş zamanlı başlanır. Konstipasyona tolerans gelişmediği için beklemek uygun değildir.",
         "B": "DOĞRU — Senna tek başına etkilidir; dokuzat eklemenin ek fayda sağlamadığı gösterilmiştir.",
-        "C": "YANLIŞ — Sistemik nalokson santral etkiyle analjeziyi bozabilir ve yoksunluk tetikleyebilir. Laksatifler kesilmez.",
-        "D": "YANLIŞ — PAMORA'lar konvansiyonel laksatiflere dirençli OIC'de ikinci/üçüncü basamakta kullanılır.",
-        "E": "YANLIŞ — Trombositopeni ve nötropenide rektal girişimler kanama ve sepsis riski nedeniyle kontrendikedir."
+        "C": "YANLIŞ — ASCO'ya göre tedavi laksatiflerle (magnezyum bazlı ürünler, bisakodil) başlar; opioid nedenli konstipasyonda periferik etkili antagonistler (PAMORA) kullanılır.",
+        "D": "YANLIŞ — ASCO'da birinci basamak profilaktik senna ve gerekirse laksatiflerdir; PAMORA'lar konstipasyonun asıl nedeni opioid olduğunda devreye girer.",
+        "E": "YANLIŞ — ASCO: PAMORA'lar konstipasyonun asıl nedeni opioid ise etkilidir."
       },
       "etiketler": [
         "onkoloji",
@@ -182,7 +207,12 @@
         "PAMORA"
       ],
       "zorluk": "kolay",
-      "kaynak": "Paice JA et al. Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline (2022)"
+      "kaynak": "Paice JA et al. Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline (2022)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ASCO 2022 (Paice): 'Always begin a prophylactic bowel regimen when starting opioid therapy'; 'Prevention: Senna with or without docusate daily'; 'senna provides effective control without the addition of the softener docusate'; 'PAMORAs … are effective if primary cause of constipation is an opioid'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; E şıkkındaki trombositopenide rektal yol kontrendikasyonu ve 'sistemik nalokson kullanılmaz' ifadesi kaynakta yoktu; E şıkkı kaynaktaki PAMORA cümlesine göre yeniden yazıldı"
+      }
     },
     {
       "id": "s7",
