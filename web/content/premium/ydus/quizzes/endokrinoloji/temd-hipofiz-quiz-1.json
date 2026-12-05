@@ -24,9 +24,18 @@
         "D": "YANLIS — 6 ayda bir ekokardiyografi ve belirli bir yılda koşulsuz kesme önerisi yoktur; kesme kararı tedavi süresi, normoprolaktinemi ve tümör küçülmesine göre verilir.",
         "E": "YANLIS — NT-proBNP kapak morfolojisini değerlendirmez; valvülopati izlemi gerektiğinde ekokardiyografiyle yapılır."
       },
-      "etiketler": ["Prolaktinoma", "Kabergolin", "Valvülopati izlemi"],
+      "etiketler": [
+        "Prolaktinoma",
+        "Kabergolin",
+        "Valvülopati izlemi"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma: standart doz CAB'de valvülopati bildirilmemiş, her hastaya yıllık eko gerekmez; dürtü kontrol bozukluğu sıklığı artıyor, yakın takip",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s2",
@@ -48,9 +57,18 @@
         "D": "YANLIS — Temozolomid, dopamin agonisti, tekrarlı cerrahi ya da radyoterapiye rağmen ilerleyen agresif tümörlerde kullanılır; burada tümör küçülüyor.",
         "E": "YANLIS — 15 mg/gün bromokriptine yanıtsızlık direnç tanımını karşılar; bromokriptin dozunu artırmak yerine daha etkili ajan olan kabergoline geçilir."
       },
-      "etiketler": ["Prolaktinoma", "Dopamin agonisti direnci", "Kabergolin"],
+      "etiketler": [
+        "Prolaktinoma",
+        "Dopamin agonisti direnci",
+        "Kabergolin"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma: BRC 15 mg/gün ≥3 ay ile normalleşmeme direnç; BRC direncinde CAB'e geçip doz tedricen artırılınca %80 normoprolaktinemi",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s3",
@@ -72,7 +90,11 @@
         "D": "YANLIS — Kontrolsüz diyabet hepatik GH direnciyle IGF-1'i düşürür, yükseltmez; yüksek IGF-1 bu koşulda da gerçektir.",
         "E": "DOGRU — Klinik tablo, yüksek IGF-1 ve hiperglisemiye rağmen baskılanmayan GH tanıyı destekler; kaynağı göstermek için hipofiz MRG yapılır."
       },
-      "etiketler": ["Akromegali", "Tanı", "Diyabet ve OGTT"],
+      "etiketler": [
+        "Akromegali",
+        "Tanı",
+        "Diyabet ve OGTT"
+      ],
       "zorluk": "zor",
       "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
     },
@@ -96,9 +118,18 @@
         "D": "YANLIS — Biyokimyasal kontrol mortaliteyi belirler; hormon izlemi yapılmadan yalnızca görüntülemeyle izlem yetersizdir.",
         "E": "YANLIS — IGF-1 izlemin temel parametresidir; random GH tek başına yeterli değildir."
       },
-      "etiketler": ["Akromegali", "Somatostatin reseptör ligandı", "Tedavi izlemi"],
+      "etiketler": [
+        "Akromegali",
+        "Somatostatin reseptör ligandı",
+        "Tedavi izlemi"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 akromegali: SRL etkinliği için GH ve IGF-1, 3–6 ay sonra bir sonraki enjeksiyondan hemen önce ölçülür",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s5",
@@ -120,9 +151,18 @@
         "D": "DOGRU — Kılavuz akromegalide kalça ve ön kol KMY ölçümünü ve vertebraların radyolojik incelemesini önerir.",
         "E": "YANLIS — Hipogonadizm kırık riskini artırır; uygun testosteron replasmanı kemiği korur, kesilmesi riski artırır."
       },
-      "etiketler": ["Akromegali", "Osteoporoz", "Vertebra kırığı"],
+      "etiketler": [
+        "Akromegali",
+        "Osteoporoz",
+        "Vertebra kırığı"
+      ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 kemik bölümü: akromegali tanılı her hastada vertebral morfometri ve DXA önerilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s6",
@@ -144,9 +184,18 @@
         "D": "YANLIS — Tek sabah kortizolü Cushing sendromu için tarama testi değildir; sabah kortizolü normal ya da hafif yüksek olabilir.",
         "E": "YANLIS — ACTH hiperkortizolizm kanıtlandıktan sonra ACTH bağımlılığını ayırmak için istenir; tarama testi değildir."
       },
-      "etiketler": ["Cushing sendromu", "Tarama testleri", "Test tuzakları"],
+      "etiketler": [
+        "Cushing sendromu",
+        "Tarama testleri",
+        "Test tuzakları"
+      ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c: gece tükürük kortizolü vardiyalı çalışanlar için uygun bir test değildir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s7",
@@ -168,9 +217,18 @@
         "D": "YANLIS — Remisyon ölçütü 2 μg/dL altıdır; 4,1 μg/dL remisyonu kanıtlamaz ve ömür boyu replasman kararı için erkendir.",
         "E": "YANLIS — Radyoterapi kalıcı ya da nükseden hastalıkta düşünülür; kalıcılık henüz belli değildir."
       },
-      "etiketler": ["Cushing hastalığı", "Cerrahi remisyon", "Postoperatif kortizol"],
+      "etiketler": [
+        "Cushing hastalığı",
+        "Cerrahi remisyon",
+        "Postoperatif kortizol"
+      ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c: cerrahi sonrası kortizolde geç azalma görülebilir; gereksiz erken cerrahiyi önlemek için önemlidir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s8",
@@ -192,9 +250,18 @@
         "D": "YANLIS — Reseptör blokajı geri bildirimi kaldırdığı için ACTH düşmez, genellikle yükselir.",
         "E": "DOGRU — Mifepristonda kortizol yanıtı ya da yetmezliği göstermez; izlem klinik ve metabolik parametrelerle yapılır, mineralokortikoid etkiye bağlı hipokalemi izlenir."
       },
-      "etiketler": ["Cushing hastalığı", "Mifepriston", "Medikal tedavi izlemi"],
+      "etiketler": [
+        "Cushing hastalığı",
+        "Mifepriston",
+        "Medikal tedavi izlemi"
+      ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c: mifepriston kortizolü düşürmeden metabolik etkileri düzeltir; izlem kliniğe göre, UFC mifepriston hariç",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s9",
@@ -216,9 +283,18 @@
         "D": "YANLIS — Uzun süreli antitiroid tedavi hipofiz tümörünü büyütebilir; kılavuz önermez.",
         "E": "YANLIS — Blok-replasman tedavisi yine uzun süreli antitiroid ilaç içerir ve altta yatan adenomu tedavi etmez."
       },
-      "etiketler": ["TSHoma", "Santral hipertiroidizm", "Graves ayırıcı tanısı"],
+      "etiketler": [
+        "TSHoma",
+        "Santral hipertiroidizm",
+        "Graves ayırıcı tanısı"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1d: ilk seçenek cerrahi; cerrahi öncesi hipertiroidi SSA, DA ve kısa süreli antitiroid ilaçla kontrol edilebilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s10",
@@ -240,9 +316,18 @@
         "D": "DOGRU — MEN1'in en sık ve çoğu kez ilk bileşeni primer hiperparatiroididir; kılavuz genç makroprolaktinomada kalsiyumun mutlaka araştırılmasını ister.",
         "E": "YANLIS — Pankreatik NET taraması MEN1 olasılığı biyokimyasal ya da genetik olarak desteklendikten sonra planlanır; ilk adım değildir."
       },
-      "etiketler": ["MEN1", "Makroprolaktinoma", "Primer hiperparatiroidi"],
+      "etiketler": [
+        "MEN1",
+        "Makroprolaktinoma",
+        "Primer hiperparatiroidi"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 ailesel adenomlar: MEN1 = primer hiperparatiroidi + pankreas NET + hipofiz adenomu",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s11",
@@ -264,7 +349,11 @@
         "D": "YANLIS — Carney kompleksinde en sık endokrinopati PPNAD'dır; klinik akromegali olguların yaklaşık %10'unda görülür, gerçek adenom azınlıkta görüntülenir.",
         "E": "YANLIS — AIP ilişkili somatotropinomalarda birinci kuşak SRL direnci sıktır; önerilen doz aralığının üstüne çıkmak yerine pasireotid ya da pegvisomanta geçilir."
       },
-      "etiketler": ["Ailesel hipofiz adenomu", "AIP mutasyonu", "Akromegali"],
+      "etiketler": [
+        "Ailesel hipofiz adenomu",
+        "AIP mutasyonu",
+        "Akromegali"
+      ],
       "zorluk": "zor",
       "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
     },
@@ -288,7 +377,11 @@
         "D": "YANLIS — Rituksimab nüks ya da steroide direnç durumunda kullanılır; tanı doğrulanmadan ve glukokortikoid denenmeden başlanmaz.",
         "E": "DOGRU — Başka organ tutulumunun biyopsiyle kanıtı ve MRG bulgusu birlikte tanı koydurur (ölçüt 2+3); doğrulanınca glukokortikoid başlanır."
       },
-      "etiketler": ["Hipofizit", "IgG4 ilişkili hastalık", "Diabetes insipidus"],
+      "etiketler": [
+        "Hipofizit",
+        "IgG4 ilişkili hastalık",
+        "Diabetes insipidus"
+      ],
       "zorluk": "zor",
       "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
     },
@@ -312,7 +405,11 @@
         "D": "DOGRU — Ağır ve kötüleşen görme kaybı erken transsfenoidal cerrahi endikasyonudur; glukokortikoid perioperatif dönemde sürdürülür.",
         "E": "YANLIS — Akut dönemde hidrokortizon kesilmez; ACTH testi yeni gelişen eksiklikte adrenal henüz atrofiye olmadığı için yalancı normal çıkabilir."
       },
-      "etiketler": ["Hipofiz apopleksisi", "Cerrahi endikasyon", "Görme kaybı"],
+      "etiketler": [
+        "Hipofiz apopleksisi",
+        "Cerrahi endikasyon",
+        "Görme kaybı"
+      ],
       "zorluk": "orta",
       "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
     },
@@ -336,9 +433,18 @@
         "D": "YANLIS — Doğal AVP vazopressinaz tarafından hızla yıkılır; tercih edilen ajan desmopressindir.",
         "E": "YANLIS — Primer polidipside serum sodyumu ve osmolalitesi düşük ya da düşük-normaldir; Na 146 mEq/L su eksikliğini gösterir, sıvı kısıtlaması tehlikelidir."
       },
-      "etiketler": ["Diabetes insipidus", "Gebelik", "Desmopressin"],
+      "etiketler": [
+        "Diabetes insipidus",
+        "Gebelik",
+        "Desmopressin"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 8: Tablo 8.1 'Artan AVP metabolizması — Gebelik'; desmopressin gebelikte ve lohusalıkta kullanılabilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s15",
@@ -360,9 +466,506 @@
         "D": "YANLIS — Yüksek idrar osmolalitesi olan SIADH'de izotonik salin sodyumu düzeltmez, tuz atılıp su tutulduğu için hiponatremiyi derinleştirebilir.",
         "E": "YANLIS — Sodyumu 24 saatte 21 mEq/L yükseltmek ozmotik demiyelinizasyon riski taşır; ilk 24 saatte artış 8 mEq/L'yi geçmemelidir."
       },
-      "etiketler": ["Uygunsuz ADH sendromu", "Semptomatik hiponatremi", "Hipertonik salin"],
+      "etiketler": [
+        "Uygunsuz ADH sendromu",
+        "Semptomatik hiponatremi",
+        "Hipertonik salin"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 9: ciddi hiponatremide ilk 1 saatte %3 NaCl 150 mL 20 dakikada, sonuç beklenmeden yinelenir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
+    },
+    {
+      "id": "t1",
+      "metin": "Hiperkortizolizmi biyokimyasal olarak doğrulanmış 40 yaşında kadın hastada sabah 08.00'de alınan plazma ACTH 3 pg/mL bulunuyor. TEMD 2022'ye göre bu sonuç neyi düşündürür?",
+      "secenekler": {
+        "A": "Cushing hastalığı (hipofizer)",
+        "B": "ACTH-bağımsız (adrenal kaynaklı) Cushing sendromu",
+        "C": "Ektopik ACTH sendromu",
+        "D": "Ektopik CRH salgılayan tümör",
+        "E": "Sonuç tanısal değildir; mutlaka IPSS yapılmalıdır"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "ACTH <5 pg/mL → ACTH-bağımsız; >20 → ACTH-bağımlı; 5–20 → ek test (TEMD 2022).",
+      "aciklama_detay": "ACTH dolaşımdaki peptidazlarla yıkılır: kan buzda taşınmalı ve hızla çalışılmalıdır, yoksa yalancı düşük çıkar.\n\nTEMD 2022: ACTH-bağımlı CS tüm endojen CS'nin %80–85'idir ve bunun en sık nedeni Cushing hastalığıdır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Cushing hastalığı ACTH-bağımlıdır; ACTH baskılanmış değil normal-yüksektir.",
+        "B": "DOGRU — TEMD 2022: sabah 08.00–09.00'da plazma ACTH <5 pg/mL ise ACTH-bağımsız, >20 pg/mL ise ACTH-bağımlı CS düşünülür; 5–20 pg/mL arası ek test gerektirir.",
+        "C": "YANLIS — Ektopik ACTH'de ACTH yüksektir (çoğu kez belirgin).",
+        "D": "YANLIS — CRH ACTH'yi uyarır; ACTH-bağımlı tablodur.",
+        "E": "YANLIS — IPSS yalnızca ACTH-bağımlı CS'de hipofizer-ektopik ayrımı içindir."
+      },
+      "etiketler": [
+        "Cushing sendromu",
+        "ACTH",
+        "Ayırıcı tanı"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1c: Cushing Hastalığı",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c, ACTH ölçümü ('<5pg/mL ise ACTH-bağımsız CS, >20pg/mL ise ACTH-bağımlı')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t2",
+      "metin": "ACTH-bağımlı Cushing sendromu olan 33 yaşında kadın hastanın 3T hipofiz MR'ında 4 mm'lik şüpheli bir lezyon görülüyor. TEMD 2022'ye göre en uygun sonraki adım hangisidir?",
+      "secenekler": {
+        "A": "Doğrudan transsfenoidal cerrahi",
+        "B": "Bilateral adrenalektomi",
+        "C": "Spot sabah kortizolü ölçümü",
+        "D": "İnferior petrozal sinüs örneklemesi (IPSS)",
+        "E": "Gece tükürük kortizolünü tekrarlamak"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "ACTH-bağımlı CS + <6 mm (ya da görünmeyen) adenom → IPSS; >9 mm'de gerekmez (TEMD 2022).",
+      "aciklama_detay": "IPSS'de bazal ve 100 µg CRH sonrası petrozal/periferik ACTH oranları ölçülür. Ciddi nörolojik komplikasyon <%1'dir; CS'de hiperkoagülopati olabileceği için işlem heparinle yapılır.\n\nTEMD 2022: 1,5T MR mikroadenomların yalnızca %50'sini net gösterir; 3T/7T ise Cushing'le ilişkisiz lezyonları da yakalar.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — 4 mm'lik lezyon rastlantısal (Cushing'le ilişkisiz) olabilir; <6 mm'de önce IPSS gerekir.",
+        "B": "YANLIS — Kaynak belirlenmeden yapılmaz; Cushing hastalığında birinci basamak hipofiz cerrahisidir.",
+        "C": "YANLIS — Spot kortizol/ACTH tanıda önerilmez; ayırıcı tanıya katkısı yoktur.",
+        "D": "DOGRU — TEMD 2022: IPSS <6 mm adenomlarda gereklidir, >9 mm'de gerek kalmaz; 6–9 mm arasında fikir birliği yoktur. Dinamik testler diskordansa düşebilir; IPSS'nin Cushing hastalığı için özgüllüğü %100'e yaklaşır.",
+        "E": "YANLIS — Tükürük kortizolü hiperkortizolizmi doğrular; kaynağı ayırt etmez."
+      },
+      "etiketler": [
+        "Cushing hastalığı",
+        "IPSS",
+        "Görüntüleme"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1c: Cushing Hastalığı",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c, IPSS ('<6 mm adenomlar gereklilik arz ederken >9 mm de gerek kalmaz')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t3",
+      "metin": "TEMD 2022'ye göre Cushing sendromu TANISI için aşağıdakilerden hangisi önerilmez?",
+      "secenekler": {
+        "A": "Spot (tek) plazma ACTH ve kortizol ölçümü",
+        "B": "Gece tükürük kortizolü",
+        "C": "Gece 1 mg deksametazon baskılama testi",
+        "D": "24 saatlik idrar serbest kortizolü",
+        "E": "İki günlük 2 mg deksametazon baskılama testi"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Spot ACTH/kortizol CS tanısında kullanılmaz; tarama: tükürük kortizolü, 1 mg DST, UFC (TEMD 2022).",
+      "aciklama_detay": "Tükürük kortizolü kolay ve stressizdir; ancak ağız içi yara ve tütünden etkilenir, vardiyalı çalışanlarda uygun değildir. Üç ayrı günde örnek, en az iki ölçüm önerilir.\n\nUFC serbest kortizolü ölçtüğü için KBG'den etkilenmez; idrar kreatinini ile toplama yeterliliği denetlenir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: ACTH ve kortizol diürnal ritimli ve stresle artan hormonlardır; bazal düzeyleri tanı için özgül ve duyarlı değildir, spot ölçüm önerilmez.",
+        "B": "YANLIS — TEMD 2022'de tarama/tanı testleri arasında yer alır.",
+        "C": "YANLIS — Tarama amacıyla önerilen testtir.",
+        "D": "YANLIS — En az 2–3 kez ölçülerek kullanılan tanı testidir.",
+        "E": "YANLIS — Doğrulama testi olarak kullanılır."
+      },
+      "etiketler": [
+        "Cushing sendromu",
+        "Tanı"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1c: Cushing Hastalığı",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c ('spot plazma ACTH/Kortizol ölçümü tanı için önerilmemektedir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t4",
+      "metin": "Gece 23.00'te 1 mg deksametazon alan hastada ertesi sabah 08.00'de serum kortizolü ölçülüyor. TEMD 2022'ye göre normal (baskılanmış) yanıt kabul edilen eşik hangisidir?",
+      "secenekler": {
+        "A": "<5 µg/dL",
+        "B": "<10 µg/dL",
+        "C": "<0,5 µg/dL",
+        "D": "<18 µg/dL",
+        "E": "<1,8 µg/dL (50 nmol/L)"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "1 mg DST: sabah kortizol <1,8 µg/dL normal; baskılıysa CS kuvvetle dışlanır (TEMD 2022).",
+      "aciklama_detay": "Yalancı baskılanmama: östrojen/oral kontraseptif (KBG artışı), deksametazon emilim bozukluğu ya da CYP3A4 indükleyicileri (fenitoin, karbamazepin, rifampisin) deksametazonu hızla yıkar.\n\nİki günlük 2 mg DST (6 saatte bir 0,5 mg) doğrulama testidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Daha yüksek eşik özgüllüğü artırır ama duyarlılığı düşürür; kılavuzun normal sınırı değildir.",
+        "B": "YANLIS — Bu eşik birçok Cushing hastasını kaçırır.",
+        "C": "YANLIS — Normal yanıt için bu kadar düşük değer şart değildir.",
+        "D": "YANLIS — Bu değer ACTH uyarı testinde yeterli yanıtın eşiğine yakındır; DST ile ilgisi yoktur.",
+        "E": "DOGRU — TEMD 2022: gece 1 mg DST'de sabah plazma kortizolü normalde <1,8 µg/dL (50 nmol/L) olmalıdır; baskılı test CS olasılığını kuvvetle dışlar."
+      },
+      "etiketler": [
+        "Cushing sendromu",
+        "Deksametazon baskılama testi"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1c: Cushing Hastalığı",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c, DST ('Normal değer <1.8µg/dL (50nmol/L) olmalıdır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t5",
+      "metin": "Oral kontraseptif kullanan ve Cushing şüphesi olan bir kadında hangi tarama testi KBG (kortizol bağlayan globulin) artışından ETKİLENMEZ?",
+      "secenekler": {
+        "A": "Gece 1 mg deksametazon sonrası serum kortizolü",
+        "B": "İki günlük 2 mg DST sonrası serum kortizolü",
+        "C": "24 saatlik idrar serbest kortizolü",
+        "D": "Sabah serum kortizolü",
+        "E": "Gece yarısı serum kortizolü"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "KBG'den bağımsız tarama: UFC (ve tükürük kortizolü); serum kortizolüne dayalı testler östrojenle yanılır.",
+      "aciklama_detay": "Tükürükte bağlayıcı globulin bulunmadığından gece tükürük kortizolü de serbest kortizolü yansıtır ve KBG'den etkilenmez.\n\nTEMD 2022: UFC'de toplamanın doğruluğu idrar kreatininiyle denetlenmeli; geçerli yöntem yüksek basınçlı sıvı kromatografi/kütle spektrometrisidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Serum total kortizolü ölçer; östrojenle KBG arttığından yalancı baskılanmama olur.",
+        "B": "YANLIS — Bu da serum total kortizolüne dayanır.",
+        "C": "DOGRU — TEMD 2022: UFC 24 saatlik idrarda serbest kortizolü doğrudan ölçer; serbest kortizol tayini yapıldığı için KBG düzeylerinden etkilenmez. En az 2–3 kez ölçülmesi önerilir.",
+        "D": "YANLIS — Total kortizol KBG'ye bağlıdır; ayrıca tanıda kullanılmaz.",
+        "E": "YANLIS — Total serum kortizolüdür; KBG artışından etkilenir."
+      },
+      "etiketler": [
+        "Cushing sendromu",
+        "İdrar serbest kortizolü",
+        "KBG"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1c: Cushing Hastalığı",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c, UFC ('serbest kortizol tayini yapıldığı için CBG düzeylerinden etkilenmez')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t6",
+      "metin": "TEMD 2022'ye göre transsfenoidal cerrahiyle remisyona giren Cushing hastalığında 5–10 yıllık izlemde ortalama nüks oranları hangisidir?",
+      "secenekler": {
+        "A": "Mikroadenomda %1, makroadenomda %3",
+        "B": "Mikroadenomda %5, makroadenomda %10",
+        "C": "Mikroadenomda %50, makroadenomda %75",
+        "D": "Mikroadenomda %33, makroadenomda %23",
+        "E": "Mikroadenomda yaklaşık %23, makroadenomda yaklaşık %33"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Cushing hastalığında nüks: mikro ~%23, makro ~%33 (5–10 yıl); ömür boyu izlem (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022 nüks belirleyicileri: cerrah deneyimi, makroadenom, kavernöz sinüs ya da dura invazyonu, Ki-67 >%3 ya da p53 pozitifliği.\n\nCerrahi sonrası süren hiperkortizolizm 'persistan hastalık'tır; kortizol geç düşebileceğinden gereksiz erken reoperasyondan kaçınılır. Remisyon oranları merkez deneyimine göre %50–94'tür.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Nüks oranları bundan çok yüksektir; ömür boyu izlem bu yüzden gereklidir.",
+        "B": "YANLIS — Gerçek oranlar daha yüksektir.",
+        "C": "YANLIS — Bu oranlar abartılıdır.",
+        "D": "YANLIS — Oranlar ters verilmiştir; makroadenom daha sık nükseder.",
+        "E": "DOGRU — TEMD 2022: 5–10 yıllık takipte ortalama nüks mikroadenomlarda %23, makroadenomlarda %33 civarındadır."
+      },
+      "etiketler": [
+        "Cushing hastalığı",
+        "Nüks",
+        "İzlem"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1c: Cushing Hastalığı",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c, nüks paragrafı ('mikroadenomlarda %23, makroadenomlarda %33')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t7",
+      "metin": "42 yaşında kadın hastada çarpıntı, terleme ve kilo kaybı var. Serbest T4 2,9 ng/dL (yüksek), serbest T3 yüksek, TSH 3,2 mIU/L (normal) bulunuyor. TEMD 2022'ye göre bu tablo öncelikle hangi tanıyı düşündürmelidir?",
+      "secenekler": {
+        "A": "Graves hastalığı",
+        "B": "TSH salgılayan hipofiz adenomu (TSHoma)",
+        "C": "Toksik multinodüler guatr",
+        "D": "Subakut tiroidit",
+        "E": "Santral hipotiroidi"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Yüksek sT4/sT3 + baskılanmamış TSH = uygunsuz TSH salgısı → TSHoma ya da tiroid hormon direnci (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: TSHoma hipertiroidinin <%1'idir; çoğu makroadenom ve invazivdir. %20–25'i eşzamanlı PRL ya da GH salgılar.\n\nYüksek α-alt birim/TSH molar oranı (ortalama 3,2) TSHoma lehinedir; tek eşik (>1) artık geçerli değildir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Graves'te TSH baskılıdır; TEMD 2022'ye göre TSHomaların %30'u TSH göz ardı edilerek yanlışlıkla Graves tanısı alır.",
+        "B": "DOGRU — TEMD 2022: hipertiroidi bulguları olan hastada sT3/sT4 yüksekken TSH'nin normal ya da yüksek bulunması (uygunsuz TSH salgısı) TSHoma'yı düşündürmelidir; ayırıcı tanıda tiroid hormon direnci ve ölçüm interferansı vardır.",
+        "C": "YANLIS — Primer hipertiroidide TSH baskılanır.",
+        "D": "YANLIS — Tirotoksik fazda TSH baskılanır.",
+        "E": "YANLIS — Santral hipotiroidide sT4 düşüktür."
+      },
+      "etiketler": [
+        "TSHoma",
+        "Uygunsuz TSH salgısı",
+        "Hipertiroidi"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1d: TSH Salgılayan Hipofiz Adenomu",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1d, tanı ('sT3 ve sT4 yüksek iken TSH değerinin normal ya da yüksek saptanması ... TSHoma tanısını düşündürmelidir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t8",
+      "metin": "Serbest T4 yüksek, TSH baskılanmamış bir hastada TSHoma ile tiroid hormon direnci ayırt edilmeye çalışılıyor. TEMD 2022'ye göre hangi bulgu TSHoma lehinedir?",
+      "secenekler": {
+        "A": "Normal SHBG ve TRH ile TSH'nin belirgin yükselmesi",
+        "B": "Aile bireylerinde benzer tiroid testi bozukluğu",
+        "C": "Yüksek SHBG ve T3 baskılama testinde TSH'nin baskılanmaması",
+        "D": "Düşük α-alt birim/TSH molar oranı",
+        "E": "MR'da boş sella"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "TSHoma lehine: yüksek SHBG, T3 ile baskılanmayan TSH, azalmış TRH yanıtı, yüksek α-alt birim/TSH, MR'da adenom (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022 T3 baskılama testi: 7–10 gün 75–150 µg/gün oral T3; yaşlı ve koroner arter hastalığı olanlarda kontrendikedir. TRH 200 µg IV verildiğinde TSHomaların %90'ında TSH yanıtı azalmıştır.\n\nTiroid hormon direncinde aile taraması tanıya yardımcıdır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu iki bulgu tiroid hormon direnci lehinedir; TSHomaların %90'ında TRH yanıtı azalmıştır.",
+        "B": "YANLIS — Ailesel öykü tiroid hormon direncini düşündürür.",
+        "C": "DOGRU — TEMD 2022: TSHomada SHBG genellikle yüksektir (dokular tiroid hormonuna yanıt verir); normal SHBG tiroid hormon direncini ya da TSH interferansını düşündürür. T3 baskılama testinde TSH'nin baskılanmaması TSHoma lehinedir.",
+        "D": "YANLIS — TSHomada α-alt birim/TSH oranı YÜKSEKTİR.",
+        "E": "YANLIS — Boş sella ya da çok küçük tümörde ayrım güçleşir; TSHoma lehine bulgu değildir."
+      },
+      "etiketler": [
+        "TSHoma",
+        "Tiroid hormon direnci",
+        "Ayırıcı tanı"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1d: TSH Salgılayan Hipofiz Adenomu",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1d, tanı ('SHBG genellikle yüksektir. Normal değerler tiroid hormon direnci veya TSH interferansını düşündürmelidir'; T3 supresyon ve TRH testleri)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t9",
+      "metin": "TSHoma tanısı konan 50 yaşında erkek hastada transsfenoidal cerrahi planlanıyor. TEMD 2022'ye göre hipertiroidi yönetimiyle ilgili DOĞRU ifade hangisidir?",
+      "secenekler": {
+        "A": "Uzun süreli antitiroid ilaç önerilmez; cerrahi öncesi ötiroidizm somatostatin analoğu, dopamin agonisti ya da kısa süreli antitiroid ilaçla sağlanabilir",
+        "B": "Radyoaktif iyot ilk tercih tedavidir",
+        "C": "Total tiroidektomi yapılıp ardından hipofiz izlenir",
+        "D": "Uzun süreli metimazol birinci basamak tedavidir",
+        "E": "Cerrahi öncesi ötiroidizm sağlanması remisyon oranını belirgin artırır"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "TSHoma: ilk tedavi cerrahi; uzun süreli antitiroid ilaç önerilmez; preop SSA/DA/kısa süreli ATİ, β-bloker (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: cerrahi remisyon mikroadenomda ~%100, makroadenomda %50–60'tır; kavernöz invazyon ve yoğun fibroz tam rezeksiyonu güçleştirir. Tümör tam çıkarılınca TSH ölçülemez düzeye inebilir, geçici ya da kalıcı levotiroksin gerekebilir.\n\nCerrahi sonrası remisyon olmayanda SSA hem hormon kontrolü hem tümör küçültme sağlar; cerrahi olamayanlarda RT/radyocerrahi.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: TSHoma tedavisinde antitiroid ilaçlar önerilmez (uzun kullanım tümörü büyütebilir); SSA ya da DA ile ötiroidizm sağlanamayanlarda kısa süreli antitiroid ilaç kullanılabilir. Semptomlar β-blokerle azaltılır.",
+        "B": "YANLIS — TSH uyarısı sürdüğü için RAİ ve tiroidektomi TSHomada uygunsuzdur; tümör büyüyebilir.",
+        "C": "YANLIS — Hipofizer kaynağı tedavi etmez; gereksiz tiroidektomi TSHomanın yanlış Graves tanısı alması sonucudur.",
+        "D": "YANLIS — Uzun süreli antitiroid ilaç geri bildirimi azaltıp tümörü büyütebilir.",
+        "E": "YANLIS — TEMD 2022: preoperatif ötiroidizm daha yüksek remisyonla ilişkili bulunmamıştır; neoadjuvan SSA/DA da sonucu iyileştirmemiştir."
+      },
+      "etiketler": [
+        "TSHoma",
+        "Tedavi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1d: TSH Salgılayan Hipofiz Adenomu",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1d, tedavi ('antitiroid ilaçlar önerilmemektedir ... kısa süreli antitiroid ilaçlar kullanılabilir'; 'Preoperatif ötiroidizmin sağlanması, daha yüksek bir remisyon oranı ile ilişkili bulunmamıştır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t10",
+      "metin": "TEMD 2022'ye göre klinik olarak fonksiyonsuz hipofiz adenomlarının büyük çoğunluğu (%80–90) immünohistokimyasal olarak hangi hücre kökenlidir?",
+      "secenekler": {
+        "A": "Somatotrop",
+        "B": "Laktotrop",
+        "C": "Kortikotrop",
+        "D": "Gonadotrop",
+        "E": "Tirotrop"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Fonksiyonsuz adenomların %80–90'ı gonadotrop kökenlidir; çoğu 50 yaş üstü erkekte, makroadenom olarak kitle etkisiyle bulunur (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: gonadotropinoma 50 yaş üstünde ve erkekte daha sıktır; menopozdaki kadında fizyolojik yüksek gonadotropinler tanıyı geciktirir. Genellikle baş ağrısı, görme bozukluğu ya da hipopituitarizm ile, ya da insidentaloma olarak bulunur.\n\nFonksiyonlu gonadotropinoma nadirdir: premenopozal kadında adet düzensizliği ve over hiperstimülasyonu, erkekte testis büyümesi yapabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Sessiz somatotrop adenomlar vardır ama fonksiyonsuz adenomların çoğunluğunu oluşturmaz.",
+        "B": "YANLIS — Laktotrop adenomlar genellikle PRL salgılar (prolaktinoma).",
+        "C": "YANLIS — Sessiz kortikotrop adenomlar azınlıktadır.",
+        "D": "DOGRU — TEMD 2022: hipofiz adenomlarının %30–35'i hormon salgılamaz; bunların %80–90'ı gonadotrop adenomdur (gonadotropinoma). Çoğu klinik olarak fonksiyonsuz makroadenomdur ve immünohistokimyayla tanınır.",
+        "E": "YANLIS — Tirotrop adenomlar en nadir hipofiz adenomlarıdır."
+      },
+      "etiketler": [
+        "Gonadotropinoma",
+        "Fonksiyonsuz adenom"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1e: Gonadotrof Adenom",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1e ('Hipofiz adenomlarının %30-35’i hormon salgılamamaktadır. Bunların da %80-90’ını gonadotrof adenomlar ... oluşturmaktadır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t11",
+      "metin": "TEMD 2022'ye göre diabetes insipidus değerlendirmesinde poliüri nasıl tanımlanır?",
+      "secenekler": {
+        "A": ">1 L/24 saat idrar",
+        "B": ">2 L/24 saat idrar",
+        "C": "Gece 2'den fazla idrara kalkma",
+        "D": ">50 mL/kg/24 saat (70 kg erişkinde >3,5 L/24 saat) idrar",
+        "E": "İdrar osmolalitesinin >300 mOsm/kg olması"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Poliüri: >50 mL/kg/gün (≈>3,5 L/gün); DI'da idrar osmolalitesi <100 mOsm/kg (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: tanıda önce 24 saatlik idrar miktarı belirlenir; primer polidipsi ve ozmotik diürez nedenleri (hiperglisemi, hiperkalsemi, böbrek hastalığı) dışlanır. Sabah açken plazma ve idrar osmolalitesi, glukoz, kalsiyum, bikarbonat ve tam idrar tetkiki yapılır.\n\nHipotalamik susama merkezi sağlam hasta su kaybını içerek karşılar; dehidratasyon gelişmeyebilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu normal idrar miktarıdır.",
+        "B": "YANLIS — Poliüri eşiğinin altındadır.",
+        "C": "YANLIS — Noktüri poliüri tanımı değildir.",
+        "D": "DOGRU — TEMD 2022: poliüri idrar miktarının >50 mL/kg/24 saat ya da 70 kg bir kişide >3,5 L/24 saat olmasıdır; idrar günde 20 litreye ulaşabilir.",
+        "E": "YANLIS — DI'da idrar hipotoniktir (<100 mOsm/kg); bu konsantre idrardır."
+      },
+      "etiketler": [
+        "Diabetes insipidus",
+        "Poliüri"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 8: Diabetes İnsipidus",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 8 ('poliüri (idrar miktarı >50ml/kg/24 saat veya 70 kg insanda >3.5 L/24 saat)')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t12",
+      "metin": "Günde 6 litre idrar yapan iki hastada idrar osmolalitesi 80 mOsm/kg bulunuyor. A hastasında serum sodyumu 146 mEq/L, B hastasında 134 mEq/L. TEMD 2022'ye göre en olası tanılar hangisidir?",
+      "secenekler": {
+        "A": "A: diabetes insipidus; B: primer polidipsi",
+        "B": "A: primer polidipsi; B: diabetes insipidus",
+        "C": "İkisi de diabetes insipidus",
+        "D": "İkisi de ozmotik diürez",
+        "E": "A: SIADH; B: diabetes insipidus"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Hipotonik poliüri: Na >140 → DI; Na <140 → primer polidipsi; kesin ayrım susuzluk testiyle (TEMD 2022).",
+      "aciklama_detay": "Hasta yeterince su içiyorsa DI'da hipernatremi gelişmeyebilir; bu durumda standart test susuzluk (su kısıtlama) testidir. Testten önce tiroid fonksiyonu ve adrenal rezerv yeterli olmalı, desmopressin en az 24 saat önce kesilmelidir.\n\nTEMD 2022: uzun süreli poliüride böbreğin konsantrasyon yeteneği azaldığı için test yanıltıcı olabilir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: DI'da idrar hipotoniktir (<100 mOsm/kg) ve serum sodyumu >140 mEq/L'dir; primer polidipside idrar yine <100 mOsm/kg iken serum sodyumu <140 mEq/L'dir.",
+        "B": "YANLIS — Tersine verilmiştir: su yükü sodyumu düşürür, su kaybı yükseltir.",
+        "C": "YANLIS — B'deki düşük-normal altı sodyum aşırı su alımını düşündürür.",
+        "D": "YANLIS — Ozmotik diürezde idrar hipotonik değildir (glukoz, üre gibi ozmoller vardır).",
+        "E": "YANLIS — SIADH'de idrar konsantredir ve hiponatremi vardır; A'da hipernatremi vardır."
+      },
+      "etiketler": [
+        "Diabetes insipidus",
+        "Primer polidipsi",
+        "Ayırıcı tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 8: Diabetes İnsipidus",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 8 ('İdrar hipotoniktir (<100 mOsm/kg), serum sodyumu ise >140mEq/L ... Primer polidipside ... <140 mEq/L')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t13",
+      "metin": "TEMD 2022'ye göre susuzluk (su kısıtlama) testi sırasında test hangi durumda SONLANDIRILIR?",
+      "secenekler": {
+        "A": "İdrar miktarının saatte 100 mL'nin altına inmesi",
+        "B": "Plazma osmolalitesinin 285 mOsm/kg olması",
+        "C": "Hastanın başlangıç vücut ağırlığının %5'ini kaybetmesi",
+        "D": "Hastanın susadığını söylemesi",
+        "E": "Testin 2. saatine ulaşılması"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Susuzluk testi: ağırlığın %5'i kaybı, hipotansiyon ya da bilinç bulanıklığı → sonlandır; plazma ozm >300 ya da %3 kayıp → desmopressin ver (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: plazma osmolalitesi >300 mOsm/kg (Na >145), ardışık iki idrar osmolalitesi %10'dan az değişirse ya da ağırlığın %3'ü kaybedilirse kan alınıp desmopressin (2 µg IM/IV ya da 10 µg intranazal) verilir ve 2 saat boyunca idrar izlenir.\n\nDesmopressinle idrar belirgin konsantre oluyorsa santral, olmuyorsa nefrojenik DI.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — İdrarın azalması beklenen yanıttır; sonlandırma ölçütü değildir.",
+        "B": "YANLIS — Bu normal aralıktadır; yeterli dehidratasyon için >288–300 mOsm/kg beklenir.",
+        "C": "DOGRU — TEMD 2022: hasta saat başı tartılır; başlangıç ağırlığının %5'ini kaybederse ya da hipotansiyon/bilinç bulanıklığı gelişirse test sonlandırılır.",
+        "D": "YANLIS — Susama testin doğal sonucudur; tek başına sonlandırma nedeni değildir.",
+        "E": "YANLIS — Test saatler sürer; süre tek başına bitiş ölçütü değildir."
+      },
+      "etiketler": [
+        "Diabetes insipidus",
+        "Susuzluk testi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 8: Diabetes İnsipidus",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 8, susuzluk testi ('başlangıç vücut ağırlığının % 5’ni kaybetmesi halinde test sonlandırılır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t14",
+      "metin": "Bipolar bozukluk nedeniyle 12 yıldır lityum kullanan 48 yaşında hastada poliüri ve polidipsi var; susuzluk testinin ardından verilen desmopressine idrar osmolalitesi yanıt vermiyor. TEMD 2022 sınıflamasına göre en olası tanı hangisidir?",
+      "secenekler": {
+        "A": "Santral diabetes insipidus",
+        "B": "Edinsel nefrojenik diabetes insipidus",
+        "C": "Psikojenik primer polidipsi",
+        "D": "Gebeliğe bağlı (vazopressinaz) DI",
+        "E": "SIADH"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Desmopressine yanıtsız poliüri + lityum → edinsel nefrojenik DI; diğer nedenler hiperkalsemi, hipokalemi, infiltratif hastalıklar (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022 Tablo 8.1 nefrojenik DI'nın edinsel nedenleri: ilaçlar (lityum, demeklosiklin, sisplatin, metoksifluran), hiperkalsemi, hipokalemi, infiltratif lezyonlar (sarkoidoz, amiloidoz, multipl miyelom).\n\nAyrıca 'artan AVP metabolizması' (gebelikte plasental vazopressinaz) ayrı bir grup olarak sınıflanır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Santral DI'da eksojen desmopressine idrar belirgin konsantre olur.",
+        "B": "DOGRU — TEMD 2022 Tablo 8.1: lityum (demeklosiklin, sisplatin, metoksifluran ile birlikte) edinsel nefrojenik DI nedenidir; böbrek AVP'ye/desmopressine yanıt vermez.",
+        "C": "YANLIS — Primer polidipside su kısıtlamasıyla idrar konsantre olur.",
+        "D": "YANLIS — Gebelik yok; vazopressinaz DI desmopressine yanıt verir.",
+        "E": "YANLIS — SIADH'de poliüri değil antidiürez ve hiponatremi vardır."
+      },
+      "etiketler": [
+        "Diabetes insipidus",
+        "Nefrojenik DI",
+        "Lityum"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 8: Diabetes İnsipidus",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 8, Tablo 8.1 ('Nefrojenik diabetes insipidus: a) Akiz: İlaç etkisi (Demeklosiklin, Lityum, Sisplatin...)')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "t15",
+      "metin": "Biyokimyasal ve IPSS ile doğrulanmış Cushing hastalığı olan 35 yaşında kadın hastada TEMD 2022'ye göre birinci basamak tedavi hangisidir?",
+      "secenekler": {
+        "A": "Bilateral adrenalektomi",
+        "B": "Pasireotid",
+        "C": "Hipofiz radyoterapisi",
+        "D": "Ketokonazol",
+        "E": "Deneyimli merkezde transsfenoidal adenomektomi"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Cushing hastalığında birinci basamak: deneyimli merkezde transsfenoidal cerrahi; remisyon %50–94 (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: rezidü tümör görünüyorsa ya da ilk cerrahi hipofiz merkezinde yapılmadıysa reoperasyon ilk tercihtir; total hipofizektomi önerilmez.\n\nBilateral adrenalektomi sonrası Nelson sendromu için cerrahiden 6 ay sonra başlayarak 3–6 ayda bir ACTH ve yıllık hipofiz MR önerilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Diğer tedaviler başarısız olduğunda düşünülür; Nelson sendromu riski taşır.",
+        "B": "YANLIS — Cerrahi uygun olmayan ya da başarısız olanlarda medikal seçenektir.",
+        "C": "YANLIS — Etkisi geç başlar; ikinci basamak seçenektir.",
+        "D": "YANLIS — Steroidogenez inhibitörüdür; köken tedavisi değildir, cerrahiye köprü ya da ikinci basamaktır.",
+        "E": "DOGRU — TEMD 2022: tedavide birinci basamak hipofizer adenomun multidisipliner çalışan merkezlerde deneyimli cerrahlarca transsfenoidal cerrahiyle çıkarılmasıdır."
+      },
+      "etiketler": [
+        "Cushing hastalığı",
+        "Tedavi"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 1c: Cushing Hastalığı",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 1c, tedavi ('Tedavide birinci basamak ... transsfenoidal cerrahi (TSC) ile çıkarılmasıdır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
     }
   ]
 }
