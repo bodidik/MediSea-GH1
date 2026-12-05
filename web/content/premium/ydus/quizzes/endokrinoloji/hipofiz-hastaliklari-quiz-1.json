@@ -10,17 +10,17 @@
       "secenekler": {
         "A": "Klinik olarak sessiz olduğu için gonadotrop PitNET kabul edilir; standart fonksiyonsuz adenom izlemi yeterlidir",
         "B": "Hormon boyanması belirgin olmadığından null hücreli tümördür; Ki-67 düşük olduğu için ek izleme gerek yoktur",
-        "C": "Sessiz kortikotrop PitNET'tir; nüks ve agresif seyir eğilimi nedeniyle daha sık MRG izlemi ve hiperkortizolizm açısından dönemsel tarama gerekir",
+        "C": "Sessiz kortikotrop PitNET'tir (TPIT soyu); DSÖ 2017 sınıflaması bu tümörü 'agresif' adenom alt tipleri arasında sayar",
         "D": "ACTH boyanması zayıf olduğundan tümör kortikotrop soydan sayılmaz; Ki-67 %3'ün altında olduğu için MRG izlemi gereksizdir",
         "E": "Plurihormonal PIT1 pozitif tümördür; tiroid fonksiyonları ve IGF-1 ile yakın izlenmelidir"
       },
       "dogru": "C",
-      "aciklama_kisa": "DSÖ 2022 sınıflaması soyu transkripsiyon faktörüyle tanımlar: TPIT pozitif, klinik olarak hiperkortizolizm yapmayan tümör sessiz kortikotrop PitNET'tir ve fonksiyonsuz adenomlar içinde nüks ve invazyon eğilimi yüksek bir alt gruptur.",
-      "aciklama_detay": "Güncel DSÖ (2022, 5. baskı) yaklaşımında hipofiz tümörleri PitNET olarak adlandırılır ve soy, hormon boyanmasından çok nükleer transkripsiyon faktörüne göre belirlenir: PIT1 (somatotrop, laktotrop, tirotrop), TPIT (kortikotrop) ve SF1 (gonadotrop). Üç faktörün de negatif olduğu tümör null hücreli tümördür; bu hastada TPIT yaygın pozitif olduğu için null hücreli ya da gonadotrop sayılamaz. Klinik ve biyokimyasal hiperkortizolizm olmadan TPIT soyu gösteren tümör sessiz kortikotrop PitNET'tir. Bu alt tip klinik olarak fonksiyonsuz makroadenomların önemli bir kısmını oluşturur, sıklıkla makroadenom ve kavernöz sinüs invazyonuyla başvurur, nüks oranı gonadotrop tümörlerden yüksektir ve apopleksi eğilimi bildirilmiştir. Bir kısmı zamanla fonksiyonel hale gelip Cushing hastalığına dönüşebildiği için izlemde hiperkortizolizm belirtileri sorgulanmalı ve gerektiğinde tarama testleri yinelenmelidir. Ki-67 tek başına agresifliği dışlamaz; kavernöz sinüs invazyonu ve soy bilgisi birlikte değerlendirilir. Rezidü ya da nüks durumunda adjuvan radyoterapi eşiği daha düşük tutulur.",
+      "aciklama_kisa": "Soy transkripsiyon faktörüyle belirlenir: TPIT pozitif, klinik ve biyokimyasal olarak hiperkortizolizm yapmayan tümör sessiz kortikotrop tümördür. DSÖ 2017 bu tümörü 'agresif' adenom alt tipleri arasında sayar.",
+      "aciklama_detay": "Hipofiz tümörlerinde soy, hormon boyanmasının yoğunluğuyla değil transkripsiyon faktörüyle belirlenir: TPIT (TBX19) kortikotrop, PIT1 somatotrop-laktotrop-tirotrop, SF1 gonadotrop soyu tanımlar (Pituitary Adenomas and Masses). Bu tümörde TPIT yaygın pozitif, PIT1 ve SF1 negatiftir; ACTH boyanmasının zayıf olması soyu değiştirmez.\n\nSessiz kortikotrop tümörler klinik ve biyokimyasal olarak fonksiyonsuz olup kortikotrop farklılaşması gösterir. TEMD Hipofiz 2022'ye göre fonksiyonsuz adenomların %15–20'si sessiz kortikotroptur; ACTH rutin ölçülmez ama sessiz kortikotrop adenom olasılığı nedeniyle bazı endokrinologlar başlangıçta ölçümünü önerir, hiperkortizolizm bulgusu varsa 1 mg DST, 24 saatlik UFC ve gece kortizolü istenir. DSÖ 2017 sınıflaması bu tümörü 'agresif' adenom alt tipleri arasında sayar (Raverot, Aggressive Pituitary Tumors).\n\nKaynaklar arası fark: DSÖ 2017 sessiz kortikotrop tümörü 'agresif' alt tip sayar ve bazı yazarlar kötü prognozla ilişkilendirir; ancak 2017'ye dek bildirilen olguları toplayan bir meta-analiz, diğer fonksiyonsuz adenomlara göre daha yüksek nüks riski göstermemiştir (Raverot, Aggressive Pituitary Tumors). Tercih sizin.",
       "secenekAciklamalari": {
         "A": "YANLIS — Gonadotrop PitNET SF1 soyundandır; bu tümörde SF1 negatif, TPIT pozitiftir. Sessiz olması soyu değiştirmez.",
         "B": "YANLIS — Null hücreli tümör tanısı için PIT1, TPIT ve SF1'in üçü de negatif olmalıdır; burada TPIT yaygın pozitiftir.",
-        "C": "DOGRU — TPIT pozitif, klinik olarak sessiz tümör sessiz kortikotrop PitNET'tir; agresif seyir eğilimi yakın MRG izlemi, fonksiyonel dönüşüm olasılığı da hiperkortizolizm taraması gerektirir.",
+        "C": "DOĞRU — TPIT pozitif, klinik olarak sessiz tümör sessiz kortikotrop tümördür; DSÖ 2017 sınıflaması onu 'agresif' adenom alt tipleri arasında sayar.",
         "D": "YANLIS — Soy, hormon boyanmasının yoğunluğuyla değil transkripsiyon faktörüyle belirlenir. Ki-67 düşüklüğü invaziv bir makroadenomda izlemi gereksiz kılmaz.",
         "E": "YANLIS — Plurihormonal PIT1 tümör tanısı PIT1 pozitifliği gerektirir; bu tümörde PIT1 negatiftir."
       },
@@ -32,7 +32,12 @@
         "Fonksiyonsuz makroadenom"
       ],
       "zorluk": "zor",
-      "kaynak": "DSÖ 2022 Endokrin ve Nöroendokrin Tümör Sınıflaması (5. baskı); Konu anlatımı (MediSea premium)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Raverot G, Vasiljevic A, Ilie MD. Aggressive Pituitary Tumors (ClinicalKey, Endocrinology bölüm 15); Pituitary Adenomas and Masses (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Raverot (Aggressive Pituitary Tumors): sessiz kortikotrop tümörler klinik ve biyokimyasal olarak fonksiyonsuz, kortikotrop farklılaşması gösteren tümörlerdir; DSÖ 2017 bunları 'agresif' adenom alt tipi sayar, ancak 2017'ye dek olguları toplayan meta-analiz diğer fonksiyonsuz adenomlara göre daha yüksek nüks riski bulmamıştır. TPIT (TBX19) kortikotrop soyu belirler",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'nüks eğilimi nedeniyle daha sık MRG' ve 'dönemsel hiperkortizolizm taraması' ifadeleri kaynakta yoktu, çıkarıldı; çelişki not olarak eklendi"
+      }
     },
     {
       "id": "s2",
@@ -62,7 +67,12 @@
         "Pegvisomant"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022; Fleseriu ve ark., Pituitary Society akromegali güncellemesi, Pituitary 2021"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Melmed S. Acromegaly (ClinicalKey, Endocrinology bölüm 6)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Melmed (Acromegaly): IGF-1'i yüksek kalan hastalar daha yüksek doz ya da pasireotide geçişten yararlanabilir; pegvisomant tek başına ya da SRL ile birlikte SRL'ye dirençli hastalarda IGF-1'i normalleştirebilir. TEMD 2022: pasireotid ve pegvisomant akromegali medikal tedavisinde (pasireotidin Türkiye'de ruhsatı yok)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s3",
@@ -92,7 +102,12 @@
         "Dopamin agonisti direnci"
       ],
       "zorluk": "orta",
-      "kaynak": "Konu anlatımı (MediSea premium) ve güncel kılavuzlar"
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Adrenal 2025: paraganglioma saptanan tüm hastalara mutasyon analizi; baş-boyun yerleşimlide SDHD ve SDHC, boyun altı yerleşimli paragangliomalarda SDHB ile başlanır; SDHx kümesi noradrenerjik profil verir; SDHB malignite ve kötü prognoz açısından yüksek risklidir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s4",
@@ -191,7 +206,12 @@
         "Prolaktinoma"
       ],
       "zorluk": "zor",
-      "kaynak": "ESE 2018 agresif hipofiz tümörleri ve karsinomları kılavuzu (Raverot ve ark.); TEMD Hipofiz Hastalıkları Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Raverot G, Vasiljevic A, Ilie MD. Aggressive Pituitary Tumors (ClinicalKey, Endocrinology bölüm 15); Pituitary Adenomas and Masses (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Pituitary Adenomas and Masses: temozolomid diğer tedavilere yanıt vermeyen agresif adenom ya da karsinomda kullanılır; ilaç tedavisi üç kürden sonra yeniden değerlendirilmelidir. Raverot: üç ve altı kür temozolomid sonrası yanıt değerlendirmesi. TEMD 2022: Ki-67 >%3, p53 pozitifliği ve mitoz >2 malign potansiyeli düşündürür",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s7",
@@ -221,7 +241,12 @@
         "Akromegali"
       ],
       "zorluk": "orta",
-      "kaynak": "Konu anlatımı (MediSea premium); Fleseriu ve ark., Pituitary Society akromegali güncellemesi, Pituitary 2021"
+      "kaynak": "Tabarin A, Corcuff JB. Cushing Disease (ClinicalKey, Endocrinology bölüm 7); Melmed S. Acromegaly (ClinicalKey, Endocrinology bölüm 6)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Tabarin (Cushing Disease): pasireotid hiperglisemisi hiperkortizolizm kontrolünden bağımsızdır ve insülin ile inkretin salgısının baskılanmasına bağlıdır; ilk basamak tedavileri metformin, GLP-1 agonistleri ya da DPP-4 inhibitörleridir. Melmed: antidiyabetik tedavi çoğu hastada etkiyi hafifletir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'SSTR5 aracılı' ifadesi bu pasajda geçmez, mekanizma (insülin + inkretin) geçer"
+      }
     },
     {
       "id": "s8",
@@ -230,17 +255,17 @@
         "A": "Sheehan sendromu; hidrokortizon ve levotiroksin aynı gün başlanmalı",
         "B": "Fonksiyonsuz makroadenom; transsfenoidal cerrahi planlanmalı",
         "C": "Prolaktinoma; kabergolin başlanmalı",
-        "D": "Lenfositik hipofizit; önce hidrokortizon, ardından desmopressin başlanıp izlenmeli",
+        "D": "Lenfositik hipofizit; glukokortikoid ve desmopressin replasmanı başlanıp izlenmeli",
         "E": "Lenfositik hipofizit; yüksek doz metilprednizolon ve tanısal biyopsi yapılmalı"
       },
       "dogru": "D",
-      "aciklama_kisa": "Komplikasyonsuz doğum sonrası, önce ACTH kaybı, eşlik eden AVP eksikliği ve simetrik homojen bez büyümesi lenfositik hipofiziti düşündürür; kitle etkisi yoksa tedavi hormon replasmanıdır (önce glukokortikoid) ve izlemdir.",
+      "aciklama_kisa": "Komplikasyonsuz doğum sonrası, ilk kaybedilen aksın ACTH olması, eşlik eden AVP eksikliği ve simetrik homojen bez büyümesi lenfositik hipofiziti düşündürür; görme alanı normal olduğundan tedavi hormon replasmanı ve izlemdir.",
       "aciklama_detay": "Lenfositik hipofizit en sık gebeliğin son trimesteri ve lohusalıkta görülür. Adenomdan ayıran ipuçları: hipofiz yetmezliğinin kitle boyutuyla orantısız olması, ilk kaybedilen aksın ACTH olması (adenomda önce GH ve gonadotropinler), eşlik eden AVP eksikliği (santral diabetes insipidus; adenomda nadirdir), MRG'de simetrik yoğun homojen kontrast tutulumu, kalın sap, parlak noktanın kaybı ve dural kuyruk. Sheehan sendromu doğumda masif kanama ve hipotansiyon öyküsü gerektirir, laktasyon yetersizliği tipiktir ve akut dönem sonrası sella boşalır; bu hastada kanama yok ve emzirebiliyor. Tedavide ilk adım glukokortikoid replasmanıdır; glukokortikoid eksikliği AVP eksikliğini maskeleyebildiği için hidrokortizon sonrası poliüri artabilir ve desmopressin gerekir. Santral hipotiroidi gelişirse levotiroksin glukokortikoidden sonra başlanır. Spontan gerileme sık olduğundan görme alanı defekti, kraniyal sinir tutulumu ya da dirençli baş ağrısı yoksa yüksek doz glukokortikoid veya cerrahi gerekmez; seri MRG ve hormon değerlendirmesiyle izlenir. Biyopsi yalnızca tanı belirsizse ya da tedaviye yanıtsız kitlede düşünülür.",
       "secenekAciklamalari": {
         "A": "YANLIS — Sheehan sendromu doğumda kanama/şok gerektirir ve laktasyon yetersizliğiyle başlar; ayrıca levotiroksin glukokortikoidle aynı gün değil sonra başlanır.",
         "B": "YANLIS — Adenomda ilk kaybedilen aks ACTH değildir ve AVP eksikliği nadirdir; kitle etkisi olmayan hipofizitte cerrahi gereksizdir.",
         "C": "YANLIS — Prolaktin 48 ng/mL sap etkisi ve lohusalıkla uyumludur; prolaktinoma bu tabloyu açıklamaz.",
-        "D": "DOGRU — Peripartum dönem, erken ACTH kaybı, AVP eksikliği ve tipik MRG lenfositik hipofiziti gösterir; önce hidrokortizon, sonra desmopressin ve izlem.",
+        "D": "DOĞRU — TEMD: komplikasyonsuz postpartum dönem, ilk kaybedilen aksın ACTH olması ve tipik MR lenfositik hipofiziti destekler; görme alanı defekti yoksa yüksek doz glukokortikoid gerekmez, eksik hormonlar yerine konup izlenir.",
         "E": "YANLIS — Görme alanı ve kraniyal sinir tutulumu olmayan hastada yüksek doz steroid ve biyopsi ilk basamak değildir; spontan gerileme sıktır."
       },
       "etiketler": [
@@ -251,7 +276,12 @@
         "Glukokortikoid replasmanı"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 5)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Bölüm 5: hipofizitte MR'da simetrik büyüme, yoğun homojen kontrast, sap kalınlaşması, nörohipofiz parlak noktasının kaybı; biyopsisiz olası lenfositik hipofizit ölçütleri (komplikasyonsuz gebelik/postpartum, ilk kaybedilen aks ACTH); spontan remisyon olabildiğinden semptomatik ekstrasellar büyüme ya da önemli hipoadrenalizm yoksa izlem; glukokortikoid görme alanı bozukluğu, kraniyal sinir tutulumu ve dirençli baş ağrısında birinci basamak",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'önce hidrokortizon, ardından desmopressin' sırası kaynakta yoktu, şıktan çıkarıldı"
+      }
     },
     {
       "id": "s9",
@@ -281,7 +311,12 @@
         "İnfiltratif hipofiz hastalığı"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 11)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Bölüm 11: LHH tanısı lezyonel doku, BAL ya da BOS'un histolojik ve immünofenotipik incelemesine dayanır; kesin tanı CD1a ve/veya CD207 (langerin) pozitifliğiyle; erişkinde Dİ, deri, akciğer ve kemik tutulumu yaygın; hastaların ~%75'inde aktive edici BRAF ya da MEK mutasyonu",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s10",
@@ -346,7 +381,12 @@
         "Desmopressin"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 8)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Bölüm 8: trifazik yanıtta ilk faz ~6 gün Dİ; ikinci faz 7.–12. günler arası 'antidiüretik' faz (nekrotik aksonlardan depolanmış vazopressin boşalır), hasta aşırı sıvı alırsa uygunsuz ADH ve hiponatremi gelişir; üçüncü fazda Dİ yeniden ortaya çıkar",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'desmopressin kesilir, sıvı kısıtlanır' yönetimi kaynakta faz mekanizmasından (aşırı sıvı → hiponatremi) çıkarım, ayrıca yazılı değil"
+      }
     },
     {
       "id": "s12",
@@ -360,7 +400,7 @@
       },
       "dogru": "C",
       "aciklama_kisa": "Papiller kraniyofarenjiyom erişkinde görülür, genellikle solid ve kalsifikasyonsuzdur ve büyük çoğunluğu BRAF V600E taşır; bu mutasyon BRAF–MEK inhibisyonuyla yüksek yanıt oranı sağlar.",
-      "aciklama_detay": "Kraniyofarenjiyomun iki alt tipi moleküler olarak farklıdır. Adamantinomatöz tip her yaşta (5–15 ve 45–60 yaş pikleri) görülür, CTNNB1 (β-katenin) mutasyonu taşır, ağırlıkla kistik ve kalsifiye olup ıslak keratin içerir. Papiller tip başlıca erişkinlerde görülür, BRAF V600E mutasyonu taşır, solid ve kalsifikasyonsuzdur. Hipotalamik yapışıklık nedeniyle tam rezeksiyon çoğu kez mümkün değildir ve tam rezeksiyonda bile nüks sıktır. Papiller kraniyofarenjiyomda BRAF–MEK inhibitörü kombinasyonuyla (faz 2 çalışmada vemurafenib ve kobimetinib) tümör hacminde belirgin küçülme ve yüksek yanıt oranı gösterilmiştir; bu yaklaşım rezidü ya da nüks tümörde radyoterapiye alternatif ya da ondan önce kullanılabilen bir seçenek olmuştur. Temozolomid agresif hipofiz nöroendokrin tümörlerinin ilacıdır. Kist içi interferon-α ya da aspirasyon monokistik adamantinomatöz tümörde bir seçenektir; solid papiller tümörde yeri yoktur. Klasik sitotoksik kemoterapi kraniyofarenjiyomda genellikle etkisizdir, kabergolinin ise tümör üzerine etkisi yoktur.",
+      "aciklama_detay": "TEMD Hipofiz 2022: adamantinomatöz kraniyofarenjiyom CTNNB1 (β-katenin) somatik mutasyonlarıyla ilişkili ve ağırlıklı kistiktir; papiller tipte ise sıklıkla somatik BRAF V600E mutasyonu bulunur ve bu tümörler iyi sınırlı, kalsifikasyonsuz solid tümörlerdir.\n\nCraniopharyngiomas and Parasellar Masses: subtotal ya da parsiyel rezeksiyon + adjuvan radyoterapi ile total çıkarım benzer uzun dönem tümör kontrolü sağlar. Papiller kraniyofarenjiyomda BRAF V600E'nin saptanması, diğer tedavilere dirençli olgularda mutant BRAF'ı hedefleyen ilaçların önünü açmıştır; BRAF ve MAPK (MEK) inhibitörleri bazı hastalarda tümör hacmini küçültmüştür ve etkinlik büyük çalışmalarda araştırılmaktadır. Kistik tümörde intrakistik tedaviler, sistemik kemoterapi ve interferon-α değişken başarıyla uygulanmıştır.\n\nKaynak notu: Kaynak bölüm BRAF/MEK inhibisyonunu olgu bildirimleriyle desteklenen ve etkinliği hâlâ araştırılan bir seçenek olarak sunar; cerrahi ve radyoterapi yerleşik tedavilerdir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Temozolomid agresif hipofiz nöroendokrin tümörlerinde kullanılır; kraniyofarenjiyomda etkinliği gösterilmemiştir.",
         "B": "YANLIS — Kraniyofarenjiyom dopamin reseptörü aracılı büyüme göstermez; kabergolinin tümör üzerine etkisi yoktur.",
@@ -376,7 +416,12 @@
         "Sellar kitle"
       ],
       "zorluk": "zor",
-      "kaynak": "Brastianos ve ark., N Engl J Med 2023 (papiller kraniyofarenjiyomda BRAF–MEK inhibisyonu, faz 2); TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 4)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Craniopharyngiomas and Parasellar Masses (ClinicalKey, Endocrinology bölüm 11)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Craniopharyngiomas and Parasellar Masses: papiller kraniyofarenjiyomda BRAF V600E saptanması, diğer tedavilere dirençli olgularda mutant BRAF'ı hedefleyen ilaçların önünü açmıştır; BRAF ve MAPK (MEK) inhibitörleri bazı hastalarda tümör hacmini küçültmüştür, etkinlik büyük çalışmalarda araştırılmaktadır. TEMD 2022: papiller tipte sıklıkla somatik BRAF V600E",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; Brastianos 2023 faz 2 çalışması klasörlerde yok, kaynaktan çıkarıldı"
+      }
     },
     {
       "id": "s13",
@@ -406,7 +451,12 @@
         "İzlem"
       ],
       "zorluk": "kolay",
-      "kaynak": "Endocrine Society 2011 hipofiz insidentaloması kılavuzu (Freda ve ark.); TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 3)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Tablo 3.3: cerrahi kriter taşımayan makroinsidentalomada 6 ay sonra MR, görme alanı ve hormonal eksiklik değerlendirmesi; MR'da optik sinire/kiazmaya yakın ya da bası yapan tüm insidentalomalarda görme alanı",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s14",
@@ -436,7 +486,12 @@
         "Nüks izlemi"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022; Endocrine Society 2015 Cushing sendromu tedavi kılavuzu (Nieman ve ark.)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Tabarin A, Corcuff JB. Cushing Disease (ClinicalKey, Endocrinology bölüm 7)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022: remisyon cerrahi sonrası ilk haftada kortizolün <2 µg/dL'ye inmesi. Tabarin (Cushing Disease): hipokortizolemik hastaya hidrokortizon 12–15 mg/m² başlanır ve adrenal yetmezlik eğitimi verilir; aylarca süren halsizlik, eklem ve kas ağrıları çekilme sendromudur (1 yıla dek sürebilir); hipokortizolemide 3 ayda bir sabah kortizolü ile aks izlenir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s15",
@@ -445,17 +500,17 @@
         "A": "PROP1 mutasyonuna bağlı kombine hipofiz hormon eksikliği",
         "B": "İmmün kontrol noktası inhibitörü ilişkili hipofizit",
         "C": "Lenfositik hipofizit",
-        "D": "PIT1'e karşı gelişen paraneoplastik sitotoksik T hücre yanıtı (anti-PIT1 hipofiziti)",
+        "D": "Timomanın tetiklediği paraneoplastik otoimmünite: anti-PIT1 hipofiziti",
         "E": "Germline POU1F1 (PIT1) mutasyonu"
       },
       "dogru": "D",
       "aciklama_kisa": "Erişkin yaşta kazanılmış, yalnızca GH, prolaktin ve TSH eksikliği (PIT1 soyu) ile ACTH ve gonadotropinlerin korunması, özellikle timoma öyküsünde anti-PIT1 hipofizitini düşündürür.",
-      "aciklama_detay": "Anti-PIT1 hipofiziti paraneoplastik bir sendromdur: timoma ya da başka tümörlerde ektopik olarak eksprese edilen PIT1 proteinine karşı gelişen sitotoksik T lenfosit yanıtı, PIT1 soyundan gelen somatotrop, laktotrop ve tirotrop hücreleri hedef alır. Sonuç kazanılmış GH, prolaktin ve TSH eksikliği triadıdır; TPIT soyu (ACTH) ve SF1 soyu (gonadotropinler) korunur. Görüntüleme genellikle normaldir ve baş ağrısı yoktur; tablo altta yatan tümörden yıllar önce ya da sonra çıkabilir. Hipopitüitarizm genellikle geri dönmez; tedavi levotiroksin replasmanı (hidrokortizon gerekmez, ACTH aksı sağlam) ve altta yatan tümörün değerlendirilmesidir; bu hastada timoma nüksü araştırılmalıdır. PROP1 ve POU1F1 mutasyonları konjenitaldir ve çocuklukta büyüme geriliğiyle kendini gösterir; bu hastanın boyu ve ergenliği normaldir. PROP1'de ayrıca gonadotropin ve ileride ACTH eksikliği eklenir. İmmün kontrol noktası inhibitörü öyküsü yoktur; o tabloda en sık ACTH ve TSH eksikliği görülür. Lenfositik hipofizitte ilk kaybedilen aks ACTH'dir ve MRG'de bez büyümesi beklenir.",
+      "aciklama_detay": "TEMD Hipofiz 2022 (Paraneoplastik Pituiter Otoimmunite): Pit-1 ya da POMC/ACTH eksprese eden tümörler anti-Pit-1 ve anti-ACTH yanıtına yol açar. Pit-1, somatotrop, laktotrop ve tirotrop hücrelerin farklılaşmasında rol oynayan bir transkripsiyon faktörüdür; anti-Pit-1 sendromu bu nedenle GH, prolaktin ve TSH'da kombine yetersizlik yapar. Pit-1 hipofiziti en çok timoma ve lenfomada görülür. Başvuruda baş ağrısı olmadan hormon yetersizliği saptanır ve altta yatan kanserden yıllar önce ortaya çıkabilir; görüntüleme genellikle normaldir. Hipopitüitarizm geri dönmez; tedavi altta yatan kanserin tedavisi ve hormon replasmanıdır.\n\nBu hastada ACTH ve gonadotrop akslar sağlam, MR normal, eksiklik yalnız PIT1 soyunda (GH, PRL, TSH) ve öyküde timoma var. Lenfositik hipofizitte ise TEMD'ye göre ilk kaybedilen aks ACTH'dir ve MR'da bez büyümesi beklenir. PROP1 ve POU1F1 (PIT1) mutasyonları doğuştandır; bu hastanın normal boyu, ergenliği ve fertilitesi bununla bağdaşmaz.",
       "secenekAciklamalari": {
         "A": "YANLIS — PROP1 konjenitaldir, çocuklukta büyüme geriliği ve ergenlik gecikmesi yapar; gonadotropin eksikliği de eklenir.",
         "B": "YANLIS — İmmünoterapi öyküsü yoktur; ICI hipofizitinde ACTH eksikliği baskındır, burada ACTH aksı sağlamdır.",
         "C": "YANLIS — Lenfositik hipofizitte ilk kaybedilen aks ACTH'dir ve MRG'de bez büyümesi beklenir.",
-        "D": "DOGRU — Timoma zemininde kazanılmış izole GH, PRL ve TSH eksikliği anti-PIT1 hipofizitidir.",
+        "D": "DOĞRU — TEMD: Pit-1 eksprese eden tümörler (en çok timoma ve lenfoma) anti-Pit-1 yanıtını tetikler; GH, prolaktin ve TSH'da kombine yetersizlik, normal görüntüleme ve geri dönmeyen hipopitüitarizm tipiktir.",
         "E": "YANLIS — POU1F1 mutasyonu aynı hormon paternini yapar ama doğuştandır; normal boy ve erişkin başlangıç bununla bağdaşmaz."
       },
       "etiketler": [
@@ -466,7 +521,12 @@
         "PIT1 soyu"
       ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 5); Yamamoto M, Takahashi Y. Pituitary-Immune Interface. In: The Pituitary. Elsevier; 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022; Pituitary Adenomas and Masses (ClinicalKey)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 (Paraneoplastik Pituiter Otoimmunite): Pit-1 eksprese eden tümörler anti-Pit-1 yanıtına yol açar; anti-Pit-1 sendromu GH, prolaktin ve TSH'da kombine yetersizlik yapar; en çok timoma ve lenfomada; görüntüleme genellikle normal; hipopitüitarizm geri dönmez. Pituitary Adenomas and Masses tablosu: anti-PIT1 hipofiziti timomayla ilişkili, GH, PRL ve TSH eksikliği",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'sitotoksik T hücre yanıtı' mekanizması eldeki kaynaklarda yoktu (TEMD antikordan söz ediyor), şıktan çıkarıldı; Yamamoto bölümü klasörlerde yok"
+      }
     },
     {
       "id": "h1",
