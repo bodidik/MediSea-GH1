@@ -5,6 +5,501 @@
   "topic": "cushing-sendromu",
   "sorular": [
     {
+      "id": "c1",
+      "metin": "Cushing sendromunun TÜM nedenleri birlikte değerlendirildiğinde en sık neden hangisidir?",
+      "secenekler": {
+        "A": "Ekzojen (iyatrojenik) glukokortikoid kullanımı",
+        "B": "Hipofiz kortikotrop adenomu (Cushing hastalığı)",
+        "C": "Kortizol salgılayan adrenal adenom",
+        "D": "Ektopik ACTH sendromu",
+        "E": "Adrenokortikal karsinom"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "CS'nin en sık nedeni ekzojen glukokortikoidtir; endojen CS nadirdir (TEMD 2025).",
+      "aciklama_detay": "Endojen CS'yi araştırmadan önce ilk adım ekzojen glukokortikoid kullanımını (oral, inhaler, eklem içi, topikal) dışlamaktır. TEMD 2025'e göre klinik olarak CS bulguları olan birinde kan kortizolünün çok düşük ya da ölçülemeyecek kadar düşük olması ekzojen glukokortikoid maruziyetini düşündürmelidir.\n\nEndojen CS'nin %65–85'i ACTH bağımlı, %15–35'i ACTH'den bağımsızdır (adrenal kökenli).",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025: ekzojen glukokortikoidlere bağlı iyatrojenik CS nispeten yaygındır ve CS'nin en sık sebebidir; endojen CS çok daha nadirdir. UpToDate: en sık iyatrojenik neden reçeteli prednizon kullanımıdır.",
+        "B": "YANLIS — Endojen nedenler içinde en sıktır, ancak tüm CS içinde iyatrojenik CS'nin gerisindedir.",
+        "C": "YANLIS — Adrenal kökenli CS'nin en sık nedenidir (%55), tüm CS'nin değil.",
+        "D": "YANLIS — ACTH bağımlı CS'nin daha az sık nedenidir.",
+        "E": "YANLIS — Adrenal kökenli CS'nin %35'i; tüm CS içinde nadirdir."
+      },
+      "etiketler": [
+        "Etiyoloji",
+        "İyatrojenik",
+        "Epidemiyoloji"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025); Nieman LK. Causes and pathophysiology of Cushing syndrome. UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.2 ('CS'nin en sık sebebidir'); UpToDate Causes ('by far the most common cause')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c2",
+      "metin": "Klinik olarak Cushing sendromu düşündüren bulguları olan 44 yaşında kadın. Serum kortizolü ölçülemeyecek kadar düşük bulunuyor.\n\nTEMD 2025'e göre ilk düşünülmesi gereken tanı hangisidir?",
+      "secenekler": {
+        "A": "Adrenal karsinoma bağlı Cushing sendromu",
+        "B": "Siklik Cushing hastalığı",
+        "C": "Ekzojen glukokortikoid kullanımına bağlı Cushing sendromu",
+        "D": "Ektopik ACTH sendromu",
+        "E": "Primer adrenal yetmezlik"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Cushingoid görünüm + ölçülemeyecek kadar düşük kortizol = ekzojen glukokortikoid (TEMD 2025).",
+      "aciklama_detay": "Dışarıdan alınan sentetik glukokortikoid (prednizon, deksametazon, inhaler/eklem içi steroid) HPA eksenini baskılar: ACTH ve endojen kortizol düşer, ancak sentetik ilaç Cushing bulgularını oluşturur. Çoğu sentetik steroid kortizol immünölçümünde ölçülmediği için kortizol çok düşük görünür.\n\nBu hastada ayrıntılı ilaç öyküsü (eklem içi, inhaler, topikal, bitkisel ürünler) alınmalıdır. Tedavi kesilirken adrenal yetmezlik riskine dikkat edilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Endojen adrenal CS'de kortizol yüksektir; ACTH baskılanır, kortizol değil.",
+        "B": "YANLIS — Siklik CS'de aktif dönemde kortizol yüksektir; ölçülemeyecek kadar düşük kortizol klinik bulgularla birlikte ekzojen kaynağı düşündürür.",
+        "C": "DOGRU — TEMD 2025 §3.5.1: klinik olarak CS bulguları olan birinde kan kortizolünün çok düşük ya da ölçülemeyecek kadar düşük olması ekzojen glukokortikoid maruziyeti ilişkili CS tanısını akla getirmelidir.",
+        "D": "YANLIS — Ektopik ACTH'de kortizol genellikle çok yüksektir.",
+        "E": "YANLIS — Primer adrenal yetmezlik Cushingoid görünüm yapmaz; tabloyu açıklamaz."
+      },
+      "etiketler": [
+        "Ekzojen glukokortikoid",
+        "Kortizol",
+        "Tanı"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.5.1, 'Serum veya plazma kortizol düzeyi' paragrafının son cümlesi",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c3",
+      "metin": "Cushing sendromu taraması için 1 mg gece deksametazon baskılama testi uygulanıyor.\n\nTEMD 2025'e göre endojen hiperkortizolemiyi dışlatan sabah serum kortizol eşiği hangisidir?",
+      "secenekler": {
+        "A": "5 µg/dL'nin altında olması",
+        "B": "10 µg/dL'nin altında olması",
+        "C": "18 µg/dL'nin altında olması",
+        "D": "Bazal değerin %50'sinin altına inmesi",
+        "E": "1,8 µg/dL'nin altında olması"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "1 mg DST: sabah kortizolü <1,8 µg/dL → endojen hiperkortizolemi dışlanır (TEMD 2025).",
+      "aciklama_detay": "TEMD 2025'e göre bu eşiğin altına baskılanmayan değerler kategorik değil sürekli değişken olarak yorumlanmalıdır; gerçek endojen hiperkortizolemi özellikle 5 µg/dL üzerindeki değerlerle ilişkilidir.\n\nYanlış pozitiflik: deksametazon metabolizmasını hızlandıran durumlar (fenobarbital, karbamazepin), emilim sorunları ve KBG'yi artıran durumlar (gebelik, oral kontraseptif). Yanlış negatiflik: deksametazon yıkımını yavaşlatan flukosetin, simetidin, diltiazem. Duyarlılık %98, özgüllük %81.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — 5 µg/dL, gerçek endojen hiperkortizolemiyle ilişkili değerin eşiğidir; dışlama eşiği değildir.",
+        "B": "YANLIS — Bu değer çok yüksektir; hastaların çoğunu kaçırır.",
+        "C": "YANLIS — 18 µg/dL, ACTH uyarı testinde adrenal yeterlilik eşiğidir; baskılama testiyle ilgisi yoktur.",
+        "D": "YANLIS — %50 baskılanma yüksek doz deksametazon testinin (pitüiter/ektopik ayrımı) ölçütüdür.",
+        "E": "DOGRU — TEMD 2025: gece 23.00 civarı 1 mg deksametazondan sonra sabah 08–09'da ölçülen serum kortizolünün 1,8 µg/dL altında olması endojen hiperkortizolemiyi %99'un üzerinde bir güçle ekarte ettirir."
+      },
+      "etiketler": [
+        "Deksametazon baskılama testi",
+        "Tarama",
+        "Eşik değer"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.5.1, '1 mg Deksametazon Baskılama Testi' ('1.8 μg/dl altında … %99 üstü')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c4",
+      "metin": "Epilepsi nedeniyle uzun süredir karbamazepin kullanan 38 yaşında kadında 1 mg gece deksametazon testinde sabah kortizolü 4,2 µg/dL bulunuyor; Cushing'e özgü bulgu yok.\n\nBu sonucun en olası açıklaması hangisidir?",
+      "secenekler": {
+        "A": "Flukosetin benzeri etkiyle yanlış negatif sonuç",
+        "B": "Karbamazepinin deksametazonun karaciğerdeki yıkımını hızlandırmasına bağlı yanlış pozitif sonuç",
+        "C": "Kortikosteroid bağlayıcı globulinin azalması",
+        "D": "Kesin endojen Cushing sendromu",
+        "E": "Siklik Cushing sendromu"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Karbamazepin/fenobarbital deksametazonu hızlı yıkar → 1 mg DST'de yanlış pozitif (TEMD 2025).",
+      "aciklama_detay": "Deksametazon CYP3A4 ile yıkılır. Enzim indükleyiciler (karbamazepin, fenobarbital, fenitoin, rifampisin) kandaki deksametazonu yetersiz düzeye indirir; kortizol baskılanmaz ve test yanlış pozitif çıkar. Tersine flukosetin, simetidin, diltiazem gibi yıkımı yavaşlatan ilaçlar yanlış negatifliğe yol açar.\n\nGebelik ve oral kontraseptifler KBG'yi artırarak total kortizolü yükseltir ve yanlış pozitifliğe neden olur. Bu hastalarda ilaçtan etkilenmeyen UFC ya da gece tükürük kortizolü tercih edilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Flukosetin, simetidin ve diltiazem deksametazon yıkımını YAVAŞLATIR ve yanlış NEGATİFLİĞE yol açar; karbamazepin tersini yapar.",
+        "B": "DOGRU — TEMD 2025: deksametazon metabolizmasını hızlandıran durumlar (fenobarbital, karbamazepin gibi ilaçların neden olduğu artmış karaciğer metabolizması) 1 mg DST'nin yanlış pozitiflik nedenlerindendir.",
+        "C": "YANLIS — KBG'nin azalması (ör. renal kayıp) yanlış negatifliğe yol açar.",
+        "D": "YANLIS — Klinik bulgu yokken ve enzim indükleyici kullanılırken sonuç tanı koydurmaz; ilaçtan etkilenmeyen bir testle (UFC, gece tükürük kortizolü) doğrulanmalı.",
+        "E": "YANLIS — Siklik CS'yi düşündüren bir öykü yok; açıklama ilaç etkileşimidir."
+      },
+      "etiketler": [
+        "Deksametazon baskılama testi",
+        "İlaç etkileşimi",
+        "Yanlış pozitif"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.5.1, 1 mg DST yanlış pozitiflik/negatiflik nedenleri",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c5",
+      "metin": "Cushing sendromu taramasında testlerin özel durumlara göre seçimiyle ilgili TEMD 2025 önerilerinden hangisi DOĞRUDUR?",
+      "secenekler": {
+        "A": "Vardiyalı çalışanlarda gece tükürük kortizolü ilk tercihtir",
+        "B": "Glomerüler filtrasyon hızı düşük hastada idrar serbest kortizolü tercih edilir",
+        "C": "Siklik Cushing kuşkusunda tek bir 1 mg DST yeterlidir",
+        "D": "Gebelikte tarama idrar serbest kortizolü ile yapılmalıdır",
+        "E": "Oral kontraseptif kullanan kadında 1 mg DST en güvenilir testtir"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Gebelik → UFC; vardiyalı çalışan → DST; siklik CS → tekrarlanan gece tükürük kortizolü; düşük GFR → UFC kullanılmaz (TEMD 2025).",
+      "aciklama_detay": "Testlerin her biri farklı bir fizyolojiye dayanır ve bu yüzden farklı durumlarda bozulur:\n• Gece tükürük kortizolü sirkadiyen ritme dayanır → vardiyalı çalışanda ve ağır diş/dişeti hastalığında uygun değildir. Duyarlılık ve özgüllük %97.\n• UFC 24 saatlik üretimi yansıtır, KBG'den bağımsızdır → düşük GFR ya da belirgin poliüride tercih edilmez; en az 2–3 ayrı günde toplanır.\n• 1 mg DST deksametazon yıkımı ve KBG'den etkilenir → östrojen, gebelik, enzim indükleyicilerde yanılır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2025: uyku-uyanıklık döngüsü bozulan vardiyalı çalışanlarda tükürük kortizolü uygun değildir; deksametazon baskılama testleri öncelikle tercih edilir.",
+        "B": "YANLIS — TEMD 2025: GFR'si düşük ya da belirgin poliürisi olan hastada UFC tercih edilmemelidir.",
+        "C": "YANLIS — Siklik CS'de farklı günlerde ve semptomlar belirginken gece tükürük kortizolü ile tarama önerilir.",
+        "D": "DOGRU — TEMD 2025 §3.5.3 Özel Durumlar: 'Gebelik: İdrar serbest kortizol ölçümü ile CS taraması yapılmalıdır.'",
+        "E": "YANLIS — Östrojen KBG'yi artırır ve DST'yi yanlış pozitif yapar."
+      },
+      "etiketler": [
+        "Tarama testleri",
+        "Özel durumlar",
+        "Gebelik"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.5.1 (UFC, gece tükürük kortizolü) + §3.5.3 'Özel Durumlar'",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c6",
+      "metin": "Morbid obez, kronik alkol kullanımı olan 50 yaşında erkekte 1 mg DST sonrası kortizol 3,1 µg/dL. Hiperkortizolemi bulguları sınırda.\n\nGerçek Cushing sendromunu psödo-Cushing durumundan ayırmak için TEMD 2025'te önerilen test hangisidir?",
+      "secenekler": {
+        "A": "Bilateral inferior petrosal sinüs örneklemesi",
+        "B": "Kombine düşük doz deksametazon baskılama + kortikotropin salgılatıcı hormon (KRH) testi",
+        "C": "Yüksek doz deksametazon baskılama testi",
+        "D": "Sabah 08.00 bazal serum kortizolü",
+        "E": "Hipofiz manyetik rezonans görüntüleme"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Psödo-Cushing (obezite, alkol, depresyon, PKOS) ↔ gerçek CS: kombine düşük doz DST–KRH testi (TEMD 2025).",
+      "aciklama_detay": "Psödo-Cushing durumlarında HPA ekseni fizyolojik olarak uyarılmıştır; kortikotrop hücre deksametazonla baskılanmaya yanıt verir. Kombine testte deksametazon baskısından sonra KRH verilir: psödo-Cushing'de yanıt baskılanmış kalır, Cushing hastalığında kortizol/ACTH yükselir.\n\nTEMD 2025'e göre farklı protokoller, maliyet ve KRH'nin insan/sığır kökenine göre değişen eşik değerler testin uygulanmasını zorlaştırmaktadır. Pratikte altta yatan durum (ör. alkol) düzeltilip testler tekrarlanabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — BIPSS, CS tanısı kesinleştikten sonra ACTH bağımlı CS'nin pitüiter/ektopik ayrımı içindir; psödo-Cushing ayrımı için değil.",
+        "B": "DOGRU — TEMD 2025 'Pseudo-Cushing Sendromu': morbid obezite, kronik psikiyatrik sorunlar, PKOS ve kronik alkolizm HPA eksenini uyarabilir; belirti ve bulguların gerçek CS olmadığını göstermek için kombine düşük doz deksametazon supresyonu–KRH testi uygulanabilir.",
+        "C": "YANLIS — Pitüiter ve ektopik ACTH kaynağını ayırmak için kullanılır.",
+        "D": "YANLIS — TEMD 2025: bazal kortizolün endojen hiperkortizolemi tanısındaki gücü oldukça sınırlıdır.",
+        "E": "YANLIS — Biyokimyasal tanı ve ayırıcı tanı tamamlanmadan görüntüleme yapılmaz; toplumun ~%10'unda rastlantısal mikroadenom vardır."
+      },
+      "etiketler": [
+        "Psödo-Cushing",
+        "Ayırıcı tanı",
+        "Alkol"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.5.1, 'Pseudo-Cushing Sendromu' paragrafı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c7",
+      "metin": "Biyokimyasal olarak Cushing sendromu kesinleşen hastada etiyoloji araştırmasının bir sonraki adımı plazma ACTH ölçümüdür.\n\nTEMD 2025'e göre ACTH'den bağımsız (adrenal kökenli) Cushing sendromu tanısı koyduran ACTH düzeyi hangisidir?",
+      "secenekler": {
+        "A": "20 pg/mL'nin üzerinde",
+        "B": "10–20 pg/mL arasında, kesin tanı koydurur",
+        "C": "Normal referans aralığında",
+        "D": "100 pg/mL'nin üzerinde",
+        "E": "10 pg/mL'nin altında (ya da ölçülemeyecek kadar düşük)"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "ACTH <10 pg/mL → adrenal CS; >20 pg/mL → ACTH bağımlı; 10–20 gri bölge (TEMD 2025).",
+      "aciklama_detay": "Adrenal tümör kortizolü otonom üretir; negatif geri bildirim hipofiz ACTH'sini baskılar. TEMD 2025'e göre hafif adrenal CS formlarında ACTH 10–20 pg/mL arasında seyredebilir.\n\nÖrnek EDTA'lı tüpe alınmalı ve soğuk zincirle laboratuvara iletilmelidir; aksi halde ACTH yıkılır ve yanlış düşük ölçülür. Klinikle uyumsuz sonuçta laboratuvar hatası ya da immünölçüm interferansı düşünülür.\n\nTEMD önerileri bölümünde adrenal görüntülemeye geçiş için daha katı <5 pg/mL eşiği de verilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — 20 pg/mL üzerindeki değerler ACTH BAĞIMLI CS ile uyumludur.",
+        "B": "YANLIS — Bu gri bölgedir: tanı büyük olasılıkla adrenal olsa da ACTH bağımlı CS ayırıcı tanıda akılda tutulmalıdır.",
+        "C": "YANLIS — Normal ACTH kortizol fazlalığıyla birlikte uygunsuzdur ve ACTH bağımlılığa işaret eder.",
+        "D": "YANLIS — Çok yüksek ACTH ektopik kaynağı düşündürür; adrenal CS'de ACTH baskılıdır.",
+        "E": "DOGRU — TEMD 2025: CS tespit edilmiş hastada plazma ACTH'nin ölçülemeyecek kadar düşük ya da 10 pg/mL altında olması ACTH bağımsız CS tanısı koydurur ve adrenal kökeni işaret eder."
+      },
+      "etiketler": [
+        "ACTH",
+        "Etiyoloji",
+        "Adrenal Cushing"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.5.1, 'Kortikotropin (ACTH)' paragrafı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c8",
+      "metin": "ACTH bağımlı Cushing sendromlu bir hastada hipofiz MRG'de 4 mm'lik lezyon görülüyor. Yüksek doz deksametazon testi ve KRH testi sonuçları çelişkili.\n\nPitüiter ve ektopik kaynağı ayırmada TEMD 2025'e göre altın standart test ve tanısal ölçütü hangisidir?",
+      "secenekler": {
+        "A": "Bilateral inferior petrosal sinüs örneklemesi; santral/periferik ACTH gradyanının uyarı öncesi >2, uyarı sonrası >3 olması",
+        "B": "Hipofiz MRG'de lezyon görülmesi tek başına yeterlidir",
+        "C": "Yüksek doz deksametazon testinde %50'den fazla baskılanma",
+        "D": "Bilateral inferior petrosal sinüs örneklemesi; gradyanın uyarı öncesi >1,2 olması",
+        "E": "Ga-68 DOTATATE PET-BT"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "BIPSS: gradyan bazal >2, KRH/desmopresin sonrası >3 → pitüiter (altın standart; TEMD 2025).",
+      "aciklama_detay": "BIPSS'te KRH ya da desmopresin uyarısı öncesi ve sonrası eş zamanlı olarak petrosal sinüslerden (santral) ve antekübital venden (periferik) ACTH ölçülür. Hipofizer kaynakta santral ACTH periferikten belirgin yüksektir.\n\nTEMD 2025'e göre hipofizer CS tanısı netleştiğinde ileri görüntülemeye gerek yoktur. Tanı ektopik CS ise ilk görüntüleme 1–2 mm kesitli BT'dir; ektopik odaklar en sık akciğer ve timustadır.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025: santral-periferik gradyanın uyarılma öncesi 2, sonrası 3'ten fazla olması pitüiter CS için tanısaldır; BIPSS ACTH bağımlı CS ayırıcı tanısında altın standart olup duyarlılığı %97, özgüllüğü %100'dür.",
+        "B": "YANLIS — TEMD 2025: genel popülasyonda hipofiz MRG'de ~%10 rastlantısal mikroadenom vardır; ayrım yapılmadan yalnız görüntülemeyle cerrahi kararı ciddi sorunlara yol açabilir.",
+        "C": "YANLIS — Duyarlılık %84, özgüllük %81; iyi diferansiye ektopik odaklar da baskılanabilir — altın standart değildir.",
+        "D": "YANLIS — Eşik yanlış: TEMD 2025 uyarı öncesi >2, uyarı sonrası >3.",
+        "E": "YANLIS — Ektopik CS tanısı konduktan sonra, konvansiyonel görüntüleme odağı bulamazsa kullanılan bir görüntülemedir; pitüiter/ektopik ayrım testi değildir."
+      },
+      "etiketler": [
+        "BIPSS",
+        "ACTH bağımlı Cushing",
+        "Ayırıcı tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.5.1 'Bilateral Petrosal Sinüs Örneklemesi' + §3.5.2 hipofiz MRG %10 rastlantısal adenom",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c9",
+      "metin": "Kırk iki yaşında erkekte üç ay içinde gelişen belirgin kas güçsüzlüğü, ödem, hipertansiyon ve serum potasyumu 2,6 mEq/L. 24 saatlik idrar serbest kortizolü normalin 12 katı.\n\nHipokaleminin mekanizması için en doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Eşlik eden primer hiperaldosteronizm",
+        "B": "ACTH'nin doğrudan böbrek tübülüne etkisi",
+        "C": "Kortizolün glukokortikoid reseptörü üzerinden insülin salgısını artırması",
+        "D": "Ağır hiperkortizolemide 11β-HSD2 enzimi doygunluğa ulaşır; inaktive edilemeyen kortizol mineralokortikoid reseptörüne bağlanır",
+        "E": "Renal tübüler asidoz"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Hipokalemi = ağır hiperkortizolemi (11β-HSD2 doygunluğu); en sık ektopik ACTH'de (TEMD 2025).",
+      "aciklama_detay": "Normalde böbrek toplayıcı kanalında 11β-HSD2, kortizolü kortizona çevirerek mineralokortikoid reseptörünü aldosterona ayırır. Kortizol üretimi çok arttığında enzim doyar, kortizol MR'yi uyarır: sodyum tutulumu, hipertansiyon, potasyum kaybı ve metabolik alkaloz gelişir.\n\nKısa sürede gelişen ağır tablo, belirgin hipokalemi ve çok yüksek UFC ektopik ACTH sendromunu düşündürmelidir. UpToDate'e göre mifepriston tedavisinde de aynı mekanizmayla (kortizolün MR'yi uyarması) hipokalemi gelişir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Mekanizma aldosteron değil kortizolün mineralokortikoid etkisidir; aldosteron genellikle baskılıdır.",
+        "B": "YANLIS — ACTH'nin tübülde doğrudan potasyum attırıcı bir etkisi yoktur.",
+        "C": "YANLIS — Kortizol insülin direnci yapar; hipokalemiyi açıklamaz.",
+        "D": "DOGRU — TEMD 2025: ağır hiperkortizolemide kortizolü inaktive eden 11β-HSD tip 2 satüre olur; inaktive olamayan kortizol mineralokortikoid reseptörlerine bağlanarak hiperaldosteronizm benzeri hipertansiyon ve/veya hipopotasemi tablosu oluşturur. Bu yüzden hipopotasemi hiperkortizoleminin ağır olduğunun göstergesidir.",
+        "E": "YANLIS — Tabloyla ilgisi yoktur; hipokalemi kortizol fazlalığının derecesini yansıtır."
+      },
+      "etiketler": [
+        "Hipokalemi",
+        "11β-HSD2",
+        "Ektopik ACTH"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025); Nieman LK. Medical therapy of hypercortisolism (Cushing syndrome). UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.4 (11β-HSD2 satürasyonu, 'hipopotaseminin varlığı … ağır'); UpToDate Medical therapy (mifepriston hipokalemisi)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c10",
+      "metin": "Adrenal kökenli Cushing sendromuyla ilgili TEMD 2025 bilgilerinden hangisi DOĞRUDUR?",
+      "secenekler": {
+        "A": "Adrenal adenomlu Cushing'de hirsutizm, Cushing hastalığından daha sıktır",
+        "B": "Adrenal karsinomda klinik tablo genellikle yıllar içinde yavaş gelişir",
+        "C": "Adrenal kökenli Cushing'de ACTH baskılı olduğu için hiperpigmentasyon beklenmez ve DHEAS düşüktür",
+        "D": "Adenomun karşı tarafındaki adrenal korteks hiperplastiktir",
+        "E": "Adrenal kökenli Cushing'lerin çoğu bilateraldir"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Adrenal CS: ACTH ↓ → hiperpigmentasyon yok, DHEAS ↓, hirsutizm az; karşı adrenal atrofik (TEMD 2025).",
+      "aciklama_detay": "Adrenal CS'de en sık neden adenomdur (%55), ardından karsinom (%35); geri kalanı bilateral hiperplazilerdir.\n\nKarsinom ayrıktır: otonom androjen üretebilir, bu yüzden şiddetli hirsutizm ve virilizasyon (ses kalınlaşması, temporal saç dökülmesi, klitoromegali) görülebilir ve tablo 3–6 ayda gelişir. Androjen fazlalığı kataboliği maskeleyebildiği için cilt ve kas atrofisi daha hafif olabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Tersine: adrenal androjenler düşük olduğu için hirsutizm Cushing hastalığına göre daha az sıktır.",
+        "B": "YANLIS — TEMD 2025: karsinomda kortizol fazlalığı bulguları 3–6 ay gibi kısa sürede ortaya çıkar.",
+        "C": "DOGRU — TEMD 2025: hiperpigmentasyon ACTH bağımlı CS'de ACTH yüksekliğiyle paralel görülebilirken adrenal kökenli CS'de ACTH baskılı olduğu için beklenmez; ACTH kontrolündeki DHEAS gibi adrenal androjenlerin de düşük olması beklenir.",
+        "D": "YANLIS — Karşı taraf ve tümör dışı korteks ACTH baskısı nedeniyle atrofiktir.",
+        "E": "YANLIS — TEMD 2025: adrenal CS'nin ~%90'ı unilateral, ~%10'u bilateraldir."
+      },
+      "etiketler": [
+        "Adrenal Cushing",
+        "Hiperpigmentasyon",
+        "DHEAS"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.4 (androjenler, hiperpigmentasyon, karsinom 3–6 ay) + §3.3 (%90 unilateral, tümör dışı korteks atrofisi)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c11",
+      "metin": "Yirmi iki yaşında kadında aşikar ACTH'den bağımsız Cushing sendromu. Adrenal BT'de bezler normal boyutta, hafif lobüle konturlu. Muayenede yüzde ve dudaklarda çok sayıda lentigo; öyküde sol atriyal miksoma operasyonu var.\n\nBu hastalık için doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Primer bilateral makronodüler adrenal hiperplazidir; ARMC5 mutasyonu taranmalıdır",
+        "B": "Tek taraflı adrenalektomi yeterlidir, nüks beklenmez",
+        "C": "Deksametazon kortizolü baskılar; bu bulgu tanıyı dışlar",
+        "D": "Primer pigmente nodüler adrenal hastalıktır; genellikle PRKAR1A inaktive edici mutasyonuna bağlıdır ve tedavisi bilateral adrenalektomidir",
+        "E": "GNAS postzigotik mutasyonu ve McCune-Albright sendromu ile ilişkilidir"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "PPNAD: genç kadın, normal görünümlü bezler, Carney kompleksi (miksoma + lentigo), PRKAR1A → bilateral adrenalektomi (TEMD 2025).",
+      "aciklama_detay": "PPNAD'de nodüller 1 cm'den küçük ve koyu pigmentlidir; bu yüzden kesitsel görüntülemede bezler normal, atrofik ya da hafif nodüler görünebilir (TEMD 2025 §3.5.2).\n\nCarney kompleksi: PPNAD + kardiyak miksoma + lentiginöz cilt lezyonları/mavi nevüs + endokrin tümörler (hipofiz, tiroid, testis). Otozomal dominanttır; indeks hasta ve aile bireyleri PRKAR1A mutasyonu ve Carney bulguları açısından taranmalıdır.\n\nDeksametazona paradoksal kortizol artışı (Liddle testinde) PPNAD'nin tanıya yardımcı bir özelliğidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — PBMAH'de bezler belirgin büyüktür (1–5 cm nodüller), daha ileri yaşta ve erkekte sıktır; bu tablo mikronodülerdir.",
+        "B": "YANLIS — TEMD 2025: PPNAD'de nüks olacağından tek taraflı adrenalektomi önerilmez.",
+        "C": "YANLIS — TEMD 2025: PPNAD'de glukokortikoid reseptör ekspresyonu arttığı için deksametazon paradoksal olarak kortizolü artırabilir.",
+        "D": "DOGRU — TEMD 2025: PPNAD izole ya da Carney kompleksinin bileşeni olarak görülür (kardiyak miksoma, lentiginöz cilt lezyonları, mavi nevüs), genellikle PRKAR1A inaktive edici mutasyonuyla oluşur; seçilecek tedavi bilateral adrenalektomidir, nüks olacağından tek taraflı adrenalektomi önerilmez.",
+        "E": "YANLIS — GNAS postzigotik mutasyonu çocukluk çağı BMAH (c-BMAH) ile ilişkilidir, PPNAD ile değil."
+      },
+      "etiketler": [
+        "PPNAD",
+        "Carney kompleksi",
+        "PRKAR1A"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.3 (PPNAD, Carney, PRKAR1A, paradoksal artış), §3.5.3 (otozomal dominant), §3.6 (bilateral adrenalektomi)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c12",
+      "metin": "Elli sekiz yaşında erkekte hafif Cushing bulguları; BT'de her iki adrenalde 1–4 cm çok sayıda nodül. Kortizolün yemeklerden sonra belirgin yükseldiği, açlıkta ise düşük olduğu saptanıyor.\n\nTEMD 2025'e göre bu tabloyla ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Aberan GİP reseptörüne bağlı besin bağımlı Cushing'dir; KDM1A mutasyonu ile ilişkili olabilir",
+        "B": "ARMC5 germline mutasyonu besin bağımlı Cushing'in en sık nedenidir",
+        "C": "Oktreotid ile uzun süreli tam ve kalıcı kontrol sağlandığından cerrahi gerekmez",
+        "D": "Aberan reseptör araştırmasının tedaviye katkısı yoktur",
+        "E": "Bu tablo PPNAD için tipiktir"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "PBMAH + yemekle yükselen kortizol = aberan GİP reseptörü (KDM1A; ARMC5 değil) — TEMD 2025.",
+      "aciklama_detay": "PBMAH: 5.–6. dekat, erkekte daha sık, bezlerde 1–5 cm nodüller. İki mekanizma vardır: (1) aberan reseptörler (AVP, GİP, LH/hCG, β-adrenerjik, 5-HT4) ve intra-adrenal parakrin ACTH, (2) genetik (ARMC5 germline varyantı sporadik görünen olguların ~%25'inde, ailevi olguların ~%50'sinde; ARMC5 menenjiyomla birliktelik gösterebilir).\n\nTedavi: aberan β-reseptörde propranolol, LH/hCG reseptöründe GnRH agonisti kullanılabilir. Belirgin CS'de (UFC >3 kat, bezler benzer büyüklükte) bilateral, ılımlı CS'de büyük bezin tek taraflı adrenalektomisi düşünülebilir. BMAH'de aldosteron ko-sekresyonu olabileceği için aldosteron/renin oranı bakılmalıdır.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2025: PBMAH'de LH/hCG, adrenalin, AVP, GİP gibi hormonların aberan G protein bağlı reseptörleri cAMP-PKA yolağını uyarır. GİP ilişkili (besin ilişkili) CS KDM1A mutasyonlarıyla ilişkilidir; patojenik ARMC5 varyantı taşıyan hiçbir hastada GİP bağımlı CS görülmemiştir.",
+        "B": "YANLIS — TEMD 2025: ARMC5 varyantı taşıyan hiçbir hastada GİP bağımlı CS görülmemiştir.",
+        "C": "YANLIS — TEMD 2025: oktreotid/pasireotid düzelme sağlasa da etkileri uzun süreli olmadığından cerrahi önerilir.",
+        "D": "YANLIS — TEMD 2025 önerisi: PBMAH'de, yapılabiliyorsa, tedaviye yön vermek için aberan reseptörler araştırılmalıdır.",
+        "E": "YANLIS — PPNAD mikronodülerdir, genç kadınlarda görülür; besin bağımlılık PBMAH'e özgü aberan reseptör örneğidir."
+      },
+      "etiketler": [
+        "PBMAH",
+        "Aberan reseptör",
+        "GİP"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.3 (KDM1A–GİP, ARMC5'te GİP yok), §3.6 (oktreotid kalıcı değil → cerrahi), TEMD önerileri (aberan reseptör)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c13",
+      "metin": "Sağ adrenalde 3,5 cm kortizol salgılayan adenomu olan 46 yaşında kadına laparoskopik sağ adrenalektomi planlanıyor.\n\nAmeliyat sonrası yönetimle ilgili TEMD 2025'e göre en önemli nokta hangisidir?",
+      "secenekler": {
+        "A": "Tek taraflı adrenalektomi sonrası replasman gerekmez",
+        "B": "Karşı adrenal bez baskılı olduğundan ameliyat sırasında ve sonrasında glukokortikoid replasmanı yapılmalıdır",
+        "C": "Ömür boyu glukokortikoid ve mineralokortikoid replasmanı gerekir",
+        "D": "Replasman 1 hafta sonra test yapılmadan kesilir",
+        "E": "Yalnız fludrokortizon yeterlidir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Kortizol salgılayan adenom adrenalektomisi → karşı bez baskılı → glukokortikoid replasmanı (TEMD 2025).",
+      "aciklama_detay": "Kortizol salgılayan adenom yıllarca ACTH'yi baskıladığı için karşı adrenal bez ve tümör dışı korteks atrofiktir. Tümör çıkarılınca ani kortizol yoksunluğu ve adrenal kriz gelişebilir.\n\nTEMD 2025: idame genellikle hidrokortizon 10–12 mg/m²/gün, 2–3 bölünmüş dozda; replasman ortalama 18 ay sürer. Sabah kortizolü 3 ayda bir bakılır; ACTH uyarı testinde bazal ya da uyarılmış kortizol ~18 µg/dL ve üzerindeyse tedavi güvenle kesilir, sabah kortizolü 5 µg/dL altındaysa sürdürülür. 6 cm'den küçük uygun olgularda laparoskopik cerrahi tercih edilir; karsinom şüphesinde laparoskopik yol genelde önerilmez.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Karşı adrenal aylarca baskılı kalır; replasman verilmezse adrenal kriz gelişebilir.",
+        "B": "DOGRU — TEMD 2025: operasyon sırasında ve sonrasında ACTH ve diğer taraf adrenal bez baskı altında olduğundan akut steroid yoksunluğu olmaması için glukokortikoid replasmanı yapılması çok önemlidir; ameliyat günü 150–200 mg hidrokortizon, sonra doz azaltılarak idame.",
+        "C": "YANLIS — Ömür boyu replasman BİLATERAL adrenalektomi içindir; tek tarafta replasman karşı bez toparlanınca kesilir.",
+        "D": "YANLIS — Ortalama süre ~18 aydır; 3 ayda bir sabah kortizolüyle ya da ACTH uyarı testiyle izlenerek kesilir.",
+        "E": "YANLIS — Sorun glukokortikoid eksikliğidir; zona glomeruloza renin-anjiyotensinle çalışmaya devam eder."
+      },
+      "etiketler": [
+        "Adrenalektomi",
+        "Glukokortikoid replasmanı",
+        "Adrenal yetmezlik"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 3: Cushing Sendromu (Türkiye Endokrinoloji ve Metabolizma Derneği, Ankara 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2025 §3.6 (adenom tedavisi, replasman, 18 ay, izlem eşikleri, laparoskopi <6 cm) + TEMD önerileri",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c14",
+      "metin": "Cushing hastalığı (ACTH salgılayan hipofiz adenomu) tanısı BIPSS ile kesinleşmiş, MRG'de sınırları belirgin 6 mm mikroadenomu olan 31 yaşında kadın.\n\nİlk tercih edilecek tedavi hangisidir?",
+      "secenekler": {
+        "A": "Bilateral adrenalektomi",
+        "B": "Hipofiz radyoterapisi",
+        "C": "Osilodrostat ile ömür boyu medikal tedavi",
+        "D": "Mifepriston",
+        "E": "Transsfenoidal mikroadenomektomi"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Cushing hastalığı → ilk tedavi transsfenoidal cerrahi (UpToDate).",
+      "aciklama_detay": "Cerrahinin amacı adenomu çıkarıp normal hipofiz fonksiyonunu korumaktır. Başarılı cerrahiden sonra karşı kortikotrop hücreler baskılı olduğu için geçici adrenal yetmezlik beklenir ve hasta glukokortikoid replasmanı alır; ameliyat sonrası çok düşük kortizol remisyonun göstergesidir.\n\nKalıcı ya da nükseden hastalıkta seçenekler: tekrar cerrahi, radyoterapi, medikal tedavi (steroidogenez inhibitörleri, pasireotid, kabergolin, mifepriston) ve bilateral adrenalektomi.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Kalıcı adrenal yetmezlik ve Nelson sendromu riski vardır; hipofiz cerrahisi başarısız olduğunda ya da hızlı kontrol gerektiğinde düşünülür.",
+        "B": "YANLIS — Etkisi aylar-yıllar içinde ortaya çıkar; cerrahi başarısızlığında ikinci basamaktır.",
+        "C": "YANLIS — Medikal tedavi cerrahi uygun değilse, başarısızsa ya da ameliyat beklenirken kullanılır.",
+        "D": "YANLIS — Glukokortikoid reseptör blokeri; birincil tedavi değildir ve kortizol izlemi yapılamaz.",
+        "E": "DOGRU — UpToDate Overview of treatment: Cushing hastalığında tercih edilen tedavi, sınırları belirgin bir tümör olduğunda transsfenoidal mikroadenomektomidir."
+      },
+      "etiketler": [
+        "Cushing hastalığı",
+        "Transsfenoidal cerrahi",
+        "Tedavi"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Nieman LK. Overview of the treatment of Cushing syndrome. UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Overview of treatment: 'The treatment of choice for Cushing disease … is transsphenoidal microadenomectomy'",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "c15",
+      "metin": "Cushing sendromunun medikal tedavisinde kullanılan ilaçlar ve ilgili özellikleri eşleştirildiğinde hangisi YANLIŞTIR?",
+      "secenekler": {
+        "A": "Ketokonazol — geri dönüşümlü hepatotoksisite; başlamadan önce ve tedavi sırasında karaciğer testleri izlenir",
+        "B": "Osilodrostat — 11β-hidroksilaz (CYP11B1/CYP11B2) inhibitörü",
+        "C": "Pasireotid — en sık yan etkisi hipoglisemidir",
+        "D": "Mifepriston — glukokortikoid reseptör blokeri; kortizol ve ACTH yükseldiği için tedavi izleminde hormon ölçümü kullanılamaz",
+        "E": "Levoketokonazol, ketokonazol, pasireotid, mifepriston ve osilodrostat — QT uzaması"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Pasireotid → HİPERglisemi; ketokonazol → karaciğer; osilodrostat/metirapon → 11β-hidroksilaz; mifepriston → kortizol izlenemez (UpToDate).",
+      "aciklama_detay": "UpToDate'e göre ketokonazol, levoketokonazol, metirapon, osilodrostat ve mitotan kortizol sentezinin bir ya da birkaç basamağını inhibe eden oral ilaçlardır ve kortizolü kontrol etmek için en sık birinci basamakta kullanılır.\n\nPasireotid somatostatin analoğudur; hipofiz kortikotrop adenomuna etki eder. İnsülin ve inkretin salgısını azalttığı için hiperglisemi en sık yan etkisidir. Ayrıca gastrointestinal yan etkiler, adrenal yetmezlik ve QT uzaması görülebilir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU —  Doğru eşleştirme: UpToDate'e göre ketokonazol geri dönüşümlü hepatotoksisite yapabilir; ALT/AST >3 kat olan karaciğer hastalığında kontrendikedir.",
+        "B": "DOGRU —  Doğru eşleştirme: UpToDate'e göre metirapon gibi osilodrostat da 11β-hidroksilaz enzimlerini bloke ederek kortizol ve aldosteron sentezini azaltır.",
+        "C": "YANLIS — UpToDate Medical therapy: pasireotidin en sık yan etkisi HİPERGLİSEMİDİR ve belirgin diyabet şeklinde görülebilir; diyabetik hastalar yakından izlenmeli. Eşleştirme yanlıştır.",
+        "D": "DOGRU —  Doğru eşleştirme: UpToDate Medical therapy, 'Treatment monitoring' bölümü.",
+        "E": "DOGRU —  Doğru eşleştirme: UpToDate bu beş ilacın QT aralığını uzatabileceğini belirtir."
+      },
+      "etiketler": [
+        "Medikal tedavi",
+        "Pasireotid",
+        "Steroidogenez inhibitörleri"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Nieman LK. Medical therapy of hypercortisolism (Cushing syndrome). UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Medical therapy: ketokonazol hepatotoksisitesi, osilodrostat mekanizması, mifepriston izlemi, QT listesi, pasireotid 'most common side effect … hyperglycemia'",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
       "id": "s1",
       "metin": "Altmış bir yaşında erkek hasta, sigara öyküsü mevcut, son 6 haftada hızla ilerleyen proksimal kas güçsüzlüğü, 8 kg kilo kaybı ve şiddetli ödemli hipertansiyonla başvuruyor.\n\nTetkikler:\nSerum K: 2.6 mEq/L ↓↓\nSabah kortizol: 42 mcg/dL ↑↑\nACTH: 210 pg/mL ↑↑↑\nToraks BT: sağ hiler kitle\n\nBu klinik tabloyu en iyi açıklayan tanı hangisidir?",
       "secenekler": {
@@ -32,7 +527,12 @@
         "ACTH Bağımlı"
       ],
       "zorluk": "orta",
-      "kaynak": "Nieman et al. J Clin Endocrinol Metab 2015; Isidori et al. Clin Endocrinol 2015"
+      "kaynak": "Nieman et al. J Clin Endocrinol Metab 2015; Isidori et al. Clin Endocrinol 2015",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Causes and pathophysiology (\"Small-cell carcinomas of the lung are probably the most common cause of biochemical hypercortisolism\") + TEMD 2025 §3.4 (hipokalemi = ağır hiperkortizolemi)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s2",
@@ -92,7 +592,12 @@
         "Moleküler Genetik"
       ],
       "zorluk": "zor",
-      "kaynak": "Beuschlein et al. N Engl J Med 2014; Di Dalmazi et al. J Clin Endocrinol Metab 2014"
+      "kaynak": "Beuschlein et al. N Engl J Med 2014; Di Dalmazi et al. J Clin Endocrinol Metab 2014",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ClinicalKey ACTH-Independent Cushing Syndrome (PRKACA somatik mutasyonu aşikar CS’li adenomların %35–65’i) + TEMD 2025 §3.3 (PKA-C aktive edici mutasyon, ~%45)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s4",
@@ -122,7 +627,12 @@
         "Bilateral Adrenal Hiperplazi"
       ],
       "zorluk": "zor",
-      "kaynak": "Assié et al. N Engl J Med 2013; Espiard & Bertherat Best Pract Res Clin Endocrinol Metab 2015"
+      "kaynak": "Assié et al. N Engl J Med 2013; Espiard & Bertherat Best Pract Res Clin Endocrinol Metab 2015",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate PBMAH (\"ARMC5 pathogenic variants are associated with a more severe phenotype\"; menenjiyomda somatik ARMC5) + TEMD 2025 §3.3 (otozomal dominant)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s5",
