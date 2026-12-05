@@ -1260,3 +1260,6 @@ Kaynak: amiral tirzepatid-genel-profil (Zepbound/Mounjaro monografları, TEMD DM
 
 ## Tur 102 — Kısım 9 (hipertiroidi, Graves) kaynaklarla eşitlendi (5 Ara 2026)
 Kaynak: amiral hipertiroidi, amiodaron, GREAT, KV, yaşlı sayfalarının fark tabloları (TEMD 2025, UpToDate, ATA 2016, ETA 2018). Kitap TEMD'e sadık; 11 değişiklik: remisyon (TEMD ~%50 ↔ UpToDate <%40), ilk test (TRAb ↔ RAIU), RAI–orbitopati steroidi (TEMD risk temelli ↔ UpToDate yalnız CAS ≥3 aktif), amiodaron miks form (ATA/UpToDate birlikte ↔ TEMD/ETA önce tiyonamid), subklinik TSH <0,1 ve 0,1–0,4, fırtınada PTU yüklemesi, preop iyot kanama farkı yok, teprotumumab yalnız ABD onaylı. Taşma yok.
+
+## Tur 103 — Kısım 10 (PPGL) kaynaklarla karşılaştırıldı (5 Ara 2026)
+Kaynak: TEMD Adrenal 2025 (Drive Adrenal bez/AdrenalKilavuz2025.pdf) metni. Kitaptaki TEMD sayılarının hepsi birebir tuttu (triad %40–50, normotansif %15–40, metastaz %10–20, 0,46–0,95/100.000, %78/%31, çocukta %70–80, küme %10–15/%50–60/%5–10, SDHB %40–45, DOTA %93, MIBG %83–100/%53–60, kür 3–8 hf, nüks %1–5, geçici hipoglisemi "nadir", 6 cm). Açık sitedeki feokromositoma sayfası amiral değil, kitaptan geride (ör. postop hipoglisemi %4–43, "Mayo" test seçimi) — kitaba taşınmadı. Tek değişiklik: insidentalomada feokromositoma TEMD 2025 %1–5 eklendi. Taşma riski yok (aynı satır uzunluğu ±15 karakter).
