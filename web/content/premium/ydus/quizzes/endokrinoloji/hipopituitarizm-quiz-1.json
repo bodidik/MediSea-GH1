@@ -5,195 +5,792 @@
   "topic": "hipopituitarizm",
   "sorular": [
     {
-      "id": "s1",
-      "metin": "45 yaşında erkek hasta, 22 mm boyutundaki non-fonksiyonel hipofiz makroadenomu nedeniyle transsfenoidal rezeksiyon geçirdikten 10 gün sonra hafif halsizlik ve yorgunluk şikayetiyle polikliniğe başvuruyor. Postoperatif 10. günde yapılan laboratuvar incelemesinde:\n\n• Sabah 08:00 Serum Kortizolü: 8 µg/dL\n• TSH: 0.7 mIU/L (Referans: 0.4–4.0)\n• Serbest T4: 0.5 ng/dL (Referans: 0.8–1.8, Düşük)\n\nHastalık evresinde kortikotrop aksı değerlendirmek amacıyla hastaya 250 µg Cosyntropin (sentetik ACTH) uyarım testi yapılıyor ve monoklonal immünassay yöntemiyle pik serum kortizol yanıtı 16.5 µg/dL ölçülüyor.\n\nBu hastanın tanısı, test sonuçlarının güvenilirliği ve başlanacak replasman tedavisi için aşağıdakilerden hangisi en doğrudur?",
+      "id": "y1",
+      "metin": "TEMD 2022 Hipofiz Kılavuzu'na göre erişkinde hipofiz yetmezliğinin en sık KLASİK nedeni hangisidir?",
       "secenekler": {
-        "A": "ACTH uyarım testinde pik kortizol yanıtı ≥14.5 µg/dL olduğu için kortikotrop aks tamamen sağlamdır; hastaya derhal Levotiroksin replasmanı başlanmalıdır.",
-        "B": "Hipofiz cerrahisinden sonraki ilk 4–6 hafta içinde yapılan Cosyntropin testi adrenal korteks henüz atrofiye uğramadığı için yalancı normal (false-negative) sonuç verebilir; ayrıca monoklonal yöntemlerde uyarılmış kortizol eşik değeri 14–15 µg/dL'dir.",
-        "C": "Santral hipotiroidizm tanısı doğrulandığından derhal Levotiroksin başlanmalı, kortikotrop aks 6. ayda tekrar değerlendirilmelidir.",
-        "D": "Monoklonal immünassay yöntemi kullanıldığı için pik kortizolün en az 22 µg/dL olması gerekirdi; hasta kesin olarak santral adrenal yetmezliktedir ve Fludrokortizon başlanmalıdır.",
-        "E": "Hastanın hiponatremi ve hiperkalemisi olmayacağı için santral adrenal yetmezlik düşünülmez; TSH seviyesi normal sınırlarda olduğundan tiroid replasmanına gerek yoktur."
+        "A": "Lenfositik hipofizit",
+        "B": "Hipofiz adenomları ve/veya adenomların tedavisine (cerrahi ya da radyoterapi) bağlı hipofiz hasarı",
+        "C": "Kalıtsal transkripsiyon faktörü (PROP1) mutasyonları",
+        "D": "Hemokromatozis",
+        "E": "Pitüiter metastazlar"
       },
       "dogru": "B",
-      "aciklama_kisa": "Pitüiter cerrahi, apopleksi veya travmayı takip eden ilk 4–6 hafta içinde adrenal korteks henüz atrofiye uğramadığı için eksojen ACTH uyarısına normal kortizol yanıtı verebilir (yalancı negatif / false-normal sonuç).",
-      "aciklama_detay": "1. Hipofiz Cerrahisi/Travması Sonrası Test Zamanlaması (Erken Dönem Yalancı Normallik):\nACTH uyarım testi (Cosyntropin testi), endojen ACTH eksikliğine bağlı olarak zamanla gelişen adrenal korteks atrofisi prensibine dayanır. Pitüiter cerrahi, apopleksi veya travmayı takip eden ilk 4–6 hafta içinde adrenal korteks henüz atrofiye uğramadığı için eksojen ACTH uyarısına normal kortizol yanıtı verebilir (yalancı negatif / false-normal sonuç). Bu nedenle cerrahi sonrası kortikotrop aks değerlendirmesi 4–6. haftadan önce yapıldığında test tam güvenilir değildir.\n\n2. Monoklonal ve LC-MS/MS Assay Eşik Değerleri:\nKlasik poliklonal immünassay kitlerinde diğer adrenal steroidlerle çapraz reaksiyon (cross-reactivity) nedeniyle normallik kesim değeri geleneksel olarak ≥18 µg/dL alınmaktaydı. Ancak özgüllüğü yüksek olan monoklonal immünassay veya LC-MS/MS (likit kromatografi-kütle spektrometresi) yöntemlerinde bu çapraz reaksiyonlar olmadığı için uyarılmış pik kortizol kesim değeri 14–15 µg/dL seviyesine düşmektedir.\n\n3. Hormon Replasman Sıralaması (Kritik Klinik Kural):\nSantral adrenal yetmezlik ve santral hipotiroidizm birlikte bulunduğunda, Glukokortikoid tedavisi HER ZAMAN Levotiroksin tedavisinden ÖNCE başlanmalıdır. Tiroid hormonunun glukokortikoid metabolizmasını ve klirensini hızlandırması nedeniyle, kortizol replasmanı yapılmadan verilen Levotiroksin hastayı akut adrenal krize sokabilir.\n\n4. Mineralokortikoid İhtiyacı:\nPrimer adrenal yetmezliğin aksine, sekonder/santral adrenal yetmezlikte Renin-Anjiyotensin-Aldosteron Sistemi (RAAS) korunduğu için aldosteron salgısı devam eder. Dolayısıyla sekonder adrenal yetmezlikte Fludrokortizon (mineralokortikoid) replasmanına gerek yoktur ve hiperkalemi beklenmez.",
-      "etiketler": [
-        "Cosyntropin Testi",
-        "Postoperatif Değerlendirme",
-        "Monoklonal Assay Eşiği",
-        "Glukokortikoid Önce Kuralı"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s2",
-      "metin": "7 yaşında erkek çocuk boy kısalması, büyüme hızında duraklama ve puberte gelişimi olmaması nedeniyle getiriliyor. Yapılan auxolojik ve hormonal değerlendirmede kombine ön hipofiz hormon eksikliği saptanıyor:\n\n• Büyüme Hormonu (GH) eksikliği\n• Santral Hipotiroidizm (düşük serbest T4, inapropriyet normal TSH)\n• Prolaktin (PRL) düşüklüğü\n\nHastanın takibinde adolesan dönemde belirgin Gonadotropin (LH/FSH) eksikliği gelişiyor ve ergenlik gecikmesi belirginleşiyor. İlerleyen erişkin yaşlarda ise tabloya geç başlayan ACTH eksikliği ekleniyor. Beyin MRG'sinde hipofiz bezinin hipoplastik olduğu tespit ediliyor.\n\nBu klinik tablo, hormon eksikliklerinin zamansal gelişimi ve gidişatı dikkate alındığında, altında yatan genetik mutasyon aşağıdakilerden hangisidir?",
-      "secenekler": {
-        "A": "POU1F1 (PIT1) mutasyonu",
-        "B": "TBX19 (TPIT) mutasyonu",
-        "C": "PROP1 mutasyonu",
-        "D": "POMC mutasyonu",
-        "E": "KAL1 (ANOS1) mutasyonu"
+      "aciklama_kisa": "Hipopituitarizmin en sık klasik nedeni: hipofiz adenomu ve tedavisi (cerrahi/RT) — TEMD 2022.",
+      "aciklama_detay": "TEMD 2022 edinsel nedenleri sınıflar: travmatik (adenom cerrahisi, kafa travması, radyoterapi, SAK), neoplastik, vasküler (Sheehan, apopleksi), infeksiyöz, infiltratif/inflamatuvar (hipofizit, sarkoidoz, histiyositoz), fonksiyonel (kritik hastalık, malnütrisyon), ilaçlar ve idiyopatik.\n\nHipopituitarizmde mortalite normal bireylere göre 1,2–2,2 kat artmıştır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Primer hipofizit nadir bir nedendir.",
+        "B": "DOGRU — TEMD 2022 Bölüm 7 özeti: hipofiz yetmezliğinin en sık klasik nedeni hipofiz adenomları ve/veya adenomların tedavisine (cerrahi veya radyoterapi) bağlı hipofiz hasarıdır. Türkiye'deki 773 hastalık çok merkezli çalışmada da ilk sırada fonksiyonsuz adenom/cerrahisi vardı.",
+        "C": "YANLIS — TEMD 2022: erişkinde kalıtsal nedenli hipopituitarizm nadirdir.",
+        "D": "YANLIS — İnfiltratif nedenler arasında yer alır ama nadirdir.",
+        "E": "YANLIS — Neoplastik nedenler arasında nadir bir nedendir."
       },
-      "dogru": "C",
-      "aciklama_kisa": "Otozomal resesif geçişli PROP1 mutasyonları, kombine hipofiz hormon eksikliklerinin en sık saptanan genetik nedenidir.",
-      "aciklama_detay": "Hipofiz genetik mutasyonlarının karşılaştırması:\n• POU1F1 (PIT1): GH, PRL, TSH eksikliği; LH/FSH ve ACTH KORUNUR!\n• PROP1: PIT1 soyu (GH, PRL, TSH) + Gonadotrop (LH/FSH) + GEÇ başlayan ACTH!\n• TBX19 (TPIT): İzole ACTH; neonatal hipoglisemi, nöbet, sarılık\n\n1. PROP1 (Prophet of PIT-1) Mutasyonu Özellikleri:\nOtozomal resesif geçişli PROP1 mutasyonları, kombine hipofiz hormon eksikliklerinin en sık saptanan genetik nedenidir. PROP1, ön hipofiz gelişiminde POU1F1 (PIT1) transkripsiyon faktörünün aktivasyonundan sorumludur. Bu nedenle PROP1 mutasyonunda hem PIT1-bağımlı hücresel soyların ürünleri (GH, PRL ve TSH) hem de ek olarak gonadotropik (FSH/LH) hücreler etkilenir. En karakteristik klinik özelliklerinden biri, ACTH eksikliğinin erken çocuklukta olmaması, ancak ilerleyen yaşlarda (adolesan veya erişkin dönemde) geç başlayan (late-onset) bir şekilde tabloya eklenmesidir.\n\n2. Çeldiricilerin Analizi:\n• POU1F1 (PIT1) Mutasyonu (A Şıkkı): Sadece PIT1 soyundan köken alan GH, PRL ve TSH eksikliğine yol açar. Gonadotrop (FSH/LH) ve Kortikotrop (ACTH) aksları tamamen korunur.\n• TBX19 / TPIT Mutasyonu (B Şıkkı): Kortikotrop hücre diferansiyasyonundan sorumludur. Otozomal resesif mutasyonları neonatal dönemde izole ACTH eksikliğine (neonatal hipoglisemi, nöbetler ve kolestatik sarılık) neden olur.\n• POMC Mutasyonu (D Şıkkı): İzole ACTH eksikliği, kızıl saç (red hair) ve erken çocukluk çağı obezitesi ile karakterizedir.\n• KAL1 / ANOS1 Mutasyonu (E Şıkkı): X'e bağlı kalıtılan Kallmann Sendromu nedenidir; anosmin-1 eksikliğine bağlı izole hipogonadotropik hipogonadizm, anosmi/hiposmi, renal agenezis ve senkinezi ile seyreder.",
       "etiketler": [
-        "PROP1",
-        "Kombine Hipofiz Hormon Eksikliği",
-        "POU1F1 / PIT1",
-        "TPIT",
-        "Genetik Etiyoloji"
+        "Etiyoloji",
+        "Hipofiz adenomu"
       ],
-      "zorluk": "zor"
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 ÖZET ('en sık klasik nedeni hipofiz adenomları ve/veya adenomların tedavisi') + Türkiye 773 hasta çalışması",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
     },
     {
-      "id": "s3",
-      "metin": "Metastatik melanom tanısıyla ipilimumab (anti-CTLA-4 monoklonal antikoru) tedavisi alan 62 yaşındaki erkek hasta, tedavinin 8. haftasında şiddetli baş ağrısı, aşırı halsizlik, iştahsızlık ve postural hipotansiyon ile acil servise başvuruyor.\n\nLaboratuvar incelemesinde:\n\n• Sabah Kortizolü: 1.5 µg/dL\n• ACTH: 4 pg/mL (Düşük)\n• Serbest T4: 0.4 ng/dL, TSH: 0.3 mIU/L\n• Serum Sodyumu: 131 mEq/L\n\nHipofiz MRG'sinde simetrik, hafif homojen bez büyümesi ve sapta hafif kalınlaşma izleniyor.\n\nBu hastada İmmün Kontrol Noktası İnhibitörü (ICI) ilişkili hipofizit tanısı düşünüldüğünde, klinik gidişat, hormonal tutulum ve ayırıcı tanı açısından aşağıdakilerden hangisi en doğrudur?",
+      "id": "y2",
+      "metin": "Kırk sekiz yaşında kadın; halsizlik, soğuk intoleransı, iştahsızlık ve koltuk altı-pubik kıllarda azalma. 18 yıl önceki son doğumunda yoğun kanama olduğunu ve sonrasında hiç emziremediğini söylüyor.\n\nEn olası tanı ve TEMD 2022'ye göre Türkiye'deki önemi hangisidir?",
       "secenekler": {
-        "A": "Lenfositik hipofizitin aksine, ICI ilişkili hipofizitte Santral Diabetes Insipidus (vazopressin / ADH eksikliği) gelişimi son derece nadirdir (<%2–3); hastada belirgin poliüri/polidipsi bulunması öncelikle pituiter metastaz olasılığını akla getirmelidir.",
-        "B": "ICI ilişkili hipofizit sıklıkla geçici bir tablo olup yüksek doz glukokortikoid tedavisi sonrasında kortikotrop aks %90 oranında tamamen iyileşir.",
-        "C": "Klasik primer lenfositik hipofizitte olduğu gibi, ICI hipofizitinde de vakaların %50'sinden fazlasında belirgin Santral Diabetes Insipidus tabloya eşlik eder.",
-        "D": "Anti-CTLA-4 tedavisine bağlı hipofizitte en sık etkilenen aks izole somatotrop aksı olup, kortikotrop hücreler hasardan tamamen korunur.",
-        "E": "Anti-PIT-1 antikor düzeyinin pozitif bulunması ICI hipofiziti tanısını kesinleştirir."
-      },
-      "dogru": "A",
-      "aciklama_kisa": "Bu tablonun en belirgin ve patognomonik ayrımı, primer lenfositik hipofizitte Santral Diabetes Insipidus (DI) oranı >%50 iken, ICI ilişkili hipofizitlerde DI gelişiminin son derece nadir olmasıdır (<%2–3).",
-      "aciklama_detay": "Hipofizit türleri ve DI (AVP) tutulumu:\n• Primer Lenfositik Hipofizit: Nörohipofiz ve sap tutulumu belirgin; Santral DI oranı YÜKSEK (>%50)\n• ICI İlişkili Hipofizit (Anti-CTLA-4): Ön hipofiz (kortikotrop / gonadotrop); Santral DI son derece NADİR (<%2-3); DI varlığı = METASTAZ ŞÜPHESİ!\n\n1. ICI Hipofiziti ve Arka Hipofiz (DI) Ayırıcı Nüansı:\nKanser immünoterapisinde kullanılan CTLA-4 (ipilimumab) ve PD-1/PD-L1 (pembrolizumab, nivolumab) blokörleri ön hipofizde otoimmün harabiyete yol açar. Bu tablonun en belirgin ve patognomonik ayrımı, primer lenfositik hipofizitte Santral Diabetes Insipidus (DI) oranı >%50 iken, ICI ilişkili hipofizitlerde DI gelişiminin son derece nadir olmasıdır (<%2–3). Dolayısıyla, ICI tedavisi alan bir kanser hastasında DI saptanırsa, öncelikli olarak pituiter / sellar metastaz ekarte edilmelidir.\n\n2. Hormonal Tutulum ve Kalıcılık:\nICI hipofiziti öncelikle kortikotrop ve gonadotrop hücreleri etkiler. Glukokortikoid tedavisi ile kitle etkisi ve baş ağrısı düzelse bile, oluşan sekonder adrenal yetmezlik sıklıkla kalıcıdır (permanent AI) ve ömür boyu idame glukokortikoid replasmanı gerektirir.\n\n3. Çeldirici Bilgiler:\n• Anti-PIT-1 antikorları, PIT-1 eksprese eden timoma veya nöroendokrin tümörlerin paraneoplastik bir sendromu olarak gelişir ve kazanılmış izole GH, PRL ve TSH eksikliğine yol açar.",
-      "etiketler": [
-        "ICI Hipofiziti",
-        "Anti-CTLA-4",
-        "Santral Diabetes Insipidus",
-        "Lenfositik Hipofizit"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s4",
-      "metin": "Craniopharyngioma nedeniyle cerrahi ve radyoterapi öyküsü olan 38 yaşındaki kadın hasta;\n\n• Santral Adrenal Yetersizlik (idame Hidrokortizon alan)\n• Santral Hipotiroidizm (idame Levotiroksin alan)\n• Santral Hipogonadizm (oral kombine östrojen-progesteron alan)\n\ntanılarıyla takip edilmektedir. Hasta yorgunluk, efor kapasitesinde azalma ve abdominal yağ kütlesinde artış şikayetleriyle Erişkin Büyüme Hormonu Eksikliği (aGHD) açısından değerlendirilmektedir. Laboratuvar incelemesinde serum IGF-1 seviyesi yaş ve cinsiyete göre referans aralığın belirgin altında saptanıyor.\n\nBu hastanın aGHD tanısal yaklaşımı ve uygulanacak replasman tedavisi ile diğer hormonlar arasındaki kompleks etkileşimler hakkında aşağıdakilerden hangisi kesinlikle doğrudur?",
-      "secenekler": {
-        "A": "Hastanın aGHD tanısını kesinleştirmek için mutlaka İnsülin Tolerans Testi (ITT) veya Glukagon Uyarım Testi yapılmalıdır.",
-        "B": "Üç ön hipofiz aks eksikliği ve düşük serum IGF-1 varlığında dinamik uyarım testi yapılmasına gerek yoktur; aGHD tanısı kesindir.",
-        "C": "Hastaya rhGH replasmanı başlandığında 11β-HSD1 enzim aktivitesi artacağı için idame Hidrokortizon dozunu %50 azaltmak gerekir.",
-        "D": "Oral östrojen kullanımı karaciğerde IGF-1 üretimini artırdığı için, rhGH başlandığında beklenenden daha düşük doz rhGH yeterli olacaktır.",
-        "E": "Levotiroksin tedavisi altında olan bu hastada rhGH tedavisi başlandığında serbest T4 seviyeleri artacağı için Levotiroksin dozu düşürülmelidir."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "Bilinen hipotalamopitüiter hastalığı olan bir hastada 3 veya daha fazla ön hipofiz hormon eksikliği (panhipopitüitarizm) VE düşük serum IGF-1 seviyesi varlığında test yapılmasına GEREK YOKTUR.",
-      "aciklama_detay": "1. aGHD Tanısında Dinamik Test Gerekçesi ve İstisnası:\nErişkinlerde Büyüme Hormonu Eksikliği (aGHD) tanısı sıklıkla provokatif dinamik uyarım testleri (ITT, Glukagon, Macimorelin veya GHRH-Arjinin) gerektirir. Ancak bilinen hipotalamopitüiter hastalığı olan bir hastada 3 veya daha fazla ön hipofiz hormon eksikliği (panhipopitüitarizm) VE düşük serum IGF-1 seviyesi varlığında test yapılmasına GEREK YOKTUR. Bu tablonun aGHD açısından pozitif prediktif değeri %96–100'dür.\n\n2. Hormon-Hormon Etkileşim Dinamikleri:\n• rhGH ve Glukokortikoid Etkileşimi: Büyüme hormonu, inaktif kortizonu aktif kortizola dönüştüren 11β-HSD1 (11-beta-hidroksisteroid dehidrogenaz tip 1) enzimini inhibe eder / baskılar. Bu nedenle rhGH tedavisi başlandığında kortizol metabolizması değişir ve kortizol seviyeleri düşebilir; hastaların hidrokortizon doz ihtiyacı artabilir veya sınırda kortikotrop rezervi olanlarda adrenal yetmezlik açığa çıkabilir.\n• rhGH ve Oral Östrojen Etkileşimi: Oral östrojen (transdermalden farklı olarak) karaciğerden ilk geçiş etkisine uğrayarak karaciğerde IGF-1 üretimini baskılar. Bu nedenle oral östrojen kullanan kadın hastalarda hedef IGF-1 düzeyine ulaşabilmek için %30–50 daha yüksek rhGH dozları gerekir. Hastanın oral östrojenden transdermal östrojene geçmesi durumunda ise rhGH dozu azaltılmalıdır.\n• rhGH ve Tiroid Hormonu Etkileşimi: rhGH tedavisi periferik T4'ün T3'e dönüşümünü etkiler ve serbest T4 seviyelerini düşürebilir. Bu nedenle rhGH başlandıktan sonra serbest T4 takibi yapılmalı ve gerekirse Levotiroksin dozu artırılmalıdır.",
-      "etiketler": [
-        "Erişkin GH Eksikliği",
-        "Dinamik Test İstisnası",
-        "11β-HSD1",
-        "Oral Östrojen ve rhGH"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s5",
-      "metin": "54 yaşında erkek hasta, kronik bel ağrısı nedeniyle 3 yıldır yüksek doz oral morfin (günlük Morfin Miligram Eşdeğeri [MME]: 120 mg/gün) kullanmaktadır. Hasta son 6 aydır artan belirgin halsizlik, yorgunluk, erektil disfonksiyon, libido kaybı ve kas kütlesinde azalma şikayetleriyle başvuruyor.\n\nYapılan laboratuvar incelemesinde:\n\n• Sabah 08:00 Serum Kortizolü: 4.2 µg/dL (Düşük)\n• ACTH: 11 pg/mL (İnapropriyet Düşük/Normal)\n• Total Testosteron: 110 ng/dL (Referans: 300–1000, Düşük)\n• LH: 1.8 mIU/mL (Düşük/Normal)\n• Serum Prolaktin: 38 ng/mL (Referans: 4–18, Hafif Yüksek)\n• TSH ve Serbest T4: Normal sınırlarda\n\nOpioidlerin hipotalamo-hipofizer akslar üzerindeki mekanizması, risk faktörleri ve klinik etkileri dikkate alındığında aşağıdakilerden hangisi en doğrudur?",
-      "secenekler": {
-        "A": "Opioidler hipofiz düzeyinde doğrudan ACTH ve LH salgılayan hücreleri tahrip ederek kalıcı yapısal hasara yol açarlar; bu nedenle ilaç kesilse dahi akslar iyileşmez.",
-        "B": "Opioidler hipotalamik seviyede CRH salınımını ve pulsatif GnRH salgılanmasını inhibe ederler; ayrıca tuberoinfundibuler dopamin salınımını azaltarak prolaktin yüksekliğine neden olurlar.",
-        "C": "Opioid ilişkili adrenal yetmezlik riski kullanılan günlük MME dozundan bağımsızdır; kısa etkili opioidler uzun etkili formülasyonlara göre daha yüksek oranda hipogonadizme yol açar.",
-        "D": "Opioidlerin hipotalamo-hipofizer-adrenal (HPA) aksı üzerindeki baskılayıcı etkisi primer adrenal yetmezliğe yol açtığı için hastalarda belirgin hiperpigmentasyon ve hiperkalemi beklenir.",
-        "E": "Hiperprolaktinemi varlığı nedeniyle hastaya derhal yüksek doz kabergolin başlanmalı ve opioid tedavisine doz artırılarak devam edilmelidir."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "Opioidler temel olarak hipotalamik düzeyde CRH (kortikotropin salıverici hormon) salınımını inhibe ederek ACTH ve kortizol düzeylerini düşürürler.",
-      "aciklama_detay": "1. Opioidlerin Hipotalamik ve Hipofizer Etki Mekanizmaları:\n• Gonadotrop Aks (HPG): Opioidler hipotalamusta Mu-opioid reseptörleri üzerinden pulsatif GnRH salınımını baskılar; ikincil olarak hipofizden LH (ve daha az oranda FSH) salgılanması azalır ve sekonder hipogonadizm gelişir.\n• Kortikotrop Aks (HPA): Opioidler temel olarak hipotalamik düzeyde CRH (kortikotropin salıverici hormon) salınımını inhibe ederek ACTH ve kortizol düzeylerini düşürürler.\n• Laktotrop Aks (PRL): Opioidler tuberoinfundibuler dopaminerjik nöronlardan dopamin salınımını azaltarak laktotrop hücreler üzerindeki tonik baskıyı kaldırır ve hafif-orta düzeyde hiperprolaktinemiye (sıklıkla < 100 ng/mL) yol açarlar.\n\n2. Doz ve Formülasyon İlişkisi:\n• Opioid ilişkili endokrinopati riski günlük MME dozu ve kumülatif maruziyet ile doğrudan ilişkilidir (MME'deki her 10 mg'lık artış androjen eksikliği riskini 1.16 kat artırır).\n• Uzun etkili opioidler, kısa etkili olanlara kıyasla belirgin şekilde daha yüksek oranda hipogonadizm riski taşırlar (OR 3.4).\n\n3. Çeldiricilerin Analizi:\n• A Şıkkı Yanlıştır: Opioidler yapısal yıkım yapmaz; nöroendokrin sinyal iletimini fonksiyonel olarak baskılarlar.\n• C Şıkkı Yanlıştır: Doz bağımlıdır ve uzun etkili formülasyonlar daha yüksek risk taşır.\n• D Şıkkı Yanlıştır: Tablo santral (sekonder) adrenal yetmezliktir; RAAS korunduğu için hiperkalemi ve ACTH düşük olduğu için hiperpigmentasyon görülmez.\n• E Şıkkı Yanlıştır: Opioid ilişkili hiperprolaktinemi dopamin azalmasına sekonderdir; öncelikli yaklaşım mümkünse opioidin kesilmesi/dozunun azaltılmasıdır.",
-      "etiketler": [
-        "Opioid İlişkili Endokrinopati",
-        "Santral Adrenal Yetmezlik",
-        "Sekonder Hipogonadizm",
-        "Hiperprolaktinemi"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s6",
-      "metin": "61 yaşında erkek hasta, metastatik akciğer kanseri nedeniyle Pembrolizumab (anti-PD-1 monoklonal antikoru) tedavisi almaktadır. Tedavinin 27. haftasında hastada aniden gelişen şiddetli halsizlik, bulantı, iştahsızlık, kilo kaybı ve hafif konfüzyon ortaya çıkıyor.\n\nLaboratuvar ve Görüntüleme İncelemesi:\n\n• Serum Sodyumu: 127 mEq/L (Hiponatremi)\n• Sabah 08:00 Serum Kortizolü: 1.2 µg/dL (Ağır Düşük)\n• ACTH: 3 pg/mL (Düşük)\n• TSH: 1.8 mIU/L, Serbest T4: 1.1 ng/dL (Normal)\n• Testosteron: 380 ng/dL (Normal)\n• Kontrastlı Hipofiz MRG: Tamamen normal hipofiz morfolojisi ve sapı (Büyüme veya kitle saptanmadı).\n\nAnti-PD-1 / Anti-PD-L1 ve Anti-CTLA-4 (Ipilimumab) moleküllerinin yol açtığı hipofizit tablolarının karşılaştırılması ve yönetimi açısından aşağıdakilerden hangisi kesinlikle doğrudur?",
-      "secenekler": {
-        "A": "Anti-PD-1/PD-L1 ajanlarına bağlı hipofizit, anti-CTLA-4 ajanlarına göre daha erken (ortalama 10. hafta) ortaya çıkar ve sıklıkla MRG'de belirgin kitle etkisi ve optik kiyazma basısı ile seyreder.",
-        "B": "Anti-PD-1/PD-L1 ilişkili hipofizit sıklıkla izole ACTH eksikliği (santral adrenal yetmezlik) şeklinde klinik verir ve hastaların önemli bir kısmında MRG tamamen normal izlenebilir.",
-        "C": "ICI ilişkili hipofiziti olan bu hastada tümör progresyonunu önlemek amacıyla yüksek doz sistemik glukokortikoid (örneğin 1 mg/kg/gün prednizolon) verilmelidir; bu yaklaşım genel sağkalımı artırır.",
-        "D": "Hastada saptanan hiponatreminin temel nedeni uygunsuz ADH salınımı sendromu (SIADH) olup, hastaya su kısıtlaması yapılmalı ve glukokortikoid replasmanından kaçınılmalıdır.",
-        "E": "Anti-CTLA-4 tedavisi alan hastalarda santral diabetes insipidus görülme oranı %60'ın üzerindedir."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "Anti-PD-1/PD-L1 ajanları sıklıkla izole ACTH eksikliği (santral adrenal yetmezlik) ile klinik verir.",
-      "aciklama_detay": "Anti-CTLA-4 ile Anti-PD-1 / Anti-PD-L1 hipofiziti karşılaştırması:\n• Anti-CTLA-4 (Ipilimumab): Sıklık daha yüksek (%5.6); başlangıç erken (ort. 10.5 hafta); baş ağrısı / MRG değişikliği belirgin (%81); hormonal tablo panhipopitüitarizm\n• Anti-PD-1 / PD-L1: Sıklık daha düşük (%0.5-1.1); başlangıç geç (ort. 27 hafta); MRG değişikliği seyrek (%18) / sıklıkla normal; hormonal tablo İZOLE ACTH EKSİKLİĞİ\n\n1. Anti-PD-1 / Anti-PD-L1 vs Anti-CTLA-4 Hipofizit Farkları:\n• Ortaya Çıkış Zamanı: Anti-CTLA-4 (ipilimumab) hipofiziti tedavinin erken evrelerinde (ortalama 10.5 hafta) çıkarken, Anti-PD-1 (pembrolizumab, nivolumab) veya Anti-PD-L1 hipofiziti çok daha geç (ortalama 27–28. hafta) ortaya çıkar.\n• Hormonal Tutulum: Anti-PD-1/PD-L1 ajanları sıklıkla izole ACTH eksikliği (santral adrenal yetmezlik) ile klinik verir. Diğer akslar (tiroid, gonad) sıklıkla korunur.\n• Görüntüleme Bulguları: Anti-CTLA-4 hipofizitinde hastaların %81'inde MRG'de büyüme/parankim değişikliği görülürken, Anti-PD-1/PD-L1 hipofizitinde hastaların yaklaşık %80'inde MRG tamamen normaldir.\n\n2. Yüksek Doz Steroid ve Sağkalım Meselesi:\n• Ciddi nörolojik komplikasyon (şiddetli kitle etkisi, görme alanı kaybı) yoksa, ICI hipofizitinde yüksek doz immünosüpresif glukokortikoid verilmesi ÖNERİLMEZ.\n• Çalışmalar, melanoma hastalarında yüksek doz glukokortikoid kullanımının (>7.5 mg/gün prednizolon eşdeğeri) hipofizit iyileşme oranını artırmadığını, aksine kanser genel sağkalımını belirgin şekilde düşürdüğünü (Hazard Ratio: 0.24, P=0.002) göstermiştir. Fizyolojik doz replasmanı yeterlidir.\n\n3. Çeldirici Bilgiler:\n• D Şıkkı Yanlıştır: Hiponatremi, kortizol eksikliğinin ADH üzerindeki tonik inhibitör etkisini kaybetmesinden kaynaklanır; fizyolojik glukokortikoid replasmanı ile hızla düzelir.\n• E Şıkkı Yanlıştır: ICI ilişkili hipofizitlerde Santral DI (vazopressin eksikliği) gelişim oranı <%2–3 kadar son derece düşüktür.",
-      "etiketler": [
-        "ICI Hipofiziti",
-        "Anti-PD-1 / PD-L1",
-        "İzole ACTH Eksikliği",
-        "Yüksek Doz Steroid ve Sağkalım"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s7",
-      "metin": "32 yaşında kadın hasta, şizofreni tanısıyla 2 yıldır oral Risperidon (4 mg/gün) kullanmaktadır. Hasta son 8 aydır sekonder amenore ve belirgin galaktore şikayetleriyle başvuruyor.\n\nLaboratuvar ve Klinik İnceleme:\n\n• Serum Prolaktin: 88 ng/mL (Referans: 4–25)\n• TSH: 1.4 mIU/L, Serbest T4: 1.2 ng/dL (Normal)\n• B-hCG: Negatif\n• Karaciğer ve Böbrek Fonksiyon Testleri: Normal\n\nHastanın psikiyatristi, geçmişte yaşanan ağır psikotik ataklar ve hastaneye yatış öyküsü nedeniyle Risperidon tedavisinin kesilmesinin veya başka bir antipsikotiğe geçilmesinin yüksek relaps riski taşıdığını belirtiyor.\n\nAntipsikotik ilişkili hiperprolaktinemi patofizyolojisi, ilaç sınıfları ve tedavi stratejileri düşünüldüğünde aşağıdakilerden hangisi en doğrudur?",
-      "secenekler": {
-        "A": "Risperidon kullanımı varlığında serum prolaktin düzeyi <100 ng/mL olduğu için başka bir tetkik yapılmasına gerek yoktur; tümör olasılığı tamamen dışlanmıştır.",
-        "B": "Antipsikotik ilacın kesilemediği veya değiştirilemediği bu vakada, tedaviye parsiyel D2 reseptör agonisti olan Aripiprazol eklenmesi prolaktin düzeylerini anlamlı şekilde düşürür ve normoprolaktinemi sağlayabilir.",
-        "C": "Antipsikotik ilişkili hiperprolaktinemide ilk tercih her zaman yüksek doz Kabergolin veya Bromokriptin tedavisidir; bu ilaçların psikoz tablosunu alevlendirme riski yoktur.",
-        "D": "Aripiprazol, Ketiapin ve Olanzapin en yüksek oranda hiperprolaktinemiye yol açan tipik antipsikotik ajanlardır.",
-        "E": "Antipsikotik kesildikten sonra serum prolaktin düzeyinin normale dönmesi için depo (long-acting injectable) formülasyonlarda 72 saat beklemek yeterlidir."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "Antipsikotik tedavinin kesilmesi veya değiştirilmesi psikotik relaps riski nedeniyle mümkün değilse, tedaviye Aripiprazol (parsiyel dopamin D2 agonisti) eklenmesi randomize kontrollü çalışmalarda ve meta-analizlerde prolaktin seviyelerini belirgin şekilde düşürmüş ve normoprolaktinemi sağlamıştır.",
-      "aciklama_detay": "1. Antipsikotikler ve Prolaktin Yüksekliği:\n• Antipsikotikler, hipofizdeki laktotrop hücrelerin D2 dopamin reseptörlerini bloke ederek hiperprolaktinemiye yol açarlar.\n• En yüksek oran ve derecede hiperprolaktinemi yapan ajanlar: Tipik antipsikotikler, Risperidon, Paliperidon, Amisülprid ve Sülpirid'dir.\n• Prolaktin Düzeyini Artırmayan / İhmal Edilebilir Düzeyde Artıran Ajanlar: Aripiprazol, Klozapin, Ketiapin, Asenapin ve Ziprasidon.\n\n2. İlaç Değiştirilemeyen Durumlarda Güncel Yaklaşım (Aripiprazole Add-on Therapy):\n• Antipsikotik tedavinin kesilmesi veya değiştirilmesi psikotik relaps riski nedeniyle mümkün değilse, tedaviye Aripiprazol (parsiyel dopamin D2 agonisti) eklenmesi randomize kontrollü çalışmalarda ve meta-analizlerde prolaktin seviyelerini belirgin şekilde düşürmüş ve normoprolaktinemi sağlamıştır.\n• Bir diğer alternatif ise dopaminerjik tonusu artıran Metformin eklenmesidir (daha hafif bir prolaktin düşüşü sağlar).\n\n3. Çeldirici Bilgiler:\n• A Şıkkı Yanlıştır: İlaç ilişkili prolaktin yüksekliği sıklıkla <100 ng/mL olsa da, kitle/sap basısı veya prolaktinoma olasılığını kesin olarak dışlamaz; diğer nedenler ekarte edilmeli, ilaç kesilemiyorsa sellar MRG çekilmelidir.\n• C Şıkkı Yanlıştır: Klasik dopamin agonistleri (Kabergolin) psikotik semptomları alevlendirebileceği için psikiyatrik hastalarda dikkatle ve öncelikle Aripiprazol add-on stratejisinden sonra düşünülmelidir.\n• E Şıkkı Yanlıştır: Oral ilaçlarda 72 saat yeterliyken, depo (long-acting) enjektabl antipsikotiklerde prolaktin yüksekliği ilaç kesildikten sonra 6 haftaya kadar devam edebilir.",
-      "etiketler": [
-        "İlaç İlişkili Hiperprolaktinemi",
-        "Risperidon",
-        "Aripiprazol Add-on",
-        "Antipsikotikler"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s8",
-      "metin": "Poliaknik ve onkolojik tedaviler alan farklı hastaların ilaç ilişkili endokrin bozuklukları değerlendirilmektedir:\n\n• Hasta 1: Kutanöz T-hücreli lenfoma nedeniyle Bexarotene (Retinoid X Reseptör [RXR] ligandı) tedavisi alan hastanın 4. haftada belirgin santral hipotiroidizm (düşük fT4, inapropriyet düşük/normal TSH) geliştirdiği saptanıyor.\n• Hasta 2: Kansere bağlı anoreksi ve kilo kaybı nedeniyle Megestrol Asetat alan hastanın ilacı aniden kesmesi sonrasında hipotansiyon, bulantı ve ağır halsizlik ile akut adrenal yetmezlik tablosuna girdiği görülüyor.\n• Hasta 3: Epilepsi tanısıyla Karbamazepin tedavisi altındaki hastada serum sodyumunun 124 mEq/L (SIADH tablosu) olduğu tespit ediliyor.\n\nBu ilaçların hipotalamo-hipofizer fonksiyonlar üzerindeki etki mekanizmaları dikkate alındığında aşağıdakilerden hangisi yanlıştır?",
-      "secenekler": {
-        "A": "Bexarotene, hipofiz tirotrop hücrelerinde Retinoid X Reseptörlerini (RXR) aktifleyerek TSH gen transkripsiyonunu doğrudan inhibe eder ve hastaların %90'ından fazlasında santral hipotiroidizme yol açar.",
-        "B": "Megestrol asetat ve Medroksiprogesteron asetat (MPA) intrinsik glukokortikoid agonist aktiviteye sahiptir; kronik kullanımda HPA aksını baskılayarak ilaç kesildiğinde veya stres anında akut adrenal krize neden olabilirler.",
-        "C": "Antidepresanlar arasında SIADH ve hiponatremi riski en yüksek olan grup SSRI'lar (özellikle citalopram, escitalopram) iken; Bupropion ve Levomilnasipran SIADH riski taşımayan ajanlardır.",
-        "D": "Yüksek doz Glukokortikoid kullanımı (örneğin Deksametazon ≥0.5 mg/gün veya Prednizolon ≥30 mg/gün) hipotalamik TRH salınımını inhibe ederek TSH düzeylerinde baskılanmaya ve santral hipotiroidizm benzeri tabloya yol açabilir.",
-        "E": "Antiepileptik ilaçlardan Karbamazepin ve Okskarbazepin, hipofizden oksitosin salınımını aşırı uyararak primer olarak hiperprolaktinemiye ve makroprolaktinoma gelişimine neden olurlar."
-      },
-      "dogru": "E",
-      "aciklama_kisa": "Karbamazepin ve Okskarbazepin hiperprolaktinemi veya prolaktinoma yapmazlar; bu antiepileptiklerin en karakteristik endokrin yan etkisi SIADH ve buna bağlı hiponatremidir.",
-      "aciklama_detay": "1. E Şıkkının Yanlışlığı ve Karbamazepin Etkisi:\n• Karbamazepin ve Okskarbazepin hiperprolaktinemi veya prolaktinoma yapmazlar.\n• Bu antiepileptiklerin en karakteristik endokrin yan etkisi SIADH (Uygunsuz ADH Salınımı Sendromu) ve buna bağlı HİPONATREMİdir (Karbamazepin alanlarda %5–31, Okskarbazepin alanlarda %23 oranında görülür). Mekanizmada hipotalamik osmoreseptör duyarlılık değişimi ve renal tübüler ADH yanıt artışı rol oynar.\n\n2. Diğer Şıkların Doğruluğu ve Eğitsel Değeri:\n• A Şıkkı Doğrudur (Bexarotene & TSH): Bexarotene bir RXR-selektif retinoiddir. Tirotrop hücrelerde TSH-beta geni transkripsiyonunu doğrudan baskılar ve vakaların %92'sinde santral hipotiroidizm geliştirir.\n• B Şıkkı Doğrudur (Megestrol / MPA & Adrenal Aks): Megestrol asetat ve yüksek doz MPA progestin olmalarının yanı sıra glukokortikoid reseptör agonisti etki gösterirler. Kullanım sırasında Cushingoid özellikler yapabilirken, endojen HPA aksını (ACTH/kortizol) baskıladıkları için ilacın aniden kesilmesi veya stres durumunda semptomatik sekonder adrenal yetmezliğe yol açarlar.\n• C Şıkkı Doğrudur (Antidepresanlar & SIADH): SSRI'lar (özellikle citalopram/escitalopram) ve mirtazapin en sık SIADH yapan antidepresanlardır. Bupropion, levomilnasipran ve amoksapin ise SIADH riski ile ilişkili bulunmamıştır.\n• D Şıkkı Doğrudur (Glukokortikoidler & TSH): Yüksek doz glukokortikoidler hipotalamik TRH salınımını ve mRNA ekspresyonunu baskılayarak serum TSH seviyelerini düşürürler.",
-      "etiketler": [
-        "Bexarotene",
-        "Megestrol Asetat",
-        "SIADH",
-        "Antiepileptikler",
-        "İlaç İlişkili Santral Hipotiroidizm"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s9",
-      "metin": "67 yaşında erkek hasta, sella içi non-fonksiyonel hipofiz makroadenomu nedeniyle geçirdiği transsfenoidal cerrahiden 6 hafta sonra genel poliklinik kontrolüne çağrılıyor. Yapılan biyokimyasal değerlendirmesinde:\n\n• Açlık Sabah Kortizolü (08:00): 2.5 µg/dL (Santral Adrenal Yetersizlik)\n• Serbest T4 (fT4): 0.4 ng/dL, TSH: 0.3 mIU/L (Santral Hipotiroidizm)\n\nHastaya öncelikle oral Hidrokortizon (günlük 20 mg: sabah uyanınca 15 mg, öğleden sonra 14:00'te 5 mg) replasmanı başlanıyor. Hidrokortizon tedavisinin 2. gününde reçeteye oral Levotiroksin (50 µg/gün) ekleniyor.\n\nHidrokortizon tedavisinin 5. gününde hastanın eşi; hastanın halsizlik ve sersemlik hissinin gerilediğini ve tansiyon değerlerinin normale döndüğünü, ancak aniden başlayan günde yaklaşık 5 litreyi bulan aşırı idrara çıkma (poliüri) ve şiddetli su içme isteği (polidipsi, noktüri x4) geliştirdiğini bildiriyor.\n\nLaboratuvar İncelemesinde:\n\n• Serum Sodyumu: 144 mEq/L\n• Eş Zamanlı İdrar Osmolalitesi: 150 mOsm/kg (Hipotonik idrar)\n\nBu hastada Hidrokortizon replasmanının ardından aniden ortaya çıkan poliürinin fizyopatolojik mekanizması, biyokimyasal takibi ve tedavi yönetimi ile ilgili aşağıdakilerden hangisi en doğrudur?",
-      "secenekler": {
-        "A": "Hidrokortizon replasmanı 11β-HSD1 enzimini uyararak endojen kortizol yıkımını hızlandırır ve psödo-diabetes insipidus tablosu oluşturur; tedavide Hidrokortizon kesilip Deksametazon'a geçilmelidir.",
-        "B": "Hidrokortizon replasmanı tübüler düzeyde Na⁺/K⁺-ATPaz aktivitesini artırarak ozmotik diüreze neden olur; Hidrokortizon dozu yarıya indirilip serum TSH düzeyi normale gelene kadar Desmopressin verilmemelidir.",
-        "C": "Yaşlı hastalarda Levotiroksin başlangıcı tübüler AVP reseptör duyarlılığını baskılayarak poliüriye yol açar; takipte serum TSH düzeyi >1.0 mIU/L tutulacak şekilde Levotiroksin dozu hızla artırılmalıdır.",
-        "D": "Glukokortikoid eksikliğinin düzeltilmesi kan basıncını ve renal kan akımını artırırken, parsiyel vazopressin (AVP) salınımını baskılayarak önceden var olan subklinik Arginin Vazopressin Eksikliğinin (Santral Diabetes Insipidus) maskesini kaldırır (unmasking); hastaya Hidrokortizonun yanı sıra Desmopressin (dDAVP) tedavisi eklenmelidir.",
-        "E": "Gelişen tablo sekonder adrenal yetmezlikte aldosteron eksikliğine bağlı gelişen renal tuz kaybı sendromudur; hastaya derhal Fludrokortizon replasmanı başlanmalı ve sıvı kısıtlaması uygulanmalıdır."
+        "A": "Lenfositik hipofizit; tipik olarak doğumdan yıllar sonra ortaya çıkar",
+        "B": "Primer hipotiroidi; Türkiye'de nadirdir",
+        "C": "Primer adrenal yetmezlik; hiperpigmentasyon beklenir",
+        "D": "Sheehan sendromu; Türkiye'de kadınlarda hipofiz yetmezliğinin en sık nedenlerinden biridir",
+        "E": "Erken menopoz; hormonal değerlendirme gerekmez"
       },
       "dogru": "D",
-      "aciklama_kisa": "Hidrokortizon tedavisi ile kortizol eksikliği düzeltildiğinde, kan basıncı ve renal kan akımı normale döner. Bu durum, parsiyel AVP eksikliği olan hastalarda endojen vazopressin salınımını baskılayarak önceden gizli/subklinik kalan Arginin Vazopressin Eksikliğinin (Santral DI) belirgin poliüri ve polidipsi ile aniden ortaya çıkmasına (\"unmasking\") neden olur.",
-      "aciklama_detay": "1. Arginin Vazopressin Eksikliğinin Maskesinin Kalkması (\"Unmasking\" AVP-D / Central Diabetes Insipidus)\n• Fizyopatolojik Mekanizma: Kortizol eksikliği döneminde renal kan akımı ve sistemik kan basıncı düşüktür; ayrıca glukokortikoidlerin yokluğu ADH salınımı üzerindeki inhibitör kontrolün kalkmasına yol açarak sınırlı miktardaki AVP'nin retansiyonunu artırabilir.\n• Replasman Sonrası Değişim: Hidrokortizon tedavisi ile kortizol eksikliği düzeltildiğinde, kan basıncı ve renal kan akımı normale döner. Bu durum, parsiyel AVP eksikliği olan hastalarda endojen vazopressin salınımını baskılayarak önceden gizli/subklinik kalan Arginin Vazopressin Eksikliğinin (Santral DI) belirgin poliüri ve polidipsi ile aniden ortaya çıkmasına (\"unmasking\") neden olur.\n• Tedavi Yönetimi: Bu hastalar hem Hidrokortizon hem de eksikliği ortaya çıkan AVP replasmanı için Desmopressin (dDAVP) ile tedavi edilmelidir.\n\n2. Aks Replasman Sıralaması (Kortikotrop vs. Tirotrop)\n• Kritik Kural: Santral adrenal yetmezlik ve santral hipotiroidizm birlikte bulunduğunda, Glukokortikoid tedavisi HER ZAMAN Levotiroksin tedavisinden ÖNCE başlanmalıdır.\n• Gerekçe: Levotiroksinin tek başına veya glukokortikoidden önce verilmesi, karaciğerde kortizol klirensini hızlandırarak hastada mevcut olan kısıtlı kortizol havuzunu tüketir ve akut adrenal krizi tetikleyebilir.\n\n3. Yaşlı Hastalarda (>65 Yaş) Hormon Replasmanı ve Biyokimyasal İzlem Nüansları\n• Glukokortikoid Dozlaması: Yaşlı bireylerde metabolik klirensin azalması ve doku 11β-HSD1 ekspresyonunun artması nedeniyle fizyolojik glukokortikoid ihtiyacı genç erişkinlere kıyasla daha düşüktür. Aşırı replasman kemik kaybı ve metabolik bozukluklara yol açabileceğinden en düşük etkili dozlar (örneğin günlük 15-20 mg Hidrokortizon) tercih edilir. Son doz, uyku bozukluklarını önlemek adına yatmadan en az 6 saat önce verilmelidir.\n• Levotiroksin ve TSH İzlemi: Santral hipotiroidizm tedavisinde serum TSH düzeyi replasmanın yeterliliğini değerlendirmede KULLANILAMAZ. Doz titrasyonu serum Serbest T4 (fT4) düzeyine göre yapılır.\n• Yaşlılarda fT4 Hedefi: Genç erişkinlerde fT4'ün normal aralığın orta-üst kısmında tutulması önerilirken, 60-65 yaş üstü hastalarda atriyal fibrilasyon ve kemik kırığı riskini önlemek için düşük dozla (0.25-0.5 µg/kg/gün) başlanıp fT4'ün normal aralığın alt yarısında tutulması hedeflenir. Levotiroksin alan hipopitüiter hastaların %80'inden fazlasında TSH seviyesi < 0.5 mIU/L'dir; TSH'nin > 1.0 mIU/L olması yetersiz replasmana işaret eder.\n\n4. Mineralokortikoid (Aldosteron) İhtiyacı\n• Sekonder (santral) adrenal yetmezlikte Renin-Anjiyotensin-Aldosteron Sistemi (RAAS) korunduğu için aldosteron üretimi devam eder. Dolayısıyla Fludrokortizon (mineralokortikoid) replasmanına gerek yoktur ve primer adrenal yetmezliğin aksine hiperkalemi beklenmez.",
+      "aciklama_kisa": "Doğumda kanama + emzirememe + yıllar sonra hipopituitarizm = Sheehan; Türkiye'de kadınlarda en sık nedenlerden (TEMD 2022).",
+      "aciklama_detay": "Gebelikte hipofiz büyür ve kanlanması artar; doğum sonu masif kanama ve hipotansiyon bezin iskemik nekrozuna yol açar. İlk ipucu çoğu kez emzirememedir (PRL eksikliği); ardından amenore, kıl kaybı ve yıllar içinde santral hipotiroidi ve adrenal yetmezlik gelişir.\n\nTEMD 2022 riskli hastalar listesinde 'doğum sırasında aşırı kanama ve/veya laktasyon olmaması hikâyesi' açıkça yer alır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Lenfositik hipofizit gebeliğin sonunda ya da doğumdan kısa süre sonra görülür; doğum kanaması ve emzirememe öyküsü Sheehan'ı gösterir.",
+        "B": "YANLIS — Kıl kaybı ve emzirememe ön hipofiz yetmezliğini düşündürür; primer hipotiroidi tabloyu açıklamaz.",
+        "C": "YANLIS — Hastada solukluk ve kıl kaybı gibi santral bulgular var; primer adrenal yetmezlik doğum öyküsüyle ilişkili değildir.",
+        "D": "DOGRU — TEMD 2022: ülkemizde kadın hastalarda Sheehan sendromu halen hipofiz yetmezliğinin en sık nedenlerinden biridir; obstetrik hikaye ve laktasyon durumu dikkatle sorgulanmalıdır. Türkiye çalışmasında Sheehan ikinci sırada yer aldı. PRL eksikliği doğum sonrası laktasyon yetmezliğine yol açar.",
+        "E": "YANLIS — Emzirememe ve çoklu aks belirtileri hipofiz yetmezliğini düşündürür; değerlendirme gerekir."
+      },
       "etiketler": [
-        "AVP Eksikliğinin Maskesinin Kalkması",
-        "Santral Diabetes Insipidus",
-        "Glukokortikoid Önce Kuralı",
-        "Yaşlıda Hormon Replasmanı"
+        "Sheehan sendromu",
+        "Laktasyon",
+        "Türkiye"
       ],
-      "zorluk": "zor"
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 (Sheehan ülkemizde en sık nedenlerden; Türkiye çalışmasında 2. sıra; PRL eksikliği → laktasyon yetmezliği)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y3",
+      "metin": "Trafik kazası sonrası bilinç kaybıyla yoğun bakımda yatmış 26 yaşında erkek, 1 yıl sonra halsizlik ve libido kaybıyla başvuruyor.\n\nTravmatik beyin hasarına bağlı hipopituitarizm için TEMD 2022 bilgisi hangisidir?",
+      "secenekler": {
+        "A": "Kronik dönemde %10–20 oranında hipopituitarizm gelişir; en sık GH, FSH/LH ve ACTH eksikliği görülür",
+        "B": "Hipopituitarizm yalnız ilk 48 saatte gelişir, sonra risk yoktur",
+        "C": "En sık görülen eksiklik prolaktin eksikliğidir",
+        "D": "Spora bağlı tekrarlayan kafa travması hipofiz yetmezliği yapmaz",
+        "E": "Kafa travmasında eksiklikler her zaman GH → FSH/LH → TSH → ACTH sırasıyla gelişir"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "TBH sonrası kronik dönemde %10–20 hipopituitarizm; en sık GH, FSH/LH, ACTH; boksörlerde de (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre travmatik beyin hasarına bağlı hipopituitarizm insidansı 31/100.000/yıl olarak hesaplanmıştır; bu yüzden travma, hipofiz yetmezliğinin sık nedenlerinden biri kabul edilmektedir. Hipofiz adenom cerrahisi de artık 'travmatik nedenler' arasında sınıflanır.\n\nŞuur kaybına ya da hastaneye yatışa yol açan kafa travması öyküsü olan hasta, hipofiz yetmezliği açısından riskli kabul edilip değerlendirilmelidir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: travmatik beyin hasarı sonrası kronik dönemde (olaydan en erken 6 ay–1 yıl sonra) %10–20 oranında hipopituitarizm geliştiği gösterilmiştir ve en sık GH, FSH/LH ve ACTH eksikliği bildirilmiştir.",
+        "B": "YANLIS — TEMD 2022 kronik dönemde (6 ay–1 yıl sonra) gelişen hipopituitarizmden söz eder.",
+        "C": "YANLIS — En sık GH, FSH/LH ve ACTH eksikliği bildirilmiştir.",
+        "D": "YANLIS — TEMD 2022: Türkiye'den yapılan çalışmalarda boksör ve kickboksörlerde anlamlı oranda hipopituitarizm gösterilmiştir.",
+        "E": "YANLIS — TEMD 2022: kafa travmasında izole eksiklikler daha sıktır ve ACTH eksikliği erken görülebilir."
+      },
+      "etiketler": [
+        "Travmatik beyin hasarı",
+        "GH eksikliği",
+        "Etiyoloji"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7, edinsel nedenler paragrafı (%10–20, 6 ay–1 yıl, GH/FSH-LH/ACTH, boksörler) ve klinik özellikler",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y4",
+      "metin": "Büyüyen fonksiyonsuz makroadenomun basısına bağlı hipopituitarizmde hormon eksikliklerinin zaman içinde ortaya çıkış sırası genellikle hangisidir?",
+      "secenekler": {
+        "A": "ACTH → TSH → FSH/LH → GH",
+        "B": "TSH → ACTH → GH → FSH/LH",
+        "C": "Prolaktin → GH → ACTH → TSH",
+        "D": "FSH/LH → ACTH → GH → TSH",
+        "E": "GH → FSH/LH → TSH → ACTH"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Bası sırası: GH → FSH/LH → TSH → ACTH. Lenfositik hipofizit ve kafa travmasında ACTH erken eksilebilir (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre bu sıralamanın istisnaları önemlidir: lenfositik hipofizitte ACTH ya da TSH ilk eksilen hormonlar olabilir; kafa travmasında izole eksiklikler sıktır ve ACTH eksikliği erken görülebilir.\n\nFonksiyonsuz adenomlarda en sık eksiklik GH (%61–100), ardından FSH/LH, ACTH ve TSH'dir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu sıralama basıya uymaz; ACTH genellikle en son etkilenir. Lenfositik hipofizitte ACTH ya da TSH ilk eksilen olabilir.",
+        "B": "YANLIS — Bası sırasına uymaz.",
+        "C": "YANLIS — Basıda sap etkisiyle PRL çoğu kez hafif YÜKSELİR; ilk eksilen hormon değildir.",
+        "D": "YANLIS — GH genellikle ilk etkilenen hormondur.",
+        "E": "DOGRU — TEMD 2022: hipofiz kompresyonuna bağlı gelişen hipopituitarizmde hormon yetmezliği sıralaması zaman içinde genellikle GH, FSH, LH, TSH ve ACTH şeklindedir."
+      },
+      "etiketler": [
+        "Hormon eksikliği sırası",
+        "Makroadenom"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'Klinik Özellikler' (GH, FSH, LH, TSH, ACTH sırası; lenfositik hipofizit istisnası)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y5",
+      "metin": "TEMD 2022'ye göre hipopituitarizmin erişkinde genellikle EN ERKEN klinik belirtisi hangisidir?",
+      "secenekler": {
+        "A": "Adrenal kriz",
+        "B": "Poliüri-polidipsi",
+        "C": "Hipogonadizm",
+        "D": "Hiperpigmentasyon",
+        "E": "Büyüme geriliği"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Erişkinde ilk belirti hipogonadizm; çocukta büyüme geriliği (TEMD 2022).",
+      "aciklama_detay": "Gonadotropin eksikliği kadında oligo/amenore, meme atrofisi ve infertilite; erkekte erektil disfonksiyon, libido kaybı, kas kitlesi ve sekonder kıllanmada azalma yapar; her iki cinste kemik mineral yoğunluğu azalır.\n\nTEMD 2022: hiperprolaktinemi de hipogonadizm nedenidir; gonadal hormonlar ölçülürken PRL de ölçülmelidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — ACTH eksikliği basıya bağlı hipopituitarizmde genellikle en son gelişir; apopleksi gibi akut durumlar dışında ilk belirti değildir.",
+        "B": "YANLIS — Diabetes insipidus adenomlarda nadirdir; ön hipofiz yetmezliğinin ilk belirtisi değildir.",
+        "C": "DOGRU — TEMD 2022: çocukluk çağında hipopituitarizme bağlı başvuru nedeni genellikle büyüme geriliği iken, erişkinde genellikle hipogonadizm en erken klinik belirtidir.",
+        "D": "YANLIS — Santral yetmezlikte ACTH düşük olduğu için hiperpigmentasyon olmaz; aksine solukluk görülür.",
+        "E": "YANLIS — Çocuklarda tipik başvuru nedenidir; erişkinde epifizler kapalıdır."
+      },
+      "etiketler": [
+        "Hipogonadizm",
+        "Klinik"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'Klinik Özellikler' ('erişkinde ise genellikle hipogonadizm en erken klinik belirtidir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y6",
+      "metin": "Halsizlik ve iştahsızlıkla başvuran hastada Na 128 mEq/L, K 6,1 mEq/L, sabah kortizolü 2,1 µg/dL.\n\nTEMD 2022'ye göre bu elektrolit tablosu en çok hangisini düşündürür?",
+      "secenekler": {
+        "A": "Santral (sekonder) adrenal yetmezlik; hiperkalemi bunun tipik bulgusudur",
+        "B": "Primer adrenal yetmezlik; çünkü sekonder yetmezlikte aldosteron korunur ve hiperkalemi beklenmez",
+        "C": "Uygunsuz ADH sendromu; potasyum yüksekliği SIADH'nin tipik bulgusudur",
+        "D": "Santral hipotiroidi",
+        "E": "Hipofiz apopleksisi"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Hiponatremi + HİPERkalemi = primer adrenal yetmezlik; santral yetmezlikte aldosteron korunur (TEMD 2022).",
+      "aciklama_detay": "Zona glomeruloza renin-anjiyotensin sistemiyle çalışır, ACTH'den bağımsızdır. Bu yüzden:\n• Primer adrenal yetmezlik: kortizol + aldosteron eksik → hiponatremi, hiperkalemi, hiperpigmentasyon (ACTH yüksek).\n• Sekonder (santral): yalnız kortizol eksik → hiponatremi olabilir (kortizol eksikliği AVP'yi artırır), potasyum normal, solukluk.\n\nTEMD 2022: sekonder adrenal yetmezlik tedavisinde fludrokortizon gerekmez.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: sekonder yetmezlikte aldosteron eksikliği olmadığı için hiperkalemi beklenmez.",
+        "B": "DOGRU — TEMD 2022: mineralokortikoid sentezi ACTH ile regüle edilmediği için sekonder adrenal yetmezlikte aldosteron eksikliği görülmez; hiponatremi ile birlikte hiperkalemi olması primer adrenal yetmezliği düşündürmelidir.",
+        "C": "YANLIS — SIADH'de potasyum normaldir; hiperkalemi mineralokortikoid eksikliğine işaret eder.",
+        "D": "YANLIS — Hipotiroidi hiponatremi yapabilir ama hiperkalemiyi ve bu düzeyde düşük kortizolü açıklamaz.",
+        "E": "YANLIS — Apopleksi ACTH eksikliği yapar; hiperkalemi santral nedeni değil primer adrenal nedeni düşündürür."
+      },
+      "etiketler": [
+        "Adrenal yetmezlik",
+        "Hiperkalemi",
+        "Ayırıcı tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7, ACTH eksikliği kronik bulguları dipnotu (aldosteron eksikliği görülmez; hiperkalemi primer AY'yi düşündürür)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y7",
+      "metin": "Santral hipotiroidi (TSH eksikliği) tanısı TEMD 2022'ye göre nasıl konur?",
+      "secenekler": {
+        "A": "TRH uyarı testi her hastada zorunludur",
+        "B": "Yalnız TSH ölçümü yeterlidir; TSH normalse tanı dışlanır",
+        "C": "TSH'nin belirgin yüksek (>20 mIU/L) olması gerekir",
+        "D": "Anti-TPO pozitifliği gerekir",
+        "E": "Serbest T4 düşükken TSH'nin düşük, uygunsuz olarak normal ya da hafif yüksek bulunmasıyla"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Santral hipotiroidi: sT4 ↓ + TSH düşük/uygunsuz normal/hafif ↑ (biyoinaktif TSH); uyarı testi gerekmez (TEMD 2022).",
+      "aciklama_detay": "Santral hipotiroidide TSH immünölçümde normal ya da hafif yüksek görünebilir, çünkü salgılanan TSH'nin biyolojik aktivitesi azalmıştır. Bu yüzden yalnız TSH ile tarama yapılan hastada santral hipotiroidi kaçar; hipofiz hastalığı olanlarda sT4 mutlaka ölçülmelidir.\n\nTEMD 2022 genel ilkesi: santral eksikliklerde hem hipofiz hem hedef bez hormonu düşük ya da uyumsuz bulunur.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: rutin pratikte TSH ve gonadotropin eksikliği tanısında stimülasyon testleri (istisnalar dışında) artık kullanılmamaktadır.",
+        "B": "YANLIS — Santral hipotiroidide TSH normal olabilir; tanı sT4 ile birlikte yorumla konur.",
+        "C": "YANLIS — Belirgin yüksek TSH primer hipotiroidiyi gösterir.",
+        "D": "YANLIS — Anti-TPO otoimmün primer tiroid hastalığının belirtecidir.",
+        "E": "DOGRU — TEMD 2022: sT4 düzeyi düşük iken TSH düzeyi düşük, uyumsuz olarak normal veya hafif yüksek ise TSH eksikliği tanısı konulur. TSH ve gonadotropin eksikliğinde bazal hormonların eşzamanlı ölçümü tanı için çoğunlukla yeterlidir."
+      },
+      "etiketler": [
+        "Santral hipotiroidi",
+        "TSH",
+        "Tanı"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'Hipofiz hormon eksikliklerinin tanı kriterleri' (TSH eksikliği) + stimülasyon testlerinin kullanılmadığı paragraf",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y8",
+      "metin": "Santral hipotiroidisi olan ve levotiroksin kullanan hastanın doz ayarı TEMD 2022'ye göre neye göre yapılır?",
+      "secenekler": {
+        "A": "TSH'nin 0,5–2,5 mIU/L arasında tutulmasına göre",
+        "B": "TSH'nin tamamen baskılanmasına göre",
+        "C": "Serbest T3'ün alt sınırda tutulmasına göre",
+        "D": "Serbest T4'ün referans aralığının üst yarısında tutulmasına göre",
+        "E": "Yalnız kalp hızına göre; laboratuvar izlemi gerekmez"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Santral hipotiroidide L-T4 izlemi sT4 ile (üst yarı); TSH kullanılmaz (TEMD 2022).",
+      "aciklama_detay": "Primer hipotiroidide TSH en duyarlı izlem belirtecidir; santral hipotiroidide ise hipofiz TSH üretemediği için TSH tedaviyle ilgisiz kalır. Bu yüzden izlemde sT4 kullanılır; doz ayarlarken klinik bulgular ve yaş da dikkate alınır.\n\nEksik hormonlarda replasman sırası da önemlidir: ACTH eksikliği varsa önce glukokortikoid başlanır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: santral hipotiroidide TSH izlem kriteri olarak kullanılamaz.",
+        "B": "YANLIS — TSH zaten hipofiz kaynaklı olarak düşüktür; baskılanma hedefi yoktur.",
+        "C": "YANLIS — Kılavuz hedefi sT4'tür (üst yarı).",
+        "D": "DOGRU — TEMD 2022: santral hipotiroidide TSH doz ayarı için izlem kriteri olarak kullanılamaz; serum sT4 düzeyi referans aralığın üst yarısında olacak şekilde L-T4 dozu ayarlanmalıdır. Ortalama doz 1,6 µg/kg/gün (genellikle 75–150 µg).",
+        "E": "YANLIS — Klinik bulgular ve yaş da dikkate alınır ama izlem sT4 ile yapılır."
+      },
+      "etiketler": [
+        "Levotiroksin",
+        "Santral hipotiroidi",
+        "İzlem"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'TSH eksikliği tedavisi' (1,6 µg/kg, sT4 üst yarı, TSH izlem kriteri değil)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y9",
+      "metin": "Hipofiz cerrahisinden sonra hem santral hipotiroidi (sT4 düşük) hem santral adrenal yetmezlik (sabah kortizolü 2,4 µg/dL) saptanan hastada replasmanla ilgili doğru yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Önce levotiroksin başlanır; tiroid düzelince glukokortikoid eklenir",
+        "B": "Önce glukokortikoid başlanır; ardından levotiroksin eklenir",
+        "C": "İkisi aynı gün tam dozda başlanır; sıra önemsizdir",
+        "D": "Glukokortikoide fludrokortizon da eklenmelidir",
+        "E": "Önce GH replasmanı başlanmalıdır"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "ACTH + TSH eksikliği: ÖNCE glukokortikoid, SONRA L-T4 (adrenal kriz riski) — TEMD 2022.",
+      "aciklama_detay": "Tiroid hormonu metabolizmayı hızlandırır ve kortizolün yıkımını artırır. Tanınmamış adrenal yetmezlikte tek başına L-T4 başlamak kortizol ihtiyacını artırıp adrenal krize yol açabilir.\n\nGH replasmanı da 11β-HSD1 aktivitesini azaltarak kortizon→kortizol dönüşümünü düşürür ve gizli adrenal yetmezliği açığa çıkarabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Levotiroksin kortizol klirensini ve metabolik ihtiyacı artırır; glukokortikoid olmadan başlanırsa adrenal kriz tetiklenebilir.",
+        "B": "DOGRU — TEMD 2022: ACTH eksikliği ile birlikte TSH ve/veya GH eksikliği de olan hastalarda adrenal kriz gelişmemesi için öncelikle ACTH eksikliğinin tedavisi yani uygun dozda glukokortikoid replasmanı verilmelidir.",
+        "C": "YANLIS — TEMD 2022 sırayı açıkça belirtir: önce glukokortikoid.",
+        "D": "YANLIS — TEMD 2022: sekonder adrenal yetmezlikte mineralokortikoid gerekmez; RAAS ACTH'den bağımsızdır.",
+        "E": "YANLIS — GH replasmanı da glukokortikoid eksikliğini açığa çıkarabilir; öncelik glukokortikoiddir."
+      },
+      "etiketler": [
+        "Replasman sırası",
+        "Adrenal kriz",
+        "Levotiroksin"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'ACTH eksikliği tedavisi' (öncelikle glukokortikoid; fludrokortizon gerekmez)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y10",
+      "metin": "Hipofiz adenomu nedeniyle izlenen hastada sabah 08.00'de serum kortizolü ölçülüyor.\n\nTEMD 2022'ye göre bazal kortizolün yorumu hangisidir?",
+      "secenekler": {
+        "A": "≥15 µg/dL HPA ekseninin normal olduğunu, <3 µg/dL büyük olasılıkla adrenal yetmezliği gösterir; 3–15 µg/dL arasında uyarı testi gerekir",
+        "B": "<10 µg/dL her durumda adrenal yetmezlik tanısı koydurur",
+        "C": "Bazal kortizolün tanısal değeri yoktur; her hastaya ITT yapılır",
+        "D": "≥5 µg/dL HPA eksenini normal kabul ettirir",
+        "E": "Ölçüm günün herhangi bir saatinde yapılabilir"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Sabah kortizolü: ≥15 normal · <3 yetmezlik · 3–15 → uyarı testi (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: dinamik test yapılacaksa hidrokortizon replasmanı alan hastada ilaç testten en az 18–24 saat önce kesilmelidir (uzun etkili sentetik steroidlerde daha uzun süre gerekir).\n\nÖstrojen kullanımı kortizol bağlayan globulini artırarak total kortizolü yanıltıcı biçimde yükseltebilir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: sabah ölçülen bazal kortizol 15 µg/dL ve üzerinde ise HPA ekseni normaldir; 3 µg/dL altında büyük olasılıkla (özgüllük %99,7) adrenal yetmezlik vardır; 3–15 µg/dL arasında stimülasyon testleri önerilir.",
+        "B": "YANLIS — 3–15 µg/dL gri bölgedir; uyarı testi gerekir.",
+        "C": "YANLIS — Uç değerler (≥15 ya da <3) tanıda yeterlidir.",
+        "D": "YANLIS — Normal kabul için eşik ≥15 µg/dL'dir.",
+        "E": "YANLIS — Kortizol diürnal ritim gösterir; ölçüm sabah 08–09 arasında yapılmalıdır."
+      },
+      "etiketler": [
+        "Bazal kortizol",
+        "Santral adrenal yetmezlik",
+        "Eşik değer"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 ACTH eksikliği tanı kriterleri + ÖZET (15 / 3 µg/dL, özgüllük %99,7)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y11",
+      "metin": "Santral adrenal yetmezlik ve GH eksikliğini birlikte değerlendirmek için insülin tolerans testi (ITT) planlanıyor.\n\nTEMD 2022'ye göre ITT ile ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Epilepsili hastada güvenle uygulanabilir",
+        "B": "Hipoglisemi gelişmese de test geçerlidir",
+        "C": "Altın standart testtir; kardiyovasküler, serebrovasküler hastalık ve epilepside kontrendikedir; pik kortizol ≥18 µg/dL normaldir",
+        "D": "Pik GH <10 ng/mL ağır GH eksikliğini gösterir",
+        "E": "ACTH eksikliği için ITT yerine metirapon testi önerilir"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "ITT: altın standart; KVH, SVH, epilepsi kontrendike; kortizol ≥18 µg/dL, GH <3 µg/L ağır eksiklik (TEMD 2022).",
+      "aciklama_detay": "Uygulama: gece açlığından sonra 0,1–0,15 U/kg IV regüler insülin; semptomatik hipoglisemi anı 0. dakika kabul edilir; 30, 60, 90 ve 120. dakikalarda glukoz, kortizol ve GH ölçülür. Ağır nöroglikopenide IV dekstroz verilir.\n\nITT yapılamazsa glukagon uyarı testi hem ACTH hem GH eksikliği için kullanılabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: epilepside kontrendikedir.",
+        "B": "YANLIS — Test, semptomatik hipoglisemi geliştiği an başlatılır; 45 dakikada gelişmezse doz tekrarlanabilir.",
+        "C": "DOGRU — TEMD 2022: ITT, HPA ekseni ve GH rezervinin değerlendirilmesinde altın standarttır; mutlaka hekim gözetiminde yapılır; kardiyovasküler hastalık, serebrovasküler hastalık ve epilepside kontrendikedir. HPA ekseninin normal sayılması için hipoglisemi sonrası pik kortizol ≥18 µg/dL olmalıdır.",
+        "D": "YANLIS — TEMD 2022: ITT'de pik GH <3 µg/L ağır GH eksikliğini gösterir.",
+        "E": "YANLIS — TEMD 2022: CRH ve metirapon testleri sınırlılıkları nedeniyle kılavuzda önerilmemektedir."
+      },
+      "etiketler": [
+        "İnsülin tolerans testi",
+        "Dinamik test"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 '1. İnsulin tolerans testi' (altın standart, kontrendikasyonlar, 18 µg/dL; GH <3 µg/L)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y12",
+      "metin": "Fonksiyonsuz makroadenom nedeniyle transsfenoidal cerrahi geçiren hastada ameliyattan 10 gün sonra 250 µg ACTH uyarı testi yapılıyor; pik kortizol 21 µg/dL.\n\nBu sonucun yorumu hangisidir?",
+      "secenekler": {
+        "A": "Sonuç normaldir; HPA ekseni kesin sağlamdır, izlem gerekmez",
+        "B": "250 µg test, düşük doz (1 µg) testten daha duyarlıdır",
+        "C": "ACTH uyarı testi santral yetmezlikte hipofizi doğrudan değerlendirir",
+        "D": "Yeni gelişmiş ACTH eksikliğinde adrenaller henüz atrofiye olmadığı için test yanlış normal çıkabilir; bu dönemde güven vermez",
+        "E": "Bu dönemde en uygun test CRH uyarı testidir"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "ACTH uyarı testi santral yetmezliği dolaylı ölçer; cerrahi/RT sonrası ilk 4–6 hafta yanlış normal olabilir (TEMD 2022, UpToDate).",
+      "aciklama_detay": "Mantık: kronik ACTH eksikliğinde adrenal korteks atrofiye olur ve dışarıdan verilen ACTH'ya yetersiz yanıt verir. ACTH eksikliği yeni başladıysa bez henüz atrofik değildir ve yüksek doz ACTH'ya normal yanıt verir.\n\nBu yüzden cerrahi sonrası erken dönemde sabah kortizolü ile değerlendirme yapılır; ACTH testi gerekiyorsa en az 4–6 hafta beklenir. Şüphede hasta glukokortikoid altında tutulup daha sonra yeniden test edilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — İlk 4–6 hafta içinde normal yanıt santral yetmezliği dışlamaz.",
+        "B": "YANLIS — TEMD 2022: 1 µg test, özellikle hafif santral adrenal yetmezlik tanısında standart doza göre daha duyarlıdır.",
+        "C": "YANLIS — TEMD 2022: test primer yetmezlikte adrenali doğrudan, sekonder yetmezlikte HPA eksenini DOLAYLI değerlendirir.",
+        "D": "DOGRU — TEMD 2022: yeni ACTH yetmezliği gelişmiş vakalarda (ACTH eksikliğinin en erken ilk 4 haftası) adrenal bezlerde henüz atrofi gelişmediği için dışarıdan verilen ACTH'ya kortizol cevabı yeterli olabilir ve bu vakalar yanlışlıkla normal olarak değerlendirilebilir. UpToDate de hipofiz cerrahisi ya da radyasyondan sonraki 4–6 haftayı bu testin istisnası sayar.",
+        "E": "YANLIS — TEMD 2022: CRH testi sınırlılıkları nedeniyle kılavuzda önerilmemektedir."
+      },
+      "etiketler": [
+        "ACTH uyarı testi",
+        "Cerrahi sonrası",
+        "Yanlış normal"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği; Snyder PJ. Diagnostic testing for hypopituitarism. UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 '2. ACTH stimülasyon testi' değerlendirme (ilk 4 hafta, atrofi yok); UpToDate Diagnostic testing ('within four to six weeks of interventions')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y13",
+      "metin": "Epilepsisi olan, VKİ 31 kg/m² hastada ACTH ve GH eksikliğini birlikte değerlendirmek için glukagon uyarı testi yapılıyor.\n\nTEMD 2022'nin önerdiği güncel normal yanıt eşikleri hangisidir?",
+      "secenekler": {
+        "A": "Pik kortizol ≥18 µg/dL ve pik GH ≥10 µg/L",
+        "B": "Pik kortizol ≥9–10 µg/dL ve pik GH ≥1 µg/L",
+        "C": "Pik kortizol ≥5 µg/dL ve pik GH ≥3 µg/L, VKİ'den bağımsız",
+        "D": "Glukagon testi yalnız GH'yi değerlendirir, kortizolü değerlendirmez",
+        "E": "Epilepsi glukagon testinin kesin kontrendikasyonudur"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Glukagon testi: kortizol ≥9–10 µg/dL, GH ≥1 µg/L (VKİ ≥25) normal; ITT kontrendike olduğunda kullanılır (TEMD 2022).",
+      "aciklama_detay": "Uygulama: gece açlığından sonra 1 mg (90 kg üzerinde 1,5 mg) glukagon IM; 0, 90, 120, 150, 180, 210 ve 240. dakikalarda kortizol, GH ve glukoz ölçülür. En sık yan etki bulantıdır; 180. dakikadan sonra hafif hipoglisemi olabilir.\n\nTEMD 2022'ye göre 1 µg ACTH testinde de Türkiye verileri 12,5–14,5 µg/dL eşiğini desteklemektedir; uluslararası kılavuzlar hâlâ 18 µg/dL kullanır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: 18 µg/dL eşiği GST'de İTT'ye göre özgüllüğü oldukça düşürür; GH için 10 µg/L kılavuz eşiği değildir.",
+        "B": "DOGRU — TEMD 2022: son literatür ışığında GST için pik kortizolün 9–10 µg/dL ve üzeri değerleri normal cevap olarak önerilmektedir; GH için pik değer 1 µg/L ve üzeri normal kabul edilmektedir (AACE: VKİ ≥25'te eşik 1 µg/L).",
+        "C": "YANLIS — Kortizol eşiği 9–10 µg/dL; GH eşiği AACE'ye göre VKİ'ye bağlıdır (VKİ <25'te 3, ≥25'te 1 µg/L).",
+        "D": "YANLIS — TEMD 2022: GST'nin avantajı HPA ekseni ve GH rezervini birlikte değerlendirebilmesidir.",
+        "E": "YANLIS — Epilepsi ITT'nin kontrendikasyonudur; TEMD 2022'ye göre GST'nin önemli bir kontrendikasyonu yoktur."
+      },
+      "etiketler": [
+        "Glukagon uyarı testi",
+        "Eşik değer",
+        "GH eksikliği"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7, GST değerlendirmesi (ACTH: 9–10 µg/dL; GH: 1 µg/L, AACE VKİ ayrımı) ve kontrendikasyon",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y14",
+      "metin": "Hipofiz cerrahisi sonrası ACTH, TSH ve FSH/LH eksikliği olan ve tedavi alan 42 yaşında erkekte IGF-1 72 ng/mL (yaşa göre düşük).\n\nErişkin GH eksikliği tanısı için TEMD 2022'ye göre doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Yaşa göre normal IGF-1 GH eksikliğini dışlar",
+        "B": "Rastgele düşük bazal GH ölçümü tanı için yeterlidir",
+        "C": "Klonidin ve levodopa testleri erişkinde ilk tercih testlerdir",
+        "D": "Diğer eksik hormonlar tedavi edilmeden GH testi yapılmalıdır",
+        "E": "GH dışında 3 ya da daha fazla hormon eksikliği ve düşük IGF-1 (≤95 ng/mL) varlığında GH eksikliği olasılığı %95'in üzerindedir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "≥3 hormon eksikliği + IGF-1 ≤95 ng/mL → GH eksikliği olasılığı >%95; normal IGF-1 dışlamaz; bazal GH işe yaramaz (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre GH eksikliği testi için uygun hastalar: hipotalamo-hipofizer kitle, cerrahi ya da radyoterapi öyküsü, travmatik beyin hasarı, GH dışında başka hormon eksikliği; çocuklukta GH eksikliği tanısı alıp hedef boya ulaşanlar yeniden test edilir.\n\nİzole/idiyopatik GH eksikliği erişkinde sık değildir; tanı için en az iki dinamik test gerekir. IGF-1 malnütrisyon, kötü kontrollü diyabet, oral östrojen ve karaciğer hastalığında da düşük olabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: yaşa göre normal IGF-1 GH eksikliğini ekarte ettirmez; anlamlı sayıda hastada IGF-1 normal ya da düşük-normaldir.",
+        "B": "YANLIS — TEMD 2022: GH epizodik salgılandığı için düşük bazal GH tanıda yeterli değildir.",
+        "C": "YANLIS — TEMD 2022: bu pediatrik testlerin erişkinde tanısal değeri yetersizdir; önerilmez.",
+        "D": "YANLIS — TEMD 2022: GH uyarı testinden önce diğer eksik hormonlar uygun şekilde tedavi edilmiş olmalıdır.",
+        "E": "DOGRU — TEMD 2022: Türkiye ve ABD çalışmaları, GH dışında 3 veya daha fazla hipofiz hormon eksikliği olan ve IGF-1'i düşük (≤95 ng/mL) erişkinlerde GH eksikliği olasılığının %95'lerin üzerine çıktığını göstermiştir."
+      },
+      "etiketler": [
+        "GH eksikliği",
+        "IGF-1",
+        "Tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'GH eksikliği' (IGF-1 ≤95 ng/mL + ≥3 eksiklik → >%95; normal IGF-1 dışlamaz; klonidin/levodopa önerilmez)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y15",
+      "metin": "İnsülin tolerans testinde yeterli hipoglisemi sağlanan hastada pik GH 1,8 µg/L bulunuyor.\n\nTEMD 2022'ye göre bu sonuç neyi gösterir?",
+      "secenekler": {
+        "A": "Erişkinde ağır GH eksikliğini (pik GH <3 µg/L)",
+        "B": "Normal GH yanıtını",
+        "C": "Sınırda yanıt; tanı için IGF-1 normalse eksiklik dışlanır",
+        "D": "GH direncini (Laron tipi)",
+        "E": "Akromegaliyi"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "ITT'de pik GH <3 µg/L = erişkinde ağır GH eksikliği (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre ITT yapılamazsa Endocrine Society kombine GHRH + arjinin testini önerir (VKİ'ye göre eşik: <25'te 11, 25–30'da 8, >30'da 4 µg/L), ancak GHRH Türkiye'de bulunmadığı için glukagon testi kullanılır.\n\nTEMD hipofiz grubu, sıkı kriterlerle ağır GH eksikliği konan genç ve orta yaş erişkinlerde GH replasmanını önerir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: ITT'de pik GH değerinin 3 µg/L'nin altında (<3 ng/mL) olması erişkinde ağır GH eksikliğini gösterir.",
+        "B": "YANLIS — Eşik 3 µg/L'dir; 1,8 µg/L eşiğin altındadır.",
+        "C": "YANLIS — Normal IGF-1 GH eksikliğini dışlamaz; ITT altın standarttır.",
+        "D": "YANLIS — GH direncinde GH yüksek, IGF-1 düşüktür; burada uyarılmış GH düşüktür.",
+        "E": "YANLIS — Akromegalide GH baskılanmaz; uyarı testi değil OGTT ile değerlendirilir."
+      },
+      "etiketler": [
+        "GH eksikliği",
+        "İnsülin tolerans testi",
+        "Eşik değer"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7, GH eksikliği için ITT değerlendirmesi ('<3 µg/l … ağır GH eksikliği')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y16",
+      "metin": "Erişkin GH eksikliği tanısı alan 45 yaşında kadında rekombinant GH başlanacak.\n\nTEMD 2022'ye göre tedavi şemasıyla ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Doz kiloya göre sabit verilir, IGF-1 izlenmez",
+        "B": "Hedef IGF-1 referans aralığının 2 katının üzeridir",
+        "C": "0,2–0,3 mg/gün ile başlanır, 1–2 ayda bir IGF-1'e göre titre edilir; hedef IGF-1 yaşa göre referans aralığın ortasıdır",
+        "D": "Tedavi yanıtı 2 haftada değerlendirilir, yanıt yoksa kesilir",
+        "E": "30 yaş altı hastalarda başlangıç dozu daha düşüktür"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Erişkin GH: 0,2–0,3 mg/gün başla (<30 yaş 0,4–0,5), IGF-1 ile titre, hedef referansın ortası; 1 yılda fayda yoksa kes (TEMD 2022).",
+      "aciklama_detay": "GH replasmanı vücut kompozisyonunu, lipid profilini, kemik mineral yoğunluğunu ve yaşam kalitesini düzeltir; ancak TEMD 2022'ye göre mortalite üzerine etkisi prospektif çalışmalarla gösterilememiştir.\n\nİdame dozda 6 ayda bir IGF-1 bakılır. Oral östrojen kullanan kadınlarda karaciğerde IGF-1 üretimi azaldığı için daha yüksek GH dozu gerekebilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: kişiselleştirilmiş, IGF-1'e göre ayarlanan düşük doz rejimi önerilir.",
+        "B": "YANLIS — Hedef yaşa göre referans aralığın ortasıdır; aşırı doz yan etki yapar.",
+        "C": "DOGRU — TEMD 2022: 30–60 yaş hastaların çoğunda 0,2–0,3 mg/gün (yatmadan önce) başlanır, 1–2 ayda bir IGF-1 kontrolüyle 0,1–0,2 mg/gün artırılır; çoğu hastada 0,3–0,6 mg/gün ile yaşa göre referans aralığın ortasında bir IGF-1 hedeflenir.",
+        "D": "YANLIS — TEMD 2022: sonuçları görmek için en az 6 ay gerekir; 1 yılda fayda yoksa kesilmesi önerilir.",
+        "E": "YANLIS — TEMD 2022: <30 yaş genç erişkinlerde başlangıç dozu daha YÜKSEKTİR (0,4–0,5 mg/gün)."
+      },
+      "etiketler": [
+        "GH replasmanı",
+        "IGF-1",
+        "Tedavi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'GH eksikliği tedavisi' (0,2–0,3 mg; <30 yaş 0,4–0,5; IGF-1 orta; 6 ay; 1 yılda fayda yoksa kes)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y17",
+      "metin": "Santral (sekonder) adrenal yetmezlik tanısı alan hastada TEMD 2022'ye göre önerilen idame tedavi hangisidir?",
+      "secenekler": {
+        "A": "Hidrokortizon + fludrokortizon 0,1 mg/gün",
+        "B": "Hidrokortizon 15–20 mg/gün, sabah daha yüksek olmak üzere 2–3 doza bölünmüş; fludrokortizon gerekmez",
+        "C": "Deksametazon 4 mg/gün",
+        "D": "Hidrokortizon 60 mg/gün tek doz akşam",
+        "E": "Doz sabah kortizol düzeyine göre ayarlanır"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Santral AY: hidrokortizon 15–20 mg/gün (2–3 doz, sabah ağırlıklı); fludrokortizon yok; izlem klinik (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre hidrokortizon bulunamazsa ya da uyum düşükse prednizolon gibi daha uzun etkili glukokortikoidler eşdeğer dozda verilebilir. Hastalar yılda en az iki kez görülmeli, doz klinik bulgulara ve eşlik eden hastalıklara göre ayarlanmalıdır.\n\nHasta hastalığını belirten kart ya da künye taşımalı ve stres durumlarında dozu artırması gerektiği konusunda eğitilmelidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Fludrokortizon primer adrenal yetmezlikte gerekir; sekonderde aldosteron korunur.",
+        "B": "DOGRU — TEMD 2022 ve Endocrine Society: glukokortikoid replasmanı olarak öncelikle hidrokortizon 15–20 mg/gün, sabah daha yüksek doz olmak üzere 2 ya da 3 dozda verilir. Sekonder adrenal yetmezlikte fludrokortizon gerekli değildir, çünkü RAAS ACTH'den bağımsız çalışır.",
+        "C": "YANLIS — Bu farmakolojik bir dozdur ve Cushing'e yol açar.",
+        "D": "YANLIS — Doz yüksektir ve sirkadiyen ritme aykırıdır; sabah ağırlıklı verilir.",
+        "E": "YANLIS — TEMD 2022: glukokortikoid replasmanında güvenilir bir laboratuvar izlem belirteci yoktur; doz klinik bulgulara göre ayarlanır."
+      },
+      "etiketler": [
+        "Hidrokortizon",
+        "Santral adrenal yetmezlik",
+        "Replasman"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 Tablo 7.3 + 'ACTH eksikliği tedavisi' (15–20 mg, 2–3 doz, fludrokortizon gerekmez, izlem belirteci yok)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y18",
+      "metin": "Hidrokortizon replasmanı alan ve santral adrenal yetmezlik tanısı kuşkulu olan hastada eksen yeniden test edilecek.\n\nTEMD 2022'ye göre testten önce hidrokortizon ne zaman kesilmelidir?",
+      "secenekler": {
+        "A": "Test sabahı alınabilir, sonucu etkilemez",
+        "B": "Testten 1 hafta önce",
+        "C": "Testten 2 saat önce",
+        "D": "Testten en az 18–24 saat önce",
+        "E": "Prednizolon kullanan hastada da 18–24 saat yeterlidir"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Dinamik HPA testi öncesi hidrokortizon ≥18–24 saat önce kesilir; uzun etkili steroidde daha uzun (TEMD 2022).",
+      "aciklama_detay": "Hidrokortizon kimyasal olarak kortizolün kendisidir; ölçümde endojen kortizolden ayırt edilemez. Kısa yarı ömrü sayesinde 18–24 saatlik ara yeterlidir.\n\nTest günü hasta gözlem altında olmalı; test bitince replasman kaldığı yerden sürdürülür.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Hidrokortizon kortizol immünölçümünde ölçülür ve sonucu yanıltır.",
+        "B": "YANLIS — Gereksiz uzun ve adrenal kriz riski taşır; kılavuz 18–24 saat der.",
+        "C": "YANLIS — Yetersizdir; hidrokortizon kandan temizlenmez.",
+        "D": "DOGRU — TEMD 2022: HPA ile ilgili dinamik testler yapılırken hidrokortizon alan hastalarda testten en az 18–24 saat önce hidrokortizon kesilmelidir; yarı ömrü uzun sentetik steroidlerde daha uzun süre önce kesmek gerekebilir.",
+        "E": "YANLIS — TEMD 2022: yarı ömrü uzun sentetik steroidlerde daha uzun süre önce kesmek gerekebilir."
+      },
+      "etiketler": [
+        "Dinamik test",
+        "Hidrokortizon",
+        "Test hazırlığı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 ACTH eksikliği tanısı ('testten en az 18–24 saat önce hidrokortizon kesilmelidir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y19",
+      "metin": "Bilinen hipofiz adenomu olmayan 58 yaşında hipertansif erkek, ani başlayan şiddetli retroorbital baş ağrısı, kusma ve çift görmeyle başvuruyor. Sağda pitoz, midriyazis ve göz hareketlerinde kısıtlılık var.\n\nTEMD 2022'ye göre bu tabloyla ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "En sık tutulan kraniyal sinir abdusenstir",
+        "B": "Apopleksi en sık prolaktinomalarda görülür",
+        "C": "Diabetes insipidus apopleksinin en sık ve en tehlikeli endokrin bulgusudur",
+        "D": "Düşük prolaktin düzeyi iyi prognozu gösterir",
+        "E": "Hipofiz apopleksisinde en sık okülomotor sinir felci görülür; olguların ~%80'inde öncesinde adenom bilinmez"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Apopleksi: baş ağrısı + kusma + görme bozukluğu; en sık 3. sinir felci; %80'inde adenom bilinmiyor; en tehlikeli eksiklik ACTH (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre apopleksi 50–60 yaşlarda ve erkeklerde daha sıktır; vakaların %40'ında ilişkili bir durum vardır: hipertansiyon, diyabet, radyoterapi, anjiyografi, kalp cerrahisi, GnRH analogları, dopamin agonistleri, uyarı testleri, antikoagülanlar, gebelik ve doğum, kafa travması.\n\nAyırıcı tanı: subaraknoid kanama, menenjit, kavernöz sinüs trombozu, baziller arter infarktı. Tanı acil MRG ile doğrulanır (MRG yoksa BT).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: en sık okülomotor (3.) sinir felci görülür.",
+        "B": "YANLIS — TEMD 2022: klinik olarak fonksiyonsuz makroadenomlarda daha sıktır.",
+        "C": "YANLIS — TEMD 2022: en sık ve hayatı tehdit eden eksiklik ACTH eksikliğidir; DI nadirdir.",
+        "D": "YANLIS — TEMD 2022: düşük PRL, düzelme olasılığının düşük olduğuna işaret eder.",
+        "E": "DOGRU — TEMD 2022: apopleksi triadı baş ağrısı, kusma ve görme bozukluğudur; oftalmopleji (3, 4, 6. kraniyal sinir) oluşabilir ve en sık okülomotor sinir felci (pitoz, göz hareketlerinde kısıtlılık, midriyazis) görülür. Vakaların yaklaşık %80'inde apopleksi öncesinde adenom varlığı bilinmemektedir."
+      },
+      "etiketler": [
+        "Hipofiz apopleksisi",
+        "Okülomotor sinir",
+        "Klinik"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 6: Hipofiz Apopleksisi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 6 'Belirti ve Bulgular' (triad, en sık okülomotor felç), giriş (%80 bilinmiyor, fonksiyonsuz makroadenom), PRL prognozu",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y20",
+      "metin": "Hipofiz apopleksisi tanısı alan, hidrokortizon başlanmış hastada sağ gözde görme keskinliği hızla azalıyor ve görme alanı defekti kötüleşiyor; bilinç açık.\n\nTEMD 2022'ye göre en uygun yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Görme bulguları ne olursa olsun yalnız konservatif izlem",
+        "B": "Erken (ilk 8 gün içinde) transsfenoidal cerrahi",
+        "C": "Acil hipofiz radyoterapisi",
+        "D": "Kabergolin başlayıp 3 ay sonra MRG",
+        "E": "Glukokortikoidi kesip cerrahiyi 6 ay ertelemek"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Apopleksi: ağır/kötüleşen görme ya da bilinç bozukluğu → erken (≤8 gün) transsfenoidal cerrahi; hafif olgu → konservatif (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre tanı kesinleşince deneyimli endokrin ve beyin cerrahisi ekibiyle hemen temasa geçilir. Bazı çalışmalar ilk 8 gün içindeki cerrahinin görme keskinliği ve görme alanında daha fazla düzelme sağladığını göstermiştir.\n\nİzlem: hipofiz fonksiyonları ve göz muayenesi 4–6. haftada; MRG bulgular stabil olana kadar 3–6 ayda bir, sonra 5 yıl yılda bir, 5. yıldan sonra 2 yılda bir. Hastaların %80'inden fazlası hormon replasmanına ihtiyaç duyar.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Konservatif izlem bilincin korunduğu, görme bulguları minimal ya da düzelen hafif olgular içindir.",
+        "B": "DOGRU — TEMD 2022: görme keskinliğinde ciddi azalma, ciddi, kalıcı ya da kötüleşen görme alanı defekti ve bilinç bozukluğu olan hastalarda erken cerrahi (ilk 8 gün içinde) düşünülmeli, transsfenoidal cerrahi tercih edilmelidir.",
+        "C": "YANLIS — Apopleksinin akut tedavisinde radyoterapinin yeri yoktur.",
+        "D": "YANLIS — Hızla kötüleşen görme kaybı beklemeye uygun değildir.",
+        "E": "YANLIS — Glukokortikoid hayat kurtarıcıdır; kesilmez."
+      },
+      "etiketler": [
+        "Hipofiz apopleksisi",
+        "Transsfenoidal cerrahi",
+        "Görme kaybı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 6: Hipofiz Apopleksisi",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 6 'Tedavi ve Takip' (ilk 8 gün, endikasyonlar, konservatif izlem) + izlem paragrafı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y21",
+      "metin": "Hipofiz yetmezliği olan hastaya replasman tedavisinde TEMD 2022'ye göre hangi hormon eksikliğinde hipofiz hormonunun KENDİSİ (rekombinant) verilir?",
+      "secenekler": {
+        "A": "ACTH eksikliği",
+        "B": "TSH eksikliği",
+        "C": "Fertilite istemeyen erkekte FSH/LH eksikliği",
+        "D": "GH eksikliği",
+        "E": "Fertilite istemeyen kadında FSH/LH eksikliği"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Replasmanda hedef bez hormonu verilir; istisnalar: GH (rekombinant GH) ve fertilite için gonadotropinler (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022 Tablo 7.3:\n• ACTH: hidrokortizon 15–20 mg/gün (2–3 doz)\n• TSH: levotiroksin 75–150 µg/gün\n• Erkekte FSH/LH: testosteron 250 mg IM 3–4 haftada bir ya da 50–100 mg/gün transdermal jel\n• Kadında FSH/LH: östrojen (endometriyal hiperplaziyi önlemek için progesteron eklenir)\n• GH: rekombinant GH 0,3–0,6 mg/gün SC\n\nFertilite isteyen hastalarda gonadotropin tedavisi uygulanır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Hedef bez hormonu (hidrokortizon) verilir; ACTH verilmez.",
+        "B": "YANLIS — Hedef bez hormonu (levotiroksin) verilir.",
+        "C": "YANLIS — Testosteron verilir; gonadotropinler yalnız fertilite isteğinde kullanılır.",
+        "D": "DOGRU — TEMD 2022: hipopituitarizmde GH eksikliği için kullanılan replasman ve fertilite için kullanılan gonadotropinler dışında hedef endokrin bez hormonları (periferik hormon) kullanılır. GH eksikliğinde rekombinant GH verilir.",
+        "E": "YANLIS — Östrojen (rahmi olanda progestin eklenerek) verilir."
+      },
+      "etiketler": [
+        "Replasman tedavisi",
+        "GH",
+        "Hedef bez hormonu"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'Hipofiz yetmezliğinde tedavi' + Tablo 7.3",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y22",
+      "metin": "Metastatik melanom nedeniyle ipilimumab alan 61 yaşında erkekte halsizlik, baş ağrısı ve hiponatremi gelişiyor; hipofiz MRG'de hafif diffüz büyüme var.\n\nTEMD 2022'ye göre bu tabloyla ilgili doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Pitüiter metastazdır; immünoterapinin hipofize etkisi yoktur",
+        "B": "Primer adrenal yetmezliktir; hipofiz MRG bulgusu tesadüftür",
+        "C": "CTLA-4 immünoterapisine (en sık ipilimumab) bağlı sekonder otoimmün hipofizittir ve hipofiz yetmezliğinin edinsel nedenleri arasında yer alır",
+        "D": "IgG4 ilişkili hipofizittir; immünoterapiyle ilgisi yoktur",
+        "E": "Lenfositik hipofizittir; yalnız gebelikte görülür"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "İpilimumab (CTLA-4) → sekonder otoimmün hipofizit → santral hipopituitarizm (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022 Tablo 7.2 sekonder hipofizit nedenleri: sarkoidoz, histiyositoz X, infeksiyonlar, Wegener granülomatozu, Takayasu hastalığı, CTLA-4 immünoterapisi (ipilimumab). Primer hipofizit formları: lenfositik, granülomatöz, ksantomatöz ve IgG4 ilişkili (plazmositik) hipofizit; IgG4 ilişkili form Japonya'da %4 sıklıkta saptanmıştır.\n\nİmmünoterapi alan hastada açıklanamayan halsizlik, baş ağrısı ve hiponatremide sabah kortizolü ölçülmelidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: CTLA-4 immünoterapisi sekonder otoimmün hipofizit nedenidir.",
+        "B": "YANLIS — Diffüz hipofiz büyümesi ve baş ağrısı hipofiziti düşündürür; ACTH eksikliği santral tiptedir.",
+        "C": "DOGRU — TEMD 2022: son yıllarda onkoloji ve hematoloji hastalarında sık kullanılan immünomodülatör ilaçlara bağlı (CTLA-4 immünoterapi: en sık ipilimumab) sekonder otoimmün hipofizit olguları bildirilmiştir; Tablo 7.2'de sekonder hipofizit nedenleri arasındadır.",
+        "D": "YANLIS — IgG4 ilişkili hipofizit primer bir hipofizit formudur; burada immünoterapi öyküsü belirleyicidir.",
+        "E": "YANLIS — Lenfositik hipofizit primer hipofizittir; burada tablo ilaç ilişkilidir."
+      },
+      "etiketler": [
+        "İpilimumab",
+        "Hipofizit",
+        "İmmünoterapi"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 edinsel nedenler paragrafı ('CTLA-4 immünoterapi: en sık ipilimumab') + Tablo 7.2",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y23",
+      "metin": "Hipofiz yetmezliği açısından risk taşıyan ve TEMD 2022'ye göre hormonal değerlendirme yapılması gereken hasta grupları arasında aşağıdakilerden hangisi YOKTUR?",
+      "secenekler": {
+        "A": "Şuur kaybına yol açan kafa travması öyküsü olan hasta",
+        "B": "Doğumda aşırı kanama ve emzirememe öyküsü olan kadın",
+        "C": "Hipofiz bölgesine radyoterapi almış hasta",
+        "D": "Geçirilmiş bakteriyel menenjit ya da ensefalit öyküsü olan hasta",
+        "E": "Eşlik eden başka hastalığı olmayan, kontrollü esansiyel hipertansiyonu olan hasta"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Risk grupları: hipotalamo-hipofizer kitle, cerrahi/RT, şuur kaybıyla kafa travması, menenjit/ensefalit, doğumda kanama/emzirememe (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022'ye göre hipopituitarizm (apopleksi ve Sheehan gibi akut durumlar dışında) yavaş gelişir ve belirtiler nonspesifiktir; bu yüzden tanıdaki en önemli basamak nedene yönelik öyküdür. Riskli hastalar bazal hormonlar ve gerekirse dinamik testlerle değerlendirilir.\n\nTestlerin gücü (özellikle GH eksikliğinde) ön test olasılığı yüksek hastaların seçilmesine bağlıdır.",
+      "secenekAciklamalari": {
+        "A": "DOGRU —  TEMD 2022 listesinde vardır: şuur kaybına ve/veya hastaneye yatışa neden olan kafa travması.",
+        "B": "DOGRU —  TEMD 2022 listesinde vardır: doğumda aşırı kanama ve/veya laktasyon olmaması.",
+        "C": "DOGRU —  TEMD 2022 listesinde vardır: hipofiz ve komşu bölgelerin cerrahisi ve radyoterapisi.",
+        "D": "DOGRU —  TEMD 2022 listesinde vardır: menenjit ve ensefalit öyküsü.",
+        "E": "YANLIS — TEMD 2022'nin riskli hastalar listesinde esansiyel hipertansiyon yer almaz. Soru 'YOKTUR' diye sorduğu için cevap budur."
+      },
+      "etiketler": [
+        "Risk grupları",
+        "Öykü",
+        "Tarama"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 'Hormonal Tanı' (riskli hastalar listesi)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "y24",
+      "metin": "Hipofiz yetmezliğinde gonadotropin eksikliği tanısı ile ilgili TEMD 2022 bilgisi hangisidir?",
+      "secenekler": {
+        "A": "Menstrüel siklusu düzenli kadında hipofiz-gonad ekseni mutlaka test edilmelidir",
+        "B": "Postmenopozal kadında yüksek olması beklenen gonadotropinlerin düşük bulunması gonadotropin yetersizliğini düşündürür",
+        "C": "Tanı için GnRH uyarı testi rutin olarak gereklidir",
+        "D": "Erkekte düşük testosteronla birlikte YÜKSEK LH santral hipogonadizmi gösterir",
+        "E": "Gonadal hormonlar ölçülürken prolaktin ölçümü gereksizdir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Santral hipogonadizm: düşük T/E2 + düşük/uygunsuz normal LH-FSH; postmenopozda 'normal' FSH bile anormal; PRL de ölçülür (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022 tanı kriteri: erkekte düşük testosteron, premenopozal kadında düşük östradiol ile birlikte düşük ya da uygunsuz normal gonadotropinler.\n\nMenopozdan sonra yumurtalıklar çalışmadığı için FSH/LH çok yükselmelidir; postmenopozal kadında 'normal' ya da düşük gonadotropin hipofiz yetmezliğinin duyarlı bir ipucudur.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: menstrüel siklusu normal olan kadında hipofiz-gonad ekseninin değerlendirilmesine gerek yoktur.",
+        "B": "DOGRU — TEMD 2022: postmenopozal kadınlarda yüksek olması beklenen gonadotropin düzeylerinin düşük saptanması gonadotropin yetersizliğini düşündürür.",
+        "C": "YANLIS — TEMD 2022: rutin pratikte gonadotropin eksikliği tanısında stimülasyon testleri artık kullanılmamaktadır.",
+        "D": "YANLIS — Yüksek LH primer (testiküler) hipogonadizmi gösterir; santralde LH düşük ya da uygunsuz normaldir.",
+        "E": "YANLIS — TEMD 2022: hiperprolaktinemi bir hipogonadizm nedenidir; PRL de ölçülmelidir."
+      },
+      "etiketler": [
+        "Gonadotropin eksikliği",
+        "Hipogonadizm",
+        "Tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm 7: Hipofiz Yetmezliği",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 7 tanı kriterleri, FSH/LH eksikliği paragrafı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
     },
     {
       "id": "s10",
@@ -222,7 +819,12 @@
         "Okülomotor Felç"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Kılavuzu 2022 (Hipofiz Apopleksisi); Seitz AP, Ishii M. Pituitary Apoplexy. In: Endocrine Emergencies. Elsevier; 2022"
+      "kaynak": "TEMD Hipofiz Kılavuzu 2022 (Hipofiz Apopleksisi); Seitz AP, Ishii M. Pituitary Apoplexy. In: Endocrine Emergencies. Elsevier; 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 6: kortizol için kan alındıktan sonra sonuç beklenmeden 100–200 mg IV hidrokortizon, ardından infüzyon ya da 6 saatte bir 50–100 mg",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s11",
@@ -370,7 +972,12 @@
         "Laboratuvar Tuzağı"
       ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Kılavuzu 2022; Varlamov EV, Fleseriu M. Anterior Pituitary Failure. In: The Pituitary. Elsevier; 2022"
+      "kaynak": "TEMD Hipofiz Kılavuzu 2022; Varlamov EV, Fleseriu M. Anterior Pituitary Failure. In: The Pituitary. Elsevier; 2022; Snyder PJ. Diagnostic testing for hypopituitarism. UpToDate (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Diagnostic testing: bazal kortizol eşiklerinin istisnası 'abnormal corticosteroid-binding globulin (CBG) levels'; TEMD Adrenal 2025: oral kontraseptif KBG'yi artırır",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     }
   ]
 }
