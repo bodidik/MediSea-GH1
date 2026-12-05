@@ -24,7 +24,13 @@
         "D": "YANLIS — Soy, hormon boyanmasının yoğunluğuyla değil transkripsiyon faktörüyle belirlenir. Ki-67 düşüklüğü invaziv bir makroadenomda izlemi gereksiz kılmaz.",
         "E": "YANLIS — Plurihormonal PIT1 tümör tanısı PIT1 pozitifliği gerektirir; bu tümörde PIT1 negatiftir."
       },
-      "etiketler": ["PitNET", "DSÖ 2022 sınıflaması", "TPIT", "Sessiz kortikotrop tümör", "Fonksiyonsuz makroadenom"],
+      "etiketler": [
+        "PitNET",
+        "DSÖ 2022 sınıflaması",
+        "TPIT",
+        "Sessiz kortikotrop tümör",
+        "Fonksiyonsuz makroadenom"
+      ],
       "zorluk": "zor",
       "kaynak": "DSÖ 2022 Endokrin ve Nöroendokrin Tümör Sınıflaması (5. baskı); Konu anlatımı (MediSea premium)"
     },
@@ -48,7 +54,13 @@
         "D": "YANLIS — Yanıt 3–6 ayda değerlendirilir; AIP ve T2 hiperintensite zaten direnci öngörür, aynı tedaviyi uzatmak yarar sağlamaz.",
         "E": "YANLIS — Radyoterapinin biyokimyasal etkisi yıllar alır; bu sürede medikal tedavi kesilmez, köprü olarak sürdürülür."
       },
-      "etiketler": ["Akromegali", "AIP mutasyonu", "SRL direnci", "Pasireotid", "Pegvisomant"],
+      "etiketler": [
+        "Akromegali",
+        "AIP mutasyonu",
+        "SRL direnci",
+        "Pasireotid",
+        "Pegvisomant"
+      ],
       "zorluk": "orta",
       "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022; Fleseriu ve ark., Pituitary Society akromegali güncellemesi, Pituitary 2021"
     },
@@ -72,7 +84,13 @@
         "D": "DOGRU — Hipofiz adenomu + paraganglioma (3PA), vakuolize tümör hücreleri, ekstra-adrenal noradrenerjik tümör ve ailede böbrek kanseri SDHB'yi düşündürür.",
         "E": "YANLIS — PRKAR1A (Carney kompleksi) GH/PRL fazlalığı yapabilir ama paraganglioma değil PPNAD, miksoma ve pigmente deri lezyonlarıyla seyreder."
       },
-      "etiketler": ["3PA sendromu", "SDHx", "Paraganglioma", "Genetik hipofiz tümörü", "Dopamin agonisti direnci"],
+      "etiketler": [
+        "3PA sendromu",
+        "SDHx",
+        "Paraganglioma",
+        "Genetik hipofiz tümörü",
+        "Dopamin agonisti direnci"
+      ],
       "zorluk": "orta",
       "kaynak": "Konu anlatımı (MediSea premium) ve güncel kılavuzlar"
     },
@@ -96,9 +114,20 @@
         "D": "YANLIS — Gebelikte prolaktin artışı fizyolojiktir; tedavi kararı prolaktin düzeyine değil klinik bası bulgusuna göre verilir.",
         "E": "YANLIS — Rutin MRG önerilmez ve gebelikte gadolinyumdan kaçınılır; görüntüleme yalnızca semptom varsa kontrastsız yapılır."
       },
-      "etiketler": ["Prolaktinoma", "Gebelik", "Kabergolin", "Mikroadenom", "İzlem"],
+      "etiketler": [
+        "Prolaktinoma",
+        "Gebelik",
+        "Kabergolin",
+        "Mikroadenom",
+        "İzlem"
+      ],
       "zorluk": "kolay",
-      "kaynak": "Endocrine Society 2011 hiperprolaktinemi kılavuzu (Melmed ve ark.); TEMD Hipofiz Hastalıkları Kılavuzu 2022"
+      "kaynak": "Endocrine Society 2011 hiperprolaktinemi kılavuzu (Melmed ve ark.); TEMD Hipofiz Hastalıkları Kılavuzu 2022; TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, gebelik: gebelik saptanınca DA kesilir, rutin PRL izlenmez, baş ağrısı/görme yakınmasında görme alanı ve kontrastsız MR",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s5",
@@ -120,9 +149,19 @@
         "D": "YANLIS — Nüks çoğu zaman sessizdir ve ilk yılda sıktır; semptom beklemek geç tanıya yol açar.",
         "E": "DOGRU — Beş ölçütü karşılayan hastada doz azaltılarak kesilir; nüks için ilk yıl 3 ayda bir, sonra yılda bir prolaktin izlenir."
       },
-      "etiketler": ["Makroprolaktinoma", "Kabergolin kesme", "Nüks", "Prolaktin izlemi"],
+      "etiketler": [
+        "Makroprolaktinoma",
+        "Kabergolin kesme",
+        "Nüks",
+        "Prolaktin izlemi"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022; Endocrine Society 2011 hiperprolaktinemi kılavuzu (Melmed ve ark.)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022; Endocrine Society 2011 hiperprolaktinemi kılavuzu (Melmed ve ark.)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma: en az 2 yıl DA ile normoprolaktinemi, >%50 küçülme, kavernöz invazyon yok, kiazmaya >5 mm uzaklıkta tedavi dozu azaltılarak kesilebilir",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s6",
@@ -144,7 +183,13 @@
         "D": "YANLIS — Bromokriptin kabergolinden daha az etkilidir; kabergolin direncinde geçiş yarar sağlamaz.",
         "E": "YANLIS — Everolimusun agresif hipofiz tümöründe verisi sınırlıdır; temozolomid öncesi birinci seçenek değildir."
       },
-      "etiketler": ["Agresif hipofiz tümörü", "Temozolomid", "Dopamin agonisti direnci", "Ki-67", "Prolaktinoma"],
+      "etiketler": [
+        "Agresif hipofiz tümörü",
+        "Temozolomid",
+        "Dopamin agonisti direnci",
+        "Ki-67",
+        "Prolaktinoma"
+      ],
       "zorluk": "zor",
       "kaynak": "ESE 2018 agresif hipofiz tümörleri ve karsinomları kılavuzu (Raverot ve ark.); TEMD Hipofiz Hastalıkları Kılavuzu 2022"
     },
@@ -168,7 +213,13 @@
         "D": "YANLIS — Pasireotid ACTH ve kortizolü artırmaz, aksine azaltabilir; Cushing hastalığında da bu nedenle kullanılır.",
         "E": "YANLIS — IGF-1 normaldir; doz artışı hiperglisemiyi kötüleştirir ve endike değildir."
       },
-      "etiketler": ["Pasireotid", "Hiperglisemi", "SSTR5", "İnkretin", "Akromegali"],
+      "etiketler": [
+        "Pasireotid",
+        "Hiperglisemi",
+        "SSTR5",
+        "İnkretin",
+        "Akromegali"
+      ],
       "zorluk": "orta",
       "kaynak": "Konu anlatımı (MediSea premium); Fleseriu ve ark., Pituitary Society akromegali güncellemesi, Pituitary 2021"
     },
@@ -192,7 +243,13 @@
         "D": "DOGRU — Peripartum dönem, erken ACTH kaybı, AVP eksikliği ve tipik MRG lenfositik hipofiziti gösterir; önce hidrokortizon, sonra desmopressin ve izlem.",
         "E": "YANLIS — Görme alanı ve kraniyal sinir tutulumu olmayan hastada yüksek doz steroid ve biyopsi ilk basamak değildir; spontan gerileme sıktır."
       },
-      "etiketler": ["Lenfositik hipofizit", "Postpartum", "AVP eksikliği", "Sheehan sendromu", "Glukokortikoid replasmanı"],
+      "etiketler": [
+        "Lenfositik hipofizit",
+        "Postpartum",
+        "AVP eksikliği",
+        "Sheehan sendromu",
+        "Glukokortikoid replasmanı"
+      ],
       "zorluk": "orta",
       "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 5)"
     },
@@ -216,7 +273,13 @@
         "D": "YANLIS — IgG4 hastalığı bu akciğer ve kemik paternini açıklamaz; ampirik steroid tanıyı geciktirir.",
         "E": "YANLIS — Sistemik bulgular primer hipofiziti dışlar; tanısız ampirik steroid uygun değildir."
       },
-      "etiketler": ["Langerhans hücreli histiyositoz", "Santral AVP eksikliği", "Sap kalınlaşması", "BRAF V600E", "İnfiltratif hipofiz hastalığı"],
+      "etiketler": [
+        "Langerhans hücreli histiyositoz",
+        "Santral AVP eksikliği",
+        "Sap kalınlaşması",
+        "BRAF V600E",
+        "İnfiltratif hipofiz hastalığı"
+      ],
       "zorluk": "orta",
       "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 11)"
     },
@@ -240,9 +303,20 @@
         "D": "YANLIS — BT ve MRG kanamanın adenom içinde olduğunu gösteriyor; LP tanıya katkı sağlamaz ve steroidi geciktirir.",
         "E": "DOGRU — Kan örneği alındıktan sonra hemen IV hidrokortizon; ağır görme kaybı ya da bilinç bozukluğu yoksa konservatif izlem."
       },
-      "etiketler": ["Hipofiz apopleksisi", "Hidrokortizon", "Okülomotor felç", "Konservatif yönetim", "Adrenal kriz"],
+      "etiketler": [
+        "Hipofiz apopleksisi",
+        "Hidrokortizon",
+        "Okülomotor felç",
+        "Konservatif yönetim",
+        "Adrenal kriz"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 6); İngiltere hipofiz apopleksisi kılavuzu 2011 (Rajasekaran ve ark.)"
+      "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 6); İngiltere hipofiz apopleksisi kılavuzu 2011 (Rajasekaran ve ark.)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 Bölüm 6: kortizol için kan alındıktan sonra sonuç beklenmeden 100–200 mg IV hidrokortizon; görme kaybı ilerlemeyen hastada konservatif izlem",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s11",
@@ -264,7 +338,13 @@
         "D": "YANLIS — Hasta fizyolojik dozda hidrokortizon alıyor; desmopressini sürdürmek hiponatremiyi ağırlaştırır.",
         "E": "YANLIS — Tablo geçicidir; desmopressinle tolvaptanı birlikte vermek çelişkilidir ve aşırı düzeltme riski taşır."
       },
-      "etiketler": ["Trifazik yanıt", "Postoperatif hiponatremi", "AVP eksikliği", "Transsfenoidal cerrahi", "Desmopressin"],
+      "etiketler": [
+        "Trifazik yanıt",
+        "Postoperatif hiponatremi",
+        "AVP eksikliği",
+        "Transsfenoidal cerrahi",
+        "Desmopressin"
+      ],
       "zorluk": "orta",
       "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 8)"
     },
@@ -288,7 +368,13 @@
         "D": "YANLIS — Kist içi tedaviler monokistik adamantinomatöz tipte düşünülür; solid papiller tümörde uygulanamaz.",
         "E": "YANLIS — Klasik sitotoksik kemoterapi kraniyofarenjiyomda genellikle etkisizdir."
       },
-      "etiketler": ["Kraniyofarenjiyom", "Papiller tip", "BRAF V600E", "Hedefe yönelik tedavi", "Sellar kitle"],
+      "etiketler": [
+        "Kraniyofarenjiyom",
+        "Papiller tip",
+        "BRAF V600E",
+        "Hedefe yönelik tedavi",
+        "Sellar kitle"
+      ],
       "zorluk": "zor",
       "kaynak": "Brastianos ve ark., N Engl J Med 2023 (papiller kraniyofarenjiyomda BRAF–MEK inhibisyonu, faz 2); TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 4)"
     },
@@ -312,7 +398,13 @@
         "D": "YANLIS — Makroinsidentalomada hormon değerlendirmesi zorunludur ve ilk kontrol MRG 6. aydadır.",
         "E": "DOGRU — Prolaktin + IGF-1, makroadenomda hipopitüitarizm taraması, kiazmaya yakın kitlede görme alanı ve 6. ayda MRG."
       },
-      "etiketler": ["Hipofiz insidentaloması", "Makroadenom", "Hipopitüitarizm taraması", "Görme alanı", "İzlem"],
+      "etiketler": [
+        "Hipofiz insidentaloması",
+        "Makroadenom",
+        "Hipopitüitarizm taraması",
+        "Görme alanı",
+        "İzlem"
+      ],
       "zorluk": "kolay",
       "kaynak": "Endocrine Society 2011 hipofiz insidentaloması kılavuzu (Freda ve ark.); TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 3)"
     },
@@ -336,7 +428,13 @@
         "D": "YANLIS — Remisyon eşiği 2 µg/dL'dir ve hasta bunu karşılıyor; erken dönemde 1 mg DST remisyon değerlendirmesinde kullanılmaz.",
         "E": "YANLIS — Kortizol 1,1 µg/dL iken replasman vermemek adrenal kriz riski taşır; yakınmalar gerçek yetmezlik ve çekilme bulgularıdır."
       },
-      "etiketler": ["Cushing hastalığı", "Cerrahi remisyon", "Postoperatif kortizol", "Glukokortikoid çekilme sendromu", "Nüks izlemi"],
+      "etiketler": [
+        "Cushing hastalığı",
+        "Cerrahi remisyon",
+        "Postoperatif kortizol",
+        "Glukokortikoid çekilme sendromu",
+        "Nüks izlemi"
+      ],
       "zorluk": "orta",
       "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022; Endocrine Society 2015 Cushing sendromu tedavi kılavuzu (Nieman ve ark.)"
     },
@@ -360,9 +458,507 @@
         "D": "DOGRU — Timoma zemininde kazanılmış izole GH, PRL ve TSH eksikliği anti-PIT1 hipofizitidir.",
         "E": "YANLIS — POU1F1 mutasyonu aynı hormon paternini yapar ama doğuştandır; normal boy ve erişkin başlangıç bununla bağdaşmaz."
       },
-      "etiketler": ["Anti-PIT1 hipofiziti", "Paraneoplastik sendrom", "Timoma", "Santral hipotiroidi", "PIT1 soyu"],
+      "etiketler": [
+        "Anti-PIT1 hipofiziti",
+        "Paraneoplastik sendrom",
+        "Timoma",
+        "Santral hipotiroidi",
+        "PIT1 soyu"
+      ],
       "zorluk": "zor",
       "kaynak": "TEMD Hipofiz Hastalıkları Kılavuzu 2022 (Bölüm 5); Yamamoto M, Takahashi Y. Pituitary-Immune Interface. In: The Pituitary. Elsevier; 2022"
+    },
+    {
+      "id": "h1",
+      "metin": "24 yaşında kadın hasta, 3 aydır adet görmeme ve memeden süt gelmesi yakınmasıyla başvuruyor. Serum prolaktini 68 ng/mL bulunuyor. TEMD 2022'ye göre hiperprolaktinemi ayırıcı tanısında İLK yapılması gereken hangisidir?",
+      "secenekler": {
+        "A": "Kontrastlı hipofiz MR çekmek",
+        "B": "TRH uyarı testi yapmak",
+        "C": "Gebeliği dışlamak",
+        "D": "Kabergolin başlamak",
+        "E": "Görme alanı muayenesi yapmak"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Hiperprolaktinemide ilk adım gebeliği dışlamaktır; sonra ilaç, hipotiroidi, böbrek/karaciğer, en son görüntüleme (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022 sırası: gebelik → ilaç öyküsü (özellikle antipsikotik, antidepresan, trankilizan) → primer hipotiroidi → karaciğer ve böbrek fonksiyonları → ancak bunlar dışlandıktan sonra hipotalamo-hipofizer görüntüleme.\n\nNormal PRL 5–20 ng/mL; kadında 25 ng/mL'nin altındadır. Stres yoksa tek ölçüm tanı için yeterlidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Görüntüleme, gebelik, ilaç, hipotiroidi ve böbrek/karaciğer nedenleri dışlandıktan SONRA yapılır.",
+        "B": "YANLIS — TEMD 2022: PRL salınımını araştıran dinamik testler (TRH, L-dopa, domperidon) artık önerilmemektedir.",
+        "C": "DOGRU — TEMD 2022: kadınlarda hiperprolaktinemi ayırıcı tanısına gebelik dışlanarak başlanmalıdır; ardından ilaçlar, primer hipotiroidi, karaciğer ve böbrek fonksiyonları değerlendirilir.",
+        "D": "YANLIS — Neden belirlenmeden tedavi başlanmaz; fizyolojik ve ikincil nedenler önce dışlanır.",
+        "E": "YANLIS — Görme alanı makroadenom ya da kiazma yakınlığında istenir; ilk basamak değildir."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "Hiperprolaktinemi",
+        "Ayırıcı tanı"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, ayırıcı tanı paragrafı ('ayırıcı tanısına gebelik dışlanarak başlanmalıdır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h2",
+      "metin": "35 yaşında kadın hasta, rutin kontrolde prolaktini 92 ng/mL bulunuyor. Adetleri düzenli, galaktoresi yok, ilaç kullanmıyor; gebelik testi negatif, TSH ve böbrek fonksiyonları normal. TEMD 2022'ye göre bir sonraki en uygun adım hangisidir?",
+      "secenekler": {
+        "A": "Makroprolaktin tayini yapmak",
+        "B": "Doğrudan kabergolin başlamak",
+        "C": "Hipofiz BT çekmek",
+        "D": "Serumu 1/100 seyrelterek yeniden ölçmek",
+        "E": "Domperidon uyarı testi yapmak"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Asemptomatik hiperprolaktinemide önce makroprolaktin; saptanırsa ileri tetkik gerekmez (TEMD 2022).",
+      "aciklama_detay": "Makroprolaktin (büyük büyük PRL, çoğu IgG-PRL kompleksi) biyolojik olarak büyük ölçüde inaktiftir ve böbrekten geç temizlendiği için birikir.\n\nTEMD 2022: makroprolaktinemide hastaların %20'sinde galaktore, %45'inde oligo/amenore görülebilir; prolaktinomalar da makroprolaktin salgılayabilir. Bu yüzden semptomatik hastada makroprolaktin varlığı adenomu dışlamaz.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: serum PRL düzeyi yüksek olan asemptomatik hastalarda makroprolaktin tayini yapılır; makroprolaktinemi saptanırsa ileri tetkike gerek kalmaz.",
+        "B": "YANLIS — Asemptomatik yükseklikte önce makroprolaktinemi dışlanmalıdır; biyolojik olarak inaktif büyük molekül tedavi gerektirmez.",
+        "C": "YANLIS — Görüntülemede ilk tercih gadolinyumlu MR'dır; üstelik makroprolaktinemi dışlanmadan görüntüleme gereksiz olabilir.",
+        "D": "YANLIS — Seyreltme kanca etkisi içindir: makroadenom varken PRL beklenenden DÜŞÜK ise yapılır.",
+        "E": "YANLIS — TEMD 2022: dinamik testler artık önerilmemektedir."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "Makroprolaktinemi",
+        "Tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, makroprolaktinemi paragrafı + 'Asemptomatiklerde makroprolaktinemi araştırılmalıdır' özeti",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h3",
+      "metin": "48 yaşında erkek hasta, baş ağrısı ve bitemporal hemianopsiyle başvuruyor. MR'da kavernöz sinüse uzanan 42 mm hipofiz makroadenomu var. Serum prolaktini 54 ng/mL bulunuyor. TEMD 2022'ye göre cerrahi kararından önce yapılması gereken hangisidir?",
+      "secenekler": {
+        "A": "Makroprolaktin tayini yapmak",
+        "B": "Prolaktini 3 gün sonra tekrarlamak",
+        "C": "Sap etkisi kabul edip doğrudan cerrahiye vermek",
+        "D": "TRH uyarı testi yapmak",
+        "E": "Serumu 1/100 oranında seyrelterek prolaktini yeniden ölçmek"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Dev adenom + 'ılımlı' PRL → kanca etkisi; 1/100 seyreltmeyle tekrar ölç (TEMD 2022).",
+      "aciklama_detay": "Kanca etkisi, iki bölgeli immünometrik ölçümlerde (ECLIA, ICMA, IRMA) aşırı yüksek antijenin her iki antikoru da ayrı ayrı doyurmasıyla oluşan yalancı DÜŞÜK sonuçtur.\n\nPratik önemi: dev prolaktinoma (>4 cm, PRL genellikle >1000 ng/mL) yanlışlıkla fonksiyonsuz adenom sanılıp gereksiz cerrahiye verilebilir; oysa prolaktinomada ilk tedavi dopamin agonistidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Makroprolaktin yalancı YÜKSEKLİK açıklar; burada sorun dev adenoma göre yalancı DÜŞÜK değerdir.",
+        "B": "YANLIS — Tekrarlanan ölçüm aynı yöntemsel hatayı (kanca etkisi) yineler.",
+        "C": "YANLIS — Sap etkisi demeden önce kanca etkisi dışlanmalıdır; dev prolaktinomanın ilk tedavisi cerrahi değil dopamin agonistidir.",
+        "D": "YANLIS — TEMD 2022: dinamik testler önerilmemektedir.",
+        "E": "DOGRU — TEMD 2022: makroadenomda PRL beklenildiği kadar yüksek değilse kanca etkisi (hook effect) mutlaka akla gelmelidir; serum 1/100 seyreltilip ölçüm tekrarlanır. Makroprolaktinomada seyreltme sonrası değer çok daha artar."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "Kanca etkisi",
+        "Tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, tanı paragrafı ('Hook Effect ... serum 1/100 oranında dilüe edilip, ölçüm tekrarlanır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h4",
+      "metin": "TEMD 2022'ye göre fonksiyonsuz bir hipofiz makroadenomunda sap basısına bağlı prolaktin yüksekliği genellikle hangi düzeyin altında kalır?",
+      "secenekler": {
+        "A": "25 ng/mL",
+        "B": "100 ng/mL",
+        "C": "500 ng/mL",
+        "D": "1000 ng/mL",
+        "E": "2000 ng/mL"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Sap etkisi: PRL genellikle <100 ng/mL (nadiren 200'e kadar); kanca etkisi de bakılmalı (TEMD 2022).",
+      "aciklama_detay": "Hipofiz sapının basısı hipotalamustan gelen dopaminin laktotroplara ulaşmasını engeller; PRL'nin üzerindeki tonik baskı kalkar.\n\nTEMD 2022: hafif PRL yüksekliğine eşlik eden adenomda kesin prolaktinoma tanısı konamaz; adenom boyutu ile PRL düzeyi arasında paralel ilişki vardır. Fonksiyonsuz makroadenomda prolaktinomayla ayrımda kanca etkisi de bakılmalıdır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu, kadında normal PRL'nin üst sınırıdır; sap etkisi bunun üzerinde yükseklik yapar.",
+        "B": "DOGRU — TEMD 2022: fonksiyonsuz makroadenomda sap basısına bağlı PRL genellikle 100 ng/mL'nin altındadır, nadiren 200 ng/mL'ye çıkabilir.",
+        "C": "YANLIS — Bu düzey prolaktinomayı düşündürür; sap etkisi bu kadar yükseltmez.",
+        "D": "YANLIS — Bu düzey dev prolaktinomaya özgüdür.",
+        "E": "YANLIS — Sap etkisiyle bu düzeye ulaşılmaz."
+      },
+      "etiketler": [
+        "Fonksiyonsuz adenom",
+        "Sap etkisi",
+        "Hiperprolaktinemi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Fonksiyonsuz Hipofiz Adenomları",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 fonksiyonsuz adenom, tanı ('sap basısına bağlı PRL değeri genellikle 100 ng/mL altındadır, nadiren 200 ng/mL’ye yükselebilir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h5",
+      "metin": "Şizofreni nedeniyle tipik antipsikotik (haloperidol) kullanan 30 yaşında kadın hastada prolaktin 85 ng/mL bulunuyor. TEMD 2022'ye göre ilaca bağlı hiperprolaktinemiyi sınamak için ilaç psikiyatriyle birlikte kesilebiliyorsa ne kadar süre sonra prolaktin yeniden ölçülmelidir?",
+      "secenekler": {
+        "A": "6 saat",
+        "B": "3 ay",
+        "C": "6 ay",
+        "D": "3 gün",
+        "E": "1 yıl"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "İlaca bağlı hiperprolaktinemi: ilaç kesilebiliyorsa 3 gün sonra PRL tekrarı; kesilemiyorsa hipofiz MR (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: ilaç kesilemiyorsa, PRL yüksekliği ilaçtan önce de varsa ya da ilaç kesilmesine rağmen sürüyorsa, diğer nedenler dışlandıktan sonra hipofiz mutlaka görüntülenmelidir.\n\nTedavi: ilaç değişikliği mümkünse ek tedavi gerekmez; kesilemiyorsa psikiyatriyle PRL'yi daha az yükselten 2. kuşak antipsikotiğe geçilebilir. Dopamin agonistleri psikotik belirtileri alevlendirebilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — İlacın etkisinin kalkması için çok kısa bir süredir.",
+        "B": "YANLIS — Gereksiz uzun bir süredir ve psikotik alevlenme riskini artırır.",
+        "C": "YANLIS — Gereksiz uzun bir süredir.",
+        "D": "DOGRU — TEMD 2022: tipik antipsikotiklere bağlı olduğu düşünülen hiperprolaktinemide 3 gün ilaç kesilip PRL tekrar ölçülmelidir (bazı antipsikotikler daha uzun süre yükseklik yapabilir).",
+        "E": "YANLIS — Gereksiz uzun bir süredir."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "İlaca bağlı hiperprolaktinemi",
+        "Antipsikotik"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, tanı ('3 gün ilaç kesilip PRL düzeyi tekrar ölçülmelidir') + özet kutusu",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h6",
+      "metin": "26 yaşında kadın hasta, amenore ve galaktore nedeniyle değerlendiriliyor; prolaktin 180 ng/mL, MR'da 7 mm mikroadenom var ve ikincil nedenler dışlanmış. TEMD 2022'ye göre ilk tercih edilecek tedavi hangisidir?",
+      "secenekler": {
+        "A": "Transsfenoidal cerrahi",
+        "B": "Kabergolin",
+        "C": "Radyoterapi",
+        "D": "Bromokriptin",
+        "E": "Oktreotid LAR"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Prolaktinomada ilk tedavi dopamin agonisti, ilk tercih kabergolin (TEMD 2022).",
+      "aciklama_detay": "Tedaviden beklenenler: tümör küçülmesi, bası bulgularının düzelmesi, gonadal fonksiyonun ve fertilitenin sağlanması, galaktorenin düzelmesi, kemik kaybının önlenmesi.\n\nTEMD 2022: pergolid kalp kapak hastalığı nedeniyle 2007'de ABD'de piyasadan kaldırılmıştır; kinagolid kabergolin kadar etkilidir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: cerrahi ilk tedavi değildir; mikroadenomda kür oranı %61 civarındadır.",
+        "B": "DOGRU — TEMD 2022: ilk tedavi seçeneği dopamin agonistleriyle medikaldir; kullanım kolaylığı, daha yüksek etkinlik ve daha az yan etki nedeniyle ilk tercih kabergolindir.",
+        "C": "YANLIS — TEMD 2022: radyoterapi primer tedavi seçeneği değildir.",
+        "D": "YANLIS — Ülkemizde kullanılır ama etkinliği daha düşük, yan etkisi daha fazladır; ilk tercih değildir.",
+        "E": "YANLIS — Somatostatin analoğu prolaktinomada tedavi seçeneği değildir."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "Tedavi",
+        "Kabergolin"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, tedavi ('CAB ... ilk tercih edilendir'); cerrahi ve RT'nin ilk seçenek olmadığı paragraflar",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h7",
+      "metin": "TEMD 2022'ye göre prolaktinoma nedeniyle kabergolin kullanan aşağıdaki hastalardan hangisinde en az 2 yılda bir ekokardiyografi yapılması önerilir?",
+      "secenekler": {
+        "A": "2 yıldır haftada 0,5 mg kabergolin kullanan, muayenesi normal 32 yaşındaki hasta",
+        "B": "Tedaviye yeni başlanan, muayenesi normal 28 yaşındaki hasta",
+        "C": "4 yıldır haftada 1 mg kabergolin kullanan, muayenesi normal 40 yaşındaki hasta",
+        "D": "6 yıldır haftada 3,5 mg kabergolin kullanan hasta",
+        "E": "Kabergolini 1 yıl önce kesilmiş 45 yaşındaki hasta"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Kabergolinde eko: üfürüm, >5 yıl ve >3 mg/hafta ya da 50 yaş sonrası sürecek tedavi → en az 2 yılda bir (TEMD 2022).",
+      "aciklama_detay": "Kabergolinin kapak hastalığı yapma riski 5-HT2B reseptör agonizmine bağlıdır ve Parkinson hastalığındaki yüksek dozlarda gösterilmiştir.\n\nTEMD 2022: prolaktinomada kullanım süresi ve kümülatif doz ile valvülopati arasında ilişki bulunamamış, standart dozda valvülopati bildirilmemiştir; her hastaya yıllık rutin eko gerekmez.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: standart dozda valvülopati bildirilmemiştir; rutin yıllık ekokardiyografi gerekmez.",
+        "B": "YANLIS — Hiçbir risk ölçütü yoktur.",
+        "C": "YANLIS — Süre 5 yılın altında, doz 3 mg/haftanın altında, yaş 50'nin altındadır.",
+        "D": "DOGRU — TEMD 2022: üfürüm duyulanlara, 5 yıldan uzun süre >3 mg/hafta kabergolin kullananlara ya da 50 yaşından sonra da tedaviyi sürdüreceklere en az 2 yılda bir ekokardiyografi önerilir.",
+        "E": "YANLIS — İlaç kesilmiştir ve risk ölçütü yoktur."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "Kabergolin",
+        "Valvülopati"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, 'Kalp kapak hastalığı' paragrafı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h8",
+      "metin": "TEMD 2022'ye göre prolaktinomada kabergolin direnci nasıl tanımlanır?",
+      "secenekler": {
+        "A": "En az 3 ay süreyle haftada 3 mg kabergoline rağmen prolaktinin normale gelmemesi",
+        "B": "1 ay süreyle haftada 0,5 mg kabergoline rağmen prolaktinin normale gelmemesi",
+        "C": "Tedavinin ilk haftasında prolaktinin %50'den az düşmesi",
+        "D": "6 ay haftada 1 mg kabergoline rağmen adenomun tamamen kaybolmaması",
+        "E": "Kabergolin kesildikten sonra hiperprolaktineminin nüks etmesi"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "DA direnci: ≥3 ay, CAB 3 mg/hafta (BRC 15 mg/gün) dozunda PRL normalleşmiyor (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: makroprolaktinomada ≥%50 küçülmeme ya da fertilitenin geri dönmemesi de bazı yazarlarca direnç sayılır, ancak karşı görüş vardır.\n\nDirenç erkekte ve makroadenomda daha sıktır. Bromokriptin direncinde kabergoline geçilip doz basamaklı artırıldığında %80'inde normoprolaktinemi sağlanır. Tedavi başarısızlığında uyum kusuru, yetersiz doz ve malign karakter de düşünülmelidir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: en az 3 ay süreyle BRC 15 mg/gün, CAB 3 mg/hafta ya da kinagolid 300 μg/gün dozunda kullanıldığı hâlde PRL'nin normale gelmemesi direnç olarak tanımlanır.",
+        "B": "YANLIS — Hem süre hem doz yetersizdir; doz basamaklı artırılmadan direnç denmez.",
+        "C": "YANLIS — Tanımda böyle bir erken ölçüt yoktur.",
+        "D": "YANLIS — Tanım biyokimyasaldır; adenomun kaybolmaması tek başına direnç değildir.",
+        "E": "YANLIS — Kesilme sonrası nüks direnç değildir; tedavi yeniden başlanır."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "Dopamin agonisti direnci"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, DA direnci paragrafı ('En az 3 ay süre ile ... CAB 3 mg/hafta')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h9",
+      "metin": "TEMD 2022'ye göre daha önce etkin tedavi EDİLMEMİŞ makroprolaktinomalı bir kadında gebelik süresince belirgin tümör büyümesi riski yaklaşık ne kadardır?",
+      "secenekler": {
+        "A": "%0,5",
+        "B": "%2,4",
+        "C": "%21",
+        "D": "%4,8",
+        "E": "%60"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Gebelikte büyüme: mikro %2,4 · tedavi edilmiş makro %4,8 · tedavi edilmemiş makro %21 (TEMD 2022).",
+      "aciklama_detay": "Östrojen laktotrop hiperplazisi yaparak tümörü büyütebilir. Riski belirleyen en önemli etken hastanın daha önce etkin tedavi edilip edilmediğidir.\n\nTEMD 2022: makroprolaktinomada gebelik etkin tedavi sağlandıktan sonra düşünülmelidir. Gebelikte rutin PRL izlenmez; baş ağrısı ya da görme yakınması olursa görme alanı ve kontrastsız MR yapılır. Sella dışına taşmış ya da bası yapan makroadenomda tedaviye devam edilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Gebelikte büyüme riski hiçbir grupta bu kadar düşük değildir.",
+        "B": "YANLIS — Bu, mikroprolaktinomadaki risktir.",
+        "C": "DOGRU — TEMD 2022: büyüme riski gebe mikroprolaktinomalarda %2,4; daha önce cerrahi, RT ya da 1 yıldan uzun DA almış makroprolaktinomada %4,8; etkin tedavi edilmemiş makroprolaktinomada ise %21 civarındadır.",
+        "D": "YANLIS — Bu, önceden etkin tedavi edilmiş makroprolaktinomadaki risktir.",
+        "E": "YANLIS — Bildirilen en yüksek risk bunun çok altındadır."
+      },
+      "etiketler": [
+        "Prolaktinoma",
+        "Gebelik"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Prolaktinoma",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 prolaktinoma, gebelik paragrafı (%2,4 · %4,8 · %21)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h10",
+      "metin": "45 yaşında erkek hasta, yüzünde kabalaşma, el ve ayaklarında büyüme ve yeni tanı diyabetle başvuruyor. TEMD 2022'ye göre akromegali tanısında İLK basamak test hangisidir?",
+      "secenekler": {
+        "A": "Rastgele (random) GH ölçümü",
+        "B": "Kontrastlı hipofiz MR",
+        "C": "Serum prolaktin",
+        "D": "Gece yarısı tükürük kortizolü",
+        "E": "Yaşa ve cinsiyete göre değerlendirilen serum IGF-1"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Akromegali tanısında ilk basamak IGF-1; random GH anlamsız; doğrulama OGTT ile GH baskılanması (TEMD 2022).",
+      "aciklama_detay": "GH pulsatil salgılandığı için tek ölçüm yanıltıcıdır; IGF-1 ise GH'nin bütünleşik etkisini yansıtır.\n\nTEMD 2022: OGTT sırasında GH ölçümü tanıda standarttır; 75 g glukozla 0–120. dakikalarda GH ölçülür. Antidiyabetik ve SRL tedavisi testi etkiler.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: random GH ölçümü akromegali tanısında anlamlı değildir (pulsatil salınım).",
+        "B": "YANLIS — Görüntüleme biyokimyasal tanı konduktan sonra yapılır.",
+        "C": "YANLIS — Eş salınım için ölçülür ama tanı testi değildir.",
+        "D": "YANLIS — Cushing sendromu tarama testidir.",
+        "E": "DOGRU — TEMD 2022: akromegali tanısında serum IGF-1 ölçümü ilk basamak olmalıdır; yaş ve cinsiyete göre değerlendirilir."
+      },
+      "etiketler": [
+        "Akromegali",
+        "Tanı",
+        "IGF-1"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Akromegali",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 akromegali, tanı paragrafı ('IGF-1 değerinin ölçümü ilk basamak olmalıdır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h11",
+      "metin": "IGF-1'i yaşa göre yüksek bulunan bir hastada 75 g OGTT yapılıyor. TEMD 2022'ye göre test sırasında en düşük GH değeri hangi eşiğin altına inerse akromegali tanısı dışlanır?",
+      "secenekler": {
+        "A": "0,4 μg/L",
+        "B": "1 μg/L",
+        "C": "2,5 μg/L",
+        "D": "5 μg/L",
+        "E": "10 μg/L"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "OGTT'de GH nadiri <0,4 μg/L → akromegali dışlanır (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: OGTT sırasındaki GH düzeyleri yaş, cinsiyet, BKİ ve kadında östrojen durumundan etkilenir. Diyabetli hastada OGTT'nin yorumu güçtür.\n\nAynı eşik (<0,4 μg/L) postoperatif dönemde 'cerrahi remisyon' tanımında da kullanılır.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — TEMD 2022: OGTT sırasında serum GH düzeyinin <0,4 μg/L olması ile akromegali tanısı dışlanır.",
+        "B": "YANLIS — 1 μg/L, tedavi sonrası 'kontrol' eşiği olarak geçer; tanıyı dışlamak için kullanılan eşik daha düşüktür.",
+        "C": "YANLIS — Eski, daha az duyarlı ölçümler döneminin eşiğidir.",
+        "D": "YANLIS — Çok yüksek bir eşiktir; birçok hasta gözden kaçar.",
+        "E": "YANLIS — Akromegaliyi dışlamak için kullanılmaz."
+      },
+      "etiketler": [
+        "Akromegali",
+        "OGTT",
+        "Tanı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Akromegali",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 akromegali, tanı paragrafı ('serum GH düzeyi <0,4 μg/L olması ile akromegali tanısı dışlanır')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h12",
+      "metin": "Akromegali nedeniyle transsfenoidal adenomektomi yapılan 38 yaşında kadın hastada klinik bulgular günler içinde düzelmeye başlıyor. TEMD 2022'ye göre postoperatif biyokimyasal ve görüntüleme değerlendirmesi için en uygun zaman hangisidir?",
+      "secenekler": {
+        "A": "Cerrahiden 24 saat sonra",
+        "B": "Cerrahiden 1 hafta sonra",
+        "C": "Cerrahiden 2 yıl sonra",
+        "D": "Cerrahiden 3 ay sonra",
+        "E": "Yalnızca semptom tekrarlarsa"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Akromegali postop değerlendirme 3. ayda (biyokimya + MR); IGF-1 12. aya dek oturabilir; GH <0,4 μg/L cerrahi remisyon (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: serum GH <0,4 μg/L 'cerrahi remisyon', <1 μg/L ise hastalığın 'kontrol' altına alındığının ve mortalite riskinin azaldığının göstergesidir. IGF-1'in stabilleşmesi 12. aya kadar sürebilir.\n\nKür oranları deneyimli merkezde mikroadenomda %80–85, makroadenomda %50–65'tir. Cerrahi sonrası GH ve IGF-1 yüksek kalanlara somatostatin analoğu eklenir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Erken GH değerleri cerrahi strese bağlı yanıltıcı olabilir; kılavuzun önerdiği zaman bu değildir.",
+        "B": "YANLIS — IGF-1'in yarı ömrü ve stabilleşmesi nedeniyle erkendir; ödem ve kanama MR'ı yanıltır.",
+        "C": "YANLIS — Gereksiz geç; persistan hastalıkta tedavi gecikir.",
+        "D": "DOGRU — TEMD 2022: postoperatif değerlendirme için en uygun zaman cerrahi sonrası 3. aydır; rezidü tümör için hipofiz MR da en erken 3 ay sonra yapılmalıdır.",
+        "E": "YANLIS — Persistan hastalık sessiz seyredebilir; planlı değerlendirme şarttır."
+      },
+      "etiketler": [
+        "Akromegali",
+        "Cerrahi",
+        "İzlem"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Akromegali",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 akromegali, cerrahi tedavi ('Postoperatif değerlendirme için en uygun zaman cerrahi sonrası 3. ay')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h13",
+      "metin": "Akromegali nedeniyle pegvisomant başlanan bir hastada TEMD 2022'ye göre karaciğer fonksiyon testleri nasıl izlenmelidir?",
+      "secenekler": {
+        "A": "Yalnızca başlangıçta bir kez; sonra izlem gerekmez",
+        "B": "Yılda bir; transaminazlar 10 kata çıkarsa ilaç kesilir",
+        "C": "İlk 6 ay her ay; transaminaz yükselirse doz iki katına çıkarılır",
+        "D": "KCFT izlenmez; yalnızca IGF-1 izlenir",
+        "E": "İlk 6 ay her ay, sonra 6 ayda bir; transaminazlar normalin 3 katı ve üzerine çıkarsa ilaç kesilir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Pegvisomant: KCFT ilk 6 ay aylık, sonra 6 ayda bir; ≥3× ULN'de kes; rezidü tümörde MR ile boyut izle (TEMD 2022).",
+      "aciklama_detay": "Pegvisomant GH reseptör antagonistidir; GH'yi düşürmez, IGF-1'i düşürür. Bu yüzden izlemde GH değil IGF-1 kullanılır.\n\nTEMD 2022: hastaların %6,8'inde tümör büyümesi olabileceği için rezidü tümörü olan ve RT almamışlarda MR ile boyut izlenmelidir. Enjeksiyon yerinde lipohipertrofi/lipoatrofi gelişebilir; günlük enjeksiyon, tümörü küçültmemesi ve maliyet kullanımını kısıtlar.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Pegvisomantla transaminaz artışı bildirilmiştir; düzenli izlem gerekir.",
+        "B": "YANLIS — Hem sıklık hem kesme eşiği yanlıştır.",
+        "C": "YANLIS — Karaciğer toksisitesinde doz artırılmaz, ilaç kesilir.",
+        "D": "YANLIS — IGF-1 etkinlik, KCFT güvenlik izlemidir; ikisi de gerekir.",
+        "E": "DOGRU — TEMD 2022: pegvisomant kullananlarda KCFT ilk altı ay boyunca her ay, sonra her altı ayda bir kontrol edilmeli; transaminazları 3 kat ve üzerinde artanlarda tedavi kesilmelidir."
+      },
+      "etiketler": [
+        "Akromegali",
+        "Pegvisomant",
+        "Yan etki"
+      ],
+      "zorluk": "zor",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Akromegali",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 akromegali, pegvisomant paragrafı ('ilk altı ay boyunca her ay ... 3 kat ve üzerinde artan hastalarda tedavinin kesilmesi')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h14",
+      "metin": "Akromegali nedeniyle uzun etkili somatostatin analoğu (lanreotid) kullanan 32 yaşında kadın hasta gebelik planlıyor. TEMD 2022'ye göre en uygun yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Gebelik boyunca SRL'ye devam etmek",
+        "B": "Gebe kalma girişiminden yaklaşık 2 ay önce uzun etkili somatostatin analoğunu kesmek",
+        "C": "SRL'yi kesip yerine pegvisomant başlamak",
+        "D": "Gebelik süresince her ay OGTT ile GH baskılanmasını izlemek",
+        "E": "Gebelikten önce mutlaka radyoterapi uygulamak"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Akromegalide gebelik: uzun etkili SRL ve pegvisomant gebelikten ~2 ay önce kesilir; DA güvenli görünür (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: akromegalik gebede dopamin agonisti, prolaktinoma verilerine dayanarak güvenli görünmektedir. Akromegali kardiyovasküler mortaliteyi artırsa da gebelik süresince tedavinin kesilmesinin uzun dönem prognozu bozmadığı düşünülmektedir.\n\nKaynaklar arası fark: ESE'nin son kılavuzu uzun etkili SRL'ye gebelik doğrulanana dek devam edilebileceğini söyler. Tercih sizin.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — TEMD 2022: SRL plasentayı geçer, fetoplasental dolaşımı bozup mikrozomiye yol açabilir.",
+        "B": "DOGRU — TEMD 2022: gebe kalma girişiminden yaklaşık 2 ay önce uzun etkili SRL formülasyonlarının ve pegvisomantın kesilmesi önerilir (ESE'nin son kılavuzu gebelik doğrulanana dek devam edilebileceğini belirtir).",
+        "C": "YANLIS — Pegvisomantla gebelik deneyimi olgu sunumlarıyla sınırlıdır; o da gebelikten önce kesilir.",
+        "D": "YANLIS — Gebelikte plasental GH nedeniyle bu testler yorumlanamaz; kılavuzun önerisi değildir.",
+        "E": "YANLIS — Radyoterapi gebelik planı için önerilen bir hazırlık değildir."
+      },
+      "etiketler": [
+        "Akromegali",
+        "Gebelik",
+        "Somatostatin analoğu"
+      ],
+      "zorluk": "orta",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Akromegali",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 akromegali, gebelik paragrafı ('Gebe kalma girişiminden yaklaşık 2 ay önce ... kesilmesi önerilmektedir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h15",
+      "metin": "62 yaşında erkek hastada baş ağrısı nedeniyle çekilen beyin BT'sinde rastlantısal sellar kitle saptanıyor. TEMD 2022'ye göre bir sonraki görüntüleme adımı hangisidir?",
+      "secenekler": {
+        "A": "6 ay sonra BT'yi tekrarlamak",
+        "B": "Ga-68 DOTATATE PET-BT",
+        "C": "Hipofiz MR çekmek",
+        "D": "Doğrudan transsfenoidal cerrahi",
+        "E": "Görüntüleme gerekmez; yalnız klinik izlem"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "BT'de saptanan hipofiz insidentaloması → mutlaka hipofiz MR; kiazmaya yakınsa görme alanı; PRL ve IGF-1 ölç (TEMD 2022).",
+      "aciklama_detay": "TEMD 2022: optik kiazma hipofizin ~1 cm üzerindedir; MR'da optik sinire ya da kiazmaya yakın veya bası yapan her insidentalomada rutin görme alanı istenmelidir.\n\nHiperfonksiyon için PRL (kanca etkisi ya da ilaçla yalancı düşük/yüksek olabilir) ve IGF-1 mutlaka ölçülür; somatotropinomaların 1/3'ü klinik olarak sessizdir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — BT sellar bölgeyi ve optik kiazma ilişkisini yeterince göstermez; MR gerekir.",
+        "B": "YANLIS — Hipofiz insidentalomasının ilk değerlendirmesinde yeri yoktur.",
+        "C": "DOGRU — TEMD 2022: ilk kez BT ile saptanan insidentalomaların yapısını ve çevreyle ilişkisini daha iyi değerlendirmek için mutlaka hipofiz MR çekilmelidir.",
+        "D": "YANLIS — Görüntüleme, hormon ve görme alanı değerlendirmesi yapılmadan cerrahi kararı verilmez.",
+        "E": "YANLIS — TEMD 2022: BT'de saptanan insidentalomada MR 'mutlaka' istenir."
+      },
+      "etiketler": [
+        "Hipofiz insidentaloması",
+        "Görüntüleme"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022 (Türkiye Endokrinoloji ve Metabolizma Derneği), Bölüm: Hipofiz İnsidentalomaları",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD 2022 insidentaloma ('İlk defa BT ile tespit edilen insidentalomaların ... mutlaka hipofiz MR çekilmelidir')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
     }
   ]
 }
