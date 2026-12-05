@@ -82,12 +82,12 @@
       },
       "dogru": "E",
       "aciklama_kisa": "Akromegalide tarama testi yaş ve cinsiyete göre yorumlanan IGF-1'dir. Diyabetli hastada OGTT uygun değildir; yüksek kan şekeriyle eş zamanlı baskılanmamış GH tanıda değerlidir. Klinik, yüksek IGF-1 ve hiperglisemiye rağmen baskılanmayan GH birlikte tanıyı destekler; sıradaki adım hipofiz MRG'dir.",
-      "aciklama_detay": "TEMD 2022'ye göre akromegali tanısında ilk basamak serum IGF-1'dir; random GH ölçümü tanıda anlamlı değildir, IGFBP-3 de tanısal değer taşımaz. Standart doğrulama testi OGTT'dir (GH'nin 0,4 μg/L altına inmesi akromegaliyi dışlar). Ancak kılavuz, diyabetli hastada OGTT'nin uygun olmadığını, yüksek kan şekeriyle eş zamanlı GH ölçümünün tanıda değerli olduğunu belirtir. Normal bir bireyde 248 mg/dL glukozla GH belirgin biçimde baskılanır. 3,8 μg/L gibi bir değer otonom GH salgısını gösterir. Tipik akral değişiklikler, uyku apnesi, karpal tünel sendromu ve diyabet birlikteliği ön test olasılığını zaten yükseltmektedir. Biyokimyasal tanı konduktan sonra kaynağı göstermek için hipofiz MRG istenir. Mekanizma notu: kontrolsüz diyabet ve portal insülin eksikliği hepatik GH direnci yaratır ve IGF-1'i DÜŞÜRÜR; yani bu hastadaki yükseklik gerçek olmakla kalmaz, gerçek düzeyin altında bile olabilir.",
+      "aciklama_detay": "TEMD 2022'ye göre akromegali tanısında ilk basamak serum IGF-1'dir; random GH ölçümü tanıda anlamlı değildir, IGFBP-3 de tanısal değer taşımaz. Standart doğrulama testi OGTT'dir (GH'nin 0,4 μg/L altına inmesi akromegaliyi dışlar). Ancak kılavuz, diyabetli hastada OGTT'nin uygun olmadığını, yüksek kan şekeriyle eş zamanlı GH ölçümünün tanıda değerli olduğunu belirtir. Normal bir bireyde 248 mg/dL glukozla GH belirgin biçimde baskılanır. 3,8 μg/L gibi bir değer otonom GH salgısını gösterir. Tipik akral değişiklikler, uyku apnesi, karpal tünel sendromu ve diyabet birlikteliği ön test olasılığını zaten yükseltmektedir. Biyokimyasal tanı konduktan sonra kaynağı göstermek için hipofiz MRG istenir. Not: TEMD, düşük IGF-1'i yorumlarken kontrolsüz diyabetin dışlanmasını şart koşar (GH eksikliği bölümü); yani kontrolsüz diyabet IGF-1'i yükselten değil düşürebilen bir durumdur ve bu hastadaki yükseklik gerçektir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Diyabetli hastada OGTT kılavuza göre uygun değildir; eş zamanlı hiperglisemi ve GH değeri aynı bilgiyi zaten vermektedir.",
         "B": "YANLIS — Random GH pulsatil salgı nedeniyle akromegali tanısında anlamlı değildir.",
         "C": "YANLIS — IGFBP-3 akromegalide yüksek olabilir ama tanısal değeri yoktur.",
-        "D": "YANLIS — Kontrolsüz diyabet hepatik GH direnciyle IGF-1'i düşürür, yükseltmez; yüksek IGF-1 bu koşulda da gerçektir.",
+        "D": "YANLIŞ — Kontrolsüz diyabet IGF-1'i yükseltmez; TEMD düşük IGF-1 yorumunda kontrolsüz diyabeti dışlanması gereken nedenler arasında sayar. Bu hastadaki yükseklik gerçektir.",
         "E": "DOGRU — Klinik tablo, yüksek IGF-1 ve hiperglisemiye rağmen baskılanmayan GH tanıyı destekler; kaynağı göstermek için hipofiz MRG yapılır."
       },
       "etiketler": [
@@ -96,7 +96,12 @@
         "Diyabet ve OGTT"
       ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Akromegali: 'Random GH ölçümü akromegalinin tanısında anlamlı değildir'; ilk basamak IGF-1; 'Diabetes mellitus tanısı olan akromegalik hastalarda OGTT ile GH yanıtına bakılması uygun değildir. Bu hastalarda yüksek kan şekeri ile eş zamanlı GH düzeyi tanı için değerlidir'; IGFBP-3'ün tanısal değeri yoktur",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; 'portal insülin eksikliği / hepatik GH direnci' mekanizması kaynakta yoktu, TEMD'nin GH eksikliği bölümündeki ifadeyle değiştirildi"
+      }
     },
     {
       "id": "s4",
@@ -355,7 +360,12 @@
         "Akromegali"
       ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Ailesel Hipofiz Adenomları: AIP mutasyonlularda daha genç (<30 yaş), çoğunlukla erkek, daha büyük adenom; birinci kuşak SRL direnci, pasireotid ile hormonal ve tümöral yanıt daha iyi; AIP testi FIPA, 18 yaş altı adenom, 30 yaş altı makroadenomda; taşıyıcı taraması 10 yaşından önce (yıllık GH, IGF-1, PRL; 5 yılda bir MRG); MEN1 taraması 5 yaşında; X-LAG ≤3 yaş; Carney'de en sık PPNAD, klinik akromegali %10",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s12",
@@ -368,13 +378,13 @@
         "E": "Submandibular bez biyopsisi yapılır; tanı doğrulanırsa glukokortikoid başlanır"
       },
       "dogru": "E",
-      "aciklama_kisa": "Hastaların bir bölümünde (%15–30) tipik histolojiye rağmen serum IgG4 normaldir; normal düzey IgG4 hipofizitini dışlamaz. Hipofiz dışındaki tutulan organın biyopsisi, görüntüleme bulgularıyla birlikte tanı koydurur; böylece hipofiz biyopsisinden kaçınılabilir.",
-      "aciklama_detay": "TEMD 2022'ye göre IgG4 ilişkili hipofizitte serum IgG4 > 140 mg/dL ve tutulan dokudan biyopsi tanıyı kesinleştirir. Ancak olguların yaklaşık %15–25'inde (sistemik hastalık bölümünde %30'a varan oranda) serum IgG4 normal çıkar; bu, hipofize sınırlı ya da atipik olgularda daha sıktır. Tanı ölçütleri şöyledir: hipofiz biyopsisinde yüksek büyütme alanında 10'dan fazla IgG4 pozitif hücre (tek başına yeterli, ölçüt 1); sellar kitle ya da sap kalınlaşması (ölçüt 2); başka bir organ tutulumunun biyopsiyle kanıtı (ölçüt 3); serum IgG4 yüksekliği (ölçüt 4); glukokortikoide yanıt (ölçüt 5). Ölçüt 1 tek başına, ölçüt 2+3 ya da 2+4+5 birlikte tanı koydurur. Bu hastada MRG bulgusu (ölçüt 2) vardır. Submandibular bez tutulumu, invaziv hipofiz biyopsisi yerine kolay ulaşılan bir dokudan ölçüt 3'ü karşılama fırsatı sunar. Tedavinin temeli glukokortikoiddir; nüks ya da steroide direnç durumunda rituksimab önerilir. Hormon eksiklikleri sıklıkla kalıcıdır ve replasman sürer.",
+      "aciklama_kisa": "Olguların %15–25'inde serum IgG4 normaldir; normal düzey IgG4 hipofizitini dışlamaz. Hipofiz dışında tutulan organın biyopsiyle kanıtı, MR bulgusuyla birlikte tanı koydurur; böylece hipofiz biyopsisinden kaçınılabilir.",
+      "aciklama_detay": "TEMD 2022'ye göre IgG4 ilişkili hipofizitte serum IgG4 > 140 mg/dL ve tutulan dokudan biyopsi tanıyı kesinleştirir. Ancak daha çok kadınlarda olmak üzere olguların %15–25'inde serum IgG4 normal saptanabilir; steroid tedavisi sonrasında ve hastalığın ileri evresinde de düzey azalır. En sık eşlik eden tutulumlar pankreatit ve siyaloadenittir. Tanı ölçütleri şöyledir: hipofiz biyopsisinde yüksek büyütme alanında 10'dan fazla IgG4 pozitif hücre (tek başına yeterli, ölçüt 1); sellar kitle ya da sap kalınlaşması (ölçüt 2); başka bir organ tutulumunun biyopsiyle kanıtı (ölçüt 3); serum IgG4 yüksekliği (ölçüt 4); glukokortikoide yanıt (ölçüt 5). Ölçüt 1 tek başına, ölçüt 2+3 ya da 2+4+5 birlikte tanı koydurur. Bu hastada MRG bulgusu (ölçüt 2) vardır. Submandibular bez tutulumu, invaziv hipofiz biyopsisi yerine kolay ulaşılan bir dokudan ölçüt 3'ü karşılama fırsatı sunar. Tedavinin temeli glukokortikoiddir (genellikle 30–40 mg/gün prednizon 1–2 ay, 2–6 ayda azaltma); relaps sık değildir, ortaya çıkarsa rituksimab iyi bir seçenektir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Normal serum IgG4 IgG4 hipofizitini dışlamaz; ulaşılabilir başka bir tutulum varken invaziv hipofiz biyopsisi ilk adım değildir.",
         "B": "YANLIS — İnflamatuvar hipofizitte görme kaybı gibi kitle bulgusu yokken cerrahi endike değildir; ilk basamak tedavi glukokortikoiddir.",
-        "C": "YANLIS — Radyoterapinin IgG4 hipofizitinde yeri yoktur.",
-        "D": "YANLIS — Rituksimab nüks ya da steroide direnç durumunda kullanılır; tanı doğrulanmadan ve glukokortikoid denenmeden başlanmaz.",
+        "C": "YANLIŞ — TEMD'ye göre IgG4 hipofizitinde tedavi glukokortikoiddir; hipofizitlerde radyoterapi ancak cerrahiden sonra nüks eden ve steroide dirençli olgularda, en son tercih olarak düşünülür.",
+        "D": "YANLIŞ — Rituksimab relaps durumunda bir seçenektir; tanı doğrulanmadan ve glukokortikoid verilmeden başlanmaz.",
         "E": "DOGRU — Başka organ tutulumunun biyopsiyle kanıtı ve MRG bulgusu birlikte tanı koydurur (ölçüt 2+3); doğrulanınca glukokortikoid başlanır."
       },
       "etiketler": [
@@ -383,7 +393,12 @@
         "Diabetes insipidus"
       ],
       "zorluk": "zor",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Tablo 5.2: Kriter 1 tek başına, Kriter 2+3 ya da 2+4+5 birlikte tanı için yeterli (2: sellar kitle/sap kalınlaşması; 3: diğer organda biyopsiyle kanıtlanmış IgG4 lezyonu); %15–25 olguda serum IgG4 normal; en sık pankreatit ve siyaloadenit; 30–40 mg/gün prednizon, relapsta rituksimab",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; '%30'a varan oran' ve 'radyoterapinin yeri yoktur' ifadeleri kaynaktaki karşılıklarıyla değiştirildi"
+      }
     },
     {
       "id": "s13",
@@ -403,7 +418,7 @@
         "B": "YANLIS — Kabergolin prolaktinomada etkilidir; hemorajik makroadenomun akut kiazma basısını gidermez. Dopamin agonistleri apopleksiyi tetikleyen durumlar arasında da sayılır.",
         "C": "YANLIS — Radyoterapinin etkisi aylar içinde ortaya çıkar; akut optik bası tedavisinde yeri yoktur.",
         "D": "DOGRU — Ağır ve kötüleşen görme kaybı erken transsfenoidal cerrahi endikasyonudur; glukokortikoid perioperatif dönemde sürdürülür.",
-        "E": "YANLIS — Akut dönemde hidrokortizon kesilmez; ACTH testi yeni gelişen eksiklikte adrenal henüz atrofiye olmadığı için yalancı normal çıkabilir."
+        "E": "YANLIŞ — TEMD: akut dönemde yüksek doz glukokortikoid sürdürülür, akut tablo geçtikten sonra idame dozuna inilir; hipofiz fonksiyonları 4–6. haftada değerlendirilir."
       },
       "etiketler": [
         "Hipofiz apopleksisi",
@@ -411,7 +426,12 @@
         "Görme kaybı"
       ],
       "zorluk": "orta",
-      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022"
+      "kaynak": "TEMD Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu 2022",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "TEMD Hipofiz 2022 Bölüm 6: kortizol için kan alındıktan hemen sonra 100–200 mg hidrokortizon IV bolus, sonra 2–4 mg/saat infüzyon; 'Görme keskinliğinde ciddi derecede azalma ve ciddi, kalıcı ya da kötüleşen görme alanı defektleri olan, bilinç seviyesi bozulan hastalarda erken cerrahi müdahale düşünülmeli, transsfenoidal cerrahi tercih edilmelidir'; erken cerrahi ilk 8 gün; Tablo 6.1'de dopamin agonistleri; vakaların ~%80'inde önceden bilinen hipofiz hastalığı yok",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu; E şıkkı açıklamasındaki 'ACTH testi yalancı normal' gerekçesi kaynakta yoktu, TEMD ifadesiyle değiştirildi"
+      }
     },
     {
       "id": "s14",
