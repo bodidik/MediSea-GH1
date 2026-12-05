@@ -5,6 +5,789 @@
   "topic": "hipertiroidi",
   "sorular": [
     {
+      "id": "h1",
+      "metin": "Tirotoksikozlu hastalarda 24 saatlik radyoaktif iyot tutulumu (RAIU) ölçülüyor.\n\nAşağıdakilerden hangisinde RAIU'nun sıfıra yakın olması BEKLENİR?",
+      "secenekler": {
+        "A": "Tedavi edilmemiş Graves hastalığı",
+        "B": "Gizlice tiroid hormonu kullanımı (faktisyöz tirotoksikoz)",
+        "C": "Toksik multinodüler guatr",
+        "D": "Toksik adenom",
+        "E": "TSH salgılayan hipofiz adenomu"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "RAIU ≈ 0: tiroiditler (ağrısız, doğum sonrası, subakut), gizli hormon alımı, yakın zamanda iyot yükü (ATA 2016).",
+      "aciklama_detay": "RAIU tirotoksikozu iki büyük gruba ayırır. Tutulum yüksekse bez hormonu kendisi fazla üretiyordur: Graves, toksik nodüler guatr, toksik adenom, TSH salgılayan adenom. Tutulum sıfıra yakınsa ya bez yıkılıp depoladığını salıyordur (tiroiditler) ya da hormon dışarıdan geliyordur (gizli kullanım).\n\nATA 2016'ya göre yakın zamandaki iyot yükü de RAIU'yu düşürür: son 1–2 ayda iyotlu kontrast alımı ya da yosun gibi iyottan çok zengin bir diyet tutulumu baskılayabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Graves'te RAIU yüksektir ve diffüz paterndedir.",
+        "B": "DOGRU — ATA 2016: RAIU ağrısız, doğum sonrası ya da subakut tiroiditte, gizli tiroid hormonu alımında ve yakın zamanda aşırı iyot alımında sıfıra yakındır.",
+        "C": "YANLIS — Otonom nodüller iyot tutar; RAIU normal ya da yüksektir, patern düzensizdir.",
+        "D": "YANLIS — Adenomda fokal tutulum olur, çevre doku baskılanır; toplam RAIU düşük değildir.",
+        "E": "YANLIS — TSH bezi uyardığı için hormon üretimi artar; RAIU düşük değildir."
+      },
+      "etiketler": [
+        "RAIU",
+        "Ayırıcı tanı",
+        "Faktisyöz"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni, RAIU yorumu ('The RAIU will be near zero in…')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h2",
+      "metin": "Emziren 30 yaşında kadında tirotoksikoz saptanıyor; sintigrafi yapılamıyor. Total T3 280 ng/dL, total T4 11 µg/dL.\n\nEtiyolojiyi değerlendirmede ATA 2016 kılavuzuna göre doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Tiroiditte T3, T4'ten orantısal olarak daha fazla yükselir",
+        "B": "T3/T4 oranı etiyoloji ayırımında hiçbir değer taşımaz",
+        "C": "Oranın düşük olması Graves için tanı koydurucudur",
+        "D": "Total T3/total T4 oranının (ng/µg) 20'nin üzerinde olması Graves ya da toksik nodüler guatrı, 20'nin altında olması ağrısız ya da doğum sonrası tiroiditi düşündürür",
+        "E": "Emziren hastada en uygun ayırıcı test RAI tedavisi dozunda tutulum ölçümüdür"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Total T3/T4 (ng/µg) >20 → Graves/toksik nodüler; <20 → ağrısız/doğum sonrası tiroidit; sintigrafi yapılamıyorsa kullanışlı.",
+      "aciklama_detay": "ATA 2016'ya göre hormonu fazla üreten (hiperaktif) bez T4'e oranla daha çok T3 salgılar. Tiroiditte ise bez yıkılır ve depodaki hormonu salar; depoda T4 baskın olduğu için T4, T3'ten daha çok yükselir.\n\nBir çalışmada total T3/total T4 oranı (ng/µg) Graves ve toksik nodüler guatrda 20'nin üzerinde, ağrısız ve doğum sonrası tiroiditte 20'nin altındaydı. Bu ölçüt özellikle gebelik ya da emzirme gibi sintigrafinin yapılamadığı durumlarda değerlidir. Bu hastada oran 280/11 ≈ 25'tir. Dışarıdan levotiroksin alımında da T4/T3 oranı yüksek bulunabilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Tersine: tiroiditte T4, T3'ten daha fazla yükselir.",
+        "B": "YANLIS — ATA 2016 oranın, sintigrafi kontrendike olduğunda yararlı olduğunu söyler.",
+        "C": "YANLIS — Düşük oran tiroidit ya da dışarıdan levotiroksin alımıyla uyumludur.",
+        "D": "DOGRU — ATA 2016: hiperaktif bez T4'ten çok T3 üretir. Bir çalışmada total T3/total T4 oranı (ng/µg) Graves ve toksik nodüler guatrda >20, ağrısız ya da doğum sonrası tiroiditte <20 bulundu. Oran, sintigrafi kontrendike olduğunda yararlıdır.",
+        "E": "YANLIS — Emzirme RAI'nin kesin kontrendikasyonudur; oran bu yüzden işe yarar."
+      },
+      "etiketler": [
+        "T3/T4 oranı",
+        "Ayırıcı tanı",
+        "Emzirme"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni, 'The ratio of total T3 to total T4…'",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h3",
+      "metin": "26 yaşında sağlık çalışanı kadın; çarpıntı ve kilo kaybı. Tiroid ele gelmiyor. TSH baskılı, serbest T4 belirgin yüksek, T3 hafif yüksek. RAIU sıfıra yakın.\n\nBu tabloda gizli levotiroksin kullanımını en çok destekleyen bulgu hangisidir?",
+      "secenekler": {
+        "A": "T4/T3 oranının yüksek olması ve bezin büyümemiş olması",
+        "B": "Ultrasonda bez kanlanmasının belirgin artmış olması",
+        "C": "Total T3/total T4 oranının 20'nin üzerinde olması",
+        "D": "TRAb'nin yüksek olması",
+        "E": "RAIU'nun yüksek olması"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Gizli levotiroksin: RAIU ≈ 0, bez büyümemiş, T4/T3 oranı yüksek (ATA 2016).",
+      "aciklama_detay": "Gizli tiroid hormonu kullanımı (thyrotoxicosis factitia) RAIU'nun sıfıra yakın olduğu nedenlerdendir; burada hormon bezden değil dışarıdan gelir. Dışarıdan alınan hormon TSH'yi baskıladığı için bez büyümez, hatta küçülebilir.\n\nATA 2016'ya göre dışarıdan levotiroksin alımında T4/T3 oranı yüksek bulunabilir; hiperaktif bezde ise tersine T3 orantısal olarak daha yüksektir. Ayırıcı tanıda öteki RAIU'su düşük neden olan tiroidit de akılda tutulur.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — ATA 2016: dışarıdan levotiroksin alımında (thyrotoxicosis factitia) yüksek T4/T3 oranı görülebilir. RAIU gizli hormon alımında sıfıra yakındır.",
+        "B": "YANLIS — Kanlanma artışı Graves gibi hormonu fazla üreten bezlerin bulgusudur.",
+        "C": "YANLIS — >20 oranı hormonu fazla üreten bezi (Graves, toksik nodüler guatr) düşündürür.",
+        "D": "YANLIS — TRAb yüksekliği Graves'i gösterir; gizli hormon alımında beklenmez.",
+        "E": "YANLIS — Gizli hormon alımında TSH baskılandığı için RAIU sıfıra yakındır."
+      },
+      "etiketler": [
+        "Faktisyöz",
+        "Levotiroksin",
+        "RAIU"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni (RAIU yorumu; 'A high T4 to T3 ratio may be seen in thyrotoxicosis factitia')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h4",
+      "metin": "40 yaşında kadın; 1 hafta önce geçirdiği üst solunum yolu enfeksiyonundan sonra boyun önünde çeneye ve kulağa yayılan ağrı, ateş ve çarpıntı. Tiroid sert ve çok hassas. TSH baskılı, serbest T4 yüksek.\n\nBu hastada en olası tanıyı destekleyen bulgu hangisidir?",
+      "secenekler": {
+        "A": "Eritrosit sedimantasyon hızının 50 mm/sa'nin üzerinde olması",
+        "B": "RAIU'nun yüksek olması",
+        "C": "TRAb'nin çok yüksek olması",
+        "D": "Renkli Doppler ultrasonda kanlanmanın belirgin artmış olması",
+        "E": "Total T3/total T4 oranının 20'nin üzerinde olması"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Subakut tiroidit: ağrılı, sert bez; ESH genellikle >50 (bazen >100) mm/sa; RAIU düşük (ATA 2016).",
+      "aciklama_detay": "Subakut (granülomatöz, de Quervain) tiroidit sıklıkla viral enfeksiyondan sonra gelişir. ATA 2016'ya göre ağrılı oluşu, bezin sert olması ve eritrosit sedimantasyon hızının genellikle 50 mm/sa'nin, bazen 100 mm/sa'nin üzerinde olması onu ağrısız tiroiditten kolayca ayırır. CRP de yüksektir; hafif anemi ve lökositoz sıktır.\n\nRAIU ve sintigrafide tutulum düşüktür. Hastaların %25'e kadarında antitiroid antikorlar düşük düzeyde pozitif olabilir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — ATA 2016: subakut tiroidit genellikle ağrılıdır, bez sert-katıdır ve eritrosit sedimantasyon hızı genellikle >50 mm/sa, bazen >100 mm/sa'tir.",
+        "B": "YANLIS — Subakut tiroiditte RAIU düşüktür.",
+        "C": "YANLIS — TRAb yüksekliği Graves'i gösterir.",
+        "D": "YANLIS — Tiroiditte kan akımı normal ya da düşüktür; artmış akım Graves'in bulgusudur.",
+        "E": "YANLIS — Tiroiditte T4 daha fazla yükselir; oran tipik olarak 20'nin altındadır."
+      },
+      "etiketler": [
+        "Subakut tiroidit",
+        "ESH"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni, subakut tiroidit tanısı",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h5",
+      "metin": "Subakut tiroidit tanısı alan 45 yaşında kadın; hafif boyun ağrısı ve çarpıntı var.\n\nATA 2016 kılavuzuna göre ilk tedavi hangisidir?",
+      "secenekler": {
+        "A": "Metimazol",
+        "B": "Radyoaktif iyot tedavisi",
+        "C": "Beta bloker ve nonsteroid antiinflamatuvar ilaç",
+        "D": "Her hastada ilk basamak olarak yüksek doz kortikosteroid",
+        "E": "Acil tiroidektomi"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Hafif subakut tiroidit: beta bloker + NSAİİ; yanıtsız ya da orta-şiddetli → kortikosteroid (Öneri 117).",
+      "aciklama_detay": "Subakut tiroiditte tirotoksikoz bezin yıkımından kaynaklanır, yeni hormon üretiminden değil. Bu yüzden antitiroid ilaçların yeri yoktur.\n\nATA 2016 Öneri 117'ye göre hafif hastalıkta beta bloker (semptom) ve NSAİİ (ağrı ve inflamasyon) verilir. NSAİİ'ye yanıt alınamazsa ya da hasta başvuruda orta-şiddetli ağrı ve tirotoksik semptomlarla gelirse NSAİİ yerine kortikosteroid kullanılır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Tiroiditte hormon sentezi artmamıştır; antitiroid ilaç hedefsizdir.",
+        "B": "YANLIS — RAIU düşüktür, hastalık kendini sınırlar; RAI'nin yeri yoktur.",
+        "C": "DOGRU — ATA 2016 Öneri 117: hafif semptomatik subakut tiroiditte ilk tedavi beta bloker ve NSAİİ'dir. Yanıt yoksa ya da başvuruda ağrı ve tirotoksik semptomlar orta-şiddetliyse NSAİİ yerine kortikosteroid kullanılır.",
+        "D": "YANLIS — Kortikosteroid NSAİİ'ye yanıtsızlıkta ya da orta-şiddetli tabloda kullanılır.",
+        "E": "YANLIS — Subakut tiroidit kendini sınırlayan bir hastalıktır."
+      },
+      "etiketler": [
+        "Subakut tiroidit",
+        "Tedavi",
+        "NSAİİ"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 117",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h6",
+      "metin": "Lityum kullanan 52 yaşında kadında çarpıntı gelişiyor. Tiroid ağrısız, hafif büyük. TSH baskılı, serbest T4 yüksek, RAIU düşük, TRAb negatif. Ağrısız tiroidit tanısı konuyor.\n\nSemptomların kontrolü için ATA 2016 önerisi hangisidir?",
+      "secenekler": {
+        "A": "Metimazol",
+        "B": "Beta bloker",
+        "C": "Radyoaktif iyot tedavisi",
+        "D": "Potasyum iyodür",
+        "E": "Tiroidektomi"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Ağrısız tiroiditte semptom kontrolü beta blokerle (Öneri 118); lityum, interferon ve tirozin kinaz inhibitörleri ağrısız tiroidit yapabilir.",
+      "aciklama_detay": "ATA 2016'ya göre ağrısız tiroidit lityum, sitokin (interferon-alfa gibi) ya da tirozin kinaz inhibitörü tedavisi sırasında görülebilir; doğum sonrası dönemde görülene doğum sonrası tiroidit denir. RAIU düşük, TRAb negatiftir.\n\nTirotoksikoz bezin yıkımından kaynaklandığı için antitiroid ilaç işe yaramaz. Semptomatik hastada beta bloker kullanılır (Öneri 118).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Yıkıcı tiroiditte hormon sentezi artmamıştır; antitiroid ilaç hedefsizdir.",
+        "B": "DOGRU — ATA 2016 Öneri 118: ağrısız tiroiditte semptomatik tirotoksikoz beta blokerle kontrol edilir.",
+        "C": "YANLIS — RAIU düşüktür; RAI'nin yeri yoktur.",
+        "D": "YANLIS — Yıkıcı tiroiditin standart semptom tedavisi beta blokerdir.",
+        "E": "YANLIS — Hastalık kendini sınırlar."
+      },
+      "etiketler": [
+        "Ağrısız tiroidit",
+        "Lityum",
+        "Beta bloker"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 118 + metin (ağrısız tiroidit nedenleri)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h7",
+      "metin": "Kronik hepatit nedeniyle interferon-alfa tedavisine başlanacak 48 yaşında erkek.\n\nTiroid fonksiyonu açısından ATA 2016 kılavuzunun önerisi hangisidir?",
+      "secenekler": {
+        "A": "İnterferon tiroidi etkilemediği için izlem gerekmez",
+        "B": "Profilaktik metimazol başlanmalıdır",
+        "C": "Tirotoksikoz gelişirse etiyolojiye bakılmadan radyoaktif iyot verilir",
+        "D": "Tiroid testleri yalnızca tedavi bitiminde bir kez yapılır",
+        "E": "Hasta klinik ve biyokimyasal olarak 6 ayda bir tiroid disfonksiyonu açısından izlenmelidir"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "İnterferon-alfa, IL-2, tirozin kinaz inhibitörü, lityum → 6 ayda bir klinik + biyokimyasal izlem; tirotoksikozda önce etiyoloji (Öneri 120).",
+      "aciklama_detay": "ATA 2016 Öneri 120'ye göre bazı ilaçlar tiroid disfonksiyonu yapabilir: interferon-alfa, interlökin-2, tirozin kinaz inhibitörleri ve lityum. Bu ilaçları alan hastalar klinik ve biyokimyasal olarak 6 ayda bir izlenir.\n\nTirotoksikoz geliştiğinde etiyoloji belirlenmelidir, çünkü tablo ağrısız (yıkıcı) tiroidit de olabilir, Graves hastalığı da; tedavileri farklıdır.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — İnterferon-alfa tirotoksikoz yapabilen ilaçlar arasında sayılır.",
+        "B": "YANLIS — Kılavuz izlem önerir, profilaksi önermez.",
+        "C": "YANLIS — Öneri 120: önce etiyoloji belirlenir; yıkıcı tiroidit de olabilir, Graves de.",
+        "D": "YANLIS — İzlem 6 ayda birdir.",
+        "E": "DOGRU — ATA 2016 Öneri 120: interferon-alfa, interlökin-2, tirozin kinaz inhibitörleri ve lityum gibi tirotoksikoz yapabilen ilaçları alan hastalar klinik ve biyokimyasal olarak 6 ayda bir izlenmelidir; tirotoksikoz gelişirse etiyoloji belirlenip ona göre tedavi edilir."
+      },
+      "etiketler": [
+        "İlaca bağlı",
+        "İnterferon",
+        "İzlem"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 120",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h8",
+      "metin": "67 yaşında kadın; aşikâr hipertiroidi. Sintigrafide birden çok sıcak nodül ve aralarında baskılanmış doku izleniyor (toksik multinodüler guatr).\n\nATA 2016 kılavuzuna göre önerilen kalıcı tedavi seçenekleri hangileridir?",
+      "secenekler": {
+        "A": "Yalnızca 12–18 aylık metimazol, ardından ilacın kesilmesi",
+        "B": "Yalnızca beta bloker",
+        "C": "Yalnızca potasyum iyodür",
+        "D": "Radyoaktif iyot ya da tiroidektomi",
+        "E": "Yalnızca izlem"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Toksik multinodüler guatr / toksik adenom: RAI ya da tiroidektomi; bazen uzun süreli düşük doz metimazol (Öneri 37).",
+      "aciklama_detay": "Toksik adenom ve toksik multinodüler guatrda hormon fazlası otonom nodüllerden gelir ve kendiliğinden geçmez. Graves'teki gibi 12–18 aylık antitiroid tedaviden sonra remisyon beklenmez; ilaç kesilince hipertiroidi geri döner.\n\nATA 2016 Öneri 37 bu yüzden RAI ya da tiroidektomi önerir. Uzun süreli düşük doz metimazol, yaşam beklentisi sınırlı yaşlı ya da ağır hastalarda, cerrahiye veya ablasyona uygun olmayanlarda ve bu seçeneği tercih edenlerde uygun olabilir (Öneri 56).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Otonom nodüller kendiliğinden remisyona girmez; ilaç kesilince hipertiroidi döner. Graves'teki remisyon mantığı burada geçerli değildir.",
+        "B": "YANLIS — Beta bloker semptomları kontrol eder, hastalığı tedavi etmez.",
+        "C": "YANLIS — İyot otonom nodülde hormon sentezi için hammadde olabilir.",
+        "D": "DOGRU — ATA 2016 Öneri 37: aşikâr toksik multinodüler guatr ya da toksik adenomda RAI ya da tiroidektomi önerilir; bazen uzun süreli düşük doz metimazol uygun olabilir.",
+        "E": "YANLIS — Aşikâr hipertiroidi tedavi gerektirir."
+      },
+      "etiketler": [
+        "Toksik multinodüler guatr",
+        "Tedavi"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 37, 56",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h9",
+      "metin": "Toksik multinodüler guatr nedeniyle total tiroidektomi planlanan 55 yaşında kadın aşikâr hipertiroid.\n\nATA 2016 kılavuzuna göre ameliyat öncesi hazırlık hangisidir?",
+      "secenekler": {
+        "A": "Graves'te olduğu gibi ameliyattan hemen önce potasyum iyodür verilir",
+        "B": "Metimazolle (± beta bloker) ötiroid hâle getirilir; ameliyat öncesi iyot KULLANILMAZ",
+        "C": "Hasta hipertiroid olarak ameliyata alınır",
+        "D": "Ameliyattan önce radyoaktif iyot verilir",
+        "E": "Ameliyat öncesi yalnızca yüksek doz glukokortikoid verilir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Toksik nodüler hastalıkta cerrahi öncesi: metimazol ± beta bloker; iyot VERİLMEZ (Öneri 46). Graves'te ise iyot verilir (Öneri 24).",
+      "aciklama_detay": "Bu soru Graves ile toksik nodüler hastalık arasındaki önemli bir farkı yoklar.\n\nGraves'te tiroidektomi öncesi hasta ötiroid hâle getirilir ve hemen öncesinde iyot içeren preparat verilir (Öneri 24). Toksik multinodüler guatr ya da toksik adenomda ise hasta metimazolle (± beta bloker) ötiroid hâle getirilir, ama ATA 2016 Öneri 46 ameliyat öncesi iyodun bu durumda kullanılmamasını açıkça söyler. Otonom nodüller iyodu hormon sentezinde hammadde olarak kullanabilir.\n\nToksik multinodüler guatrda ameliyat totale yakın ya da total tiroidektomidir (Öneri 47).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Graves'teki iyot önerisi (Öneri 24) burada geçerli değildir; Öneri 46 toksik nodüler hastalıkta ameliyat öncesi iyodu açıkça dışlar.",
+        "B": "DOGRU — ATA 2016 Öneri 46: toksik multinodüler guatr ya da toksik adenomda cerrahi seçilirse aşikâr hipertiroid hasta metimazolle (± beta bloker) ötiroid hâle getirilir; ameliyat öncesi iyot bu durumda kullanılmamalıdır.",
+        "C": "YANLIS — Aşikâr hipertiroid hasta önce ötiroid hâle getirilir.",
+        "D": "YANLIS — Cerrahi seçildiğinde hazırlık metimazolledir.",
+        "E": "YANLIS — Standart hazırlık metimazol ± beta blokerdir."
+      },
+      "etiketler": [
+        "Toksik multinodüler guatr",
+        "Cerrahi hazırlık",
+        "İyot"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 24, 46, 47",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h10",
+      "metin": "38 yaşında kadın; aşikâr hipertiroidi. Sintigrafide sol lobta tek sıcak nodül, kalan dokuda tutulum baskılanmış. Hasta cerrahiyi tercih ediyor.\n\nATA 2016 kılavuzuna göre önerilen cerrahi yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Her toksik adenomda total tiroidektomi yapılır",
+        "B": "Nodül enükleasyonu ilk tercihtir",
+        "C": "Ameliyat öncesi tüm bez ultrasonla değerlendirilir; izole adenomda aynı taraf lobektomi yapılır",
+        "D": "Ultrason gerekmez, sintigrafi yeterlidir",
+        "E": "Lobektomiden sonra herkese ömür boyu levotiroksin başlanır"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Toksik adenom cerrahisi: önce tüm bezin ultrasonu, izole adenomda aynı taraf lobektomi; 4–6 hafta sonra TSH ve sT4 (Öneri 49, 54).",
+      "aciklama_detay": "Toksik adenomda otonom doku tek bir nodülle sınırlıdır; geri kalan doku TSH baskılandığı için uykudadır. Bu yüzden izole adenomda aynı taraf lobektomi yeterlidir (adenom istmustaysa istmusektomi). Öncesinde tüm bez ultrasonla değerlendirilir (ATA 2016 Öneri 49).\n\nLobektomiden 4–6 hafta sonra TSH ve serbest T4 bakılır. TSH kalıcı olarak referans aralığın üzerindeyse tiroid hormonu başlanır (Öneri 54). Hastaların çoğunda kalan doku uyanır ve hormon gerekmez.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — İzole adenomda aynı taraf lobektomi yeterlidir.",
+        "B": "YANLIS — Kılavuzun önerisi aynı taraf lobektomidir.",
+        "C": "DOGRU — ATA 2016 Öneri 49: toksik adenomda cerrahi seçilirse tüm bez ultrasonla değerlendirilir; izole adenomda aynı taraf lobektomi (adenom istmustaysa istmusektomi) yapılır.",
+        "D": "YANLIS — Öneri 49 tüm bezin ultrasonla değerlendirilmesini ister.",
+        "E": "YANLIS — Lobektomiden sonra TSH ve serbest T4 4–6 haftada bakılır; TSH kalıcı olarak yüksekse hormon başlanır (Öneri 54)."
+      },
+      "etiketler": [
+        "Toksik adenom",
+        "Lobektomi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 49, 54",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h11",
+      "metin": "84 yaşında, ileri evre kalp yetersizliği ve demansı olan, bakımevinde yaşayan kadında toksik multinodüler guatra bağlı hafif aşikâr hipertiroidi saptanıyor. Yakınları girişimsel tedavi istemiyor.\n\nATA 2016 kılavuzuna göre bu hasta için uygun seçenek hangisidir?",
+      "secenekler": {
+        "A": "Uzun süreli metimazol tedavisi",
+        "B": "Toksik multinodüler guatrda antitiroid ilaç hiçbir koşulda kullanılmaz",
+        "C": "12 ay metimazolden sonra ilaç kesilip remisyon beklenir",
+        "D": "Acil total tiroidektomi",
+        "E": "Hiçbir tedavi verilmez"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Uzun süreli metimazol: yaşam beklentisi sınırlı, cerrahi/ablasyona uygun olmayan ya da tercih eden hasta (Öneri 56).",
+      "aciklama_detay": "Toksik nodüler hastalıkta standart tedavi RAI ya da cerrahidir (Öneri 37). Ama ATA 2016 Öneri 56'ya göre uzun süreli metimazol üç grupta uygun olabilir: yaşam beklentisi sınırlı yaşlı ya da ağır hastalar, cerrahi veya ablasyona uygun olmayanlar ve bu seçeneği tercih edenler.\n\nBu hastada üç koşul birden vardır. İlacın kesilip remisyon beklenmesi ise anlamsızdır; otonom nodül ilaç kesilince yeniden hormon üretir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — ATA 2016 Öneri 56: uzun süreli metimazol; yaşam beklentisi sınırlı yaşlı ya da ağır hastalarda, cerrahi veya ablasyona uygun olmayanlarda ve bu seçeneği tercih edenlerde uygun olabilir.",
+        "B": "YANLIS — Öneri 56 belirli hastalarda uzun süreli metimazolü açıkça uygun görür.",
+        "C": "YANLIS — Otonom nodüllerde remisyon beklenmez; ilaç kesilince hipertiroidi döner.",
+        "D": "YANLIS — Hasta ağır hastalığı nedeniyle cerrahiye uygun değildir ve yakınları istememektedir.",
+        "E": "YANLIS — Aşikâr hipertiroidi, özellikle kalp yetersizliği olan hastada tedavi gerektirir."
+      },
+      "etiketler": [
+        "Toksik multinodüler guatr",
+        "Uzun süreli metimazol",
+        "Yaşlı"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 37, 56",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h12",
+      "metin": "Toksik adenomu olan 46 yaşında kadın; RAI'yi ve cerrahiyi reddediyor, uzun süreli ilaç kullanmak da istemiyor.\n\nATA 2016 kılavuzuna göre bu hastada düşünülebilecek seçenek hangisidir?",
+      "secenekler": {
+        "A": "Potasyum iyodür monoterapisi",
+        "B": "Yalnızca levotiroksinle TSH baskılama",
+        "C": "Sistemik glukokortikoid",
+        "D": "Ablasyon seçeneği yoktur; hasta yalnızca izlenir",
+        "E": "Deneyimli merkezde etanol ya da radyofrekans ablasyon"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "RAI, cerrahi ve uzun süreli ATD uygun değil ya da reddedilmişse: deneyimli merkezde etanol ya da radyofrekans ablasyon (Öneri 57).",
+      "aciklama_detay": "ATA 2016 Öneri 57'ye göre toksik adenom ve toksik multinodüler guatrda etanol ya da radyofrekans ablasyon, standart üç seçeneğin (RAI, cerrahi, uzun süreli antitiroid ilaç) uygun olmadığı, kontrendike olduğu ya da reddedildiği seçilmiş hastalarda, deneyimin bulunduğu merkezlerde düşünülebilir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Otonom nodülde iyot hormon sentezi için hammadde olabilir.",
+        "B": "YANLIS — Hipertiroidide TSH zaten baskılıdır; tiroid hormonu vermek tabloyu ağırlaştırır.",
+        "C": "YANLIS — Glukokortikoid otonom nodülün tedavisi değildir.",
+        "D": "YANLIS — Öneri 57 ablasyonu seçilmiş hastalar için açıkça seçenek sayar.",
+        "E": "DOGRU — ATA 2016 Öneri 57: RAI, cerrahi ve uzun süreli antitiroid ilacın uygun olmadığı, kontrendike olduğu ya da reddedildiği seçilmiş hastalarda, deneyim varsa etanol ya da radyofrekans ablasyon düşünülebilir."
+      },
+      "etiketler": [
+        "Toksik adenom",
+        "Radyofrekans ablasyon"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 57",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h13",
+      "metin": "Amiodaron kullanan hastada tirotoksikoz gelişiyor.\n\nAmiodaronla ilişkili tirotoksikoz (AİT) tipleri hakkında doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Tip 1 AİT yıkıcı tiroidittir ve normal bezde gelişir",
+        "B": "Amiodaronun iyot içeriği düşüktür; tablo iyotla ilişkili değildir",
+        "C": "Tip 2 AİT'nin tedavisi metimazoldür",
+        "D": "Tip 1 AİT, alttaki nodüler otonomi ya da Graves zemininde ilacın yüksek iyot yükünden; tip 2 AİT ise ilacın tiroid hücrelerine doğrudan toksik etkisiyle gelişen yıkıcı tiroidittir",
+        "E": "Amiodaron kesildiğinde ilacın etkisi birkaç gün içinde tamamen kaybolur"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "AİT tip 1: iyot yükü + alttaki otonomi/Graves (sentez ↑); tip 2: yıkıcı tiroidit (normal bez). Amiodaron ağırlıkça %37 iyot.",
+      "aciklama_detay": "ATA 2016'ya göre amiodaronla ilişkili tirotoksikozda iki mekanizma vardır.\n• Tip 1: amiodaronun yüksek iyot içeriğine (ağırlıkça %37) bağlı hipertiroidi. Alttaki nodüler guatrda otonomi ya da gizli Graves zemininde gelişir. Bez hormonu fazla üretir.\n• Tip 2: amiodaronun tiroid hücrelerine doğrudan hasarı ya da apoptozis indüksiyonuyla oluşan yıkıcı tiroidit. Depodaki hormon salınır.\n\nTedavi tipe göre seçilir: tip 1'de metimazol, tip 2'de kortikosteroid (Öneri 114).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bu tip 2'nin tanımıdır.",
+        "B": "YANLIS — Amiodaron ağırlıkça %37 iyot içerir.",
+        "C": "YANLIS — Öneri 114: tip 2'de kortikosteroid kullanılır; metimazol tip 1'in tedavisidir.",
+        "D": "DOGRU — ATA 2016: amiodaron ağırlıkça %37 iyot içerir. Tip 1 AİT iyota bağlı hipertiroididir ve nodüler guatrda otonomisi ya da Graves'i olanlarda gelişir. Tip 2 AİT ilacın tiroid hücresine doğrudan hasarına bağlı yıkıcı tiroidittir.",
+        "E": "YANLIS — Amiodaron yağ dokusunda birikir ve vücuttan uzun sürede atılır."
+      },
+      "etiketler": [
+        "Amiodaron",
+        "AİT",
+        "İyot"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 metni (AİT mekanizmaları) + Öneri 114",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h14",
+      "metin": "Amiodaron kullanan 70 yaşında erkekte aşikâr tirotoksikoz. Tiroid ultrasonu normal boyutta, nodülsüz; renkli Doppler'de kanlanma yok; TRAb negatif. Tip 2 AİT tanısı konuyor. Hasta hemodinamik olarak stabil.\n\nATA 2016 kılavuzuna göre ilk tedavi hangisidir?",
+      "secenekler": {
+        "A": "Metimazol monoterapisi",
+        "B": "Kortikosteroid",
+        "C": "Radyoaktif iyot",
+        "D": "Potasyum perklorat monoterapisi",
+        "E": "Amiodaron her durumda derhal kesilir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Tip 2 AİT (yıkıcı) → kortikosteroid; tip 1 (otonomi/Graves) → metimazol (Öneri 114).",
+      "aciklama_detay": "ATA 2016 Öneri 114 AİT tedavisini mekanizmaya göre ayırır: tip 1'de metimazol, tip 2'de kortikosteroid. Bu hastada bez nodülsüz, kanlanma yok ve TRAb negatif; tablo yıkıcı tiroiditle (tip 2) uyumludur.\n\nAmiodaronun kesilip kesilmeyeceği endokrinolog tek başına karar veremez; kardiyologla birlikte, aritmiye ve alternatif tedavinin varlığına göre karar verilir (Öneri 112).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Metimazol tip 1'in tedavisidir; tip 2'de hormon sentezi artmamıştır.",
+        "B": "DOGRU — ATA 2016 Öneri 114: aşikâr amiodaronla ilişkili tiroiditte (tip 2) kortikosteroid kullanılmalıdır; kanıtlanmış otonom nodül ya da Graves zemininde (tip 1) metimazol kullanılır.",
+        "C": "YANLIS — Amiodaronun iyot yükü nedeniyle RAIU düşüktür; RAI etkisizdir.",
+        "D": "YANLIS — Kılavuzun tip 2 önerisi kortikosteroiddir.",
+        "E": "YANLIS — Öneri 112: amiodaronu kesme kararı kardiyologla birlikte, kişiye göre verilir."
+      },
+      "etiketler": [
+        "Amiodaron",
+        "AİT tip 2",
+        "Kortikosteroid"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 112, 114",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h15",
+      "metin": "Amiodaron kullanan 74 yaşında erkekte ağır tirotoksikoz; mekanizma tip 1 mi tip 2 mi kesin olarak ayırt edilemiyor ve hasta klinik olarak stabil değil.\n\nATA 2016 kılavuzuna göre önerilen tedavi hangisidir?",
+      "secenekler": {
+        "A": "Tip ayrımı netleşene kadar tedavi ertelenir",
+        "B": "Yalnızca kortikosteroid",
+        "C": "Antitiroid ilaç ve kortikosteroid birlikte",
+        "D": "Yalnızca radyoaktif iyot",
+        "E": "Birleşik tedaviye de yanıt yoksa izlenir"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "AİT'de tip belirsiz, hasta stabil değil ya da tek tedaviye yanıtsız → ATD + kortikosteroid; buna da yanıtsız → tiroidektomi (Öneri 115, 116).",
+      "aciklama_detay": "Amiodaronla ilişkili tirotoksikozda tipi ayırmak her zaman mümkün değildir; karışık formlar da vardır.\n\nATA 2016 Öneri 115'e göre üç durumda antitiroid ilaç ve kortikosteroid birlikte verilir: hasta tek ilaçla deneme yapılamayacak kadar stabil değilse, tek tedaviye yanıt yoksa ya da tirotoksikozun nedeni kesin belirlenemiyorsa. Agresif medikal tedaviye (metimazol ve kortikosteroid) yanıt vermeyen hastada tiroidektomi yapılmalıdır (Öneri 116).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Stabil olmayan hastada beklemek uygun değildir; birleşik tedavi verilir.",
+        "B": "YANLIS — Tip belirsizken tek ilaç tip 1 bileşenini kaçırabilir.",
+        "C": "DOGRU — ATA 2016 Öneri 115: tek ilaçla deneme yapılamayacak kadar stabil olmayan, tek tedaviye yanıt vermeyen ya da tirotoksikozun nedeni kesin belirlenemeyen hastalarda antitiroid ilaç ve kortikosteroid birlikte kullanılmalıdır.",
+        "D": "YANLIS — Amiodaronun iyot yükünde RAIU düşüktür.",
+        "E": "YANLIS — Öneri 116: metimazol ve kortikosteroide yanıt vermeyen hastada tiroidektomi yapılmalıdır."
+      },
+      "etiketler": [
+        "Amiodaron",
+        "AİT",
+        "Birleşik tedavi"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 115, 116",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h16",
+      "metin": "Atriyal fibrilasyon nedeniyle amiodaron başlanacak 62 yaşında erkek.\n\nATA 2016 kılavuzuna göre tiroid fonksiyon izlemi nasıl olmalıdır?",
+      "secenekler": {
+        "A": "Yalnızca semptom gelişirse test yapılır",
+        "B": "Yalnızca tedavinin birinci yılı sonunda bir kez test yapılır",
+        "C": "Amiodaron başlamadan önce test gerekmez",
+        "D": "Amiodaron kesildiğinde izlem hemen bırakılır",
+        "E": "Tedaviden önce ve ilk 3 ay içinde, sonra 3–6 ayda bir tiroid fonksiyon testi"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Amiodaron: başlamadan önce + ilk 3 ay içinde, sonra 3–6 ayda bir tiroid testleri (Öneri 111).",
+      "aciklama_detay": "Amiodaron hem hipotiroidi hem tirotoksikoz yapabilir. ATA 2016 Öneri 111'e göre tiroid fonksiyon testleri tedaviden önce ve ilk 3 ay içinde yapılır, sonra 3–6 ayda bir tekrarlanır.\n\nTirotoksikoz gelişirse amiodaronu kesme kararı kardiyologla birlikte, kişiye göre verilir (Öneri 112).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Kılavuz düzenli izlem önerir.",
+        "B": "YANLIS — İzlem ilk 3 ayda ve sonra 3–6 ayda birdir.",
+        "C": "YANLIS — Öneri 111 başlangıç ölçümünü de ister.",
+        "D": "YANLIS — Amiodaron vücuttan uzun sürede atılır; risk ilaç kesildikten sonra da sürebilir.",
+        "E": "DOGRU — ATA 2016 Öneri 111: amiodaron başlamadan önce ve başladıktan sonraki ilk 3 ay içinde, sonrasında 3–6 ayda bir tiroid fonksiyon testleri önerilir."
+      },
+      "etiketler": [
+        "Amiodaron",
+        "İzlem"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 111, 112",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h17",
+      "metin": "Nodüler guatrı bilinen 69 yaşında kadın; koroner anjiyografiden 5 hafta sonra çarpıntı ve kilo kaybı. TSH baskılı, serbest T4 yüksek. İyota bağlı hipertiroidi düşünülüyor.\n\nBu tablo hakkında doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "İyota bağlı hipertiroidi yalnızca normal tiroid bezi olanlarda görülür",
+        "B": "Aşikâr tabloda tek başına beta bloker ya da beta blokerle birlikte metimazol kullanılır; iyot kaynağı kesilince tablo genellikle 1–18 ayda kendiliğinden sınırlanır",
+        "C": "İlk tedavi potasyum iyodürdür",
+        "D": "Hemen radyoaktif iyot verilir",
+        "E": "Tablo kalıcıdır ve ömür boyu tedavi gerektirir"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "İyota bağlı (Jod-Basedow) hipertiroidi: beta bloker ± metimazol (Öneri 110); genellikle 1–18 ayda kendiliğinden sınırlanır.",
+      "aciklama_detay": "İyota bağlı hipertiroidi (Jod-Basedow), özellikle otonom nodülleri olan bireylerde, iyotlu kontrast ya da amiodaron gibi kaynaklardan gelen iyot yükünün hormon sentezini artırmasıyla gelişir.\n\nATA 2016 Öneri 110'a göre aşikâr tablo tek başına beta bloker ya da beta blokerle birlikte metimazolle tedavi edilir. UpToDate'e göre tablo genellikle kendini sınırlar ve 1–18 ay sürer. Yakın zamandaki iyot yükü RAIU'yu baskıladığı için RAI bu dönemde etkisizdir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — UpToDate'e göre en sık nodüler guatr ya da otonomisi olanlarda gelişir.",
+        "B": "DOGRU — ATA 2016 Öneri 110: aşikâr iyota bağlı hipertiroidi tek başına beta bloker ya da metimazolle birlikte beta blokerle tedavi edilmelidir. UpToDate: iyota bağlı hipertiroidi genellikle kendini sınırlar (1–18 ay).",
+        "C": "YANLIS — Sorunun kaynağı zaten iyot yüküdür.",
+        "D": "YANLIS — Yakın zamandaki iyot yükü RAIU'yu baskılar; RAI bu dönemde etkisizdir.",
+        "E": "YANLIS — Genellikle 1–18 ayda kendiliğinden sınırlanır."
+      },
+      "etiketler": [
+        "İyota bağlı hipertiroidi",
+        "Jod-Basedow",
+        "Kontrast"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421; UpToDate — Iodine-induced thyroid dysfunction (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 110 + RAIU yorumu; UpToDate Iodine-induced, Management ('self-limited, lasting 1 to 18 months')",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h18",
+      "metin": "Nodüler guatrı olan ve TSH'si normal 66 yaşında erkeğe kontrastlı bilgisayarlı tomografi planlanıyor.\n\nATA 2016 kılavuzuna göre doğru yaklaşım hangisidir?",
+      "secenekler": {
+        "A": "Her nodüler guatr hastasına kontrasttan önce metimazol başlanmalıdır",
+        "B": "Nodüler guatrda iyotlu kontrast kesinlikle kontrendikedir",
+        "C": "Kontrasttan önce profilaktik radyoaktif iyot verilir",
+        "D": "İyotlu kontrast öncesinde rutin antitiroid ilaç profilaksisi her hastaya önerilmez",
+        "E": "Kontrasttan önce potasyum iyodür verilir"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "İyotlu kontrast öncesi rutin ATD profilaksisi herkese önerilmez (Öneri 109).",
+      "aciklama_detay": "İyotlu kontrast, otonom nodülü olan hastada iyota bağlı hipertiroidiyi tetikleyebilir. Buna rağmen ATA 2016 Öneri 109, kontrast öncesinde rutin antitiroid ilaç verilmesini tüm hastalar için önermez.\n\nPratik sonuç: kontrast gerekiyorsa çekilir; hipertiroidi gelişirse beta bloker ± metimazolle tedavi edilir (Öneri 110).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Öneri 109 rutin profilaksiyi önermez.",
+        "B": "YANLIS — Kılavuz kontrastı yasaklamaz; rutin profilaksi önermez.",
+        "C": "YANLIS — Böyle bir öneri yoktur.",
+        "D": "DOGRU — ATA 2016 Öneri 109: iyotlu kontrast madde maruziyetinden önce rutin antitiroid ilaç verilmesi tüm hastalar için önerilmez.",
+        "E": "YANLIS — Hasta zaten iyot yükü alacaktır."
+      },
+      "etiketler": [
+        "İyotlu kontrast",
+        "Profilaksi"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 109, 110",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h19",
+      "metin": "35 yaşında kadın; çarpıntı, baş ağrısı ve görme alanında daralma. Serbest T4 ve total T3 yüksek, TSH 3,8 mU/L (normal). Hipofiz MR'ında makroadenom var. Ailede benzer tablo yok.\n\nATA 2016 kılavuzuna göre doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Tanı, yüksek serbest T4 ve T3'e karşın uygunsuz normal ya da yüksek TSH ile konur ve tedavi deneyimli hipofiz cerrahının yaptığı cerrahidir",
+        "B": "TSH normal olduğu için hipertiroidi dışlanır",
+        "C": "İlk tedavi radyoaktif iyot ablasyonudur",
+        "D": "Tablo en olası tanı olarak Graves hastalığıdır",
+        "E": "Ayırıcı tanıda tiroid hormonu direnci düşünülmez"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Yüksek sT4/T3 + uygunsuz normal/yüksek TSH + hipofiz tümörü, tiroid hormonu direnci öyküsü yok → TSH salgılayan adenom; deneyimli hipofiz cerrahisi (Öneri 121, 122).",
+      "aciklama_detay": "Hipertiroidide TSH normalde baskılıdır. Serbest T4 ve T3 yüksekken TSH'nin normal ya da yüksek olması uygunsuzdur ve iki tanıyı düşündürür: TSH salgılayan hipofiz adenomu ve tiroid hormonu direnci.\n\nATA 2016 Öneri 121'e göre adenom tanısı bu biyokimyaya, genellikle MR ya da BT'de görülen hipofiz tümörüne ve tiroid hormonu direncini düşündürecek aile öyküsünün ya da genetik bulgunun yokluğuna dayanır. Tedavi deneyimli hipofiz cerrahının yaptığı cerrahidir (Öneri 122).",
+      "secenekAciklamalari": {
+        "A": "DOGRU — ATA 2016 Öneri 121: TSH salgılayan hipofiz adenomu tanısı, yüksek serbest T4 ve total T3 ile birlikte uygunsuz normal ya da yüksek TSH'ye dayanır; genellikle MR ya da BT'de hipofiz tümörü vardır ve tiroid hormonu direncini düşündüren aile öyküsü ya da genetik bulgu yoktur. Öneri 122: deneyimli hipofiz cerrahı ameliyat etmelidir.",
+        "B": "YANLIS — Yüksek hormonla birlikte normal TSH uygunsuzdur; tanının kendisi budur.",
+        "C": "YANLIS — Öneri 122: tedavi hipofiz cerrahisidir.",
+        "D": "YANLIS — Graves'te TSH baskılıdır.",
+        "E": "YANLIS — Öneri 121: aile öyküsü ya da genetik test tiroid hormonu direncini düşündürmemelidir; ayırıcı tanının temel adıdır."
+      },
+      "etiketler": [
+        "TSH salgılayan adenom",
+        "Uygunsuz TSH",
+        "Tiroid hormonu direnci"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 121, 122",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h20",
+      "metin": "48 yaşında kadın; hipertiroidi tablosu var ama tiroid bezinde RAIU düşük. Pelvik ultrasonda over kitlesi saptanıyor; tüm vücut taramasında pelviste iyot tutulumu izleniyor (struma ovarii).\n\nATA 2016 kılavuzuna göre tedavi hangisidir?",
+      "secenekler": {
+        "A": "Total tiroidektomi",
+        "B": "Yalnızca ömür boyu metimazol",
+        "C": "Radyoaktif iyot ile tiroid ablasyonu",
+        "D": "Hormonlar normalleşmeden acil over rezeksiyonu",
+        "E": "Tiroid hormonları ameliyat öncesi normale getirildikten sonra cerrahi rezeksiyon"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Struma ovarii: hormonlar normalleştirildikten sonra cerrahi rezeksiyon (Öneri 123); tiroidde RAIU düşük, pelviste tutulum.",
+      "aciklama_detay": "ATA 2016'ya göre tiroid dışı hormon kaynakları içseldir (struma ovarii, metastatik diferansiye tiroid kanseri) ya da dışsaldır (gizli hormon kullanımı). Struma ovariide tiroid bezi TSH baskılandığı için iyot tutmaz; tutulum pelvistedir.\n\nÖneri 123: ilk tedavi, tiroid hormonları ameliyat öncesi normalleştirildikten sonra yapılan cerrahi rezeksiyondur.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Hormon fazlasının kaynağı over kitlesidir; tiroid değildir.",
+        "B": "YANLIS — İlk tedavi cerrahidir.",
+        "C": "YANLIS — Kaynak tiroid dışında olduğu için tiroid ablasyonu sorunu çözmez.",
+        "D": "YANLIS — Öneri 123'e göre önce tiroid hormonları normalleştirilir.",
+        "E": "DOGRU — ATA 2016 Öneri 123: struma ovarii hastaları, tiroid hormonları ameliyat öncesi normalleştirildikten sonra önce cerrahi rezeksiyonla tedavi edilmelidir."
+      },
+      "etiketler": [
+        "Struma ovarii",
+        "Tiroid dışı kaynak"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 123 + metin (tiroid dışı hormon kaynakları)",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h21",
+      "metin": "26 yaşında kadın; düzensiz vajinal kanama ve hipertiroidi bulguları. Serum hCG çok yüksek; koryokarsinom tanısı konuyor.\n\nBu hastadaki hipertiroidinin tedavisi hakkında ATA 2016 önerisi hangisidir?",
+      "secenekler": {
+        "A": "Yalnızca radyoaktif iyot",
+        "B": "Yalnızca total tiroidektomi",
+        "C": "Metimazol ile birlikte primer tümöre yönelik tedavi",
+        "D": "Erken gebelikteki hCG'ye bağlı TSH baskılanması gibi tedavisiz izlem",
+        "E": "Yalnızca beta bloker"
+      },
+      "dogru": "C",
+      "aciklama_kisa": "Koryokarsinoma bağlı hipertiroidi: metimazol + tümöre yönelik tedavi (Öneri 124).",
+      "aciklama_detay": "hCG yapısal olarak TSH'ye benzer ve TSH reseptörünü uyarabilir. Normal gebeliğin başlarında hCG'nin yüksek olması TSH'yi geçici olarak baskılar; ATA 2016 Öneri 79'a göre bu durum antitiroid ilaçla tedavi edilmez.\n\nKoryokarsinomda ise hCG kaynağı bir tümördür ve sürekli yüksektir. Öneri 124'e göre tedavi hem metimazolü hem de primer tümöre yönelik tedaviyi içerir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Hormon fazlasını yöneten hCG'nin kaynağı tümördür; tümör tedavisi şarttır.",
+        "B": "YANLIS — Tümör tedavi edilmeden sorun çözülmez.",
+        "C": "DOGRU — ATA 2016 Öneri 124: koryokarsinoma bağlı hipertiroidinin tedavisi hem metimazolü hem de primer tümöre yönelik tedaviyi içermelidir.",
+        "D": "YANLIS — Erken normal gebelikteki geçici hCG etkisi tedavi edilmez (Öneri 79), ama koryokarsinomda hCG kaynağı bir tümördür.",
+        "E": "YANLIS — Beta bloker semptomu kontrol eder; tümör tedavisi ve metimazol gerekir."
+      },
+      "etiketler": [
+        "Koryokarsinom",
+        "hCG"
+      ],
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 79, 124",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h22",
+      "metin": "8 yaşında çocuk; 3 gündür ateş, boyunda sol tarafta kızarık, hassas ve dalgalanma veren şişlik. Hafif tirotoksikoz bulguları var. Akut süpüratif tiroidit tanısı konuyor.\n\nATA 2016 kılavuzuna göre tedavi hangisidir?",
+      "secenekler": {
+        "A": "Metimazol",
+        "B": "Antibiyotik ve klinik yargıya göre cerrahi drenaj; tirotoksikoz semptomları için beta bloker kullanılabilir",
+        "C": "Yalnızca NSAİİ",
+        "D": "Radyoaktif iyot",
+        "E": "Yüksek doz kortikosteroid"
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Akut (süpüratif) tiroidit: antibiyotik ± cerrahi drenaj; semptom için beta bloker (Öneri 119).",
+      "aciklama_detay": "Akut süpüratif tiroidit bakteriyel bir enfeksiyondur ve subakut (viral sonrası, granülomatöz) tiroiditle karıştırılmamalıdır. ATA 2016 Öneri 119'a göre tedavi antibiyotik ve klinik yargıya göre cerrahi drenajdır; tirotoksikoz semptomları için beta bloker kullanılabilir.\n\nSubakut tiroiditte ise ilk tedavi beta bloker ve NSAİİ, yanıtsızlıkta kortikosteroiddir (Öneri 117).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Tirotoksikoz bezin hasarından kaynaklanır; tedavinin temeli enfeksiyon kontrolüdür.",
+        "B": "DOGRU — ATA 2016 Öneri 119: akut tiroidit, klinik yargıya göre antibiyotik ve cerrahi drenajla tedavi edilmelidir. Tirotoksikoz semptomları için beta bloker kullanılabilir.",
+        "C": "YANLIS — Bu, hafif subakut tiroiditin ilk tedavisidir; süpüratif enfeksiyon antibiyotik ister.",
+        "D": "YANLIS — Yeri yoktur.",
+        "E": "YANLIS — Kortikosteroid subakut tiroiditte kullanılır; bakteriyel enfeksiyonda tedavinin temeli değildir."
+      },
+      "etiketler": [
+        "Akut tiroidit",
+        "Antibiyotik"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 117, 119",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h23",
+      "metin": "Toksik multinodüler guatr nedeniyle radyoaktif iyot (RAI) alan 71 yaşında kadının izlemi planlanıyor.\n\nATA 2016 kılavuzuna göre doğru ifade hangisidir?",
+      "secenekler": {
+        "A": "Toksik nodüler hastalıkta RAI'nin amacı Graves'teki gibi her hastayı hipotiroid yapmaktır",
+        "B": "Yaşlı ve kardiyak riskli hastada RAI öncesi beta bloker düşünülmez",
+        "C": "İlk kontrol 1 yıl sonradır",
+        "D": "İlk 1–2 ayda serbest T4, total T3 ve TSH bakılır; hipertiroidi 6 aydan uzun sürerse yeniden RAI önerilir",
+        "E": "İlk kontrolde yalnızca TSH yeterlidir"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "Toksik nodüler hastalıkta RAI sonrası: 1–2. ayda sT4 + T3 + TSH; 6 aydan uzun süren hipertiroidide yeniden RAI (Öneri 44, 45).",
+      "aciklama_detay": "ATA 2016'ya göre toksik nodüler hastalıkta RAI'nin hedefi hipertiroidiyi düzeltmektir (Öneri 42, 43). Graves'te ise hastayı hipotiroid yapacak doz verilir (Öneri 8). Bu fark sınavda sorulur.\n\nİzlem Graves'e benzer: ilk 1–2 ayda serbest T4, total T3 ve TSH, sonra 6 ay boyunca 4–6 haftada bir (Öneri 44). Hipertiroidi 6 aydan uzun sürerse yeniden RAI önerilir (Öneri 45). Yaşlı ve komorbid hastada RAI öncesi beta bloker ve metimazolle ön tedavi düşünülmelidir (Öneri 38, 39).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Toksik nodüler hastalıkta hedef hipertiroidiyi düzeltmektir (Öneri 42); Graves'te ise hipotiroidi hedeflenir (Öneri 8).",
+        "B": "YANLIS — Öneri 38: RAI geçici hormon artışı yapabildiği için yüksek riskli hastada beta bloker düşünülmelidir.",
+        "C": "YANLIS — İlk kontrol 1–2 ay içindedir.",
+        "D": "DOGRU — ATA 2016 Öneri 44: toksik multinodüler guatr ya da toksik adenomda RAI'den sonraki ilk 1–2 ayda serbest T4, total T3 ve TSH bakılır, 6 ay boyunca 4–6 haftada bir izlenir. Öneri 45: hipertiroidi 6 aydan uzun sürerse yeniden RAI önerilir.",
+        "E": "YANLIS — Serbest T4 ve total T3 de bakılır; TSH aylarca baskılı kalabilir."
+      },
+      "etiketler": [
+        "Toksik multinodüler guatr",
+        "RAI",
+        "İzlem"
+      ],
+      "zorluk": "orta",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 8, 38, 39, 42–45",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
+      "id": "h24",
+      "metin": "Toksik multinodüler guatr nedeniyle total tiroidektomi yapılan 60 kg ağırlığında, 52 yaşında kadın.\n\nATA 2016 kılavuzuna göre ameliyat sonrası yönetim hangisidir?",
+      "secenekler": {
+        "A": "Metimazol ameliyattan sonra 6 ay daha sürdürülür",
+        "B": "Beta bloker ameliyat sonrası ani olarak kesilir",
+        "C": "Levotiroksin yalnızca hasta semptomatik olursa başlanır",
+        "D": "Ameliyat sonrası kalsiyum değerlendirmesi gerekmez",
+        "E": "Metimazol ameliyatta kesilir, beta bloker yavaşça azaltılır; kiloya uygun levotiroksin (1,6 µg/kg) başlanır"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "Toksik multinodüler guatr tiroidektomisi sonrası: MMI kesilir, beta bloker azaltılır, L-T4 1,6 µg/kg, kalsiyum ölçülür (Öneri 51–53).",
+      "aciklama_detay": "ATA 2016'ya göre toksik multinodüler guatr için tiroidektomiden sonra:\n• metimazol ameliyat sırasında kesilir, beta bloker yavaşça azaltılır (Öneri 52);\n• kilo ve yaşa uygun dozda (1,6 µg/kg; yaşlılar biraz daha az) tiroid hormonu başlanır, TSH stabil olana kadar 1–2 ayda bir, sonra yılda bir ölçülür (Öneri 53);\n• serum kalsiyumu (± iPTH) ölçülür, sonuca göre oral kalsiyum ve kalsitriol verilir (Öneri 51).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Öneri 52: ameliyat sırasında kesilir.",
+        "B": "YANLIS — Yavaşça azaltılarak bırakılır.",
+        "C": "YANLIS — Total tiroidektomiden sonra replasman kiloya göre hemen başlar.",
+        "D": "YANLIS — Öneri 51: serum kalsiyumu (± iPTH) ölçülür, sonuca göre kalsiyum ve kalsitriol verilir.",
+        "E": "DOGRU — ATA 2016 Öneri 52: metimazol ameliyat sırasında kesilir, beta bloker ameliyattan sonra yavaşça bırakılır. Öneri 53: kilo ve yaşa uygun (1,6 µg/kg) tiroid hormonu başlanır, TSH stabil olana kadar 1–2 ayda bir, sonra yılda bir ölçülür."
+      },
+      "etiketler": [
+        "Tiroidektomi",
+        "Toksik multinodüler guatr",
+        "Levotiroksin"
+      ],
+      "zorluk": "kolay",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 51, 52, 53",
+        "yontem": "kaynağın kendi metnine karşı satır satır okundu"
+      }
+    },
+    {
       "id": "s1",
       "metin": "65 yaşında erkek hastaya 14 aydır dirençli ventriküler taşikardi nedeniyle amiodaron (200 mg/gün) tedavisi uygulanmaktadır. Hastanın özgeçmişinde iskemik kardiyomiyopatiye bağlı sol ventrikül ejeksiyon fraksiyonu (LVEF) %32'dir. Rutin takiplerinde TSH: <0.01 mU/L, sT4: 4.2 ng/dL, fT3: 7.8 pg/mL saptanıyor. Tiroid Doppler ultrasonografisinde gland avasküler, TRAb (TSI) negatif ve 99mTc-MIBI sintigrafisinde tutulum belirgin baskılanmış izlenerek Tip 2 Amiodaron İndüklü Tirotoksikoz (AİT) tanısı konuluyor.\n\nOral prednizon (40 mg/gün) tedavisi başlanmasına karşın 3. haftada yapılan kontrolde hastanın serbest T4 düzeylerinin yüksek seyrettiği (sT4: 3.9 ng/dL), kalp yetmezliği bulgularının NYHA Evre IV'e ilerlediği ve tekrarlayan ventriküler taşikardi atakları geliştirdiği gözleniyor.\n\nBu klinik tabloya sahip, ağır sol ventrikül disfonksiyonu (LVEF <%40) olan ve medikal tedaviye rağmen kardiyak dekompansasyon gösteren hastada, kardiyovasküler mortaliteyi düşürmede ve ötiroidiyi en hızlı sağlamada uluslararası endokrinoloji kılavuzları (ETA/ATA) tarafından en öncelikli önerilen yönetim adımı aşağıdakilerden hangisidir?",
       "secenekler": {
@@ -31,7 +814,13 @@
         "LVEF",
         "ETA/ATA"
       ],
-      "zorluk": "zor"
+      "zorluk": "zor",
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421; UpToDate — Amiodarone and thyroid dysfunction (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 116; UpToDate Amiodarone, 'Patients with left ventricular dysfunction' (EF <%40 → tiroidektomi, ETA ile uyumlu)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s2",
@@ -60,184 +849,13 @@
         "Deiyodinaz İnhibisyonu",
         "Semptomatik Tedavi"
       ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s3",
-      "metin": "Aşikar veya subklinik hipertiroidizmi bulunan hastalarda tiroid hormonlarının iskelet sistemi, kemik mikromimarisi ve mineral metabolizması üzerindeki hücresel, histomorfometrik ve biyokimyasal etkileri değerlendirilmektedir.\n\nHipertiroidik kemik hastalığının patogenezi, histomorfometrik özellikleri ve mineral metabolizmasında meydana gelen ikincil değişiklikler ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Hipertiroidizmde hızlanan kemik remodelling sürecinde osteoklastik yıkım trabeküler kemikte kortikal kemiğe kıyasla belirgin şekilde daha fazladır; ilyak kanat kemik biyopsilerinde trabeküler kemik hacminde %40 azalma görülür.",
-        "B": "Postmenopozal kadınlarda TSH baskılayıcı levotiroksin tedavisi sırasında eş zamanlı verilen östrojen replasman tedavisi kemik mineral yoğunluğu üzerindeki koruyucu etkisini kaybederek kemik kaybını şiddetlendirir.",
-        "C": "Artmış kemik rezorpsiyonuna bağlı dolaşıma kalsiyum salınımı artar; bu durum serum PTH düzeylerini uyararak 25-hidroksivitamin D'nin 1,25-dihidroksivitamin D'ye (kalsitriol) dönüşümünü artırır ve bağırsaktan kalsiyum emilimini yükseltir.",
-        "D": "Hipertiroidik kemik kayıplarında nükleer T3 reseptörlerinden baskın olarak tiroid reseptör-alfa-1 (TR-α1) aracılığıyla osteoklastik rezorpsiyon uyarılır ve normalde yaklaşık 200 gün olan kemik remodelling döngü süresi yarıya iner.",
-        "E": "Hipertiroidili hastaların ilyak kanat kemik biyopsilerinde osteoid hacminde belirgin artış izlenir ve tabloya sıklıkla osteomalazi eşlik eder."
-      },
-      "dogru": "D",
-      "aciklama_kisa": "Tiroid hormonu kemik rezorpsiyonunu ağırlıklı olarak TR-α1 üzerinden uyarır; normalde ~200 gün süren remodeling döngü süresi yarıya iner (~100 gün) ve her döngüde net mineralize kemik kaybı olur.",
-      "aciklama_detay": "Tiroid hormonları (özellikle T3), kemik dokusundaki nükleer reseptörler üzerinden kemik döngüsü ve mineral metabolizması üzerinde doğrudan ve güçlü etkilere sahiptir.\n\nTiroid hormonu kemik rezorpsiyonunu doğrudan nükleer T3 reseptörleri — ağırlıklı olarak osteoblast ve osteoklast hatlarında bulunan tiroid reseptör-alfa-1 (TR-α1) — aracılığıyla uyarır. Aşikar hipertiroidizmde osteoklastik rezorpsiyon, osteoblastik remineralizasyonun ötesinde uyarılır. Normalde yaklaşık 200 gün süren remodeling döngü süresi yarıya iner (~100 gün) ve her bir döngüde net mineralize kemik kaybı gerçekleşir. (Hipotiroidizmde ise döngü süresi ~700 güne uzar).",
-      "secenekAciklamalari": {
-        "A": "YANLIS — İlyak kanat kemik biyopsilerinin histomorfometrik incelemeleri, hipertiroidizmin trabeküler kemikten ziyade kortikal kemik üzerinde çok daha fazla yıkıcı etki gösterdiğini doğrulamıştır. Hipertiroidik hastalarda trabeküler kemik hacmindeki azalma yalnızca %2.7 oranındayken, kortikal kemikte osteoklastik rezorpsiyon yüzeyinde %40 artış ve kortikal porozitede %32 artış saptanmıştır.",
-        "B": "YANLIS — Yüksek doz veya suprafizyolojik levotiroksin (T4) tedavisi alan postmenopozal kadınlarda eş zamanlı östrojen replasman tedavisi (ERT) koruyucu etki gösterir ve tiroid hormonuna bağlı gelişebilecek kemik kaybını engeller.",
-        "C": "YANLIS — Kemik rezorpsiyonu sonucu dolaşıma kalsiyum geçişinin artması serum PTH düzeylerini baskılar. Düşük serum PTH düzeyleri, 25-hidroksivitamin D'nin aktif form olan 1,25-dihidroksivitamin D'ye (kalsitriol) dönüşümünü azaltır. Kalsitriol üretimindeki düşüş ve artmış kalsitriol metabolizması nedeniyle bağırsaktan kalsiyum emilimi azalır ve dışkıyla kalsiyum kaybı gelişir. Baskılanan PTH aynı zamanda böbrekten kalsiyum atılımını (hiperkalsiüri) artırarak negatif kalsiyum dengesine yol açar.",
-        "D": "DOGRU — Tiroid hormonu kemik rezorpsiyonunu doğrudan nükleer T3 reseptörleri — ağırlıklı olarak TR-α1 — aracılığıyla uyarır; normalde yaklaşık 200 gün süren remodeling döngü süresi yarıya iner (~100 gün).",
-        "E": "YANLIS — Hipertiroidili hastaların histomorfometrik biyopsi değerlendirmelerinde osteoid hacminde herhangi bir değişiklik saptanmamıştır (osteomalazi eşlik etmez). Kemik kaybı mineralize kemik dokusunun doğrudan hızlı kaybı şeklinde gerçekleşir."
-      },
-      "etiketler": [
-        "Kemik Metabolizması",
-        "TR-α1",
-        "Histomorfometri",
-        "Kortikal Kemik",
-        "Hiperkalsiüri"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s4",
-      "metin": "58 yaşında kadın hasta; çarpıntı, efor dispnesi, sıcağa tahammülsüzlük ve sistolik hipertansiyon ile başvuruyor. Laboratuvar incelemesinde TSH: <0.01 mU/L, serbest T4 ve serbest T3 düzeyleri belirgin yüksek saptanıyor. Ekokardiyografik değerlendirmede hiperdinamik sol ventrikül, artmış kardiyak debi, azalmış sistemik vasküler direnç ve ortalama pulmoner arter basıncı 42 mmHg (pulmoner hipertansiyon) tespit ediliyor.\n\nHipertiroidizmin kardiyovasküler hemodinamik etkileri, hücresel mekanizmaları ve klinik yönetimi ile ilgili kaynak verileri doğrultusunda aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Kardiyak miyosit içerisine taşınan temel tiroid hormonu tiroksin (T4) olup, nükleer reseptörlerden TR-beta2 izoformuna bağlanarak SERCA ekspresyonunu baskılar ve fosfolamban ekspresyonunu artırır.",
-        "B": "T3 ve T4'ün integrin alfa-v beta-3 reseptörleri üzerinden gösterdiği nongenomik etkiler, hipertiroidizmdeki kardiyovasküler yanıtların ve gen ekspresyon değişikliklerinin %90'ından fazlasını oluşturur.",
-        "C": "Atriyal fibrilasyon gelişen ve warfarin tedavisi başlanan hipertiroidik hastalarda, tiroid hormon yüksekliği K vitaminine bağımlı pıhtılaşma faktörlerinin klerensini yavaşlattığı için warfarin duyarlılığı azalır.",
-        "D": "Hipertiroidiye bağlı akut atriyal fibrilasyonda hız kontrolü sağlamak amacıyla intravenöz diltiazem veya verapamil infüzyonu kullanılması kardiyovasküler kollaps riskini önleyen en güvenli yöntemdir.",
-        "E": "Hipertiroidizmde sistemik dolaşımda belirgin vasküler direnç düşüşü görülürken, pulmoner vasküler dirençte paralel bir düşüş gerçekleşmemesi artmış kardiyak debi zemininde reversibl pulmoner hipertansiyona yol açabilir."
-      },
-      "dogru": "E",
-      "aciklama_kisa": "Aşikar hipertiroidisi olan hastaların yaklaşık %50'sinde pulmoner hipertansiyon izlenebilir; sistemik vasküler direnç düşerken pulmoner yatakta benzer düşüşün olmaması ve artmış kardiyak debi PAB'ı yükseltir. Tablo ötiroidizmle geriler.",
-      "aciklama_detay": "Tiroid hormonlarının kardiyovasküler sistem, miyosit gen ekspresyonu ve periferik vasküler yapı üzerindeki etkileri spesifik fizyopatolojik mekanizmalarla düzenlenmektedir.\n\nAşikar hipertiroidisi olan hastaların yaklaşık %50'sinde pulmoner hipertansiyon izlenebilir. Sistemik dolaşımda belirgin bir vasküler direnç düşüşü (SVR azalması) gerçekleşmesine rağmen, pulmoner vasküler yatakta benzer bir direnç düşüşünün olmaması ve belirgin şekilde artan kardiyak debi pulmoner arter basıncının yükselmesine neden olur. Bu tablo genellikle ötiroidizm sağlandığında tamamen geriler (reversibldir).",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Kardiyak miyosit içine taşınan ana tiroid hormonu T4 değil, triyodotironindir (T3). T3 nükleer reseptörlerden ağırlıklı olarak TR-alfa1 izoformuna bağlanır. Genomik etkiyle kalsiyum bisikletini düzenleyen SERCA2 ekspresyonunu artırırken, onun inhibitörü olan fosfolamban ekspresyonunu azaltır ve alfa-miyozin ağır zincir sentezini uyarır.",
-        "B": "YANLIS — Plazma zarı integrin alfa-v beta-3 reseptörleri aracılığıyla gerçekleşen nongenomik etkiler kardiyovasküler yanıtların küçük ancak fizyolojik bir bileşenini oluşturur. Kardiyovasküler etkilerin büyük çoğunluğu nükleer T3 reseptörleri aracılığıyla gerçekleşen genomik gen transkripsiyonu ile düzenlenir.",
-        "C": "YANLIS — Hipertiroidizm, K vitaminine bağımlı pıhtılaşma faktörlerinin yıkımını ve klerensini hızlandırır. Bu durum hastaların warfarin duyarlılığını artırır (daha düşük warfarin dozları ile hedef INR'ye ulaşılır).",
-        "D": "YANLIS — Hipertiroidik tirotoksik hastalarda intravenöz kalsiyum kanal blokerlerinin (diltiazem, verapamil) kullanılması oldukça tehlikelidir. Bu ajanların vazodilatör ve negatif inotropik etkilerinin birleşimi belirgin hipotansiyona, kardiyojenik şoka ve kardiyovasküler kollapsa yol açabilir. Hız kontrolünde primer olarak beta blokerler (örneğin propranolol, atenolol veya kısa etkili esmolol) tercih edilmelidir.",
-        "E": "DOGRU — Sistemik vasküler direnç düşerken pulmoner yatakta benzer bir düşüşün olmaması ve artmış kardiyak debi, reversibl pulmoner hipertansiyona yol açabilir."
-      },
-      "etiketler": [
-        "Kardiyovasküler",
-        "Pulmoner Hipertansiyon",
-        "SERCA2",
-        "Warfarin",
-        "Atriyal Fibrilasyon"
-      ],
-      "zorluk": "zor"
-    },
-    {
-      "id": "s5",
-      "metin": "Yoğun bakım ünitesinde sepsis ve akut solunum yetmezliği nedeniyle takip edilmekte olan 68 yaşında erkek hastada, yeni başlayan dirençli taşikardi ve ajitasyon üzerine tiroid fonksiyon testleri isteniyor. Laboratuvar değerlendirmesinde; 3. kuşak ölçüm yöntemiyle serum TSH: <0.01 mU/L (belirgin baskılı), serbest T4: 1.4 ng/dL (normal referans aralığın orta-üst sınırında) ve total T3: 42 ng/dL (düşük) saptanıyor.\n\nKritik yoğun bakım hastalarında non-tiroidal hastalık sendromu (ötiroid hasta sendromu) varlığında eşlik eden tirotoksikozun tanısı, laboratuvar parametrelerinin yorumlanması ve yönetim stratejisi ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Yoğun bakım hastalarında saptanan 0.1 – 0.4 mU/L arasındaki tespit edilebilir ancak subnormal TSH değerleri gerçek hipertiroidizm için son derece özgüldür (spesifiktir) ve derhal antitiroid ilaç başlanmalıdır.",
-        "B": "Kritik hastalarda serum serbest T4 düzeyinin normal referans aralığının ortasında/üstünde yer alması, belirgin baskılanmış TSH (<0.01 mU/L) varlığında eşlik eden bir hipertiroidizmi güçlü şekilde destekler ve hastaya iyileşme döneminde yeniden değerlendirilmek üzere antitiroid tedavi başlanmalıdır.",
-        "C": "Non-tiroidal hastalıklarda periferik T4'ün T3'e dönüşümünün baskılanmasıyla ortaya çıkan tablo \"T3-toksikozu\" olarak adlandırılır ve bu durumda antitiroid tedavi kontrendikedir.",
-        "D": "Yüksek doz glukokortikoid alan kritik hastalarda TSH baskılandığı için serbest T4 ve T3 yüksek saptansa dahi tirotoksikoz tanısı kesin olarak dışlanır.",
-        "E": "Yoğun bakımda TSH baskılanması saptanan tüm kritik hastalarda etiyolojik ayırım için ilk basamakta 24 saatlik radyoaktif iyot tutulum testi (RAIU) uygulanmalıdır."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "Ağır hastada serbest T4'ün normal aralığın ortasında/üst sınırında kalması (beklenenden yüksek olması), belirgin TSH baskılanmasıyla birleştiğinde eşlik eden hipertiroidizmi güçlü şekilde destekler.",
-      "aciklama_detay": "Kritik yoğun bakım hastalarında eşlik eden tirotoksikozun tanısı oldukça karmaşıktır. Ağır non-tiroidal hastalıklar; taşikardi, tremor, halsizlik ve ajitasyon gibi klinik bulgularla tirotoksikozu taklit edebileceği veya maskeleyebileceği gibi, hormon düzeylerinde de belirgin sapmalara yol açar.\n\nKritik hastalarda plazma hacmi artışı, bağlayıcı proteinlerde azalma ve T4-T3 dönüşümünün inhibisyonu nedeniyle serum T4 ve T3 düzeyleri genellikle düşük veya düşük-normal seyretme eğilimindedir. Bu nedenle, ağır hasta bir bireyde serbest T4 düzeyinin normal referans aralığının ortasında veya üst sınırında kalması (beklenenden yüksek olması), 3. kuşak hassas kitlerle saptanan belirgin TSH baskılanmasıyla (<0.01 mU/L) birleştiğinde eşlik eden hipertiroidizm olasılığını güçlü şekilde destekler. Bu vakalarda antitiroid ilaç (ATD) tedavisi başlanmalı ve hasta non-tiroidal hastalıktan kurtulup stabil hale geldikten sonra durum yeniden değerlendirilmelidir.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Yoğun bakım hastalarında saptanan 0.1 – 0.4 mU/L arasındaki tespit edilebilir ancak subnormal TSH değerleri, gerçek bir tiroid disfonksiyonundan ziyade öncelikle non-tiroidal hastalık sendromunun kendi seyriyle uyumludur. Bu hastalara rutin antitiroid tedavi başlanmaz.",
-        "B": "DOGRU — Ağır hastada serbest T4'ün normal aralığın ortasında veya üst sınırında kalması, belirgin TSH baskılanmasıyla (<0.01 mU/L) birlikte eşlik eden hipertiroidizmi destekler; ATD başlanır ve hasta stabilleştikten sonra yeniden değerlendirilir.",
-        "C": "YANLIS — Eşlik eden non-tiroidal hastalık veya amiodaron kullanımı gibi durumlarda periferik Tip 1 deiyodinaz inhibisyonuna bağlı T4'ün T3'e dönüşümünün azalması sonucu yüksek serbest T4, normal T3 ve düşük TSH ile seyreden tablo \"T4-toksikozu\" olarak tanımlanır. T3-toksikozu ise aksine izole T3 yüksekliği ile seyreder.",
-        "D": "YANLIS — Yüksek doz glukokortikoidler (örn. >20 mg/gün prednizon) veya dopamin kullanımı TSH salınımını baskılayabilir. Ancak serum serbest T4 ve/veya T3 düzeyleri de yüksekse hipertiroidi tanısı dışlanmaz, aksine primer hipertiroidizm doğrulanır.",
-        "E": "YANLIS — Kritik yoğun bakım hastalarında radyoaktif iyot tutulum testi (RAIU) ilk basamakta uygulanmaz; radyonüklid görüntüleme öncesinde klinik muayene, biyokimyasal kanıtlar ve gebelik/emzirme veya son zamanlarda iyotlu kontrast madde maruziyeti (iyot yükü) gibi durumlar değerlendirilmelidir."
-      },
-      "etiketler": [
-        "Non-tiroidal Hastalık Sendromu",
-        "Yoğun Bakım",
-        "T4-toksikozu",
-        "TSH Yorumu",
-        "RAIU"
-      ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Diagnosis of hyperthyroidism"
-    },
-    {
-      "id": "s6",
-      "metin": "Primer hipertiroidizmin sık görülen otoimmün (Graves) ve otonom nodüler (Toksik MNG / Toksik Adenom) etiyolojileri dışındaki nadir görülen spesifik nedenler, moleküler patofizyolojileri ve tanısal özellikleri değerlendirilmektedir.\n\nNadir hipertiroidi nedenleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Pulmoner arteriyel hipertansiyon (PAH) tedavisi için epoprostenol (prostaglandin I2) alan hastalarda gelişen hipertiroidizm tablosunda radyoaktif iyot tutulumu (RAIU) sıfıra yakın baskılanmış izlenir ve TSH reseptör antikorları (TSI) daima pozitif saptanır.",
-        "B": "TSH salgılayan hipofiz adenomlarında (TSHoma) transfenoidal cerrahi sonrası iyileşme veya kürün sağlanıp sağlanmadığını öngören en güvenilir biyokimyasal kriter, postoperatif 24. saatte serum TSH düzeyinin tamamen ölçülemeyecek seviyeye (<0.01 mU/L) inmesidir.",
-        "C": "Toksik tiroid adenomlarında ve toksik multinodüler guatr nodüllerinde saptanan somatik TSHR gen mutasyonları sadece hücre içi (intrasellüler) C-terminal uzantıda yer alır; ekstrasellüler domainde mutasyon izlenmez.",
-        "D": "Cushing sendromu cerrahisi sonrasında, yetersiz kortikosteroid replasmanı uygulanan dönemlerde geçici olarak TSH aracılı (TSH-mediated) hafif hipertiroidizm gelişebileceği bildirilmiştir.",
-        "E": "Otosozomal dominant geçiş gösteren non-otoimmün germline TSHR aktivasyon mutasyonuna sahip hastalarda serum TSH düzeyleri yüksek veya uygunsuz normal seyreder."
-      },
-      "dogru": "D",
-      "aciklama_kisa": "Cushing cerrahisi sonrası yetersiz kortikosteroid replasmanında kortizolün TSH üzerindeki tonik baskısı kalkar; geçici TSH hipersekresyonu ve TSH aracılı hafif hipertiroidizm gelişebilir.",
-      "aciklama_detay": "Hipertiroidizm etiyolojisinde Graves ve nodüler otonomi en sık nedenler olsa da, TSH aracılı, ilaç indüklü ve germline/somatik mutasyonlara bağlı nadir tabloların doğru tanınması tedavi yönetimini doğrudan belirler.\n\nCushing sendromu nedeniyle adrenalektomi/hipofizektomi geçiren hastalarda, postoperatif dönemde yetersiz kortikosteroid replasmanı verildiğinde kortizolün TSH üzerindeki fizyolojik tonik baskılanması ortadan kalkar. Bu duruma ikincil olarak geçici TSH hipersekresyonu ve TSH aracılı (TSH-mediated) hafif hipertiroidizm / uygunsuz TSH salınımı sendromu gelişebileceği literatürde gösterilmiştir.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Pulmoner arteriyel hipertansiyon (PAH) nedeniyle epoprostenol (prostaglandin I2) infüzyonu alan hastalarda hipertiroidizm gelişebileceği bildirilmiştir. Ancak sanılanın aksine bu hastalarda radyoaktif iyot tutulumu (RAIU) yüksek saptanır ve tiroid stimüle edici immünoglobulin (TSI/TRAb) düzeyleri negatiftir.",
-        "B": "YANLIS — TSH salgılayan hipofiz makroadenomlarında cerrahi başarısını ve kür ihtimalini gösteren biyokimyasal kriter; cerrahiden 1 hafta sonra serum TSH konsantrasyonunun <0.2 mU/L seviyesine gerilemesidir.",
-        "C": "YANLIS — Toksik adenomlarda ve toksik MNG nodüllerinde saptanan konstitütif aktif somatik TSHR gen mutasyonları en sık transmembran domainde yer almakla birlikte, ekstrasellüler domainde de (örneğin Ser281Ile mutasyonu) saptanabilmektedir.",
-        "D": "DOGRU — Cushing cerrahisi sonrası yetersiz kortikosteroid replasmanı verildiğinde kortizolün TSH üzerindeki fizyolojik tonik baskılanması ortadan kalkar; geçici TSH hipersekresyonu ve TSH aracılı hafif hipertiroidizm gelişebilir.",
-        "E": "YANLIS — TSHR geninde germline aktivasyon mutasyonları sonucu gelişen otozomal dominant non-otoimmün hipertiroidizmde, üretilen yüksek tiroid hormonları hipofiz üzerinde negatif geri bildirim oluşturur; dolayısıyla hastalar uygun şekilde baskılanmış TSH düzeyleri ile seyrederler."
-      },
-      "etiketler": [
-        "Nadir Etiyoloji",
-        "TSH Aracılı Hipertiroidi",
-        "TSHR Mutasyonu",
-        "TSHoma",
-        "Epoprostenol"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Disorders that cause hyperthyroidism"
-    },
-    {
-      "id": "s7",
-      "metin": "28 yaşında Hispanik etnisiteye sahip kadın hasta, gebe kalma öncesi rutin kontrolleri sırasında yapılan kan tetkiklerinde rastlantısal olarak serbest T4 yüksekliği saptanması üzerine endokrinoloji polikliniğine sevk ediliyor. Hastanın hiçbir tirotoksikoz semptom veya bulgusu (çarpıntı, kilo kaybı, tremor, sıcağa tahammülsüzlük) bulunmamaktadır. Fizik muayenesinde tiroid bezi normal büyüklükte ve yapıda palpe ediliyor.\n\nLaboratuvar incelemesinde; 3. kuşak TSH: 2.1 mU/L (normal), Total T4: 18.5 mcg/dL (belirgin yüksek), otomatize direkt serbest T4 immünölçümü: 2.8 ng/dL (yüksek), Total T3: 115 ng/dL (normal) saptanıyor. Aile öyküsü sorgulandığında annesinin ve teyzesinin de asemptomatik olarak benzer laboratuvar test yüksekliğine sahip olduğu öğreniliyor.\n\nFamilial Dysalbuminemic Hyperthyroxinemia (FDH - Ailesel Dizalbümineamik Hipertiroksinemi) şüphesi olan bu hastanın moleküler patofizyolojisi, laboratuvar ikilemleri ve tanısal yaklaşımı ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "ALB geninde saptanan varyantlar albüminin hem T4 hem de T3'e olan afinitesini eşit oranda artırarak total T4 ve total T3 düzeylerini eş zamanlı yüksek gösterir.",
-        "B": "İşaretli T3 kullanılarak yapılan klasik T3 uptake testinde, işaretli T3 anormal albümine yüksek afiniteyle bağlandığı için T3 uptake değeri oldukça düşük ölçülür ve serbest T4 indeksi yalancı normal çıkar.",
-        "C": "Otomasyona dayalı direkt serbest T4 immünölçüm yöntemlerinin çoğu albümin bağlama değişikliklerinden olumsuz etkilenerek yalancı yüksek sonuç verir; klinik olarak kafa karıştırıcı vakalarda gerçek eütroidi durumunu doğrulamak için denge diyalizi / tandem kütle spektrometresi (LC-MS/MS) ile serbest T4 ölçümü veya T4 uptake testi uygulanabilir.",
-        "D": "FDH'ye yol açan ALB gen varyantlarından R218P mutasyonunda total T4 seviyeleri hafif (normalin 1.2-1.5 katı) yükselir ve kortizol bağlama kapasitesi etkilenmez.",
-        "E": "Hastanın serbest T4 düzeylerini referans aralığına indirmek ve potansiyel fötal komplikasyonları önlemek amacıyla düşük doz Metimazol (5 mg/gün) tedavisi başlanmalıdır."
-      },
-      "dogru": "C",
-      "aciklama_kisa": "FDH'de hasta ötiroiddir ve TSH normaldir; rutin direkt serbest T4 immünölçümleri anormal albüminden etkilenip yalancı yüksek ölçer. Doğrulama denge diyalizi / LC-MS/MS ya da T4 uptake testiyle yapılır.",
-      "aciklama_detay": "Familial Dysalbuminemic Hyperthyroxinemia (FDH), serum tiroid hormonu bağlayıcı protein bozukluklarına bağlı gelişen en sık eütroid hipertiroksinemi nedenlerinden biridir. TSH normal iken total T4'ün yüksek ölçülmesi klinik pratikte gereksiz antitiroid ilaç tedavilerine yol açabileceği için doğru tanınması hayati önem taşır.\n\nFDH olgularında hastalar klinik olarak tamamen ötiroiddir ve TSH düzeyleri normaldir. Ancak laboratuvarda otomasyona dayalı rutin \"direkt\" serbest T4 immünölçüm kiti metodolojileri, ortamdaki anormal albümin konsantrasyonundan ve bağlama değişiminden olumsuz etkilenerek serbest T4 düzeyini yalancı olarak (spuriously) yüksek ölçer. Tanıda belirsizlik olan veya şüpheli olgularda hastanın gerçek eütroid durumunu doğrulamak için denge diyalizi / tandem kütle spektrometresi (LC-MS/MS) ile serbest T4 ölçümü veya işaretli T3 yerine işaretli T4 kullanılarak yapılan T4 uptake testi uygulanmalıdır.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — FDH, albümin geninde (ALB) kazanılmış fonksiyon (gain-of-function) varyantları sonucu gelişir; ancak bu anormal albümin yalnızca T4'e olan afiniteyi artırır, T3'e olan afiniteyi artırmaz. Bu nedenle hastaların Total T4 düzeyleri yüksek iken Total T3 düzeyleri tamamen normaldir.",
-        "B": "YANLIS — T3 uptake testinde kullanılan işaretli T3, FDH'deki anormal albümine bağlanamaz (çünkü anormal albümin T3'ü bağlamaz), yalnızca serbest proteinlere ve reçineye normal şekilde bağlanır. Bu nedenle T3 uptake (ve THBR) değeri düşük çıkmaz, normal kalır. Yüksek Total T4 ile normal T3 uptake çarpıldığında hesaplanan serbest T4 indeksi (FT4I) de yalancı yüksek elde edilir.",
-        "C": "DOGRU — Rutin direkt serbest T4 immünölçüm yöntemleri anormal albüminden etkilenerek yalancı yüksek ölçer; şüpheli olgularda denge diyalizi / LC-MS/MS ile serbest T4 ölçümü veya işaretli T4 ile yapılan T4 uptake testi uygulanır.",
-        "D": "YANLIS — FDH'ye yol açan ALB gen varyantları arasında R218P mutasyonu klinik olarak farklılık gösterir; bu varyantta serum Total T4 düzeyleri normalin üst sınırının 11 ila 17 katına kadar aşırı yükselebilir, Total T3 2 kata kadar artabilir ve bu mutant albümin fazla kortizolü de bağlayabilir.",
-        "E": "YANLIS — FDH biyokimyasal ve genetik bir varyasyondur; hastanın serbest (unbound) tiroid hormonu doku düzeyinde normal olduğu için hastalar ötiroiddir. TSH normal olduğu sürece herhangi bir antitiroid ilaç (Metimazol/PTU) veya cerrahi/ablasyon tedavisi verilemez (tedavi KONTRENDİKEDİR)."
-      },
-      "etiketler": [
-        "Ötiroid Hipertiroksinemi",
-        "FDH",
-        "Serbest T4 İnterferansı",
-        "LC-MS/MS",
-        "ALB Geni"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Euthyroid hyperthyroxinemia and hypothyroxinemia"
-    },
-    {
-      "id": "s8",
-      "metin": "42 yaşında kadın hasta; son 2 aydır devam eden aşırı kilo kaybı, çarpıntı, anksiyete ve sıcağa tahammülsüzlük şikayetleriyle endokrinoloji polikliniğine başvuruyor. Hastanın fizik muayenesinde tiroid bezi palpe edilmiyor (guatr yok) ve orbitopati bulgusu saptanmıyor.\n\nLaboratuvar incelemesinde; serum TSH: <0.01 mU/L (belirgin baskılı), serbest T4: 3.4 ng/dL (yüksek) ve serbest T3: 6.2 pg/mL (yüksek) tespit ediliyor. Tanısal değerlendirme amacıyla yapılan 24 saatlik radyoaktif iyot tutulumu (RAIU) <%1 (baskılanmış) olarak ölçülüyor. Hastadan istenen anti-tiroglobulin (Anti-Tg) antikor testi pozitif saptandığı için immunometrik yöntemle ölçülen serum tiroglobulin (Tg) düzeyinin yalancı düşük olabileceği değerlendiriliyor.\n\nEksojen hipertiroidizm (tirotoksikosis faktitiya), etiyolojisi, laboratuvar ayırıcı tanısı ve yönetimi ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Desike tiroid ekstresi (tiroid ekstraktı) kullanan eksojen tirotoksikoz olgularında serum T3/T4 oranı, levotiroksin (T4) alanlara göre daha düşük olup nodüler guatrdaki hormonal paternin aksine bir seyir gösterir.",
-        "B": "Eksojen tiroid hormonu alımında enterohepatik dolaşımı keserek T4 ve T3'ün bağırsaktan geri emilimini engellemek amacıyla kolestiramin kullanımı kontrendikedir.",
-        "C": "Aşırı levotiroksin (T4) alımına bağlı eksojen hipertiroidide ilaç kesildikten sonra serum T4 konsantrasyonu yaklaşık 24 saat içinde %50 oranında geriler.",
-        "D": "Sığır tiroid dokusunun kıymaya karışması sonucu gelişen toplumsal salgınlarda (\"hamburger tiroiditi / hipertiroidizmi\") aşırı hormon sentezi nedeniyle 24 saatlik RAIU ve serum tiroglobulin düzeyleri belirgin yüksek izlenir.",
-        "E": "Radyoaktif iyot tutulumu (RAIU) <%1 olan ve Anti-Tg antikor pozitifliği nedeniyle serum tiroglobulin ölçümü güvenilmeyen şüpheli faktisöz tirotoksikoz vakalarında tanıyı doğrulamak amacıyla dışkıda (fekal) T4 ölçümü yapılabilir; fekal T4 düzeyleri eksojen T4 alımında 12 ila 24 kat artış gösterir."
-      },
-      "dogru": "E",
-      "aciklama_kisa": "Anti-Tg pozitifliği nedeniyle Tg ölçümü güvenilmeyen şüpheli faktisöz olgularda fekal T4 ölçümü tanıyı doğrular; eksojen T4 alımında fekal T4 atılımı 12–24 kat artar.",
-      "aciklama_detay": "Eksojen hipertiroidizm, dışarıdan aşırı miktarda tiroid hormonu alımı (tedavi amaçlı, zayıflama takviyeleri veya faktisöz kullanım) sonucu gelişen tirotoksikoz tablosudur.\n\nEksojen tirotoksikozda TSH baskılanmasına bağlı olarak 24 saatlik tiroid radyoaktif iyot tutulumu (RAIU) <%1 seviyesine inmektedir. Düşük RAIU ile seyreden diğer nedenlerden (tiroiditler, struma ovarii, iyot indüklü tirotoksikoz) ayrımda serum tiroglobulin (Tg) düzeyinin baskılı/düşük olması kilit rol oynar. Ancak Anti-Tg antikor varlığında immunometrik Tg ölçümleri yalancı düşük sonuç verebilir. Bu tür şüpheli ve tanısı belirsiz faktisöz tirotoksikoz olgularında dışkıda (fekal) T4 ölçümü tanısal doğrulama sağlar; nitekim eksojen T4 alımında fekal T4 atılımı normal bireylere kıyasla 12 ila 24 kat artış gösterir.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Desike tiroid ekstresi (hayvansal tiroid dokusu) yüksek oranda T3 içerdiği için, bu preparatları alan hastalarda serum T3/T4 oranı ötiroid bireylerden ve sadece levotiroksin (T4) kullananlardan daha yüksektir. Bu yüksek T3/T4 oranı, Graves hastalığı veya toksik nodüler guatrdaki yüksek T3/T4 oranına benzerlik gösterir.",
-        "B": "YANLIS — Eksojen tirotoksikoz vakalarında, bağırsak lümeninde T4 ve T3'ü bağlayarak enterohepatik dolaşımı kesmek ve hormon klerensini hızlandırmak amacıyla kolestiramin (günde 4 kez 4 g) tedavide güvenle kullanılır.",
-        "C": "YANLIS — Levotiroksin (T4) tedavisi kesildiğinde, T4'ün uzun yarı ömrü nedeniyle serum T4 konsantrasyonunun %50 oranında düşmesi yaklaşık 7 gün sürer. Yarı ömrü yaklaşık 1 gün olan ve 24 saatte %50 klerens gösteren hormon T3'tür.",
-        "D": "YANLIS — Mezbaha kesimlerinde sığır tiroid dokusunun kıymaya karışmasıyla oluşan salgınlarda (\"hamburger tiroiditi\") dışarıdan hazır tiroid hormonu alındığı için TSH ve 24 saatlik RAIU <%1 olarak baskılanır; serum tiroglobulini de düşüktür. Bezde de novo hormon sentezi veya inflamatuvar yıkım yoktur.",
-        "E": "DOGRU — Şüpheli ve tanısı belirsiz faktisöz tirotoksikoz olgularında dışkıda (fekal) T4 ölçümü tanısal doğrulama sağlar; eksojen T4 alımında fekal T4 atılımı normal bireylere kıyasla 12 ila 24 kat artar."
-      },
-      "etiketler": [
-        "Faktisöz Tirotoksikoz",
-        "Fekal T4",
-        "Tiroglobulin",
-        "Anti-Tg İnterferansı",
-        "Kolestiramin"
-      ],
-      "zorluk": "zor"
+      "kaynak": "UpToDate — Beta blockers in the treatment of hyperthyroidism (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Beta blockers: atenolol küçük bebek; gebelikte en düşük doz, en kısa süre metoprolol (25–50 mg) ya da propranolol",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s9",
@@ -267,127 +885,12 @@
         "Tetikleyiciler"
       ],
       "zorluk": "zor",
-      "kaynak": "Williams Textbook of Endocrinology — Hyperthyroid Disorders"
-    },
-    {
-      "id": "s10",
-      "metin": "Erişkinlerde hipertiroidizm etiyolojisi, tanısal testler, antitiroid ilaç (tionamid) tedavisi, nüks belirteçleri ve uzun dönem mortalite etkileri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Graves hastalığında 12–18 aylık antitiroid ilaç (ATD) tedavisi sonrasında kalıcı remisyon oranı %70–80 seviyesindedir; nüksü önlemede yüksek doz Metimazol ile Levotiroksinin kombine edildiği \"blok ve replasman\" (block and replace) rejimi ilk basamak rutin tedavi olarak önerilmektedir.",
-        "B": "Gebelikte antitiroid ilaç kullanımına bağlı konjenital malformasyon riski incelendiğinde; Metimazol için mutlak teratojenite riski 1000 canlı doğumda 17.8 iken Propiltiourasil (PTU) için 10.2'dir; PTU kullanımına özgü malformasyonlar arasında aplazya kutis, özofagus atrezisi ve omfalosel yer alır.",
-        "C": "Aşikar hipertiroidizm tüm nedenli mortalitede %35–400 artış ile ilişkilidir ve artmış mortalite riski uygulanan tedavi yönteminden bağımsız olarak hastanın hipertiroidik kaldığı kumülatif süre ile doğrudan ilişkilidir; Graves hastalarında cerrahi tedavi, radyoaktif iyot (RAI) veya ATD tedavisine kıyasla tüm nedenli mortalite ve kardiyovasküler morbidite açısından daha yüksek klinik fayda sağlamaktadır.",
-        "D": "Graves hastalığı tanısında serum total T3:T4 oranının <20:1 olması beklenir ve biyotin (B7 vitamini) takviyesi alan hastalarda uygulanan immünölçümlerde yalancı yüksek TSH ile yalancı düşük sT4/sT3 düzeyleri elde edilir.",
-        "E": "Tionamid tedavisine bağlı hepatotoksisite riski en yüksek tedavinin 1. yılından sonra ortaya çıkar; kontrolsüz hipertiroidide bazal transaminaz (ALT/AST) düzeyleri normalin üst sınırının 5 katı olan hastalarda ATD kullanımı kesin kontrendikedir."
-      },
-      "dogru": "C",
-      "aciklama_kisa": "Aşikar hipertiroidizm tüm nedenli mortalitede %35–400 artışla ilişkilidir; risk, tedavi yönteminden bağımsız olarak hipertiroidik geçirilen kümülatif süreyle doğru orantılıdır.",
-      "aciklama_detay": "Hipertiroidizm dünya genelinde erişkin popülasyonun yaklaşık %2.5'ini etkileyen, kardiyovasküler sistem, kemik metabolizması ve sağkalım üzerinde belirgin etkileri olan multisistemik bir tablodur.\n\nAşikar hipertiroidizm, ötiroid bireylere kıyasla tüm nedenli mortalitede %35 ila %400 ve kardiyovasküler mortalitede %20 artış ile ilişkilidir. Mortalitedeki bu artış, uygulanan tedavi seçeneğinden (ATD, RAI veya cerrahi) bağımsız olarak hastanın hipertiroidik geçirdiği kumülatif süre ile doğrudan korelasyon göstermektedir. Graves hastalığında her üç temel tedavi yöntemi (ATD, RAI, cerrahi) kardiyak aritmi ve kalp yetmezliği riskini azaltsa da; ağ tabanlı meta-analiz ve 10.992 hastayı içeren kohort verileri cerrahi tedavinin tüm nedenli mortaliteyi azaltmada ve kardiyovasküler sağkalımı iyileştirmede RAI ve ATD'ye kıyasla daha yüksek klinik fayda sağladığını ortaya koymuştur.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Graves hastalığında 12–18 aylık standart ATD tedavisi sonrasında 1. yılda kalıcı remisyon oranı %30–50 civarındadır (TRAb pozitifliği devam ediyorsa bu oran %0–20'ye düşer). \"Blok ve replasman\" rejimi ise toksisite ve yan etki riskini artırdığı ve belirgin bir klinik üstünlüğü kanıtlanmadığı için rutin kullanımda önerilmemektedir.",
-        "B": "YANLIS — Gebelikte antitiroid ilaçların teratojenite verilerinde; Metimazol için mutlak anomalili doğum riski 1000 canlı doğumda 17.8 iken PTU için 10.2'dir. Ancak aplazya kutis, özofagus atrezisi, omfalosel ve ventriküler septal defekt (VSD) Metimazol kullanımına özgü anomalilerdir. PTU kullanımına özgü malformasyonlar ise yüz/boyun kistleri ve üriner sistem anomalileridir.",
-        "C": "DOGRU — Mortalite artışı tedavi yönteminden bağımsız olarak hipertiroidik geçirilen kümülatif süreyle ilişkilidir; kohort ve ağ meta-analiz verileri cerrahinin RAI ve ATD'ye kıyasla daha yüksek klinik fayda sağladığını göstermiştir.",
-        "D": "YANLIS — Graves hastalığı ve toksik nodüler guatrda de novo sentezlenen ve salınan T3 miktarı arttığı için serum total T3:T4 oranı tipik olarak >20:1 saptanır (tiroiditte lümendeki depolanmış T4 ağırlıklı hormon salındığı için oran <20:1'dir). Biyotin kullanan hastalarda biyotin-streptavidin temelli immünölçümlerde TSH yalancı DÜŞÜK, sT4 ve sT3 ise yalancı YÜKSEK saptanarak biyokimyasal olarak yalancı hipertiroidi tablosu oluşur.",
-        "E": "YANLIS — Antitiroid ilaçlara bağlı karaciğer hasarı (ve agranülositoz) riski en yüksek tedavinin ilk 90 günü içindedir. Kontrolsüz hipertiroidisi olan hastaların %55'inde tanı anında karaciğer enzimlerinde yükseklik mevcuttur; bazal transaminazlar normalin üst sınırının 5 katı olsa dahi ATD tedavisi başlandıktan sonra tirotoksikozun gerilemesiyle hastaların çoğunda karaciğer enzimleri normale dönmektedir."
-      },
-      "etiketler": [
-        "Mortalite",
-        "Remisyon Oranı",
-        "Teratojenite",
-        "T3:T4 Oranı",
-        "Hepatotoksisite"
-      ],
-      "zorluk": "zor",
-      "kaynak": "Hyperthyroidism: A Review — JAMA 2023"
-    },
-    {
-      "id": "s11",
-      "metin": "Aşırı tiroid hormonu sentezi veya salınımı ile giden tirotoksikoz durumlarında farmakolojik müdahaleler arasında yer alan oral iyotlu radyokontrast ajanların (iyopanoik asit / sodyum ipodat) etki mekanizmaları, klinik kullanım alanları, limitasyonları ve spesifik hasta gruplarındaki yönetimi ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "İyotlu radyokontrast ajanlar, ekstratiroidal 5'-monodeiyodinaz enzimini inhibe ederek T4'ün T3'e dönüşümünü engellemede propiltiourasilden (PTU) daha zayıf etki gösterirler ve serum T3 düzeyini düşürme hızları PTU'ya göre belirgin derecede daha yavaştır.",
-        "B": "Graves hipertiroidisi, toksik adenom veya toksik multinodüler guatrı olan hastalarda iyotlu radyokontrast ajanların tek başına (monoterapi) kullanılması kontrendikedir; çünkü serbest kalan iyot otonom dokuda de novo hormon sentezi için hammadde sağlayarak daha şiddetli ve tedaviye dirençli hipertiroidizme yol açabilir.",
-        "C": "Tionamid alerjisi olan ve ameliyat planlanan Graves hastalarında; iyotlu radyokontrast ajan, beta-bloker ve glukokortikoidden oluşan üçlü kombinasyon tedavisi hastaları ortalama 4 ila 6 hafta içinde ötiroid duruma getirir.",
-        "D": "İnflamasyona bağlı hormon sızıntısının izlendiği subakut tiroidit krizinde tionamidler primer tedavi seçeneğidir; iyotlu radyokontrast ajanlar ise lümendeki hormon salınımını daha da artırdığı için bu dönemde kontrendikedir.",
-        "E": "İyotlu radyokontrast ajanların (ipodat / iyopanoik asit) uzun süreli kullanımı Graves hastalığında kalıcı remisyon sağlar ve ilaç kesildikten sonra metimazole verilen tedavi yanıtını belirgin şekilde artırır."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "İyotlu radyokontrast ajanlar otonom dokusu olan hastalarda tek başına kullanılmamalıdır; açığa çıkan inorganik iyot de novo sentez için hammadde olur. Önce tionamidle sentez bloke edilmelidir.",
-      "aciklama_detay": "Oral kolesistografik ajanlar olarak geliştirilen iyopanoik asit ve sodyum ipodat gibi iyotlu radyokontrast maddeler, tirotoksikoz yönetiminde güçlü ve hızlı etkili farmakolojik araçlardır.\n\nİyotlu radyokontrast ajanlar Graves hastalığı, toksik adenom veya toksik multinodüler guatrlı olgularda tek başına (monoterapi olarak) kesinlikle kullanılmamalıdır. Bu ajanların yapısından açığa çıkan farmakolojik miktardaki inorganik iyot, otonom tiroid dokusu tarafından de novo tiroid hormonu sentezinde hammadde (substrat) olarak kullanılır ve klinik tabloyu derinleştirerek daha şiddetli/dirençli bir hipertiroidizme yol açabilir. Bu ilaçların kullanılabilmesi için öncelikle bir tionamid (metimazol vb.) ile tiroid hormon sentezinin blokajı sağlanmalıdır.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — İyopanoik asit ve sodyum ipodat, T4'ün aktif T3'e ekstratiroidal dönüşümünü sağlayan 5'-monodeiyodinaz enziminin en güçlü inhibitörleridir. Bu ajanlar T4-T3 dönüşümünü engellemede propiltiourasilden belirgin derecede daha güçlüdür ve plazma T4 ile T3 konsantrasyonlarında PTU'ya kıyasla çok daha hızlı bir düşüş sağlarlar.",
-        "B": "DOGRU — Otonom tiroid dokusu bulunan olgularda monoterapi kontrendikedir; açığa çıkan inorganik iyot de novo hormon sentezinde substrat olarak kullanılır. Önce tionamidle sentez bloke edilmelidir.",
-        "C": "YANLIS — Tionamid alerjisi olan veya tionamidleri tolere edemeyen ve cerrahiye giden Graves hastalarında; iyotlu radyokontrast ajan, beta-bloker ve glukokortikoidden oluşan üçlü rejimin kullanılması hastaları 4-6 haftada değil, sadece 5 gün içinde hızlıca preoperatif ötiroid duruma getirebilir.",
-        "D": "YANLIS — Subakut tiroiditte iltihaplı bezden kana hormon sızıntısı olduğu için de novo sentezi engelleyen tionamidlerin hiçbir klinik faydası yoktur. Buna karşın iyotlu radyokontrast ajanlar hem periferik T3 oluşumunu engelledikleri hem de bezden hormon salınımını bloke ettikleri için subakut tiroiditin hipertiroidik fazında serum T3 düzeylerini hızla düşürür ve semptom kontrolü sağlarlar.",
-        "E": "YANLIS — İyotlu radyokontrast ajanların uzun süreli kullanımı dirençli hipertiroidizme yol açabilir. Graves hastalığında monoterapi olarak uzun süreli kullanıldıklarında kesilme sonrası nüks oranı oldukça yüksektir ve sonrasında başlanan metimazol tedavisine alınan yanıtı olumsuz etkilerler."
-      },
-      "etiketler": [
-        "İyopanoik Asit",
-        "Sodyum İpodat",
-        "Deiyodinaz İnhibisyonu",
-        "Preoperatif Hazırlık",
-        "Subakut Tiroidit"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Iodinated radiocontrast agents in the treatment of hyperthyroidism"
-    },
-    {
-      "id": "s12",
-      "metin": "Erişkin veya pediatrik popülasyonda kaza sonucu ya da suisid amaçlı akut yüksek doz levotiroksin (L-Tiroksin / T4) alımı (akut levotiroksin intoksikasyonu/overdose) vakalarında klinik tablonun seyri ve farmakolojik müdahale seçenekleri değerlendirilmektedir.\n\nAkut L-tiroksin aşırı dozunda patofizyoloji, hormon metabolizması ve oral iyotlu radyokontrast ajanların (sodyum ipodat / iyopanoik asit) tedavi protokollerindeki yeri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Akut levotiroksin aşırı dozunda periferik dokulardaki 5'-monodeiyodinaz enzim inhibisyonunun klinik faydası son derece sınırlıdır; çünkü doku düzeyinde metabolik toksisiteden primer olarak sorumlu molekül T4'ün kendisidir.",
-        "B": "Akut levotiroksin intoksikasyonunda tiroid bezinden de novo hormon sentezini durdurmak primer hedef olduğundan, ilk basamak tedavi olarak tek başına yüksek doz tionamid (metimazol veya PTU) monoterapisi başlanmalıdır.",
-        "C": "Sodyum ipodat ve iyopanoik asit gibi oral iyotlu radyokontrast ajanlar, ekstratiroidal 5'-monodeiyodinaz enzimini propiltiourasilden (PTU) daha güçlü şekilde inhibe ederek T4'ün biyolojik olarak daha aktif olan T3'e dönüşümünü engellediklerinden, hem erişkin hem de pediatrik akut levotiroksin aşırı dozlarında (overdose) klinik ve fizyolojik parametreleri hızla düzeltmede etkili bir şekilde kullanılabilirler.",
-        "D": "Sodyum ipodat ve iyopanoik asit, içerdikleri serbest iyot nedeniyle tiroid folikül hücrelerinden tiroid hormonu salınımını uyardıklarından aşırı levotiroksin alımında kesinlikle kontrendikedir.",
-        "E": "Sodyum ipodat veya iyopanoik asit, aşırı levotiroksin alımındaki etkinliğine benzer şekilde Graves hipertiroidisinde de tek başına (monoterapi) güvenle kullanılabilir ve ilaç kesildikten sonra nüks riskini azaltır."
-      },
-      "dogru": "C",
-      "aciklama_kisa": "Sodyum ipodat ve iyopanoik asit ekstratiroidal 5'-monodeiyodinazın en güçlü inhibitörleridir; PTU'dan daha etkili biçimde T4→T3 dönüşümünü engelledikleri için akut levotiroksin aşırı dozunda kullanılabilirler.",
-      "aciklama_detay": "Akut aşırı doz levotiroksin alımlarında (akut L-T4 intoksikasyonu), yüksek plazma T4 düzeylerinin biyolojik olarak çok daha güçlü olan T3'e dönüşümünü engellemek kilit terapötik hedeflerden biridir.\n\nOral kolesistografik iyotlu radyokontrast ajanlar (sodyum ipodat ve iyopanoik asit), ekstratiroidal 5'-monodeiyodinaz enziminin en güçlü inhibitörleridir. Bu ajanlar ekstratiroidal T4'ün daha potent bir tiroid hormonu olan T3'e dönüşümünü engellemede propiltiourasilden (PTU) belirgin derecede daha etkilidir. Bu farmakolojik özellikleri sayesinde hem erişkinlerde hem de pediatrik olgularda ortaya çıkan akut levotiroksin aşırı dozlarında yükselen T3 düzeylerini ve klinik/fizyolojik tirotoksikoz parametrelerini hızla kontrol altına almak amacıyla güvenle kullanılabilirler.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Akut levotiroksin alımında plazmada T4 düzeyleri çok yüksek seviyelere ulaşsa da, nükleer reseptör afinitesi ve hücresel metabolik stimülasyon açısından asıl yüksek biyolojik aktiviteye ve toksisiteye sahip molekül T3'tür. Bu nedenle ekstratiroidal 5'-monodeiyodinaz enziminin inhibe edilerek T4'ün T3'e dönüşümünün bloke edilmesi hayati önem taşır.",
-        "B": "YANLIS — Akut eksojen levotiroksin alımında klinik tablonun kaynağı tiroid bezinin de novo hormon sentezlemesi değil, dışarıdan aşırı miktarda hazır hormon girmiş olmasıdır. Bu nedenle de novo sentezi engelleyen tionamidlerin monoterapi olarak verilmesi tablonun ana nedeni olan eksojen T4'ün T3'e dönüşümünü ve dolaşımdaki hormon seviyelerini tek başına hızla düşüremez.",
-        "C": "DOGRU — Sodyum ipodat ve iyopanoik asit ekstratiroidal 5'-monodeiyodinazı PTU'dan daha güçlü inhibe eder; akut levotiroksin aşırı dozunda erişkin ve pediatrik olgularda T3 düzeylerini ve klinik parametreleri hızla düzeltmek için kullanılabilirler.",
-        "D": "YANLIS — Sodyum ipodat ve iyopanoik asit, 5'-monodeiyodinaz inhibisyonunun yanı sıra farmakolojik dozda inorganik iyot açığa çıkararak tiroid bezinden depolanmış tiroid hormonlarının dolaşıma salınımını da bloke ederler (hormon salınımını uyarmazlar).",
-        "E": "YANLIS — Sodyum ipodat ve iyopanoik asit, Graves hastalığı, toksik adenom veya toksik multinodüler guatrda tek başına KESİNLİKLE kullanılmamalıdır. Çünkü açığa çıkan iyot, otonom tiroid dokusunda de novo hormon sentezi için hammadde sağlayarak daha şiddetli ve dirençli bir hipertiroidizme yol açabilir. Ayrıca Graves hastalığında monoterapi olarak kullanıldıklarında nüks oranı son derece yüksektir."
-      },
-      "etiketler": [
-        "Levotiroksin Aşırı Dozu",
-        "İyopanoik Asit",
-        "Sodyum İpodat",
-        "Deiyodinaz İnhibisyonu",
-        "Pediatrik Doz Aşımı"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Iodinated radiocontrast agents in the treatment of hyperthyroidism"
-    },
-    {
-      "id": "s13",
-      "metin": "Hipertiroidizm tedavisinde inorganik iyot solüsyonlarının (Potasyum İyodür - SSKI, Lugol solüsyonu) etki mekanizmaları, endikasyonları, uygulama zamanlaması ilkeleri ve yan etki profili ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "İnorganik iyot uygulaması, Graves hastalarında foliküler epiteldeki natriyum-iyot semporterini (NIS) uyararak tiroid hormon salınımını ve sentezini kronik olarak baskılar; serum tiroid hormonlarındaki en güçlü inhibisyon tedavinin 1. ayında ortaya çıkar.",
-        "B": "Radyoaktif iyot (RAI - 131-I) tedavisi uygulanan Graves hastalarında, adjüvan potasyum iyodür tedavisi RAI uygulamasından 24 saat sonra başlanmalı ve kalıcı ötiroidi sağlanana kadar en az 6 ay kesintisiz sürdürülmelidir.",
-        "C": "Tiroid fırtınası krizinde oral veya rektal yoldan verilen iyot solüsyonları (SSKI / Lugol), tiroid bezinin tionamidlere karşı duyarlılığını artırmak amacıyla ilk tionamid dozundan en az 2 saat önce uygulanmalıdır.",
-        "D": "Graves hastalığında tiroidektomi öncesinde yaklaşık 10 gün süreyle verilen potasyum iyodür (SSKI veya Lugol) tedavisinin temel amacı tiroid bezinin vaskülaritesini ve cerrahi kan kaybını azaltmaktır; inorganik iyot, de novo hormon sentezinde hammadde olarak kullanılmasını önlemek amacıyla tionamid verildikten en az 1 saat sonra uygulanmalıdır.",
-        "E": "Uzun süreli oral iyot monoterapisi, gebelikteki Graves hipertiroidisinde ve toksik nodüler guatrlı yaşlı hastalarda ilk basamak rutin tedavi seçeneğidir (Grade 1A)."
-      },
-      "dogru": "D",
-      "aciklama_kisa": "Tiroidektomi öncesi 10 güne kadar verilen SSKI/Lugol bezin vaskülaritesini ve intraoperatif kan kaybını azaltır; iyot, tionamidden EN AZ 1 SAAT SONRA verilmelidir.",
-      "aciklama_detay": "İnorganik iyot solüsyonları (SSKI, Lugol solüsyonu), tarihsel süreçte hipertiroidi tedavisinde ilk kullanılan ajanlardan biri olup günümüzde spesifik kısa süreli endikasyonlarda (tiroidektomi öncesi hazırlık, tiroid fırtınası acil tedavisi, RAI sonrası adjüvan kullanım) temel rol oynamaktadır.\n\nGraves hastalığı nedeniyle tiroidektomi planlanan ötiroid veya hipertiroidik hastalarda operasyon öncesinde 10 güne kadar verilen potasyum iyodür (SSKI veya Lugol) tedavisinin temel amacı tiroid bezinin kanlanmasını (vaskülaritesini) ve ameliyat esnasındaki intraoperatif kan kaybını azaltmaktır (Grade 2B). İyot tedavisi verilirken dikkat edilmesi gereken en kritik hücresel kural; inorganik iyodun, tionamid (metimazol veya PTU) verilmesinden EN AZ 1 SAAT SONRA uygulanması zorunluluğudur. İyot tionamidden önce veya aynı anda verilirse, sağlanan yüksek miktardaki iyot otonom folikül hücreleri tarafından yeni tiroid hormonu sentezi için hammadde olarak kullanılır ve tirotoksikoz krizini daha da şiddetlendirebilir.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — İnorganik iyot, tiroid hormon salınımını organifikasyon inhibisyonundan bağımsız şekilde akut olarak (saatler içinde) bloke eder. Ayrıca yüksek doz iyot organifikasyonu inhibe eder (Wolff-Chaikoff etkisi). Serum tiroid hormon düzeyleri üzerindeki maksimal baskılayıcı etki 1 ayda değil, yaklaşık 10 günlük tedavi sonrasında tepe noktasına ulaşır. Bu süreden sonra kaçış fenomeni (escape phenomenon) gelişebilir.",
-        "B": "YANLIS — Radyoaktif iyot (RAI) tedavisi sonrasında hızlı hormonal kontrol sağlamak amacıyla verilecek adjüvan potasyum iyodür, RAI'den 24 saat sonra değil, RAI tedavisinden 1 HAFTA SONRA (7. günde) başlanmalıdır. RAI'den hemen sonra verilmesi radyonüklid tutulumunu olumsuz etkileyebilir.",
-        "C": "YANLIS — Tiroid fırtınasında veya ağır tirotoksikozda iyot solüsyonları tionamidden önce kesinlikle verilemez. İyodun de novo hormon sentezinde substrat olmasını önlemek için ilk tionamid dozu alındıktan en az 1 saat sonra verilmesi şarttır.",
-        "D": "DOGRU — Tiroidektomi öncesi 10 güne kadar verilen SSKI/Lugol bezin vaskülaritesini ve intraoperatif kan kaybını azaltır; iyot tionamidden en az 1 saat sonra verilmelidir.",
-        "E": "YANLIS — Kılavuzlar hipertiroidizmde rutin uzun süreli iyot tedavisini ÖNERMEMEKTEDİR (Grade 2C). Gebelikte iyot kullanımı fötal guatr ve fötal hipotiroidi riski nedeniyle tartışmalı olup rutin önerilmez. Toksik nodüler guatrda veya iyot eksikliği bölgesindeki Graves hastalarında ise tek başına verilmesi hipertiroidiyi alevlendirir."
-      },
-      "etiketler": [
-        "SSKI / Lugol",
-        "Preoperatif Hazırlık",
-        "Wolff-Chaikoff",
-        "Kaçış Fenomeni",
-        "İyot Zamanlaması"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Iodine in the treatment of hyperthyroidism"
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 13, 35 + tiroid fırtınası tablosu ('Do not start until 1 hour after antithyroid drugs')",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s14",
@@ -417,7 +920,12 @@
         "NIS"
       ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Iodine-induced thyroid dysfunction"
+      "kaynak": "UpToDate — Iodine-induced thyroid dysfunction (erişim 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate Iodine-induced, Management: 'self-limited (lasting 1 to 18 months)'",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s15",
@@ -447,97 +955,12 @@
         "Gebelikte TBG"
       ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Lab Interpretation: High free T4 in adults; Abnormal thyroid profile: Low TSH and high free T4 in adults"
-    },
-    {
-      "id": "s16",
-      "metin": "Hipertiroidizm ve Graves hastalığının santral ve periferik nörolojik komplikasyonları (tirotoksik miyopati, hareket bozuklukları, serebrovasküler olaylar) ile eşlik eden nöroimmünolojik hastalıklar (Miyastenia Gravis vb.) konusundaki klinik veriler doğrultusunda aşağıdaki ifadeden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Otoimmün tiroid hastalığı eşlik eden Miyastenia Gravis (MG) olgularında, tiroid hastalığı bulunmayan MG hastalarına kıyasla oküler MG oranı belirgin şekilde daha yüksek (%41'e karşı %21), buna karşın timik hastalık sıklığı (%27'ye karşı %60) ve asetilkolin reseptör antikoru (AChR-Ab) pozitifliği (%36'ya karşı %57) anlamlı derecede daha düşük saptanır.",
-        "B": "Tirotoksik miyopatide hastaların büyük çoğunluğunda belirgin kas atrofisi görülür, serum kreatin kinaz (CK) düzeyleri hastaların %80'inde 5 katın üzerinde yüksek saptanır ve derin tendon refleksleri (DTR) kaybolmuştur.",
-        "C": "Hipertiroidizme ikincil gelişen korea (hipertiroidik korea) vakalarında kraniyal MRG ve SPECT görüntülemede bazal ganglionlarda belirgin yapısal ve perfüzyon bozuklukları izlenir; BOS'ta dopamin metaboliti olan homovanillik asit (HVA) düzeyleri belirgin şekilde yüksek bulunur.",
-        "D": "Graves hastalığında serebral venöz tromboz (SVT) gelişiminden sorumlu temel mekanizma tirotoksikoza ikincil ortaya çıkan antikoagülan durumdur; özellikle faktör VIII düzeyleri baskılanır ve protein C aktivitesi 3 katına çıkar.",
-        "E": "Hipertiroidide amyotropik lateral sklerozu (ALS) taklit eden üst ve alt motor nöron bulguları (Basedow paraplejisi / motor nöron manifestasyonları) kalıcı nörodejenerasyonu yansıtır ve tiroit hormon düzeylerinin normale getirilmesiyle düzelme göstermez."
-      },
-      "dogru": "A",
-      "aciklama_kisa": "Otoimmün tiroid hastalığı eşlik eden MG farklı bir fenotip sergiler: oküler MG daha sık (%41 vs %21), timik hastalık (%27 vs %60) ve AChR-Ab pozitifliği (%36 vs %57) daha düşüktür.",
-      "aciklama_detay": "Hipertiroidizm ve Graves hastalığı; santral nörolojik tablolardan (ensefalopati, nöropsikiyatrik bozukluklar, korea), nöromüsküler kavşak ve kas tutulumlarına (miyopati, MG birlikteliği) ve serebrovasküler komplikasyonlara (inme, serebral venöz tromboz) kadar geniş bir yelpazede nörolojik manifestasyonlara yol açabilir.\n\nMiyastenia Gravis (MG) ile otoimmün tiroid hastalıkları arasında ortak immünogenetik yatkınlık (örneğin HLA-DQ3 varlığı) mevcuttur. Otoimmün tiroid hastalığının eşlik ettiği MG olguları klinik ve laboratuvar olarak farklı bir fenotip sergiler: Bu hastalarda jeneralize MG'ye kıyasla oküler MG oranı daha yüksek (%41'e karşı %21), buna karşın timik hastalık görülme sıklığı (%27'ye karşı %60) ve serum asetilkolin reseptör antikoru pozitifliği (%36'ya karşı %57) belirgin şekilde daha düşük saptanmaktadır.",
-      "secenekAciklamalari": {
-        "A": "DOGRU — Otoimmün tiroid hastalığı eşlik eden MG'de oküler tutulum daha sık, timik hastalık ve AChR-Ab pozitifliği ise daha düşüktür.",
-        "B": "YANLIS — Hipertiroidik miyopati hastaların %60–80'inde (özellikle 40 yaş üstünde) proksimal kas güçsüzlüğü ile görülür. Ancak kas atrofisi sıklıkla yoktur. Serum kreatin kinaz düzeyleri genelde NORMALDİR (yalnızca aldolaz %30 olguda yükselebilir). Derin tendon refleksleri kaybolmaz; aksine normaldir veya gevşeme fazı kısalmış olarak artmıştır.",
-        "C": "YANLIS — Hipertiroidizme bağlı korea (%2'den az oranda görülen nadir bir komplikasyon) varlığında kraniyal MRG ve SPECT incelemeleri tamamen normaldir. Fizyopatolojide dopamin reseptör duyarlılığının artması ve buna bağlı dopamin turnover'ının azalması rol oynar; BOS'ta homovanillik asit düzeyleri artmış değil, DÜŞÜK saptanır.",
-        "D": "YANLIS — Graves hastalığında serebral venöz tromboz gelişimi antikoagülan bir duruma değil, tirotoksikozun indüklediği hiperkoagülabilite tablosuna dayanır. Hastalarda faktör VIII, plazma fibrinojen, faktör IX ve XI düzeyleri YÜKSELİR; antikoagülan özellikteki protein C aktivitesi ise AZALIR.",
-        "E": "YANLIS — Hipertiroidide piramidal yol bulguları ile alt motor nöron bulgularının birlikte görüldüğü ALS benzeri tablolar veya 'Basedow paraplejisi' kalıcı nörodejenerasyon değildir. Literatürde bildirilen ALS benzeri tablosu olan 19 hipertiroidi vakasının 16'sı antitiroid tedavi ile ötiroidizmin sağlanması sonucunda tamamen düzelmiştir."
-      },
-      "etiketler": [
-        "Nörolojik Komplikasyonlar",
-        "Miyastenia Gravis",
-        "Tirotoksik Miyopati",
-        "Korea",
-        "Serebral Venöz Tromboz"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Neurologic manifestations of hyperthyroidism and Graves' disease"
-    },
-    {
-      "id": "s17",
-      "metin": "Tiroid hastalığı bulunan veya perioperatif dönemde tiroid disfonksiyonu saptanan hastaların non-tiroid cerrahi öncesi preoperatif değerlendirilmesi, elektif ve acil cerrahi yaklaşım ilkeleri ve medikal tedavi protokolleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Aşikar hipertiroidisi olan ve acil (urgent) non-tiroid cerrahiye giden Graves hastalarında; hipertiroidi şiddetli ise tionamidle (metimazol) de novo hormon sentezi baskılandıktan en az 1 saat sonra potasyum iyodür (SSKI) eklenmelidir; ancak toksik adenom/multinodüler guatrı olan ve ameliyat sonrasında oral veya rektal tionamid alamayacak hastalarda potasyum iyodür kullanımı kesinlikle KONTRENDİKEDİR.",
-        "B": "Subklinik hipotiroidizm (yüksek TSH, normal sT4) saptanan hastalarda kardiyovasküler komplikasyon riskini engellemek amacıyla tüm elektif non-tiroid cerrahiler hasta ötiroid hale getirilene kadar ertelenmelidir (Grade 1B).",
-        "C": "Ağır hipotiroidizm (miksödem koması riski olan, sT4 <0.5 ng/dL) zemininde acil cerrahiye giren hastalarda tiroid hormon replasmanı sadece oral yoldan verilmeli; IV T4 ve T3 kombinasyonu kardiyotoksisiteyi artırdığı için kontrendikedir.",
-        "D": "Kronik levotiroksin kullanan primer hipotiroidi hastalarında ameliyat sonrası 5-7 gün oral alım kesildiğinde, parenteral replasman günlük oral dozun %150'si (1.5 katı) olacak şekilde IV yoldan uygulanmalıdır.",
-        "E": "Antitiroid ilaçlara (tionamid) alerjisi veya intoleransı olan toksik multinodüler guatrlı bir hastada acil non-tiroid cerrahi öncesinde ötiroidi sağlamak için ilk tercih strateji beta-bloker ve potasyum iyodür (SSKI) kombinasyonudur."
-      },
-      "dogru": "A",
-      "aciklama_kisa": "SSKI tionamidden en az 1 saat sonra eklenir; ameliyat sonrası tionamid alamayacak toksik adenom/MNG hastalarında ise iyot kesinlikle kontrendikedir (Jod-Basedow).",
-      "aciklama_detay": "Non-tiroid cerrahi geçirecek tiroid hastalarında perioperatif yönetim; hastalığın türü (hipertiroidi vs. hipotiroidi), klinik şiddeti ve cerrahinin aciliyet derecesine göre şekillendirilir.\n\nAşikar hipertiroidisi olup acil non-tiroid cerrahiye giden ve hipertiroidisi şiddetli seyreden Graves hastalarında; depolanmış hormon salınımını akut olarak engellemek amacıyla potasyum iyodür (SSKI), tionamid verildikten en az 1 saat sonra tedaviye eklenmelidir. Ancak toksik adenom veya toksik multinodüler guatrlı olgularda organifikasyon blokajı olmadan verilen iyot, de novo tiroid hormonu sentezinde hammadde olarak kullanılarak hipertiroidiyi daha da alevlendirir (Jod-Basedow etkisi). Bu nedenle, ameliyat sonrasında oral veya rektal tionamid tedavisine devam edemeyecek toksik MNG/adenom hastalarında potasyum iyodür kullanımı kesinlikle kontrendikedir.",
-      "secenekAciklamalari": {
-        "A": "DOGRU — SSKI tionamidden en az 1 saat sonra eklenir; ameliyat sonrası tionamid alamayacak toksik adenom/MNG hastalarında iyot hiç kullanılmamalıdır.",
-        "B": "YANLIS — Subklinik hipotiroidizmi olan hastalarda yapılan çalışmalarda majör kardiyovasküler veya cerrahi komplikasyon riskinde anlamlı artış saptanmamıştır. Bu nedenle kılavuzlar subklinik hipotiroidizm saptanan olgularda hem elektif hem de acil non-tiroid cerrahilerin ERTELENMEMESİNİ önermektedir (Grade 2C).",
-        "C": "YANLIS — Ağır hipotiroidizmi veya miksödem koması riski bulunan ve acil cerrahiye girmek zorunda olan yüksek riskli olgularda; hızlı hormonal replasman sağlamak amacıyla hem IV Levotiroksin (200–300 mcg yükleme, ardından 50 mcg/gün) hem de eş zamanlı IV Liotironin (5–20 mcg yükleme, ardından 8 saatte bir 2.5–10 mcg) kombinasyonu önerilmektedir (Grade 2C).",
-        "D": "YANLIS — Kronik levotiroksin kullanan hastalar ameliyat sonrası 5-7 gün oral beslenemediğinde parenteral IV T4 replasmanına geçilebilir. Oral levotiroksinin gastrointestinal emilim oranı yaklaşık %70–80 olduğundan, verilecek IV T4 dozu hastanın günlük oral dozunun %70 ila %80'i kadar olmalıdır. Dozun 1.5 katına çıkarılması iyatrojenik tirotoksikoza yol açar.",
-        "E": "YANLIS — Tionamid alerjisi veya intoleransı olan Graves hastalarında beta-bloker + potasyum iyodür kombinasyonu kullanılabilir. Ancak toksik adenom veya toksik multinodüler guatrlı hastalarda tionamid koruması olmadan verilecek iyot hipertiroidiyi alevlendireceği için potasyum iyodür verilemez; bu hastalar preoperatif dönemde SADECE BETA-BLOKERLER ile tedavi edilmelidir."
-      },
-      "etiketler": [
-        "Perioperatif Yönetim",
-        "Non-tiroid Cerrahi",
-        "SSKI Zamanlaması",
-        "Miksödem Koması",
-        "IV Levotiroksin"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Nonthyroid surgery in the patient with thyroid disease"
-    },
-    {
-      "id": "s18",
-      "metin": "62 yaşında erkek hasta; 4 aydır devam eden halsizlik, efor dispnesi, 6 kg kilo kaybı ve bacaklarda çabuk yorulma şikayetiyle başvuruyor. Fizik muayenesinde nabız 92/dk (düzensiz), KB 145/70 mmHg, gözlerde kapak retraksiyonu ve bakış (stare/lid lag) mevcut; tiroid bezi hafif büyümüş palpe ediliyor. Laboratuvarda TSH: <0.01 mU/L, sT4: 2.4 ng/dL (yüksek), Total Kortizol: 11.2 mcg/dL (düşük-normal), SHBG düzeyi yüksek saptanıyor.\n\nErişkinlerde hipertiroidizmin organ sistemlerine yönelik klinik manifestasyonları, laboratuvar etkileşimleri ve yaşlı popülasyondaki özellikleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
-      "secenekler": {
-        "A": "Hipertiroidide serum Kortikosteroid Bağlayıcı Globülin (CBG) düzeyleri belirgin şekilde arttığı için total serum kortizol düzeyleri yalancı olarak yüksek saptanır; bu durum ACTH uyarım testinde adrenal yetmezliği maskeler.",
-        "B": "Hipertiroidide seks hormonu bağlayıcı globülin (SHBG) düzeyleri yükselir; erkeklerde bu durum yüksek total testosteron düzeylerine karşın serbest testosteronun normal veya düşük kalmasına ve artmış periferik östradiol dönüşümü nedeniyle jinekomasti ile erektil disfonksiyona yol açar.",
-        "C": "Hipertiroidizm zemininde kemik rezorpsiyonu uyarılır; trabeküler kemik kaybı kortikal kemik kaybından belirgin şekilde daha fazladır ve böbrekte kalsitriol (1,25-dihidroksivitamin D) sentezi ile kalsiyum emilimi 3 katına çıkar.",
-        "D": "Yaşlılarda görülen hipertiroidide (geriatrik/apatik hipertiroidi) klasik semptomlardan tremor ve sıcak intoleransı gençlere göre daha sık izlenirken, atriyal fibrilasyon ve kilo kaybı oranı anlamlı derecede daha düşüktür.",
-        "E": "Graves hastalığına bağlı hipertiroidide görülen timik hiperplazi (timus büyümesi), antitiroid tedavi ile hiçbir zaman gerilemez ve saptandığı anda derhal cerrahi timektomi (reseksiyon) gerektirir."
-      },
-      "dogru": "B",
-      "aciklama_kisa": "SHBG artışı erkeklerde total testosteronu yükseltirken serbest testosteronu normal/düşük bırakır; artmış aromatizasyonla östradiol yükselir ve jinekomasti, libido kaybı, erektil disfonksiyon görülür.",
-      "aciklama_detay": "Erişkinlerde tirotoksikoz, tiroid hormonlarının dokulardaki reseptör düzeyindeki etkilerine bağlı olarak kardiyovasküler, nöroendokrin, metabolik ve hematolojik sistemlerde yaygın klinik ve biyokimyasal değişikliklere neden olur.\n\nHipertiroidide karaciğerden seks hormonu bağlayıcı globülin (SHBG) sentezi belirgin şekilde uyarılır. Erkek hastalarda SHBG artışına bağlı olarak total testosteron düzeyleri yüksek saptanır; ancak biyolojik olarak aktif olan serbest testosteron düzeyleri normal veya düşük kalır. Eş zamanlı olarak androjenlerin periferik dokularda östrojenlere dönüşümü (aromatizasyon) arttığından serum östradiol seviyeleri yükselir. Bu hormonal dengesizlik erkeklerde jinekomasti, libido azalması, erektil disfonksiyon ve sperm motilite bozukluklarına yol açar.",
-      "secenekAciklamalari": {
-        "A": "YANLIS — Hipertiroidide Kortikosteroid Bağlayıcı Globülin düzeyleri artmaz, tam aksine azalır. CBG azalmasına bağlı olarak ölçülen total serum kortizol düzeyleri yalancı olarak düşük çıkabilir. Çalışmalarda hipertiroidik hastaların %35'inde ACTH uyarım testi sonrasında total kortizol subnormal (<18 mcg/dL) bulunmuş, ancak serbest kortizol indeksi hastaların %89'unda normal kalmıştır.",
-        "B": "DOGRU — SHBG artışı total testosteronu yükseltirken serbest testosteron normal/düşük kalır; artmış aromatizasyon östradiolü yükseltir ve jinekomasti ile erektil disfonksiyona yol açar.",
-        "C": "YANLIS — Tiroid hormonu kemik rezorpsiyonunu doğrudan uyarır; ancak kortikal kemik yoğunluğundaki kayıp trabeküler kemiğe kıyasla daha fazladır. Artan rezorpsiyon serum kalsiyumunu hafif yükselterek PTH salınımını ve kalsidiolün kalsitriole dönüşümünü inhibe eder. Kalsitriol klerensinin de artmasıyla bağırsaktan kalsiyum emilimi azalır ve hiperkalsiüri gelişir.",
-        "D": "YANLIS — Yaşlı (geriatrik/apatik) hipertiroidi hastalarında klasik semptomlar (sıcak intoleransı, tremor, sinirlilik) gençlere kıyasla daha az görülür. Buna karşılık yaşlılarda kilo kaybı, dispne ve atriyal fibrilasyon sıklığı gençlere göre belirgin şekilde daha yüksektir.",
-        "E": "YANLIS — Graves hastalığında saptanan timik hiperplazi, TSH reseptörlerinin timositlerdeki uyarımına veya anjiyojeneze ikincil gelişir. Antitiroid ilaç, RAI veya cerrahi tedavi ile ötiroidizm sağlandığında 4 ila 25 ay içinde kendiliğinden geriler. Tedavi başlangıcından 3-4 ay sonra kontrol görüntüleme ile gerilemenin gösterilmesi yeterlidir; acil cerrahi timektomi gerekmez."
-      },
-      "etiketler": [
-        "Klinik Manifestasyonlar",
-        "SHBG",
-        "CBG ve Kortizol",
-        "Geriatrik Hipertiroidi",
-        "Timik Hiperplazi"
-      ],
-      "zorluk": "zor",
-      "kaynak": "UpToDate — Overview of the clinical manifestations of hyperthyroidism in adults"
+      "kaynak": "Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "ATA 2016 Öneri 121 (uygunsuz normal/yüksek TSH; TSH salgılayan adenom ↔ tiroid hormonu direnci)",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     },
     {
       "id": "s19",
@@ -567,7 +990,12 @@
         "AİT Tip 1 vs Tip 2"
       ],
       "zorluk": "zor",
-      "kaynak": "UpToDate — Overview of the clinical utility of ultrasonography in thyroid disease"
+      "kaynak": "UpToDate — Overview of the clinical utility of ultrasonography in thyroid disease (erişim 2026); Ross DS ve ark. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26:1343-1421",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate US: Doppler Graves'i (yüksek akım) tiroiditten (normal akım) ayırdı, toplam akım RAIU ile korele; ATA 2016: RAI kontrendike (gebelik, emzirme) olduğunda Doppler",
+        "yontem": "doğru şıkkın iddiası kaynağın kendi metnine karşı okundu"
+      }
     }
   ]
 }
