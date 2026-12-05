@@ -473,14 +473,14 @@
         "E": "Ketamin uygulamalarında psikotomimetik yan etkiler (halüsinasyon, disosiyasyon) hiç gözlenmemiştir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Cochrane 2025: NMDA antagonistlerinin kronik ağrıdaki yararı ve zararı, düşük/çok düşük kesinlikteki kanıt nedeniyle belirsizdir. IV ketaminde psikotomimetik yan etkiler ve bulantı-kusma artmıştır.",
-      "aciklama_detay": "2025 Cochrane derlemesinin ana sonucu, NMDA reseptör antagonistlerinin (ketamin, memantin, dekstrometorfan, amantadin, magnezyum) kronik ağrıdaki klinik yararlarının ve zararlarının belirsiz olduğudur. Bunun nedeni kanıtların düşük ya da çok düşük kesinlikte olmasıdır. Çalışmaların çoğunun örneklemi küçüktür ve uzun dönem takip eksiktir.\n\nAyrıntılar:\n• IV ketamin: Psikotomimetik yan etkiler, bulantı ve kusma riski artmıştır (RR 3,26). Ağrı azaltıcı etkisine dair kanıt ise kesinsizlik nedeniyle çok düşük kesinliktedir.\n• Memantin ve magnezyum: Belirgin üstünlük gösterilememiştir.\n\nBu sonuç kanser ağrısındaki kullanımla çelişmez. Sitedeki kanser ağrısı sayfalarında düşük doz ketamin, refrakter kanser ağrısında santral sensitizasyonu ve opioid toleransını kırmak için koadjuvan olarak değerlendirilebilecek bir seçenektir.",
+      "aciklama_kisa": "Cochrane 2025 (67 RKÇ, 2309 katılımcı): NMDA antagonistlerinin kronik ağrıda ağrıyı azalttığına dair açık kanıt yoktur; kanıt düşük/çok düşük kesinliktedir. IV ketamin yan etki riskini artırabilir (RR 3,26).",
+      "aciklama_detay": "Cochrane 2025 derlemesi kronik ağrısı (≥3 ay) olan erişkinlerde ketamin, memantin, dekstrometorfan, amantadin ve magnezyumu plasebo, olağan bakım ya da başka ilaçla karşılaştıran 67 RKÇ'yi (2309 katılımcı) içerir.\n\n• IV ketamin: ağrı şiddetini erken ve kısa dönemde azalttığına dair açık kanıt yoktur (erken dönem MD −15,79; %95 GA −32,09 ile 0,51; çok düşük kesinlik). Yan etki riskini artırabilir (RR 3,26; %95 GA 1,05–10,09; düşük kesinlik).\n• Oral ve topikal ketamin: ağrıyı azalttığına dair açık kanıt yoktur.\n• Oral memantin: ağrıyı azalttığına dair açık kanıt yoktur (çok düşük kesinlik); yan etkiyi artırdığına dair de açık kanıt yoktur.\n\nSonuç: kanıtların kesinliği düşük ya da çok düşük olduğundan NMDA antagonistlerinin kronik ağrıdaki yarar ve zararı belirsizdir.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — IV ketaminin ağrı azaltıcı etkisine dair kanıt çok düşük kesinliktedir.",
-        "B": "YANLIŞ — Memantinin belirgin üstünlüğü gösterilememiştir; '%80 iyileşme' gibi bir bulgu yoktur.",
-        "C": "DOĞRU — Düşük ve çok düşük kesinlikteki kanıt nedeniyle yarar-zarar dengesi belirsizdir.",
-        "D": "YANLIŞ — Magnezyumun belirgin üstünlüğü gösterilememiştir.",
-        "E": "YANLIŞ — IV ketaminde psikotomimetik yan etkiler artmıştır (RR 3,26)."
+        "A": "YANLIŞ — IV ketaminin ağrıyı azalttığına dair açık kanıt yoktur; kanıt çok düşük kesinliktedir.",
+        "B": "YANLIŞ — Oral memantinin ağrıyı azalttığına dair açık kanıt yoktur; böyle bir iyileşme oranı bildirilmemiştir.",
+        "C": "DOĞRU — Kanıt düşük/çok düşük kesinlikte olduğundan yarar ve zarar belirsizdir.",
+        "D": "YANLIŞ — Derleme hiçbir NMDA antagonistini birinci basamak standart olarak önermez; yarar belirsizdir.",
+        "E": "YANLIŞ — IV ketamin yan etki riskini artırabilir (RR 3,26)."
       },
       "etiketler": [
         "onkoloji",
@@ -491,7 +491,12 @@
         "kanıt kesinliği"
       ],
       "zorluk": "orta",
-      "kaynak": "Cochrane Database of Systematic Reviews 2025: Ketamine and other NMDA receptor antagonists for chronic pain"
+      "kaynak": "Cochrane Database of Systematic Reviews 2025: Ketamine and other NMDA receptor antagonists for chronic pain",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Cochrane 2025 özet: '67 RCTs (2309 participants)'; IV ketamin 'no clear evidence… reduces pain intensity' (very low certainty); 'may increase the risk of adverse events (RR 3.26)'; oral memantin 'no clear evidence'",
+        "yontem": "kaynağın kendi metnine karşı okundu; 'psikotomimetik' özgüllüğü (kaynak yalnız 'adverse events' diyor) ve 'sitedeki kanser ağrısı sayfaları' paragrafı çıkarıldı; magnezyum için doğrulanmamış 'belirgin üstünlük yok' iddiası çıkarıldı"
+      }
     },
     {
       "id": "s15",
@@ -504,14 +509,14 @@
         "E": "Kronik opioid alan hastalarda akut ağrıda IV opioid titrasyonu solunum durmasına yol açacağı için kontrendikedir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Kronik opioid alan hastada bazal ihtiyaç sürdürülür. Oral doz IV eşdeğerine çevrilir, eksik çapraz tolerans için yaklaşık %25 azaltılır ve akut ağrı bunun üzerine bolus/PCA ile titre edilir.",
-      "aciklama_detay": "Kronik opioid alan hasta akut cerrahi ya da ağrı kriziyle başvurduğunda evdeki bazal ihtiyaç parenteral IV forma dönüştürülür. Eksik çapraz tolerans riski göz önüne alınarak hesaplanan eşdeğer doz ampirik olarak %25 azaltılır. Kısa etkili bolus yükleme dozu, bu azaltılmış günlük IV dozun %10'u kadardır.\n\nDiğer seçenekler:\n• Bazal opioid kesilirse hasta hemen akut yoksunluğa girer. Bazal ihtiyaç sürdürülmeli, akut ağrı için üzerine ek bolus/PCA titrasyonu yapılmalıdır.\n• İlk yüklemeden 20–30 dakika sonra ağrı kontrol edilemediyse (NRS >3) ikinci IV bolus önceki dozun 1,5 katı olarak ayarlanır, 10 katı değil.\n• Standart PCA kilit süreleri IV morfin/hidromorfon için 6–10 dakika, IV fentanil için 4–8 dakikadır.\n\nSitedeki palyatif ağrı sayfasına göre yatarak izlenen ağrı krizlerinde IV ya da subkutan sürekli infüzyon / PCA titrasyonu tercih edilir. Hastalar günde en az 60 mg oral morfini (ya da eşdeğerini) en az 1 haftadır alıyorsa opioid-toleran kabul edilir; bu hasta (120 mg/gün) bu tanıma uyar.\n\nNot: Kronik ağrıda %25'lik bu azaltım akut ağrı/yol değişikliği bağlamındaki bir öneridir. 2025 kanser ağrısı rotasyon uzlaşısı ise opioidler arası rotasyonda rutin otomatik %25–50 azaltımı desteklememektedir.",
+      "aciklama_kisa": "Bazal opioid sürdürülür. Bazal morfin eşdeğeri IV forma çevrilir; evdeki ilaç IV formda yoksa eksik çapraz tolerans için toplam doz %25 azaltılır. Bolus bu dozun %10'u; 20–30 dk sonra ağrı >3 ise ikinci doz 1,5 kat.",
+      "aciklama_detay": "UpToDate (Management of acute pain in the patient chronically using opioids, son güncelleme 4 Haz 2025):\n\n• Hastanın bazal opioid rejimi, yoksunluğu önlemek ve kronik ağrı kontrolünü korumak için sürdürülür; ancak akut ağrı için yeterli olması beklenmez.\n• Bazal morfin miligram eşdeğeri IV forma çevrilir. Evdeki ilaç IV formda yoksa eksik çapraz toleransı hesaba katmak için toplam doz %25 azaltılır ve bunun %10'u bolus olarak verilir.\n• 20–30 dakika sonra yeniden değerlendirilir; ağrı skoru hâlâ >3 ise bir öncekinin 1,5 katı ikinci doz verilir.\n• PCA örnek protokolünde kilit süresi IV morfin ve hidromorfon için 6–10 dakika, fentanil için 4–8 dakikadır. Yüksek doz kronik opioid alanlarda (ör. >50 MME/gün) talep dozları aralığın üst ucundan, kilit süreleri alt ucundan başlatılabilir; bazal opioid sürdürülür ve hasta yakından izlenir.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Bazal ihtiyaç karşılanmazsa hasta yoksunluğa girer. Bazal sürdürülür, akut ağrı için ek bolus/PCA yapılır.",
-        "B": "DOĞRU — Bazal doz IV eşdeğerine çevrilir ve eksik çapraz tolerans için yaklaşık %25 azaltılır; bolus bu dozun %10'udur.",
-        "C": "YANLIŞ — İkinci bolus önceki dozun 1,5 katıdır, 10 katı değil.",
-        "D": "YANLIŞ — Standart PCA kilit süresi IV morfin/hidromorfon için 6–10 dk, IV fentanil için 4–8 dk'dır.",
-        "E": "YANLIŞ — Akut ağrıda IV opioid titrasyonu kontrendike değildir. Yatarak izlenen ağrı krizlerinde IV/SC infüzyon ve PCA titrasyonu tercih edilir."
+        "A": "YANLIŞ — Bazal opioid yoksunluğu önlemek için sürdürülür; akut ağrı için üzerine ek doz verilir.",
+        "B": "DOĞRU — Bazal doz IV forma çevrilir; IV form yoksa eksik çapraz tolerans için %25 azaltılır, bolus bunun %10'udur.",
+        "C": "YANLIŞ — 20–30 dk sonra ağrı >3 ise ikinci doz öncekinin 1,5 katıdır, 10 katı değil.",
+        "D": "YANLIŞ — Kilit süresi IV morfin/hidromorfon için 6–10 dk, fentanil için 4–8 dk'dır; yüksek doz alanlarda aralığın alt ucu önerilir.",
+        "E": "YANLIŞ — Kronik opioid alan hastada akut ağrıda bazal doz sürdürülür ve IV opioid bolus/PCA ile titre edilir; kontrendike değildir."
       },
       "etiketler": [
         "onkoloji",
@@ -521,7 +526,12 @@
         "perioperatif ağrı"
       ],
       "zorluk": "orta",
-      "kaynak": "UpToDate — Management of acute pain in the patient chronically using opioids for non-cancer pain"
+      "kaynak": "UpToDate — Management of acute pain in the patient chronically using opioids for non-cancer pain (son güncelleme 4 Haz 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate: 'reduce the overall dose by 25 percent to account for incomplete cross tolerance. Prescribe 10 percent…'; 'Reassess in 20 to 30 minutes… second dose 1.5 times higher'; tablo 5 kilit 6–10 / 6–10 / 4–8 dk",
+        "yontem": "kaynağın kendi metnine karşı okundu; 'sitedeki palyatif ağrı sayfası', kaynakta olmayan '60 mg/1 hafta opioid-toleran' tanımı ve başka kaynağa ait 2025 rotasyon uzlaşısı notu çıkarıldı; kaynak yılı eklendi"
+      }
     },
     {
       "id": "s16",
@@ -534,14 +544,14 @@
         "E": "Yaşlı ve böbrek fonksiyonu bozuk hastalarda metadon başlangıç dozu böbrek klirensine göre 3 katına çıkarılmalıdır."
       },
       "dogru": "D",
-      "aciklama_kisa": "OMEDD ≥300 mg/gün'den metadona geçişte 3 günlük geçiş ya da ihtiyaca göre yöntem önerilir. Metadonun kararlı duruma ulaşması günler-haftalar sürdüğü için rotasyon tercihen yatarak ve yakın izlemle yapılır.",
-      "aciklama_detay": "Çin 2025 Kanser Ağrısı Kılavuzu (Öneri 16), OMEDD ≥300 mg/gün olan hastalarda metadon rotasyonu için 3 günlük geçiş (3-day switch) ya da ihtiyaca göre (on-demand) yöntemi önerir (kanıt düzeyi 1B). Metadonun yarılanma ömrü çok uzun ve değişken olduğundan (15–120 saat) plazma kararlı durumuna ulaşması 3–7 gün, bazı hastalarda 25 güne kadar sürer. Bu süreçte birikim toksisitesi (aşırı sedasyon, solunum depresyonu) ve kardiyak riskler gelişebileceği için rotasyonun yatarak ve yakın klinik izlemle yapılması önerilir. OMEDD <300 mg/gün olanlarda NCCN dönüşüm oranları temel alınabilir.\n\n3 günlük geçiş şeması (sitedeki Metadon Rotasyonu sayfası):\n• 1. gün: Mevcut opioid 1/3 azaltılır (%67'si verilir); hesaplanan metadon dozunun 1/3'ü başlanır.\n• 2. gün: Mevcut opioid %33'e iner; metadon 2/3'e çıkar.\n• 3. gün: Mevcut opioid kesilir; metadon tam doza ulaşır.\nGeçiş süresince kırılma ağrısı için kısa etkili opioid kurtarma dozu reçete edilir. Ani 'stop-and-go' geçişte metadonun tam etkiye ulaşması zaman alacağı için ağrı krizi ve yoksunluk tetiklenebilir; 3 günlük yöntem bu analjezik boşluğu kapatır.\n\nTitrasyon: Geçiş tamamlandıktan sonra metadon dozu hemen artırılmaz. Yeni bir titrasyondan önce en az 5–7 gün beklenir. 2025 rotasyon uzlaşısı da metadonun doğrusal olmayan farmakokinetiği nedeniyle rotasyonun deneyimli uzmanlarca yürütülmesini ister.\n\nKardiyak güvenlik: Metadon QTc'yi uzatabilir. Başlangıçta ve doz yaklaşık 40 ile 100 mg/gün düzeylerine ulaştığında EKG çekilir. QTc >500 msn'de metadon kullanılmaz.\n\nTransdermal fentanilden geçiş: Bant çıkarıldıktan sonra cilt altı depolardan 12–24 saat boyunca fentanil salınımı sürer. Bu nedenle metadon hemen tam dozla başlanmaz, dikkatli titrasyon gerekir (Öneri 15).",
+      "aciklama_kisa": "Çin 2025 kılavuzu: OMEDD ≥300 mg/gün'de 3 günlük geçiş ya da ihtiyaca göre geçiş (1B). Metadon kan düzeyi 3–7 günde (bazı hastalarda 25 gün) kararlı hâle gelir; olası riskler nedeniyle rotasyon yatarak tamamlanır (1B).",
+      "aciklama_detay": "Çin Erişkin Kanser Ağrısı Tanı ve Tedavi Kılavuzu (2025), metadona rotasyon:\n(1) OMEDD <300 mg/gün ise NCCN 2024 (3. sürüm) yöntemine göre geçiş önerilir (1A).\n(2) OMEDD ≥300 mg/gün ise 3 günlük geçiş (3-day switch) ya da ihtiyaca göre geçiş yöntemi önerilir (1B).\n(3) Metadonun kan düzeyinin kararlı hâle gelmesi 3–7 gün, bazı hastalarda 25 güne kadar sürer; olası riskleri nedeniyle rotasyonun hastanede yatarak tamamlanması önerilir (1B).\n\nKılavuz ayrıca transdermal buprenorfin bandı ya da metadon tabletini opioid kullanım bozukluğu, kronik böbrek yetmezliği ya da nöropatik ağrı özelliği olan kronik kanser ağrısında önerir (Öneri 9, 1A).",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Metadonda 1:1 doğrudan geçiş ölümcül aşırı doza yol açar. Birikim toksisitesi günler içinde geliştiği için aynı gün taburculuk uygun değildir.",
-        "B": "YANLIŞ — Bant çıkarıldıktan sonra cilt altı depolardan 12–24 saat fentanil salınımı sürer; metadon hemen tam dozla başlanmaz, dikkatli titre edilir.",
-        "C": "YANLIŞ — Kararlı duruma ulaşılmadan (en az 3–5 gün) agresif doz artışı ölümcül birikim toksisitesine yol açar. Yeni titrasyon için 5–7 gün beklenir.",
-        "D": "DOĞRU — OMEDD ≥300 mg/gün'de 3 günlük ya da ihtiyaca göre geçiş önerilir. Kararlı duruma ulaşma 3–7 gün (25 güne kadar) sürebildiği için yatarak izlem önerilir.",
-        "E": "YANLIŞ — Metadon dozu böbrek klirensine göre artırılmaz. Metadonun metabolitleri renal yolla birikmez; ancak doğrusal olmayan farmakokinetiği nedeniyle doz dikkatle ve uzman kontrolünde belirlenir."
+        "A": "YANLIŞ — OMEDD ≥300 mg/gün'de 3 günlük ya da ihtiyaca göre geçiş önerilir; kararlı durum günler sürdüğü için rotasyon yatarak tamamlanır, aynı gün taburculuk uygun değildir.",
+        "B": "YANLIŞ — Kılavuz metadona rotasyonun olası riskleri nedeniyle yatarak ve izlemle tamamlanmasını önerir; 'özel izlem gerekmez' yanlıştır.",
+        "C": "YANLIŞ — Metadonun kararlı duruma ulaşması 3–7 gün (bazı hastalarda 25 gün) sürer; ilk 24 saatte büyük doz artışı birikime yol açar.",
+        "D": "DOĞRU — OMEDD ≥300 mg/gün'de 3 günlük ya da ihtiyaca göre geçiş (1B); kararlı durum 3–7 gün (25 güne kadar), rotasyon yatarak (1B).",
+        "E": "YANLIŞ — Kılavuzda böyle bir öneri yoktur; metadon kronik böbrek yetmezliği olan kanser ağrısında önerilen seçeneklerdendir (Öneri 9)."
       },
       "etiketler": [
         "onkoloji",
@@ -551,37 +561,46 @@
         "kararlı durum"
       ],
       "zorluk": "zor",
-      "kaynak": "Chinese Guidelines for Adult Cancer Pain Management (2025 Edition) — 中国成人癌痛诊疗指南（2025版）"
+      "kaynak": "Chinese Guidelines for Adult Cancer Pain Management (2025 Edition) — 中国成人癌痛诊疗指南（2025版）",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Çin 2025: 'OMEDD≥300 mg/d 时推荐 3 d 转换法或者按需转换法（1B）'; '美沙酮血药浓度达到稳定需要 3~7 d，个别患者长达 25 d… 建议住院完成轮替（1B）'; Öneri 9 (TBP ya da metadon: OUD, KBY, nöropatik)",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta bulunmayan yarılanma ömrü (15–120 sa), 'sitedeki Metadon Rotasyonu' 3 günlük şeması, 5–7 gün titrasyon bekleme, QTc eşikleri ve fentanil bandı 12–24 sa cümleleri çıkarıldı"
+      }
     },
     {
       "id": "s17",
-      "metin": "Meme kanseri nedeniyle mastektomi ve eş zamanlı meme rekonstrüksiyonu yapılan hastaların %25–60'ında gelişen post-mastektomi ağrı sendromu (PMPS), anterolateral göğüs duvarı, aksilla ve ipsilateral kol medialinde 3–6 aydan uzun süren kronik ağrıyla karakterizedir.\n\nGüncel literatür ve 2025 derleme verileri (BJPS 2025) ışığında PMPS'nin etiyopatofizyolojisi, risk faktörleri ve rekonstrüksiyon tipiyle ilişkisine dair hangisi doğrudur?",
+      "metin": "Meme kanseri nedeniyle mastektomi ve eş zamanlı meme rekonstrüksiyonu yapılan hastalarda post-mastektomi ağrı sendromu (PMPS) üzerine yapılan 2025 kapsam derlemesi (BJPS) rekonstrüksiyon tipi, risk etkenleri ve önleme yaklaşımlarını incelemiştir.\n\nBu derlemeye göre aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "A": "PMPS gelişimi için bilinen en güçlü intraoperatif etiyolojik faktör interkostobrakiyal sinirin (ICBN) cerrahi diseksiyon/rezeksiyon yaralanması veya koter travmasıdır.",
-        "B": "İmplant bazlı rekonstrüksiyonda kronik ağrı oranı, otolog doku ile rekonstrüksiyona kıyasla anlamlı derecede daha düşüktür.",
-        "C": "Genç yaş (<40), preoperatif anksiyete/depresyon ve adjuvan radyoterapi PMPS riskini belirgin azaltan koruyucu faktörlerdir.",
-        "D": "PMPS tanısı yalnızca kas-iskelet sistemi disfonksiyonlarına dayanır; hiçbir zaman nöropatik duyusal bozukluk (allodini, hipoestezi) içermez.",
-        "E": "Adjuvan aromataz inhibitörleri ve taksan tedavileri PMPS riskini ve ağrı şiddetini hiçbir şekilde etkilemez."
+        "A": "Daha önce tanımlanmış PMPS risk etkenleri genç yaş (<40), adjuvan radyoterapi öyküsü ve aksiller lenf nodu diseksiyonudur.",
+        "B": "İmplant bazlı rekonstrüksiyonda kronik ağrı sıklığı otolog rekonstrüksiyona göre anlamlı olarak daha düşük bulunmuştur.",
+        "C": "İnterkostobrakiyal sinirin (ICBN) korunmasının PMPS'yi önlediği konusunda uzlaşı vardır.",
+        "D": "Paravertebral blok uygulananlarda PMPS sıklığı anlamlı olarak daha düşük bulunmuştur.",
+        "E": "PMPS yalnızca nöropatik bir durumdur; kas-iskelet disfonksiyonu rol oynamaz."
       },
       "dogru": "A",
-      "aciklama_kisa": "PMPS'nin en önemli nöral mekanizması interkostobrakiyal sinir (ICBN) yaralanmasıdır. Genç yaş, anksiyete, şiddetli akut ağrı ve radyoterapi riski artırır; implant rekonstrüksiyonu ağrıyı azaltmaz.",
-      "aciklama_detay": "Patofizyoloji: PMPS'deki en önemli periferik nöral yaralanma, interkostobrakiyal sinir (ICBN) zedelenmesidir. ICBN, T2–T3 interkostal sinirlerin lateral kutanöz dalıdır ve aksiller diseksiyon/mastektomi sırasında yaralanmaya çok açıktır. Yaralanması üst kol medialinde, aksillada ve göğüs duvarında nöropatik yanma, batma ve allodiniye yol açar.\n\nRekonstrüksiyon: 2025 BJPS kapsam derlemesine göre implant bazlı rekonstrüksiyonda kronik ağrı sıklığı (%54), otolog flep rekonstrüksiyonuna göre daha yüksek ya da benzerdir. Subpektoral implant yerleştirilirken pektoralis majörün kaldırılması miyofasyal ağrı bileşenini tetikler. Bu da prepektoral tekniklere yönelimin bir nedenidir.\n\nRisk faktörleri: Genç yaş (<40), preoperatif yüksek anksiyete/stres, şiddetli akut postoperatif ağrı öyküsü, yüksek BMI ve aksiller radyoterapi PMPS riskini artıran temel bağımsız risk faktörleridir.\n\nSistemik etkenler: Taksanlara bağlı kemoterapi nöropatisi (KİPN) ve aromataz inhibitörü ilişkili artralji/miyalji mevcut PMPS tablosunu ağırlaştırır.\n\nSitedeki kanser ağrısı sayfalarına göre radyoterapi ya da cerrahi sonrası nöropatik ağrıda birinci basamak gabapentinoidler (gabapentin, pregabalin) veya SNRI'lardır (duloksetin). Dirençli post-cerrahi nöropatik ağrıda SCS seçenektir.",
+      "aciklama_kisa": "Tanımlanmış PMPS risk etkenleri: genç yaş (<40), adjuvan radyoterapi ve aksiller lenf nodu diseksiyonu. Havuzlanmış kronik ağrı sıklığı implantta %54, otolog rekonstrüksiyonda %47; ICBN korunmasının yararı konusunda uzlaşı yoktur.",
+      "aciklama_detay": "Biswas ve ark. (BJPS 2025) kapsam derlemesi:\n\n• Sıklık: havuzlanmış kronik ağrı sıklığı %47'dir ve daha önce bildirilen %25–60 aralığındadır. İmplant bazlı rekonstrüksiyonda %54, otolog rekonstrüksiyonda %47 bulunmuş, fark istatistiksel olarak anlamlıdır; ancak literatürde rekonstrüksiyon tipi ile PMPS ilişkisi konusunda uzlaşı yoktur.\n• Risk etkenleri: daha önce tanımlananlar genç yaş (<40), adjuvan radyoterapi öyküsü ve aksiller lenf nodu diseksiyonudur (ALND). Akut cerrahi sonrası ağrı da kronik cerrahi sonrası ağrının risk etkenidir.\n• Mekanizma: PMPS tanısı daha çok interkostal sinir travması gibi nöropatik durumlar için kullanılır, ancak kas-iskelet disfonksiyonu da rol oynayabilir; subpektoral implant için kasın kaldırılmasının yol açtığı kas-iskelet ağrısı, cerrahların prepektoral tekniğe yönelmesinin bir nedenidir.\n• Önleme: ICBN (çoğu kez ALND sırasında zedelenir) korunmasının etkinliği konusunda uzlaşı yoktur. Paravertebral blok ile PMPS sıklığında anlamlı fark bulunmamış, serratus anterior plan bloğu uygulananlarda PMPS sıklığı anlamlı olarak daha düşük bulunmuştur.\n• Tedavi: yaygın nöropatik ağrı tedavileri (gabapentin, pregabalin) kullanılır.",
       "secenekAciklamalari": {
-        "A": "DOĞRU — ICBN'nin diseksiyon veya koter yaralanması PMPS'nin en önemli intraoperatif nöral mekanizmasıdır.",
-        "B": "YANLIŞ — İmplant rekonstrüksiyonunda kronik ağrı (%54) otolog flebe göre daha yüksek ya da benzerdir.",
-        "C": "YANLIŞ — Genç yaş, preoperatif anksiyete ve aksiller radyoterapi PMPS riskini ARTIRIR.",
-        "D": "YANLIŞ — ICBN yaralanması nöropatik yanma, batma ve allodiniye yol açar; PMPS nöropatik bileşen içerir.",
-        "E": "YANLIŞ — Taksanlara bağlı nöropati ve aromataz inhibitörü artraljisi PMPS'yi ağırlaştırır."
+        "A": "DOĞRU — Daha önce tanımlanmış risk etkenleri genç yaş (<40), adjuvan radyoterapi ve ALND'dir.",
+        "B": "YANLIŞ — Kronik ağrı implantta %54, otolog rekonstrüksiyonda %47'dir; implantta daha YÜKSEK bulunmuştur.",
+        "C": "YANLIŞ — ICBN korunmasının etkinliği konusunda uzlaşı yoktur; bazı çalışmalar ağrıya etkisiz bulmuştur.",
+        "D": "YANLIŞ — Paravertebral blokla anlamlı fark bulunmamıştır; anlamlı azalma serratus anterior plan bloğunda bildirilmiştir.",
+        "E": "YANLIŞ — Kas-iskelet disfonksiyonu da rol oynayabilir; subpektoral implantta kasın kaldırılması buna örnektir."
       },
       "etiketler": [
-        "onkoloji",
-        "meme kanseri",
-        "post-mastektomi ağrı sendromu",
-        "interkostobrakiyal sinir",
-        "rekonstrüksiyon"
+        "PMPS",
+        "Meme rekonstrüksiyonu",
+        "Risk Etkenleri",
+        "Kronik cerrahi sonrası ağrı"
       ],
       "zorluk": "orta",
-      "kaynak": "Characterization of post-mastectomy pain syndrome in breast cancer — BJPS 2025; Chapter 44"
+      "kaynak": "Biswas A, Weitzner AS, Zhu L ve ark. Characterization of post-mastectomy pain syndrome in breast cancer patients undergoing subsequent reconstruction: a scoping review. J Plast Reconstr Aesthet Surg 2025;107:73-84",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "BJPS 2025: 'Previously identified risk factors for PMPS include young age (less than 40 years), a history of adjuvant radiation therapy, and ALND'; implant %54 / otolog %47; 'no consensus on the efficacy of ICBN preservation'; paravertebral blok 'no significant difference'; serratus anterior 'significantly lower incidence'",
+        "yontem": "kaynağın kendi metnine karşı okundu; eski doğru şık (ICBN 'en güçlü etiyolojik faktör') kaynakta yoktu ve kaynak ICBN korunması için uzlaşı olmadığını söylüyor — soru kaynak cümleleriyle yeniden yazıldı; anksiyete, BMI, taksan, aromataz inhibitörü ve 'sitedeki' iddialar çıkarıldı"
+      }
     },
     {
       "id": "s18",
@@ -594,14 +613,14 @@
         "E": "Sempatik sinir blokları tüm hastalarda kalıcı parapleji yaptığı için kılavuzlarca yasaklanmıştır."
       },
       "dogru": "A",
-      "aciklama_kisa": "Cochrane 2024: tekli sempatik bloklar 14. günde opioid gereksinimini ortalama 41,63 mg MME/gün azaltabilir; ancak kanıt kesinliği çok düşüktür. Ağrı skorundaki fark (−0,44) klinik anlamlılık sınırının altındadır.",
-      "aciklama_detay": "2024 Cochrane derlemesi 17 çalışmayı ve 1025 hastayı kapsar. Tekli sempatik nörolitik blokların standart tedaviye göre 14. günde günlük opioid gereksinimini ortalama 41,63 mg MME/gün azaltabileceği gösterilmiştir (MD −41,63 mg; %95 GA −78,54 ile −4,72). Ancak körleme eksikliği ve yüksek yanlılık riski (RoB 2) nedeniyle bu bulgunun kesinliği GRADE'e göre 'çok düşük' olarak sınıflandırılmıştır.\n\nDiğer bulgular:\n• Kombinasyon sempatik blokların tekli bloklara üstünlüğünü gösteren yeterli ve güvenilir veri yoktur; kanıt çok belirsizdir.\n• Bloklar opioid ihtiyacını orta derecede düşürebilir ama tamamen sıfırlamaz. 14. gündeki VAS farkı ortalama −0,44 puandır ve klinik anlamlılık sınırının altında kalır.\n\nBlok düzeyleri (sitedeki kanser ağrısı sayfaları):\n• Çölyak pleksus / splanknik nöroliz: Pankreas, mide ve üst abdominal organ tümörlerine bağlı viseral ağrı.\n• Süperior hipogastrik pleksus bloğu: Pelvik organ (uterus, over, prostat, rektum) malignitelerine bağlı ağrı.\n• Ganglion impar bloğu: Perineal ve rektal bölge ağrısı.\nBu yöntemler farmakoterapiye yanıt vermeyen ya da opioid yan etkilerini tolere edemeyen hastalarda, multidisipliner değerlendirmeyle uygulanan WHO 4. basamak girişimlerdir.",
+      "aciklama_kisa": "Cochrane 2024 (17 çalışma, 1025 hasta): sempatik bloklar 14. günde günlük opioid tüketimini ortalama 41,63 mg oral MME azaltabilir, ancak kanıt çok düşük kesinliktedir. 14. gün VAS farkı −0,44 (küçük ya da hiç etki yok, çok belirsiz).",
+      "aciklama_detay": "Cochrane 2024 (CD015229) derlemesi 17 çalışma ve 1025 katılımcıyı içerir; 15 çalışma (951 katılımcı) nicel analize katkı vermiştir.\n\n• Opioid tüketimi: 14. günde günlük oral MME'de ortalama değişim MD −41,63 mg (%95 GA −78,54 ile −4,72; 4 çalışma, 130 katılımcı; çok düşük kesinlik).\n• Ağrı skoru: 14. günde 0–10 VAS'ta küçük ya da 'az veya hiç' etki (MD −0,44; %95 GA −0,98 ile 0,11); kanıt çok belirsiz.\n• Kombinasyon ve tekli blok: kombinasyon blokların tekli bloklara göre ağrı skoru ve opioid tüketimine etkisi konusunda kanıt çok belirsizdir.\n• Sonuç: inoperabl abdominopelvik kansere bağlı kalıcı ağrıda sempatik blokları destekleyecek ya da çürütecek kanıt sınırlıdır.",
       "secenekAciklamalari": {
-        "A": "DOĞRU — 14. günde yaklaşık 41,63 mg MME/gün azalma; GRADE'e göre çok düşük kesinlikte kanıt.",
-        "B": "YANLIŞ — Kombinasyon blokların tekli bloklara üstünlüğü için güvenilir veri yoktur; kanıt çok belirsizdir.",
-        "C": "YANLIŞ — Bloklar opioidi sıfırlamaz; VAS farkı −0,44 ile klinik anlamlılık sınırının altındadır.",
-        "D": "YANLIŞ — Opioid tüketiminde istatistiksel olarak anlamlı bir azalma bulunmuştur.",
-        "E": "YANLIŞ — Sempatik bloklar yasaklanmış değildir; kılavuzlarda WHO 4. basamak girişimler arasında yer alır."
+        "A": "DOĞRU — 14. günde MD −41,63 mg oral MME/gün; kanıt çok düşük kesinliktedir.",
+        "B": "YANLIŞ — Kombinasyon blokların tekli bloklara göre etkisi konusunda kanıt çok belirsizdir.",
+        "C": "YANLIŞ — 14. gün VAS farkı −0,44'tür (küçük ya da hiç etki); ağrının tamamen kaybolduğu gösterilmemiştir.",
+        "D": "YANLIŞ — Opioid tüketimindeki azalmanın %95 GA'sı (−78,54 ile −4,72) sıfırı içermez.",
+        "E": "YANLIŞ — Derleme blokları yasaklamaz; destekleyecek ya da çürütecek kanıtın sınırlı olduğunu söyler."
       },
       "etiketler": [
         "onkoloji",
@@ -612,7 +631,12 @@
         "GRADE"
       ],
       "zorluk": "orta",
-      "kaynak": "Cochrane Database of Systematic Reviews 2024 (CD015229): Sympathetic nerve blocks for persistent pain in adults with inoperable abdominopelvic cancer"
+      "kaynak": "Cochrane Database of Systematic Reviews 2024 (CD015229): Sympathetic nerve blocks for persistent pain in adults with inoperable abdominopelvic cancer",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "Cochrane 2024: '17 studies with 1025 participants'; 'MD -41.63 mg, 95% CI -78.54 mg to -4.72 mg… very low-certainty evidence'; VAS 'MD -0.44, 95% CI -0.98 to 0.11… very low-certainty'; 'limited evidence to support or refute'",
+        "yontem": "kaynağın kendi metnine karşı okundu; 'sitedeki kanser ağrısı sayfaları' blok düzeyleri paragrafı ve kaynakta olmayan 'RoB 2', 'klinik anlamlılık sınırı', 'WHO 4. basamak' ifadeleri çıkarıldı"
+      }
     },
     {
       "id": "s19",
@@ -625,14 +649,14 @@
         "E": "1 yıldan uzun süredir uzun etkili opioid kullananlarda önerilen güvenli hız başlangıç dozunun %10'u kadar aylık azaltımdır; 1 yıldan kısa kullanımda haftalık %10 azaltım uygulanabilir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Uzun süreli (>1 yıl) uzun etkili opioid kullanımında ayda %10, daha kısa kullanımda haftada %10 azaltım önerilir. Azaltımdaki geçici hiperaljezi düzelir. Hasta ruhsal kriz açısından izlenir, OUD varsa MOUD'a geçilir.",
-      "aciklama_detay": "UpToDate ile CDC/VA-DoD kılavuz protokollerine göre kronik opioid kullanan hastada hızlı kesme ciddi depresyon, intihar ve yasa dışı maddeye yönelim riski taşır. 1 yıldan uzun süre uzun etkili opioid kullananlarda en güvenli yöntem başlangıç dozunun %10'u kadar aylık azaltımdır. 1 yıldan kısa süreli tedavilerde haftalık %10 azaltım uygulanabilir.\n\nYoksunluk hiperaljezisi: Doz azaltımının ilk haftalarında nosiseptif sistemin duyarlılaşmasına bağlı geçici yoksunluk hiperaljezisi gelişebilir. Bu, hastalığın ilerlediği anlamına gelmez. Longitudinal QST çalışmalarında (Wang ve ark.) hızlı ya da yavaş azaltım sırasında 3. haftada artan hiperaljezi 6. ayda tamamen düzelmiş, ağrı eşikleri opioid-naiv bireylerinkine eşitlenmiştir.\n\nİzlem: Opioid azaltımında hastalar en az 1–2 yıl boyunca depresyon ve intihar düşüncesi açısından taranmalıdır. Azaltımı yapamayan dirençli hastalarda altta yatan opioid kullanım bozukluğu (OUD) araştırılmalı, gerekirse buprenorfin/metadon tedavisine (MOUD) geçilmelidir. Sitedeki rotasyon sayfasına göre madde kullanım bozukluğu ya da bağımlılık riski olan hastalarda öne çıkan opioidler buprenorfin ve metadondur.",
+      "aciklama_kisa": "1 yıldan uzun süreli opioid tedavisinde başlangıç dozunun %10'u kadar aylık, 1 yıldan kısa kullanımda haftalık %10 azaltım hedeflenir. Azaltımın başında açığa çıkan hiperaljezi 6. ayda düzelmiştir.",
+      "aciklama_detay": "UpToDate (Opioid tapering for patients with chronic pain, son güncelleme 28 May 2026):\n\n• Hız: uzun süreli opioid tedavisi (LOT) 1 yıldan uzunsa başlangıç dozunun %10'u kadar aylık, 1 yıldan kısaysa haftalık %10 azaltım hedeflenir. Bu hızlarda yoksunluk genellikle azdır; dayanılmaz yoksunlukta azaltım yavaşlatılır ya da durdurulur.\n• Hiperaljezi: kronik bel ağrısında LOT alan hastalarda kantitatif duyusal test, hızlı azaltımdan 3 hafta sonra hiperaljezi ve düşmüş ağrı eşikleri göstermiş; 6. ayda hiperaljezi düzelmiş, opioidi bırakan hastaların ağrı eşikleri opioid-naiv kontrollerinkine benzer bulunmuştur (Wang ve ark. 2011).\n• Ruh sağlığı: azaltım ruh sağlığı krizi, kötüleşen ruh sağlığı ve intihar riski taşır; bu riskler önceden anlatılır ve azaltım sırasında hasta yakından izlenir.\n• OUD: madde ya da opioid kullanım bozukluğu olan hastaların bağımlılık uzmanı katılımı olmadan opioidi azaltması ya da bırakması olası değildir; ani kesme ya da hızlı zorunlu azaltımdan kaçınılır.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Azaltımın ilk haftalarında geçici yoksunluk hiperaljezisi gelişebilir; bu hastalık ilerlemesi anlamına gelmez.",
-        "B": "YANLIŞ — QST çalışmalarında 3. haftadaki hiperaljezi 6. ayda tamamen düzelmiştir; kalıcı sinir hasarı değildir.",
-        "C": "YANLIŞ — Hastalar en az 1–2 yıl boyunca depresyon ve intihar düşüncesi açısından taranmalıdır.",
-        "D": "YANLIŞ — Ani kesme yerine OUD araştırılır; gerekirse buprenorfin/metadon tedavisine (MOUD) geçilir.",
-        "E": "DOĞRU — >1 yıl uzun etkili kullanımda ayda %10, daha kısa kullanımda haftada %10 azaltım."
+        "A": "YANLIŞ — Opioid kaynaklı hiperaljezi azaltımın başında açığa çıkabilir ve 6. ayda düzelmiştir; hastalık ilerlemesi anlamına gelmez.",
+        "B": "YANLIŞ — QST'deki hiperaljezi 6. ay testinde düzelmiş, ağrı eşikleri opioid-naiv kontrollere benzer bulunmuştur.",
+        "C": "YANLIŞ — Azaltım ruh sağlığı krizi ve intihar riski taşır; hasta azaltım sırasında yakından izlenir.",
+        "D": "YANLIŞ — OUD'de azaltım bağımlılık uzmanı katılımıyla yapılır; ani kesmeden kaçınılır.",
+        "E": "DOĞRU — LOT >1 yıl ise aylık, <1 yıl ise haftalık başlangıç dozunun %10'u kadar azaltım."
       },
       "etiketler": [
         "onkoloji",
@@ -642,7 +666,12 @@
         "opioid kullanım bozukluğu"
       ],
       "zorluk": "orta",
-      "kaynak": "UpToDate — Opioid tapering for patients with chronic pain"
+      "kaynak": "UpToDate — Opioid tapering for patients with chronic pain (son güncelleme 28 May 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-05",
+        "kaynak": "UpToDate: 'more than one year, we aim to taper by 10 percent of the starting dose every month'; 'less than one year… 10 percent… each week'; QST 'hyperalgesia… three weeks after a rapid taper… at six-month follow-up… resolved'; 'closely monitor'; OUD 'unlikely to be able to taper… without involvement of addiction medicine specialists'",
+        "yontem": "kaynağın kendi metnine karşı okundu; kaynakta olmayan '1–2 yıl tarama', 'CDC/VA-DoD protokolleri', MOUD önerisi ve 'sitedeki rotasyon sayfası' cümleleri çıkarıldı; kaynak yılı eklendi"
+      }
     },
     {
       "id": "s20",
