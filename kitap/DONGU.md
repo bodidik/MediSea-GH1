@@ -1398,3 +1398,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 149 — 41, 65, 86, 111, 153
 - s. 41 emzirmede antitiroid ilaç ve gebelik isteyen Graves'li (ATA 2016, Ross; Downloads): "kılavuz metni gelince girer" notu kapandı. s. 65 bisfosfonatın bedeli (UpToDate, Risks of bisphosphonate). s. 86 yanıltan dört yüz (UpToDate, pheochromocytoma). s. 111 adenom dışı sellar kitleler (Craniopharyngiomas and Parasellar Masses, Drive HipofizBezi). s. 153 cerrahi engelleri, balon, iki TEMD kılavuzu arasındaki BKİ ve semaglutid farkı (DM 2026, Obezite 2024).
 - Taşma yok, beş sayfa ≤24 mm. Sıradaki: 115, 30, 100, 131, 151, 104, 114, 97, 9, 117, 136, 37, 51.
+
+## Tur 150 — 115, 30, 100, 131, 151
+- s. 30 miksödem komasında yanıt izlemi (ATA 2014, Jonklaas; Downloads). s. 100 erkekte DXA bölgesi (UpToDate, osteoporosis in men). s. 115 prolaktin izleminde kaynak farkı, gebe kalma ve emzirme (UpToDate, lactotroph adenoma in pregnancy). s. 131 dört vaka (s. 111 ve 115'ten). s. 151 GDM tarama ve tanısı (TEMD DM 2026 1.8.3): kitapta yoktu.
+- Taşma yok, beş sayfa ≤28 mm. Sıradaki: 104, 114, 97, 9, 117, 136, 37, 51.
