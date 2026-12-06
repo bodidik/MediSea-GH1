@@ -1390,3 +1390,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 36 anti-TPO pozitif ötiroid gebe; s. 54 MEN1'de de novo, fenokopi, negatif test; s. 64 vertebra kırığı; s. 93 PPGL nüksü ve metastatik seyir (hepsi UpToDate, Drive). s. 143 "Otuz" → "Kırk soruda" (10 soru kitabın 137/141. sayfalarından; içindekiler güncel).
 - DÜZELTME: s. 137 ters yazılmıştı (PHPT hiperemezisi taklit eder). s. 15'te "ölümcül", "eşit etkili", "kırılganlık yaştan iyi öngörür" kaynaktan güçlüydü, indirildi. s. 102 teriparatid dozları ayrıldı.
 - 60 mm'yi aşan sayfa yok. Sıradaki (45–60 mm): 69, 149, 41, 52, 142, 111, 65, 140, 86, 153, 115, 30, 100, 131, 151. Döngü 6 Ara 20:49'da biter.
+
+## Tur 148 — 52, 69, 140, 142, 149
+- s. 52 enfeksiyon ve Pneumocystis koruması (ağır Cushing uzlaşısı 2025; Unusual infections…, Drive Cushing S). s. 69 eGFR <30'da ilaç kararı (UpToDate, Osteoporosis in CKD: Management); "bisfosfonat kontrendike" satırı buna göre yumuşatıldı. s. 140 karsinomda en blok cerrahi, izlem, nüks; s. 142 gebe/yenidoğan ve klasik tedavinin yetmediği durumlar (TEMD Paratiroid 2023). s. 149 enjeksiyon zamanı/yeri, ilk haftalar, etkileşim (TEMD DM 2026 Böl. 8).
+- Taşma yok; beş sayfa da ≤22 mm. Sıradaki: 41, 111, 65, 86, 153, 115, 30, 100, 131, 151.
