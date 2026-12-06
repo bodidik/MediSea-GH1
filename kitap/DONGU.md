@@ -1379,3 +1379,9 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 147: "Aşılar" bloğu (TEMD DM 2026 18.10; influenza, pnömokok, HBV, COVID-19/RSV/RZV). Kitapta diyabette aşılama yoktu.
 - Doldurulmadı: s. 143 "Otuz soruda paratiroid" (soru-cevap tekrar sayfası, "Kırk soruda" sınıfı gibi bilerek). s. 36/54/64/93 Tur 144'te yazılı.
 - Ölçüm: taşma yok (kapak ve kısım açılışlarının bilinen sahte −11,8'i hariç). Görev listesi dışında hâlâ >60 mm: 102 (76,9), 151 (76,6), 154 (61,1) — önceki turlarda eklenmişti, boşluk yerleşimden. CR 0.
+
+## Tur 146 — 102, 151, 154 ve bir atıf düzeltmesi
+- s. 102: "Erkekte anabolik kanıt ne kadar?" (UpToDate, Treatment of osteoporosis in men): teriparatid 437, abaloparatid 228, romosozumab 245 erkek; KMY sonlanımı, romosozumabda KV olay 4,9/2,5.
+- s. 98 DÜZELTME: 91'e 64 kırık (HR 1,43) Testosterone Trials'a yazılmıştı; UpToDate'e göre fonksiyonel hipogonadizmli 5204 erkekle yapılmış KV güvenlik çalışmasıdır.
+- s. 151: Kolonoskopi (TEMD DM 2026 18.2) ve Yolculuk (18.8) satırları. s. 154: Şeker, Tatlandırıcı, Model satırları (TEMD DM 2026 Böl. 5).
+- Şimdi >60 mm kalan yalnız bilerek bırakılanlar: 36, 54, 64 (açık sayfa), 93 (vaka), 143 (soru-cevap). Taşma yok, CR 0.
