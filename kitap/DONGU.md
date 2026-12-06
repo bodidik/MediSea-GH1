@@ -1346,3 +1346,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 69: GK satırları "Herkese" ve "FRAX düşükse" (UpToDate, site amiral sayfasından).
 - s. 70: "Kimde DXA, nasıl okunur?" — TEMD 2025 KMY ölçüm endikasyonları, ölçüm alanı kuralları, FRAX algoritması (PDF metninden doğrulandı); kitapta kadın tarama endikasyonu hiç yoktu. "Kısım 10’dedir" → "’dadır".
 - s. 99: nedene göre yaklaşım (hiperkalsiüri, malabsorpsiyon, ADT; UpToDate) + TEMD 5.7 vertebra görüntüleme endikasyonları (PDF’le doğrulandı).
+
+## Tur 140 — paratiroid
+- s. 135: "Biyokimya ile ayırmak" tablosu (TEMD Paratiroid 2023 Tablo 2: primer, sekonder D eks./KBH, tersiyer, normokalsemik, FHH; FKK eşikleri).
+- Hâlâ >60 mm boş: 14, 15, 19, 36, 54, 64, 76, 82, 92, 93, 110, 119, 120, 124, 127, 134, 137, 141, 143, 146, 147, 152.
