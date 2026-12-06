@@ -1394,3 +1394,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 148 — 52, 69, 140, 142, 149
 - s. 52 enfeksiyon ve Pneumocystis koruması (ağır Cushing uzlaşısı 2025; Unusual infections…, Drive Cushing S). s. 69 eGFR <30'da ilaç kararı (UpToDate, Osteoporosis in CKD: Management); "bisfosfonat kontrendike" satırı buna göre yumuşatıldı. s. 140 karsinomda en blok cerrahi, izlem, nüks; s. 142 gebe/yenidoğan ve klasik tedavinin yetmediği durumlar (TEMD Paratiroid 2023). s. 149 enjeksiyon zamanı/yeri, ilk haftalar, etkileşim (TEMD DM 2026 Böl. 8).
 - Taşma yok; beş sayfa da ≤22 mm. Sıradaki: 41, 111, 65, 86, 153, 115, 30, 100, 131, 151.
+
+## Tur 149 — 41, 65, 86, 111, 153
+- s. 41 emzirmede antitiroid ilaç ve gebelik isteyen Graves'li (ATA 2016, Ross; Downloads): "kılavuz metni gelince girer" notu kapandı. s. 65 bisfosfonatın bedeli (UpToDate, Risks of bisphosphonate). s. 86 yanıltan dört yüz (UpToDate, pheochromocytoma). s. 111 adenom dışı sellar kitleler (Craniopharyngiomas and Parasellar Masses, Drive HipofizBezi). s. 153 cerrahi engelleri, balon, iki TEMD kılavuzu arasındaki BKİ ve semaglutid farkı (DM 2026, Obezite 2024).
+- Taşma yok, beş sayfa ≤24 mm. Sıradaki: 115, 30, 100, 131, 151, 104, 114, 97, 9, 117, 136, 37, 51.
