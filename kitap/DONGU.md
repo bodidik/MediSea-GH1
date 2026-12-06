@@ -1402,3 +1402,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 150 — 115, 30, 100, 131, 151
 - s. 30 miksödem komasında yanıt izlemi (ATA 2014, Jonklaas; Downloads). s. 100 erkekte DXA bölgesi (UpToDate, osteoporosis in men). s. 115 prolaktin izleminde kaynak farkı, gebe kalma ve emzirme (UpToDate, lactotroph adenoma in pregnancy). s. 131 dört vaka (s. 111 ve 115'ten). s. 151 GDM tarama ve tanısı (TEMD DM 2026 1.8.3): kitapta yoktu.
 - Taşma yok, beş sayfa ≤28 mm. Sıradaki: 104, 114, 97, 9, 117, 136, 37, 51.
+
+## Tur 151 — 104, 114, 97, 9, 117
+- s. 104 korunmanın süresi ve bırakma (UpToDate, osteoporosis after transplantation). s. 114 menopozda mikro/makroadenom (UpToDate, Management of hyperprolactinemia). s. 97 panelin ikinci basamağı (UpToDate, osteoporosis in men). s. 9 antitiroid izleminde T3 ve lökosit (ATA 2016). s. 117 muayenede gözden kaçanlar (UpToDate, manifestations of acromegaly).
+- Taşma yok. Sıradaki: 136, 37, 24, 51, 29, 74, 32, 31, 73, 130; ayrıca 148–151'in kaynakla yeniden doğrulanması.
