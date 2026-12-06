@@ -1359,3 +1359,6 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 134: "Hiperkalsemi: PTH’ye bağlı mı?" (TEMD Paratiroid 2023 Tablo 1).
 - s. 124: "Testi yanıltan iki durum" — hidrokortizonu 18–24 saat önce kes; yeni ACTH eksikliğinin ilk 4 haftasında kosintropin yalancı normal (TEMD Hipofiz 2022).
 - s. 127: yaşlıda GH ve AVP eksikliği, yaşlıda adenom (TEMD Hipofiz 2022 Yaşlanma bölümü).
+
+## Tur 143 — PPGL krizi
+- s. 92: "Yoğun bakımda doz" (Akula, Ong, Shifrin, Young — Acute Adrenal Hypertensive Emergencies, Drive Feokromasitoma): fentolamin, nikardipin, klevidipin, nitroprussid; TEMD fentolamin dozuyla ayrışma "Tercih sizin". Kaynakta labetalol satırı Cushing krizine ait, ALINMADI.
