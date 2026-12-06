@@ -6,23 +6,23 @@
   "sorular": [
     {
       "id": "s1",
-      "metin": "Yirmi sekiz yaşında erkek hasta, tekrarlayan oral aftlar, genital ülserler ve alt ekstremitede yüzeyel tromboflebit ile başvuruyor. Genetik testte HLA-B*51 pozitifliği saptanıyor.\n\nBH patogenezinde HLA-B*51'in rolü ve bu genle güçlü epistatik etkileşim gösteren gen hangisidir?",
+      "metin": "Yirmi sekiz yaşında erkek hasta, tekrarlayan oral aftlar, genital ülserler ve alt ekstremitede yüzeyel tromboflebit ile başvuruyor. Genetik testte HLA-B*51 pozitifliği saptanıyor.\n\nBu bulgunun tanısal ve patogenetik değeri nedir?",
       "secenekler": {
-        "A": "HLA-B*51, BH gelişimi için bilinen en güçlü genetik risk faktörüdür ve taşıyıcılarda riski yaklaşık 5.8 kat artırır; peptit kırpılmasından sorumlu ERAP1 genindeki Hap10 gibi polimorfizmler HLA-B*51 ile güçlü bir epistatik etkileşime girer.",
-        "B": "HLA-B*51 BH ile hiçbir ilişkisi olmayan, tesadüfen saptanan bir bulgudur.",
-        "C": "HLA-B*51'in epistatik etkileşim gösterdiği gen STAT4'tür, ERAP1 ile ilişkisi yoktur.",
-        "D": "HLA-B*51 taşıyıcılığı hastalık riskini azaltan koruyucu bir faktördür.",
-        "E": "ERAP1 geni yalnızca lipid metabolizmasıyla ilgilidir, peptit işlemeyle ilgisi yoktur."
+        "A": "HLA-B*51 Behçet sendromunun bilinen en güçlü genetik yatkınlık etkenidir (taşıyıcılarda risk taşımayanların beş katından fazla), ancak hastalığın genetik riskinin %20'sinden azını açıklar ve sağlıklı nüfusun yaklaşık %20'sinde de bulunur — bu nedenle tanı testi olarak kullanılmaz, tanı kliniktir.",
+        "B": "HLA-B*51'in Behçet sendromu ile bilinen bir ilişkisi yoktur; bulgu rastlantısaldır.",
+        "C": "HLA-B*51 pozitifliği tek başına Behçet sendromu tanısı koydurur; klinik ölçütlere gerek yoktur.",
+        "D": "HLA-B*51 taşıyıcılığı hastalık riskini azaltan koruyucu bir etkendir.",
+        "E": "HLA-B*51 negatifliği Behçet sendromunu dışlar; bu hastada başka tanı aranmalıdır."
       },
       "dogru": "A",
-      "aciklama_kisa": "HLA-B*51, BH'nin en güçlü genetik risk faktörüdür (risk ×5.8). ERAP1 (Hap10 polimorfizmi), peptit kırpılmasındaki rolü nedeniyle HLA-B*51 ile güçlü epistatik etkileşime girer — 'MHC-I-opati' kavramının moleküler temelidir.",
-      "aciklama_detay": "BH'nin genetik yatkınlık zemininde çevresel tetikleyicilerin uyardığı otoimmün/otoinflamatuar veya 'MHC-I-opati' yelpazesinde bir hastalık olduğu kabul edilir. HLA-B*51 alleli, hastalık gelişimi için bilinen en güçlü genetik risk faktörüdür ve taşıyıcılarda riski yaklaşık 5.8 kat artırır. Ayrıca peptit kırpılmasından sorumlu olan ERAP1 genindeki Hap10 gibi polimorfizmlerin HLA-B*51 ile güçlü bir epistatik etkileşime girdiği gösterilmiştir. ERAP1, MHC sınıf I molekülleri (HLA-B*51 dahil) tarafından sunulacak peptidlerin işlenmesinde (trimming) rol oynar; bu nedenle ERAP1 varyantları HLA-B*51'in antijen sunum fonksiyonunu doğrudan etkileyerek hastalık riskini modüle eder — bu epistatik ilişki, BH'nin neden 'MHC-I-opati' spektrumunda (ankilozan spondilit, psoriazis gibi diğer HLA-I ilişkili hastalıklarla ortak bir mekanistik temel paylaşan) sınıflandırıldığını açıklar.",
+      "aciklama_kisa": "HLA-B*51 en güçlü genetik yatkınlık etkenidir (risk beş kattan fazla) ama genetik riskin %20'sinden azını açıklar ve sağlıklı kişilerin ~%20'sinde de bulunur; bu yüzden tanı testi değildir.",
+      "aciklama_detay": "Behçet sendromunun coğrafi dağılımı genetik bir zemine işaret eder. MHC sınıf I bölgesinde yer alan HLA-B*51, kayıtta en güçlü yatkınlık etkenidir: taşıyıcılarda hastalık riski taşımayanların BEŞ KATINDAN FAZLADIR. Buna karşılık aynı kayıt, HLA-B*51'in hastalığın genetik riskinin %20'sinden azını açıkladığını da belirtir. Harrison kaydı bunu klinik tarafa bağlar: hastaların geldikleri bölgeye göre %50–60'ı HLA-B*51 pozitiftir, ancak allel normal nüfusun da yaklaşık %20'sinde bulunduğu için TANI TESTİ OLARAK KULLANILMAZ. Behçet sendromu kayıtta klinik olarak tanınır; tanıyı koyduran özgül bir laboratuvar, görüntüleme ya da histolojik bulgu yoktur, bu tetkikler taklit eden durumları dışlamak içindir. HLA dışındaki yatkınlık lokusları da tanımlanmıştır: proinflamatuar ve düzenleyici yanıtta rol oynayan genler (STAT4, IL23R–IL12RB2 intergenik bölge, IL10, IL1A, IL1B, IRF-8, TNF promotor bölgesi), antijen sunumunda rol oynayan ERAP1 ve kemotakside rol oynayan CCR1 ile CCR3. HLA bölgesinde MICA, HLA-C, HLA-A*26 ve zayıf bir ilişkiyle HLA-B*27 de bildirilmiştir. NOT: Bu sorunun önceki sürümündeki “risk 5,8 kat” ve belirli bir ERAP1 haplotipiyle güçlü epistatik etkileşim ifadeleri Drive'daki kayıtların gövde metninde bulunamadığı için çıkarılmıştır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — HLA-B*51 en güçlü risk faktörü (×5.8); ERAP1-Hap10 ile epistatik etkileşim.",
-        "B": "YANLIS — HLA-B*51, BH ile iyi tanımlanmış, en güçlü genetik ilişkiye sahip bir belirteçtir.",
-        "C": "YANLIS — Epistatik etkileşim spesifik olarak ERAP1 (Hap10) ile tanımlanmıştır; STAT4 ayrı, bağımsız bir yatkınlık genidir.",
-        "D": "YANLIS — HLA-B*51 taşıyıcılığı riski AZALTMAZ, tam tersine ARTIRIR (×5.8).",
-        "E": "YANLIS — ERAP1 tam olarak PEPTİT İŞLEME (kırpılma) fonksiyonuna sahiptir, bu MHC-I antijen sunumu için kritiktir."
+        "A": "DOĞRU — En güçlü genetik etken, risk beş kattan fazla; ama genetik riskin %20'sinden azını açıklar ve sağlıklıların ~%20'sinde bulunur, tanı testi değildir.",
+        "B": "YANLIŞ — HLA-B*51 kayıtta en güçlü yatkınlık etkeni olarak tanımlanır.",
+        "C": "YANLIŞ — Allel sağlıklı nüfusun ~%20'sinde bulunur; tanı kliniktir, tek bir testle konmaz.",
+        "D": "YANLIŞ — Risk azalmaz, ARTAR (beş kattan fazla).",
+        "E": "YANLIŞ — Hastaların %40–50'si HLA-B*51 negatiftir; negatiflik hastalığı dışlamaz."
       },
       "etiketler": [
         "HLA-B*51",
@@ -32,7 +32,12 @@
         "Genetik Yatkınlık"
       ],
       "zorluk": "orta",
-      "kaynak": "Kirino et al. Nat Genet 2013; Takeuchi et al. Nat Genet 2017"
+      "kaynak": "Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108; Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108; Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+        "yontem": "Setteki “5,8 kat” ve “ERAP1-Hap10 ile epistatik etkilesim” iddialari Drive'daki hicbir kaynagin GOVDE metninde yok (“Hap10” hic gecmiyor; epistasis yalnizca bir kaynakcanin baslik satirinda). Lancet kaydi “bes kattan fazla” ve “genetik riskin %20'sinden azi” diyor; Harrison HLA-B*51'in saglikli nufusun ~%20'sinde bulundugu icin tani testi olmadigini soyluyor. Soru bu kayitlarla, dogru harf A korunarak yeniden kuruldu."
+      }
     },
     {
       "id": "s2",
@@ -45,14 +50,14 @@
         "E": "BH'de tromboz mekanizması tamamen bilinmemektedir, hiçbir patofizyolojik model önerilmemiştir."
       },
       "dogru": "B",
-      "aciklama_kisa": "BH'de tromboz, koagülopatiden değil, YOĞUN ENDOTEL İNFLAMASYONUNDAN (vaskülit) kaynaklanır — pıhtı damar duvarına SIKI YAPIŞIKTIR. Bu, 'thrombo-inflamasyon' kavramının klinik karşılığıdır ve klasik trombofilik DVT'den temel bir ayrımdır.",
-      "aciklama_detay": "Vasküler Tutulum (Anjiyo-Behçet) bölümünde belirtildiği gibi, trombozun kökeninde koagülopatiden ziyade yoğun endotel inflamasyonu (vaskülit) vardır; bu nedenle pıhtılar damar duvarına sıkı yapışıktır. Bu patofizyolojik özellik, BH'deki tromboembolizmin klasik trombofilik durumlardan (Faktör V Leiden, protein C/S eksikliği gibi) temelde farklı olduğunu gösterir — BH'de birincil sorun pıhtılaşma sisteminin kendisi değil, damar duvarının (endotelin) inflamatuar hasarıdır. Bu inflamatuar temel, İmmünolojik Disregülasyon (Thrombo-inflamasyon) bölümünde açıklanan mekanizmayla uyumludur: nötrofil hiperaktivitesi, ROS ve NET aşırı üretimi endotel disfonksiyonuna ve doğrudan vasküler tromboza yol açar. Bu ayrım klinik olarak kritik öneme sahiptir çünkü tedavi yaklaşımını belirler — BH'de tromboz tedavisi immünsüpresyon ağırlıklıdır (saf antikoagülan yeterli değildir), klasik trombofilide ise antikoagülasyon esastır.",
+      "aciklama_kisa": "Behçet'te tromboz koagulopatiden değil ENDOTEL İNFLAMASYONUNDAN kaynaklanır; pıhtı inflame damar duvarına YAPIŞIKTIR. Kayıt, pulmoner tromboembolinin çok nadir görülmesini de bununla açıklar.",
+      "aciklama_detay": "Kayıt, Behçet sendromundaki venöz hastalığın endotel inflamasyonunun yol açtığı trombozdan kaynaklandığını söyler. Damar duvarı inflamasyonu manyetik rezonans görüntüleme ve ultrasonografiyle, üstelik TROMBOZE OLMAYAN venlerde bile gösterilmiştir. Pıhtı tipik olarak inflame damar duvarına YAPIŞIKTIR ve kayıt, Behçet sendromunda pulmoner tromboembolinin çok nadir görülmesini tam da bu yapışıklıkla açıklar — pıhtı kopup embolize olmaz. Sistematik derleme ve meta-analiz, çalışılan protrombotik etkenlerin çoğunda gruplar arasında anlamlı fark bulamamış ya da çelişkili sonuçlar elde etmiştir; yazarlar bunu “venöz duvar inflamasyonu, protrombotik etkenlerden daha önemlidir” görüşünü destekleyen bir bulgu olarak yorumlar. Bu ayrım tedaviyi doğrudan değiştirir: venöz trombotik olayları önlemenin yolu kayıtta birincil antikoagülasyon değil, sistemik inflamasyonun kontrolüdür. Tekrarlama da sıktır: 296 hastalık bir seride hastaların %34'ü en az bir venöz tromboz nüksü yaşamış, immünsüpresan ve glukokortikoid kullanımı nüks riskini azaltmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — BH'deki mekanizma İNFLAMATUAR (vaskülit) temellidir, klasik koagülopatiden farklıdır; bu ayrım tedavi stratejisini de değiştirir.",
-        "B": "DOGRU — Endotel inflamasyonu (vaskülit) → duvara sıkı yapışık pıhtı; koagülopatiden temel farkı budur.",
-        "C": "YANLIS — Mekanizma hareketsizlikle değil, doğrudan VASKÜLİTLE (endotel inflamasyonu) açıklanır.",
-        "D": "YANLIS — Tam tersine, pıhtı damar duvarına SIKI (gevşek değil) yapışıktır; bu, inflamatuar sürecin bir sonucudur.",
-        "E": "YANLIS — BH'deki tromboz mekanizması (thrombo-inflamasyon, endotel inflamasyonu, NET/ROS) iyi tanımlanmış, açık bir patofizyolojik modele sahiptir."
+        "A": "YANLIŞ — BH'deki mekanizma İNFLAMATUAR (vaskülit) temellidir, klasik koagülopatiden farklıdır; bu ayrım tedavi stratejisini de değiştirir.",
+        "B": "DOĞRU — Endotel inflamasyonu → duvara yapışık pıhtı; koagülopatiden temel farkı budur ve pulmoner embolinin nadirliğini de açıklar.",
+        "C": "YANLIŞ — Mekanizma hareketsizlikle değil, doğrudan VASKÜLİTLE (endotel inflamasyonu) açıklanır.",
+        "D": "YANLIŞ — Tam tersine, pıhtı damar duvarına SIKI (gevşek değil) yapışıktır; bu, inflamatuar sürecin bir sonucudur.",
+        "E": "YANLIŞ — Kayıt açık bir model verir: endotel inflamasyonunun yol açtığı, damar duvarına yapışık tromboz."
       },
       "etiketler": [
         "Anjiyo-Behçet",
@@ -62,27 +67,32 @@
         "Endotel İnflamasyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "Emmi et al. Nat Rev Rheumatol 2018; Ideguchi et al. Rheumatol Int 2011"
+      "kaynak": "Guzelant-Ozkose G, Yurttas B, Esatoglu SN, Ar MC, Hamuryudan V, Hatemi G. Factors associated with thrombosis in Behçet Syndrome: a systematic review and meta-analysis. Semin Arthritis Rheum 2025;73:152736; Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Guzelant-Ozkose G, Yurttas B, Esatoglu SN, Ar MC, Hamuryudan V, Hatemi G. Factors associated with thrombosis in Behçet Syndrome: a systematic review and meta-analysis. Semin Arthritis Rheum 2025;73:152736; Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108",
+        "yontem": "“Pihti inflame damar duvarina yapisiktir” ve bunun pulmoner tromboembolinin cok nadir olusunu acikladigi Semin Arthritis Rheum kaydindan birebir dogrulandi; “venoz hastalik endotel inflamasyonunun yol actigi trombozdan kaynaklanir” UpToDate Treatment kaydindan. Metindeki ic bolum gondermeleri (“... bolumunde belirtildigi gibi”) ve kayitta gecmeyen NET/ROS mekanizma zinciri cikarildi."
+      }
     },
     {
       "id": "s3",
-      "metin": "BH şüphesiyle değerlendirilen bir hastada alt ekstremite venöz ultrasonografisi yapılıyor ve ortak femoral ven duvar kalınlığı 0.7 mm ölçülüyor.\n\nBu radyolojik bulgunun BH tanısındaki değeri nedir?",
+      "metin": "Behçet sendromu şüphesiyle değerlendirilen, daha önce tromboz geçirmemiş bir hastada alt ekstremite venöz ultrasonografisinde ven duvarında kalınlaşma dikkati çekiyor; lumen açık, trombus yok. Ayrıca istenen trombofili paneli normal bulunuyor.\n\nBu bulguların yorumu hangisidir?",
       "secenekler": {
-        "A": "Bu ölçüm BH tanısıyla hiçbir ilişkisi olmayan, rastgele bir bulgudur.",
-        "B": "Ultrasonografide ortak femoral ven duvar kalınlığının ≥0.5 mm ölçülmesi, BH tanısında çok spesifik bir radyolojik belirteçtir; bu hastadaki 0.7 mm ölçüm bu eşiği aşmaktadır ve BH'yi destekleyen önemli bir bulgudur.",
-        "C": "Femoral ven duvar kalınlığı yalnızca akut DVT'nin varlığını gösterir, BH'ye özgü bir bulgu değildir.",
-        "D": "Bu ölçüm yöntemi yalnızca arteriyel tutulumu değerlendirmek için kullanılır, venöz sistemle ilgisi yoktur.",
-        "E": "0.5 mm eşiği, BH dışlanması için kullanılan bir bulgudur; üzerindeki değerler BH'yi dışlar."
+        "A": "Trombus olmadığına göre ven duvarındaki değişiklik anlamsızdır; yalnızca trombus varlığı değerlendirilmelidir.",
+        "B": "Behçet sendromunda damar duvarı inflamasyonu manyetik rezonans ve ultrasonografiyle TROMBOZE OLMAYAN venlerde bile gösterilebilir; normal trombofili paneli de tabloyu değiştirmez, çünkü kayıtlarda venöz duvar inflamasyonu protrombotik etkenlerden daha belirleyici bulunmuştur.",
+        "C": "Normal trombofili paneli Behçet sendromunda tromboz riskini dışlar.",
+        "D": "Ven duvarı kalınlaşması yalnızca arteriyel tutulumun göstergesidir.",
+        "E": "Bu bulgu Behçet sendromunu DIŞLAR; başka tanı aranmalıdır."
       },
       "dogru": "B",
-      "aciklama_kisa": "Ortak femoral ven duvar kalınlığı ≥0.5 mm, BH tanısında ÇOK SPESİFİK bir USG belirtecidir. Bu hastada 0.7 mm (eşiğin üzerinde) ölçülmüştür, bu da BH'yi destekleyen önemli bir radyolojik bulgudur.",
-      "aciklama_detay": "Ultrasonografide ortak femoral ven duvar kalınlığının ≥0.5 mm ölçülmesi, BH tanısında çok spesifik bir radyolojik belirteçtir. Bu bulgu, BH'deki venöz trombozun altında yatan patofizyolojiyi (endotel inflamasyonu/vaskülit) yansıtır — venöz duvarın kendisi inflamatuar süreç nedeniyle kalınlaşmıştır, bu yalnızca akut trombüs varlığından bağımsız, kronik/tekrarlayan vaskülitik sürecin bir göstergesidir. Bu özellik, BH'deki venöz tutulumu klasik (yalnızca trombofiliye bağlı) DVT'den ayırt etmede yardımcı olabilir çünkü klasik DVT'de duvar kalınlaşması bu derecede karakteristik/spesifik değildir. Bu hastada ölçülen 0.7 mm, 0.5 mm eşiğinin üzerinde olduğundan, BH tanısını destekleyen önemli bir ek radyolojik veridir ve klinik değerlendirmeyle (mukokutanöz bulgular, aile öyküsü, diğer sistem tutulumları) birlikte yorumlanmalıdır.",
+      "aciklama_kisa": "Kayıtta damar duvarı inflamasyonu MR ve USG ile tromboze olmayan venlerde bile gösterilmiştir; protrombotik etkenlerin çoğunda anlamlı fark bulunmamış, venöz duvar inflamasyonu daha belirleyici kabul edilmiştir. Normal trombofili paneli bu nedenle riski dışlamaz.",
+      "aciklama_detay": "Behçet sendromunda venöz hastalığın temelinde endotel inflamasyonu vardır. Kayıt bu inflamasyonun manyetik rezonans görüntüleme ve ultrasonografiyle, üstelik TROMBOZE OLMAYAN venlerde bile gösterilebildiğini belirtir — yani damar duvarı değişikliği akut pıhtının bir sonucu değil, altta yatan sürecin kendisidir. Aynı sistematik derleme ve meta-analiz, incelenen protrombotik etkenlerin çoğunda Behçet hastalarıyla karşılaştırma grupları arasında anlamlı fark bulunmadığını ya da çalışmaların çelişkili sonuçlar verdiğini bildirir ve bunu “venöz duvar inflamasyonu protrombotik etkenlerden daha önemlidir” görüşünü destekleyen bir bulgu olarak yorumlar; yine de faktör V Leiden mutasyonu ve hiperhomosisteinemi gibi bazı etkenlerin riski anlamlı biçimde artırıyor göründüğünü ekler. Klinik karşılığı: normal bir trombofili paneli Behçet sendromunda tromboz riskini dışlamaz ve tedavi kararı panel sonucuna değil, inflamasyonun kontrolüne dayanır. NOT: Bu sorunun önceki sürümündeki “ortak femoral ven duvar kalınlığı ≥0,5 mm” sayısal eşiği Drive'daki kayıtlarda bulunamadığı için çıkarılmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Bu ölçüm BH tanısında AÇIKÇA TANIMLANMIŞ, spesifik bir radyolojik belirteçtir.",
-        "B": "DOGRU — Femoral ven duvar kalınlığı ≥0.5 mm çok spesifik BH belirtecidir; 0.7 mm bu eşiği aşar.",
-        "C": "YANLIS — Bu bulgu yalnızca akut DVT ile sınırlı değildir; BH'ye özgü kronik vaskülitik duvar değişikliğini yansıtır ve spesifik olarak BH ile ilişkilendirilmiştir.",
-        "D": "YANLIS — Bu ölçüm yöntemi VENÖZ sistemi (femoral ven) değerlendirir, arteriyel tutulumla ilgili değildir.",
-        "E": "YANLIS — Tam tersine, ≥0.5 mm eşiği BH tanısını DESTEKLEYEN (dışlamayan) bir bulgudur; yüksek değerler BH lehine yorumlanır."
+        "A": "YANLIŞ — Kayıt, duvar inflamasyonunun tromboze olmayan vende bile gösterilebildiğini söyler; bulgu anlamsız değildir.",
+        "B": "DOĞRU — Duvar inflamasyonu trombus olmadan da gösterilebilir ve kayıtta protrombotik etkenlerden daha belirleyici bulunmuştur.",
+        "C": "YANLIŞ — Normal panel riski dışlamaz; sorun pıhtılaşma sistemi değil damar duvarıdır.",
+        "D": "YANLIŞ — Ölçüm venöz sistemi değerlendirir.",
+        "E": "YANLIŞ — Bulgu Behçet sendromunu dışlamaz, aksine venöz duvar inflamasyonuyla uyumludur."
       },
       "etiketler": [
         "Femoral Ven Duvar Kalınlığı",
@@ -92,27 +102,32 @@
         "Spesifik Bulgu"
       ],
       "zorluk": "zor",
-      "kaynak": "Yurdakul et al. Ann Rheum Dis 1996; Ozguler et al. Rheumatology 2021"
+      "kaynak": "Guzelant-Ozkose G, Yurttas B, Esatoglu SN, Ar MC, Hamuryudan V, Hatemi G. Factors associated with thrombosis in Behçet Syndrome: a systematic review and meta-analysis. Semin Arthritis Rheum 2025;73:152736; Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Guzelant-Ozkose G, Yurttas B, Esatoglu SN, Ar MC, Hamuryudan V, Hatemi G. Factors associated with thrombosis in Behçet Syndrome: a systematic review and meta-analysis. Semin Arthritis Rheum 2025;73:152736; Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+        "yontem": "Setteki “ortak femoral ven duvar kalinligi >=0,5 mm” esigi Drive'daki hicbir kayitta gecmiyor. Kayitlarin gercekten yazdigi bulgu, damar duvari inflamasyonunun MR ve USG ile TROMBOZE OLMAYAN venlerde bile gosterilebilmesi ve protrombotik etkenlerden daha onemli bulunmasidir. Soru bu bulguyla, dogru harf B korunarak yeniden kuruldu."
+      }
     },
     {
       "id": "s4",
-      "metin": "BH tanılı bir hastada tekrarlayan alt ekstremite yüzeyel tromboflebit atakları ve eş zamanlı olarak toraks BT'sinde pulmoner arter anevrizması (PAA) saptanıyor.\n\nBu klinik-radyolojik birliktelik hangi eponim ile adlandırılır ve klinik önemi nedir?",
+      "metin": "Behçet sendromu tanılı 32 yaşında erkek hastada tekrarlayan alt ekstremite yüzeyel tromboflebit atakları var. Başka yakınması yok; hemoptizi, nefes darlığı tariflemiyor.\n\nBu bulgu karşısında en doğru yaklaşım hangisidir?",
       "secenekler": {
-        "A": "Bu tablo 'Löfgren Sendromu' olarak bilinir ve sarkoidoza özgüdür.",
-        "B": "Bu birliktelik 'Sjögren Sendromu' olarak adlandırılır ve BH ile hiçbir ilişkisi yoktur.",
-        "C": "PAA ve ven trombozu birlikteliği rastlantısaldır, herhangi bir eponimle adlandırılmamıştır.",
-        "D": "Bu birliktelik 'Hughes-Stovin Sendromu' olarak adlandırılır; periferik ven trombozları ve PAA birlikteliğini tanımlar ve BH'nin en korkulan, fatal hemoptiziye yol açabilen komplikasyonlarından biridir.",
-        "E": "PAA varlığında ven trombozu görülmesi beklenmez, bu iki bulgu birbirini dışlar."
+        "A": "Yüzeyel tromboflebit iyi huylu bir bulgudur; ek araştırma gerekmez, topikal tedavi yeterlidir.",
+        "B": "Yüzeyel tromboflebit kadınlarda daha sıktır ve derin ven trombozuyla ilişkisi yoktur.",
+        "C": "Hemen ömür boyu antikoagülan başlanmalı, başka hiçbir araştırma yapılmamalıdır.",
+        "D": "Yüzeyel tromboflebit kayıtta erkeklerde sık görülür ve derin ven trombozuyla ilişkilidir; pulmoner arter anevrizması da dahil olmak üzere diğer damar tutulumları açısından araştırma başlatılmalıdır — pulmoner arter anevrizması beş yıllık mortalitesi %20–25 olan, ölümcül hemoptiziye yol açabilen bir tutulumdur.",
+        "E": "Yüzeyel tromboflebit varlığı, pulmoner arter anevrizması bulunmadığını gösterir; bu iki bulgu birbirini dışlar."
       },
       "dogru": "D",
-      "aciklama_kisa": "Periferik ven trombozları + PAA birlikteliği 'Hughes-Stovin Sendromu' olarak adlandırılır — BH'nin en korkulan, fatal hemoptiziye yol açabilen vasküler komplikasyonlarından biridir.",
-      "aciklama_detay": "Pulmoner arter anevrizması (PAA) fatal hemoptiziye yol açabildiğinden en korkulan tutulumdur. Periferik ven trombozları ve PAA birlikteliği 'Hughes-Stovin Sendromu' olarak adlandırılır. Bu sendrom, BH'nin vasküler spektrumunun en ciddi ve yaşamı tehdit eden formlarından birini temsil eder — hem venöz (tromboz) hem arteriyel (anevrizma) tutulumun eş zamanlı bulunması, hastalığın 'değişken çaplı damar vasküliti' karakterini en dramatik şekilde gösterir. Bu birlikteliğin klinik önemi büyüktür çünkü PAA'lı hastalarda standart antikoagülan tedavi (venöz tromboz için düşünülebilecek) KONTRENDİKE olabilir — anevrizma rüptürü riskini artırarak fatal hemoptiziyi tetikleyebilir. Bu nedenle Hughes-Stovin sendromu tanındığında, tedavi yaklaşımı agresif immünsüpresyona (siklofosfamid + yüksek doz steroid) yönelmeli, antikoagülandan kaçınılmalıdır.",
+      "aciklama_kisa": "Kayıtta yüzeyel tromboflebit erkeklerde sıktır, derin ven trombozuyla ilişkilidir ve PULMONER ARTER ANEVRİZMASI dahil diğer damar tutulumları için araştırma başlatmalıdır; pulmoner arter anevrizmasının beş yıllık mortalitesi %20–25'tir.",
+      "aciklama_detay": "Behçet sendromunda deri bulguları arasındaki nodüler lezyonlar iki tiptir: pannikülite bağlı eritema nodozum lezyonları ve yüzeyel ven trombozları. Kayıt, yüzeyel tromboflebitin sıklıkla erkeklerde görüldüğünü, derin ven trombozuyla ilişkili olduğunu ve PULMONER ARTER ANEVRİZMALARI DA DAHİL diğer vasküler tutulumlar açısından araştırma başlatması gerektiğini açıkça söyler — yani görünüşte masum bir deri bulgusu, sessiz ve ölümcül olabilecek bir tutulumun işaretçisidir. Vasküler hastalık hastaların %40'ına kadarında görülür, yoğun trombozla seyreder ve nüksler yapar; yüzeyel ve derin ven trombozu, Budd-Chiari sendromu, vena kava inferior sendromu, pulmoner arter tutulumu, intrakardiyak tromboz ve serebral venöz sinüs trombozu sık sık çeşitli bileşimlerde bir arada kümelenir. Pulmoner arter anevrizmalarının beş yıllık mortalitesi kayıtta %20–25'tir. Prognoz tablosu değişmektedir: 26 hastalık bir Türkiye serisinde, 1992 ve sonrasında tanı alıp tedavi edilen pulmoner arter anevrizmalı hastalarda beş yıllık sağkalım %80 iken, daha önce tanı alan 24 hastada %40'tır — erken tanı ve glukokortikoid ile immünsüpresif tedavinin farkı budur. NOT: Bu sorunun önceki sürümünde kullanılan eponim Drive'daki kayıtlarda bulunamadığı için çıkarılmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Löfgren Sendromu (akut sarkoidoz: eritema nodozum + bilateral hiler LAP + artralji) tamamen farklı bir hastalık ve klinik tablodur.",
-        "B": "YANLIS — Sjögren Sendromu ayrı bir otoimmün hastalıktır (kuru göz/ağız ile karakterize), bu vasküler birliktelikle ilgisi yoktur.",
-        "C": "YANLIS — Bu birliktelik tam olarak tanımlanmış, isimlendirilmiş (Hughes-Stovin) klinik bir sendromdur, rastlantısal değildir.",
-        "D": "DOGRU — Hughes-Stovin Sendromu = periferik ven trombozu + PAA; en korkulan, fatal hemoptizi riski taşıyan BH komplikasyonu.",
-        "E": "YANLIS — Tam tersine, bu iki bulgu (ven trombozu + PAA) BH'de BİRLİKTE görülebilir ve özel bir sendrom (Hughes-Stovin) olarak tanımlanmıştır."
+        "A": "YANLIŞ — Kayıt bu bulguyu diğer damar tutulumları için araştırma başlatma gerekçesi sayar.",
+        "B": "YANLIŞ — Kayıtta erkeklerde sıktır ve derin ven trombozuyla ilişkilidir.",
+        "C": "YANLIŞ — Behçet'te tromboz tedavisinin temeli immünsüpresyondur ve anevrizma varlığında antikoagülan kanama riskini artırır.",
+        "D": "DOĞRU — Erkekte sık, derin ven trombozuyla ilişkili; pulmoner arter anevrizması dahil damar tutulumu araştırılmalıdır.",
+        "E": "YANLIŞ — Tam tersine, bu bulgular Behçet'te birlikte kümelenir."
       },
       "etiketler": [
         "Hughes-Stovin Sendromu",
@@ -122,7 +137,12 @@
         "Eponim"
       ],
       "zorluk": "orta",
-      "kaynak": "Hughes & Stovin Br J Dis Chest 1959; Emmi et al. Nat Rev Rheumatol 2018"
+      "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici); Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici); Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+        "yontem": "“Hughes-Stovin sendromu” terimi Drive'daki hicbir kayitta GECMIYOR. Harrison kaydinin gercekten yazdigi: yuzeyel tromboflebit erkeklerde siktir, derin ven trombozuyla iliskilidir ve PULMONER ARTER ANEVRIZMASI DAHIL diger damar tutulumu icin arastirma baslatmalidir; PAA 5 yillik mortalitesi %20-25. Soru bu kayitla, dogru harf D korunarak yeniden kuruldu."
+      }
     },
     {
       "id": "s5",
@@ -132,17 +152,17 @@
         "B": "Bu tedavi yaklaşımı tamamen doğrudur; BH'de venöz tromboz standart antikoagülasyonla yönetilir, immünsüpresyona gerek yoktur.",
         "C": "PAA varlığı antikoagülan tedavinin etkinliğini artırır, bu nedenle mevcut yaklaşıma devam edilmelidir.",
         "D": "Antikoagülan tedavi PAA rüptürünü önleyici bir etkiye sahiptir, bu nedenle güvenle kullanılabilir.",
-        "E": "Saf antikoagülan kullanımı tek başına rölapsları önlemez ve hastada gizli bir PAA varsa fatal rüptür ve hemoptiziye yol açabileceğinden çok dikkatli olunmalı veya kaçınılmalıdır; doğru yaklaşım DVT'de kortikosteroid + azatiyoprin (veya siklofosfamid/anti-TNF) ile İMMÜNSÜPRESYONDUR, çünkü altta yatan sorun vaskülittir."
+        "E": "Saf antikoagülan tek başına altta yatan vasküliti tedavi etmez; kayıtta venöz trombotik olayları önlemenin yolu birincil antikoagülasyon değil sistemik inflamasyonun kontrolüdür ve tedavi glukokortikoid ile birlikte başka bir immünsüpresif ajan içermelidir. Standart antikoagülasyon eklenebilir, ancak ancak kanama riski düşükse ve eşlik eden pulmoner arter anevrizması YOKSA — anevrizma varlığında antikoagülasyon kanama riskini artırır."
       },
       "dogru": "E",
-      "aciklama_kisa": "Saf antikoagülan BH'de rölapsları önlemez ve gizli PAA varsa rüptür/fatal hemoptizi riski taşır. Doğru yaklaşım immünsüpresyondur (kortikosteroid+azatiyoprin/siklofosfamid/anti-TNF) çünkü sorun vaskülittir, koagülopati değildir.",
-      "aciklama_detay": "Derin ven trombozlarında (DVT) klasik pıhtılaşma bozukluğundan ziyade vaskülit ön planda olduğu için tedavi immünsüpresyondur. Kortikosteroid + Azatiyoprin (veya Siklofosfamid/Anti-TNF) kullanılır. Saf antikoagülan kullanımı tek başına rölapsları önlemez ve hastada gizli bir pulmoner arter anevrizması (PAA) varsa fatal rüptür ve hemoptiziye yol açabileceğinden çok dikkatli olunmalı veya kaçınılmalıdır. Bu, BH tedavisinde sıklıkla vurgulanan kritik bir güvenlik uyarısıdır: BH'de tromboz, damar duvarındaki inflamasyonun bir sonucu olduğundan, yalnızca pıhtılaşmayı hedefleyen antikoagülan tedavi altta yatan patolojiyi (vaskülit) tedavi etmez, bu nedenle yeni tromboz atakları (rölapslar) devam edebilir. Daha da tehlikelisi, BH hastalarında sıklıkla eşlik edebilen (ve bazen asemptomatik/tanınmamış) PAA varlığında, antikoagülasyon anevrizma içindeki pıhtının stabilize edici etkisini ortadan kaldırarak rüptür riskini artırabilir — bu, ölümcül hemoptiziye yol açabilecek acil bir klinik senaryodur. Bu nedenle BH'de yeni DVT tanısı konan her hastada, tedaviye başlamadan önce (özellikle antikoagülan düşünülüyorsa) gizli PAA'yı dışlamak için görüntüleme (toraks BT anjiyografi) değerlendirilmelidir.",
+      "aciklama_kisa": "Kayıtta venöz tromboz önlemenin yolu birincil antikoagülasyon değil sistemik inflamasyonun kontrolüdür: glukokortikoid + başka bir immünsüpresif. Antikoagülan eklenebilir, ama kanama riski düşükse ve eşlik eden pulmoner arter anevrizması yoksa.",
+      "aciklama_detay": "Kayıt, Behçet sendromundaki venöz hastalığın endotel inflamasyonunun yol açtığı trombozdan kaynaklandığını ve venöz trombotik olayları ÖNLEMENİN yolunun birincil antikoagülasyon değil, sistemik inflamasyonun kontrolü olduğunu söyler; tedavi, posterior üveitte olduğu gibi glukokortikoid ile birlikte başka bir immünsüpresif ajan içermelidir. Harrison kaydı aynı çizgidedir: venöz trombotik olaylar antikoagülan yerine immünsüpresif ilaçlarla (genellikle azatiyoprin, daha ağır olgularda siklofosfamid) sistemik inflamasyonu denetleyerek tedavi edilir. İki kayıt antikoagülasyonun yerinde de buluşur: olay gerçekleştiyse standart antikoagülasyon verilebilir, ANCAK Harrison bunu iki koşula bağlar — kanama riski düşük olmalı ve EŞLİK EDEN PULMONER ARTER ANEVRİZMASI BULUNMAMALIDIR. Serebral venöz sinüs trombozunda da aynı uyarı geçerlidir: kayıt, Behçet'e bağlı dural sinüs trombozunda antikoagülasyonun yararlı olup olmadığı konusunda uzlaşı bulunmadığını ve hastada Behçet'e bağlı anevrizma varsa antikoagülasyonun kanama riskini artırdığını belirtir. Bu nedenle yeni venöz tromboz tanısı alan hastada tedavi kurulurken gizli pulmoner arter anevrizmasının araştırılması kritik önemdedir. Nüks de sıktır: 296 hastalık bir seride hastaların %34'ü en az bir venöz tromboz nüksü yaşamış, immünsüpresan ve glukokortikoid kullanımı nüks riskini azaltmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tam tersine, BH'de DVT tedavisinde İMMÜNSÜPRESİF ajanlar (steroid, azatiyoprin, siklofosfamid, anti-TNF) TEMEL tedavi yaklaşımıdır.",
-        "B": "YANLIS — Bu yaklaşım YANLIŞTIR; BH'de standart antikoagülasyon TEK BAŞINA yeterli/güvenli değildir, immünsüpresyon esastır.",
-        "C": "YANLIS — PAA varlığı antikoagülan etkinliğini artırmaz; tam tersine antikoagülan kullanımını TEHLİKELİ hale getirir (rüptür riski).",
-        "D": "YANLIS — Antikoagülan PAA rüptürünü ÖNLEMEZ; tam tersine rüptür riskini ARTIRABİLİR, bu nedenle dikkatli olunmalı/kaçınılmalıdır.",
-        "E": "DOGRU — Saf antikoagülan yetersiz + PAA'da tehlikeli; doğru tedavi immünsüpresyon (steroid+azatiyoprin/siklofosfamid/anti-TNF)."
+        "A": "YANLIŞ — Kayıtta tedavinin temeli glukokortikoid + immünsüpresiftir, yüksek doz antikoagülan değil.",
+        "B": "YANLIŞ — Bu yaklaşım YANLIŞTIR; BH'de standart antikoagülasyon TEK BAŞINA yeterli/güvenli değildir, immünsüpresyon esastır.",
+        "C": "YANLIŞ — PAA varlığı antikoagülan etkinliğini artırmaz; tam tersine antikoagülan kullanımını TEHLİKELİ hale getirir (rüptür riski).",
+        "D": "YANLIŞ — Kayıt, anevrizma varlığında antikoagülasyonun kanama riskini ARTIRDIĞINI söyler.",
+        "E": "DOĞRU — Temel tedavi immünsüpresyondur; antikoagülan ancak kanama riski düşükse ve pulmoner arter anevrizması yoksa eklenir."
       },
       "etiketler": [
         "Antikoagülan Tuzağı",
@@ -152,27 +172,32 @@
         "Fatal Hemoptizi Riski"
       ],
       "zorluk": "zor",
-      "kaynak": "Hatemi et al. Ann Rheum Dis 2018 (EULAR Behçet Recommendations); Desbois et al. Autoimmun Rev 2014"
+      "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+        "yontem": "UpToDate kaydi: venöz trombotik olaylari onlemenin yolu birincil antikoagulasyon degil sistemik inflamasyonun kontroludur; tedavi glukokortikoid + baska bir immunsupresif icermelidir. Ayni kayit, olay gerceklestiyse standart antikoagulasyonun verilebilecegini de soyler. Harrison bunu kosula baglar: dusuk kanama riski VE es zamanli pulmoner arter anevrizmasi YOKSA. Iki kaydin birlikte verdigi sinir metne kondu."
+      }
     },
     {
       "id": "s6",
       "metin": "Nöro-Behçet (parankimal tip) tanılı bir hastada eş zamanlı olarak oküler tutulum (posterior üveit) da mevcut. Oftalmoloji ekibi, oküler tutulum için siklosporin başlamayı planlıyor.\n\nBu tedavi planının nörolojik açıdan taşıdığı risk ve doğru yaklaşım nedir?",
       "secenekler": {
-        "A": "Siklosporin (ve muadili kalsinörin inhibitörleri) nörotoksik etkiye sahip olduğundan ve nörolojik atakları tetikleyebildiğinden Nöro-Behçet vakalarında veya riski olanlarda kesinlikle kontrendikedir; bu hastada oküler tutulum için alternatif bir ajan (örn. azatiyoprin, anti-TNF, IFN-alfa) seçilmelidir.",
+        "A": "Kayıtta siklosporin tedavisinden KAÇINILMALIDIR, çünkü Behçet sendromlu hastalarda daha fazla nörolojik tutulum epizoduyla ilişkili bulunmuştur; bu hastada oküler tutulum için başka bir ajan (azatiyoprin, mikofenolat, metotreksat ya da bir anti-TNF ajan) seçilmelidir.",
         "B": "Siklosporin, hem oküler hem nörolojik tutulumda güvenle kullanılabilecek ideal bir ajandır, bu hastada başlanmalıdır.",
         "C": "Siklosporinin nörotoksisitesi yalnızca yüksek dozlarda görülür, standart dozda Nöro-Behçet'te güvenlidir.",
         "D": "Nöro-Behçet tanısı, oküler tedavi seçimini hiçbir şekilde etkilemez, siklosporin serbestçe kullanılabilir.",
         "E": "Siklosporin nörotoksisitesi yalnızca teorik bir endişe olup klinik pratikte hiç gözlenmemiştir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Siklosporin nörotoksiktir ve Nöro-Behçet atağını TETİKLEYEBİLİR — bu nedenle Nöro-Behçet'i olan veya risk taşıyan hastalarda KESİNLİKLE KONTRENDİKEDİR. Bu hastada oküler tutulum için alternatif ajan (azatiyoprin, anti-TNF, IFN-alfa) seçilmelidir.",
-      "aciklama_detay": "Nöro-Behçet tedavisi bölümünde açıkça belirtildiği gibi: Siklosporin (ve muadili kalsinörin inhibitörleri) nörotoksik etkiye sahip olduğundan ve nörolojik atakları tetikleyebildiğinden Nöro-Behçet vakalarında veya riski olanlarda kesinlikle kontrendikedir. Bu, klinik pratikte kritik bir güvenlik noktasıdır çünkü siklosporin aynı zamanda Oküler Tutulum tedavisinde sıklıkla kullanılan bir ajandır (Azatiyoprin veya Siklosporin, yüksek doz steroid ile birlikte). Bu hastada olduğu gibi, eğer bir hastada hem oküler hem de (bilinen veya potansiyel) nörolojik tutulum varsa, siklosporin seçimi ciddi bir hata olur — nörotoksik etkisi nedeniyle mevcut nörolojik hastalığı kötüleştirebilir veya yeni bir parankimal atağı tetikleyebilir. Bu durumda oküler tutulum için siklosporin yerine, hem oküler hem nörolojik güvenlik profiline sahip alternatif ajanlar (azatiyoprin, anti-TNF ajanlar — adalimumab/infliksimab, veya IFN-alfa) tercih edilmelidir; bu ajanlar aynı zamanda her iki organ tutulumunu (göz ve SSS) birlikte hedefleyebilir.",
+      "aciklama_kisa": "Kayıt siklosporinden kaçınılmasını ister: Behçet sendromlu hastalarda daha fazla nörolojik tutulum epizoduyla ilişkili bulunmuştur. Bu hastada oküler tutulum için azatiyoprin, mikofenolat, metotreksat ya da bir anti-TNF ajan tercih edilmelidir.",
+      "aciklama_detay": "Kayıtta anlamlı parankimal nörolojik hastalıkta hastalık modifiye edici tedavi seçimi hastalığın ağırlığına, glukokortikoide yanıta, önceki nörolojik hastalığa ve hastalık seyrine göre yapılır. İlk basamak ajan olarak sıklıkla AZATİYOPRİN kullanılır; seçenekler arasında mikofenolat, metotreksat ve siklofosfamid vardır. Fokal parankimal lezyonlar, ensefalit ve orta çaplı damar vasküliti yaşamı tehdit edebilen tutulumlardır ve posterior üveitle aynı biçimde, yüksek doz glukokortikoid ile bir immünsüpresif ajanın birlikteliğiyle tedavi edilmelidir. İlk basamak ajanlar yetersiz kalırsa ya da klinik tablo agresifse infliksimab gibi bir TNF-alfa inhibitörü kullanılabilir; 19 hastalık retrospektif bir çalışmada infliksimabla ortalama 32,3 ayda hastaların %58'i remisyona girmiş, %37'sinde yeni nörolojik bulgu olmadan stabilite sağlanmıştır; 64 hastayı kapsayan 21 çalışmalık bir meta-analizde dirençli santral sinir sistemi hastalığında infliksimaba yanıt oranı %93,7 bildirilmiştir. Kritik güvenlik noktası şudur: kayıt, SİKLOSPORİN TEDAVİSİNDEN KAÇINILMASI gerektiğini, çünkü Behçet sendromlu hastalarda daha fazla nörolojik tutulum epizoduyla ilişkili bulunduğunu belirtir. Siklosporin aynı zamanda oküler tutulumda kullanılan bir ajan olduğundan, hem göz hem sinir sistemi tutulumu olan bu hastada seçim önem kazanır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Siklosporin Nöro-Behçet'te kesin kontrendikedir (nörotoksik, atak tetikler); alternatif ajan seçilmelidir.",
-        "B": "YANLIS — Siklosporin NÖROLOJİK açıdan güvenli DEĞİLDİR; Nöro-Behçet'te kesin kontrendikedir.",
-        "C": "YANLIS — Kontrendikasyon standart dozla sınırlı değildir; genel olarak Nöro-Behçet'te (doz bağımsız) kaçınılması gereken bir ajan sınıfıdır.",
-        "D": "YANLIS — Nöro-Behçet tanısı/riski, oküler tedavi seçimini DOĞRUDAN etkiler; siklosporin bu bağlamda dışlanmalıdır.",
-        "E": "YANLIS — Siklosporin nörotoksisitesi ve Nöro-Behçet tetikleme riski klinik olarak tanınan, gerçek bir endişedir, yalnızca teorik değildir."
+        "A": "DOĞRU — Kayıt siklosporinden kaçınılmasını ister; oküler tutulum için başka bir ajan seçilmelidir.",
+        "B": "YANLIŞ — Siklosporin NÖROLOJİK açıdan güvenli DEĞİLDİR; Nöro-Behçet'te kesin kontrendikedir.",
+        "C": "YANLIŞ — Kayıt doza bağlı bir ayrım yapmaz; ilişki nörolojik tutulum epizodlarının artmasıdır.",
+        "D": "YANLIŞ — Nöro-Behçet tanısı/riski, oküler tedavi seçimini DOĞRUDAN etkiler; siklosporin bu bağlamda dışlanmalıdır.",
+        "E": "YANLIŞ — Kayıt bunu klinik bir gözleme dayandırır: daha fazla nörolojik tutulum epizodu."
       },
       "etiketler": [
         "Siklosporin Kontrendikasyonu",
@@ -182,27 +207,32 @@
         "İlaç Güvenliği"
       ],
       "zorluk": "orta",
-      "kaynak": "Kötter et al. J Neurol 2005; Hatemi et al. Ann Rheum Dis 2018 (EULAR Recommendations)"
+      "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+        "yontem": "Kayit “siklosporin tedavisinden KACINILMALIDIR, cunku Behcet sendromlu hastalarda daha fazla norolojik tutulum epizoduyla iliskili bulunmustur” diyor; setteki “norotoksik etkiye sahip oldugundan KESINLIKLE KONTRENDIKEDIR” ifadesi kaydin gerekcesini ve kesinligini asiyordu, kaydin kendi ifadesine indirildi. Parankimal norolojik hastalikta kayittaki ajanlar: ilk secenek azatiyoprin; mikofenolat, metotreksat, siklofosfamid; yetersizse infliksimab."
+      }
     },
     {
       "id": "s7",
-      "metin": "BH tanılı, refrakter gastrointestinal (ileoçekal) ülserasyonu olan bir hasta, standart tedaviye (5-ASA, glukokortikoid, azatiyoprin) yanıt vermiyor. Romatolog, IL-17 inhibitörü sekukinumab başlamayı düşünüyor.\n\nBu tedavi seçiminin potansiyel riski nedir?",
+      "metin": "Behçet sendromu tanılı hastada ileoçekal bölgede derin, yuvarlak ülserlerle seyreden gastrointestinal tutulum var. Glukokortikoid ve azatiyoprinle yeterli yanıt alınamıyor.\n\nEn uygun sonraki basamak hangisidir?",
       "secenekler": {
-        "A": "IL-17 inhibitörleri yalnızca oküler Behçet'te kontrendikedir, GİS tutulumunda tamamen güvenlidir.",
-        "B": "Sekukinumab, BH'nin GİS tutulumunda birinci basamak, en güvenli tedavi seçeneğidir, herhangi bir risk taşımaz.",
-        "C": "IL-17 inhibitörlerinin (Sekukinumab) BH tedavisinde kullanılması sekonder/paradoksal olarak bağırsak ülserlerini veya 'Behçet benzeri' alevlenmeleri tetikleyebildiğinden bu hastada temkinli olunmalı, alternatif ajanlar (Anti-TNF, talidomid, JAK inhibitörleri, ustekinumab) öncelikle değerlendirilmelidir.",
-        "D": "Sekukinumab'ın BH GİS tutulumunda hiçbir kullanım geçmişi veya bilinen etkileşimi yoktur.",
-        "E": "Paradoksal alevlenme riski yalnızca üst GİS tutulumunda görülür, ileoçekal tutulumda geçerli değildir."
+        "A": "Tüm immünsüpresif tedaviyi kesip yalnızca semptomatik izlem.",
+        "B": "Siklosporine geçilmesi.",
+        "C": "Bir TNF-alfa inhibitörü (infliksimab ya da adalimumab) eklenmesi; kayıtta bu ajanlar glukokortikoid artı azatiyoprinin hastalığı denetleyemediği hastalarda, tercihen azatiyoprinle birlikte kullanılır.",
+        "D": "Kolonoskopik takip dışında hiçbir değişiklik yapılmaması.",
+        "E": "İlk basamak olarak cerrahi rezeksiyon."
       },
       "dogru": "C",
-      "aciklama_kisa": "IL-17 inhibitörleri (sekukinumab) BH'de paradoksal olarak bağırsak ülserlerini/Behçet benzeri alevlenmeleri TETİKLEYEBİLİR. Refrakter GİS tutulumunda öncelik anti-TNF, talidomid, JAK inhibitörleri veya ustekinumab olmalıdır.",
-      "aciklama_detay": "Gastrointestinal Tutulum tedavisi bölümünde açıkça belirtildiği gibi: IL-17 inhibitörlerinin (Sekukinumab) BH tedavisinde kullanılması sekonder/paradoksal olarak bağırsak ülserlerini veya 'Behçet benzeri' alevlenmeleri tetikleyebildiğinden temkinli olunmalıdır. Bu, biyolojik ajan seçiminde 'sınıf etkisi' varsayımının her zaman geçerli olmadığını gösteren önemli bir klinik uyarıdır — IL-17 inhibisyonu bazı otoimmün/otoinflamatuar hastalıklarda (örn. psoriazis, ankilozan spondilit) etkili olsa da, BH'nin GİS tutulumunda paradoksal olarak inflamasyonu kötüleştirebilir (bu, IL-17 inhibitörlerinin inflamatuar bağırsak hastalığında da benzer paradoksal alevlenme riski taşımasıyla paralel bir fenomendir). Bu nedenle refrakter BH-GİS tutulumunda, tedavi algoritması Anti-TNF (İnfliksimab, Adalimumab) ve talidomid ile devam etmeli; son yıllarda JAK inhibitörleri (baricitinib, tofacitinib) ve anti-IL-12/23 ajanları (ustekinumab) da başarıyla denenen alternatifler arasında yer almaktadır. Sekukinumab gibi IL-17 hedefli ajanlar bu bağlamda önceliklendirilmemeli, kullanılacaksa yakın izlemle ve dikkatle değerlendirilmelidir.",
+      "aciklama_kisa": "Glukokortikoid artı azatiyoprinin yetersiz kaldığı gastrointestinal Behçet'te kayıt TNF-alfa inhibitörü (infliksimab ya da adalimumab) kullanımını, tercihen azatiyoprinle birlikte önerir.",
+      "aciklama_detay": "Behçet sendromunda bağırsak tutulumu kayıtta Crohn hastalığından klinik ve endoskopik olarak kolay ayrılamaz; ülserler tek ya da beşten az sayıda olma eğilimindedir, genellikle ileoçekal bölgeye sınırlıdır, derin ve yuvarlaktır ve perforasyona yatkındır; perianal ve rektal tutulum nadirdir. Harrison kaydı gastrointestinal tutulumu glukokortikoid artı azatiyoprin gibi bir immünsüpresif ile, tek başına ya da infliksimabla birlikte tedavi eder. UpToDate kaydı basamağı netleştirir: TNF-alfa inhibitörleri genellikle glukokortikoid artı azatiyoprinin hastalığı denetleyemediği hastalarda kullanılır ve tercihen azatiyoprin olmak üzere diğer tedavilerle birlikte verilir; infliksimab için tipik şema 0, 2 ve 6. haftalarda 5 mg/kg, ardından sekiz haftada bir 5 mg/kg'dır. Sulfasalazin ve diğer aminosalisilatlar iyi çalışılmamış olmakla birlikte inflamatuar bağırsak hastalığındaki gibi kullanılır; 41 hastalık bir çalışmada sekizinci haftada klinik yanıt %61, remisyon %57 bulunmuştur. Seçenekler arasında mikofenolat ve metotreksat da vardır; klinik olarak gerektiğinde total parenteral besleme, enteral besleme ve cerrahi kullanılabilir — ancak cerrahiden sonra nüks sıktır ve bu riski azaltmak için medikal tedavi endikedir, yani cerrahi ilk basamak değildir. NOT: Bu sorunun önceki sürümündeki “IL-17 inhibitörleri paradoksal bağırsak alevlenmesi yapar” iddiası Drive'daki kayıtlarda bulunamadığı için çıkarılmıştır; kayıtlardaki tek ifade bu ajanların araştırılmakta olduğudur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Paradoksal alevlenme riski özellikle GİS (bağırsak ülserleri) bağlamında tanımlanmıştır, yalnızca oküler tutulumla sınırlı değildir.",
-        "B": "YANLIS — Sekukinumab BH GİS tutulumunda birinci basamak DEĞİLDİR ve güvenlik açısından riskli olarak tanımlanmıştır.",
-        "C": "DOGRU — IL-17 inhibitörleri paradoksal GİS alevlenmesi riski taşır; öncelik anti-TNF/talidomid/JAK inhibitörü/ustekinumab olmalıdır.",
-        "D": "YANLIS — Bu ilişki (paradoksal alevlenme) literatürde tanımlanmış, bilinen bir güvenlik endişesidir.",
-        "E": "YANLIS — Paradoksal alevlenme riski genel olarak GİS (bağırsak) ülserleri bağlamında tanımlanmıştır, tutulum bölgesine göre (üst/alt) spesifik bir ayrım belirtilmemiştir."
+        "A": "YANLIŞ — Tedavinin kesilmesi kayıtta bir seçenek değildir; perforasyona yatkın bir tutulumdur.",
+        "B": "YANLIŞ — Siklosporin gastrointestinal tutulum için kayıtta önerilen bir basamak değildir ve nörolojik tutulum riski nedeniyle Behçet'te kaçınılan bir ajandır.",
+        "C": "DOĞRU — Glukokortikoid + azatiyoprin yetersiz kaldığında TNF-alfa inhibitörü, tercihen azatiyoprinle birlikte eklenir.",
+        "D": "YANLIŞ — Yanıtsız, perforasyona yatkın bir tutulumda tedavi basamağı yükseltilir.",
+        "E": "YANLIŞ — Cerrahi klinik olarak gerektiğinde kullanılır; nüks sıktır ve medikal tedavi gerekir, ilk basamak değildir."
       },
       "etiketler": [
         "IL-17 İnhibitörü",
@@ -212,7 +242,12 @@
         "Biyolojik Tedavi Seçimi"
       ],
       "zorluk": "zor",
-      "kaynak": "Fagni et al. Ann Rheum Dis 2020; Hatemi et al. Ann Rheum Dis 2018"
+      "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+        "yontem": "Setteki “IL-17 inhibitorleri (sekukinumab) BH'de paradoksal bagirsak ulseri/alevlenme tetikler” iddiasi Drive'daki hicbir kayitta YOK; kayitlardaki tek ifade IL-17 inhibitorlerinin ARASTIRILMAKTA oldugudur. Soru, kaydin gercekten yazdigi GIS tedavi basamaklariyla, dogru harf C korunarak yeniden kuruldu."
+      }
     },
     {
       "id": "s8",
@@ -226,13 +261,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "ISG 1990: zorunlu (yılda ≥3 oral aft) + EN AZ 2 ek kriterden (genital ülser, göz, deri, paterji). Bu hastada yalnızca 1 ek kriter (genital ülser) var — 2 kriter şartı karşılanmadığından tanı KONULAMAZ.",
-      "aciklama_detay": "ISG 1990 Kriterleri: Bir yılda en az 3 kez tekrarlayan oral aft varlığı (zorunlu/ana kriter) + Genital ülser, göz lezyonu, deri lezyonu veya pozitif paterji testinden en az 2'sinin varlığı. Bu hastada zorunlu ana kriter (yılda ≥3 oral aft, burada yılda 4-5 kez ile karşılanıyor) mevcuttur. Ancak ek kriterler değerlendirildiğinde: genital ülser MEVCUT (1 kriter), göz lezyonu YOK, deri lezyonu YOK, paterji NEGATİF. Bu durumda yalnızca 1 ek kriter karşılanmaktadır, oysa ISG 1990 kriterleri EN AZ 2 ek kriterin varlığını şart koşar. Bu nedenle bu hastada ISG 1990 kriterlerine göre BH tanısı FORMEL olarak konulamaz — klinik şüphe yüksek olsa da (tekrarlayan oral+genital ülser BH'yi düşündürür), kriterler teknik olarak karşılanmamıştır. Bu durumda hasta yakın klinik izleme alınmalı, zaman içinde ek bulgu (göz, deri, paterji pozitifliği) gelişip gelişmediği takip edilmeli veya ICBD 2014 gibi daha sensitif (ama daha az spesifik) bir kriter seti ile yeniden değerlendirilebilir.",
+      "aciklama_detay": "ISG 1990 Kriterleri: Bir yılda en az 3 kez tekrarlayan oral aft varlığı (zorunlu/ana kriter) + Genital ülser, göz lezyonu, deri lezyonu veya pozitif paterji testinden en az 2'sinin varlığı. Bu hastada zorunlu ana kriter (yılda ≥3 oral aft, burada yılda 4-5 kez ile karşılanıyor) mevcuttur. Ancak ek kriterler değerlendirildiğinde: genital ülser MEVCUT (1 kriter), göz lezyonu YOK, deri lezyonu YOK, paterji NEGATİF. Bu durumda yalnızca 1 ek kriter karşılanmaktadır, oysa ISG 1990 kriterleri EN AZ 2 ek kriterin varlığını şart koşar. Bu nedenle bu hastada ISG 1990 kriterlerine göre BH tanısı FORMEL olarak konulamaz — klinik şüphe yüksek olsa da (tekrarlayan oral+genital ülser BH'yi düşündürür), kriterler teknik olarak karşılanmamıştır. Bu durumda hasta yakın klinik izleme alınmalı, zaman içinde ek bulgu (göz, deri, paterji pozitifliği) gelişip gelişmediği takip edilmeli ya da daha duyarlı (buna karşılık daha az özgül) olan ICBD ölçütleriyle yeniden değerlendirilebilir. Kayıtta ISG ölçütleri en sık kullanılan ve en iyi başarımı gösteren tanı ölçütleridir (duyarlılık ~%95, özgüllük ~%96); deri lezyonu olarak eritema nodozum, psödofolikülit, papülopüstüler ya da akneiform nodüller sayılır ve paterji 20-gauge iğneyle dermal girişimden 24–48 saat sonra değerlendirilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — ISG 1990 kriterleri cinsiyetten bağımsız olarak hem erkek hem kadın hastalarda uygulanır.",
-        "B": "YANLIS — Yılda ≥3 oral aft TEK BAŞINA yeterli değildir; ZORUNLU kriterdir ama ek olarak en az 2 kriter daha gereklidir.",
-        "C": "YANLIS — ISG 1990'da oral aft ZORUNLU (olmazsa olmaz) ana kriterdir; genital ülser tek başına (oral aft olmaksızın) tanı için yeterli değildir.",
-        "D": "DOGRU — Zorunlu kriter var ama yalnızca 1 ek kriter (genital ülser) mevcut; 2 ek kriter şartı karşılanmadığından ISG 1990 ile tanı konulamaz.",
-        "E": "YANLIS — ISG 1990 kriterleri geçerliliği kanıtlanmış, halen kullanılan bir kriter setidir; bu değerlendirme için kullanılabilir (yalnızca bu vakada kriterler karşılanmamaktadır)."
+        "A": "YANLIŞ — ISG 1990 kriterleri cinsiyetten bağımsız olarak hem erkek hem kadın hastalarda uygulanır.",
+        "B": "YANLIŞ — Yılda ≥3 oral aft TEK BAŞINA yeterli değildir; ZORUNLU kriterdir ama ek olarak en az 2 kriter daha gereklidir.",
+        "C": "YANLIŞ — ISG 1990'da oral aft ZORUNLU (olmazsa olmaz) ana kriterdir; genital ülser tek başına (oral aft olmaksızın) tanı için yeterli değildir.",
+        "D": "DOĞRU — Zorunlu kriter var ama yalnızca 1 ek kriter (genital ülser) mevcut; 2 ek kriter şartı karşılanmadığından ISG 1990 ile tanı konulamaz.",
+        "E": "YANLIŞ — ISG 1990 kriterleri geçerliliği kanıtlanmış, halen kullanılan bir kriter setidir; bu değerlendirme için kullanılabilir (yalnızca bu vakada kriterler karşılanmamaktadır)."
       },
       "etiketler": [
         "ISG 1990 Kriterleri",
@@ -242,7 +277,12 @@
         "Tanısal Eşik"
       ],
       "zorluk": "orta",
-      "kaynak": "International Study Group for Behçet's Disease. Lancet 1990"
+      "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici), Tablo 376-1 (International Study Group ölçütleri)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici), Tablo 376-1 (International Study Group ölçütleri)",
+        "yontem": "ISG olcutleri Harrison Tablo 376-1 ile birebir karsilastirildi: zorunlu oral ulser (12 ayda en az 3 kez) + genital ulser, deri lezyonu, goz lezyonu ya da pozitif paterjiden 2'si. Duyarlilik ~%95, ozgulluk ~%96 degerleri de kayittan. Hastanin yalniz 1 ek olcutu var, tani konulamaz."
+      }
     },
     {
       "id": "s9",
@@ -252,17 +292,17 @@
         "B": "Her iki ilaç da (kolşisin ve metotreksat) gebelikte güvenle kullanılabilir, herhangi bir değişiklik gerekmez.",
         "C": "Kolşisin gebelikte kesinlikle kontrendikedir ve derhal kesilmelidir, metotreksat ise güvenle devam ettirilebilir.",
         "D": "BH aktivitesi gebelikte her zaman şiddetlenir, bu nedenle gebelik tamamen kontrendikedir.",
-        "E": "Kolşisin ve anti-TNF'lerin gebelikte kullanımı görece güvenliyken; teratojenik etkilerinden dolayı siklofosfamid, metotreksat, talidomid ve mikofenolat mofetil mutlaka kesilmelidir. Bu hastada metotreksat kesilmeli, kolşisine ise (güvenli olduğundan) devam edilebilir."
+        "E": "Kayıtta kolşisin gebelik ve emzirme döneminde güvenli kabul edilir; siklofosfamid ve metotreksat ise teratojendir ve gebe kalınmadan ÖNCE kesilmelidir (talidomidin teratojen riski de her zaman göz önünde tutulmalıdır). Bu hastada metotreksat kesilmeli, kolşisine devam edilebilir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Kolşisin gebelikte güvenli (devam edilebilir), METOTREKSAT ise teratojeniktir ve mutlaka kesilmelidir. Bu hastada doğru yaklaşım metotreksatı kesip kolşisine devam etmektir.",
-      "aciklama_detay": "Kolşisin ve anti-TNF'lerin gebelikte kullanımı görece güvenliyken; teratojenik etkilerinden dolayı siklofosfamid, metotreksat, talidomid ve mikofenolat mofetil mutlaka kesilmelidir. Metotreksat, güçlü bir teratojendir (nöral tüp defektleri, kraniyofasiyal anomaliler, iskelet anomalileri gibi 'metotreksat embriyopatisi' yapabilir) ve gebelik planlanmadan önce (genellikle en az 1-3 ay) kesilmesi gerekir — düşük doz kullanımda dahi bu teratojenik risk ortadan kalkmaz, bu nedenle 'düşük dozda güvenlidir' varsayımı YANLIŞTIR. Kolşisin ise BH'de gebelikte devam edilebilecek, göreceli güvenli bir ajan olarak tanımlanmıştır — hastalık aktivitesini kontrol altında tutmak için gebelik boyunca sürdürülebilir. Bu nedenle gebelik planlayan bu hastada doğru yaklaşım, metotreksatı derhal kesip (gebelik öncesi yeterli bir 'wash-out' süresi tanıyarak) alternatif bir immünsüpresife (gerekirse) geçmek, kolşisine ise güvenle devam etmektir.",
+      "aciklama_kisa": "Kayıtta kolşisin gebelik ve emzirmede güvenlidir; metotreksat ve siklofosfamid teratojendir ve gebe kalınmadan önce kesilmelidir. Bu hastada metotreksat kesilir, kolşisine devam edilir.",
+      "aciklama_detay": "Kayıt, Behçet hastalığı olan kadınlarda gebelikte ilaç yönetiminin kritik olduğunu, kullanılan bazı ilaçların fetüs için sakıncalı yan etkileri bulunduğunu belirtir. Mukokütanöz bulgular için sık kullanılan KOLŞİSİN, kayıtta gebelik ve laktasyon döneminde güvenle kullanılabilen bir ajandır. Buna karşılık SİKLOFOSFAMİD ve METOTREKSAT teratojendir ve gebe kalınmadan ÖNCE kesilmelidir. İnfliksimab ve adalimumab gibi TNF inhibitörlerinin ise az risk taşıdığı düşünülmektedir. Ayrıca ikinci basamak ajanlar arasında yer alan talidomidin teratojen riskinin her zaman göz önünde bulundurulması gerektiği ayrı bir kayıtta vurgulanır. Bu nedenle gebelik planlayan bu hastada doğru yaklaşım metotreksatı kesmek, kolşisine devam etmek ve hastalık kontrolü için gerekiyorsa gebelikte kullanılabilen bir ajana geçmektir. NOT: önceki sürümde yer alan “mikofenolat mofetil” ve metotreksat için verilen “en az 1–3 ay” yıkama süresi Drive'daki kayıtlarda bulunamadığı için çıkarılmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Metotreksatın teratojenik etkisi DOZ BAĞIMSIZDIR; düşük doz kullanımda dahi gebelik öncesi kesilmesi gerekir.",
-        "B": "YANLIS — Metotreksat GÜVENLİ DEĞİLDİR, teratojeniktir; gebelik öncesi mutlaka kesilmelidir.",
-        "C": "YANLIS — Yönler ters verilmiştir: kolşisin GÜVENLİDİR (kesilmez), metotreksat TERATOJENİKTİR (kesilmelidir).",
-        "D": "YANLIS — BH aktivitesi gebelikte genellikle AZALMA eğilimindedir (metin: 'hastaların çoğunda azalma eğilimindedir'); gebelik BH'de mutlak kontrendikasyon değildir, ancak vasküler risk artabilir ve dikkatli planlama gerekir.",
-        "E": "DOGRU — Kolşisin güvenli (devam), metotreksat teratojenik (kesilmeli)."
+        "A": "YANLIŞ — Kayıt doza bağlı bir ayrım yapmaz; metotreksat teratojendir ve gebe kalınmadan önce kesilmelidir.",
+        "B": "YANLIŞ — Metotreksat GÜVENLİ DEĞİLDİR, teratojeniktir; gebelik öncesi mutlaka kesilmelidir.",
+        "C": "YANLIŞ — Yönler ters verilmiştir: kolşisin GÜVENLİDİR (kesilmez), metotreksat TERATOJENİKTİR (kesilmelidir).",
+        "D": "YANLIŞ — BH aktivitesi gebelikte genellikle AZALMA eğilimindedir (metin: 'hastaların çoğunda azalma eğilimindedir'); gebelik BH'de mutlak kontrendikasyon değildir, ancak vasküler risk artabilir ve dikkatli planlama gerekir.",
+        "E": "DOĞRU — Kolşisin güvenli, metotreksat teratojen: metotreksat kesilir, kolşisine devam edilir."
       },
       "etiketler": [
         "Gebelik Planlaması",
@@ -272,27 +312,32 @@
         "BH ve Gebelik"
       ],
       "zorluk": "orta",
-      "kaynak": "Hatemi et al. Ann Rheum Dis 2018 (EULAR Recommendations); Jadaon et al. J Obstet Gynaecol 2005"
+      "kaynak": "Lavalle S ve ark. Behçet's Disease, Pathogenesis, Clinical Features, and Treatment Approaches: A Comprehensive Review. Medicina 2024;60:562; Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Lavalle S ve ark. Behçet's Disease, Pathogenesis, Clinical Features, and Treatment Approaches: A Comprehensive Review. Medicina 2024;60:562; Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108",
+        "yontem": "Medicina 2024 kaydi: kolsisin gebelik ve laktasyonda guvenli; siklofosfamid ve metotreksat teratojendir ve gebe kalmadan ONCE kesilmelidir; TNF inhibitorlerinin az risk tasidigi dusunulur. Talidomidin teratojen riski Lancet 2024'ten. Setteki “mikofenolat mofetil” ve “en az 1-3 ay” suresi Drive kayitlarinda bulunamadi, cikarildi."
+      }
     },
     {
       "id": "s10",
       "metin": "BH tanılı bir hastanın uzun dönem prognozu değerlendiriliyor. Hasta genç yaşta (22 yaşında) tanı almış, erkek cinsiyette ve toraks BT'sinde pulmoner arter anevrizması saptanmış.\n\nBu hastanın prognozunu şekillendiren temel faktörler hangileridir?",
       "secenekler": {
-        "A": "Hastalığın uzun dönem prognozu; erkek cinsiyet, erken başlangıç yaşı ve PAA veya parenkimal santral sinir sistemi gibi hayati organ tutulumlarının varlığı ile şekillenir — bu hasta üç kötü prognostik faktörü de (erkek cinsiyet, erken yaş, PAA) taşımaktadır.",
+        "A": "Kayıtta genç yaş ve erkek cinsiyet daha kötü prognozla ilişkilidir (erkeklerde hastalık daha ağır seyreder) ve en büyük morbidite ile mortalite nörolojik, oküler ve büyük damar hastalığından gelir; bu hasta üç ölçütü de (erkek, genç yaş, pulmoner arter anevrizması) taşımaktadır.",
         "B": "BH'de prognozu belirleyen tek faktör hastanın yaşadığı coğrafi bölgedir, klinik/demografik faktörlerin hiçbir etkisi yoktur.",
         "C": "Kadın cinsiyet ve ileri başlangıç yaşı, BH'de kötü prognozla ilişkili temel faktörlerdir.",
         "D": "PAA varlığının BH prognozu üzerinde hiçbir etkisi gösterilmemiştir.",
         "E": "BH'de prognoz tamamen öngörülemez olup hiçbir klinik veya demografik faktörle ilişkilendirilememiştir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Kötü prognoz belirleyicileri: erkek cinsiyet, erken başlangıç yaşı, PAA veya parankimal SSS tutulumu gibi hayati organ tutulumu. Bu hasta (22 yaş, erkek, PAA) üç kötü prognostik faktörü birden taşımaktadır.",
-      "aciklama_detay": "Hastalığın uzun dönem prognozu; erkek cinsiyet, erken başlangıç yaşı ve PAA veya parenkimal santral sinir sistemi gibi hayati organ tutulumlarının varlığı ile şekillenir. Bu üç faktör, BH'de kötü prognozu öngören temel demografik ve klinik belirleyicilerdir ve bu bilgi, metinde daha önce vurgulanan 'genç erkek hastalarda klinik seyir (oküler, vasküler ve nörolojik tutulumlar açısından) çok daha agresif, morbidite ve mortalite oranları belirgin şekilde daha yüksektir' ifadesiyle de tutarlıdır. Bu hastada üç kötü prognostik faktör bir arada bulunmaktadır: (1) erkek cinsiyet, (2) erken başlangıç yaşı (22 yaşında tanı, tipik başlangıç yaş aralığının [20-40] alt sınırına yakın/genç), (3) PAA (hayati organ tutulumu, Hughes-Stovin sendromu riski taşıyan, potansiyel olarak fatal bir bulgu). Bu kombinasyon, hastanın yakın ve agresif izlem/tedavi gerektiren yüksek riskli bir prognostik profile sahip olduğunu gösterir; medikal tedavilerdeki (özellikle biyolojik ajanlar) gelişmeler bu yüksek riskli hasta grubunda dahi morbidite ve mortalite oranlarında dramatik bir düşüş sağlamıştır, bu nedenle erken agresif tedavi başlanması hayati önem taşır.",
+      "aciklama_kisa": "Kayıtta genç yaş ve erkek cinsiyet kötü prognoz göstergesidir; en büyük morbidite ve mortalite nörolojik, oküler ve büyük damar hastalığından gelir. Pulmoner arter anevrizmasının beş yıllık mortalitesi %20–25'tir.",
+      "aciklama_detay": "Harrison kaydı, tedavi kararları verilirken hastanın GENÇ ve ERKEK olması gibi özelliklerin akılda tutulması gerektiğini, çünkü bu hastaların daha kötü prognoza eğilimli olduğunu söyler; aynı kayıt, kadın ve erkeklerin eşit sıklıkta etkilenmesine karşın erkeklerde hastalığın sıklıkla daha ağır seyrettiğini ve sonuçların daha kötü olduğunu belirtir. Göz tutulumu hastaların yarısında, erkeklerde ~%70'e kadar görülür ve oküler hastalıkta kötü prognoz göstergeleri erkek cinsiyet, posterior tutulum, yılda üçten fazla atak, yoğun vitre opasitesi ve maküla ödemidir. UpToDate kaydı tabloyu tamamlar: en büyük morbidite ve mortalite nörolojik, oküler ve büyük damar (arteriyel ya da venöz) hastalığından gelir ve mortalite tanıdan sonraki ilk yılda en yüksek olabilir; buna karşılık 387 Türk hastanın 20 yıllık izleminde hastaların çoğu 20. yılda daha iyi durumdadır — santral sinir sistemi tutulumu ve büyük damar hastalığı dışındaki bulguların aktivitesi azalmıştır, bu iki tutulum ise hastalığın 5–10. yılından sonra başlayabilir. Pulmoner arter anevrizmalarının beş yıllık mortalitesi Harrison kaydında %20–25'tir; UpToDate, erken tanı ve glukokortikoid ile immünsüpresif tedavi sayesinde sağkalımın iyileştiğini (1992 ve sonrasında tanı alanlarda beş yıllık sağkalım %80, daha öncekilerde %40) bildirir. Bu hasta üç kötü prognoz ölçütünü bir arada taşır ve erken, agresif tedavi gerektirir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Erkek cinsiyet + erken yaş + PAA (hayati organ tutulumu) = üç kötü prognostik faktör, bu hastada hepsi mevcut.",
-        "B": "YANLIS — Coğrafi bölge epidemiyolojik bir faktördür ancak PROGNOZ üzerindeki temel belirleyiciler açıkça cinsiyet, yaş ve organ tutulumu olarak tanımlanmıştır.",
-        "C": "YANLIS — Yönler TERS verilmiştir: ERKEK cinsiyet ve ERKEN başlangıç yaşı kötü prognozla ilişkilidir, kadın cinsiyet/ileri yaş değil.",
-        "D": "YANLIS — PAA açıkça 'hayati organ tutulumu' olarak prognozu kötü yönde etkileyen bir faktör olarak tanımlanmıştır.",
-        "E": "YANLIS — BH prognozu tamamen öngörülemez değildir; cinsiyet, başlangıç yaşı ve organ tutulumu gibi iyi tanımlanmış prognostik faktörler mevcuttur."
+        "A": "DOĞRU — Genç yaş, erkek cinsiyet ve büyük damar tutulumu kayıtta kötü prognozla ilişkilidir.",
+        "B": "YANLIŞ — Coğrafi bölge epidemiyolojik bir faktördür ancak PROGNOZ üzerindeki temel belirleyiciler açıkça cinsiyet, yaş ve organ tutulumu olarak tanımlanmıştır.",
+        "C": "YANLIŞ — Kayıtta kötü prognozla ilişkili olan ERKEK cinsiyet ve GENÇ yaştır.",
+        "D": "YANLIŞ — Pulmoner arter anevrizmasının beş yıllık mortalitesi kayıtta %20–25'tir.",
+        "E": "YANLIŞ — BH prognozu tamamen öngörülemez değildir; cinsiyet, başlangıç yaşı ve organ tutulumu gibi iyi tanımlanmış prognostik faktörler mevcuttur."
       },
       "etiketler": [
         "Prognostik Faktörler",
@@ -302,7 +347,12 @@
         "Uzun Dönem Seyir"
       ],
       "zorluk": "orta",
-      "kaynak": "Kural-Seyahi et al. Medicine (Baltimore) 2003; Alibaz-Oner & Direskeneli Clin Exp Rheumatol 2019"
+      "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici); Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici); Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+        "yontem": "Harrison kaydi: genc ve erkek hastalar daha kotu prognoza egilimlidir, erkeklerde hastalik daha agir seyreder; pulmoner arter anevrizmasinin 5 yillik mortalitesi %20-25. UpToDate kaydi: en buyuk morbidite ve mortalite norolojik, okuler ve buyuk damar hastaligindan gelir, mortalite tani sonrasi ilk yilda en yuksek olabilir. Metindeki ic-metin gondermesi (“metinde daha once vurgulanan”) cikarildi."
+      }
     },
     {
       "id": "s11",
@@ -315,14 +365,14 @@
         "E": "Kolşisin dozunun 4 mg/gün'e çıkarılması"
       },
       "dogru": "C",
-      "aciklama_kisa": "Major organ tutulumu olmayan, kolşisine rağmen sık ve ağrılı oral aftları süren hastada EULAR 2018'e göre fosfodiesteraz-4 inhibitörü apremilast uygun sonraki basamaktır (RELIEF çalışması).",
-      "aciklama_detay": "Mukokutanöz Behçet'te tedavi, yaşam kalitesini bozan lezyonları baskılamayı amaçlar ve major organ tutulumu yoksa sitotoksik ya da uzun süreli yüksek doz steroid gerekmez. EULAR 2018 önerilerinde topikal önlemler (steroid gargarası/pomadı) ilk basamaktır; kolşisin özellikle eritema nodozum ve genital ülserin baskın olduğu hastalarda tekrarları önlemek için önerilir. Oral ülserlerde apremilast önerilir: RELIEF faz 3 çalışmasında plaseboya göre oral ülser sayısını ve ağrısını anlamlı azalttı. En sık yan etkileri ishal, bulantı ve baş ağrısıdır; genellikle ilk haftalarda azalır. Dirençli seçilmiş olgularda azatiyoprin, talidomid, interferon-alfa ya da anti-TNF ajanlar kullanılabilir. IL-17 inhibitörleri Behçet'te yararsız bulunmuş, hatta mukokutanöz ya da bağırsak alevlenmesine yol açabilir.",
+      "aciklama_kisa": "Major organ tutulumu olmayan, kolşisine rağmen sık ve ağrılı oral aftları süren hastada kayıt, ikinci basamak ajanlar arasında apremilastı önerir.",
+      "aciklama_detay": "Mukokütanöz Behçet'te tedavi yaşam kalitesini bozan lezyonları baskılamayı amaçlar ve major organ tutulumu yoksa sitotoksik ya da uzun süreli yüksek doz steroid gerekmez. Kayıtta nükslerin önlenmesinde İLK SEÇENEK KOLŞİSİNDİR; dirençli ve refrakter hastalarda önerilen ikinci basamak ajanlar APREMİLAST, azatiyoprin, TNF-alfa inhibitörleri, talidomid ve interferon alfadır — talidomidin teratojen riski her zaman göz önünde tutulmalıdır. Anti-TNF ajanlara dirençli, refrakter ya da intolerans gösteren hastalarda ustekinumab gibi alternatif ajanları destekleyen kanıtlar vardır. Harrison kaydı aynı çizgidedir: hafifse oral ülserler topikal glukokortikoidlerle ve gerektikçe yönetilebilir, yerel önlemlere dirençli lezyonlar ise kolşisin, oral glukokortikoid, apremilast, azatiyoprin ya da infliksimab gibi bir TNF-alfa inhibitörüyle sistemik tedavi gerektirebilir; aynı yaklaşım genital ülserler ve diğer mukokütanöz bulgular için de geçerlidir ve hastalar en azından başlangıçta ilaç kombinasyonuna gereksinim duyabilir. Ayrı bir kayıt, apremilastın Behçet hastalığının oral ülserlerinin tedavisinde iyi bir güvenlilik profiliyle etkili bulunduğunu, talidomid ve dapsonun ise dirençli mukokütanöz lezyonlarda alternatif tedaviler olduğunu belirtir. NOT: önceki sürümdeki kılavuz ve faz 3 çalışma göndermeleriyle apremilast yan etki listesi ve IL-17 inhibitörlerine ilişkin iddia Drive'daki kayıtlarda bulunamadığı için çıkarılmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Siklofosfamid pulmoner arter anevrizması gibi hayatı tehdit eden tutulumlara ayrılır; izole mukokutanöz hastalıkta toksisitesi kabul edilemez.",
-        "B": "YANLIS — Uzun süreli yüksek doz steroid mukokutanöz hastalıkta önerilmez; ancak kısa süreli ve düşük dozda alevlenme kontrolü için kullanılabilir.",
-        "C": "DOGRU — Kolşisine rağmen süren oral aftlarda apremilast EULAR 2018 önerisidir ve RELIEF çalışmasında etkinliği gösterilmiştir.",
-        "D": "YANLIS — IL-17 blokajı Behçet'te etkisiz bulunmuş, paradoksal alevlenme riski taşır.",
-        "E": "YANLIS — Behçet'te kolşisin genellikle 1–2 mg/gün kullanılır; 4 mg/gün hiçbir endikasyonda önerilen doz değildir ve ciddi toksisite riski taşır."
+        "A": "YANLIŞ — Siklofosfamid kayıtta büyük damar ve organ tehdit eden tutulumlara yöneliktir; izole mukokütanöz hastalıkta önerilen bir basamak değildir.",
+        "B": "YANLIŞ — Kayıtta mukokütanöz hastalıkta uzun süreli yüksek doz steroid yeri yoktur; glukokortikoid kısa süreli kullanılır.",
+        "C": "DOĞRU — Kolşisine rağmen süren oral aftlarda kayıt ikinci basamak ajanlar arasında apremilastı sayar.",
+        "D": "YANLIŞ — Kayıtlarda IL-17 inhibitörleri Behçet sendromunda henüz ARAŞTIRILMAKTA olan ajanlar olarak geçer; bu basamakta önerilmez.",
+        "E": "YANLIŞ — Kayıtta kolşisin AA amiloidozunda günde 1–1,2 mg olarak verilir; 4 mg/gün önerilen bir doz değildir."
       },
       "etiketler": [
         "Oral Aft",
@@ -332,7 +382,12 @@
         "RELIEF"
       ],
       "zorluk": "orta",
-      "kaynak": "Hatemi et al. Ann Rheum Dis 2018 (EULAR Behçet önerileri); Hatemi et al. N Engl J Med 2019 (RELIEF)"
+      "kaynak": "Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108; Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108; Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+        "yontem": "Lancet 2024: nükslerin onlenmesinde ilk secenek kolsisindir; direncli ve refrakter hastalarda onerilen ikinci basamak ajanlar arasinda APREMILAST, azatiyoprin, TNF-alfa inhibitorleri, talidomid ve interferon alfa yer alir. Harrison: yerel onlemlere direncli oral ulserlerde apremilast, azatiyoprin ya da infliksimab gibi bir TNF-alfa inhibitoru. Setteki “EULAR 2018” ve “RELIEF faz 3” kunyeleriyle apremilast yan etki listesi Drive'da YOK, cikarildi."
+      }
     },
     {
       "id": "s12",
@@ -345,14 +400,14 @@
         "E": "Yüksek doz glukokortikoid ± kısa süreli antikoagülan, diğer damar tutulumunu tarama"
       },
       "dogru": "E",
-      "aciklama_kisa": "Behçet'te serebral venöz sinüs trombozu (non-parankimal nöro-Behçet) vaskülitik bir süreçtir. EULAR 2018'e göre ilk atak yüksek doz glukokortikoidle tedavi edilir, kısa süreli antikoagülan eklenebilir ve başka yerdeki damar tutulumu taranmalıdır.",
-      "aciklama_detay": "Nöro-Behçet iki ana biçimde görülür: parankimal (beyin sapı, bazal ganglion, diensefalon; kötü prognoz) ve non-parankimal (serebral venöz sinüs trombozu; görece iyi prognoz). Sinüs trombozu genç erkeklerde, çoğunlukla sinsi başlayan baş ağrısı, papil ödemi ve kafa içi basınç artışıyla gelir; periferik ven trombozlarıyla birlikte kümelenme eğilimindedir. Behçet'te tromboz koagülopatiden değil damar duvarı inflamasyonundan kaynaklandığı için tedavinin temeli immünsüpresyondur. EULAR 2018 önerileri, ilk serebral venöz trombozun yüksek doz glukokortikoid ve ardından azaltma ile tedavisini, antikoagülanın kısa süreli eklenebileceğini ve başka yerdeki vasküler hastalığın taranmasını önerir; pulmoner arter anevrizması varken antikoagülan kanama riski taşır. Görmeyi tehdit eden kafa içi basınç artışında asetazolamid ve gerekirse görme koruyucu girişimler eklenir. Tekrarlayan ya da ek damar tutulumu olan olgularda azatiyoprin gibi idame immünsüpresyon gerekir. Siklosporin nörotoksik olduğundan nöro-Behçet'te kaçınılır.",
+      "aciklama_kisa": "Behçet'te serebral venöz sinüs trombozu vaskülitik bir süreçtir: kayıtta inflamasyonu azaltmak için sistemik glukokortikoid (ek immün-modülasyonla ya da onsuz) endikedir; antikoagülasyonun yararı tartışmalıdır ve başka damar tutulumu taranmalıdır.",
+      "aciklama_detay": "Nöro-Behçet iki ana biçimde görülür: parankimal (kayıtta telensefalik-diensefalik bileşke, beyin sapı ve omurilik; daha kötü prognoz) ve non-parankimal (serebral venöz sinüs trombozu). Harrison kaydında nörolojik tutulum sıklığı ~%5'tir ve hastaların yaklaşık dörtte üçü parankimal tutulumla, kalanı serebral venöz sinüs trombozuyla gelir; iki biçim nadiren birlikte görülür. UpToDate kaydı prognoz farkını da verir: dural venöz tromboz ve diğer non-parankimal süreçlerde nüks, sakatlık ve erken ölüm olasılığı daha düşüktür; parankimal hastalıkta sonuç daha kötüdür. Tedavide kayıt şunu söyler: serebral sinüs trombozu ve pulmoner ven trombozu gibi komplike venöz trombotik olaylar olgu bazında ve ilgili uzmanlarla birlikte yönetilmelidir; Behçet'e bağlı trombozu sürükleyen inflamasyonu azaltmak için SİSTEMİK GLUKOKORTİKOİD, başka bir immün-modülatör tedaviyle birlikte ya da onsuz endikedir. Antikoagülasyon konusunda kayıt açıkça ihtiyatlıdır: Behçet'e bağlı dural sinüs trombuslarında antikoagülasyonun yararlı olup olmadığı konusunda UZLAŞI YOKTUR ve hastada Behçet'e bağlı anevrizma varsa antikoagülasyon kanama riskini ARTIRIR; dirençli trombozda kateter aracılı endovasküler trombolizle başarılı olgu bildirimleri vardır. Serebral ven trombozuna bağlı kafa içi basınç artışı ve seyrek olarak nöbetler başka girişimler gerektirebilir. Siklosporinden kaçınılır: kayıtta Behçet sendromlu hastalarda daha fazla nörolojik tutulum epizoduyla ilişkili bulunmuştur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tek başına ve ömür boyu antikoagülan, vaskülitik süreci baskılamaz; ayrıca gizli pulmoner arter anevrizmasında kanama riski taşır.",
-        "B": "YANLIS — Siklosporin nörotoksiktir ve nöro-Behçet'te kaçınılması gereken bir ajandır.",
-        "C": "YANLIS — Tromboz trombofiliye değil vaskülite bağlıdır; immünsüpresyon olmadan yalnızca DMAH yetersizdir.",
-        "D": "YANLIS — Nörolojik defisiti olmayan, görece iyi prognozlu sinüs trombozunda endovasküler girişim ilk basamak değildir.",
-        "E": "DOGRU — Yüksek doz glukokortikoid, gerekirse kısa süreli antikoagülan ve diğer vasküler tutulum taraması EULAR 2018 yaklaşımıdır."
+        "A": "YANLIŞ — Tek başına ve ömür boyu antikoagülan, vaskülitik süreci baskılamaz; ayrıca gizli pulmoner arter anevrizmasında kanama riski taşır.",
+        "B": "YANLIŞ — Kayıt siklosporinden kaçınılmasını ister: Behçet sendromlu hastalarda daha fazla nörolojik tutulum epizoduyla ilişkili bulunmuştur.",
+        "C": "YANLIŞ — Tromboz trombofiliye değil vaskülite bağlıdır; immünsüpresyon olmadan yalnızca DMAH yetersizdir.",
+        "D": "YANLIŞ — Nörolojik defisiti olmayan, görece iyi prognozlu sinüs trombozunda endovasküler girişim ilk basamak değildir.",
+        "E": "DOĞRU — Kayıtta inflamasyonu azaltmak için sistemik glukokortikoid endikedir; antikoagülasyonun yararı tartışmalıdır ve başka damar tutulumu taranmalıdır."
       },
       "etiketler": [
         "Nöro-Behçet",
@@ -362,7 +417,12 @@
         "EULAR 2018"
       ],
       "zorluk": "zor",
-      "kaynak": "Hatemi et al. Ann Rheum Dis 2018 (EULAR Behçet önerileri)"
+      "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024); Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici)",
+        "yontem": "UpToDate kaydi: serebral sinüs trombozu gibi komplike venöz olaylarda inflamasyonu azaltmak icin sistemik glukokortikoid, ek immun-modulasyonla ya da onsuz endikedir; Behcet'e bagli dural sinüs trombozunda antikoagulasyonun yararli olup olmadigi konusunda UZLASI YOKTUR ve anevrizma varsa antikoagulasyon kanama riskini ARTIRIR. “EULAR 2018” kunyesi ve asetazolamid onerisi Drive'da bulunamadi, cikarildi."
+      }
     },
     {
       "id": "s13",
@@ -376,13 +436,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "ISG 1990'da zorunlu oral afta ek olarak genital ülser, göz, deri ya da paterjiden en az 2'si gerekir; vasküler tutulum bu listede yoktur, yani yalnızca paterji ile karşılanmaz. ICBD 2014'te oral aft (2) + vasküler tutulum (1) + pozitif paterji (1) = 4 puan ile ölçüt karşılanır.",
-      "aciklama_detay": "ISG 1990 ölçütleri: yılda en az 3 kez tekrarlayan oral aft zorunludur ve buna ek olarak tekrarlayan genital ülser, göz lezyonu, deri lezyonu (eritema nodozum, psödofolikülit, papülopüstüler lezyon, akneiform nodül) ya da pozitif paterji testinden en az ikisi bulunmalıdır. Vasküler ve nörolojik tutulum ISG'de yer almaz; bu nedenle ISG, oral aft ve damar tutulumuyla gelen hastaları kaçırabilir. ICBD 2014 ağırlıklı puanlama kullanır: oral aft, genital aft ve oküler lezyon 2'şer puan; deri lezyonu, nörolojik bulgu ve vasküler bulgu 1'er puan; paterji testi yapılırsa pozitifliği 1 puan. Toplam ≥4 puan Behçet hastalığı olarak sınıflama sağlar ve duyarlılığı ISG'den yüksek, özgüllüğü daha düşüktür. Bu hastada 2 + 1 + 1 = 4 puan vardır. Klinikte bu ayrım önemlidir: genç erkekte açıklanamayan femoral ven trombozu ve oral aft Behçet'i düşündürmeli ve tedavi antikoagülan değil immünsüpresyon eksenli planlanmalıdır.",
+      "aciklama_detay": "ISG 1990 ölçütleri: yılda en az 3 kez tekrarlayan oral aft zorunludur ve buna ek olarak tekrarlayan genital ülser, göz lezyonu, deri lezyonu (eritema nodozum, psödofolikülit, papülopüstüler lezyon, akneiform nodül) ya da pozitif paterji testinden en az ikisi bulunmalıdır. Vasküler ve nörolojik tutulum ISG'de yer almaz; bu nedenle ISG, oral aft ve damar tutulumuyla gelen hastaları kaçırabilir. ICBD ağırlıklı puanlama kullanır; kayıtta oral, genital ve oküler lezyonlar 2'şer puan, kutanöz, nörolojik ve vasküler tutulum ile pozitif paterji testi 1'er puan değerindedir ve TOPLAM ≥4 PUAN tanı için yeterlidir. Aynı kayıt, ≥4 puan eşiğiyle ICBD ölçütlerinin duyarlılığını %97,6 (%95 güvenilirlik aralığı 96,9–98,2) ile daha yüksek, özgüllüğünü ise daha düşük bulur; ISG ölçütleri Harrison kaydında ~%95 duyarlılık ve ~%96 özgüllükle en iyi başarımı gösteren ölçütler olarak verilir. Bu hastada 2 + 1 + 1 = 4 puan vardır. Klinikte bu ayrım önemlidir: genç erkekte açıklanamayan femoral ven trombozu ve oral aft Behçet'i düşündürmeli ve tedavi antikoagülan değil immünsüpresyon eksenli planlanmalıdır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — ISG'de vasküler tutulum ek kriter değildir; yalnızca paterji ile ek kriter sayısı 1'de kalır.",
-        "B": "DOGRU — ISG için ikinci ek kriter eksiktir; ICBD'de 2 + 1 + 1 = 4 puan ile eşik karşılanır.",
-        "C": "YANLIS — ISG karşılanmaz; ICBD puanı paterji dahil 4'tür, 3 değil.",
-        "D": "YANLIS — ICBD 2014, vasküler tutulumu ve paterjiyi puanladığı için bu hastada karşılanır.",
-        "E": "YANLIS — HLA-B*51 en güçlü genetik risk etkeni olsa da hiçbir ölçüt setinin bileşeni değildir."
+        "A": "YANLIŞ — ISG'de vasküler tutulum ek kriter değildir; yalnızca paterji ile ek kriter sayısı 1'de kalır.",
+        "B": "DOĞRU — ISG için ikinci ek kriter eksiktir; ICBD'de 2 + 1 + 1 = 4 puan ile eşik karşılanır.",
+        "C": "YANLIŞ — ISG karşılanmaz; ICBD puanı paterji dahil 4'tür, 3 değil.",
+        "D": "YANLIŞ — ICBD 2014, vasküler tutulumu ve paterjiyi puanladığı için bu hastada karşılanır.",
+        "E": "YANLIŞ — HLA-B*51 en güçlü genetik risk etkeni olsa da hiçbir ölçüt setinin bileşeni değildir."
       },
       "etiketler": [
         "ISG 1990",
@@ -392,7 +452,12 @@
         "Vasküler Behçet"
       ],
       "zorluk": "orta",
-      "kaynak": "International Study Group for Behçet's Disease. Lancet 1990; ITR-ICBD. J Eur Acad Dermatol Venereol 2014"
+      "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici), Tablo 376-1 (ISG ölçütleri); Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici), Tablo 376-1 (ISG ölçütleri); Emmi G, Bettiol A, Hatemi G, Prisco D. Behçet's syndrome. Lancet 2024;403:1093–1108",
+        "yontem": "ISG olcutleri Harrison Tablo 376-1'den; ICBD puanlamasi Lancet 2024 kaydindan birebir dogrulandi: oral, genital ve okuler lezyon 2'ser puan; kutanoz, norolojik ve vaskuler tutulum ile pozitif paterji 1'er puan; >=4 puan tani icin yeterli, duyarlilik %97,6 ile daha yuksek, ozgulluk daha dusuk."
+      }
     },
     {
       "id": "s14",
@@ -405,14 +470,14 @@
         "E": "Apremilast"
       },
       "dogru": "D",
-      "aciklama_kisa": "Görmeyi tehdit eden ilk ya da tekrarlayan akut posterior üveit/panüveitte EULAR 2018, yüksek doz glukokortikoid ile birlikte infliksimab ya da interferon-alfa önerir. Sistemik steroid tek başına kullanılmaz.",
-      "aciklama_detay": "Oküler Behçet, özellikle genç erkeklerde ağır seyreder ve tedavisiz kalırsa tekrarlayan ataklarla kalıcı görme kaybına ilerler. EULAR 2018 önerilerine göre posterior segment tutulumu olan her hasta azatiyoprin, siklosporin, interferon-alfa ya da monoklonal anti-TNF antikoru gibi sistemik bir immünsüpresif rejimle tedavi edilmelidir; sistemik glukokortikoidler yalnızca bu ajanlarla birlikte kullanılır. Akut, görmeyi tehdit eden ilk ya da tekrarlayan üveit atağında yüksek doz glukokortikoid ile birlikte hızlı etkili infliksimab ya da interferon-alfa önerilir; tek taraflı alevlenmede intravitreal steroid sistemik tedaviye ek seçenektir. Adalimumab da anti-TNF seçeneği olarak kullanılır. Nörolojik tutulum riski olan hastada siklosporinden kaçınılması gerektiği unutulmamalıdır. Kolşisin ve apremilast mukokutanöz ve eklem tutulumuna yöneliktir; posterior üveitte etkisizdir.",
+      "aciklama_kisa": "Görmeyi tehdit eden panuveitte kayıt erken ve agresif tedavi ister: kısa süreli yüksek doz glukokortikoid ile birlikte bir TNF-alfa inhibitörü (infliksimab ya da adalimumab) — interferon monoterapisi de bir seçenektir. Sistemik steroid tek başına kullanılmaz.",
+      "aciklama_detay": "Harrison kaydında göz tutulumu hastaların yarısında, erkeklerde ~%70'e kadar görülür; en sık biçimi iki taraflı panuveittir ve hipopiyon göz hastalığı olanların ~%10'unda bulunup Behçet sendromu için oldukça özgüldür. Oküler tutulum genellikle tanı ölçütleri karşılandıktan sonraki ilk iki yılda gelişir ve ilk yıllarda en ağır seyreder; kötü prognoz göstergeleri erkek cinsiyet, posterior tutulum, yılda üçten fazla atak, yoğun vitre opasitesi ve maküla ödemidir. Kayıt, sıklığı ve morbidite potansiyeli nedeniyle göz tutulumunun ERKEN VE AGRESİF tedavi edilmesini ister: kısa süreli glukokortikoid kürleri ve daha uzun süreli bir immünsüpresif tedavi; pratikte genellikle azatiyoprin tercih edilen ajandır. İnfliksimab ya da adalimumab gibi TNF inhibitörleri ilk basamak monoterapi olarak ya da daha sık biçimde, hastalık aktivitesinin denetimi için sistemik glukokortikoid ve azatiyoprinle birlikte kullanılabilir; siklosporin kombinasyon rejimlerinde düşünülebilir ve interferon monoterapisi başka bir seçenektir. UpToDate kaydı dozları verir: infliksimab tipik olarak 0, 4, 8, 16 ve 24. haftalarda ya da 0, 2, 6 ve sonrasında sekiz haftada bir 5 mg/kg; adalimumab için intermediyer, posterior ve panuveitte onaylı şema bir kez 80 mg yükleme, bir hafta sonra 40 mg ve ardından iki haftada bir 40 mg'dır. Glukokortikoidler aktif hastalık denetlendikten sonra pek çok hastada azaltılabilir, immünsüpresifler ise genellikle en az iki yıl sürdürülür. Nörolojik tutulum riski olan hastada siklosporinden kaçınılması gerektiği unutulmamalıdır. Kolşisin ve apremilast kayıtta mukokütanöz tutuluma yöneliktir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Topikal tedavi ön segmente yöneliktir; posterior segment tutulumu ve retinal vaskülitte yetersizdir.",
-        "B": "YANLIS — EULAR 2018'e göre sistemik glukokortikoid posterior üveitte tek başına değil, sistemik immünsüpresifle birlikte kullanılır.",
-        "C": "YANLIS — Kolşisinin posterior üveit ve retinal vaskülitte etkinliği yoktur.",
-        "D": "DOGRU — Görmeyi tehdit eden akut posterior üveitte yüksek doz glukokortikoid + infliksimab ya da interferon-alfa önerilir.",
-        "E": "YANLIS — Apremilast oral ülserlere yöneliktir; oküler tutulumda yeri yoktur."
+        "A": "YANLIŞ — Topikal tedavi ön segmente yöneliktir; posterior segment tutulumu ve retinal vaskülitte yetersizdir.",
+        "B": "YANLIŞ — Kayıtta göz tutulumunda glukokortikoid kısa süreli kürler halinde ve daha uzun süreli bir immünsüpresifle BİRLİKTE kullanılır.",
+        "C": "YANLIŞ — Kolşisinin posterior üveit ve retinal vaskülitte etkinliği yoktur.",
+        "D": "DOĞRU — Kayıt erken ve agresif tedavi ister: glukokortikoid ile birlikte bir TNF-alfa inhibitörü; interferon monoterapisi de bir seçenektir.",
+        "E": "YANLIŞ — Apremilast oral ülserlere yöneliktir; oküler tutulumda yeri yoktur."
       },
       "etiketler": [
         "Oküler Behçet",
@@ -422,7 +487,12 @@
         "EULAR 2018"
       ],
       "zorluk": "orta",
-      "kaynak": "Hatemi et al. Ann Rheum Dis 2018 (EULAR Behçet önerileri)"
+      "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici); Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Harrison's Principles of Internal Medicine, 22. baskı (©2025), Bölüm 376 — Behçet Sendromu (Yusuf Yazici); Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+        "yontem": "Harrison kaydi: goz tutulumu erken ve agresif tedavi gerektirir; kisa sureli glukokortikoid + uzun sureli immunsupresif (pratikte genellikle azatiyoprin), infliksimab ya da adalimumab ilk basamak monoterapi olarak ya da daha sik glukokortikoid ve azatiyoprinle kombine kullanilabilir, interferon monoterapisi baska bir secenektir. Infliksimab dozlari UpToDate kaydindan. “EULAR 2018” kunyesi ve intravitreal steroid onerisi Drive'da bulunamadi, cikarildi."
+      }
     },
     {
       "id": "s15",
@@ -435,14 +505,14 @@
         "E": "Asemptomatik olduğu için yalnızca yıllık izlem"
       },
       "dogru": "C",
-      "aciklama_kisa": "Behçet'te aort ve periferik arter anevrizmalarında EULAR 2018'e göre onarımdan önce siklofosfamid + glukokortikoid ile medikal tedavi gerekir; hasta semptomatikse girişim ertelenmez. İmmünsüpresyon olmadan onarım anastomoz yerinde psödoanevrizma ve nüks riskini artırır.",
-      "aciklama_detay": "Behçet'te arteriyel tutulum oklüzyondan çok anevrizma ve psödoanevrizma şeklindedir ve vaza vazorumun vasküliti sonucu gelişir. Aktif inflamasyon sürerken yapılan onarımda anastomoz yerinde yeni psödoanevrizma, greft oklüzyonu ve girişim yerinde (paterji benzeri) anevrizma gelişme riski yüksektir. Bu nedenle EULAR 2018, aort ve periferik arter anevrizmalarında onarım öncesi siklofosfamid ve glukokortikoid ile medikal tedaviyi gerekli görür; hasta semptomatikse (rüptür tehdidi, iskemi) cerrahi ya da stent ertelenmez. Onarımdan sonra da immünsüpresyon sürdürülür. Dirençli olgularda monoklonal anti-TNF antikorları seçenektir. Pulmoner arter anevrizmasında da yüksek doz glukokortikoid + siklofosfamid önerilir ve büyük kanama riskinde açık cerrahi yerine embolizasyon tercih edilir. Anevrizmada antikoagülan tedavi vasküliti tedavi etmez ve özellikle eşlik eden pulmoner arter anevrizmasında ölümcül kanama riski taşıdığı için yeri yoktur.",
+      "aciklama_kisa": "Kayıtta büyük arter hastalığında medikal yaklaşım yüksek doz glukokortikoid ve tipik olarak siklofosfamiddir; girişim ideal olarak hastalık sessizken yapılır, ancak büyüyen/rüptüre anevrizma ya da organ tehdit eden işemide acilen girişilir.",
+      "aciklama_detay": "Kayıtta Behçet sendromunda arteriyel tutulum seyrektir ama orta ve büyük çaplı arterlerde dilatasyon ve anevrizmalara yol açabilir; bu komplikasyonlar sıklıkla medikal tedaviyle cerrahi ya da girişimsel radyolojinin birlikte kullanılmasını gerektirir. Medikal yaklaşım YÜKSEK DOZ GLUKOKORTİKOİD ve başka bir immünsüpresif ajan, TİPİK OLARAK SİKLOFOSFAMİDDİR; infliksimab, adalimumab, barisitinib ve tosilizumab ile iyileşme bildiren çalışmalar da vardır. Cerrahi girişim gerektiğinde kayıt şu dengeyi kurar: girişimleri hastanın hastalığı SESSİZKEN yapmak idealdir, ancak büyüyen ya da rüptüre anevrizmalarda veya organı tehdit eden işemide ACİLEN girişmek gerekir. Girişim sonrası sonuçlar immünsüpresyonla doğrudan ilişkilidir: 176 hastalık bir derlemede ameliyat yerinde yeni anevrizma gelişme riski, hastalar hem girişim hem immünsüpresanla tedavi edildiğinde tek başına girişime göre daha düşük bulunmuştur; 23 hastada 47 cerrahi girişimi değerlendiren başka bir çalışmada nüks oranı ameliyat öncesi glukokortikoid, kolşisin ve immünsüpresan alanlarda %28 iken almayanlarda %75, ameliyat sonrası medikal tedavi alanlarda %42,5 iken almayanlarda %80'tır. Pulmoner arter anevrizmalarında hemoptiziyle gelen 17 hastada transkateter emboloterapi yararlı bulunmuştur. Antikoagülan tedavi vasküliti tedavi etmez ve kayıtta Behçet'e bağlı anevrizma varlığında kanama riskini artırır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Anevrizmada antikoagülan/antiagregan vasküliti tedavi etmez ve kanama riskini artırır.",
-        "B": "YANLIS — İmmünsüpresyonsuz onarım anastomoz psödoanevrizması ve nüks riskini artırır; semptomsuz hastada önce medikal kontrol sağlanır.",
-        "C": "DOGRU — Asemptomatik periferik anevrizmada onarım öncesi siklofosfamid + glukokortikoid ile inflamasyon kontrolü EULAR 2018 önerisidir.",
-        "D": "YANLIS — Kolşisin arteriyel tutulumda etkisizdir; beklemek rüptür riskini sürdürür.",
-        "E": "YANLIS — Behçet anevrizması aktif vaskülitin göstergesidir; asemptomatik olması tedavisiz izlemi haklı kılmaz."
+        "A": "YANLIŞ — Anevrizmada antikoagülan/antiagregan vasküliti tedavi etmez ve kanama riskini artırır.",
+        "B": "YANLIŞ — İmmünsüpresyonsuz onarım anastomoz psödoanevrizması ve nüks riskini artırır; semptomsuz hastada önce medikal kontrol sağlanır.",
+        "C": "DOĞRU — Kayıtta medikal yaklaşım yüksek doz glukokortikoid ve tipik olarak siklofosfamiddir; girişim ideal olarak hastalık sessizken yapılır.",
+        "D": "YANLIŞ — Kolşisin arteriyel tutulumda etkisizdir; beklemek rüptür riskini sürdürür.",
+        "E": "YANLIŞ — Behçet anevrizması aktif vaskülitin göstergesidir; asemptomatik olması tedavisiz izlemi haklı kılmaz."
       },
       "etiketler": [
         "Arteriyel Tutulum",
@@ -452,7 +522,12 @@
         "EULAR 2018"
       ],
       "zorluk": "zor",
-      "kaynak": "Hatemi et al. Ann Rheum Dis 2018 (EULAR Behçet önerileri)"
+      "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Smith EL & Yazici Y, UpToDate — Treatment of Behçet syndrome (son güncelleme 9 Ekim 2024)",
+        "yontem": "Kayit: buyuk arter hastaliginda medikal yaklasim yuksek doz glukokortikoid ve tipik olarak SIKLOFOSFAMIDDIR; cerrahi ya da girisimsel radyoloji ideal olarak hastalik SESSIZKEN yapilir, ancak buyuyen/rupture anevrizma ya da organ tehdit eden iskemide ACILEN girisilir. Girisim yerinde nuks riski, girisim + immunsupresan birlikte verildiginde daha dusuktur (47 cerrahi girisimde nuks %28'e karsi %75). “EULAR 2018” kunyesi cikarildi."
+      }
     }
   ]
 }
