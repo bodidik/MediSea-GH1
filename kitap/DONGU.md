@@ -1385,3 +1385,8 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 98 DÜZELTME: 91'e 64 kırık (HR 1,43) Testosterone Trials'a yazılmıştı; UpToDate'e göre fonksiyonel hipogonadizmli 5204 erkekle yapılmış KV güvenlik çalışmasıdır.
 - s. 151: Kolonoskopi (TEMD DM 2026 18.2) ve Yolculuk (18.8) satırları. s. 154: Şeker, Tatlandırıcı, Model satırları (TEMD DM 2026 Böl. 5).
 - Şimdi >60 mm kalan yalnız bilerek bırakılanlar: 36, 54, 64 (açık sayfa), 93 (vaka), 143 (soru-cevap). Taşma yok, CR 0.
+
+## Tur 147 — bilerek bırakılan beş sayfa (kullanıcı istedi) + yeniden doğrulama
+- s. 36 anti-TPO pozitif ötiroid gebe; s. 54 MEN1'de de novo, fenokopi, negatif test; s. 64 vertebra kırığı; s. 93 PPGL nüksü ve metastatik seyir (hepsi UpToDate, Drive). s. 143 "Otuz" → "Kırk soruda" (10 soru kitabın 137/141. sayfalarından; içindekiler güncel).
+- DÜZELTME: s. 137 ters yazılmıştı (PHPT hiperemezisi taklit eder). s. 15'te "ölümcül", "eşit etkili", "kırılganlık yaştan iyi öngörür" kaynaktan güçlüydü, indirildi. s. 102 teriparatid dozları ayrıldı.
+- 60 mm'yi aşan sayfa yok. Sıradaki (45–60 mm): 69, 149, 41, 52, 142, 111, 65, 140, 86, 153, 115, 30, 100, 131, 151. Döngü 6 Ara 20:49'da biter.
