@@ -1411,3 +1411,6 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 37 Graves'li kadına baştan söylenecekler (ATA 2016, öneri 84–95): TRAb takvimi kitapta yoktu. s. 51 yatak başında ağır Cushing (uzlaşı 2025). s. 136 PHPT'ye yanlış bağlanan bulgular (TEMD Paratiroid 2023).
 - Doğrulama: 148–151 metninin sayısal iddialarının çoğu kaynak satırıyla eşlendi, yanlış çıkmadı. Aramada bulunamayıp yeniden eşlenemeyenler: s. 140 en blok nüks oranları, s. 142 yenidoğan izlemi, s. 149 ilaç etkileşimi, s. 151 ilk muayene, s. 153 balon, s. 111 dural kuyruk, s. 41 emzirmede atenolol. s. 9'da kısaltmadan kalan belirsiz "ikisi" düzeltildi.
 - Taşma yok. Sıradaki: 24, 29, 74, 32, 31, 73, 130.
+
+## Tur 153 — kapanış
+- Tur 152'de eşlenemeyen yedi iddianın hepsi kaynak satırıyla eşlendi (aramayı Türkçe harf kaybı engellemişti); değişiklik gerekmedi. Süre doldu, PDF üretildi. Dolmayan: 24, 29, 74, 32, 31, 73, 130 (her biri ~42–43 mm).
