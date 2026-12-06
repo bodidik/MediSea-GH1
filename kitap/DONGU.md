@@ -1370,3 +1370,12 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 76: "Ketonu kanda bak" (TEMD DM 2026 keton ölçümü). s. 82: "Göz ve böbrek" (TEMD DM 2026 GLP-1 RA sınıfı: retinopati, NAION; tirzepatid eGFR <15).
 - Not: kenar sütuna eklenen kutu boşluğu azaltmaz; ölçüm en uzun sütunun dibine bakar — ekleme ana sütuna.
 - Doldurulmadı: s. 36, 54, 64 kısım açık sayfaları (tasarım: zaman çizelgesi/şekil + sayılar; ayrıntı sonraki sayfalarda). s. 93 vaka/başvuru tablosu (önceki turlarda bilerek dokunulmayan sınıf).
+
+## Tur 145 — hipofiz, paratiroid, diyabet hedefleri
+- s. 110: "Agresif tümörü davranışı tanımlar" (Raverot, Vasiljevic, Ilie — Aggressive Pituitary Tumors, Drive HipofizBezi): ESE 2018 tanımı, %20 hacim ölçütü, 112 karsinom olgusu, metastaz taraması.
+- s. 119: "Kalbi strain ile görmek" (Suchodolski ve ark., Life 2024;14:1459). s. 120: "Baş ağrısı her zaman tümörden değildir" (Nurullina ve ark., Probl Endokrinol 2024;70(5):14).
+- s. 137: "Gebe hastada denge değişir" (TEMD Paratiroid 2023, Paratiroid Hastalıkları ve Gebelik). Kitapta gebelikte PHPT yoktu.
+- s. 141: "PTH yüksek ama işlemiyor: psödohipoparatiroidizm" (TEMD Paratiroid 2023 Böl. 25). Kitapta PHP hiç yoktu.
+- s. 147: "Aşılar" bloğu (TEMD DM 2026 18.10; influenza, pnömokok, HBV, COVID-19/RSV/RZV). Kitapta diyabette aşılama yoktu.
+- Doldurulmadı: s. 143 "Otuz soruda paratiroid" (soru-cevap tekrar sayfası, "Kırk soruda" sınıfı gibi bilerek). s. 36/54/64/93 Tur 144'te yazılı.
+- Ölçüm: taşma yok (kapak ve kısım açılışlarının bilinen sahte −11,8'i hariç). Görev listesi dışında hâlâ >60 mm: 102 (76,9), 151 (76,6), 154 (61,1) — önceki turlarda eklenmişti, boşluk yerleşimden. CR 0.
