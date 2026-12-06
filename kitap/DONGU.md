@@ -1354,3 +1354,8 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 141 — diyabet tanı ve sensör
 - s. 146: "Tanı eşikleri ve tarama" (TEMD DM 2026 Tablo 1.1 ve 1.9). Kitapta diyabet tanı eşiği hiç yoktu.
 - s. 152: "Kime, hangi sensör?" (TEMD 10.3.1–10.3.2: endikasyonlar, gerçek zamanlı · flash · kör).
+
+## Tur 142 — paratiroid ve hipofiz
+- s. 134: "Hiperkalsemi: PTH’ye bağlı mı?" (TEMD Paratiroid 2023 Tablo 1).
+- s. 124: "Testi yanıltan iki durum" — hidrokortizonu 18–24 saat önce kes; yeni ACTH eksikliğinin ilk 4 haftasında kosintropin yalancı normal (TEMD Hipofiz 2022).
+- s. 127: yaşlıda GH ve AVP eksikliği, yaşlıda adenom (TEMD Hipofiz 2022 Yaşlanma bölümü).
