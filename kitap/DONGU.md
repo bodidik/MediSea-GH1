@@ -1406,3 +1406,8 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 151 — 104, 114, 97, 9, 117
 - s. 104 korunmanın süresi ve bırakma (UpToDate, osteoporosis after transplantation). s. 114 menopozda mikro/makroadenom (UpToDate, Management of hyperprolactinemia). s. 97 panelin ikinci basamağı (UpToDate, osteoporosis in men). s. 9 antitiroid izleminde T3 ve lökosit (ATA 2016). s. 117 muayenede gözden kaçanlar (UpToDate, manifestations of acromegaly).
 - Taşma yok. Sıradaki: 136, 37, 24, 51, 29, 74, 32, 31, 73, 130; ayrıca 148–151'in kaynakla yeniden doğrulanması.
+
+## Tur 152 — 136, 37, 51 ve 148–151'in doğrulanması
+- s. 37 Graves'li kadına baştan söylenecekler (ATA 2016, öneri 84–95): TRAb takvimi kitapta yoktu. s. 51 yatak başında ağır Cushing (uzlaşı 2025). s. 136 PHPT'ye yanlış bağlanan bulgular (TEMD Paratiroid 2023).
+- Doğrulama: 148–151 metninin sayısal iddialarının çoğu kaynak satırıyla eşlendi, yanlış çıkmadı. Aramada bulunamayıp yeniden eşlenemeyenler: s. 140 en blok nüks oranları, s. 142 yenidoğan izlemi, s. 149 ilaç etkileşimi, s. 151 ilk muayene, s. 153 balon, s. 111 dural kuyruk, s. 41 emzirmede atenolol. s. 9'da kısaltmadan kalan belirsiz "ikisi" düzeltildi.
+- Taşma yok. Sıradaki: 24, 29, 74, 32, 31, 73, 130.
