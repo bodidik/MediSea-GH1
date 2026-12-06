@@ -9,20 +9,20 @@
       "metin": "Otuz iki yaşında erkek hasta, ADPKD tanısı ile takip ediliyor. Genetik test PKD1 geninde truncating (protein fonksiyonunu tamamen bozan) bir mutasyon gösteriyor. Kardeşinde ise PKD2 mutasyonu saptanmış.\n\nBu iki kardeşin beklenen klinik seyri hakkında en doğru ifade hangisidir?",
       "secenekler": {
         "A": "Her iki mutasyon da aynı klinik seyre yol açar; gen tipi prognozu etkilemez.",
-        "B": "PKD1 truncating mutasyonu taşıyan hasta daha ağır fenotip sergiler ve SDBY'ye ortalama 55-58 yaşında ulaşırken; PKD2 mutasyonu taşıyan kardeşin fenotipi daha hafiftir ve SDBY yaşı genellikle 70'li yaşların ortasıdır.",
+        "B": "PKD1'de truncating patojenik varyant taşıyan hasta daha ağır fenotip sergiler — KDIGO 2025'e göre tipik olarak 40 yaş dolaylarında KBH evre G3'e, 50'li yaşlarda böbrek yetmezliğine ulaşır; PKD2 taşıyan kardeşin fenotipi daha hafiftir, evre G3'e 55 yaş dolaylarında ve böbrek yetmezliğine 70'li yaşlarda ulaşır.",
         "C": "PKD2 mutasyonu her zaman PKD1'den daha ağır bir fenotiple seyreder.",
         "D": "Truncating olmayan (non-truncating) PKD1 mutasyonları, truncating mutasyonlardan daha ağır fenotiple ilişkilidir.",
         "E": "Gen tipi yalnızca ekstrarenal bulguları etkiler, böbrek fonksiyon kaybı hızını etkilemez."
       },
       "dogru": "B",
-      "aciklama_kisa": "PKD1 (özellikle truncating mutasyon) daha ağır fenotip + SDBY ~55-58 yaş. PKD2 daha hafif fenotip + SDBY ~70'li yaşların ortası. Gen tipi ve mutasyon şiddeti prognozu doğrudan belirler.",
-      "aciklama_detay": "ADPKD'de genotip-fenotip ilişkisi iyi tanımlanmıştır. PKD1 geni (16p13.3) vakaların %78-85'inden sorumludur ve Polikistin-1 (PC1) proteinini kodlar; PKD1 mutasyonuna sahip hastalar, özellikle truncating (protein fonksiyonunu tamamen bozan) mutasyonlarda, daha ağır bir fenotip sergiler ve SDBY'ye ulaşma yaşları ortalama 55-58'dir. PKD2 geni (4q21) vakaların %10-15'inden sorumludur ve Polikistin-2 (PC2) proteinini kodlar; fenotipi daha hafiftir ve SDBY yaşı genellikle 70'li yaşların ortasıdır. Bu genotip-fenotip korelasyonu, PROPKD skoru gibi prognostik araçların temelini oluşturur (PKD1 truncating mutasyon en yüksek puanı alır).",
+      "aciklama_kisa": "KDIGO 2025'e göre PKD1 truncating varyant: böbrek büyümesi erken, KBH evre G3 ~40 yaş, böbrek yetmezliği 50'li yaşlarda. PKD2: daha hafif ve geç büyüme, evre G3 ~55 yaş, böbrek yetmezliği 70'li yaşlarda. Gen tipi ve varyantın niteliği prognozu doğrudan belirler.",
+      "aciklama_detay": "ADPKD'de genotip-fenotip ilişkisi iyi tanımlanmıştır. KDIGO 2025, hastalığı nedensel gene göre adlandırmayı önerir ve her alt tip için beklenen seyri tabloya döker:\n• ADPKD-PKD1, truncating patojenik varyant (tanılı ailelerin yaklaşık %48'i): iki taraflı polikistik böbrek, erken böbrek büyümesi, 40 yaş dolaylarında KBH evre G3, 50'li yaşlarda böbrek yetmezliği. Fenotipik aralık geniştir.\n• ADPKD-PKD1, truncating olmayan varyant (yaklaşık %19): iki taraflı polikistik böbrek, böbrek büyümesi, yaşla ilişkili KBH; böbrek yetmezliğiyle sonuçlanabilir. Fenotip, rezidü protein işlevinin derecesine bağlı olarak truncating PKD1'e benzer ağırlıktan hafife kadar değişir.\n• ADPKD-PKD2 (yaklaşık %15): daha hafif ve daha geç başlayan böbrek büyümesi, 55 yaş dolaylarında KBH evre G3, 70'li yaşlarda böbrek yetmezliği.\nPKD1 ve PKD2 birlikte tanı konmuş ailelerin %90'ından fazlasını oluşturur; az sayıda aile minör genlerle açıklanır. Bu genotip-fenotip ilişkisi, PROPKD skoru gibi prognostik araçların temelini oluşturur — skorda PKD1 truncating varyant en yüksek puanı alır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Gen tipi ve mutasyon şiddeti prognozu belirgin şekilde etkiler; aynı seyir beklenmez.",
-        "B": "DOGRU — PKD1 (özellikle truncating) ağır, erken SDBY; PKD2 hafif, geç SDBY.",
-        "C": "YANLIS — Tam tersi doğrudur; PKD1 genellikle PKD2'den daha ağır seyreder.",
-        "D": "YANLIS — Truncating (tam fonksiyon kaybı) mutasyonlar non-truncating (kısmi fonksiyonlu) mutasyonlardan DAHA AĞIR seyreder, tersi değil.",
-        "E": "YANLIS — Gen tipi böbrek fonksiyon kaybı hızını (SDBY yaşını) doğrudan etkiler, yalnızca ekstrarenal bulgularla sınırlı değildir."
+        "A": "YANLIŞ — Gen tipi ve mutasyon şiddeti prognozu belirgin şekilde etkiler; aynı seyir beklenmez.",
+        "B": "DOĞRU — KDIGO 2025 tablosuna göre PKD1 truncating varyantta böbrek yetmezliği 50'li yaşlarda, PKD2'de 70'li yaşlarda beklenir.",
+        "C": "YANLIŞ — Tam tersi doğrudur; PKD1 genellikle PKD2'den daha ağır seyreder.",
+        "D": "YANLIŞ — Kayda göre truncating (protein işlevini tamamen bozan) varyantlar daha ağır seyreder; truncating olmayan varyantlarda fenotip, rezidü protein işlevinin derecesine bağlı olarak ağırdan hafife kadar değişir.",
+        "E": "YANLIŞ — Gen tipi böbrek fonksiyon kaybı hızını (SDBY yaşını) doğrudan etkiler, yalnızca ekstrarenal bulgularla sınırlı değildir."
       },
       "etiketler": [
         "PKD1",
@@ -32,7 +32,12 @@
         "SDBY Yaşı"
       ],
       "zorluk": "orta",
-      "kaynak": "Cornec-Le Gall et al. J Am Soc Nephrol 2013; Cornec-Le Gall et al. Clin J Am Soc Nephrol 2018"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+        "yontem": "KDIGO 2025 Sekil 1 tablosu: ADPKD-PKD1 truncating ~%48 (CKD G3 ~40 yas, bobrek yetmezligi 50'li yaslarda), PKD1 nontruncating ~%19, ADPKD-PKD2 ~%15 (CKD G3 ~55 yas, bobrek yetmezligi 70'li yaslarda). Kayit PKD1+PKD2'nin tanili ailelerin >%90'ini olusturdugunu soyler. Setteki '%78-85 / %10-15' dagilimi ve 'SDBY 55-58 yas' sayisi kayitta YOK; kaydin kendi sayilari ve ifadeleri kullanildi. Truncating varyantin daha agir seyrettigi, nontruncating'de fenotipin rezidu protein islevine bagli olarak agirdan hafife degistigi kayitta birebir yazili."
+      }
     },
     {
       "id": "s2",
@@ -40,19 +45,19 @@
       "secenekler": {
         "A": "cAMP artışı yalnızca hücre proliferasyonunu artırır, sıvı sekresyonu üzerinde hiçbir etkisi yoktur.",
         "B": "cAMP artışı yalnızca CFTR aracılı sıvı sekresyonunu tetikler, hücre proliferasyonu üzerinde etkisi yoktur.",
-        "C": "cAMP artışı PKA yolağı üzerinden B-Raf/ERK aktivasyonu ile kistik epitelde kontrolsüz proliferasyona yol açarken, aynı zamanda apikal membrandaki CFTR klorür kanallarını aktive ederek kist lümenine klor ve sekonder ozmotik sıvı sekresyonunu tetikler.",
+        "C": "cAMP artışı Protein Kinaz A (PKA) yolağını aktive ederek kistik epitelde hücre proliferasyonunu artırırken, aynı zamanda apikal membrandaki CFTR klorür kanalları üzerinden kist lümenine klorür ve buna eşlik eden ozmotik sıvı sekresyonunu tetikler.",
         "D": "cAMP artışı doğrudan mTOR'u inhibe ederek kist büyümesini yavaşlatır.",
         "E": "cAMP artışı hücre içi kalsiyum düzeyini yeniden yükselterek kompanzasyon sağlar, kist büyümesiyle ilişkisi yoktur."
       },
       "dogru": "C",
-      "aciklama_kisa": "cAMP artışı iki paralel etki gösterir: (1) PKA→B-Raf/ERK ile kontrolsüz hücre proliferasyonu, (2) CFTR aktivasyonu ile kist lümenine Cl-/ozmotik sıvı sekresyonu. Bu ikisi birlikte kistlerin büyümesini sağlar.",
-      "aciklama_detay": "Polikistin kompleksinin işlev kaybı hücre içi Ca2+ seviyelerinde düşüşe neden olur; bu durum adenilat siklazı aktive ederek hücre içi cAMP seviyelerinde masif bir artışa yol açar. Bu artmış cAMP iki paralel ve tamamlayıcı mekanizma ile kist büyümesine katkıda bulunur: (1) Protein Kinaz A (PKA) yolağını aktive ederek B-Raf ve ERK üzerinden kistik epitel hücrelerinde kontrolsüz proliferasyona neden olur — kist duvarını oluşturan hücre sayısı artar; (2) aynı zamanda apikal membrandaki CFTR klorür kanallarını aktive ederek kist lümenine klor ve sekonder olarak ozmotik sıvı sekresyonunu tetikler — bu da kistlerin sıvı ile dolarak büyümesini sağlar. Proliferasyon (daha fazla hücre) ve sekresyon (daha fazla sıvı) birlikte kistlerin ilerleyici büyümesini açıklar. Bu iki mekanizma, tolvaptan gibi V2R antagonistlerinin etki mekanizmasının da temelini oluşturur — tolvaptan cAMP'yi baskılayarak her iki süreci de bloke eder.",
+      "aciklama_kisa": "cAMP artışı PKA üzerinden iki paralel etki gösterir: (1) kistik epitelde hücre proliferasyonunun artması, (2) CFTR aracılı klorür ve ozmotik sıvı sekresyonunun kist lümenine yönelmesi. Bu ikisi birlikte kistlerin büyümesini sağlar.",
+      "aciklama_detay": "Kayda göre polikistin kompleksinin işlev kaybı hücre içi kalsiyum düzeylerinde düşüşe yol açar; bu da hücre içi cAMP düzeylerinin artmasıyla sonuçlanır ve bu artış kistogenez için belirleyicidir. Yükselen cAMP, Protein Kinaz A'yı (PKA) aktive ederek kistik genişlemeyi iki paralel ve birbirini tamamlayan yoldan şiddetlendirir: (1) kist lümenine CFTR aracılı, klorür tarafından sürüklenen sıvı sekresyonunu artırır — kistler sıvı ile dolarak büyür; (2) epitel hücre proliferasyonunu artırır — kist duvarını oluşturan hücre sayısı çoğalır. Proliferasyon (daha fazla hücre) ve sekresyon (daha fazla sıvı) birlikte kistlerin ilerleyici büyümesini açıklar. Bu iki mekanizma, tolvaptan gibi vazopresin V2 reseptör antagonistlerinin etki mekanizmasının da temelini oluşturur: tolvaptan cAMP üretimini baskılayarak her iki süreci de yavaşlatır. Not: mTOR yolağı kayıtta ADPKD'nin genel kistogenez şemasının bir parçası olarak değil, TSC varyantlarının (TSC2/PKD1 bitişik gen delesyon sendromu gibi) kist büyümesini hızlandırdığı özel bağlamda geçer.",
       "secenekAciklamalari": {
-        "A": "YANLIS — cAMP artışı hem proliferasyonu HEM sıvı sekresyonunu etkiler, yalnızca birini değil.",
-        "B": "YANLIS — cAMP artışı hem proliferasyonu HEM sekresyonu tetikler, yalnızca sekresyonla sınırlı değildir.",
-        "C": "DOGRU — PKA/B-Raf/ERK proliferasyonu + CFTR aracılı sıvı sekresyonu; iki paralel mekanizma.",
-        "D": "YANLIS — cAMP mTOR'u inhibe etmez; Polikistin-1 disfonksiyonu ayrıca mTOR kompleksini AYRI bir mekanizmayla HİPERAKTİVE eder (cAMP'den bağımsız ek bir yolak).",
-        "E": "YANLIS — cAMP artışı Ca2+ düşüşünün SONUCUDUR ve kist büyümesine doğrudan katkıda bulunur, kompanzasyon değildir."
+        "A": "YANLIŞ — cAMP artışı hem proliferasyonu HEM sıvı sekresyonunu etkiler, yalnızca birini değil.",
+        "B": "YANLIŞ — cAMP artışı hem proliferasyonu HEM sekresyonu tetikler, yalnızca sekresyonla sınırlı değildir.",
+        "C": "DOĞRU — PKA aracılı epitel proliferasyonu + CFTR aracılı klorür/sıvı sekresyonu; iki paralel mekanizma.",
+        "D": "YANLIŞ — cAMP mTOR'u inhibe etmez. Kayıtta mTOR yolağı ADPKD'nin genel kistogenez şemasında değil, TSC varyantlarının kist büyümesini hızlandırdığı özel bağlamda geçer.",
+        "E": "YANLIŞ — cAMP artışı Ca2+ düşüşünün SONUCUDUR ve kist büyümesine doğrudan katkıda bulunur, kompanzasyon değildir."
       },
       "etiketler": [
         "cAMP",
@@ -62,7 +67,12 @@
         "B-Raf/ERK"
       ],
       "zorluk": "orta",
-      "kaynak": "Torres & Harris J Am Soc Nephrol 2014; Chebib & Torres Clin J Am Soc Nephrol 2018"
+      "kaynak": "Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374 · Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374 · Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+        "yontem": "Ren Fail 2025 derlemesi: hucre ici cAMP artisi PKA'yi aktive ederek hem CFTR aracili klorur-surukleyicili sivi sekresyonunu hem de epitel hucre proliferasyonunu artirir — iki paralel mekanizma kayitta birebir var. Ancak B-Raf/ERK basamagi hicbir Drive kaydinda GECMIYOR; kayit yalnizca 'PKA aktivasyonu ile epitel hucre proliferasyonu' der, bu basamak cikarildi. mTOR kayitta yalnizca TSC baglaminda geciyor; 'polikistin disfonksiyonu mTOR'u hiperaktive eder' iddiasi kaydin soyledigine indirildi."
+      }
     },
     {
       "id": "s3",
@@ -71,18 +81,18 @@
         "A": "Kalsiyum oksalat taşları en sık görülür; bu, genel popülasyonla aynı dağılımı yansıtır.",
         "B": "Sistin taşları en sık görülür; ADPKD'nin genetik defekti sistin transportunu da etkiler.",
         "C": "Struvit (enfeksiyon) taşları en sık görülür; kist enfeksiyonlarının doğrudan sonucudur.",
-        "D": "Ürik asit taşları kalsiyum oksalatla birlikte en sık iki taş tipidir ve oranları genel popülasyondan belirgin yüksektir; ADPKD'ye özgü idrar stazı, düşük idrar sitratı ve düşük idrar pH'sı buna katkıda bulunur.",
+        "D": "ADPKD'de taşların yarısından fazlası ürik asit taşıdır, geri kalanın çoğu kalsiyum oksalattır; bu, idiyopatik taş hastalarındaki kalsiyum oksalat üstünlüğünden farklı bir dağılımdır ve böbreklerin anatomik distorsiyonu, düşük idrar hacmi, düşük idrar sitratı ve düşük idrar pH'sı bu paterne katkıda bulunur.",
         "E": "ADPKD hastalarında nefrolitiyazis riski genel popülasyondan daha düşüktür."
       },
       "dogru": "D",
-      "aciklama_kisa": "ADPKD'de ürik asit ve kalsiyum oksalat en sık iki taş tipidir; ürik asit taşlarının oranı genel popülasyondan belirgin yüksektir — idrar stazı, düşük idrar sitratı ve düşük idrar pH'sına bağlı.",
-      "aciklama_detay": "Nefrolitiyazis, ADPKD hastalarının %20-30'unda görülür. Genel popülasyonda en sık taş tipi kalsiyum oksalat iken, ADPKD hastalarında ADPKD'ye özgü anatomi ve fizyolojiye bağlı idrar stazı (kistlerin toplayıcı sistemi distorte etmesi), düşük idrar sitratı ve düşük idrar pH'sı nedeniyle ürik asit taşları kalsiyum oksalatla birlikte en sık iki taş tipini oluşturur; ürik asit taşlarının payı genel popülasyondakinden belirgin yüksektir — bu, genel popülasyondan farklı bir epidemiyolojik paterndir. Bu bilgi, ADPKD hastalarında taş önleme stratejilerinin (idrar alkalizasyonu, sitrat replasmanı gibi) genel popülasyondan farklı şekillendirilmesi gerektiğini gösterir.",
+      "aciklama_kisa": "ADPKD'de taşların yarısından fazlası ürik asit taşıdır; geri kalanın çoğu kalsiyum oksalattır — idiyopatik taş hastalarındaki kalsiyum oksalat üstünlüğünden farklı bir dağılım. Böbreklerin anatomik distorsiyonu, düşük idrar hacmi, düşük idrar sitratı ve düşük idrar pH'sı katkıda bulunur.",
+      "aciklama_detay": "Kayda göre böbrek taşı ADPKD hastalarının %20 kadarında görülür. İdiyopatik taş hastalarında kalsiyum oksalat baskınken, ADPKD'de taşların yarısından fazlası ürik asit taşıdır ve geri kalanın çoğu kalsiyum oksalattır — bu, genel popülasyondan farklı bir epidemiyolojik paterndir. Artmış böbrek hacmi nefrolitiyazis için bir risk etkeni olabilir: bir çalışmada kontrastsız bilgisayarlı tomografi ile ölçülen böbrek hacmi, nefrolitiyazisi olan ADPKD hastalarında olmayanlara göre daha büyük bulunmuştur. Taş oluşumuna yatkınlık yaratan diğer bozukluklar düşük idrar hacmi, düşük idrar sitratı ve daha seyrek olarak hiperürikozüri ile hiperkalsiüridir; böbreklerin anatomik distorsiyonu ve düşük idrar pH'sı da metabolik etkenler arasında sayılır. Ürik asit taşlarını diğer taşlardan ayırmada çift enerjili bilgisayarlı tomografinin yüksek doğruluk gösterdiği bildirilmiştir. Bu bilgi, ADPKD hastalarında taş önleme stratejilerinin (yeterli hidrasyon, idrar alkalizasyonu, sitrat replasmanı) genel popülasyondan farklı şekillendirilmesi gerektiğini gösterir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Kalsiyum oksalat taşları sık görülse de dağılım genel popülasyonla aynı değildir; ADPKD'de ürik asit taşlarının payı belirgin yüksektir.",
-        "B": "YANLIS — ADPKD'nin genetik defekti (PKD1/PKD2) sistin transportuyla ilişkili değildir; sistin taşları ayrı bir genetik hastalıkla (sistinüri) ilişkilidir.",
-        "C": "YANLIS — Struvit taşları ADPKD'de en sık taş tipi olarak tanımlanmamıştır.",
-        "D": "DOGRU — İdrar stazı + düşük idrar sitratı/pH → ürik asit taşlarının payı artar; kalsiyum oksalatla birlikte en sık iki taş tipidir.",
-        "E": "YANLIS — ADPKD hastalarında nefrolitiyazis riski genel popülasyona göre ARTMIŞTIR (%20-30), azalmamıştır."
+        "A": "YANLIŞ — Dağılım genel popülasyonla aynı değildir: idiyopatik taş hastalarında kalsiyum oksalat baskınken ADPKD'de taşların yarısından fazlası ürik asittir.",
+        "B": "YANLIŞ — ADPKD'nin genetik defekti (PKD1/PKD2) sistin transportuyla ilişkili değildir; sistin taşları ayrı bir genetik hastalıkla (sistinüri) ilişkilidir.",
+        "C": "YANLIŞ — Struvit taşları ADPKD'de en sık taş tipi olarak tanımlanmamıştır.",
+        "D": "DOĞRU — Ürik asit ADPKD'de en sık taş tipidir (yarıdan fazlası), geri kalanın çoğu kalsiyum oksalattır; anatomik distorsiyon ve metabolik etkenler bu paterne katkıda bulunur.",
+        "E": "YANLIŞ — ADPKD hastalarında böbrek taşı sıklığı %20'ye kadar çıkar; risk azalmış değil artmıştır."
       },
       "etiketler": [
         "Nefrolitiyazis",
@@ -92,7 +102,12 @@
         "Taş Epidemiyolojisi"
       ],
       "zorluk": "orta",
-      "kaynak": "Torres et al. Kidney Int 1993; Bergmann et al. Nat Rev Dis Primers 2018"
+      "kaynak": "Chapman AB, Rahbari-Oskoui FF, Bennett WM, UpToDate — ADPKD: Kidney manifestations (son guncelleme 20 Agustos 2025) · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Chapman AB, Rahbari-Oskoui FF, Bennett WM, UpToDate — ADPKD: Kidney manifestations (son guncelleme 20 Agustos 2025) · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+        "yontem": "UpToDate: 'Kidney stones occur in UP TO 20 PERCENT of patients' — setteki '%20-30' kaydi asiyor, duzeltildi. Yine UpToDate: 'More than one-half of stones in ADPKD are composed of URIC ACID, with most of the remainder being composed of calcium oxalate' — yani urik asit en sik tek tip, 'kalsiyum oksalatla birlikte en sik iki tip' ifadesi kaydin altinda kaliyor, duzeltildi. Yatkinlik etkenleri kaydin kendi listesiyle degistirildi: dusuk idrar hacmi, dusuk idrar sitrati, daha seyrek hiperurikozuri ve hiperkalsiuri; artmis bobrek hacmi bir risk etkeni olabilir. Ren Fail ayrica anatomik distorsiyon ve dusuk idrar pH'sini sayiyor."
+      }
     },
     {
       "id": "s4",
@@ -106,13 +121,13 @@
       },
       "dogru": "E",
       "aciklama_kisa": "Kist enfeksiyonlarında yalnızca lipid çözünürlüğü yüksek antibiyotikler (florokinolonlar, TMP-SMX) kist duvarını geçip epitelyal olmayan kist sıvısına etkin şekilde penetre olabilir — ampirik tedavi seçiminde bu farmakokinetik özellik esastır.",
-      "aciklama_detay": "'Kist enfeksiyonu' ADPKD'de spesifik ve zorlu bir klinik tablodur; basit üriner sistem enfeksiyonundan farklı olarak, enfeksiyon ajanının epitel ile döşenmemiş (veya sınırlı döşenmiş) kist boşluğuna ulaşması gerekir. Kist duvarının farmakokinetik özellikleri nedeniyle, yalnızca lipid çözünürlüğü yüksek (lipofilik) antibiyotikler kist içerisine etkin şekilde penetre olabilir — bunlar arasında florokinolonlar (siprofloksasin gibi) ve trimetoprim-sülfametoksazol (TMP-SMX) öne çıkar. Hidrofilik antibiyotikler (örn. çoğu beta-laktam ve aminoglikozid) kist duvarını yeterince geçemediğinden kist enfeksiyonu tedavisinde etkinlikleri sınırlıdır, ampirik seçimde önceliklendirilmemelidir. Bu farmakokinetik prensip, kist enfeksiyonu şüphesinde ampirik antibiyotik seçiminde klinik pratikte doğrudan uygulanan kritik bir bilgidir.",
+      "aciklama_detay": "'Kist enfeksiyonu' ADPKD'de spesifik ve zorlu bir klinik tablodur; basit üriner sistem enfeksiyonundan farklı olarak, enfeksiyon ajanının epitel ile döşenmemiş (veya sınırlı döşenmiş) kist boşluğuna ulaşması gerekir. Kist duvarının farmakokinetik özellikleri nedeniyle, yalnızca lipid çözünürlüğü yüksek (lipofilik) antibiyotikler kist içerisine etkin şekilde penetre olabilir — bunlar arasında florokinolonlar (siprofloksasin gibi) ve trimetoprim-sülfametoksazol (TMP-SMX) öne çıkar. Hidrofilik antibiyotikler (örn. çoğu beta-laktam ve aminoglikozid) kist duvarını yeterince geçemediğinden kist enfeksiyonu tedavisinde etkinlikleri sınırlıdır, ampirik seçimde önceliklendirilmemelidir. Kayıt bu tercihe bir uyarı ekler: florokinolon kullanımı tendinopati ile aort anevrizması ve diseksiyonu riskinde artışla ilişkilendirilmiştir, bu nedenle hasta bazında yarar-zarar değerlendirilmelidir. Kist enfeksiyonlarında tedavi süresi tipik olarak 4-6 haftadır; antibiyotiğe karşın yakınmalar sürüyorsa tanı ve drenaj için görüntüleme eşliğinde aspirasyon gündeme gelir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Antibiyotiklerin kist duvarı penetrasyonu eşit değildir; lipid çözünürlüğü belirleyici bir faktördür.",
-        "B": "YANLIS — Aminoglikozidler hidrofiliktir ve kist duvarı penetrasyonu zayıftır, ilk tercih değildir.",
-        "C": "YANLIS — Beta-laktamlar genellikle hidrofiliktir ve kist penetrasyonu florokinolon/TMP-SMX kadar etkin değildir.",
-        "D": "YANLIS — Antibiyotik penetrasyonu tedavinin temelidir; cerrahi drenaj yalnızca büyük/dirençli apse benzeri kistlerde ek bir seçenektir, tek tedavi değildir.",
-        "E": "DOGRU — Lipid çözünürlüğü yüksek ajanlar (florokinolon, TMP-SMX) kist içine penetre olabilir; ampirik seçimde tercih edilir."
+        "A": "YANLIŞ — Antibiyotiklerin kist duvarı penetrasyonu eşit değildir; lipid çözünürlüğü belirleyici bir faktördür.",
+        "B": "YANLIŞ — Aminoglikozidler hidrofiliktir ve kist duvarı penetrasyonu zayıftır, ilk tercih değildir.",
+        "C": "YANLIŞ — Beta-laktamlar genellikle hidrofiliktir ve kist penetrasyonu florokinolon/TMP-SMX kadar etkin değildir.",
+        "D": "YANLIŞ — Antibiyotik penetrasyonu tedavinin temelidir; cerrahi drenaj yalnızca büyük/dirençli apse benzeri kistlerde ek bir seçenektir, tek tedavi değildir.",
+        "E": "DOĞRU — Lipid çözünürlüğü yüksek ajanlar (florokinolon, TMP-SMX) kist içine penetre olabilir; ampirik seçimde tercih edilir."
       },
       "etiketler": [
         "Kist Enfeksiyonu",
@@ -122,7 +137,12 @@
         "Lipid Çözünürlüğü"
       ],
       "zorluk": "orta",
-      "kaynak": "Sallée et al. Clin J Am Soc Nephrol 2009; Bergmann et al. Nat Rev Dis Primers 2018"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+        "yontem": "KDIGO 2025 birebir: 'A lipid-soluble antibiotic (e.g., trimethoprim-sulfamethoxazole, fluoroquinolone) may have better penetration into the cysts, and should be used if possible. However, the use of fluoroquinolones has been associated with an increased risk for tendinopathies and aortic aneurysms and dissections.' Ren Fail: beta-laktamlar kist enfeksiyonunda daha az etkili olabilir, tedavi suresi 4-6 hafta, yanitsizlikta BT esliginde aspirasyon. Floroksinolon uyarisi ve tedavi suresi kayittan eklendi."
+      }
     },
     {
       "id": "s5",
@@ -136,13 +156,13 @@
       },
       "dogru": "A",
       "aciklama_kisa": "PLD kadınlarda östrojen etkisiyle (OKS/gebelik) çok daha masif boyutlara ulaşır. KCFT'ler devasa boyutta dahi genellikle normal kalır çünkü kitle etkisi mekaniktir, parankim fonksiyonu korunur.",
-      "aciklama_detay": "Polikistik Karaciğer Hastalığı (PLD), ADPKD'nin en sık görülen ekstrarenal bulgusudur (>%80 prevalans). Karaciğer kistleri kadınlarda çok daha masif boyutlara ulaşır; bunun nedeni kist büyümesinin östrojen tarafından hızlandırılmasıdır. Hastalar oral kontraseptifler veya çoklu gebelikler sonrası (yüksek östrojen maruziyeti dönemleri) semptomatik hepatomegali (nefes darlığı — diyafram basısı, erken doyma — mide basısı, kitle etkisi) tablosuyla başvurabilir. Önemli bir klinik nokta: karaciğer fonksiyon testleri (AST, ALT, bilirubin, albümin) devasa boyutlarda kistik tutulum olsa dahi genellikle NORMALDİR — çünkü kistler karaciğer parankimini fonksiyonel olarak büyük ölçüde korurken yer kaplayan lezyonlar şeklinde büyür (kitle etkisi mekaniktir, hepatoselüler hasar değildir). Bu nedenle normal KCFT, PLD tanısını dışlamaz; aksine PLD'nin karakteristik ve beklenen bir laboratuvar profilidir.",
+      "aciklama_detay": "Polikistik Karaciğer Hastalığı (PLD), ADPKD'nin en sık görülen ekstrarenal bulgusudur; kayda göre karaciğer kistleri 30 yaşına kadar hastaların %80'inden fazlasında bulunur. Karaciğer kistleri kadınlarda çok daha masif boyutlara ulaşır; bunun nedeni kist büyümesinin östrojen tarafından hızlandırılmasıdır. Hastalar oral kontraseptifler veya çoklu gebelikler sonrası (yüksek östrojen maruziyeti dönemleri) semptomatik hepatomegali (nefes darlığı — diyafram basısı, erken doyma — mide basısı, kitle etkisi) tablosuyla başvurabilir. Önemli bir klinik nokta: karaciğer fonksiyon testleri (AST, ALT, bilirubin, albümin) devasa boyutlarda kistik tutulum olsa dahi genellikle NORMALDİR — çünkü kistler karaciğer parankimini fonksiyonel olarak büyük ölçüde korurken yer kaplayan lezyonlar şeklinde büyür (kitle etkisi mekaniktir, hepatoselüler hasar değildir). Bu nedenle normal KCFT, PLD tanısını dışlamaz; aksine PLD'nin karakteristik ve beklenen bir laboratuvar profilidir. Kayıt, östrojen oral kontraseptiflerinin PLD'yi ağırlaştırabileceğini açıkça söyler; buna karşılık kombine östrojen/progestin içeren haplar, bantlar ve vajinal halkalar ile yalnız progestin içeren yöntemlerin (hap, enjeksiyon) PLD üzerindeki etkisinin bilinmediğini belirtir. Bu nedenle karaciğer kisti olan ADPKD'li kadınlar doğum kontrol seçimleri konusunda bilgilendirilmeli, hormon tedavisi düşünülürken karaciğer görüntülemesi yapılabilmelidir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Östrojen (OKS/gebelik) → kadınlarda masif PLD; KCFT normalliği kitle etkisinin mekanik doğasını yansıtır.",
-        "B": "YANLIS — PLD kist büyümesi ÖSTROJEN ile ilişkilidir, androjenlerle değil.",
-        "C": "YANLIS — Normal KCFT, PLD'nin TİPİK ve beklenen bulgusudur, tanıyı dışlamaz.",
-        "D": "YANLIS — PLD, ADPKD hastalarının %80'inden fazlasında görülen EN SIK ekstrarenal bulgudur, nadir değildir.",
-        "E": "YANLIS — OKS kullanımı tam tersine PLD'nin semptomatik hale gelmesini/büyümesini HIZLANDIRAN bir faktördür, önleyici değil."
+        "A": "DOĞRU — Östrojen (OKS/gebelik) → kadınlarda masif PLD; KCFT normalliği kitle etkisinin mekanik doğasını yansıtır.",
+        "B": "YANLIŞ — PLD kist büyümesi ÖSTROJEN ile ilişkilidir, androjenlerle değil.",
+        "C": "YANLIŞ — Normal KCFT, PLD'nin TİPİK ve beklenen bulgusudur, tanıyı dışlamaz.",
+        "D": "YANLIŞ — Kayda göre karaciğer kistleri 30 yaşına kadar hastaların %80'inden fazlasında bulunur; PLD en sık ekstrarenal bulgudur, nadir değildir.",
+        "E": "YANLIŞ — OKS kullanımı tam tersine PLD'nin semptomatik hale gelmesini/büyümesini HIZLANDIRAN bir faktördür, önleyici değil."
       },
       "etiketler": [
         "Polikistik Karaciğer Hastalığı",
@@ -152,27 +172,32 @@
         "Ekstrarenal Manifestasyon"
       ],
       "zorluk": "orta",
-      "kaynak": "Chapman AB. Semin Nephrol 2017 (PLD); Bergmann et al. Nat Rev Dis Primers 2018"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Bennett WM & Torres VE, UpToDate — ADPKD: Extrarenal manifestations (son guncelleme 11 Haziran 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Bennett WM & Torres VE, UpToDate — ADPKD: Extrarenal manifestations (son guncelleme 11 Haziran 2025)",
+        "yontem": "KDIGO 2025 birebir: 'Liver cysts are present in >80% by age 30 yr' — setteki '>%80' kayitla uyumlu, kaydin yas niteleyicisi eklendi. Yine KDIGO: ostrojen ve olasilikla progesteron maruziyeti PLD ilerlemesi riskiyle iliskili olabilir, karaciger kisti olan ADPKD'li kadinlar dogum kontrol secimleri konusunda bilgilendirilmeli, 'estrogen oral contraceptives may aggravate PLD'; kombine ve yalniz progestinli yontemlerin etkisi bilinmiyor. Bu belirsizlik metne eklendi."
+      }
     },
     {
       "id": "s6",
       "metin": "Yirmi sekiz yaşında ADPKD tanılı erkek hasta, ailesinde 42 yaşında kardeşinin subaraknoid kanama (SAK) geçirdiği öğreniliyor. Hasta nöroşirürji tarafından değerlendirilmek isteniyor.\n\nBu hastada intrakraniyal anevrizma (İKA) tarama stratejisi ve risk düzeyi hakkında en doğru yaklaşım hangisidir?",
       "secenekler": {
         "A": "ADPKD hastalarında İKA riski genel popülasyonla aynıdır, rutin tarama gerekmez.",
-        "B": "Ailesinde İKA veya SAK öyküsü olan ADPKD hastalarında risk %25'e kadar çıkar; bu yüksek riskli grupta MRA (Manyetik Rezonans Anjiyografi) ile tarama endikedir.",
+        "B": "Ailesinde intrakraniyal anevrizma, subaraknoid kanama ya da açıklanamayan ani ölüm öyküsü — özellikle birinci derece akrabada — bulunan ADPKD hastaları tarama endikasyonu taşır; tarama yöntemi gadolinyum verilmeden yapılan time-of-flight MR anjiyografidir.",
         "C": "İKA taraması yalnızca semptomatik (baş ağrısı, görme bozukluğu olan) ADPKD hastalarında yapılmalıdır, asemptomatik yüksek riskli hastalarda gerekmez.",
         "D": "ADPKD'de İKA prevalansı genel popülasyondan düşüktür, bu nedenle aile öyküsü olsa dahi tarama önerilmez.",
         "E": "İKA taraması için BT anjiyografi, MRA'ya kıyasla tercih edilen standart yöntemdir çünkü kontrast gerektirmez."
       },
       "dogru": "B",
-      "aciklama_kisa": "Ailede İKA/SAK öyküsü olan ADPKD hastalarında risk %25'e çıkar (genel ADPKD popülasyonunda %9-12). Bu yüksek riskli grupta MRA ile tarama endikedir — İKA, ADPKD'nin en mortal komplikasyonudur.",
-      "aciklama_detay": "İntrakraniyal anevrizmalar (İKA), ADPKD'nin en mortal komplikasyonudur. Genel popülasyona göre risk yaklaşık 4-5 kat artmıştır (ADPKD'de genel prevalans %9-12). Ancak ailesinde İKA veya subaraknoid kanama (SAK) öyküsü olan hastalarda bu risk belirgin şekilde daha yüksektir ve %25'e kadar çıkabilir. Bu yüksek riskli alt grupta (pozitif aile öyküsü), MRA (Manyetik Rezonans Anjiyografi) ile tarama açıkça endikedir — kontrast gerektirmeyen, non-invaziv bir görüntüleme yöntemi olarak İKA taramasında standart tercih MRA'dır (BT anjiyografi kontrast ve radyasyon gerektirdiğinden, tekrarlayan taramalar için MRA daha uygun kabul edilir). Bu hastada 28 yaşında olması ve kardeşinde genç yaşta (42) SAK öyküsü bulunması, onu yüksek riskli kategoriye sokar ve MRA taraması önerilmelidir.",
+      "aciklama_kisa": "Ailede intrakraniyal anevrizma, subaraknoid kanama ya da açıklanamayan ani ölüm öyküsü — özellikle birinci derece akrabada — tarama endikasyonudur. Yöntem, gadolinyum verilmeden yapılan time-of-flight MR anjiyografidir; yüksek çözünürlüklü BT anjiyografi alternatiftir.",
+      "aciklama_detay": "ADPKD'de intrakraniyal anevrizma (İKA) en ciddi ekstrarenal komplikasyonlardan biridir. Kaydın verdiği ölçülmüş sıklık şudur: daha önce İKA öyküsü olmayan hastalarda yapılan presemptomatik MR anjiyografide 812 kişinin 75'inde (yaklaşık %9) anevrizma saptanmıştır; bunların çoğu küçüktür — ortanca çap 4 mm (dağılım 2-12 mm) — ve %88'i ön dolaşımdadır.\nDeğiştirilemeyen risk etkenleri: kişinin kendi serebral anevrizma ya da subaraknoid kanama öyküsü, ailede serebral anevrizma ya da subaraknoid kanama öyküsü, kadın cinsiyet, ileri yaş, Fin ya da Japon kökeni. Değiştirilebilir etkenler: sigara, hipertansiyon, aşırı alkol tüketimi.\nKayıt şu hastalarda taramayı önerir: subaraknoid kanama öyküsü olanlar; ailede intrakraniyal anevrizma, subaraknoid kanama ya da açıklanamayan ani ölüm öyküsü olanlar (özellikle birinci derece akrabada); hemodinamik dengesizlik olasılığı taşıyan büyük elektif cerrahi geçirecekler; rüptür sonucu bilinç kaybının yüksek risk yaratacağı mesleklerde çalışanlar (otobüs şoförü gibi).\nYöntem: gadolinyum verilmeden yapılan time-of-flight MR anjiyografi tarama yöntemi olmalıdır; yüksek çözünürlüklü BT anjiyografi alternatif olabilir. Yüksek riskli bir kişide tarama negatifse yeniden tarama zamanlaması risk etkenlerine göre 5-10 yılda bir olacak şekilde bireyselleştirilir. Tarama endike olan ya da düşünülen kadınlarda İKA taraması gebelikten önce konuşulmalıdır. Bu hastada 28 yaşında olması ve kardeşinde 42 yaşında subaraknoid kanama öyküsü bulunması onu tarama endikasyonu olan gruba sokar.",
       "secenekAciklamalari": {
-        "A": "YANLIS — ADPKD'de İKA riski genel popülasyona göre 4-5 kat ARTMIŞTIR, aynı değildir.",
-        "B": "DOGRU — Aile öyküsü pozitif → risk %25 → MRA taraması endike.",
-        "C": "YANLIS — Yüksek riskli (aile öyküsü pozitif) hastalarda tarama ASEMPTOMATİK dönemde de endikedir; semptom beklemek anevrizma rüptürü riskini artırır.",
-        "D": "YANLIS — ADPKD'de İKA prevalansı genel popülasyondan DÜŞÜK değil YÜKSEKTİR (%9-12 vs genel popülasyonda ~%2-3).",
-        "E": "YANLIS — MRA, kontrast gerektirmeyen (veya minimal) ve radyasyon içermeyen özelliğiyle İKA taramasında tercih edilen standart yöntemdir; BT anjiyografi radyasyon+kontrast içerir ve tekrarlayan taramalar için daha az uygundur."
+        "A": "YANLIŞ — Kayda göre presemptomatik MR anjiyografide ADPKD hastalarının yaklaşık %9'unda anevrizma saptanmıştır ve ailede anevrizma/subaraknoid kanama öyküsü tanımlanmış bir risk etkenidir; risk genel popülasyonla aynı değildir.",
+        "B": "DOĞRU — Ailede anevrizma, subaraknoid kanama ya da açıklanamayan ani ölüm öyküsü tarama endikasyonudur; yöntem gadolinyumsuz time-of-flight MR anjiyografidir.",
+        "C": "YANLIŞ — Yüksek riskli (aile öyküsü pozitif) hastalarda tarama ASEMPTOMATİK dönemde de endikedir; semptom beklemek anevrizma rüptürü riskini artırır.",
+        "D": "YANLIŞ — Kayıt ADPKD'de anevrizma sıklığını presemptomatik taramada yaklaşık %9 olarak verir ve aile öyküsünü tarama endikasyonu sayar; prevalans düşük değildir.",
+        "E": "YANLIŞ — Kayıt tarama yöntemi olarak gadolinyum verilmeden yapılan time-of-flight MR anjiyografiyi belirtir; yüksek çözünürlüklü BT anjiyografi ancak alternatiftir, tercih edilen standart değildir."
       },
       "etiketler": [
         "İntrakraniyal Anevrizma",
@@ -182,7 +207,12 @@
         "Ekstrarenal Komplikasyon"
       ],
       "zorluk": "orta",
-      "kaynak": "Pirson Y. Adv Chronic Kidney Dis 2010; Bergmann et al. Nat Rev Dis Primers 2018"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Bennett WM & Torres VE, UpToDate — ADPKD: Extrarenal manifestations (son guncelleme 11 Haziran 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Bennett WM & Torres VE, UpToDate — ADPKD: Extrarenal manifestations (son guncelleme 11 Haziran 2025)",
+        "yontem": "Setteki 'aile oykusu varsa risk %25'e cikar' ve '%9-12 genel ADPKD prevalansi' sayilari Drive kayitlarinda YOK — cikarildi. UpToDate'in verdigi olculmus deger: onceden anevrizma oykusu olmayanlarda yapilan presemptomatik MRA'da 812 kisinin 75'inde (yaklasik %9) anevrizma; cogu kucuk, ortanca cap 4 mm (2-12 mm), %88'i on dolasimda. Tarama endikasyonlari UpToDate'ten, yontem KDIGO'dan birebir alindi: 'Time-of-flight magnetic resonance angiography WITHOUT gadolinium enhancement should be the method of screening'; yuksek resolusyonlu BT anjiyografi alternatif; negatif taramada yeniden tarama 5-10 yilda bir, riske gore bireysellestirilir."
+      }
     },
     {
       "id": "s7",
@@ -190,19 +220,19 @@
       "secenekler": {
         "A": "Bu hasta 40-59 yaş grubunda değerlendirilmelidir ve her iki böbrekte ayrı ayrı en az 2 kist gerektiğinden tanı doğrulanamaz.",
         "B": "Tanı için mutlaka her iki böbrekte eşit sayıda kist bulunması gerekir, asimetrik dağılım tanıyı dışlar.",
-        "C": "15-39 yaş arası için kriter, iki böbrekte (tek veya çift taraflı) TOPLAM en az 3 kist bulunmasıdır; bu hastada toplam 3 kist mevcut olduğundan (dağılımdan bağımsız) tanı DOĞRULANIR.",
+        "C": "Otuz-39 yaş bandı için ölçüt, iki böbrekte (tek ya da çift taraflı dağılımda) TOPLAM en az 3 kist bulunmasıdır; bu hastada toplam 3 kist mevcut olduğundan dağılımdan bağımsız olarak tanı DOĞRULANIR.",
         "D": "35 yaşında yalnızca 3 kist bulunması, yaşa göre çok düşük bir sayı olduğundan hastalığı kesin olarak dışlar.",
         "E": "Pei-Ravine kriterleri yalnızca aile öyküsü olmayan hastalarda kullanılır."
       },
       "dogru": "C",
-      "aciklama_kisa": "15-39 yaş grubunda kriter: iki böbrekte TOPLAM en az 3 kist (tek veya çift taraflı dağılım fark etmez). Bu hastada toplam 3 kist var → tanı doğrulanır.",
-      "aciklama_detay": "Pei-Ravine tanı kriterleri, pozitif aile öyküsü olan bireylerde yaşa göre modifiye edilmiş kist sayısı eşiklerini tanımlar: 15-39 yaş arasında, iki böbrekte (tek veya çift taraflı dağılımda) TOPLAM en az 3 kist bulunması tanıyı doğrular. Bu hastada sağ böbrekte 2, sol böbrekte 1 olmak üzere toplam 3 kist saptanmıştır — dağılımın asimetrik olması (2+1) kriteri geçersiz kılmaz, önemli olan toplam sayıdır ve bu kriter karşılanmaktadır. 40-59 yaş grubu için kriter farklıdır: her iki böbrekte AYRI AYRI en az 2'şer kist (toplam ≥4) gerekir — ancak bu hasta 35 yaşında olduğundan 15-39 yaş kriterine tabidir.",
+      "aciklama_kisa": "Pozitif aile öyküsü olan 30-39 yaş bandında ölçüt, iki böbrekte TOPLAM en az 3 kist bulunmasıdır (dağılım fark etmez). Bu hastada toplam 3 kist var → tanı doğrulanır.",
+      "aciklama_detay": "Ultrasonografi temelli tanı ölçütleri, pozitif aile öyküsü olan bireylerde yaşa göre değişen kist sayısı eşikleri tanımlar. Kaydın tablosu şöyledir:\n• Doğrulama — 15-29 yaş: iki böbrekte toplam ≥3 kist. 30-39 yaş: iki böbrekte toplam ≥3 kist. 40-59 yaş: her bir böbrekte ayrı ayrı ≥2 kist.\n• 60 yaş ve üzeri: her bir böbrekte 4 ya da daha fazla kist tanıyı doğrular; 1 ya da daha az kist tanıyı dışlar.\nTablo ayrıca ailedeki gen tipine (PKD1, PKD2 ya da bilinmeyen) göre ayrıştırılmıştır ve her hücre için pozitif prediktif değer ile duyarlılık verir; 15-29 yaş bandında toplam ≥3 kist ölçütü için pozitif prediktif değer %100, duyarlılık %94,3 olarak bildirilmiştir.\nBu hastada sağ böbrekte 2, sol böbrekte 1 olmak üzere toplam 3 kist saptanmıştır. Hasta 35 yaşında olduğu için 30-39 yaş bandına girer ve bu bantta ölçüt toplam kist sayısına dayanır — dağılımın asimetrik olması (2+1) ölçütü geçersiz kılmaz. Kırk yaş ve üzerinde ölçüt değişir: 40-59 yaş için her iki böbrekte AYRI AYRI en az 2'şer kist gerekir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Hasta 35 yaşında olup 15-39 yaş grubuna girer, 40-59 yaş kriteri (her böbrekte ayrı ≥2) burada uygulanmaz.",
-        "B": "YANLIS — Kriter TOPLAM kist sayısına dayanır, her böbrekte eşit dağılım şartı yoktur (15-39 yaş grubu için).",
-        "C": "DOGRU — 15-39 yaş: toplam ≥3 kist (dağılımdan bağımsız) yeterlidir; bu hastada kriter karşılanmıştır.",
-        "D": "YANLIS — Tam tersine, bu yaş grubunda 3 kist tanı için YETERLİDİR, dışlayıcı değildir.",
-        "E": "YANLIS — Pei-Ravine kriterleri özellikle POZİTİF aile öyküsü olan bireyler için geliştirilmiştir; aile öyküsü olmayanlarda farklı bir yaklaşım (≥10 kist/böbrek + hepatomegali) kullanılır."
+        "A": "YANLIŞ — Hasta 35 yaşındadır ve 30-39 yaş bandına girer; her böbrekte ayrı ayrı ≥2 kist ölçütü 40-59 yaş bandına aittir.",
+        "B": "YANLIŞ — Ölçüt 30-39 yaş bandında TOPLAM kist sayısına dayanır; her böbrekte eşit dağılım şartı yoktur.",
+        "C": "DOĞRU — 30-39 yaş bandında iki böbrekte toplam ≥3 kist (dağılımdan bağımsız) yeterlidir; bu hastada ölçüt karşılanmıştır.",
+        "D": "YANLIŞ — Tam tersine, bu yaş grubunda 3 kist tanı için YETERLİDİR, dışlayıcı değildir.",
+        "E": "YANLIŞ — Pei-Ravine kriterleri özellikle POZİTİF aile öyküsü olan bireyler için geliştirilmiştir; aile öyküsü olmayanlarda farklı bir yaklaşım (≥10 kist/böbrek + hepatomegali) kullanılır."
       },
       "etiketler": [
         "Pei-Ravine Kriterleri",
@@ -212,7 +242,12 @@
         "Kist Sayısı"
       ],
       "zorluk": "orta",
-      "kaynak": "Pei et al. J Am Soc Nephrol 2009 (Pei-Ravine criteria)"
+      "kaynak": "Torres VE & Bennett WM, UpToDate — Autosomal dominant polycystic kidney disease (ADPKD) in adults: Epidemiology, clinical presentation, and diagnosis (son guncelleme 31 Temmuz 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE & Bennett WM, UpToDate — Autosomal dominant polycystic kidney disease (ADPKD) in adults: Epidemiology, clinical presentation, and diagnosis (son guncelleme 31 Temmuz 2025)",
+        "yontem": "UpToDate Tablo 1 ('Ultrasound-based criteria for diagnosis and exclusion of ADPKD among patients with a positive family history') birebir okundu: dogrulama icin 15-29 yas toplam >=3 kist, 30-39 yas toplam >=3 kist, 40-59 yas her bobrekte >=2 kist; 60 yas ve ustunde her bobrekte >=4 kist taniyi dogrular, <=1 kist dislar. Tablo ayrica aile oykusunun gen tipine (PKD1 / PKD2 / bilinmeyen) gore ayristirilmistir ve pozitif prediktif deger ile duyarlilik degerlerini verir. Setteki '15-39' tek bant kaydin iki ayri bandina (15-29 ve 30-39) cevrildi; 35 yasindaki hasta icin esik degismiyor, dogru harf (C) korundu."
+      }
     },
     {
       "id": "s8",
@@ -226,13 +261,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Mayo MIC 1C/1D/1E = hızlı progresyon gösteren yüksek riskli grup, Tolvaptan'ın temel endikasyon grubudur. eGFR ≥25 mL/dk/1.73m² koşulunu karşılıyorsa (bu hastada 48) tedavi başlanabilir.",
-      "aciklama_detay": "Mayo Imaging Classification (MIC), hastanın yaşı, boy uzunluğu ve MR/CT ile hesaplanan Toplam Böbrek Hacmi (htTKV) kullanılarak hastaları yıllık tahmini böbrek büyüme hızlarına göre 1A'dan 1E'ye kadar sınıflara ayırır. Sınıf 1A ve 1B yavaş ilerleyen ve SDBY riski düşük hastalığı gösterirken; Sınıf 1C, 1D ve 1E hızlı progresyon gösteren (rapid progressor), yüksek riskli hastaları tanımlar ve bu grup Tolvaptan tedavisinin temel endikasyon grubunu oluşturur. Tolvaptan başlama kriterleri arasında hızlı progresyon (Mayo MIC 1C-1E) ve eGFR ≥25 mL/dk/1.73m² (sıklıkla ≤55 yaş) bulunur. Bu hastada MIC sınıf 1D (yüksek riskli grup) ve eGFR 48 mL/dk/1.73m² (eşiğin üzerinde) olduğundan, Tolvaptan tedavisi için uygun bir aday olarak değerlendirilmelidir — tabii ki hepatotoksisite riski açısından kontrendikasyonların (aktif karaciğer hastalığı vb.) dışlanması ve REMS protokolü kapsamında yakın izlem şartıyla.",
+      "aciklama_detay": "Mayo Imaging Classification (MIC), hastanın yaşı, boy uzunluğu ve MR/CT ile hesaplanan Toplam Böbrek Hacmi (htTKV) kullanılarak hastaları yıllık tahmini böbrek büyüme hızlarına göre 1A'dan 1E'ye kadar sınıflara ayırır. Sınıf 1A ve 1B yavaş ilerleyen hastalığı gösterir (PROPKD 0-3 ile birlikte); bu hastaların 65 yaşından önce böbrek yetmezliğine girmesi beklenmez ve 2-3 yılda bir izlenirler. Sınıf 1C, 1D ve 1E ise hızlı progresyon gösteren (PROPKD 7-9), 62 yaşından önce böbrek yetmezliği riski taşıyan hastaları tanımlar ve bu grup Tolvaptan tedavisinin temel endikasyon grubunu oluşturur. KDIGO 2025, hızlı ilerleyici hastalık riski taşıyan ve eGFR'si ≥25 mL/dk/1.73 m² olan erişkinlerde tolvaptan başlanmasını önerir; risk öngörüsünde birincil yöntem olarak — tercihen MR'a dayanan — Mayo Imaging Classification'ı önerir. Üç-beş yıllık çoklu ölçümle gösterilen eGFR düşüşü ya da 6'nın üzerinde bir PROPKD skoru da hızlı progresyon riski lehine kanıt sağlayabilir. Başlangıçta eGFR'nin 25 mL/dk/1.73 m²'nin altında olması göreli kontrendikasyon sayılır. Bu hastada MIC sınıf 1D (yüksek riskli grup) ve eGFR 48 mL/dk/1.73m² (eşiğin üzerinde) olduğundan, Tolvaptan tedavisi için uygun bir aday olarak değerlendirilmelidir — tabii ki hepatotoksisite riski açısından kontrendikasyonların (aktif karaciğer hastalığı vb.) dışlanması ve REMS protokolü kapsamında yakın izlem şartıyla.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Sınıf 1D, tam tersine hızlı progresyon gösteren YÜKSEK riskli gruptur (1A/1B düşük risk, 1C-1E yüksek risk).",
-        "B": "YANLIS — Tam tersine, bu eGFR düzeyi (48 mL/dk) Tolvaptan başlama eşiğinin (≥25 mL/dk) üzerinde ve tedaviye uygundur; kontrendikasyon değildir.",
-        "C": "YANLIS — Mayo Imaging Classification yaşa göre ayarlanmış bir formül kullanır ve geniş bir yaş aralığında (genellikle 15-40'lı yaşlarda en güvenilir) uygulanabilir, yalnızca 60 yaş üzeri ile sınırlı değildir.",
-        "D": "DOGRU — 1D = yüksek risk/hızlı progresyon; eGFR eşiği (≥25) karşılanıyor → Tolvaptan endikasyonu.",
-        "E": "YANLIS — Mayo Imaging Classification ve PROPKD skoru birbirini TAMAMLAYAN, farklı veri türlerine (görüntüleme vs klinik+genetik) dayanan iki ayrı araçtır; biri diğerinin yerini almamıştır."
+        "A": "YANLIŞ — Sınıf 1D, tam tersine hızlı progresyon gösteren YÜKSEK riskli gruptur (1A/1B düşük risk, 1C-1E yüksek risk).",
+        "B": "YANLIŞ — Tam tersine, bu eGFR düzeyi (48 mL/dk) Tolvaptan başlama eşiğinin (≥25 mL/dk) üzerinde ve tedaviye uygundur; kontrendikasyon değildir.",
+        "C": "YANLIŞ — Mayo Imaging Classification yaşa ve boya göre ayarlanmış toplam böbrek hacmine dayanır ve kayıtta 20-80 yaş aralığını kapsayan eğrilerle sunulur; yalnızca 60 yaş üzeri ile sınırlı değildir.",
+        "D": "DOĞRU — 1D = yüksek risk/hızlı progresyon; eGFR eşiği (≥25) karşılanıyor → Tolvaptan endikasyonu.",
+        "E": "YANLIŞ — Mayo Imaging Classification ve PROPKD skoru birbirini TAMAMLAYAN, farklı veri türlerine (görüntüleme vs klinik+genetik) dayanan iki ayrı araçtır; biri diğerinin yerini almamıştır."
       },
       "etiketler": [
         "Mayo Imaging Classification",
@@ -242,7 +277,12 @@
         "Risk Stratifikasyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "Irazabal et al. J Am Soc Nephrol 2015 (Mayo Classification); Torres et al. N Engl J Med 2017 (REPRISE)"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+        "yontem": "KDIGO 2025 birebir: 'We recommend initiating tolvaptan treatment in adults with ADPKD with an eGFR >=25 ml/min/1.73 m2 who are at risk for rapidly progressive disease' ve 'We advise using the MIC, ideally based on MRI, as the primary method for risk prediction'; PROPKD skoru >6 de hizli progresyon lehine kanit sayilir; baslangicta eGFR <25 goreli kontrendikasyondur. Ren Fail sekil basligi: yavas progresyon MIC 1A/1B ve PROPKD 0-3, hizli progresyon MIC 1C/1D/1E ve PROPKD 7-9; yavas progresyonlular 65 yas oncesi bobrek yetmezligine girmesi beklenmeyen, 2-3 yilda bir izlenen grup, hizli progresyonlular 62 yas oncesi risk tasiyor. Setteki 'siklikla <=55 yas' kosulu kayitta YOK, cikarildi."
+      }
     },
     {
       "id": "s9",
@@ -255,14 +295,14 @@
         "E": "En sınırlayıcı risk idiosenkrazik hepatotoksisitedir; REMS protokolü gereğince transaminaz değerleri ilk 18 ay boyunca HER AY rutin kontrol edilmelidir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Tolvaptan'ın en sınırlayıcı riski idiosenkrazik hepatotoksisitedir. REMS protokolü gereği transaminazlar ilk 18 ay boyunca HER AY kontrol edilmelidir — bu, ilacın güvenli kullanımının olmazsa olmaz şartıdır.",
-      "aciklama_detay": "Tolvaptan'ın akuaretik etkilerine bağlı olarak masif poliüri, noktüri ve polidipsi en sık görülen (beklenen, mekanizmayla uyumlu) yan etkilerdir ve genellikle tolere edilebilir. Ancak ilacın kullanımındaki EN SINIRLAYICI ve potansiyel olarak ciddi risk idiosenkrazik hepatotoksisitedir — bazı hastalarda öngörülemeyen, ciddi karaciğer hasarına yol açabilir. Bu risk nedeniyle, Tolvaptan reçetelenmesi FDA'nın REMS (Risk Evaluation and Mitigation Strategy) programı kapsamında sıkı izlem gerektirir: hastaların transaminaz (ALT/AST) değerleri REMS protokolleri gereğince İLK 18 AY BOYUNCA HER AY rutin kontrol edilmelidir. Bu yoğun izlem programı, ilacın TEMPO 3:4 çalışmasında görülen ciddi karaciğer hasarı vakaları sonrası getirilmiş bir güvenlik önlemidir ve tedaviye devam edebilmenin zorunlu bir şartıdır.",
+      "aciklama_kisa": "Tolvaptan'ın en sınırlayıcı riski idiosenkrazik hepatotoksisitedir. Karaciğer fonksiyon testlerinin sık izlenmesi zorunludur: ilk 18 ay boyunca HER AY, sonrasında ilaç kesilene kadar ÜÇ AYDA BİR.",
+      "aciklama_detay": "Tolvaptan'ın akuaretik etkilerine bağlı olarak masif poliüri, noktüri ve polidipsi en sık görülen (beklenen, mekanizmayla uyumlu) yan etkilerdir ve genellikle tolere edilebilir. Ancak ilacın kullanımındaki EN SINIRLAYICI ve potansiyel olarak ciddi risk idiosenkrazik hepatotoksisitedir — bazı hastalarda öngörülemeyen, ciddi karaciğer hasarına yol açabilir. Bu risk nedeniyle, Tolvaptan reçetelenmesi FDA'nın REMS (Risk Evaluation and Mitigation Strategy) programı kapsamında sıkı izlem gerektirir: kayda göre karaciğer fonksiyon testlerinin sık izlenmesi zorunludur — İLK 18 AY BOYUNCA HER AY, sonrasında ilaç kesilene kadar ÜÇ AYDA BİR. Kayıt, normalin üst sınırının üç katını aşan alanin transaminaz yükselmelerinin en sık tedavinin ilk 18 ayında ortaya çıktığını ve tolvaptan kesildikten sonra 1-4 ay içinde gerilediğini belirtir. Bu yoğun izlem programı tedaviye devam edebilmenin zorunlu bir şartıdır. Karaciğer enzimlerinde artış görülmesi, kayda göre tolvaptan dozunun azaltılması ya da ilacın geçici olarak kesilmesi için bir gerekçedir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Nefrotoksisite Tolvaptan'ın tanımlanan en sınırlayıcı riski değildir; asıl endişe hepatotoksisitedir.",
-        "B": "YANLIS — Pankreatit, Tolvaptan'ın tanımlanan en sınırlayıcı yan etkisi değildir; asıl odak karaciğerdir.",
-        "C": "YANLIS — Kemik iliği süpresyonu Tolvaptan'ın bilinen bir yan etkisi değildir.",
-        "D": "YANLIS — Tam tersine, hepatotoksisite ciddi ve iyi belgelenmiş bir risktir; bu nedenle özel bir REMS izlem programı zorunlu kılınmıştır.",
-        "E": "DOGRU — İdiosenkrazik hepatotoksisite = en sınırlayıcı risk; ilk 18 ay aylık transaminaz takibi (REMS)."
+        "A": "YANLIŞ — Nefrotoksisite Tolvaptan'ın tanımlanan en sınırlayıcı riski değildir; asıl endişe hepatotoksisitedir.",
+        "B": "YANLIŞ — Pankreatit, Tolvaptan'ın tanımlanan en sınırlayıcı yan etkisi değildir; asıl odak karaciğerdir.",
+        "C": "YANLIŞ — Kemik iliği süpresyonu Tolvaptan'ın bilinen bir yan etkisi değildir.",
+        "D": "YANLIŞ — Tam tersine, hepatotoksisite ciddi ve iyi belgelenmiş bir risktir; bu nedenle özel bir REMS izlem programı zorunlu kılınmıştır.",
+        "E": "DOĞRU — İdiosenkrazik hepatotoksisite en sınırlayıcı risktir; karaciğer fonksiyon testleri ilk 18 ay her ay, sonrasında ilaç kesilene kadar üç ayda bir izlenir."
       },
       "etiketler": [
         "Tolvaptan",
@@ -272,27 +312,32 @@
         "İlaç Güvenliği"
       ],
       "zorluk": "orta",
-      "kaynak": "Torres et al. N Engl J Med 2012 (TEMPO 3:4); FDA REMS — Tolvaptan (Jynarque) Prescribing Information"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+        "yontem": "KDIGO 2025 birebir: alanin transaminaz yuksekligi (normalin ust sinirinin 3 katinin uzerinde) en sik tedavinin ILK 18 AYINDA ortaya cikar ve tolvaptan kesildikten sonra 1-4 ay icinde geri doner; 'Frequent monitoring (MONTHLY FOR THE FIRST 18 MONTHS, and then EVERY 3 MONTHS until drug discontinuation) of LFTs is mandatory'. Setteki 'ilk 18 ay her ay' dogru ama eksikti — kaydin 18 aydan sonraki 3 aylik izlemi eklendi."
+      }
     },
     {
       "id": "s10",
-      "metin": "ADPKD ve devasa polikistik karaciğer hastalığı (PLD) olan bir hastada somatostatin analogu (lanreotid) tedavisi tartışılıyor. Hasta ve ailesi, bu tedavinin böbrek fonksiyonunu da koruyup korumayacağını soruyor.\n\nALADIN ve DIPAK 1 çalışmalarının sonuçlarına dayanarak en doğru danışmanlık hangisidir?",
+      "metin": "ADPKD ve devasa polikistik karaciğer hastalığı (PLD) olan bir hastada somatostatin analogu (lanreotid) tedavisi tartışılıyor. Hasta ve ailesi, bu tedavinin böbrek fonksiyonunu da koruyup korumayacağını soruyor.\n\nKDIGO 2025 ADPKD kılavuzunun somatostatin analogları için verdiği öneriye dayanarak en doğru danışmanlık hangisidir?",
       "secenekler": {
-        "A": "Somatostatin analogları TKV ve özellikle Polikistik Karaciğer Hacmini (TLV) durdurduğunu göstermiştir ancak uzun vadeli böbrek fonksiyon (eGFR) düşüşünü iyileştirmedikleri tespit edilmiştir; bu nedenle böbrek progresyonunu durdurmak için rutin önerilmezler, ancak ağır mekanik karaciğer semptomlarında seçilmiş cerrahi ile birlikte kullanılabilirler.",
+        "A": "Somatostatin analogları yalnızca eGFR düşüşünü yavaşlatmak amacıyla reçetelenmemelidir; ancak ileri derecede büyümüş böbreklere bağlı ağır belirtileri olan ve daha iyi bir seçeneği bulunmayan hastalarda, böbrek kistlerinin büyüme hızını azaltmak için kullanımları düşünülebilir.",
         "B": "Somatostatin analogları hem TKV/TLV büyümesini durdurur hem de uzun vadeli eGFR düşüşünü anlamlı şekilde iyileştirir; bu nedenle böbrek koruyucu birinci basamak tedavi olarak önerilir.",
         "C": "Somatostatin analoglarının ADPKD'de hiçbir kanıtlanmış etkisi yoktur, TKV veya TLV üzerinde herhangi bir fayda göstermemiştir.",
         "D": "Somatostatin analogları yalnızca böbrek fonksiyonunu korur, karaciğer kist hacmi üzerinde etkisi yoktur.",
         "E": "Somatostatin analogları Tolvaptan'ın tam bir alternatifidir ve aynı endikasyon grubunda birinci basamak olarak kullanılabilir."
       },
       "dogru": "A",
-      "aciklama_kisa": "ALADIN/DIPAK 1: somatostatin analogları TKV ve özellikle TLV (karaciğer kist hacmi) büyümesini durdurur AMA uzun vadeli eGFR düşüşünü iyileştirmez — böbrek progresyonu için rutin önerilmez; ağır PLD semptomlarında seçilmiş cerrahi ile birlikte kullanılabilir.",
-      "aciklama_detay": "Somatostatin Analogları (Oktreotid/Lanreotid), cAMP sentezini inhibe ederek etki gösterirler. Büyük klinik çalışmalar (ALADIN, DIPAK 1), bu ajanların Toplam Böbrek Hacmi (TKV) ve ÖZELLİKLE Polikistik Karaciğer Hacmi (TLV) büyümesini durdurduğunu göstermiştir — karaciğer kistleri üzerindeki etkisi böbrekten daha belirgindir. Ancak aynı çalışmalar, uzun vadeli böbrek fonksiyon (eGFR) düşüşünü İYİLEŞTİRMEDİKLERİNİ tespit etmiştir — yani hacim küçülse/büyüme yavaşlasa da bu, klinik olarak anlamlı bir böbrek fonksiyonu koruma faydasına dönüşmemiştir. Dolayısıyla böbrek progresyonunu durdurmak amacıyla RUTİN olarak önerilmezler (Tolvaptan'ın aksine, ki o hem TKV hem eGFR üzerinde kanıtlanmış fayda göstermiştir). Ancak ADPLD'si olan veya devasa karaciğer kist kütlesine bağlı ağır mekanik semptomları (nefes darlığı, erken doyma gibi) olan refrakter vakalarda, seçilmiş cerrahi yöntemlerle (kist fenestrasyonu, rezeksiyon) birlikte kullanılabilirler — bu, spesifik olarak karaciğer semptomlarını hedefleyen bir yaklaşımdır, böbrek koruyucu bir strateji değildir.",
+      "aciklama_kisa": "KDIGO 2025: somatostatin analogları YALNIZCA eGFR düşüşünü yavaşlatmak amacıyla reçetelenmemelidir; ileri derecede büyümüş böbreklere bağlı ağır belirtisi olan ve daha iyi seçeneği bulunmayan hastalarda kist büyüme hızını azaltmak için kullanımları düşünülebilir.",
+      "aciklama_detay": "Somatostatin analogları (oktreotid, lanreotid) hücre içi cAMP üretimini azaltarak etki gösterir ve ADPKD'de randomize çalışmalarda denenmiştir. KDIGO 2025 bu kanıtı şöyle özetler: somatostatin analogları yalnızca eGFR düşüşünü yavaşlatmak amacıyla reçetelenmemelidir; buna karşılık ileri derecede büyümüş böbreklere bağlı ağır belirtileri olan ve daha iyi bir seçeneği bulunmayan kişilerde, böbrek kistlerinin büyüme hızını azaltmak amacıyla kullanımları düşünülebilir. Yani hacim üzerindeki etki ile böbrek fonksiyonunun korunması aynı şey değildir: hacim artışı yavaşlasa bile bu, eGFR düşüşünü yavaşlatan klinik bir faydaya dönüşmemiştir. Tolvaptan bu açıdan farklıdır — kılavuz, hızlı ilerleyici hastalık riski taşıyan ve eGFR'si ≥25 mL/dk/1.73 m² olan erişkinlerde tolvaptan başlanmasını önerir. Aynı bölümde kılavuz, metforminin hastalık ilerlemesini yavaşlatmak için kullanılmamasını, statinlerin de bu amaçla kullanılmamasını önerir ve SGLT2 inhibitörlerinin bu amaçla kullanılmamasını da önermektedir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — TKV/TLV durdurur ama eGFR faydası yok → rutin önerilmez; ağır PLD'de cerrahi ile kombine kullanılabilir.",
-        "B": "YANLIS — eGFR düşüşünü İYİLEŞTİRMEDİKLERİ açıkça gösterilmiştir; böbrek koruyucu birinci basamak tedavi değildirler.",
-        "C": "YANLIS — TKV ve özellikle TLV üzerinde kanıtlanmış bir etki GÖSTERMİŞLERDİR; tamamen etkisiz değildirler, sınırlılık eGFR faydasının olmamasıdır.",
-        "D": "YANLIS — Tam tersine, etkisi ÖZELLİKLE karaciğer kist hacmi (TLV) üzerinde daha belirgindir, yalnızca böbrekle sınırlı değildir.",
-        "E": "YANLIS — Somatostatin analogları Tolvaptan'ın tam alternatifi değildir; Tolvaptan böbrek progresyonu için kanıtlanmış birinci basamak iken somatostatin analogları bu endikasyonda rutin önerilmez, farklı bir role (özellikle karaciğer semptom yönetimi) sahiptir."
+        "A": "DOĞRU — Yalnızca eGFR düşüşünü yavaşlatmak için reçetelenmez; ileri derecede büyümüş böbreklere bağlı ağır belirtisi olan ve başka seçeneği bulunmayan hastada kist büyüme hızını azaltmak için düşünülebilir.",
+        "B": "YANLIŞ — eGFR düşüşünü İYİLEŞTİRMEDİKLERİ açıkça gösterilmiştir; böbrek koruyucu birinci basamak tedavi değildirler.",
+        "C": "YANLIŞ — Kayıt bu ajanların kist büyüme hızını azaltabileceğini kabul eder ve seçilmiş hastalarda kullanımlarını düşünülebilir sayar; tamamen etkisiz değildirler. Sınırlılık, eGFR düşüşü üzerinde gösterilmiş bir fayda bulunmamasıdır.",
+        "D": "YANLIŞ — Kayıt bu ajanların yerini böbrek kistlerinin büyüme hızını azaltmak olarak tanımlar ve yalnızca eGFR düşüşünü yavaşlatmak amacıyla reçetelenmemelerini ister; etkileri böbrekle sınırlı değildir denemez, tersine böbrek fonksiyonunu koruduğu gösterilmemiştir.",
+        "E": "YANLIŞ — Somatostatin analogları Tolvaptan'ın tam alternatifi değildir; Tolvaptan böbrek progresyonu için kanıtlanmış birinci basamak iken somatostatin analogları bu endikasyonda rutin önerilmez, farklı bir role (özellikle karaciğer semptom yönetimi) sahiptir."
       },
       "etiketler": [
         "Somatostatin Analogları",
@@ -302,7 +347,12 @@
         "Böbrek Koruyucu Tedavi"
       ],
       "zorluk": "zor",
-      "kaynak": "Meijer et al. JAMA 2018 (DIPAK-1); Caroli et al. Lancet 2013 (ALADIN)"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+        "yontem": "KDIGO 2025 birebir: 'Somatostatin analogues should not be prescribed for the sole purpose of slowing eGFR decline, but their use can be CONSIDERED in people with SEVERE SYMPTOMS DUE TO MASSIVELY ENLARGED KIDNEYS, to lower the growth rate of kidney cysts when no better options are available.' Setin dayandirdigi ALADIN ve DIPAK-1 calismalarinin kendileri Drive'da YOK; iddia bu iki calismaya degil, onlari ozetleyen kilavuza baglandi ve kilavuzun kendi cercevesi kullanildi (karaciger degil, ileri derecede buyumus BOBREKLER; cerrahiyle kombinasyon kayitta yok)."
+      }
     },
     {
       "id": "s11",
@@ -315,14 +365,14 @@
         "E": "Poliüriyi azaltacağı için ilk basamakta tiyazid diüretik başlamak"
       },
       "dogru": "C",
-      "aciklama_kisa": "Elli yaş altı, eGFR >60 olan ADPKD hastasında ilk basamak RAAS blokajıdır (ACEi ya da ARB, KDIGO 2025 ikisini eşdeğer tutar) ve tolere edilirse ev KB hedefi ≤110/75 mmHg'dir (HALT-PKD A çalışması). ACEi + ARB kombinasyonu ek fayda sağlamaz.",
-      "aciklama_detay": "ADPKD'de hipertansiyon, kistlerin intrarenal damarlara basısıyla gelişen lokal iskemi ve RAAS aktivasyonuna bağlıdır; eGFR henüz normalken, genellikle 30'lu yaşlarda başlar ve kardiyovasküler mortalitenin ana zeminidir. HALT-PKD A çalışmasında 15–49 yaş, eGFR >60 olan hastalarda düşük KB hedefi (95/60–110/75 mmHg), standart hedefe (120/70–130/80 mmHg) göre yıllık toplam böbrek hacmi artışını yavaşlattı, sol ventrikül kitle indeksini ve albüminüriyi daha çok azalttı. Aynı programın her iki kolunda ACEi + ARB kombinasyonu, ACEi monoterapisine göre ne hacim ne eGFR üzerinde ek fayda sağladı; bu nedenle çift blokaj önerilmez. KDIGO 2025 ADPKD kılavuzu da 18–49 yaş ve eGFR >60 olan hastalarda tolere edildiği ölçüde ≤110/75 mmHg ev KB hedefini ve ilk basamakta ACEi ya da ARB kullanımını önerir (ikisi eşdeğer seçeneklerdir; HALT-PKD'de ACEi olarak lisinopril kullanıldı). Tedavi sırasında baş dönmesi/ortostaz, potasyum ve kreatinin izlenmelidir. Hastanın Mayo 1C olması ayrıca tolvaptan açısından da değerlendirilmesini gerektirir; ancak soru KB yönetimini sorgulamaktadır.",
+      "aciklama_kisa": "KDIGO 2025, 18-49 yaş arası, KBH evre G1-G2 ve kan basıncı >130/85 mmHg olan kişilerde tolere edildiği ölçüde ev ölçümüyle ≤110/75 mmHg hedefini önerir; ilk basamak ACE inhibitörü ya da ARB'dir. Çift RAAS blokajı ek fayda sağlamaz.",
+      "aciklama_detay": "ADPKD'de hipertansiyon, kistlerin intrarenal damarlara basısıyla gelişen lokal iskemi ve RAAS aktivasyonuna bağlıdır; eGFR henüz normalken, genellikle 30'lu yaşlarda başlar ve kardiyovasküler mortalitenin ana zeminidir. HALT-PKD A çalışmasında 15–49 yaş, eGFR >60 olan hastalarda düşük KB hedefi (95/60–110/75 mmHg), standart hedefe (120/70–130/80 mmHg) göre yıllık toplam böbrek hacmi artışını yavaşlattı, sol ventrikül kitle indeksini ve albüminüriyi daha çok azalttı. Aynı programın her iki kolunda ACEi + ARB kombinasyonu, ACEi monoterapisine göre ne hacim ne eGFR üzerinde ek fayda sağladı; bu nedenle çift blokaj önerilmez. KDIGO 2025 ADPKD kılavuzu, 18-49 yaş arası, KBH evre G1-G2 ve kan basıncı >130/85 mmHg olan kişilerde tolere edildiği ölçüde ev kan basıncı ölçümüyle ≤110/75 mmHg hedefini önerir; 130/85'in altında ama 110/75'in üzerinde seyredenlerde ortak karar alarak bireyselleştirilmiş bir yaklaşım önerir. İlk basamakta ACE inhibitörü ya da ARB kullanılır; kayıt yoğun kan basıncı düşürmenin böbrek büyüme hızını azaltabileceğini, yüksek riskli hastalarda (Mayo sınıf 1D ve 1E) eGFR düşüş hızını da yavaşlatabileceğini belirtir. Tedavi sırasında baş dönmesi/ortostaz, potasyum ve kreatinin izlenmelidir. Hastanın Mayo 1C olması ayrıca tolvaptan açısından da değerlendirilmesini gerektirir; ancak soru KB yönetimini sorgulamaktadır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — HALT-PKD'de ACEi + ARB kombinasyonu ACEi monoterapisine göre ek fayda sağlamadı; hiperkalemi ve AKI riskini artırdığı için önerilmez.",
-        "B": "YANLIS — ADPKD hipertansiyonu RAAS aracılıdır; ilk basamak ACEi/ARB'dir, kalsiyum kanal blokeri ek ajan olarak yer alır.",
-        "C": "DOGRU — Genç ve eGFR >60 olan hastada ACEi monoterapisi ve tolere edilirse ≤110/75 mmHg ev KB hedefi (HALT-PKD A, KDIGO 2025).",
-        "D": "YANLIS — <140/90 hedefi bu grup için fazla gevşektir; 136/86 mmHg ve albüminüri varlığında ilacı ertelemek hacim artışı ve LVH açısından fırsat kaybıdır.",
-        "E": "YANLIS — İlk basamak RAAS blokörüdür; tiyazid ancak ek ajan olarak yer alır ve poliüriyi azaltma beklentisi antihipertansif seçiminin ölçütü değildir."
+        "A": "YANLIŞ — HALT-PKD'de ACEi + ARB kombinasyonu ACEi monoterapisine göre ek fayda sağlamadı; hiperkalemi ve AKI riskini artırdığı için önerilmez.",
+        "B": "YANLIŞ — ADPKD hipertansiyonu RAAS aracılıdır; ilk basamak ACEi/ARB'dir, kalsiyum kanal blokeri ek ajan olarak yer alır.",
+        "C": "DOĞRU — Genç ve eGFR >60 olan hastada ACEi monoterapisi ve tolere edilirse ≤110/75 mmHg ev KB hedefi (HALT-PKD A, KDIGO 2025).",
+        "D": "YANLIŞ — <140/90 hedefi bu grup için fazla gevşektir; 136/86 mmHg ve albüminüri varlığında ilacı ertelemek hacim artışı ve LVH açısından fırsat kaybıdır.",
+        "E": "YANLIŞ — İlk basamak RAAS blokörüdür; tiyazid ancak ek ajan olarak yer alır ve poliüriyi azaltma beklentisi antihipertansif seçiminin ölçütü değildir."
       },
       "etiketler": [
         "Hipertansiyon",
@@ -332,7 +382,12 @@
         "KDIGO 2025"
       ],
       "zorluk": "orta",
-      "kaynak": "Schrier et al. N Engl J Med 2014 (HALT-PKD A); KDIGO 2025 ADPKD Kılavuzu"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Chapman AB, Rahbari-Oskoui FF, Bennett WM, UpToDate — ADPKD: Treatment (son guncelleme 22 Ocak 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Chapman AB, Rahbari-Oskoui FF, Bennett WM, UpToDate — ADPKD: Treatment (son guncelleme 22 Ocak 2026)",
+        "yontem": "KDIGO 2025 birebir: 'we recommend a target BP of <=110/75 mm Hg, as measured by home BP-monitoring, IF TOLERATED, for people aged 18-49 years with CKD G1-G2 and BP >130/85 mm Hg'; 130/85'in altinda ama 110/75'in uzerinde olanlarda bireysellestirilmis yaklasim onerilir. UpToDate ayni esikte ACE inhibitoru ya da ARB kullanir ve yogun KB dusurmenin bobrek buyume hizini azaltabilecegini, yuksek riskli hastalarda (Mayo sinif 1D ve 1E) eGFR dususunu yavaslatabilecegini belirtir. Bu hasta 31 yasinda, eGFR 92 (G1) ve ev KB 136/86 — kaydin tanimladigi gruba birebir uyuyor."
+      }
     },
     {
       "id": "s12",
@@ -346,13 +401,13 @@
       },
       "dogru": "A",
       "aciklama_kisa": "ADPKD'de kist enfeksiyonunda BT/MR çoğu zaman kanamalı kistlerle enfekte kisti ayıramaz; enfekte kisti lokalize etmede en duyarlı yöntem 18F-FDG PET/BT'dir. İdrar kültürünün negatif olması kist enfeksiyonunu dışlamaz.",
-      "aciklama_detay": "Kist enfeksiyonu ateş, lokalize yan ağrısı ve yüksek CRP ile gelir. Kistlerin çoğu toplayıcı sistemle ilişkili olmadığından idrar kültürü sıklıkla negatiftir; kan kültürleri de mutlaka alınmalıdır, ancak onlar da olguların ancak bir kısmında pozitiftir. Ultrasonografi, BT ve MR, özellikle çok sayıda kanamalı/komplike kist varlığında enfekte kisti güvenilir biçimde ayırt edemez. 18F-FDG PET/BT, inflamatuvar metabolik aktiviteyi gösterdiği için enfekte kisti (ve karaciğer kisti enfeksiyonunu) lokalize etmede en yüksek duyarlılığa sahip yöntemdir; kontrast gerektirmemesi azalmış eGFR'de ek avantajdır. Lokalizasyon, hedefe yönelik aspirasyon/drenaj kararına (büyük kist, 48–72 saatlik uygun antibiyotiğe yanıtsızlık) yol gösterir. Ampirik tedavi kiste iyi geçen lipofilik ajanlarla (florokinolon, TMP-SMX) yapılır ve genellikle 4–6 hafta sürer.",
+      "aciklama_detay": "Kist enfeksiyonu ateş, lokalize yan ağrısı ve yüksek CRP ile gelir. Kistlerin çoğu toplayıcı sistemle ilişkili olmadığından idrar kültürü sıklıkla negatiftir; kan kültürleri de mutlaka alınmalıdır, ancak onlar da olguların ancak bir kısmında pozitiftir. Ultrasonografi, BT ve MR, özellikle çok sayıda kanamalı/komplike kist varlığında enfekte kisti güvenilir biçimde ayırt edemez. 18F-FDG PET/BT, inflamatuvar metabolik aktiviteyi gösterdiği için enfekte kisti (ve karaciğer kisti enfeksiyonunu) lokalize etmede en yüksek duyarlılığa sahip yöntemdir; kontrast gerektirmemesi azalmış eGFR'de ek avantajdır. Lokalizasyon, hedefe yönelik aspirasyon/drenaj kararına yol gösterir. Kayıt antibiyotik yanıtının 48-72 saatte değerlendirilmesini ister: ateş 38 °C'nin altına inmiş ya da CRP düşmüşse antibiyotiğe devam edilir, ateş ≥38 °C sürüyor ya da CRP sabit/artıyorsa drenaj gündeme gelir. Drenaj endikasyonları arasında kist aspiratından antibiyotiğe yanıtsız patojen izolasyonu, immünsüpresyon, 8 cm'den büyük enfekte karaciğer kisti ve hemodinamik dengesizlik ya da sepsis bulguları sayılır; perkütan dren akıntı kesilene kadar yerinde bırakılır. Ampirik tedavi kiste iyi geçen lipofilik ajanlarla (florokinolon, TMP-SMX) yapılır ve genellikle 4–6 hafta sürer.",
       "secenekAciklamalari": {
-        "A": "DOGRU — FDG PET/BT, BT/MR'ın ayıramadığı enfekte kisti metabolik aktiviteyle en duyarlı biçimde lokalize eder.",
-        "B": "YANLIS — Körlemesine çoklu aspirasyon invazif ve komplikasyonludur; aspirasyon, lokalize edilmiş ve tedaviye yanıtsız/büyük kist için ayrılır.",
-        "C": "YANLIS — DMSA kortikal skar/fonksiyon gösterir; polikistik böbrekte enfekte kisti ayırt etmez.",
-        "D": "YANLIS — Kistler çoğunlukla toplayıcı sistemle ilişkisiz olduğundan idrar kültürü sık negatiftir; kist enfeksiyonunu dışlamaz.",
-        "E": "YANLIS — Kontrastlı BT, kanamalı kistlerle enfekte kisti ayırmada yine yetersiz kalır; beklemek tanıyı geciktirir ve eGFR 48'de kontrast yükü getirir."
+        "A": "DOĞRU — FDG PET/BT, BT/MR'ın ayıramadığı enfekte kisti metabolik aktiviteyle en duyarlı biçimde lokalize eder.",
+        "B": "YANLIŞ — Körlemesine çoklu aspirasyon invazif ve komplikasyonludur; aspirasyon, lokalize edilmiş ve tedaviye yanıtsız/büyük kist için ayrılır.",
+        "C": "YANLIŞ — DMSA kortikal skar/fonksiyon gösterir; polikistik böbrekte enfekte kisti ayırt etmez.",
+        "D": "YANLIŞ — Kistler çoğunlukla toplayıcı sistemle ilişkisiz olduğundan idrar kültürü sık negatiftir; kist enfeksiyonunu dışlamaz.",
+        "E": "YANLIŞ — Kontrastlı BT, kanamalı kistlerle enfekte kisti ayırmada yine yetersiz kalır; beklemek tanıyı geciktirir ve eGFR 48'de kontrast yükü getirir."
       },
       "etiketler": [
         "Kist Enfeksiyonu",
@@ -362,7 +417,12 @@
         "ADPKD Komplikasyonları"
       ],
       "zorluk": "zor",
-      "kaynak": "Sallée et al. Clin J Am Soc Nephrol 2009; KDIGO 2025 ADPKD Kılavuzu"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254 · Borghol AH, Bou Antoun MT, Hanna C, Salih M, Rahbari-Oskoui FF ve ark. Autosomal dominant polycystic kidney disease: an overview of recent genetic and clinical advances. Ren Fail 2025;47(1):2492374",
+        "yontem": "KDIGO 2025 Sekil 5 ('Diagnostic algorithm for an infected kidney cyst'), BT/MR ile ayrim yapilamadiginda 18FDG PET-BT'ye yonlendiriyor; karaciger kisti enfeksiyonunda da MR ya da FDG PET-BT oneriliyor. Drenaj olcutleri kayittan birebir alindi: antibiyotige yanitsiz patojen izolasyonu, immunsupresyon, >8 cm enfekte karaciger kisti, hemodinamik dengesizlik/sepsis bulgulari; antibiyotik yanitinin 48-72 saatte degerlendirilmesi ve en az 4 hafta surdurulmesi. Ren Fail: kist enfeksiyonunda tedavi 4-6 hafta."
+      }
     },
     {
       "id": "s13",
@@ -376,13 +436,13 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Otuz yaş altında normal ultrasonografi ADPKD'yi güvenle dışlamaz (özellikle PKD2 ve hafif PKD1'de). Ailedeki varyant biliniyorsa en kesin ve hızlı yol hedefe yönelik genetik testtir; alternatif olarak MR kullanılabilir.",
-      "aciklama_detay": "Pei-Ravine ultrasonografi ölçütlerinin dışlama gücü yaşla artar: 40 yaş ve üstünde risk altındaki bireyde hiç kist olmaması hastalığı dışlar; ancak 30 yaşın altında kist henüz görüntülenebilir boyuta ulaşmamış olabileceğinden normal ultrasonografinin negatif prediktif değeri yetersizdir. Canlı vericilik gibi yüksek riskli bir kararda yanlış negatif, hem vericiyi (tek böbrekle ilerleyici hastalık) hem alıcıyı etkiler. Ailede patojenik varyant tanımlanmışsa hedefe yönelik genetik test kesin sonuç verir; negatifse değerlendirme sürdürülür. Varyant bilinmediğinde MR (duyarlılığı ultrasonografiden yüksek; genç risk altındaki bireyde çok az sayıda kist bulunması hastalığı büyük olasılıkla dışlar) ya da genişletilmiş gen paneli seçenektir. Konu anlatımında da 30 yaş altı canlı verici adayı genetik test endikasyonları arasında sayılır.",
+      "aciklama_detay": "Pei-Ravine ultrasonografi ölçütlerinin dışlama gücü yaşla artar: 40 yaş ve üstünde risk altındaki bireyde hiç kist olmaması hastalığı dışlar; ancak 30 yaşın altında kist henüz görüntülenebilir boyuta ulaşmamış olabileceğinden normal ultrasonografinin negatif prediktif değeri yetersizdir. Canlı vericilik gibi yüksek riskli bir kararda yanlış negatif, hem vericiyi (tek böbrekle ilerleyici hastalık) hem alıcıyı etkiler. Ailede patojenik varyant tanımlanmışsa hedefe yönelik genetik test kesin sonuç verir; negatifse değerlendirme sürdürülür. Varyant bilinmediğinde MR (duyarlılığı ultrasonografiden yüksek; genç risk altındaki bireyde çok az sayıda kist bulunması hastalığı büyük olasılıkla dışlar) ya da genişletilmiş gen paneli seçenektir. Kayıt, nedensel patojenik varyant ailede gösterilmişse üreme ve tarama kararlarında hedefe yönelik teste yer verir; ultrasonografi temelli ölçüt tablosunun dışlama gücü ise ancak ileri yaş bantlarında yeterli hale gelir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Otuz yaş altında normal ultrasonografi ADPKD'yi dışlamaya yetmez; yanlış negatif olasılığı vericilik için kabul edilemez.",
-        "B": "YANLIS — On dört yıl beklemek alıcının nakil şansını gereksiz yere geciktirir; kesin sonuç veren test bugün yapılabilir.",
-        "C": "YANLIS — ADPKD'de eGFR yıllarca hiperfiltrasyonla korunur; normal fonksiyon ve idrar tetkiki hastalığı dışlamaz.",
-        "D": "DOGRU — Ailedeki varyant bilindiğinde hedefe yönelik genetik test genç verici adayında en kesin dışlama yöntemidir.",
-        "E": "YANLIS — Biyopsi ADPKD tanısında yeri olmayan, sağlıklı adaya gereksiz risk yükleyen invazif bir işlemdir."
+        "A": "YANLIŞ — Otuz yaş altında normal ultrasonografi ADPKD'yi dışlamaya yetmez; yanlış negatif olasılığı vericilik için kabul edilemez.",
+        "B": "YANLIŞ — On dört yıl beklemek alıcının nakil şansını gereksiz yere geciktirir; kesin sonuç veren test bugün yapılabilir.",
+        "C": "YANLIŞ — ADPKD'de eGFR yıllarca hiperfiltrasyonla korunur; normal fonksiyon ve idrar tetkiki hastalığı dışlamaz.",
+        "D": "DOĞRU — Ailedeki varyant bilindiğinde hedefe yönelik genetik test genç verici adayında en kesin dışlama yöntemidir.",
+        "E": "YANLIŞ — Biyopsi ADPKD tanısında yeri olmayan, sağlıklı adaya gereksiz risk yükleyen invazif bir işlemdir."
       },
       "etiketler": [
         "Canlı Verici",
@@ -392,7 +452,12 @@
         "Transplantasyon"
       ],
       "zorluk": "zor",
-      "kaynak": "Pei et al. J Am Soc Nephrol 2009; KDIGO 2025 ADPKD Kılavuzu"
+      "kaynak": "Torres VE & Bennett WM, UpToDate — Autosomal dominant polycystic kidney disease (ADPKD) in adults: Epidemiology, clinical presentation, and diagnosis (son guncelleme 31 Temmuz 2025) · Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE & Bennett WM, UpToDate — Autosomal dominant polycystic kidney disease (ADPKD) in adults: Epidemiology, clinical presentation, and diagnosis (son guncelleme 31 Temmuz 2025) · Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+        "yontem": "UpToDate Tablo 1: 40-59 yas araliginda dislama olcutleri tanimli, 60 yas ve ustunde her bobrekte <=1 kist taniyi dislar; genc risk altindaki bireyde ultrasonografinin negatif prediktif degeri daha dusuktur ve tablo 15 yas altini kapsam disi birakir. KDIGO 2025 uremeyle ilgili bolumunde nedensel patojenik varyant bilindiginde hedefe yonelik test secenegini tanimlar. Site ic gondermesi ('Konu anlatiminda da...') cikarildi."
+      }
     },
     {
       "id": "s14",
@@ -406,13 +471,13 @@
       },
       "dogru": "E",
       "aciklama_kisa": "Tolvaptan CYP3A4 substratıdır; güçlü CYP3A inhibitörleri (klaritromisin, ketokonazol, itrakonazol, ritonavir) ile birlikte kullanımı kontrendikedir. Klaritromisinsiz bir eradikasyon rejimi seçmek hem güvenli hem de yüksek klaritromisin direnci olan bölgelerde zaten önerilen yoldur.",
-      "aciklama_detay": "Tolvaptan neredeyse tamamen CYP3A4 ile metabolize edilir. Güçlü CYP3A inhibitörleri ilaç maruziyetini birkaç kat artırarak aşırı akuaretik etki (dehidratasyon, hipernatremi) ve hepatotoksisite riskini yükseltir; bu nedenle ürün bilgisinde birlikte kullanım kontrendikasyon olarak yer alır. Orta güçte inhibitörlerle (ör. flukonazol, eritromisin, diltiazem, verapamil) ise tolvaptan dozunun azaltılması gerekir; yani doz azaltma stratejisi güçlü inhibitörler için geçerli değildir. Bu hastada en doğru yol etkileşimi tümüyle ortadan kaldırmaktır: klaritromisin içermeyen bir rejim (bizmutlu dörtlü tedavi gibi) seçilir. Tolvaptanın diğer kontrendikasyonları da bilinmelidir: düzeltilmemiş serum sodyum bozukluğu, susamayı algılayamama ya da sıvıya ulaşamama, hipovolemi, idrar çıkış obstrüksiyonu, anüri ve ciddi karaciğer hastalığı öyküsü (komplike olmayan polikistik karaciğer hariç). Grepfurt suyu da tolvaptanla birlikte tüketilmemelidir.",
+      "aciklama_detay": "Tolvaptan neredeyse tamamen CYP3A4 ile metabolize edilir. Güçlü CYP3A inhibitörleri ilaç maruziyetini birkaç kat artırarak aşırı akuaretik etki (dehidratasyon, hipernatremi) ve hepatotoksisite riskini yükseltir; bu nedenle ürün bilgisinde birlikte kullanım kontrendikasyon olarak yer alır. Orta güçte inhibitörlerle (ör. flukonazol, eritromisin, diltiazem, verapamil) ise tolvaptan dozunun azaltılması gerekir; yani doz azaltma stratejisi güçlü inhibitörler için geçerli değildir. Bu hastada en doğru yol etkileşimi tümüyle ortadan kaldırmaktır: klaritromisin içermeyen bir rejim (bizmutlu dörtlü tedavi gibi) seçilir. Kaydın kontrendikasyon listesi şöyledir. Mutlak kontrendikasyonlar: planlanan gebelik, gebelik ve emzirme; yüksek hacim kaybı riski taşıyan tıbbi durumlar; susamayı algılayamama ya da susamaya yanıt verememe; CYP3A inhibitörleri; polikistik karaciğer hastalığına bağlı olmayan anlamlı karaciğer hastalığı. Göreli kontrendikasyonlar: başlangıçta eGFR'nin 25 mL/dk/1.73 m²'nin altında olması; gut ya da hiperürisemi öyküsü; CYP3A inhibitörleri; P-glikoprotein inhibitörleri; greyfurt ve Seville portakalı tüketimi; idrar inkontinansı. Kayıt güçlü CYP3A inhibitörlerini klirensi %80'den fazla azaltan ajanlar olarak tanımlar. Tedavi sırasında eşzamanlı CYP3A inhibitörü kullanımı, intolerans ya da karaciğer enzimlerinde artış durumunda tolvaptan dozunun azaltılması veya ilacın bekletilmesi düşünülür.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Klaritromisin güçlü CYP3A inhibitörüdür; tolvaptanla birlikte kullanımı kontrendikedir, etkileşim klinik olarak önemlidir.",
-        "B": "YANLIS — Doz azaltma orta güçte CYP3A inhibitörleri için geçerlidir; güçlü inhibitörle birlikte kullanım dozdan bağımsız olarak kontrendikedir.",
-        "C": "YANLIS — Etkileşim geçici ve kaçınılabilir bir durumdur; kanıtlanmış hastalık modifiye edici tedaviyi kalıcı kesmek gereksizdir, somatostatin analogları eGFR'yi korumaz.",
-        "D": "YANLIS — Eritromisin de CYP3A inhibitörüdür ve aynı dozda sürdürmek uygun değildir; ayrıca H. pylori eradikasyon rejimlerinin standart bileşeni değildir.",
-        "E": "DOGRU — Klaritromisinsiz rejim etkileşimi ortadan kaldırır ve tolvaptan kesintisiz sürdürülebilir."
+        "A": "YANLIŞ — Klaritromisin güçlü CYP3A inhibitörüdür; tolvaptanla birlikte kullanımı kontrendikedir, etkileşim klinik olarak önemlidir.",
+        "B": "YANLIŞ — Doz azaltma orta güçte CYP3A inhibitörleri için geçerlidir; güçlü inhibitörle birlikte kullanım dozdan bağımsız olarak kontrendikedir.",
+        "C": "YANLIŞ — Etkileşim geçici ve kaçınılabilir bir durumdur; kanıtlanmış hastalık modifiye edici tedaviyi kalıcı kesmek gereksizdir, somatostatin analogları eGFR'yi korumaz.",
+        "D": "YANLIŞ — Eritromisin de CYP3A inhibitörüdür ve aynı dozda sürdürmek uygun değildir; ayrıca H. pylori eradikasyon rejimlerinin standart bileşeni değildir.",
+        "E": "DOĞRU — Klaritromisinsiz rejim etkileşimi ortadan kaldırır ve tolvaptan kesintisiz sürdürülebilir."
       },
       "etiketler": [
         "Tolvaptan",
@@ -422,7 +487,12 @@
         "Kontrendikasyon"
       ],
       "zorluk": "orta",
-      "kaynak": "Tolvaptan (Jynarque) ürün bilgisi; KDIGO 2025 ADPKD Kılavuzu"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+        "yontem": "KDIGO 2025 kontrendikasyon listesi birebir alindi. Mutlak: planlanan gebelik, gebelik, emzirme, yuksek hacim kaybi riski tasiyan durumlar, susamayi algilayamama ya da susamaya yanit verememe, sitokrom P450 ailesi 3 alt ailesi A (CYP3A) inhibitorleri ve PLD disinda anlamli karaciger hastaligi. Goreli: baslangicta eGFR <25 mL/dk/1.73 m2, gut ya da hiperurisemi oykusu, CYP3A inhibitorleri, P-glikoprotein inhibitorleri, greyfurt ve Seville portakali tuketimi, idrar inkontinansi. Guclu CYP3A inhibitoru ornekleri kayitta klirensi %80'den fazla azaltan ajanlar olarak tanimlaniyor; karaciger enzim artisinda doz azaltma ya da ilaci bekletme kayitta yazili."
+      }
     },
     {
       "id": "s15",
@@ -436,13 +506,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "ACE inhibitörleri ve ARB'ler fetotoksiktir; gebelik planlayan kadında konsepsiyon öncesi gebelikte güvenli ajana (labetalol, nifedipin, metildopa) geçilir. Hipertansif ADPKD'li kadında preeklampsi riski artmıştır; gebelik kontrendike değildir.",
-      "aciklama_detay": "Korunmuş böbrek fonksiyonu olan ADPKD'li kadınların çoğu gebeliği başarıyla tamamlar; ancak gebelik öncesi hipertansiyonu olanlarda preeklampsi ve gebelik hipertansiyonu riski belirgin artar. RAAS blokörleri ikinci ve üçüncü trimesterde fetal böbrek gelişimini bozar (oligohidramniyos, renal disgenezi, kafatası hipoplazisi); ARB'ler de aynı sınıf etkisini taşır. Planlı gebelikte konsepsiyon öncesi labetalol ya da uzun etkili nifedipine geçmek ve KB kontrolünü gebelik öncesinde bu ajanlarla sağlamak en güvenli yaklaşımdır. Gebelik boyunca KB, proteinüri ve böbrek fonksiyonu yakından izlenir; kronik hipertansiyon ve KBH gibi risk etkenleri varlığında preeklampsi profilaksisi için düşük doz aspirin obstetrik ekiple değerlendirilir. Danışmanlıkta çocuğa geçiş olasılığının %50 olduğu ve çoklu gebeliklerin karaciğer kist yükünü (östrojen etkisi) artırabileceği de konuşulmalıdır. Tolvaptan gebelikte kullanılmaz; bu hasta zaten almıyor.",
+      "aciklama_detay": "Korunmuş böbrek fonksiyonu olan ADPKD'li kadınların çoğu gebeliği başarıyla tamamlar; ancak gebelik öncesi hipertansiyonu olanlarda preeklampsi ve gebelik hipertansiyonu riski belirgin artar. RAAS blokörleri ikinci ve üçüncü trimesterde fetal böbrek gelişimini bozar (oligohidramniyos, renal disgenezi, kafatası hipoplazisi); ARB'ler de aynı sınıf etkisini taşır. Planlı gebelikte konsepsiyon öncesi labetalol ya da uzun etkili nifedipine geçmek ve KB kontrolünü gebelik öncesinde bu ajanlarla sağlamak en güvenli yaklaşımdır. Kayda göre gebe ADPKD'li kadın çok disiplinli bir ekiple, mümkünse uzman bir merkezde izlenmelidir. Gebelikte kan basıncı hedefi ≤130/85 mmHg'dir. Gebelik boyunca kan basıncı, böbrek fonksiyonu, proteinüri ve — varsa — plazma çözünür fms benzeri tirozin kinaz-1 / plasental büyüme faktörü oranı izlenir; bu oran preeklampsiyi öngörmek ve dışlamak için 24. gebelik haftasından itibaren (önceki gebelikte erken preeklampsi öyküsü varsa daha erken) 4-6 haftada bir bakılmalıdır. Kayıt, ADPKD'li gebelerde 12. haftadan 36. haftaya kadar düşük doz aspirin verilmesini önerir. Aylık idrar tetkiki yapılmalı, hasta asemptomatik olsa bile pozitif idrar kültürü gebelikte uygun antibiyotiklerle tedavi edilmelidir. Danışmanlıkta çocuğa geçiş olasılığının %50 olduğu ve çoklu gebeliklerin karaciğer kist yükünü (östrojen etkisi) artırabileceği de konuşulmalıdır. Kayıt, konsepsiyon öncesi danışmanlıkta renin-anjiyotensin sistemi inhibitörlerini, tolvaptanı ve diğer teratojenleri birlikte anar; tolvaptan için planlanan gebelik, gebelik ve emzirme mutlak kontrendikasyondur. Bu hasta tolvaptan almamaktadır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — ACE inhibitörleri özellikle ikinci-üçüncü trimesterde fetotoksiktir; gebelikte sürdürülmez.",
-        "B": "DOGRU — Konsepsiyon öncesi gebelikte güvenli antihipertansife geçiş ve preeklampsi açısından yakın izlem doğru yaklaşımdır.",
-        "C": "YANLIS — ARB'ler ACE inhibitörleriyle aynı fetotoksik etkiyi taşır; gebelikte kontrendikedir.",
-        "D": "YANLIS — Kronik hipertansiyonu olan hastada antihipertansifleri tümden kesmek kontrolsüz KB ve preeklampsi riskini artırır; ilaç kesilmez, güvenli ajana geçilir.",
-        "E": "YANLIS — Korunmuş böbrek fonksiyonunda gebelik kontrendike değildir; risk yakın izlemle yönetilir."
+        "A": "YANLIŞ — ACE inhibitörleri özellikle ikinci-üçüncü trimesterde fetotoksiktir; gebelikte sürdürülmez.",
+        "B": "DOĞRU — Konsepsiyon öncesi gebelikte güvenli antihipertansife geçiş ve preeklampsi açısından yakın izlem doğru yaklaşımdır.",
+        "C": "YANLIŞ — ARB'ler ACE inhibitörleriyle aynı fetotoksik etkiyi taşır; gebelikte kontrendikedir.",
+        "D": "YANLIŞ — Kronik hipertansiyonu olan hastada antihipertansifleri tümden kesmek kontrolsüz KB ve preeklampsi riskini artırır; ilaç kesilmez, güvenli ajana geçilir.",
+        "E": "YANLIŞ — Korunmuş böbrek fonksiyonunda gebelik kontrendike değildir; risk yakın izlemle yönetilir."
       },
       "etiketler": [
         "Gebelik",
@@ -452,7 +522,12 @@
         "Genetik Danışmanlık"
       ],
       "zorluk": "orta",
-      "kaynak": "KDIGO 2025 ADPKD Kılavuzu; Konu anlatımı (MediSea premium)"
+      "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "Torres VE, Ahn C, Barten TRM ve ark. KDIGO 2025 clinical practice guideline for the evaluation, management, and treatment of autosomal dominant polycystic kidney disease (ADPKD): executive summary. Kidney Int 2025;107:234-254",
+        "yontem": "KDIGO 2025 gebelik bolumu birebir alindi: gebe ADPKD'li kadinda KB hedefi <=130/85 mmHg; preeklampsi ve preterm dogum riski artmis oldugu icin izlem gerekir; 12. haftadan 36. haftaya kadar dusuk doz aspirin ONERILIR (setteki 'risk etkenleri varliginda degerlendirilir' kaydin altinda kaliyordu); 24. haftadan itibaren (onceki gebelikte erken preeklampsi oykusu varsa daha erken) 4-6 haftada bir sFlt-1/PlGF orani; aylik idrar tetkiki ve asemptomatik olsa bile pozitif kulturun tedavisi; gebelik, cok disiplinli ekiple uzman merkezde izlenmeli. Konsepsiyon oncesi danismanlikta renin-anjiyotensin sistemi inhibitorleri, tolvaptan ve diger teratojenler kayitta acikca teratojen olarak adlandiriliyor. Site ic gondermesi kaynaktan cikarildi."
+      }
     }
   ]
 }
