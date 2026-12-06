@@ -6,27 +6,37 @@
   "sorular": [
     {
       "id": "s1",
-      "metin": "Yetmiş iki yaşında erkek, atriyal fibrilasyon nedeniyle günde iki kez 5 mg apiksaban kullanıyor (CHA₂DS₂-VASc: 4). Böbrek fonksiyonları normal. Tiroid USG'de sağ lobda 14 mm, hipoekoik, düzensiz sınırlı, mikrokalsifikasyonlu nodül (EU-TIRADS 5) saptanıyor. TSH normal. Trombosit sayısı ve pıhtılaşma testleri normal.\n\nTEMD kılavuzuna göre İİAB için en uygun yaklaşım hangisidir?",
+      "metin": "Elli iki yaşında kadın, sağ lobda 16 mm, belirgin hipoekoik, düzensiz sınırlı ve renkli Doppler'de belirgin kanlanan nodül (EU-TIRADS 4) nedeniyle izleniyor. TSH normal, trombosit sayısı ve pıhtılaşma testleri normal, antikoagülan kullanmıyor.\n\nUS eşliğinde yapılan İİAB iki kez \"yetersiz/nondiagnostik — yoğun hemorajik kontaminasyon, az hücreli\" gelmiş. İkinci biyopsi 3 hafta önce, 21 G iğneyle ve uzun süreli güçlü aspirasyonla, nodülün tek bir noktasından yapılmış.\n\nTEMD kılavuzuna göre biyopsi tekrarı için en uygun yaklaşım hangisidir?",
       "secenekler": {
-        "A": "Apiksabanın 48 saat önce kesilmesi, işlemden 24 saat sonra yeniden başlanması",
-        "B": "Apiksabanın kesilip düşük molekül ağırlıklı heparinle köprüleme yapılması",
-        "C": "Apiksaban kesilmeden 24–27 G iğneyle US eşliğinde İİAB; sonrasında 10–15 dk bası ve US ile hematom kontrolü",
-        "D": "Kanama riski nedeniyle İİAB yerine kor iğne biyopsisi yapılması",
-        "E": "Antikoagülan kesilemeyeceği için biyopsi yapılmadan 6 ayda bir USG ile izlem"
+        "A": "Aynı hafta, 18 G iğneyle ve daha güçlü, daha uzun süreli aspirasyonla tekrar örnekleme",
+        "B": "Hemen tekrar; 27 G iğneyle ama yine tek bir noktadan ve güçlü negatif basınçla örnekleme",
+        "C": "Tekrarı ilk biyopsiden en az 1–3 ay sonraya bırakmak; vasküler nodülde 27 G ince iğne ve kapiller teknik kullanmak, kısa aspirasyon süresi ve düşük negatif basınçla nodülün 2–3 ayrı yerinden örnek almak",
+        "D": "Biyopsiden vazgeçip doğrudan tanısal lobektomi planlanması",
+        "E": "Yeni örnek alınmadan, tanısal olmayan yaymalar üzerinde moleküler test istenmesi"
       },
       "dogru": "C",
-      "aciklama_kisa": "İnce iğne (24–27 G) ile yapılan İİAB, aspirin, warfarin (çok yüksek INR hariç), heparin, klopidogrel ve yeni nesil oral antikoagülan alan hastada ilaç kesilmeden güvenle yapılabilir. İşlemden sonra 10–15 dakika bası uygulanır ve US ile hematom kontrol edilir.",
-      "aciklama_detay": "TEMD girişimsel kılavuzuna göre İİAB'nin mutlak kontrendikasyonu, hemostazı imkânsız kılan ciddi ve düzeltilmemiş kanama ya da pıhtılaşma bozukluğudur. Antiagregan ve antikoagülan kullanan hastaların çoğunda ince (24–27 G) iğneyle yapılan biyopsi hematom riskini artırmaz; dabigatran, rivaroksaban ve apiksabanın da işlem öncesi kesilmesi gerekmez. Kesmek bu hastada inme riskini gereksiz yere artırır; köprüleme ise kanama riskini artıran ve DOAC için önerilmeyen bir uygulamadır. Antikoagülan alan hastada işlem sonrası 10–15 dakika bası yapılır, ardından US ile hematom oluşumu kontrol edilir; şişlik gelişirse soğuk kompres uygulanır ve kanama kontrol altına alınana kadar hasta gözlemde tutulur. Kor iğne biyopsisi ise daha kalın iğne kullandığı için tersine ilaç yönetimi gerektirir ve bu hastada birinci basamak değildir. EU-TIRADS 5 ve 10 mm üzeri nodülde biyopsi endikasyonu açıktır.",
+      "aciklama_kisa": "Kılavuz, iğnenin nodülün sonografik özelliğine göre seçilmesini ister: vasküler lezyonlarda 27 G ince iğne ve kapiller teknik tercih edilir. Kısa aspirasyon süresi, düşük negatif basınç ve kapiller teknik yaymalarda hemorajik kontaminasyonu engeller; nodülün 2–3 ayrı yerinden örnek alınır. Yetersiz/nondiagnostik biyopsiler, reaktif değişiklikler nedeniyle yanlış pozitif sonuç vermemesi için 1–3 aydan önce tekrarlanmaz.",
+      "aciklama_detay": "Bu olguda iki biyopsinin de yetersiz gelmesinin açıklaması teknikte yatıyor: belirgin kanlanan bir nodülde kalın iğne, uzun süreli güçlü aspirasyon ve tek noktadan örnekleme hemorajik kontaminasyona yol açar. Kılavuzun \"tiroid ince iğne biyopsilerinde yeterlilik nasıl arttırılır\" bölümü dört şey söyler: iğne seçimi sonografik özelliğe göre yapılır (vasküler lezyonlarda 27 G, kistik ve bol kolloid içeren nodüllerde 21–23 G), vasküler nodüllerde kapiller biyopsi tercih edilir, kistik kompleks nodülde önce kistik komponent boşaltılıp sonra solid komponentten aspirasyon yapılır ve nodülün 2–3 ayrı yerinden örnek alınır. Kısa aspirasyon zamanı, düşük negatif basınç ve kapiller teknik hemorajik kontaminasyonu engeller. Zamanlama da ölçütün parçasıdır: yetersiz/nondiagnostik biyopsiler 1–3 aydan önce tekrarlanmamalıdır, çünkü iyileşme sürecindeki reaktif değişiklikler yanlış pozitif sitolojiye neden olabilir. Tekrarlanan ince iğne biyopsilerine rağmen tanı konamayan şüpheli nodülde sıra 18–21 G yarı otomatik tru-cut iğneyle kor biyopsiye gelir; ancak burada henüz teknik olarak uygun bir İİAB yapılmamıştır. Tanısal olmayan, az hücreli bir örnek moleküler test için de yetersizdir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — İnce iğne İİAB için DOAC'ın kesilmesi gerekmez; kesmek inme riskini gereksiz yere artırır.",
-        "B": "YANLIS — DOAC kullanan hastada köprüleme önerilmez ve kanama riskini artırır; ilaç zaten kesilmez.",
-        "C": "DOGRU — İnce iğneyle ilaç kesilmeden biyopsi; sonrasında 10–15 dk bası ve US ile hematom kontrolü.",
-        "D": "YANLIS — Kor iğne daha kalındır ve ilaç yönetimi gerektirir; İİAB birinci basamaktır.",
-        "E": "YANLIS — EU-TIRADS 5 ve 14 mm nodülde biyopsi endikasyonu vardır; antikoagülan biyopsiye engel değildir."
+        "A": "YANLIŞ — Vasküler nodülde kalın iğne ve güçlü/uzun aspirasyon hemorajik kontaminasyonu artırır; ayrıca tekrar için 1–3 ay beklenmelidir.",
+        "B": "YANLIŞ — İğne kalınlığı doğru ama güçlü negatif basınç, tek noktadan örnekleme ve erken tekrar yanlıştır.",
+        "C": "DOĞRU — 1–3 ay bekleme, 27 G ince iğne, kapiller teknik, düşük negatif basınç ve 2–3 ayrı noktadan örnekleme kılavuzun yeterliliği artırma ölçütleridir.",
+        "D": "YANLIŞ — Tekniği düzeltilmiş bir İİAB, gerekirse kor biyopsi denenmeden tanısal cerrahiye gitmek erkendir.",
+        "E": "YANLIŞ — Az hücreli, kanla kontamine örnek moleküler test için de yetersizdir."
       },
-      "etiketler": ["İnce İğne Aspirasyon Biyopsisi", "Antikoagülan", "DOAC", "Kanama Riski"],
+      "etiketler": [
+        "İnce İğne Aspirasyon Biyopsisi",
+        "Antikoagülan",
+        "DOAC",
+        "Kanama Riski"
+      ],
       "zorluk": "kolay",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Tiroid İİAB ve diğer örnekleme teknikleri",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Tiroid ince iğne aspirasyon biyopsisi ve diğer örnekleme teknikleri",
+        "yontem": "Kılavuzun yeterlilik bölümü birebir okundu: 'Vasküler lezyonlarda 27 G ince iğne tercih edilirken kistik, bol kolloid içeren nodüllerde 21 G-23 G ince iğneler kullanılmalıdır. Vasküler nodülllerde kapiller biyopsi tercih edilmelidir... Nodülün farklı 2-3 yerinden biyopsi yapılmalıdır. Kısa aspirasyon zamanı, düşük negatif basınç ve kapiller teknik, yaymalarda hemorajik kontaminasyonu engeller. Patoloji sonucu yetersiz/nondiagnostik olan ince iğne biyopsilerinde biyopsi tekrarı reaktif değişiklikler nedeni ile yanlış pozitif çıkmaması için 1-3 aydan önce tekrarlanmamalıdır.' SORU YENİDEN KURULDU: eski soru antikoagülan (apiksaban) alan hastada İİAB güvenliğini soruyordu; Drive klasöründeki kılavuzlarda antikoagülan/antiagregan yönetimine dair hiçbir ifade yok (yalnızca 'kanamaya yatkınlığı olan vakalardan sakınmak için temel koagülasyon değerlendirilmesi'), bu nedenle aynı harf (C) korunarak kaynaktan doğrulanabilir bir soruya çevrildi."
+      }
     },
     {
       "id": "s2",
@@ -40,17 +50,27 @@
       },
       "dogru": "A",
       "aciklama_kisa": "Tekrarlanan İİAB'lere rağmen tanı konamayan şüpheli nodülde kor iğne biyopsisi (18–21 G, yarı otomatik) doku tanısı sağlar; birçok kılavuz tekrarlayan tanısal olmayan sonuçta bir sonraki yöntem olarak kor iğneyi önerir.",
-      "aciklama_detay": "İİAB örneklerinin önemli bir kısmı tanısal olmayan gelir ve tekrarlarda bu oran yine yüksek kalabilir. TEMD, tekrarlanan İİAB ile tanı konamayan şüpheli nodülde yarı otomatik 18–21 G kesici iğneyle kor biyopsiyi önerir; Kore Tiroid Radyoloji Derneği 2019'da önceki sitolojisi tanısal olmayan ya da önemi belirsiz atipi olan nodüllerde kor iğneyi bir sonraki yöntem olarak konumlandırmıştır. Kor iğne ayrıca lenfoma, anaplastik ya da medüller karsinom ve metastaz düşünülen büyük lezyonlarda, histopatolojik tanı gerektiren Riedel tiroiditinde ilk tercih olabilir. Sitoloji bölümüne göre iki ardışık tanısal olmayan sonuçtan sonra izlem ya da cerrahi de seçenektir; ancak bu nodül yüksek şüpheli (EU-TIRADS 5) olduğundan izlem uygun değildir ve doku tanısı konmadan total tiroidektomi aşırı tedavi olabilir. Tanısal olmayan örnek moleküler test için de yetersizdir.",
+      "aciklama_detay": "İİAB örneklerinin %10–33'ü yetersiz/nondiagnostik gelir ve tekrarlanan biyopsilerde de bu oran %9,9–47,8 arasında olabilir. Kılavuz, tekrarlanan ince iğne biyopsileri sonucu tanı alamayan şüpheli nodüllerde 18–21 G yarı otomatik tru-cut iğnesiyle kor biyopsi yapılarak doku tanısı konulmasını söyler. Kor biyopsi ayrıca lenfoma, metastaz, anaplastik karsinom ve medüller karsinomun özgül tanısında yararlıdır; bu patolojilerden şüphelenilen ve tru-cut için yeterli büyüklükte olan lezyonlarda ilk tercih olabilir. Bu nodül yüksek şüpheli (EU-TIRADS 5) olduğundan tanısız izlem malignite tanısını geciktirir; doku tanısı konmadan total tiroidektomi ise benign çıkabilecek bir nodülde aşırı tedavidir. Az hücreli, kanlı bir örnek moleküler test için de yetersizdir. Zamanlama açısından tekrarın 1–3 aydan önce yapılmaması önerilir; bu hastada iki biyopsi arasında 3 ay geçmiştir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Tekrarlayan tanısal olmayan sitolojide şüpheli nodüle kor iğne biyopsisi doku tanısı sağlar.",
-        "B": "YANLIS — İki başarısız İİAB'den sonra üçüncü İİAB'nin tanı şansı düşüktür; yöntem değiştirilmelidir.",
-        "C": "YANLIS — EU-TIRADS 5 nodülde tanısız izlem malignite tanısını geciktirir.",
-        "D": "YANLIS — Az hücreli, kanlı örnek moleküler test için de yetersizdir; test indetermine sitoloji içindir.",
-        "E": "YANLIS — Doku tanısı olmadan total tiroidektomi, benign çıkabilecek bir nodülde aşırı tedavidir."
+        "A": "DOĞRU — Tekrarlayan tanısal olmayan sitolojide şüpheli nodüle kor iğne biyopsisi doku tanısı sağlar.",
+        "B": "YANLIŞ — İki başarısız İİAB'den sonra üçüncü İİAB'nin tanı şansı düşüktür; yöntem değiştirilmelidir.",
+        "C": "YANLIŞ — EU-TIRADS 5 nodülde tanısız izlem malignite tanısını geciktirir.",
+        "D": "YANLIŞ — Az hücreli, kanlı örnek moleküler test için de yetersizdir; test indetermine sitoloji içindir.",
+        "E": "YANLIŞ — Doku tanısı olmadan total tiroidektomi, benign çıkabilecek bir nodülde aşırı tedavidir."
       },
-      "etiketler": ["Kor İğne Biyopsisi", "Tanısal Olmayan Sitoloji", "Bethesda I", "EU-TIRADS"],
+      "etiketler": [
+        "Kor İğne Biyopsisi",
+        "Tanısal Olmayan Sitoloji",
+        "Bethesda I",
+        "EU-TIRADS"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Tiroid kor biyopsi",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Diğer örnekleme yöntemleri: tiroid kor biyopsi",
+        "yontem": "Birebir: 'TİİAB biyopsilerinde %10-33 oranında yetersiz/nondiagnostik sonuç gelmektedir... Tekrar edilen biyopsilerde de %9.9-47.8 arasında nondiagnostik sonuç gelebilir. Tekrarlanan ince iğne biyopsileri sonucu tanı alamayan şüpheli nodüllerde, 18-21 Gauge yarı otomatik tru-cut biyopsi iğnesi ile kor biyopsi yapılarak doku tanısı konulur.' Kaynakta karşılığı olmayan 'Kore Tiroid Radyoloji Derneği 2019' atfı, Riedel tiroiditinde ilk tercih olduğu ve 'iki ardışık tanısal olmayan sonuçtan sonra izlem ya da cerrahi de seçenektir' ifadesi çıkarıldı."
+      }
     },
     {
       "id": "s3",
@@ -63,18 +83,28 @@
         "E": "İğne biyopsisinden kaçınılıp hiperkalsemi kontrolünden sonra en blok cerrahi planlanması"
       },
       "dogru": "E",
-      "aciklama_kisa": "Klinik, laboratuvar ve US bulguları paratiroid kanseri düşündürüyorsa iğne biyopsisinden kaçınılır, çünkü iğne yolu boyunca ekim paratiromatozise yol açabilir. Termal ablasyon da bu lezyonlarda kontrendikedir.",
-      "aciklama_detay": "Çok yüksek kalsiyum ve PTH, ele gelen sert kitle, 3 cm'yi aşan, düzensiz, kapsülü kesintili ve invazyon şüphesi taşıyan lezyon paratiroid karsinomunu düşündürür. US eşliğinde paratiroid İİAB ve PTH yıkaması normalde güvenli bir yöntemdir ve paratiroid dokusunu lenf nodundan ayırmada işe yarar; ancak iğne yolu boyunca hücre ekimi paratiromatozise neden olabilir ve bu, kanser olasılığı olan olguda çok önemlidir. Bu yüzden TEMD, kanser düşündüren olgularda biyopsiden kaçınılmasını önerir. Aynı gerekçeyle ve malignite özellikleri taşıyan lezyonlar (>3 cm, hızlı büyüme, düzensiz şekil, kesintili kapsül, sınır invazyonu, anormal lenf nodu) termal ablasyon için kontrendikedir. Hiperkalsemi sıvı ve gerekirse antirezorptif ilaçla kontrol edildikten sonra deneyimli bir merkezde en blok rezeksiyon yapılır; ilk cerrahide tam rezeksiyon prognozu belirleyen başlıca etkendir.",
+      "aciklama_kisa": "Klinik olarak paratiroid malignitesi şüphesi varsa iğne girişiminden kaçınılır: paratiroid kapsülünün zedelenmesi ve iğne yolu boyunca doku ekimi paratiromatozise yol açabilir. Kaynak, paratiroid karsinomu düşünülen çok yüksek kalsiyum ve PTH düzeyli olgularda ya da sonografik olarak invaziv konturlu lezyonlarda PTH iğne aspirasyon yıkamasını ve minimal invaziv cerrahiyi önermez; cerrahi dışı ablasyon da yapılmamalıdır.",
+      "aciklama_detay": "Çok yüksek kalsiyum ve PTH, ele gelen sert kitle, 3 cm'yi aşan, düzensiz, kapsülü kesintili ve invazyon şüphesi taşıyan lezyon paratiroid karsinomunu düşündürür; kaynak bu öngörücü faktörleri belirgin yüksek PTH, şiddetli hiperkalsemi, ALP >300 IU/L ve >3 cm tümör olarak sıralar. Paratiroid İİAB'sinin teorik riski, kapsülün zedelenmesi ve paratiroid dokusunun iğne yoluna ekilmesidir (paratiromatozis); seçilmiş olgularda PTH yıkama tekniği güvenli bir yöntem olmakla birlikte, karsinom düşünülen ya da sonografik olarak invaziv konturlu lezyonlarda PTH iğne aspirasyon yıkaması ve minimal invaziv cerrahi önerilmez. Aynı gerekçeyle, klinik olarak paratiroid malignitesi şüphesi olan hastalarda paratiroid bezinin cerrahi dışı ablasyonu yapılmamalı ve histopatolojik tanı için cerrahi düşünülmelidir. Ayrıca İİAS uygulanan hastalarda masif hematom ve paratiromatozis gelişimi bildirilmiştir; girişime bağlı değişiklikler rezeksiyon materyalinde yanlışlıkla atipik adenom ya da karsinom tanısına da yol açabilir. Hiperkalsemi sıvı ve gereken tedaviyle kontrol edildikten sonra deneyimli bir merkezde en blok rezeksiyon yapılır: tümörün yayıldığı yapılar ve ipsilateral tiroid lobu çıkarılacak şekilde geniş temiz kenarlarla ve ekimden kaçınılarak yapılan cerrahi altın standarttır. Bir derlemede en blok rezeksiyon %8 lokal rekürrens ve %89 uzun sağkalımla sonuçlanırken, basit paratiroidektomi %51 rekürrens ve %53 sağkalımla sonuçlanmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Paratiroid kanseri şüphesinde İİAB iğne yolu ekimi ve paratiromatozis riski nedeniyle yapılmaz.",
-        "B": "YANLIS — Daha kalın iğneyle kor biyopsi ekim riskini azaltmaz, aksine artırır.",
-        "C": "YANLIS — Malignite özellikleri taşıyan paratiroid lezyonu termal ablasyon için kontrendikedir.",
-        "D": "YANLIS — Alkol ablasyonu şüpheli malign lezyonda uygun değildir ve sonraki cerrahiyi zorlaştıran fibrozis yapar.",
-        "E": "DOGRU — Biyopsiden kaçınılır; hiperkalsemi kontrolünden sonra en blok cerrahi yapılır."
+        "A": "YANLIŞ — Paratiroid kanseri şüphesinde İİAB iğne yolu ekimi ve paratiromatozis riski nedeniyle yapılmaz.",
+        "B": "YANLIŞ — Daha kalın iğneyle kor biyopsi ekim riskini azaltmaz, aksine artırır.",
+        "C": "YANLIŞ — Klinik olarak paratiroid malignitesi şüphesi olan hastada bezin cerrahi dışı ablasyonu yapılmamalıdır.",
+        "D": "YANLIŞ — Alkol ablasyonu şüpheli malign lezyonda uygun değildir ve sonraki cerrahiyi zorlaştıran fibrozis yapar.",
+        "E": "DOĞRU — İğne girişiminden kaçınılır; hiperkalsemi kontrol edildikten sonra en blok rezeksiyon yapılır."
       },
-      "etiketler": ["Paratiroid Karsinomu", "Paratiroid İİAB", "Paratiromatozis", "Hiperkalsemi"],
+      "etiketler": [
+        "Paratiroid Karsinomu",
+        "Paratiroid İİAB",
+        "Paratiromatozis",
+        "Hiperkalsemi"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (Ankara 2023) — paratiroid karsinomu, İİAB/PTH yıkama ve cerrahi dışı ablasyon",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları, ed. Bekir Çakır, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler) — Paratiroid İİAB ve PTH yıkaması; cerrahi dışı ablasyon; paratiroid karsinomu cerrahisi",
+        "yontem": "Birebir: 'Paratiroid bezinde ince iğne aspirasyonunun teorik potansiyel riski, paratiroid kapsülünün zedelenmesi ve paratiroid dokusunun iğne yolu ekilmesidir (paratiromatozis)... Paratiroid karsinomlarının düşünüldüğü çok yüksek serum kalsiyum ve PTH düzeyleri olan olgularda veya sonografik olarak invaziv konturlu lezyonlarda PTH iğne aspirasyon yıkaması ve minimal invaziv cerrahi önerilmemektedir'; 'Klinik olarak paratiroid malignitesi şüphesi olan hastalarda, paratiroid bezinin cerrahi dışı ablasyonu yapılmamalı...'; öngörücü faktörler (PTH, şiddetli hiperkalsemi, ALP >300 IU/L, >3 cm); 'Şüphe edildiği zaman en blok rezeksiyon yapılmalıdır... ipsilateral tiroid lobunu da içerecek şekilde geniş temiz kenarlar...'; en blok %8 rekürrens / %89 sağkalım ↔ basit paratiroidektomi %51 / %53. 'Termal ablasyon kontrendikedir' ifadesi kaynağın kendi cümlesine ('cerrahi dışı ablasyon yapılmamalı') çevrildi; 'antirezorptif ilaç' ifadesi çıkarıldı."
+      }
     },
     {
       "id": "s4",
@@ -87,18 +117,28 @@
         "E": "Lenf nodu ile uğraşmadan 150 mCi ampirik RAI verilmesi"
       },
       "dogru": "B",
-      "aciklama_kisa": "Tiroidektomi yapılmış hastada lenf nodu yıkama Tg'sinin >10 ng/mL olması, sitoloji negatif ya da tanısal olmasa bile metastaz demektir. Kistik nodda Tg yıkaması sitolojiden daha değerlidir; biyopsiyle doğrulanan lateral metastaz lateral boyun diseksiyonu gerektirir.",
-      "aciklama_detay": "Lenf nodu İİAB'sinde örneğin ilk kısmı yaymaya verildikten sonra iğne 1 cc salinle yıkanır ve yıkama sıvısında tiroglobulin (medüller kanserde kalsitonin) ölçülür. Kistik metastatik nodlarda sitoloji çoğu zaman az hücreli ya da tanısal olmayan gelir; Tg yıkaması bu durumda sitolojiden daha tanısaldır. Tiroidi alınmış hastada sonografik şüpheyle birlikte 1 ng/mL üzeri ve serum Tg'yi aşan değer şüpheli, 10 ng/mL üzeri tanı koydurucu kabul edilir; burada 480 ng/mL serum Tg'nin çok üzerindedir ve kontaminasyonla açıklanamaz. Serum anti-Tg pozitifliği yıkama sonucunu yalancı düşük gösterebilir; bu hastada negatiftir. Nodun kistik yapısı, yuvarlaklığı, hilus kaybı ve mikrokalsifikasyonu da metastazı destekler. Biyopsiyle doğrulanmış lateral lenf nodu metastazı, kompartman odaklı lateral boyun diseksiyonu gerektirir; ampirik RAI yapısal hastalığı tedavi etmede cerrahinin yerini tutmaz.",
+      "aciklama_kisa": "Yetersiz sellülariteli ve/veya kistik lenf nodlarında tanı duyarlılığı tiroglobulin yıkama tekniğiyle artırılır. Kaynağın eşikleri: Tg <1 ng/İİAB normal, 1–10 ng/İİAB sitolojiyle karar verilir, >10 ng/İİAB patolojik kabul edilir. Ameliyattan önce servikal lenf nodu metastazının gösterilmesi, total tiroidektomiye boyun diseksiyonunun eklenmesi gerekeceği için önemlidir.",
+      "aciklama_detay": "Lenf nodu İİAB'sinde iğne içeriği yayıldıktan sonra iğneler 1 mL izotonikle yıkanır; kanla kontamine örnekler santrifüj edilip süpernatan tiroglobulin için laboratuvara gönderilir. Şüpheli lenf nodu özellikleri kaynakta büyümüş nod, yağlı hilus kaybı, yuvarlak konfigürasyon, kistik değişiklikler, kalsifikasyonlar, hiperekojenite ve periferik/diffüz vaskülarite olarak sıralanır — bu hastadaki nod bunların çoğunu taşıyor. Şüpheli servikal lenf nodunun İİAB'si diferansiye tiroid karsinomu metastazı tanısında altın standarttır; yetersiz sellülarite ve kistik içerik duyarlılığı düşürdüğü için Tg yıkaması devreye girer. Benign/malign ayrımında 1,0 ng/mL eşiğiyle duyarlılık %93, özgüllük %95 bildirilmiştir; çalışmalarda kestirim noktası 0,9–39 ng/mL arasında değişmekle birlikte kaynağın pratik ölçütü <1 normal, 1–10 arası sitolojiyle karar, >10 patolojik biçimindedir. Bu hastada 480 ng/mL bu eşiğin çok üzerindedir. Serumda anti-Tg antikoru varlığı yıkama sonucunu yalancı negatif ya da düşük gösterebilir; burada anti-Tg negatiftir. Sağlam tiroid bezi olanlarda eşiğin çok daha yüksek (bir derlemede 32 ng/mL) olduğu, yani değerin tiroidektomi durumuna göre yorumlanması gerektiği de kaynakta belirtilir. Ameliyattan önce metastazın gösterilmesi, total tiroidektomiye ek olarak boyun diseksiyonu gerekeceği için kritiktir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Kistik nodda sitoloji sıklıkla yetersizdir; yüksek yıkama Tg'si metastazı doğrular.",
-        "B": "DOGRU — Yıkama Tg >10 ng/mL tanı koydurucudur; lateral boyun diseksiyonu yapılır.",
-        "C": "YANLIS — 480 ng/mL serum düzeyinin çok üzerindedir; kontaminasyonla açıklanmaz, ek görüntülemeye gerek yoktur.",
-        "D": "YANLIS — Tanı zaten yıkama Tg'siyle konmuştur; tekrar biyopsi tedaviyi geciktirir.",
-        "E": "YANLIS — Doğrulanmış yapısal nod metastazının tedavisi cerrahidir; ampirik RAI bunun yerini tutmaz."
+        "A": "YANLIŞ — Kistik nodda sitoloji sıklıkla yetersizdir; yüksek yıkama Tg'si metastazı doğrular.",
+        "B": "DOĞRU — Yıkama Tg >10 ng/mL tanı koydurucudur; lateral boyun diseksiyonu yapılır.",
+        "C": "YANLIŞ — 480 ng/mL kaynağın patolojik eşiğinin (>10 ng/İİAB) çok üzerindedir; ek görüntülemeye gerek yoktur.",
+        "D": "YANLIŞ — Tanı zaten yıkama Tg'siyle konmuştur; tekrar biyopsi tedaviyi geciktirir.",
+        "E": "YANLIŞ — Doğrulanmış yapısal nod metastazının tedavisi cerrahidir; ampirik RAI bunun yerini tutmaz."
       },
-      "etiketler": ["Tiroglobulin Yıkama", "Lenf Nodu Metastazı", "Papiller Tiroid Kanseri", "Lateral Boyun Diseksiyonu"],
+      "etiketler": [
+        "Tiroglobulin Yıkama",
+        "Lenf Nodu Metastazı",
+        "Papiller Tiroid Kanseri",
+        "Lateral Boyun Diseksiyonu"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı); TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Lenf nodu biyopsisi ve tiroglobulin yıkama",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Lenf nodu biyopsisi, tiroglobulin yıkama",
+        "yontem": "Birebir: 'Lenf nodu aspirasyon biyopsi materyali iğne içerikleri yayıldıktan sonra iğneler 1 ml izotonik ile yıkanır'; 'Tiroglobulin yıkama ile lenf bezlerinin malign veya benign ayırımında 1,0 ng/mL eşik değeri ile sensivite %93, spesifitesi %95'; 'Tiroglobulin <1ng/İAAB ise normal, 1-10 ng/İİAB ise sitoloji ile karar verilir, >10 ng/İİAB ise patolojik kabul edilebilinir'; 'Serumda anti-Tg antikor varlığı = yalancı negatif sonuç veya daha düşük değerler'; 'bu durumda total tiroidektomiye ek olarak boyun diseksiyonu gerekeceğinden, ameliyattan önce servikal lenf nodu metastazının gösterilmesi çok önemlidir'. Eşik cümlesi kaynağın ifadesine çevrildi ('serum Tg'yi aşan değer şüpheli' ibaresi çıkarıldı)."
+      }
     },
     {
       "id": "s5",
@@ -111,18 +151,28 @@
         "E": "Semptomatik nodülde ablasyon önerilmediği için tiroidektomi planlanması"
       },
       "dogru": "D",
-      "aciklama_kisa": "Solid nodülde termal ablasyondan önce benignlik iki kez gösterilmelidir: US eşliğinde iki İİAB ya da bir İİAB ile bir kor iğne biyopsisi. Tek benign sonuç yalnızca otonom, pür kistik ya da spongiform nodülde yeterlidir.",
-      "aciklama_detay": "Bası belirtileri ve kozmetik yakınması olan benign nodülde termal ablasyon artık cerrahiye birinci basamak bir alternatif olarak kabul edilir; endikasyonu belirleyen boyuttan çok semptomdur. Ancak ablasyon dokuyu çıkarmadığı için sonradan histoloji elde edilemez; bu yüzden malign bir lezyonun gözden kaçmaması için TEMD, solid nodüllerin çoğunda benignliğin (Bethesda II) US eşliğinde yapılmış iki İİAB ya da bir İİAB ile bir kor iğne biyopsisiyle doğrulanmasını ister. Otonom fonksiyone, pür kistik ya da spongiform nodüllerde tek benign sonuç yeterlidir. TSH normalken otonomi olasılığı düşüktür ve sintigrafi benignliği doğrulamaz. Moleküler test indetermine sitoloji içindir. İşlem öncesi ses değerlendirmesi de yapılır; ses kısıklığı, geçirilmiş boyun cerrahisi ya da sinire yakın nodül varsa laringoskopi önerilir ve ablasyon yalnızca rekürren laringeal sinir fonksiyonu normal olan hastaya uygulanır.",
+      "aciklama_kisa": "Kaynak, ablasyon öncesinde nodülün benign olduğunun (Bethesda II) US eşliğinde yapılmış 2 İİAB ya da 1 İİAB + 1 kor iğne biyopsisiyle gösterilmesini ister. Otonom fonksiyone, pür kistik ya da spongioform nodüller tek benign sitolojiyle de ablate edilebilir.",
+      "aciklama_detay": "Kompresif ve/veya kozmetik yakınması olan, cerrahi istemeyen benign nodüllü hastalarda termal ablasyon cerrahiye birinci seçenek alternatif olarak kullanılabilir; asemptomatik lezyonlarda önerilmez. Ancak ablasyon dokuyu çıkarmadığı için histolojik doğrulama şansı kalmaz: kaynak bu yüzden çoğu solid nodülde 2 kez benign sitoloji ister ve bunun US eşliğinde yapılmış 2 İİAB ya da 1 İİAB + 1 kor iğne biyopsisi olabileceğini söyler. Otonom fonksiyone nodüller, pür kistik ya da spongioform nodüller 1 İİAB ya da 1 kor iğne sonrası tek benign sitolojiye sahipse de ablate edilebilir. Bu hasta solid ve EU-TIRADS 3 bir nodüle sahip, TSH normal; otonomi beklenmez ve sintigrafi benignliği göstermez. Moleküler testin yeri benign değil indetermine sitolojidir. İşlem öncesi değerlendirmenin diğer parçaları: semptomların görsel analog ölçekle ve estetik kaygının nesnel ölçekle nicelleştirilmesi, nodülün hacmi ve kritik yapılarla ilişkisinin US ile belirlenmesi, tam kan sayımı, koagülasyon testleri, TSH ve sT4. Tiroid ve vokal kord fonksiyonları ile kontrendikasyonlar da değerlendirilir; ses kısıklığı olan, boyun ameliyatı geçirmiş ya da kritik yapılara yakın nodülü olan hastalarda laringoskopi önerilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tek benign sonuç yalnızca otonom, pür kistik ya da spongiform nodülde yeterlidir; bu nodül solid.",
-        "B": "YANLIS — TSH normalken otonomi olası değildir; sintigrafi benignliği doğrulamaz.",
-        "C": "YANLIS — Moleküler test benign sitolojide değil, indetermine sitolojide kullanılır.",
-        "D": "DOGRU — Solid nodülde ablasyon öncesi benignlik ikinci bir İİAB ya da kor iğne biyopsisiyle yeniden doğrulanır.",
-        "E": "YANLIS — Semptomatik benign nodül termal ablasyonun asıl endikasyonudur; ablasyon asemptomatik lezyonda önerilmez."
+        "A": "YANLIŞ — Tek benign sonuç yalnızca otonom, pür kistik ya da spongiform nodülde yeterlidir; bu nodül solid.",
+        "B": "YANLIŞ — TSH normalken otonomi olası değildir; sintigrafi benignliği doğrulamaz.",
+        "C": "YANLIŞ — Moleküler test benign sitolojide değil, indetermine sitolojide kullanılır.",
+        "D": "DOĞRU — Solid nodülde ablasyon öncesi benignlik ikinci bir İİAB ya da kor iğne biyopsisiyle yeniden doğrulanır.",
+        "E": "YANLIŞ — Semptomatik benign nodül termal ablasyonun asıl endikasyonudur; ablasyon asemptomatik lezyonda önerilmez."
       },
-      "etiketler": ["Termal Ablasyon", "Radyofrekans Ablasyon", "Benign Nodül", "Sitolojik Doğrulama"],
+      "etiketler": [
+        "Termal Ablasyon",
+        "Radyofrekans Ablasyon",
+        "Benign Nodül",
+        "Sitolojik Doğrulama"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Tiroid nodüllerinde ablasyon tedavileri: işlem öncesi değerlendirme",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Ablasyon tedavileri öncesi değerlendirme (Tablo 14.1 ve öneriler)",
+        "yontem": "Birebir: 'Nodülün benign olduğu (Bethesda II) US eşliğinde yapılmış 2 ince iğne aspirasyon biyopsisi (FNA) veya 1 FNA ve 1 kor iğne biyopsisi (CNB) ile gösterilmiş olmalıdır. Otonom fonksiyone nodüller, pür kistik veya spongioform noduller 1 FNA ya da 1 CNB sonrası tek benign sitolojiye sahipse de ablate edilebilir.' Ayrıca 'Kompresif ve/veya kozmetik semptomları olan ve cerrahi istemeyen benign tiroid nodüllü hastalarda, TA tedavileri cerrahiye birinci seçenek alternatif olarak kullanılabilir', 'Asemptomatik lezyonlarda TA önerilmemektedir' ve laringoskopi önerisi birebir doğrulandı."
+      }
     },
     {
       "id": "s6",
@@ -135,18 +185,28 @@
         "E": "Total tiroidektomi"
       },
       "dogru": "B",
-      "aciklama_kisa": "Aspirasyonla düzelmeyen pür kistik ya da kistik bileşeni baskın benign nodülde birinci seçenek alkol ablasyonudur. Kistik bileşeni %90'ın üzerindeki nodüllerde 10 yıllık hacim küçülmesi yaklaşık %98 bildirilmiştir.",
-      "aciklama_detay": "Alkol ablasyonunda %95–99'luk etanol difüzyonla hücre dehidratasyonu ve koagülatif nekroz ile küçük damarlarda tromboz ve iskemik nekroz yapar; kistlerde koagülatif nekroz baskındır. Solid bileşendeki damarlar alkolü drene ettiği için yöntem solid nodülde sınırlı etkilidir; bu nedenle kistik ya da kistik bileşeni baskın benign nodülde birinci basamaktır. Kistik bileşeni %90'ın üzerinde olan nodüllerde 10 yıllık hacim küçülme oranı %98, %50–75 olanlarda %79 bildirilmiştir. Kist sıvısı boşaltıldıktan sonra alkol yavaşça verilir; kısa süre sonra reaspire edilecekse boşaltılan hacmin yaklaşık %50'si kadar verilebilir, alkolün etki etmesi için en az iki dakika gerekir ve ağrı olursa peritiroidal kaçak araştırılır. Solid bileşeni %20'yi aşan miks nodüllerde alkol ablasyonunun ardından RFA eklenebilir. Tekrarlayan aspirasyonun başarısı sınırlıdır; LT4 süpresyonu kistlerde etkisizdir ve önerilmez.",
+      "aciklama_kisa": "Kaynak, basit aspirasyonla tedavi edilemeyen pür kistik ya da çoğunluğu kistik benign nodüllerin birinci seçenek tedavisini perkütan etanol enjeksiyonu (PEI) olarak verir; miks solid/kistik ve solid nodüllerde PEI önerilmez. PEI olguların %50–98'inde hacim azalması sağlar; semptom kontrolüyle birlikte >%50 hacim azalması olarak tanımlanan başarı oranı %64–95 arasındadır.",
+      "aciklama_detay": "PEI poliklinik şartlarında, lokal anestezi altında US eşliğinde yapılır ve %95–99'luk etil alkol kullanılır; etkisi koagülasyon nekrozu ve endotel hasarına, dolayısıyla küçük damarların trombozuna ve protein denatürasyonuna dayanır. Kistik nodüllerde bası ya da estetik sorun olduğunda cerrahiye makul bir alternatiftir ve uzun vadeli sonuçlar genellikle mükemmeldir, zamanla stabil etki gösterir. Buna karşılık solid nodüllerde az etkilidir; termal ablasyonlardaki ilerlemelerle solid nodüllerde PEI kullanımı gözden düşmüştür. Etkinliği olumsuz etkileyen faktörler: önceki müdahaleler, solid bileşenin büyümesi, multilokülarite, nodül hacminin >10 mL olması ve vaskülarizasyon artışı. Bu hastada kist tek odacıklı, ince duvarlı ve %90'ın üzerinde kistik; iki aspirasyona rağmen yeniden dolmuştur — yani PEI'nin tam hedefi. Uygulamada kist önce aspire edilir, sonra alkol verilir; iğneyi çekmeden önce iğne içi ve ucu %0,9 NaCl ile yıkanırsa etanol ekstravazasyonuna bağlı ağrı ve nadir sinir hasarı azalır. En sık komplikasyon lokal ağrıdır ve narkotik olmayan analjeziklere iyi yanıt verir. PEI tiroid fonksiyonlarını değiştirmez ve malignite oluşturmaz; tedavi edilen bazı kistler takipte hipoekojenite ve mikrohiperekoik alanlarla riskli bir görüntü kazanabilir ama bu nodüllerde malignite saptanmamıştır, bu nedenle PEI sonrası İİAB yapmaktan kaçınılmalıdır. Tek başına PEI yetersiz kalırsa RFA ile kombinasyon hacim azalmasını artırabilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — İki kez tekrarlayan kistte yeni bir aspirasyonun kalıcı başarı şansı düşüktür.",
-        "B": "DOGRU — Aspirasyona dirençli, kistik bileşeni baskın benign nodülde birinci seçenek alkol ablasyonudur.",
-        "C": "YANLIS — RFA solid ya da miks nodüllerde öne çıkar; neredeyse tümüyle kistik nodülde alkol ablasyonu birinci basamaktır.",
-        "D": "YANLIS — TSH süpresyonu kistik nodülü küçültmez ve iatrojenik hipertiroidi riski taşır.",
-        "E": "YANLIS — Minimal invaziv etkili bir seçenek varken benign kist için total tiroidektomi aşırı tedavidir."
+        "A": "YANLIŞ — Aspirasyonla tedavi edilemeyen, tekrarlayan kistte sıradaki adım PEI'dir; yeni bir aspirasyonun kalıcı başarı şansı düşüktür.",
+        "B": "DOĞRU — Aspirasyona dirençli, kistik bileşeni baskın benign nodülde birinci seçenek alkol ablasyonudur.",
+        "C": "YANLIŞ — RFA solid ya da miks nodüllerde öne çıkar; neredeyse tümüyle kistik nodülde alkol ablasyonu birinci basamaktır.",
+        "D": "YANLIŞ — TSH süpresyonu kistik nodülü küçültmez ve iatrojenik hipertiroidi riski taşır.",
+        "E": "YANLIŞ — Minimal invaziv etkili bir seçenek varken benign kist için total tiroidektomi aşırı tedavidir."
       },
-      "etiketler": ["Alkol Ablasyonu", "Kistik Nodül", "Benign Nodül", "Ablasyon Tedavileri"],
+      "etiketler": [
+        "Alkol Ablasyonu",
+        "Kistik Nodül",
+        "Benign Nodül",
+        "Ablasyon Tedavileri"
+      ],
       "zorluk": "kolay",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Perkütan etanol enjeksiyonu",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Perkütan etanol enjeksiyonu (PEI) ve ablasyon önerileri",
+        "yontem": "Birebir: 'PEI, solid tiroid nodüllerinde az etkili olmasına rağmen, benign tekrarlayan kistik tiroid nodüllerinde birinci basamak tedavi olarak kabul edilir'; öneri maddesi 'Basit aspirasyon ile tedavi edilemeyen pür kistik ya da çoğunluğu kistik benign nodüllerin birinci seçenek tedavisi Perkutan Etanol Enjeksiyonu'dur'; 'PEI vakaların %50 ila 98'inde nodül hacminde azalmaya neden olarak...'; 'başarı oranı %64 ila %95 arasında değişir'; etkinliği azaltan faktörler; '%95-99'luk etil alkol'; 'PEI sonrasında FNA yapmaktan kaçınılmalıdır'. Kaynakta BULUNMAYAN sayılar çıkarıldı: kistik bileşeni %90 üzeri nodüllerde '10 yıllık %98' ve '%50-75'te %79' oranları, 'en az iki dakika' ve 'solid bileşeni %20'yi aşan' eşiği."
+      }
     },
     {
       "id": "s7",
@@ -159,66 +219,96 @@
         "E": "Birinci basamak RAI (ya da lobektomi); termal ablasyon bunlar uygun değilse ikinci basamak alternatiftir"
       },
       "dogru": "E",
-      "aciklama_kisa": "Otonom fonksiyone nodülde termal ablasyonla TSH normalleşmesi RAI ya da cerrahiye göre daha düşük ve daha öngörülemezdir; meta-analizlerde RAI daha başarılı ve güvenli bulunmuştur. Ablasyon, birinci basamak seçenekler uygun olmadığında ikinci basamak alternatiftir.",
-      "aciklama_detay": "TEMD'ye göre otonom fonksiyone tiroid nodülünde termal ablasyon bir seçenek olarak düşünülebilir, ancak etkinliği büyük ölçüde nodül hacminde %80 ve üzeri küçülmeye bağlıdır; bu nedenle küçük (≤3 cm, özellikle 10–12 mL altı) nodüllerde daha uygundur. Bir meta-analizde 1. yılda TSH normalleşmesi %76 civarındadır; RFA ile RAI'yi karşılaştıran meta-analizde RAI başarı ve güvenlik açısından üstün bulunmuş, öncelikli seçenek konumunu korumuştur ve ablasyonun uzun vadeli verisi yetersizdir. Bu yaşta, AF'si olan ve bası belirtisi olmayan hastada RAI (ya da lobektomi) birinci basamaktır. Ablasyon yapılırsa etiyolojinin otonom nodül olduğu sintigrafiyle doğrulanmalıdır, çünkü toksik multinodüler guatr ve Graves'te etkinlik çok düşüktür; başarı ölçütü ise hacim küçülmesi değil, antitiroid ilaç ya da LT4 olmadan ötiroidinin sağlanmasıdır. Alkol ablasyonu solid nodülde sınırlı etkilidir.",
+      "aciklama_kisa": "Kaynağın önerisi açık: büyük otonom fonksiyone nodüllü hastalarda tiroid fonksiyonlarının normalleşme olasılığı düşük olduğundan termal ablasyon ilk seçenek tedavi olarak önerilmez; yalnızca RAI veya cerrahi istemeyen ya da bu tedavilere uygun olmayan hastalarda düşünülebilir. Perinodüler doku az baskılanmış, küçük nodüllü genç hastalarda ise düşünülebilir.",
+      "aciklama_detay": "Otonom fonksiyone tiroid nodülünde (AFTN) RFA'nın cerrahiye ve RAI'ye alternatif olarak güvenle kullanılabileceğine dair yayınlar birikiyor: çalışmalarda 6. ve 12. ayda ortalama %50–93,4 hacim azalması, 10 çalışmalık bir derlemede hastaların %61,7'sinde tiroid fonksiyonlarında normalleşme ve nodül hacminde %52,1–86,1 azalma bildirilmiştir. Yani hacim küçülmesi iyi, ama ötiroidiye dönüş oranı öngörülemez. Avrupa ve Kore uygulama rehberleri RFA'yı küçük (<10 mL) nodüllü ve genç hastalarda önerir; geç hipotiroidizm riski bu grupta daha azdır. Kaynağın kendi önerisi ise büyük AFTN'de termal ablasyonun birinci basamak olarak kullanılmamasıdır — bu hastada nodül hacmi yaklaşık 11 mL'dir ve ablasyon ilk sırada değildir. Lokal bası semptomu olan seçilmiş büyük AFTN'lerde daha hızlı hacim azalması için düşünülebilir, ancak bu hastada bası belirtisi yok. Ablasyon öncesinde otonom nodül tanısının sintigrafiyle doğrulanması önerilir; bu hastada sintigrafi zaten yapılmıştır. Alkol ablasyonu solid nodüllerde az etkilidir; toksik adenomlarda PEI ile hastaların yaklaşık yarısında normal tiroid fonksiyonu sağlanmış, pretoksik adenomlarda ve <15 mL hacimlilerde daha iyi sonuç alınmıştır. Tek otonom nodülde cerrahi seçilirse lobektomi yeterlidir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Otonom nodülde ablasyon RAI'den üstün değildir; meta-analizde RAI daha başarılıdır.",
-        "B": "YANLIS — Otonom nodül kendiliğinden remisyona girmez; kesin tedavi varken ömür boyu ilaç ilk tercih değildir.",
-        "C": "YANLIS — Solid bileşendeki damarlar alkolü drene eder; alkol ablasyonu solid nodülde sınırlı etkilidir.",
-        "D": "YANLIS — Tek otonom nodülde cerrahi seçilirse lobektomi yeterlidir; total tiroidektomi zorunlu değildir.",
-        "E": "DOGRU — RAI ya da lobektomi birinci basamaktır; termal ablasyon ikinci basamak alternatiftir."
+        "A": "YANLIŞ — Kaynak büyük AFTN'de termal ablasyonu ilk seçenek olarak önermez; üstünlük iddiası kaynakta yok.",
+        "B": "YANLIŞ — Otonom nodül kendiliğinden remisyona girmez; kesin tedavi varken ömür boyu ilaç ilk tercih değildir.",
+        "C": "YANLIŞ — Solid bileşendeki damarlar alkolü drene eder; alkol ablasyonu solid nodülde sınırlı etkilidir.",
+        "D": "YANLIŞ — Tek otonom nodülde cerrahi seçilirse lobektomi yeterlidir; total tiroidektomi zorunlu değildir.",
+        "E": "DOĞRU — RAI ya da lobektomi birinci basamaktır; termal ablasyon ikinci basamak alternatiftir."
       },
-      "etiketler": ["Otonom Fonksiyone Nodül", "Toksik Adenom", "Termal Ablasyon", "Radyoaktif İyot"],
+      "etiketler": [
+        "Otonom Fonksiyone Nodül",
+        "Toksik Adenom",
+        "Termal Ablasyon",
+        "Radyoaktif İyot"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Benign otonom fonksiyone tiroid nodülleri ve ablasyon önerileri",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — RFA endikasyonları: benign otonom fonksiyone tiroid nodülleri",
+        "yontem": "Birebir: 'büyük AFTN'de tiroid fonksiyonlarının normale dönme olasılığı düşük olduğundan TA'nın birinci basamak tedavi olarak kullanılmaması önerilir, TA büyük AFTN'de yalnızca RAI tedavisi veya cerrahi için aday olmayan veya bu tedavileri reddeden hastalarda düşünülmelidir'; öneri maddeleri; '%61.7'sinde tiroid fonksiyonlarında normalleşme, nodül volümünde %52.1-%86.1 azalma'; 'Avrupa ve Kore uygulama rehberleri, RFA'yı küçük (<10 mL) nodüllü ve genç hastalarda önermektedir'. Kaynakta BULUNMAYANLAR çıkarıldı: 'etkinlik %80 ve üzeri küçülmeye bağlıdır', '≤3 cm / 10-12 mL', '1. yılda TSH normalleşmesi %76', 'RFA ile RAI'yi karşılaştıran meta-analizde RAI üstün', 'TMNG ve Graves'te etkinlik çok düşük'."
+      }
     },
     {
       "id": "s8",
-      "metin": "Elli dört yaşında erkek, sol lobda rastlantısal saptanan 7 mm nodülden yapılan İİAB'de papiller tiroid karsinomu (Bethesda VI) tanısı almış. USG'de ekstratiroidal uzanım yok, nodül trakea ve rekürren laringeal sinir hattından uzak, boyunda şüpheli lenf nodu yok (T1aN0M0). Cerrahiyi ve aktif izlemi istemiyor; multidisipliner kurul RFA seçeneğini uygun buluyor.\n\nTEMD kılavuzuna göre ablasyondan önce aşağıdaki tetkiklerden hangisinin yapılması önerilir?",
+      "metin": "Elli dört yaşında erkek, sol lobda rastlantısal saptanan 7 mm nodülden yapılan İİAB'de papiller tiroid karsinomu (Bethesda VI) tanısı almış. USG'de ekstratiroidal uzanım yok, nodül trakea ve rekürren laringeal sinir hattından uzak, boyunda şüpheli lenf nodu yok (T1aN0M0). Hastanın belirgin bir retrosternal guatrı yok.\n\nCerrahiyi ve aktif izlemi istemiyor; multidisipliner kurul radyofrekans ablasyonu uygun buluyor.\n\nTEMD kılavuzuna göre ablasyon öncesi değerlendirme için en uygun seçenek hangisidir?",
       "secenekler": {
-        "A": "Serum kalsitonin",
-        "B": "Uzun dönem izlem bazalı için serum tiroglobulin ve anti-Tg",
-        "C": "131I tüm vücut taraması",
-        "D": "FDG PET-BT",
-        "E": "Tümörde BRAF V600E analizi"
+        "A": "Tam kan sayımı ve koagülasyon testleri, TSH ve serbest T4'e ek olarak tiroglobulin ve anti-Tg ölçülmesi",
+        "B": "Benignliğin US eşliğinde iki ayrı İİAB ile gösterilmesi",
+        "C": "İşlem öncesi 131I tüm vücut taraması yapılması",
+        "D": "İşlem öncesi FDG PET-BT yapılması",
+        "E": "Tümörde BRAF V600E analizi istenmesi"
       },
       "dogru": "A",
-      "aciklama_kisa": "Primer malign lezyonun ablasyonundan önce medüller tiroid karsinomunu dışlamak için kalsitonin ölçülmesi önerilir. Tiroid dokusu yerinde kaldığı için primer düşük riskli PTK'de Tg ve anti-Tg izlemi önerilmez.",
-      "aciklama_detay": "2024 uluslararası uzman konsensüsü ve 2025 ATA kılavuzu, T1aN0M0 papiller tiroid kanserinde termal ablasyonu aktif izlem ve rezeksiyona birinci basamak bir alternatif olarak kabul eder. Ablasyon öncesinde malignite tanısı mutlaka doğrulanmış olmalıdır. TEMD girişimsel kılavuzu işlem öncesi TSH ve sT4 ölçülmesini, primer malign lezyon tedavisinden önce ise medüller karsinomu dışlamak için kalsitonin ölçülmesini önerir; medüller karsinom sitolojide papiller karsinomu taklit edebilir ve ablasyon onun tedavisi değildir. Tg ve anti-Tg, rekürren ya da metastatik lezyonların ablasyonunda izlem için bazal olarak ölçülür; primer PTK'de ise tiroid dokusu yerinde kaldığı için bazal Tg yüksek kalabilir ve nüksü gösteren güvenilir bir eşik yoktur, bu nedenle izlemi önerilmez. Tüm vücut taraması ve PET-BT bu evrede gereksizdir; BRAF V600E sonucu ablasyon kararını değiştirmez.",
+      "aciklama_kisa": "Kılavuzun ablasyon öncesi değerlendirme tablosunda malign lezyonlar için istenen laboratuvar tetkikleri tam kan sayımı, koagülasyon testleri, TSH ve serbest T4'e ek olarak tiroglobulin ve anti-Tg'dir. Tanı primer malignitede sitolojiyle, rekürrenste sitoloji ya da Tg yıkamasıyla konur.",
+      "aciklama_detay": "Ablasyon öncesi değerlendirmede ilk adım lezyonun yapısını belirlemek, yani nodülün sonografik özelliklerini, sitolojisini ve fonksiyonel durumunu saptamaktır; hasta işlemin standart tedavilere göre avantaj ve kısıtlılıkları konusunda sözlü ve yazılı bilgilendirilir. Kılavuzun tablosu benign ve malign lezyonları ayırır: benign nodülde çoğu solid lezyon için 2 kez benign sitoloji gerekirken, malign lezyonda tanı primer malignitede sitolojik, rekürrenste sitoloji ya da Tg yıkamasıyla konur. Laboratuvar sütunu da ayrışır — benignde tam kan sayımı, koagülasyon testleri, TSH ve sT4; malignde bunlara Tg ve anti-Tg eklenir. Bu hastada 'iki benign sitoloji' ölçütü geçerli değildir, çünkü sitoloji zaten malign. US'de hacim ve lezyon sayısı, nodül sınırları ve risk taşıyan kritik yapılar tanımlanır; kılavuz tehlikeli üçgene (trakea, sempatik gangliyon, karotis) yakın lezyonlarda dikkatli olunmasını ister. Küratif amaçla tedavi edilen malign nodüllerde lezyon dışındaki çevrede de ablatif kenar istenir; bir çalışmada papiller mikrokarsinomda en az 2 mm'lik çevre ablasyon alanı bildirilmiştir. Termal ablasyon, cerrahiye uygun olmayan ya da cerrahiyi veya aktif izlemi reddeden düşük riskli papiller mikrokarsinom hastalarında düşünülebilir — bu hastanın durumu budur. Belirgin derecede büyük retrosternal guatrı olanlarda ise RFA önerilmez.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Primer malign lezyon ablasyonundan önce medüller karsinomu dışlamak için kalsitonin önerilir.",
-        "B": "YANLIS — Tiroid dokusu yerinde kaldığı için primer PTK ablasyonu sonrası Tg/anti-Tg izlemi önerilmez.",
-        "C": "YANLIS — Tiroid bezi yerindeyken ve düşük riskli hastalıkta 131I taraması anlamsızdır.",
-        "D": "YANLIS — T1aN0M0 hastalıkta PET-BT evrelemeye katkı sağlamaz.",
-        "E": "YANLIS — BRAF V600E sonucu ablasyon uygunluğunu belirlemez; kılavuz rutin olarak istemez."
+        "A": "DOĞRU — Malign lezyonun ablasyonu öncesinde istenen laboratuvar tetkikleri tam kan sayımı, koagülasyon testleri, TSH, sT4 ve ayrıca Tg ile anti-Tg'dir.",
+        "B": "YANLIŞ — İki benign sitoloji ölçütü benign nodüllerin ablasyonu içindir; burada sitoloji maligndir.",
+        "C": "YANLIŞ — İşlem öncesi değerlendirmede 131I tüm vücut taraması yer almaz.",
+        "D": "YANLIŞ — FDG PET-BT ablasyon öncesi rutin değerlendirmenin parçası değildir.",
+        "E": "YANLIŞ — Ablasyon öncesi moleküler/mutasyon analizi kılavuzun işlem öncesi değerlendirmesinde istenmez."
       },
-      "etiketler": ["Papiller Mikrokarsinom", "Termal Ablasyon", "Kalsitonin", "Ablasyon Öncesi Değerlendirme"],
+      "etiketler": [
+        "Papiller Mikrokarsinom",
+        "Termal Ablasyon",
+        "Kalsitonin",
+        "Ablasyon Öncesi Değerlendirme"
+      ],
       "zorluk": "zor",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Ablasyon öncesi değerlendirme (Tablo 14.1) ve malign lezyonlarda RFA",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Ablasyon tedavileri öncesinde gerekli tiroid nodül değerlendirmeleri (Tablo 14.1); malign tiroid lezyonları",
+        "yontem": "Tablo 14.1'in malign sütunu birebir: tanı 'Primer malignite: Sitolojik olarak / Rekürrens: Sitoloji ya da Tg yıkama ile gösterilmiş'; laboratuvar 'Tam kan sayımı, koagülasyon testleri, TSH ve serbest T4, Tg ve anti Tg'. Ayrıca 'Termal Ablasyon tedavileri, cerrahiye uygun olmayan veya cerrahiyi veya aktif izlemi reddeden düşük riskli PTMC hastalarının tedavisinde düşünülebilir', 'minimum 2 mm'lik çevre ablasyon alanı', 'RFA önemli derecede büyük retrosternal guatrı olanlarda önerilmemektedir'. SORU YENİDEN KURULDU: eski soru ablasyon öncesi kalsitonin ölçümünü doğru yanıt sayıyor ve 'Tg ile anti-Tg izlemi önerilmez' diyordu; kaynak bunun TERSİNİ söylüyor (malign lezyonda Tg ve anti-Tg isteniyor) ve işlem öncesi kalsitonin ölçümünü ablasyon bölümünde hiç anmıyor. Harf (A) korunarak soru kaynağa göre yeniden kuruldu."
+      }
     },
     {
       "id": "s9",
       "metin": "Altmış yaşında kadın, 32 mm benign (iki kez doğrulanmış) solid nodülü nedeniyle radyofrekans ablasyonu (RFA) planlanıyor. Nodülün arka-iç kenarı trakeoözofageal oluğa, yani rekürren laringeal sinirin beklenen seyrine çok yakın. İşlem öncesi laringoskopide vokal kordlar normal. Operatör sinir hattını korumak için hidrodiseksiyon yapacak.\n\nTEMD kılavuzuna göre hidrodiseksiyon için en uygun seçenek hangisidir?",
       "secenekler": {
-        "A": "Oda sıcaklığında %0,9 NaCl; kritik yapılardan 2 mm uzaklık yeterli",
-        "B": "Sinir hattına lidokainli serum fizyolojik; ağrı ve sinir uyarısı böylece önlenir",
-        "C": "Soğuk (0–4 °C) %5 dekstroz; kritik yapılardan en az 5 mm uzaklık işlem boyunca korunur",
-        "D": "Soğuk %0,9 NaCl; kritik yapılardan en az 5 mm uzaklık işlem boyunca korunur",
-        "E": "RFA'da hidrodiseksiyon kontrendikedir; nodülün arka kenarı ablate edilmeden bırakılır"
+        "A": "%0,9 NaCl ile hidrodiseksiyon; sıvının işlem boyunca tazelenmesi gerekmez",
+        "B": "Sinir hattına lidokainli serum fizyolojik verilmesi ve ablasyon boyunca rutin sinir monitorizasyonu yapılması",
+        "C": "%5 dekstroz ya da steril su ile hidrodiseksiyon; iyonik sıvılar RF akımını yayma riski taşıdığı için salin kullanılmaz",
+        "D": "%0,9 NaCl ile hidrodiseksiyon; iyonik olması RF akımını ilettiği için ablasyon etkinliğini artırır",
+        "E": "Hidrodiseksiyon yalnızca mikrodalga ablasyonda uygulanabilir; RFA'da yapılamaz"
       },
       "dogru": "C",
-      "aciklama_kisa": "RFA'da hidrodiseksiyon sıvısı soğuk %5 dekstrozdur (izoozmolar, noniyonik, termal bariyer). İzotonik salin elektriği ilettiği için RFA'da kullanılmaz (mikrodalgada kullanılabilir). Tümör kritik yapılardan en az 5 mm ayrılmalı ve bu mesafe korunmalıdır.",
-      "aciklama_detay": "Hidrodiseksiyon, hedef lezyon ile rekürren laringeal sinir, trakea, özofagus, vagus, sempatik ganglion ve karotis kılıfı arasına sıvı verilerek yapay bir güvenlik mesafesi oluşturmaktır. Soğuk (0–4 °C) %5 dekstroz izoozmolar ve noniyonik olduğu için hem termal bariyer oluşturur hem de radyofrekans akımını iletmez. İzotonik salin iyonik bir sıvıdır, elektriği iletir ve ablasyon alanını istenmeyen yöne yayabilir; bu yüzden RFA'da kullanılmaz, mikrodalga ablasyonda ise kullanılabilir. Lezyon kritik yapılardan en az 5 mm ayrılmalı ve bu mesafe sürekli infüzyon ya da bolusla işlem boyunca korunmalıdır. Rekürren laringeal sinir ve vagus hattına lokal anestezik verilmemelidir, çünkü termal sinir hasarının erken fark edilmesini engeller; sinir hasarı erken fark edilirse bölgeye soğuk %5 dekstroz bolusu verilir. Nodül kenarlarının ablate edilmeden bırakılması ise yeniden büyümenin başlıca nedenidir.",
+      "aciklama_kisa": "Kılavuz, tiroid RFA'sında hidrodiseksiyon için iyonik sıvıların RF akımını yayma riski nedeniyle salin yerine dekstroz ya da steril su kullanılmasını önerir. Sıvı, US eşliğinde 18–22 G bir spinal iğneyle verilir ve ablasyon boyunca çevre dokulara yayıldığı için periyodik olarak tekrar eklenmesi gerekir.",
+      "aciklama_detay": "Tedavi edilecek bölge kritik dokulara yakınsa hidrodiseksiyon düşünülebilir. Kılavuzun tiroid RFA bölümündeki iki teknik ayrıntı belirleyicidir: (1) iyonik sıvıların RF akımını yayma riski nedeniyle salin yerine dekstroz ya da steril su önerilir; (2) sıvı, hidrodiseksiyonun istendiği boşluğa ya da yakınına US eşliğinde 18–22 G spinal iğneyle verilir ve görüntüyü bozacak hava girmesini önlemek için stiletsiz iğne, şırıngaya bağlı olarak hazır bekletilir. Ablasyon süresince sıvı çevre dokulara yayıldığından periyodik olarak tazelenmesi gerekir. RF elektrodu ayrıca nodülü hafifçe kaldırarak kritik yapılardan uzaklaştırmak için de kullanılabilir. Güvenlik gerekçesiyle büyük nodüllerde ve bitişik kritik yapı varlığında nodül çevresinin birkaç milimetresi kasıtlı olarak ablate edilmeden bırakılabilir; buna karşılık küratif amaçla tedavi edilen malign lezyonlarda çevrede ablatif kenar istenir (papiller mikrokarsinomda en az 2 mm bildirilmiştir). Sinir monitorizasyonu tiroid RFA sırasında rutin kullanılmaz; ses değişikliği ve pitozis gibi komplikasyonlar lokal anestezi altında hastayla iletişim kurularak izlenir. (Kaynaklar arası fark: TEMD Paratiroid Hastalıkları kitabı paratiroid ablasyonunda hidrodiseksiyon sıvısı olarak \"%5 dekstroz ya da serum fizyolojik\" diyor ve paratiroid nodülünün komşu yapılardan en az 5 mm uzak tutulmasını istiyor; tiroid RFA bölümü ise salinden kaçınılmasını söylüyor ve sayısal bir mesafe vermiyor. Tercih sizin.)",
       "secenekAciklamalari": {
-        "A": "YANLIS — Salin RFA akımını iletir; 2 mm güvenlik mesafesi de yetersizdir.",
-        "B": "YANLIS — Sinir hattına lokal anestezik, termal hasarın erken fark edilmesini engellediği için önerilmez.",
-        "C": "DOGRU — Soğuk %5 dekstroz ve en az 5 mm'lik mesafenin işlem boyunca korunması önerilir.",
-        "D": "YANLIS — Mesafe doğru olsa da salin iyonik olduğu için RFA'da hidrodiseksiyon sıvısı olarak kullanılmaz.",
-        "E": "YANLIS — Hidrodiseksiyon tam da bu durum için vardır; kenarı ablate etmemek yeniden büyümeye yol açar."
+        "A": "YANLIŞ — Sıvı ablasyon süresince çevre dokulara yayıldığı için periyodik olarak tekrar eklenmesi gerekir; ayrıca salin önerilmez.",
+        "B": "YANLIŞ — Hidrodiseksiyonun amacı termal bariyer oluşturmaktır, anestezi değil; sinir monitorizasyonu tiroid RFA'sında rutin kullanılmaz.",
+        "C": "DOĞRU — İyonik sıvılar RF akımını yayabildiği için salin yerine dekstroz ya da steril su kullanılır.",
+        "D": "YANLIŞ — Akımın yayılması istenen bir şey değildir; tam bu nedenle salinden kaçınılır.",
+        "E": "YANLIŞ — Hidrodiseksiyon tiroid RFA'sında kritik dokulara yakın lezyonlarda önerilen bir manevradır."
       },
-      "etiketler": ["Radyofrekans Ablasyon", "Hidrodiseksiyon", "Rekürren Laringeal Sinir", "Termal Hasar"],
+      "etiketler": [
+        "Radyofrekans Ablasyon",
+        "Hidrodiseksiyon",
+        "Rekürren Laringeal Sinir",
+        "Termal Hasar"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Radyofrekans ablasyon tekniği (hidrodiseksiyon)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Radyofrekans ablasyon: teknik ve temel prensipler; TEMD Paratiroid Hastalıkları, ed. Bekir Çakır, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler) — paratiroid termal ablasyonu (karşılaştırma)",
+        "yontem": "Birebir: 'Ek olarak hidrodiseksiyon için, iyonik sıvıların RF akımını yayma riski nedeniyle, salin yerine dektroz ya da steril su kullanılması önerilir. US eşliğinde, hidrodiseksiyonun istendiği boşluğa veya yakınına bir spinal iğne (18-22 gauge) ilerletilir... Sıvıyı periyodik olarak tekrar eklemek gerekir çünkü ablasyon işlemi süresince sıvı çevre dokulara yayılır'; 'Sinir monitorizasyonu tiroid RFA sınırasında rutin kullanılmaz'. Kaynakta BULUNMAYAN 'soğuk (0-4 °C)' ve 'kritik yapılardan en az 5 mm' ölçütleri seçenek metninden çıkarıldı; 5 mm ölçütü TEMD Paratiroid kitabının PARATİROİD ablasyon bölümünde geçiyor (orada sıvı olarak serum fizyolojik de kabul ediliyor) ve bu fark açıklamaya 'Kaynaklar arası fark' olarak yazıldı."
+      }
     },
     {
       "id": "s10",
@@ -227,70 +317,100 @@
         "A": "Acil cerrahi eksplorasyon ve lobektomi",
         "B": "Malignite dışlamak için acil İİAB",
         "C": "Geniş spektrumlu IV antibiyotik ve cerrahi drenaj",
-        "D": "Gözlem ve konservatif tedavi; gerekirse antibiyotik ve kısa süreli steroid, yanıtsızsa aspirasyon ya da drenaj",
+        "D": "Gözlem ve konservatif tedavi (antibiyotik ve/veya analjezik); apse gelişirse cerrahi tedavi",
         "E": "Kalan nodül dokusu için erken tekrar RFA"
       },
       "dogru": "D",
-      "aciklama_kisa": "Ablasyondan 2 hafta–3 ay sonra ani boyun şişliği ve ağrısı nodül rüptürünü düşündürür; tanı genellikle yalnızca USG ile konur. Hava yolu tıkanıklığı yoksa ilk yaklaşım gözlemdir; ağrı ve şişlikte antibiyotik ve steroid başlanabilir, yanıtsızlıkta aspirasyon, drenaj ya da nadiren cerrahi gerekir.",
-      "aciklama_detay": "Nodül rüptürü termal ablasyonun nadir ama önemli bir komplikasyonudur; gecikmiş kanama ya da likefaksiyon nekrozunun peritiroidal alana, çoğunlukla öne doğru yayılmasıyla oluştuğu düşünülür. RFA'nın rekürren laringeal sinir hasarından sonra en sık ikinci majör komplikasyonudur. Hastalar tipik olarak işlemden 2 hafta ile 3 ay sonra ani şişlik ve ağrıyla gelir. Tanı USG'deki kapsül yırtığı ve dışa yayılan içerikle konur. Hava yolu tehlikede değilse ilk tedavi gözlemdir; ağrı ve şişlik için antibiyotik ve steroid verilebilir. Konservatif tedavi başarısız olursa ya da apse gelişirse aspirasyon, insizyon ve drenaj, nadiren cerrahi rezeksiyon gerekir. İşlem öncesi risk faktörleri belirsiz olduğundan önlemeden çok erken tanıma ve yönetim önemlidir. Bu tablo malignite işareti değildir; ablate edilmiş dokudan biyopsi de yanıltıcı olabilir.",
+      "aciklama_kisa": "Nodül rüptürü, gecikmiş kanama ya da boyun masajı sonrası tümör duvarının yırtılmasıyla gelişen ani hacim artışıdır; genellikle takipte RFA bölgesinde ani boyun şişliği ve ağrı olarak ortaya çıkar ve US/BT'de kapsülün bozulup tümörün boynun önüne doğru ilerlediği görülür. Hastalar sıklıkla antibiyotik ve/veya analjeziklerle konservatif tedavi edilir; apse durumunda cerrahi gerekebilir.",
+      "aciklama_detay": "Kılavuz nodül rüptürünü, nodülde gecikmiş bir kanama ya da boyun masajı sonrasında tümör duvarında bir yırtılma ile gelişen ani hacim artışı olarak tanımlar. Tipik tablo, takip sırasında RFA bölgesinde ani boyun şişkinliği ve ağrıdır; US ya da BT'de tiroid kapsülünün bozulduğu ve tümörün boynun önüne doğru ilerlediği görülür — bu hastanın bulguları birebir budur. Ses değişikliğinden sonra gelişen ikinci en sık majör komplikasyondur. Yönetim konservatiftir: hastalar sıklıkla antibiyotik ve/veya analjezik ile tedavi edilir, apse durumunda cerrahi gerekebilir. Burada ateş yok, lökosit ve CRP normal, sınırlı apse koleksiyonu ve hava yolu basısı yok; dolayısıyla acil cerrahi, acil biyopsi ya da drenaj gerekmez. Komplikasyonların çoğu iğne ucunun ultrasonla sürekli izlenmesi ve hedef lezyonun kapsülü dışına ısı verilmemesiyle engellenebilir. Rüptür bir malignite işareti değildir; ayrıca ablate edilmiş dokudan alınacak örneğin yorumu da sorunludur — kılavuz az sayıda çalışmaya dayanarak RFA ya da lazer ablasyonu izleyen dönemde komşu tiroid dokusunda atipik değişiklik ya da neoplastik dönüşüm görülmediğini bildirir ve tekrar ablasyon öncesinde sitolojik değerlendirme önerir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Hava yolu tıkanıklığı ve apse yokken acil cerrahi gereksizdir; çoğu olgu konservatif düzelir.",
-        "B": "YANLIS — Rüptür malignite göstergesi değildir; ablasyon sonrası doku biyopsisi yanıltıcıdır.",
-        "C": "YANLIS — Enfeksiyon bulgusu ve apse koleksiyonu yoktur; drenaj konservatif tedavi başarısız olursa gündeme gelir.",
-        "D": "DOGRU — Hava yolu sorunu olmayan rüptürde ilk yaklaşım gözlem/konservatif tedavidir.",
-        "E": "YANLIS — Akut rüptür tablosunda yeniden ablasyon endikasyonu yoktur."
+        "A": "YANLIŞ — Hava yolu tıkanıklığı ve apse yokken acil cerrahi gereksizdir; çoğu olgu konservatif düzelir.",
+        "B": "YANLIŞ — Rüptür malignite göstergesi değildir; ablasyon sonrası doku biyopsisi yanıltıcıdır.",
+        "C": "YANLIŞ — Enfeksiyon bulgusu ve apse koleksiyonu yoktur; cerrahi drenaj apse durumuna ayrılır.",
+        "D": "DOĞRU — Rüptürde yönetim konservatiftir: antibiyotik ve/veya analjezik; apse gelişirse cerrahi gerekebilir.",
+        "E": "YANLIŞ — Akut rüptür tablosunda yeniden ablasyon endikasyonu yoktur."
       },
-      "etiketler": ["Nodül Rüptürü", "Radyofrekans Ablasyon", "Ablasyon Komplikasyonları", "Konservatif Tedavi"],
+      "etiketler": [
+        "Nodül Rüptürü",
+        "Radyofrekans Ablasyon",
+        "Ablasyon Komplikasyonları",
+        "Konservatif Tedavi"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — RFA komplikasyonları: nodül rüptürü",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Radyofrekans ablasyon komplikasyonları ve yönetimi (nodül rüptürü)",
+        "yontem": "Birebir: 'Nodul rüptürü, nodülde gecikmiş bir kanama veya boyun masajı sonrasında tümör duvarında bir yırtılma ile gelişen nodülde ani hacim artışı olarak tanımlanır. Genellikle takip sırasında RFA bölgesinde ani bir boyun şişkinliği ve ağrı olarak ortaya çıkar. Genellikle US veya BT'de tiroid kapsülünün bozulduğu ve tümörün boynun önüne doğru ilerlediği görülür. Ses değişikliğinden sonra gelişen ikinci en sık majör komplikasyondur. Nodül rüptürü olan hastalar sıklıkla antibiyotikler ve/veya analjezikler ile konservatif olarak tedavi edilir, ancak apse durumunda cerrahi tedavi gerekebilir.' Kaynakta BULUNMAYANLAR çıkarıldı: kısa süreli steroid, '2 hafta ile 3 ay' zaman penceresi, 'likefaksiyon nekrozu' mekanizması ve aspirasyon/insizyon basamakları."
+      }
     },
     {
       "id": "s11",
-      "metin": "Elli beş yaşında erkek, iki tarafta bası yapan benign nodülleri nedeniyle aşamalı RFA planlanmış; işlem öncesi laringoskopide her iki vokal kord hareketli bulunmuş. Sol taraftaki nodül 3 gün önce ablate edilmiş. Dünden beri sesi kısık ve boğuk; nefes darlığı ya da aspirasyon yok. Sağ taraf için işlem 1 hafta sonraya planlanmış.\n\nTEMD kılavuzuna göre bu aşamada en uygun yaklaşım hangisidir?",
+      "metin": "Elli sekiz yaşında kadın, iki kez benign doğrulanmış, bası yakınması yapan arka yerleşimli solid nodülü nedeniyle peritiroidal lokal anestezi altında radyofrekans ablasyonu uygulanıyor. İşlem öncesi laringoskopide vokal kordlar normaldi.\n\nAblasyonun ortasında hasta sesinin kısıldığını söylüyor; uyanık, konuşabiliyor, nefes darlığı ve aspirasyon yok. SpO₂ %98.\n\nTEMD kılavuzuna göre bu aşamada en uygun yaklaşım hangisidir?",
       "secenekler": {
-        "A": "Laringoskopiyle vokal kord hareketinin değerlendirilmesi ve sinir fonksiyonu düzelene kadar sağ taraf ablasyonunun ertelenmesi",
-        "B": "Ses değişikliği çoğunlukla geçici olduğundan sağ tarafın planlandığı gibi ablate edilmesi",
-        "C": "Sağ taraf işleminin aynı hafta, sinir hattına lidokain verilerek yapılması",
-        "D": "Sağ taraftaki nodül için ablasyon yerine hemen tiroidektomi planlanması",
-        "E": "Yüksek doz steroid başlanıp sağ taraf işleminin planlandığı gibi yapılması"
+        "A": "Şüpheli termal yaralanma olan bölgeye soğuk irrigasyon uygulanması; ses değişikliğinin sıklıkla geçici olduğunun bilinmesi ve hastayla iletişim kurularak izlenmesi",
+        "B": "İşlemin planlandığı gibi tamamlanıp hiçbir ek önlem alınmaması",
+        "C": "Hastanın konuşmasını engellemek için derin sedasyona ya da genel anesteziye geçilmesi",
+        "D": "Ses kısıklığının kalıcı olacağı varsayılarak acil cerrahi eksplorasyon yapılması",
+        "E": "Topraklama pedlerinin boyuna taşınması"
       },
       "dogru": "A",
-      "aciklama_kisa": "Ablasyon sonrası ses değişikliği laringeal muayene gerektirir. Tek taraflı ablasyondan sonra sinir hasarından şüpheleniliyorsa karşı taraf, sinir fonksiyonu düzelene kadar ertelenir; iki taraflı rekürren sinir hasarı hava yolunu tehdit eder.",
-      "aciklama_detay": "RFA'nın en sık majör komplikasyonu rekürren laringeal sinirin termal yaralanmasına bağlı ses değişikliğidir ve çoğu zaman geçicidir. TEMD, işlemden sonra hastanın bildirdiği ya da hekimin saptadığı ses değişikliğinin laringeal muayeneyle vokal kord hareketliliği açısından değerlendirilmesini önerir; ses, objektif vokal kord fonksiyonunun zayıf bir göstergesidir. İki taraflı ablasyon planlanan hastada işlem öncesi iki vokal kordun hareketliliği doğrulanmalı, ses değişikliği gelişirse karşı tarafa geçmeden önce muayene yenilenmelidir; eşzamanlı yerine kademeli ablasyon bu nedenle daha güvenlidir. Sinir hasarından şüpheleniliyorsa karşı taraf, sinir fonksiyonu düzelene kadar ertelenir; aksi halde iki taraflı vokal kord felci ve hava yolu tıkanıklığı riski doğar. Rekürren sinir ve vagus hattına lokal anestezik verilmez, çünkü termal hasarın erken fark edilmesini engeller.",
+      "aciklama_kisa": "Rekürren laringeal sinirin termal yaralanmasından kaynaklanan ses değişikliği RFA'nın en sık görülen majör komplikasyonudur. Kılavuz, ses değişikliği meydana geldiğinde şüpheli termal yaralanma olan bölgeye soğuk irrigasyon uygulanmasını önerir; ses değişikliği sıklıkla geçicidir.",
+      "aciklama_detay": "Ses değişikliği, RFA'nın en sık görülen majör komplikasyonudur ve rekürren laringeal sinirin termal yaralanmasından kaynaklanır. Kılavuzun önerdiği yöntem, şüpheli termal yaralanma olan bölgeye soğuk irrigasyon uygulanmasıdır; tablo sıklıkla geçicidir. Bu komplikasyonun erken yakalanabilmesi doğrudan anestezi seçimine bağlıdır: Kore Girişimsel Radyoloji Topluluğu 2017'de tiroid RFA için derin sedasyon ya da genel anestezi yerine peritiroidal lokal anestezi kullanılmasını önermiştir, çünkü genel anestezi veya derin sedasyon ablasyon sırasında gelişebilecek komplikasyonların farkedilmesini geciktirir. Lokal anesteziyle ses değişikliği ve pitozis gibi komplikasyonlar hastayla iletişim kurularak takip edilebilir; hastalardan boyun ağrısı başlayınca bildirmeleri istenir, çünkü bu genellikle tiroid kapsülünün ısınmasını ve ısının bez dışına yayılmasını gösterir ve tedavinin durdurulup probun yeniden konumlandırılması gerekir. Sinir monitorizasyonu tiroid RFA'sında rutin kullanılmaz. Önleme tarafında ise iğne ucunun ultrasonla sürekli izlenmesi ve hedef lezyonun kapsülü dışına ısı verilmemesi esastır; kritik yapılara yakın bölgelerde hidrodiseksiyon ve daha küçük aktif uç kullanımı güvenliği artırır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Önce laringoskopi; sinir fonksiyonu düzelene kadar karşı taraf ertelenir.",
-        "B": "YANLIS — Tek taraflı sinir hasarı varken karşı tarafa geçmek iki taraflı felç ve hava yolu riski taşır.",
-        "C": "YANLIS — Sinir hattına lokal anestezik termal hasarın erken tanınmasını engeller; zamanlama da güvensizdir.",
-        "D": "YANLIS — Cerrahi de rekürren sinir riski taşır; önce mevcut sinir durumu değerlendirilmelidir.",
-        "E": "YANLIS — Steroid karşı taraf işlemini güvenli hale getirmez; önce vokal kord muayenesi gerekir."
+        "A": "DOĞRU — Soğuk irrigasyon kılavuzun önerdiği yöntemdir; ses değişikliği sıklıkla geçicidir ve lokal anestezi altında hastayla iletişim kurularak izlenir.",
+        "B": "YANLIŞ — Ses değişikliği majör bir komplikasyonun işaretidir; önlem almadan devam etmek doğru değildir.",
+        "C": "YANLIŞ — Derin sedasyon ya da genel anestezi, ablasyon sırasında gelişen komplikasyonların farkedilmesini geciktirir; bu nedenle önerilmez.",
+        "D": "YANLIŞ — Ses değişikliği sıklıkla geçicidir; acil cerrahi eksplorasyon endikasyonu yoktur.",
+        "E": "YANLIŞ — Topraklama pedleri tipik olarak bacaklara yerleştirilir; boyuna taşımak cilt hasarı riskini artırır ve sinir yaralanmasını çözmez."
       },
-      "etiketler": ["Rekürren Laringeal Sinir", "Ses Değişikliği", "Bilateral Ablasyon", "Laringoskopi"],
+      "etiketler": [
+        "Rekürren Laringeal Sinir",
+        "Ses Değişikliği",
+        "Bilateral Ablasyon",
+        "Laringoskopi"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — RFA komplikasyonları: disfoni",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Radyofrekans ablasyon komplikasyonları: disfoni, lokal anestezi tercihi",
+        "yontem": "Birebir: 'RLN'nin termal yaralanmasından kaynaklanan ses değişikliği, RFA'nın en sık görülen majör komplikasyonudur. Seste bir değişiklik meydana geldiğinde, şüpheli termal yaralanma olan bölgeye soğuk irrigasyon RLN yaralanmasını hafifletmek için önerilen yöntemdir. Ses değişikliği sıklıkla geçicidir.'; 'Genel anestezi veya derin sedasyon, ablasyon sırasında gelişebilecek komplikasyonların farkedilmesini geciktirebilir'; 'Lokal anesteziyle, ses değişikliği ve pitozis gibi komplikasyonlar hastayla iletişim kurularak takip edilebilir'; 'Sinir monitorizasyonu tiroid RFA sınırasında rutin kullanılmaz'; topraklama pedlerinin 'tipik olarak bacaklara yerleştirildiği'. SORU YENİDEN KURULDU: eski soru tek taraflı ablasyondan sonra karşı tarafın ertelenmesini doğru yanıt sayıyordu; Drive klasöründeki kılavuzlarda aşamalı iki taraflı ablasyonun ertelenmesine dair bir ifade YOK. Harf (A) korunarak kaynaktan doğrulanabilir soruya çevrildi."
+      }
     },
     {
       "id": "s12",
-      "metin": "Kırk dokuz yaşında kadın, sol lobdaki 2.2 cm otonom fonksiyone nodül (sintigrafide sıcak, TSH 0.2 mU/L, sT4 normal) nedeniyle, RAI ve cerrahiyi kabul etmediği için RFA yapılmış. İşlem öncesinde antitiroid ilaç kullanmıyordu. İşlemden 10 gün sonra çarpıntı, uykusuzluk ve kas ağrısı ile başvuruyor.\n\nTetkikler:\nTSH: <0.01 mU/L\nsT4: 2.1 ng/dL ↑ (N: 0.8–1.8)\nNabız: 104/dk, sinüs ritmi\n\nBu hasta için en uygun yaklaşım hangisidir?",
+      "metin": "Altmış bir yaşında erkek, iki kez benign doğrulanmış 26 mL'lik solid nodülü nedeniyle boyunda bası ve kozmetik yakınma tanımlıyor. Cerrahi istemiyor ve radyofrekans ablasyonu soruyor. TSH normal, laringoskopide vokal kordlar normal.\n\nÖzgeçmişinde iskemik kardiyomiyopati nedeniyle implante edilmiş ve ritim desteği için bağımlı olduğu bir kardiyoverter-defibrilatör (ICD) var.\n\nTEMD kılavuzuna göre bu hasta için en uygun değerlendirme hangisidir?",
       "secenekler": {
-        "A": "Metimazol 20 mg/gün başlanması",
-        "B": "Ablasyon başarısız sayılıp RAI verilmesi",
-        "C": "Beta blokerle semptom kontrolü ve kendiliğinden gerilemesinin beklenmesi",
-        "D": "Prednizolon 40 mg/gün başlanması",
-        "E": "Ablasyonun başarısız sayılıp hemen lobektomi planlanması"
+        "A": "ICD'nin önemi yoktur; standart monopolar RFA uygulanabilir",
+        "B": "ICD'li hastada tek uygun seçenek perkütan etanol enjeksiyonudur",
+        "C": "Tiroid RFA'sında sıklıkla monopolar elektrot kullanıldığı ve ICD fonksiyonlarını bozabileceği için ICD'li hastalarda faydadan çok zarar olabilir; RFA önerilmez — elektrik yayılımını en aza indiren bipolar elektrotlar bu grupta daha uygun olur",
+        "D": "Topraklama pedlerinin kollara taşınması sorunu ortadan kaldırır",
+        "E": "Gebelikte olduğu gibi ICD'de de yüksek yoğunluklu odaklanmış ultrason birinci seçenektir"
       },
       "dogru": "C",
-      "aciklama_kisa": "Özellikle otonom nodül ablasyonundan sonra geçici hipertiroidi görülebilir; tablo büyük ölçüde yıkıcı tiroidit kökenlidir, 2–4 haftada kendiliğinden geriler ve semptomlar beta blokerle kontrol edilir. Antitiroid ilaç nadiren gerekir.",
-      "aciklama_detay": "Termal ablasyon sonrasında ablate edilen dokudan hormon salınımına bağlı geçici hipertiroidi gelişebilir; en çok otonom fonksiyone nodül ablasyonundan sonra görülür. Çarpıntı, anksiyete, uykusuzluk ve miyalji genellikle işlemden 2–4 hafta sonra kendiliğinden geriler. Tablo ağırlıklı olarak yıkıcı olduğu için hormon sentezini baskılayan antitiroid ilaç nadiren gerekir; hafif semptomların kontrolünde beta blokerler etkilidir. İşlem öncesinde antitiroid ilaç kullanan hastalarda ise tedaviye işlemden sonra en az 3–4 hafta ya da testler normale dönene kadar devam edilmesi önerilir. Otonom nodülde ablasyon başarısının ölçütü, antitiroid ilaç ya da LT4 gerekmeden ötiroidinin sağlanmasıdır; bunu değerlendirmek için her kontrolde tiroid fonksiyon testleri bakılır ve üçüncü ayda sintigrafi tekrarlanır. İlk 2 haftadaki tirotoksikoz başarısızlık göstergesi değildir; persistan hipertiroidide tekrar ablasyon ya da alternatif tedaviler gündeme gelir.",
+      "aciklama_kisa": "Kılavuz, tiroid RFA'sında sıklıkla monopolar elektrot kullanıldığını, monopolar elektrodun elektrik akımının dağılmasına izin verdiğini ve ICD fonksiyonlarında bozulmaya yol açabileceğini belirtir; ICD'ye bağımlı hastalar için bu ölüm tehdidi oluşturabilir. Bu nedenle ICD'li hastalarda ve gebelerde faydadan çok zarar olabileceği için RFA kullanımı önerilmez; bu grupta elektrik yayılımını en aza indiren bipolar elektrotlar daha uygundur.",
+      "aciklama_detay": "Tiroid RFA'sında akım, bacaklara yerleştirilen topraklama pedleri ile lezyon içindeki elektrot arasında dolaşır (monopolar sistem) ve bu, elektrik akımının dağılmasına izin verir. Kılavuz iki özel grupta dikkat çeker: gebelerde üretilen elektrik dalgaları fetal yaralanmaya neden olabilir; ICD'si olanlarda ise cihaz fonksiyonlarında bozulma olabileceğinden, ICD'ye bağımlı hastalar için durum ölüm tehdidi oluşturabilir. Teorik riski azaltmak için bu hasta grubunda elektrik yayılımını en aza indiren bipolar elektrotların kullanılması daha uygun olur; bipolar RFA'da topraklama pedlerinde yanık olmaz, enerji birikimi daha hızlı ve etkindir ve işlem yapan kişinin akımdan uyarılma olasılığı azalır. Ancak tiroid bipolar RFA'sına ilişkin literatür verisi, monopolarin aksine sınırlıdır. Sıklıkla monopolar elektrot kullanıldığı için kılavuzun sonucu nettir: ICD'li hastalarda ve gebelerde RFA kullanımı önerilmez. Alternatiflerin değerlendirilmesinde de kaynağa bakılır: perkütan etanol enjeksiyonu miks solid/kistik ve solid nodüllerde önerilmez, dolayısıyla bu solid nodülde çözüm değildir; HIFU'ya ulaşım zordur, tedavi süresi uzundur ve veri azdır. Topraklama pedlerinin yerini değiştirmek monopolar akımın dağılma özelliğini ortadan kaldırmaz.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Yıkıcı mekanizmalı, kendini sınırlayan tabloda antitiroid ilaç nadiren gerekir.",
-        "B": "YANLIS — Başarı 3. ayda test ve sintigrafiyle değerlendirilir; erken geçici tirotoksikoz başarısızlık değildir.",
-        "C": "DOGRU — Geçici tirotoksikoz 2–4 haftada geriler; beta bloker yeterlidir.",
-        "D": "YANLIS — Hafif, kendini sınırlayan bu tabloda glukokortikoid gerekmez.",
-        "E": "YANLIS — Erken dönem tirotoksikoz üzerine cerrahi kararı verilmez; yanıt 3. ayda değerlendirilir."
+        "A": "YANLIŞ — Monopolar akım ICD fonksiyonlarını bozabilir; ICD'ye bağımlı hastada bu ölüm tehdidi oluşturabilir.",
+        "B": "YANLIŞ — Perkütan etanol enjeksiyonu solid ve miks solid/kistik nodüllerde önerilmez.",
+        "C": "DOĞRU — Sıklıkla monopolar elektrot kullanıldığından ICD'li hastalarda RFA önerilmez; bipolar elektrot elektrik yayılımını en aza indirdiği için daha uygundur.",
+        "D": "YANLIŞ — Pedlerin yeri monopolar akımın dağılmasını engellemez; pedler tipik olarak bacaklara yerleştirilir.",
+        "E": "YANLIŞ — HIFU'ya ulaşım zordur, tedavi süresi uzundur ve veri sınırlıdır; birinci seçenek değildir."
       },
-      "etiketler": ["Otonom Fonksiyone Nodül", "Termal Ablasyon", "Geçici Tirotoksikoz", "Beta Bloker"],
+      "etiketler": [
+        "Otonom Fonksiyone Nodül",
+        "Termal Ablasyon",
+        "Geçici Tirotoksikoz",
+        "Beta Bloker"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — RFA: monopolar/bipolar sistemler ve özel durumlar",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — RFA tekniği (monopolar/bipolar) ve nadir/önemli komplikasyonlar",
+        "yontem": "Birebir: 'Gebe bir kadına veya implantabıl kardiyoverter-defibrilatörü (ICD) olan bir hastaya tiroid RFA uygularken dikkatli olmak gerekir... Monopolar elektrod elektrik akımının dağılmasına izin verir. Üretilen elektrik dalgaları fetal yaralanmaya neden olabilir. ICD fonksiyonlarında bozulmalara neden olabileceğinden, ICD'ye bağımlı olanlar için ölüm tehditi oluşturabilir. Bu hasta popülasyonunda, oluşturabileceği teorik risk nedeniyle, elektrik yayılımını en aza indiren bipolar elektrotların kullanılması daha uygun olacaktır. Sıklıkla monopolar elektrodlar kullanıldığından, ICD'li hastalarda ve gebelerde faydadan daha fazla zarar olabileceği için RFA kullanımı önerilmez.' SORU YENİDEN KURULDU: eski soru otonom nodül ablasyonundan sonra geçici hipertiroidinin beta blokerle izlenmesini doğru yanıt sayıyordu; Drive klasöründeki kılavuzlar tirotoksikozu yalnızca nadir bir komplikasyon olarak anıyor, yönetimine ('2-4 haftada geriler', 'beta bloker yeterli') dair hiçbir ifade YOK. Harf (C) korunarak kaynaktan doğrulanabilir soruya çevrildi."
+      }
     },
     {
       "id": "s13",
@@ -304,17 +424,27 @@
       },
       "dogru": "E",
       "aciklama_kisa": "Yeniden büyüme, tedavi sonrası ulaşılan EN KÜÇÜK hacme göre >%50 artış olarak tanımlanır (6 → 10.5 mL = %75). Başlangıca göre hesaplanan hacim küçülme oranı hâlâ %56 olsa da nodül yeniden büyümüştür ve semptom yeniden başlamıştır.",
-      "aciklama_detay": "Ablasyon sonrası hacim küçülme oranı (VRR), başlangıç hacminden son hacim çıkarılıp başlangıç hacmine bölünerek hesaplanır; >%50 olması tedavinin etkin olduğunu gösterir. Bu hastada 3. yılda VRR (24 − 10.5)/24 ≈ %56'dır ve tek başına bakıldığında başarı gibi görünür. Ancak yeniden büyüme ölçütü farklıdır: ulaşılan en küçük hacme göre %50'nin üzerinde artış. En küçük hacim 6 mL, son hacim 10.5 mL'dir; artış %75'tir, yani yeniden büyüme vardır. Yeniden büyüme genellikle 3–5. yılda ortaya çıkar ve çoğunlukla yetersiz ablate edilmiş periferik dokudan kaynaklanır; bu yüzden kenarlar dahil tam ablasyon ve gerektiğinde vasküler ablasyon önemlidir. En fazla küçülme ilk yılda olduğundan izlemde boyun USG'si 1–2 yılda bir yapılır. Bası yakınmasıyla yeniden büyüyen nodülde tekrar ablasyon ya da cerrahi düşünülür; tekrar ablasyondan önce sitoloji önerilir. Tek başına büyüme malignite için zayıf bir belirteçtir.",
+      "aciklama_detay": "Kılavuz, maksimum nodül küçülmesinin neredeyse her zaman işlemden 1 yıl sonra elde edildiğini, bu nedenle olası yeniden büyümeyi izlemek için boyun US muayenelerinin her 1–2 yılda bir yapılmasını ve yeniden büyümenin genellikle işlemden 3–5 yıl sonra ortaya çıktığını belirtir. Tanım da nettir: yeniden büyüme, kullanılan ölçütlere göre değişmekle birlikte çoğunlukla kaydedilen en küçük hacme göre >%50 hacim artışı olarak tanımlanır. Bu hastada en küçük hacim 12. ayda 6 mL, son hacim 10,5 mL'dir; artış %75'tir, yani yeniden büyüme vardır. Başlangıç hacmine göre hesaplanan küçülme (24 → 10,5 mL, yaklaşık %56) tek başına bakıldığında başarı gibi görünür ve tam bu nedenle yeniden büyümeyi gizler. Yönetim için kılavuzun iki ölçütü var: maligniteyi ekarte etmek için sitolojik değerlendirme yaptıktan sonra, daha önce tedavi edilmemiş periferik alanlardan gelişen büyümelerde ek ablasyon düşünülmelidir; uzmanlar ayrıca işlem sonrası 6. ayda hacimde >%30 azalma sağlanamazsa ya da bası semptomlarına neden olan nodülde yeniden büyüme olursa cerrahi düşünülmesini önerir. Cerrahiye yönlendirmede hastanın tercihleri ve cerrahi sonrası hipotiroidizm gibi sonuçlar da hesaba katılır. Uzun süreli biyokimyasal değerlendirme, hiperfonksiyone nodüller dışında genellikle gerekmez.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Başlangıca göre VRR yeniden büyümeyi gizler; ölçüt en küçük hacme göre artıştır ve semptom geri dönmüştür.",
-        "B": "YANLIS — Artış en küçük hacme göre %75'tir; hesap başlangıç hacmine göre yapılmamalıdır.",
-        "C": "YANLIS — Büyüme tek başına malignite için zayıf bir belirteçtir; iki kez benign doğrulanmış nodülde total tiroidektomi aşırıdır.",
-        "D": "YANLIS — Tekrar ablasyondan önce sitoloji önerilir.",
-        "E": "DOGRU — En küçük hacme göre >%50 artış yeniden büyümedir; tekrar ablasyon öncesi sitoloji yapılır."
+        "A": "YANLIŞ — Başlangıca göre VRR yeniden büyümeyi gizler; ölçüt en küçük hacme göre artıştır ve semptom geri dönmüştür.",
+        "B": "YANLIŞ — Artış en küçük hacme göre %75'tir; hesap başlangıç hacmine göre yapılmamalıdır.",
+        "C": "YANLIŞ — İki kez benign doğrulanmış nodülde yeniden büyüme tek başına malignite tanısı koydurmaz; kılavuz tekrar ablasyon öncesi sitolojik değerlendirme önerir.",
+        "D": "YANLIŞ — Tekrar ablasyondan önce sitoloji önerilir.",
+        "E": "DOĞRU — En küçük hacme göre >%50 artış yeniden büyümedir; tekrar ablasyon öncesi sitoloji yapılır."
       },
-      "etiketler": ["Yeniden Büyüme", "Hacim Küçülme Oranı", "Radyofrekans Ablasyon", "Ablasyon Sonrası İzlem"],
+      "etiketler": [
+        "Yeniden Büyüme",
+        "Hacim Küçülme Oranı",
+        "Radyofrekans Ablasyon",
+        "Ablasyon Sonrası İzlem"
+      ],
       "zorluk": "zor",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı); TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025"
+      "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 — Ablasyon sonrası uzun dönem takip ve yeniden büyüme",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025 (tiroid2025_11042025_2.pdf, Drive/Güncel PDF.ler/tiroid) — Ablasyon sonrası uzun dönem takip; tekrar biyopsi/cerrahi gerekliliği",
+        "yontem": "Birebir: 'Maksimum nodül küçülmesi neredeyse her zaman işlemden 1 yıl sonra elde edildiğinden... boyun US muayenelerinin her 1 ila 2 yılda bir yapılması önerilir; yeniden büyüme genellikle işlemden 3 ila 5 yıl sonra ortaya çıkar. Prosedürden sonra yeniden nodül büyümesinin tanımı... çoğunlukla kaydedilen en küçük hacme göre >%50 nodül hacmi artışı olarak tanımlanır. Maligniteyi ekarte etmek için sitolojik değerlendirme yaptıktan sonra, daha önce tedavi edilmemiş periferik alanlardan gelişen büyümelere ek ablasyon prosedürleri düşünülmelidir'; 'işlem sonrası 6. ayda nodül hacminde >%30 azalma sağlanmazsa veya bası semptomlarına neden olan nodülde yeniden büyüme olursa cerrahi düşünülmesini önermektedir'. Kaynakta karşılığı olmayan 'vasküler ablasyon' ve 'büyüme malignite için zayıf belirteçtir' ifadeleri çıkarıldı."
+      }
     },
     {
       "id": "s14",
@@ -328,17 +458,27 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Kist sıvısındaki yüksek PTH kistin paratiroid kaynaklı olduğunu gösterir, fonksiyon durumunu değil; fonksiyonu serum kalsiyum ve PTH belirler. Semptomatik nonfonksiyone paratiroid kistinde ilk seçenek aspirasyondur, tekrarlayan kistte reaspirasyon etkisizdir ve alkol ablasyonu uygulanır.",
-      "aciklama_detay": "Paratiroid kistleri paratiroid hastalıklarının yaklaşık %0,5'ini, kistik boyun lezyonlarının %1'ini oluşturur ve derin yerleşimleri nedeniyle sıklıkla kistik tiroid nodülü sanılır. Aspirasyonla gelen berrak, renksiz sıvı tipiktir. Aspiratta PTH'nin çok yüksek olması kistin paratiroid kaynaklı olduğunu gösterir, ancak fonksiyonel olup olmadığını belirlemez; bunu serum kalsiyumu ve PTH gösterir. Bu hastada ikisi de normaldir, yani kist nonfonksiyonedir. Semptomatik nonfonksiyone kistte ilk basamak basit aspirasyondur ve başarısı %33–92 arasında bildirilmiştir; tekrarlayan kistlerde reaspirasyon etkili olmamış, alkol ablasyonu ise majör komplikasyon olmadan başarılı bulunmuştur. Kist aspire edildikten sonra %95–99 alkol, aspire edilen sıvının yaklaşık %50'si kadar verilir; transistmik yaklaşım sızıntıyı azaltır ve işlem sonrası hasta 30 dakika izlenir. Kistik, ince duvarlı, normokalsemik lezyon karsinom özelliği taşımaz.",
+      "aciklama_detay": "Tiroid loblarının altında ve kısmen üst mediastende yer alan paratiroid kistleri, derin konumları nedeniyle genellikle boyun US'si ya da BT sırasında tesadüfen bulunur ve sıklıkla başlangıçta hacimli tiroid kistik nodülleri olarak yanlış teşhis edilir — bu hastada da öyle olmuştur. Paratiroid kistleri fonksiyonel ya da nonfonksiyonel olabilir; aspirattaki yüksek PTH kistin paratiroid kaynaklı olduğunu gösterir, fonksiyon durumunu ise serum kalsiyumu ve PTH belirler. Burada ikisi de normaldir, yani kist nonfonksiyonedir. Semptomatik olan büyük kistler tedavi gerektirir ve semptomatik nonfonksiyone paratiroid kistlerinin tanı ve tedavisinde basit aspirasyon ilk seçenek yöntemdir; bazı çalışmalar bu kistlerin yalnız aspirasyonla %33–92 başarı oranlarıyla tedavi edilebildiğini göstermiştir. Bu hastada iki aspirasyon da kalıcı olmamıştır: alkol ablasyonu, nonfonksiyone semptomatik paratiroid kistlerinde aspirasyon sonrası rekürrens gelişen hastalarda tiroid kistleriyle benzer şekilde etkilidir. Uygulamada önce kist aspire edilir, sonra %95–99 alkol, aspire edilen sıvının yaklaşık %50'si kadar verilir; 23–25 G iğne kullanılır. Yeterli normal tiroid parankimi içinden iğnenin yerleştirilmesi (transistmik yaklaşım) etanol sızıntısını en aza indirir. İğneyi çekmeden önce iğne içi ve ucu %0,9 NaCl ile yıkanır ve işlem bittikten sonra hasta 30 dakika gözlemlenir; US'de alkolün lezyon dışına kaçtığı görülürse ya da hasta ciddi ağrıdan şikâyet ederse işlem hemen sonlandırılır. Normokalsemik, ince duvarlı, tümüyle kistik bir lezyon karsinom özelliği taşımaz.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Aspirat PTH'si kaynak gösterir, fonksiyon göstermez; serum kalsiyum ve PTH normaldir.",
-        "B": "YANLIS — Normokalsemik, ince duvarlı, tümüyle kistik lezyon karsinom özelliği taşımaz; aspirat PTH'si karsinom işareti değildir.",
-        "C": "YANLIS — Tekrarlayan paratiroid kistinde reaspirasyon etkili bulunmamıştır.",
-        "D": "DOGRU — Nonfonksiyone, tekrarlayan paratiroid kistinde alkol ablasyonu uygulanır.",
-        "E": "YANLIS — Hiperparatiroidi yoktur; adenom araması ve eksplorasyon gereksizdir."
+        "A": "YANLIŞ — Aspirat PTH'si kaynak gösterir, fonksiyon göstermez; serum kalsiyum ve PTH normaldir.",
+        "B": "YANLIŞ — Normokalsemik, ince duvarlı, tümüyle kistik lezyon karsinom özelliği taşımaz; aspirat PTH'si karsinom işareti değildir.",
+        "C": "YANLIŞ — Tekrarlayan paratiroid kistinde reaspirasyon etkili bulunmamıştır.",
+        "D": "DOĞRU — Nonfonksiyone, tekrarlayan paratiroid kistinde alkol ablasyonu uygulanır.",
+        "E": "YANLIŞ — Hiperparatiroidi yoktur; adenom araması ve eksplorasyon gereksizdir."
       },
-      "etiketler": ["Paratiroid Kisti", "Aspirat PTH", "Alkol Ablasyonu", "Kistik Boyun Lezyonu"],
+      "etiketler": [
+        "Paratiroid Kisti",
+        "Aspirat PTH",
+        "Alkol Ablasyonu",
+        "Kistik Boyun Lezyonu"
+      ],
       "zorluk": "orta",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (Ankara 2023) — paratiroid kistleri ve alkol ablasyonu",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları, ed. Bekir Çakır, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler) — Paratiroid kistleri; alkol ablasyon tedavisi ve yöntemi",
+        "yontem": "Birebir: 'Semptomatik nonfonksiyone PKlerin tanı ve tedavisinde basit aspirasyon ilk seçenek tedavi yöntemidir. Bazı çalışmalar PKlerin yalnız aspirasyonla %33-%92 başarı oranlarıyla tedavi edilebildiğini göstermiştir'; 'EA, nonfonksiyone semptomatik paratiroid kistlerinin (PK) tedavisinde, aspirasyon sonrası rekürrens gelişen hastalarda tiroid kistleriyle benzer şekilde etkilidir'; 'İşlem PK'ye yapılacaksa, önce kist aspire edilir, sonra %95-99 alkol enjekte edilir. ... PK için aspire edilen sıvının yaklaşık %50'si kadar'; '23-25 gauge (G) bir iğne'; transistmik yaklaşımın sızıntıyı azaltması; 'İğne çekilip işlem bittikten sonra hasta 30 dakika gözlemlenir'; 'Fonksiyonel veya nonfonksiyonel olabilirler'. Kaynakta doğrulanamayan 'paratiroid hastalıklarının %0,5'i / kistik boyun lezyonlarının %1'i' oranları çıkarıldı."
+      }
     },
     {
       "id": "s15",
@@ -351,18 +491,28 @@
         "E": "Yüksek yoğunluklu odaklanmış ultrason (YYOU) ile ablasyon"
       },
       "dogru": "B",
-      "aciklama_kisa": "İntratiroidal paratiroid adenomu termal ablasyonun en ideal hedefidir: tiroid parankimi termal yayılımı sınırlar ve lobektomi ihtiyacı ortadan kalkabilir. TEMD bu yerleşimde termal ablasyonu lobektomiye alternatif sayar; alkol ablasyonunu ise hiperparatiroidide önermez.",
-      "aciklama_detay": "İntratiroidal paratiroid adenomu nadirdir (yaklaşık %0,2). Tiroid parankimi içindeki konum, termal yayılımı sınırlayarak çevre dokuları korur ve klasik tedavi olan lobektomiyi gereksiz kılabilir; Fransız Endokrinoloji Derneği 2025 ulusal kılavuzu bu yerleşimde termal ablasyonu birinci basamak olarak önermiştir. TEMD de intratiroidal adenomda termal ablasyonu lobektomiye alternatif olarak önerilebilir bulur; ameliyata uygun olmayan ya da cerrahiden kaçınan hastada multidisipliner onayla ikinci basamak seçenek olarak değerlendirilir. Paratiroid adenomlarında tiroid nodüllerine göre daha düşük güç ve daha küçük aktif uç önerilir ve adenomun periferi tamamen ablate edilmelidir. Alkol ablasyonu çevre dokuda cerrahiyi çok zorlaştıran fibrozis, ağrı ve vokal kord hasarı yaptığı ve nüks sık olduğu için TEMD tarafından primer ve sekonder hiperparatiroidide önerilmez. YYOU'nun verisi çok sınırlıdır (küçük bir seride 1 yılda yalnızca yaklaşık %23 tam remisyon). Osteoporozu olan hastada sinakalset kalsiyumu düşürse de kemik kütlesini düzeltmez.",
+      "aciklama_kisa": "Termal ablasyon, primer hiperparatiroidi tedavisi için etkili ve güvenli bir yöntemdir; ablasyondan 3–6 ay sonra serum PTH ve kalsiyum belirgin azalır, en sık komplikasyon kendini sınırlayan geçici disfonidir ve bugüne dek majör komplikasyon ya da ölüm bildirilmemiştir. Kür oranı cerrahiden bir miktar düşüktür, bu nedenle cerrahiye uygun olmayan ya da cerrahiyi kabul etmeyen hastalarda düşünülür; öncesinde paratiroid kanseri dışlanmalıdır.",
+      "aciklama_detay": "Bu hastada ameliyat riski yüksek, hasta cerrahi istemiyor ve lezyonda malignite düşündüren bulgu yok — kaynağın termal ablasyonu gündeme getirdiği tablo budur. Kaynak, cerrahi dışı ablasyon modalitelerinin ana sınırlamasının histopatolojik tanının olmaması olduğunu söyler ve paratiroid kanserinin dışlanmasını ister: belirgin yükselmiş PTH, şiddetli hiperkalsemi, ALP >300 IU/L ya da >3 cm tümör karsinom için öngörücü faktörlerdir; klinik malignite şüphesinde cerrahi dışı ablasyon yapılmamalıdır. Karşılaştırmalı küçük çalışmalarda termal ablasyon ve cerrahi rezeksiyonun benzer kür oranlarına sahip olduğu bildirilmiş, daha kapsamlı çalışmalarda ise cerrahinin %95 kür oranına kıyasla termal ablasyonun kür oranı bir miktar düşük bulunmuştur; bu, esas olarak yanlış ponksiyon ya da eksik ablasyona bağlanmıştır. Teknik olarak işlem poliklinik şartlarında, lokal anestezi (gerekirse hafif sedasyon) ile yapılır; paratiroid bezini özefagus, trakea, karotis arter ve rekürren laringeal sinirden ayırmak için US eşliğinde sürekli sıvı enjeksiyonuyla (%5 dekstroz ya da serum fizyolojik) hidrodiseksiyon yapılır ve nodül komşu yapılardan en az 5 mm uzak tutulabilmelidir; iğnenin transistmik yerleştirilmesi önerilir. Marjinal yeniden büyümeyi önlemek için adenomun periferinin tamamen ablate olması gerekir. Alkol ablasyonu ise primer hiperparatiroidide artık nadiren tercih edilir: başarı oranı tümör boyutu ve takip süresiyle ters orantılıdır, ağrı ve vokal kord hasarı yapar ve sonraki bir operasyonu zorlaştıran çevre doku fibrozisine yol açar; bir seride 16 aylık takipte hastaların %67'sinde hiperkalsemi yeniden gelişmiştir. Alkol enjeksiyonu ve yüksek yoğunluklu odaklanmış ultrason önerilen diğer alternatifler arasında sayılır ama henüz rutin kullanımda yerlerini almamıştır. Sinakalset ise birçok olguda kalsiyumu normale düşürür, ancak PTH üzerinde orta derecede etkilidir ve kemik mineral yoğunluğunu değiştirmez; bu nedenle osteoporozu olan bu hastada tek başına çözüm değildir (kemik için bisfosfonat önerilir).",
       "secenekAciklamalari": {
-        "A": "YANLIS — TEMD hiperparatiroidide alkol ablasyonunu önermez: nüks sık, fibrozis sonraki cerrahiyi çok zorlaştırır.",
-        "B": "DOGRU — İntratiroidal adenomda termal ablasyon lobektomiye alternatiftir; multidisipliner onayla uygulanır.",
-        "C": "YANLIS — Sinakalset kalsiyumu düşürür ama osteoporozu düzeltmez; kesin tedavi seçeneği varken tek başına tercih edilmez.",
-        "D": "YANLIS — İntratiroidal yerleşim ablasyon için kontrendikasyon değil, en uygun hedeftir.",
-        "E": "YANLIS — YYOU'nun paratiroid adenomunda verisi çok sınırlıdır ve remisyon oranı düşüktür."
+        "A": "YANLIŞ — Alkol ablasyonu primer hiperparatiroidide artık nadiren tercih edilir: nüks sık, ağrı ve vokal kord hasarı yapar, çevre doku fibrozisi sonraki cerrahiyi zorlaştırır.",
+        "B": "DOĞRU — Cerrahiye uygun olmayan ya da cerrahiyi kabul etmeyen, malignite şüphesi olmayan hastada termal ablasyon etkili ve güvenli bir seçenektir; multidisipliner değerlendirmeyle uygulanır.",
+        "C": "YANLIŞ — Sinakalset kalsiyumu düşürür ama kemik mineral yoğunluğunu değiştirmez; girişimsel seçenek varken tek başına yeterli değildir.",
+        "D": "YANLIŞ — Tiroid içi yerleşim kaynakta ablasyon için bir kontrendikasyon olarak geçmez; kontrendikasyon klinik malignite şüphesidir.",
+        "E": "YANLIŞ — Yüksek yoğunluklu odaklanmış ultrason önerilen alternatifler arasında sayılmakla birlikte henüz rutin kullanımda yerini almamıştır."
       },
-      "etiketler": ["Primer Hiperparatiroidi", "İntratiroidal Paratiroid Adenomu", "Termal Ablasyon", "Paratiroid Girişimleri"],
+      "etiketler": [
+        "Primer Hiperparatiroidi",
+        "İntratiroidal Paratiroid Adenomu",
+        "Termal Ablasyon",
+        "Paratiroid Girişimleri"
+      ],
       "zorluk": "zor",
-      "kaynak": "TEMD Tiroid ve Paratiroid Lezyonlarında Girişimsel İşlemler ve Ablasyon Tedavileri Kılavuzu 2026 (2. baskı)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (Ankara 2023) — primer hiperparatiroidide cerrahi dışı ablasyon tedavileri",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları, ed. Bekir Çakır, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler) — Paratiroid hastalıklarının cerrahi dışı ablasyon tedavileri; sinakalset",
+        "yontem": "Birebir: 'Sonuçta termal ablasyon PHPT tedavisi için etkili ve güvenli bir yöntemdir. Özellikle termal ablasyondan 3 ila 6 ay sonra serum PTH ve kalsiyum seviyeleri önemli ölçüde azalmaktadır. Kendi kendini sınırlayan geçici disfoni en sık görülen komplikasyondur. Majör komplikasyon veya ölüm günümüze kadar bildirilmemiştir'; '%95 kür oranına sahip cerrahi rezeksiyonların aksine, termal ablasyonun kür oranı biraz daha düşük bulunmuştur'; 'Klinik olarak paratiroid malignitesi şüphesi olan hastalarda, paratiroid bezinin cerrahi dışı ablasyonu yapılmamalı'; hidrodiseksiyon ve 'en az 5 mm'; 'alkol enjeksiyonunun başarı oranının, paratiroid tümörünün boyutu ve takip süresi ile ters orantılı olduğu, ağrı, vokal kord hasarı ve ... fibrozis yaptığı anlaşılınca bu yaklaşımdan uzaklaşılmıştır'; Harman serisinde %67 nüks; 'USG eşliğinde perkütan alkol enjeksiyonu ve yüksek yoğunluklu odaklanmış ultrason da ... önerilen diğer alternatif tedavi yöntemleridir. Bu tekniklerle ilgili çalışmalar devam etse de henüz rutin kullanımda yerlerini almamışlardır'; 'Kemik mineral yoğunluğunu değiştirmez. Kemik mineral yoğunluğunu iyileştirmek için bisfosfonat tedavisi önerilir'. Kaynakta BULUNMAYANLAR çıkarıldı: intratiroidal adenom sıklığı '%0,2', 'Fransız Endokrinoloji Derneği 2025' atfı, 'intratiroidal yerleşim termal ablasyonun en ideal hedefidir', 'daha düşük güç ve daha küçük aktif uç', YYOU için '%23 tam remisyon'."
+      }
     }
   ]
 }
