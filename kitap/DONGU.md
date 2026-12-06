@@ -1418,3 +1418,6 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 154 — kalan yedi sayfa (24, 29, 31, 32, 73, 74, 130)
 - s. 24 selenyum ve gluten (Zhang meta-analiz; Nutrients 2025). s. 29 süren yakınmada tiroidektomi çalışması (Front Endocrinol 2025). s. 31 Hashimoto ensefalopatisinde seyir (UpToDate). s. 32 doz tutmuyorsa (ATA 2014). s. 73 akut KY ve kırılgan hasta (RCM 2026; J Clin Med 2026). s. 74 lipid ve pulmoner hipertansiyon (Cureus 2026; Circ Heart Fail). s. 130 hiponatremide hız sınırı (SEEN uzlaşı). Hepsi Drive'da.
 - Taşma yok; yedi sayfa ≤19 mm.
+
+## Tur 155 — sayfa 4 ve 150
+- s. 4 başka hastalık sanılan bulgular (UpToDate). s. 150 DKA/HHD izleminde yanıltanlar (TEMD DM 2026). s. 74 LDL kutusunda kaynaksız statin ifadesi çıkarıldı, kaynak farkı yazıldı. Taşma yok.
