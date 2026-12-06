@@ -15,14 +15,14 @@
         "E": "Hipomagnezemi kaynaklı hipokalsemi; serum Mg normal olduğu için bu tanı dışlanmıştır ve izlem yeterlidir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Ailesel hipokalsemi + hipokalsemik nöbetler + tedavisiz halde hiperkalsiüri = ADH (Otozomal Dominant Hipokalsemi). CaSR aktive edici mutasyon. Kesin tanı: CASR/GNA11 mutasyon analizi.",
-      "aciklama_detay": "ADH'nin klasik klinik triadı: (1) Ailesel hipokalsemi (otozomal dominant), (2) Düşük/normal PTH, (3) Tedavisiz halde idrar Ca orantısız yüksek (böbrekte CaSR sürekli aktif → Ca geri emilimi azalmış). Otoimmün hipoparatiroidizm genellikle APS-1 bağlamında görülür ve ailesel değildir. Psödohipoparatiroidizm'de PTH direnci olduğundan PTH düzeyi genellikle yüksektir. Kesin tanı biyokimyasal testlerle değil, genetik mutasyon analiziyle konur.",
+      "aciklama_kisa": "Ailesel hipokalsemi + düşük/normal PTH + tedavisiz halde uygunsuz normal ya da artmış idrar kalsiyumu = otozomal dominant hipokalsemi (ADH). ADH tanısı için sıklıkla mutasyon analizi gerekir (ADH1: CASR, ADH2: GNA11).",
+      "aciklama_detay": "Kılavuz ADH'yi CaSR sinyal yolağının hücre dışı kalsiyuma artmış duyarlılığı olarak tanımlar ve izole hipoparatiroidinin en sık genetik nedeni sayar. Laboratuvar örüntüsü: düşük serum kalsiyumu, subnormal ya da normal PTH ve düşük kalsiyuma rağmen uygunsuz olarak normal veya artmış idrar kalsiyum atılımı. Hastaların yaklaşık yarısı semptomatik hipokalsemiye sahiptir, %35'inde ektopik/bazal ganglion kalsifikasyonu, %10'unda hiperkalsiüriyle birlikte nefrokalsinozis ya da taş görülür. ADH1 olguların ~%70'ini oluşturur ve CASR'nin aktive edici heterozigot mutasyonlarına bağlıdır; ADH2 GNA11 mutasyonlarına bağlıdır ve hiperkalsiüri ile hipomagnezeminin BULUNMAMASIYLA ADH1'den ayrılır — yani bu olguda hiperkalsiüri ADH1'i öne çıkarır. Kılavuz \"ADH tanısı için mutasyon analizi sıklıkla gerekmektedir\" der; tanı biyokimyayla değil genetikle doğrulanır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — ADH: ailesel + hiperkalsiüri + düşük PTH. Kesin tanı = mutasyon analizi.",
-        "B": "YANLIS — Otoimmün hipoparatiroidizm ailesel değildir; APS-1 bağlamında görülür. Aile öyküsü ve hiperkalsiüri ADH'ye işaret eder.",
-        "C": "YANLIS — ADH'de hedefi 'normalleştirmek' değil, 'semptom giderme'. Yüksek doz Ca/kalsitriol → hiperkalsiüri → nefrokalsinozis.",
-        "D": "YANLIS — Psödohipoparatiroidizmde PTH yüksek (direnç var); bu hastada PTH düşük.",
-        "E": "YANLIS — Mg normal olduğundan bu yorum doğru; ancak 'izlem yeterlidir' hatalı — hipokalsemik nöbet tedavi gerektiriyor."
+        "A": "DOĞRU — Aile öyküsü, düşük PTH ve tedavisiz halde yüksek idrar kalsiyumu ADH'yi düşündürür; kılavuza göre tanı mutasyon analiziyle konur (ADH1 CASR, ADH2 GNA11).",
+        "B": "YANLIŞ — Otoimmün hipoparatiroidi izole olarak ya da otoimmün poliendokrinopati tip 1/2 ile birlikte görülür; bu olgudaki aile öyküsü ve hiperkalsiüri örüntüsünü açıklamaz.",
+        "C": "YANLIŞ — \"İdiyopatik\" demek etiyolojiyi aramamak olur; ayrıca serum kalsiyumu normale çıkarmak bu grupta hiperkalsiüri ve nefrokalsinozis riskini artırır.",
+        "D": "YANLIŞ — Psödohipoparatiroidizmde PTH direnci olduğu için PTH YÜKSEKTİR; bu olguda PTH düşüktür.",
+        "E": "YANLIŞ — Magnezyum normal olduğunda hipomagnezemiye bağlı hipokalsemi dışlanır, ama bu \"izlem yeterli\" demek değildir; etiyoloji aranmalıdır."
       },
       "etiketler": [
         "ADH",
@@ -32,27 +32,32 @@
         "Mutasyon Analizi"
       ],
       "zorluk": "orta",
-      "kaynak": "Nesbit et al. N Engl J Med 1996; Hannan et al. Nat Rev Endocrinol 2018"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler) · UpToDate — Disorders of the calcium-sensing receptor: familial hypocalciuric hypercalcemia and autosomal dominant hypocalcemia (son güncelleme 25 Haziran 2024, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler) · UpToDate — Disorders of the calcium-sensing receptor: familial hypocalciuric hypercalcemia and autosomal dominant hypocalcemia (son güncelleme 25 Haziran 2024, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 3 (Kalsiyum Duyarlı Reseptör ve İlgili Bozukluklar) ve Bölüm 24 okundu: ADH tanımı, laboratuvar örüntüsü, ADH1/ADH2 gen dağılımı, \"mutasyon analizi sıklıkla gerekmektedir\" ifadesi ve ADH2'nin hiperkalsiüri/hipomagnezemi yokluğuyla ayrılması birebir doğrulandı. Şıklardaki psödohipoparatiroidizmde PTH yüksekliği hipokalsemi nedenleri tablosundan doğrulandı. Birincil literatür künyeleri (Nesbit 1996, Hannan 2018) Drive'da bulunmadığı için kaynak TEMD 2023 ve UpToDate CaSR konusuna taşındı."
+      }
     },
     {
       "id": "s2",
       "metin": "Otuz sekiz yaşında kadın hasta, bilateral tiroid kanseri nedeniyle total tiroidektomi + boyun diseksiyonu yapılmış. Operasyondan 18 saat sonra perioral uyuşma, el bileklerinde kasılma hissi ve Trousseau bulgusu saptandı.\n\nTetkikler:\nSerum Ca: 7.1 mg/dL ↓\nPTH: <3 pg/mL ↓↓\nMg: 1.6 mg/dL (normal)\n\nBu tablonun yönetimi için doğru sıralama hangisidir?",
       "secenekler": {
         "A": "Semptomlar hafif; oral kalsiyum karbonat 1 g TID başlan ve 48 saatte kontrol et.",
-        "B": "İV kalsiyum glukonat bolüs + sürekli infüzyon, ardından oral kalsiyum + kalsitriol replasmanına geç; paratiroid fonksiyonu kendiliğinden düzelebileceğinden kalıcılık kararı için en az 12 ay bekle.",
-        "C": "PTH düzeyi bu kadar düşük olduğundan kalıcı hipoparatiroidizm kesinleşmiştir; ömür boyu PTH 1-84 (rekombinan) başlan.",
+        "B": "İV kalsiyum glukonat (50 mL %5 dekstroz içinde 10 mL %10 kalsiyum glukonat = 90 mg elementer kalsiyum, 10–20 dakikada) ardından 0,5–1 mg/kg/saat infüzyon; en kısa sürede oral kalsiyum + kalsitriole geçilmeli, replasman 3–6 hafta civarında azaltılarak kesilmeye çalışılmalıdır.",
+        "C": "PTH düzeyi bu kadar düşük olduğundan kalıcı hipoparatiroidizm kesinleşmiştir; ömür boyu rekombinant PTH (1-84) başlanmalıdır.",
         "D": "Önce Mg replasmanı yapılmalı; Mg düzeyi 1.6 mg/dL ile kritik düşük.",
         "E": "Trousseau bulgusu klinik anlam taşımaz; biyokimyasal doğrulama beklenmelidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Posttirooidektomi hipokalsemi akut yönetimi: IV Ca glukonat → oral Ca + kalsitriol. Paratiroid fonksiyonu çoğu olguda haftalar–aylar içinde geri döner; kalıcı hipoparatiroidizm demek için 12 ay beklenir (2022 uluslararası kılavuz).",
-      "aciklama_detay": "Postoperatif hipokalsemi tiroidektominin en sık komplikasyonudur. Semptomatik vakada (tetani, Trousseau+, Ca <7.5 mg/dL) IV kalsiyum glukonat uygulanır (100 mg elementer Ca 10 dk IV, ardından infüzyon). Kalsitriol eklenir çünkü PTH eksikliğinde aktif D vitamini dönüşümü bozulur. Paratiroid bezlerinin vaskülarizasyonu 48–72 saatte kısmen düzelebilir; 2022 uluslararası kılavuza göre hipoparatiroidizm ameliyattan 12 ay sonra sürüyorsa kalıcı kabul edilir; geçici vs kalıcı ayrımı için bu süre beklenir. Mg 1.6 mg/dL normal sınırda (alt sınır ~1.5); burada asıl sorun hipoparatiroidizm.",
+      "aciklama_kisa": "Semptomatik postoperatif hipokalsemide İV kalsiyum glukonat → oral kalsiyum + kalsitriol. Tablo çoğunlukla geçicidir: replasman 3–6 hafta civarında azaltılarak kesilir; kalıcı hipoparatiroidi cerrahiden 6 ay sonra süren tablodur.",
+      "aciklama_detay": "Kılavuz, tetani, nöbet, EKG'de uzun QT olan ya da asemptomatik bile olsa düzeltilmiş kalsiyumu ≤7,5 mg/dL'ye inen hastalarda acil tedavi önerir: 50 mL %5 dekstroz içinde 1 ampul (10 mL) %10 kalsiyum glukonat — 90 mg elementer kalsiyum — 10–20 dakikada İV, ardından 0,5–1 mg/kg/saat infüzyon. Ekstravazasyonda doku nekrozu riski daha az olduğu için kalsiyum glukonat tercih edilir; solüsyona bikarbonat ya da fosfat KONMAZ. Hasta oral alabildiğinde kalsitriol (2×0,5 mcg) ve oral kalsiyum eklenir, serum kalsiyum 7,5 mg/dL üzerine çıkıp semptomlar geçtiğinde İV tedavi kesilir. Postoperatif hipoparatiroidi çoğunlukla 3–6 hafta içinde düzelir, nadiren 1 yıla kadar uzar; bu nedenle oral kalsiyum 3–6 hafta civarında azaltılarak sonlandırılır ve kesildikten sonra yeniden hipokalsemi gelişirse tablo kalıcı kabul edilir. Kılavuzun ayrı bölümü kalıcı hipoparatiroidiyi \"cerrahiden 6 ay sonra sebat eden\" tablo olarak tanımlar. Mg 1,6 mg/dL burada asıl sorun değildir, ancak kılavuz hipokalsemi tedavisinde varsa magnezyum eksikliğinin ÖNCE düzeltilmesini vurgular.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Trousseau pozitif + Ca 7.1 → semptomatik; yalnızca oral kalsiyum yetersiz, IV gerekir.",
-        "B": "DOGRU — IV Ca glukonat → oral Ca + kalsitriol; kalıcılık kararı için 12 ay beklenir.",
-        "C": "YANLIS — 18 saatlik postop dönemde 'kalıcı' kararı vermek çok erken; paratiroid kendini toparlamış olabilir.",
-        "D": "YANLIS — Mg 1.6 mg/dL normal; asıl sorun PTH eksikliği.",
-        "E": "YANLIS — Trousseau latent tetaniyi gösterir; klinisyen derhal müdahale etmelidir."
+        "A": "YANLIŞ — Trousseau pozitif ve kalsiyum 7,1 mg/dL; kılavuz ≤7,5 mg/dL ya da belirgin semptom varlığında İV kalsiyum önerir.",
+        "B": "DOĞRU — İV kalsiyum glukonat (90 mg elementer kalsiyum, 10–20 dk) → infüzyon → oral kalsiyum + kalsitriol; replasman 3–6 hafta civarında azaltılarak kesilmeye çalışılır.",
+        "C": "YANLIŞ — 18. saatte \"kalıcı\" demek erkendir; tablo çoğunlukla 3–6 haftada düzelir. Ayrıca kılavuz başlangıç tedavisi olarak rekombinant PTH'yı değil oral kalsiyum + aktif D vitaminini önerir.",
+        "D": "YANLIŞ — Hipomagnezemi serum Mg'un 1 mg/dL altına inmesidir; 1,6 mg/dL bu eşiğin üzerindedir.",
+        "E": "YANLIŞ — Trousseau latent tetaniyi gösterir; kılavuz bu tabloda acil tedavi ister."
       },
       "etiketler": [
         "Postoperatif Hipokalsemi",
@@ -62,27 +67,32 @@
         "Geçici vs Kalıcı"
       ],
       "zorluk": "kolay",
-      "kaynak": "Bilezikian et al. J Bone Miner Res 2022; TEMD 2025"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 (Hipoparatiroidi Tedavisi) akut hipokalsemi başlığı ve Bölüm 24 okundu. Kılavuzun verdiği doz 10 mL %10 kalsiyum glukonat = 90 mg elementer kalsiyum, 10–20 dakika; sette yazılı \"100 mg elementer Ca, 10 dk\" kayıttan DÜZELTİLDİ. Sette yazılı \"kalıcılık kararı için 12 ay beklenir (2022 uluslararası kılavuz)\" ifadesi Drive kaynaklarında YOK: TEMD 2023 kalıcı hipoparatiroidiyi cerrahiden 6 ay sonra süren tablo olarak tanımlar ve replasmanın 3–6 haftada azaltılarak kesilmesini söyler — kayda göre düzeltildi. \"Tiroidektominin en sık komplikasyonudur\" iddiası kaynakta geçmediği için çıkarıldı (kılavuz geçici hipoPT %10–80, kalıcı %0,8–3 oranları verir)."
+      }
     },
     {
       "id": "s3",
-      "metin": "Elli iki yaşında erkek hasta, şiddetli primer hiperparatiroidizm (PTH 890 pg/mL, Ca 14.2 mg/dL, DEXA T-skoru −3.4) nedeniyle total paratiroidektomi + ön kol ototransplantasyonu yapıldı. Ameliyattan 36 saat sonra:\n\nSerum Ca: 6.2 mg/dL ↓↓\nSerum PO4: 1.4 mg/dL ↓ (N: 2.5–4.5)\nSerum Mg: 1.2 mg/dL ↓\n24 saatlik idrar Ca: 20 mg/gün ↓↓\n\nBu tablonun en doğru tanısı ve patofizyolojisi nedir?",
+      "metin": "Elli iki yaşında erkek hasta, şiddetli primer hiperparatiroidizm (PTH 890 pg/mL, Ca 14.2 mg/dL, ALP 620 U/L ↑, DEXA T-skoru −3.4) nedeniyle total paratiroidektomi + ön kol ototransplantasyonu yapıldı. Ameliyattan 36 saat sonra:\n\nSerum Ca: 6.2 mg/dL ↓↓\nSerum PO4: 1.4 mg/dL ↓ (N: 2.5–4.5)\nSerum Mg: 1.2 mg/dL ↓\n\nBu tablonun en doğru tanısı ve patofizyolojisi nedir?",
       "secenekler": {
         "A": "Postoperatif hipoparatiroidizm; paratiroid bezleri çıkarılmıştır.",
         "B": "D vitamini eksikliği; preoperatif D vitamini düzeyi sorgulanmalıdır.",
-        "C": "Aç Kemik Sendromu (Hungry Bone Syndrome): uzun süreli PTH fazlasından sonra aniden PTH düşünce, mineralize olmamış kemik matriks kalsiyumu aç kemikler hızla emer → hipokalsemi + hipofosfatemi + hipomagnezemi + düşük idrar Ca.",
+        "C": "Aç kemik sendromu: uzun süreli PTH fazlalığından sonra PTH aniden düşünce kemik rezorbsiyonu azalır, kemik yapımı artar ve kandan kemiğe hızlı bir kalsiyum (ve fosfor) akışı olur; hipokalsemiye hipofosfatemi ve hipomagnezemi eşlik eder.",
         "D": "Postoperatif hiperventilasyon alkalozu; serum Ca iyonize fraksiyonunu azaltarak semptoma yol açar.",
         "E": "Transplante paratiroid dokusu çalışmıyor; ototransplantasyon başarısız kabul edilmelidir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Şiddetli hiperPTH sonrası paratiroidektomi + Ca↓ + PO4↓ + Mg↓ + idrar Ca çok düşük = AÇ KEMİK SENDROMU. Kemikler mineralizasyon için kandan aç gibi Ca çeker; idrar Ca paradoks düşer.",
-      "aciklama_detay": "Aç Kemik Sendromu (AKS), uzun süreli şiddetli hiperparatiroidizm (veya hipertiroidi/Paget) zemin hazırladıktan sonra PTH'ın aniden düşmesiyle ortaya çıkar. Kemikler uzun süre PTH uyarısıyla remodele olmuş; PTH kalktığında mineral depolamak için kandan aç gibi kalsiyum, fosfat ve magnezyum çekerler. Klasik bulgular: Ca↓ + PO4↓ + Mg↓ + idrar Ca çok düşük (kemikler kalsiyumu 'yuttuğundan' idrar Ca düşer — bu, rutin hipoparatiroidizmden ayırt eden en kritik bulgudur). Tedavi: agresif IV Ca, aktif D vitamini, Mg replasmanı; haftalar-aylar sürebilir.",
+      "aciklama_kisa": "Şiddetli hiperparatiroidi sonrası paratiroidektomi + ağır, uzun süren hipokalsemi + hipofosfatemi + hipomagnezemi = aç kemik sendromu. Yüksek preoperatif PTH ve ALP öngörücüdür.",
+      "aciklama_detay": "Aç kemik sendromu, yüksek döngülü kemik hastalığının PTH'nın ani düşüşüyle birden düzelmesi sonucu kemiğe net kalsiyum akışının artmasıyla ortaya çıkan ağır ve uzun süren hipokalsemidir; kaynak onu \"normal ya da yüksek PTH düzeylerine RAĞMEN\" gelişen hipokalsemi olarak tanımlar. Klinik bulgular ağırlıklı olarak hipokalsemiye, daha az ölçüde hipofosfatemi, hipomagnezemi ve hiperkalemiye bağlıdır; hipofosfatemi ve hipomagnezemi özellikle PRİMER hiperparatiroidi nedeniyle ameliyat edilenlerde sıktır. Risk göstergeleri rezeke edilen adenomun hacmi, preoperatif üre ve ALP düzeyi ile ileri yaştır; TEMD de ALP >500 IU/L'yi öngörücü sayar ve D vitamini eksikliğinin riski artırdığını belirtir. Tedavi her bozukluğa yöneliktir: oral kalsiyum (2–4 g elementer), gerekirse İV kalsiyum, tüm hipokalsemik hastalara kalsitriol ve magnezyum replasmanı — hipomagnezemi PTH salgısını azaltıp PTH direnci yaparak hipokalsemiyi dirençli hâle getirir. Fosfat verilmesi genellikle kaçınılır, çünkü fosfat kalsiyumla birleşip plazma kalsiyumunu daha da düşürür. Ototransplante paratiroid dokusunun cerrahiden 2–3 ay sonra çalışmaya başladığı düşünülür; 36. saatte greft başarısı değerlendirilemez.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Ototransplantasyon yapılmış; paratiroid tamamen çıkarılmamış. Ayrıca hipofosfatemi + düşük idrar Ca postoperatif hipoparatiroidizmde tipik değil.",
-        "B": "YANLIS — D vitamini eksikliği Ca↓ yapabilir ama PO4 normal veya düşük-normal olur; bu kadar düşük idrar Ca açıklanamaz.",
-        "C": "DOGRU — AKS: şiddetli hiperPTH + paratiroidektomi + üçlü eksiklik (Ca + PO4 + Mg) + düşük idrar Ca.",
-        "D": "YANLIS — Alkaloz iyonize Ca'yı düşürür ama total Ca, PO4, Mg ve idrar Ca'yı etkilemez.",
-        "E": "YANLIS — Ototransplant işlevini 36 saatte değerlendirmek çok erken; AKS bağımsız bir mekanizmadır."
+        "A": "YANLIŞ — Ototransplantasyon yapılmıştır ve tablo ağır hipofosfatemiyle gelmiştir; kaynak aç kemik sendromunu PTH normal ya da yüksek olsa bile gelişen ayrı bir tablo olarak tanımlar.",
+        "B": "YANLIŞ — D vitamini eksikliği aç kemik sendromu RİSKİNİ artırır ama bu kadar hızlı ve ağır üçlü eksikliği tek başına açıklamaz; burada tanı ameliyat sonrası tablodur.",
+        "C": "DOĞRU — Aç kemik sendromu: PTH'nın ani düşüşüyle kemiğe net kalsiyum akışı; hipokalsemi + hipofosfatemi + hipomagnezemi.",
+        "D": "YANLIŞ — Alkaloz iyonize kalsiyumu düşürür ama total kalsiyum, fosfor ve magnezyumdaki bu düşüşü açıklamaz.",
+        "E": "YANLIŞ — Ototransplante dokunun 2–3 ay sonra çalışmaya başladığı düşünülür; 36. saatte greft başarısızlığı kararı verilemez."
       },
       "etiketler": [
         "Aç Kemik Sendromu",
@@ -92,7 +102,12 @@
         "Düşük İdrar Ca"
       ],
       "zorluk": "orta",
-      "kaynak": "Witteveen et al. Eur J Endocrinol 2013; Hannan et al. Nat Rev Endocrinol 2018"
+      "kaynak": "UpToDate — Hungry bone syndrome following parathyroidectomy in patients with end-stage kidney disease (son güncelleme 19 Ocak 2024, Drive/Güncel PDF.ler/İndirilenler) · TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "UpToDate — Hungry bone syndrome following parathyroidectomy in patients with end-stage kidney disease (son güncelleme 19 Ocak 2024, Drive/Güncel PDF.ler/İndirilenler) · TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "UpToDate aç kemik sendromu konusu ve TEMD 2023 (Bölüm 23, 26, sekonder hiperparatiroidi cerrahisi bölümü) okundu: tanım (\"normal ya da yüksek PTH'ya rağmen ağır ve uzun süren hipokalsemi\"), klinik bulgular (hipokalsemi > hipofosfatemi, hipomagnezemi, hiperkalemi), risk göstergeleri (adenom hacmi, üre, ALP, yaş; TEMD ALP >500), tedavi (oral/İV kalsiyum, kalsitriol, Mg; fosfat verilmesinden kaçınma) ve ototransplante dokunun 2–3 ayda çalışması doğrulandı. Sette ayırt edici bulgu olarak gösterilen \"24 saatlik idrar Ca çok düşük\" ifadesi hiçbir Drive kaynağında GEÇMEDİĞİ için hem olgudan hem şıktan çıkarıldı, yerine kaynakta geçen ALP yüksekliği kondu. \"Hipertiroidi/Paget zemin hazırlar\" ve \"haftalar-aylar sürebilir\" ifadeleri de kaynakta bulunmadığı için kaldırıldı."
+      }
     },
     {
       "id": "s4",
@@ -101,18 +116,18 @@
         "A": "Kalsitriol dozu artırılarak serum Ca 8.5 mg/dL'ye çıkarılmalıdır; nefrokalsinozis serum Ca düşüklüğüne bağlıdır.",
         "B": "Kalsiyum tedavisi kesilerek yalnızca kalsitriol devam ettirilmeli ve su içimi artırılmalıdır.",
         "C": "Hipoparatiroidizmde nefrokalsinozis kaçınılmazdır; mevcut tedaviye devam edilmeli.",
-        "D": "Kalsiyum ve kalsitriol dozları azaltılmalı; tedaviye tiyazid diüretik eklenerek renal kalsiyum kaybı azaltılmalı ve/veya PTH 1-34 veya 1-84 subkutan enjeksiyon tedavisine geçiş değerlendirilmelidir.",
+        "D": "Kalsiyum ve kalsitriol dozları azaltılmalı; hiperkalsiüri sürerse diyette sodyum kısıtlamasıyla birlikte tiyazid diüretik (hidroklorotiyazid 12,5–50 mg/gün) eklenmeli ve/veya rekombinant insan PTH (1-84) tedavisi değerlendirilmelidir.",
         "E": "Nefrokalsinozis böbrek fonksiyonlarını bozmadığı sürece tedaviyi değiştirmeye gerek yoktur."
       },
       "dogru": "D",
-      "aciklama_kisa": "Nefrokalsinozis + yüksek idrar Ca: konvansiyonel tedavinin komplikasyonu. Çözüm: Ca/kalsitriol azalt + tiyazid ekle veya PTH analoguna geç (idrar Ca artırmadan serum Ca korur).",
-      "aciklama_detay": "Hipoparatiroidizmde konvansiyonel Ca + kalsitriol tedavisinin uzun dönem komplikasyonları: hiperkalsiüri, nefrokalsinozis, renal taş, kronik böbrek hastalığı. PTH 1-34 veya 1-84 bu sorunları önler çünkü PTH renal tübüler Ca geri emilimini artırır → aynı serum Ca için çok daha az idrar Ca atılır. Bu hastada nefrokalsinozis gelişmiş → PTH analogu değerli bir seçenek. Tiyazid diüretikler de idrar Ca'yı azaltır ama PTH analogu kadar etkili değil. Kesinlikle Ca artırarak serum Ca yükseltmek hatalıdır.",
+      "aciklama_kisa": "Nefrokalsinozis + idrar Ca 680 mg/gün: konvansiyonel tedavinin komplikasyonu. Kılavuzun sırası: önce kalsiyum/kalsitriol dozunu azalt, sürerse sodyum kısıtlaması + tiyazid, kontrol sağlanamazsa rekombinant PTH.",
+      "aciklama_detay": "Kılavuz, kalsiyum ve aktif D vitamini replasmanının en önemli yan etkisinin hiperkalsemi ve hiperkalsiüri olduğunu, kronikleşirse nefrolitiazis, nefrokalsinozis ve böbrek yetmezliğine yol açtığını söyler; hiperkalsiüri hiperkalsemi olmadan da gelişebilir ve toksisitenin EN ERKEN bulgusudur. İdrar kalsiyumu >300 mg/24 saat ise kalsiyum ve aktif D vitamini dozları azaltılır. Doz azaltmaya rağmen hiperkalsiüri sürüyorsa diyette sodyum kısıtlamasıyla birlikte hidroklorotiyazid 12,5–50 mg/gün eklenmesi önerilir (24 saatlik idrar kalsiyumu 250 mg'a ulaştığında eklenebilir); tiyazide bağlı hipopotasemi ve hipomagnezemi gelişebileceği için potasyum eklenmesi ya da amilorid (2,5–5 mg) birlikteliği uygundur. Kılavuz, klasik tedavinin yeterli olmadığı durumlar arasında hiperkalsiüri, nefrolitiazis/nefrokalsinozis ve renal fonksiyonlarda bozulmayı sayar ve bu olgularda ikinci basamakta tiyazid ya da rekombinant insan PTH (rhPTH 1-84) kullanımını gündeme getirir — ancak hasta seçimi ve klinik kazanımlar konusunda net bir görüş birliği olmadığını da açıkça yazar.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Kalsitriol artırmak idrar Ca'yı daha da yükseltir; nefrokalsinozi kötüleştirir.",
-        "B": "YANLIS — Sadece kalsiyum kesmek serum Ca'yı daha da düşürür, semptom yaratır; sistematik yaklaşım gerekir.",
-        "C": "YANLIS — Nefrokalsinozis kaçınılmaz değildir; PTH analogları bu komplikasyonu önlemede etkilidir.",
-        "D": "DOGRU — Konvansiyonel tedaviyi azalt + tiyazid ekle veya PTH analoguna geç.",
-        "E": "YANLIS — Nefrokalsinozis ilerleyebilir; böbrek korunması için erken müdahale şarttır."
+        "A": "YANLIŞ — Kalsitriolü artırmak idrar kalsiyumunu daha da yükseltir; kılavuz serum kalsiyumun yüksek-normalde tutulmasını önermez.",
+        "B": "YANLIŞ — Kalsiyumu tek başına kesmek hipokalsemiye yol açar; kılavuz iki ajanı birlikte titre eder.",
+        "C": "YANLIŞ — Kaçınılmaz değildir; kılavuz doz azaltma, sodyum kısıtlaması + tiyazid ve ikinci basamak rhPTH ile basamaklı bir yol tanımlar.",
+        "D": "DOĞRU — Önce dozları azalt, sürerse sodyum kısıtlaması + tiyazid, kontrol sağlanamazsa rhPTH (1-84).",
+        "E": "YANLIŞ — Hiperkalsiüri toksisitenin en erken bulgusudur ve böbrek fonksiyonu bozulmadan müdahale edilir."
       },
       "etiketler": [
         "Hipoparatiroidizm Komplikasyon",
@@ -122,37 +137,50 @@
         "Hiperkalsiüri"
       ],
       "zorluk": "orta",
-      "kaynak": "Bilezikian et al. J Bone Miner Res 2022; Brandi et al. J Clin Endocrinol Metab 2016"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 okundu: idrar kalsiyumu >300 mg/24 saatte doz azaltma, sürerse sodyum kısıtlaması + hidroklorotiyazid 12,5–50 mg/gün (250 mg eşiği), tiyazidin hipopotasemi/hipomagnezemi riski ve amilorid seçeneği, klasik tedavinin yetersiz kaldığı durumlar listesi ve ikinci basamak rhPTH (1-84) birebir doğrulandı. Sette yazılı \"PTH 1-34 veya 1-84 bu sorunları ÖNLER\" ve \"tiyazid PTH analogu kadar etkili değil\" karşılaştırmaları kaynakta YOK — kılavuz tiyazidin hipoparatiroidideki klinik yararı için \"yeterli kanıt bulunmamaktadır\" der ve ikinci basamakta hasta seçimi konusunda görüş birliği olmadığını yazar; ifadeler kayda göre yumuşatıldı."
+      }
     },
     {
       "id": "s5",
-      "metin": "ADH tip 1 (CaSR gain-of-function mutasyonu) tanılı 22 yaşında erkek hasta, kontrole geliyor. Serum Ca 7.0 mg/dL, semptomları yok. Başka bir merkezde doktor kalsitriol + kalsiyum başlamış.\n\nHangi seçenek bu hastanın tedavi yönetimini en doğru özetler?",
+      "metin": "ADH tip 1 (CASR aktive edici mutasyon) tanılı 22 yaşında erkek hasta kontrole geliyor. Serum Ca 7.0 mg/dL, hipokalsemi semptomu yok. Başka bir merkezde kalsitriol + kalsiyum başlanmış; 24 saatlik idrar kalsiyumu istenmemiş.\n\nHangi seçenek bu hastanın tedavi yönetimini kaynağa göre en doğru özetler?",
       "secenekler": {
-        "A": "Kalsitriol ve kalsiyum ile serum Ca 8.5–9.5 mg/dL normal aralığa getirilmeli; nöbet riski azalır.",
-        "B": "Kalsilitik ajan (encaleret) standart birinci basamak tedavidir; hemen başlanmalıdır.",
-        "C": "Ca tedavisi yerine direkt PTH 1-84 başlanmalıdır; ADH'de PTH analogu birinci seçenektir.",
-        "D": "Semptom olmadığı için hiçbir tedavi gerekmez; yıllık kontrol yeterlidir.",
-        "E": "ADH'de Ca/kalsitriol tedavisi hiperkalsiüriye ve nefrokalsinozise yol açar. Asemptomatikse tedavi başlanmamalı; semptomatikse yalnızca semptomu giderecek minimum Ca düzeyi hedeflenmeli, tiyazid eklenmeli ve 24 saatlik idrar Ca yakından izlenmeli."
+        "A": "Aktif D vitamini ve kalsiyum dozu artırılarak serum Ca 8,5–9,5 mg/dL normal aralığına getirilmelidir.",
+        "B": "Kalsilitik bir ajan (CaSR'nin negatif allosterik düzenleyicisi) standart birinci basamak tedavidir; hemen başlanmalıdır.",
+        "C": "Aktif D vitamini yerine doğrudan rekombinant PTH başlanmalıdır; ADH'de PTH birinci seçenektir.",
+        "D": "Semptom olmadığı için tedavi tümüyle kesilmeli ve yıllık kontrol yeterli görülmelidir.",
+        "E": "ADH'de aktif D vitamini + kalsiyum tedavisi hastaların yarısından fazlasında idrar kalsiyumunu artırıp nefrokalsinozis riski yaratır; tedavi serum kalsiyumu 7,6 mg/dL altında olan ya da semptomatik hastalara verilir, en düşük etkin aktif D vitamini dozu kullanılır, serum kalsiyum normalin alt sınırının hemen altında tutulur ve 3–6 ayda bir 24 saatlik idrar kalsiyumu izlenir."
       },
       "dogru": "E",
-      "aciklama_kisa": "ADH'de Ca/kalsitriol tuzağı: CaSR böbrekte sürekli aktif → serum Ca normale getirilirse idrar Ca dramatik artar → nefrokalsinozis. Asemptomatikse tedavisiz izle; semptomatikse minimum etkin doz + tiyazid + yakın idrar Ca takibi.",
-      "aciklama_detay": "ADH, diğer hipoparatiroidizm tiplerinden tedavi yaklaşımı açısından kritik biçimde ayrılır. CaSR böbrekte sürekli aktif olduğundan, serum Ca yükseldikçe idrar Ca orantısız artar — 'nefrokalsinozis tuzağı'. Bu nedenle: (1) Asemptomatik ADH'de tedavi başlama, (2) Semptomatikse hedef 'normalleştirme' değil 'semptom giderme', (3) Tiyazid + düşük doz Ca ile idrar Ca yönet, (4) Her 6 ayda 24 saatlik idrar Ca ve böbrek fonksiyon takibi. Kalsilitikler henüz araştırma aşamasında.",
+      "aciklama_kisa": "ADH tedavisinin kendine özgü kuralı: hedef serum kalsiyumu NORMALE getirmek değil, normalin alt sınırının hemen altında tutmaktır. Tedavi kalsiyumu 7,6 mg/dL altında olan ya da semptomatik hastaya verilir; en düşük etkin aktif D vitamini dozu kullanılır ve 3–6 ayda bir 24 saatlik idrar kalsiyumu izlenir.",
+      "aciklama_detay": "Kaynak, ADH'de aktif D vitamini tedavisinin hastaların %57'sinde nefrokalsinozis riskiyle birlikte idrar kalsiyumunda artışa yol açtığını, aktif D vitamini ile kalsiyumun birlikte kullanımının hastaları belirgin hiperkalsiüri, nefrokalsinozis, nefrolitiazis ve renal yetmezliğe yatkın hâle getirdiğini söyler. Bu nedenle aktif D vitamini metabolitleri semptomatik hipokalsemiyi tedavi etmek için gerekliyse serum kalsiyum konsantrasyonu normal aralığın alt sınırının HEMEN ALTINDA tutulmalıdır; tedavinin hipokalsemisi 7,6 mg/dL altında olanlara ve/veya semptomatik olanlara verilmesi önerilir. Önerilen yol 1-alfa-hidroksikolekalsiferolün en düşük dozu (1–2 µg/gün) ve 3–6 ayda bir 24 saatlik idrar kalsiyum atılımı takibidir. Bu hastada kalsiyum 7,0 mg/dL ile 7,6 eşiğinin altındadır, yani tedavi endikasyonu vardır; yapılacak şey tedaviyi kesmek değil hedefi ve dozu düzeltmek ve eksik olan idrar kalsiyum takibini kurmaktır. Rekombinant PTH serum ve idrar kalsiyum düzeylerini normalize edebilir ama kılavuz başlangıç tedavisi olarak rekombinant PTH'yı değil oral kalsiyum + aktif D vitaminini önerir. Kalsilitik bileşikler (CaSR'nin allosterik inhibitörleri) \"gelecekte yararlı olabilir\" denen araştırma aşamasındaki ajanlardır; bugüne kadarki klinik veri kısa etkili NPSP795'in beş ADH1 hastasında PTH salınımını artırdığını göstermekle sınırlıdır.\n\nKaynak içi fark — tiyazid: aynı kaynağın ADH1 bölümü semptomatik bireylere \"tiyazid diüretikler, kalsiyum ve aktif vitamin D desteği önerilebilir\" derken, tedavi bölümü \"idrar kalsiyumunu azaltmak için tiyazidlerle kombinasyonu hipokalemik eğilimi kötüleştirir\" diyor. İki ifade aynı yöne bakmıyor; bu yüzden tiyazid bu sorunun doğru şıkkına konmadı. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Serum Ca normalleştirmek ADH'de kontrendike; hiperkalsiüri → nefrokalsinozis.",
-        "B": "YANLIS — Kalsilitikler (encaleret) klinik geliştirme aşamasında; henüz standart tedavi değil.",
-        "C": "YANLIS — PTH analoğu ADH'de birinci seçenek değildir ve bu asemptomatik hastada endikasyonu yoktur. PTH 1-34 (özellikle sürekli sc infüzyon), tekrarlayan nöbeti ve Ca/kalsitriol direnci olan semptomatik ADH1'de, idrar Ca'yı artırmadan serum Ca'yı destekleyen bir seçenektir.",
-        "D": "YANLIS — Yıllık kontrol yetersiz; 6 ayda idrar Ca ve böbrek fonksiyonu izlemek gerekir.",
-        "E": "DOGRU — ADH yönetiminin özeti: asemptomatik ise tedavisiz; semptomatik ise minimum doz + tiyazid + idrar Ca takibi."
+        "A": "YANLIŞ — Kaynak serum kalsiyumun normal aralığın alt sınırının hemen altında tutulmasını söyler; normalleştirmek hiperkalsiüri ve nefrokalsinozis riskini artırır.",
+        "B": "YANLIŞ — Kalsilitikler kaynakta \"gelecekte yararlı olabilir\" denen araştırma aşamasındaki ajanlardır; standart tedavi değildir.",
+        "C": "YANLIŞ — Rekombinant PTH serum ve idrar kalsiyumunu normalize edebilir ama kılavuz başlangıç tedavisi olarak oral kalsiyum + aktif D vitaminini önerir.",
+        "D": "YANLIŞ — Kalsiyum 7,0 mg/dL ile kaynağın 7,6 mg/dL eşiğinin altındadır, yani tedavi endikasyonu vardır; ayrıca izlem yıllık değil 3–6 aylık olmalıdır.",
+        "E": "DOĞRU — Hedef normalin hemen altı, en düşük etkin aktif D vitamini dozu, 7,6 mg/dL / semptom eşiği ve 3–6 ayda bir idrar kalsiyum takibi."
       },
       "etiketler": [
         "ADH Tedavi Tuzağı",
         "Nefrokalsinozis",
         "CaSR",
         "Minimum Ca Hedefi",
-        "Tiyazid"
+        "Tiyazid",
+        "ADH",
+        "hiperkalsiüri",
+        "kaynak içi fark"
       ],
       "zorluk": "zor",
-      "kaynak": "Nesbit et al. N Engl J Med 1996; Hannan et al. Nat Rev Endocrinol 2018"
+      "kaynak": "UpToDate — Disorders of the calcium-sensing receptor: familial hypocalciuric hypercalcemia and autosomal dominant hypocalcemia (son güncelleme 25 Haziran 2024, Drive/Güncel PDF.ler/İndirilenler) · TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "UpToDate — Disorders of the calcium-sensing receptor: familial hypocalciuric hypercalcemia and autosomal dominant hypocalcemia (son güncelleme 25 Haziran 2024, Drive/Güncel PDF.ler/İndirilenler) · TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 3 (CaSR ve ilgili bozukluklar) ADH1 ve tedavi alt başlıkları okundu: %57 idrar kalsiyum artışı, hedefin normalin alt sınırının hemen altı olması, 7,6 mg/dL ve/veya semptom eşiği, 1-alfa-hidroksikolekalsiferol 1–2 µg/gün en düşük doz, 3–6 ayda bir 24 saatlik idrar kalsiyumu, rekombinant PTH ve kalsilitiklerin (NPSP795) durumu birebir doğrulandı. Soru YENİDEN KURULDU (doğru harf E korundu): sette doğru şık \"asemptomatikse tedavi başlanmamalı\" diyordu, oysa kaynak kalsiyumu 7,6 mg/dL altında olan hastaya tedavi verilmesini öneriyor ve olgunun kalsiyumu 7,0 — ölçüt kayıtla çelişiyordu. \"Encaleret\" adı ve \"her 6 ayda\" aralığı kaynakta yok; ajan adı NPSP795 olarak, aralık 3–6 ay olarak düzeltildi. Tiyazid, kaynak içinde çelişkili olduğu için doğru şıktan çıkarılıp \"Kaynak içi fark … Tercih sizin\" notu eklendi."
+      }
     },
     {
       "id": "s6",
@@ -165,14 +193,14 @@
         "E": "Pseudohipoparatiroidizm tip 1a: PTH direnci + Albright herediter osteodistrofisi bulguları."
       },
       "dogru": "A",
-      "aciklama_kisa": "Mukokutanöz kandida + hipoparatiroidizm + adrenal yetmezlik = APS-1 (APECED). AIRE gen mutasyonu. Klasik üçlü: kandida (ilk), hipoparatiroidizm, Addison (sırayla gelişir).",
-      "aciklama_detay": "APS-1 (Autoimmune Polyendocrinopathy-Candidiasis-Ectodermal Dystrophy), AIRE (autoimmune regulator) geninin biallelik mutasyonundan kaynaklanır. AIRE, timusta santral tolerans için gereklidir. Klasik üçlü: (1) Mukokutanöz kandidiazis (genellikle ilk; çocuklukta başlar), (2) Hipoparatiroidizm (anti-paratiroid ab, anti-CaSR ab), (3) Adrenal yetmezlik (Addison). APS-2'de (Schmidt sendromu) kandida yoktur ve otozomal dominant (CTLA-4, PTPN22). DiGeorge'da kandida tipik değil, kardiyak anomali ve timik hipoplazi ön planda.",
+      "aciklama_kisa": "Mukokutanöz kandidiazis + hipoparatiroidizm + adrenal yetmezlik = otoimmün poliglandüler sendrom tip 1 (APECED). Otozomal resesif; AIRE gen mutasyonu. Tanıyı düşünmek için klasik triyadın üç bileşeninden İKİSİ yeterlidir.",
+      "aciklama_detay": "Kaynak APS tip 1'i otozomal resesif bir hastalık olarak tanımlar: AIRE (autoimmune regulator) genindeki mutasyonlar self immün toleransta yetersizliğe ve paratiroid, adrenal ve diğer endokrin bezlerin destrüksiyonuna yol açar. Tanıyı düşünmek için klasik triyadın (mukokutanöz kandidiazis, hipoparatiroidizm, adrenal yetmezlik) üç bileşeninden ikisi olmalıdır — bu olguda üçü birden vardır. Kandidiazis, hipoparatiroidinin otoimmün formunun spesifik bir bulgusudur. APECED ile ilişkili hipoparatiroidide anti-NALP5 antikorları tanımlanmıştır (özgüllük %50, duyarlılık %26) ve anti-CaSR antikorlarından (özgüllük %83, duyarlılık %50) daha zayıf bir belirteçtir. Ayırıcı tanıda DiGeorge sendromu çocukluk çağı hipoparatiroidisinin en sık genetik nedenidir (olguların ~%60'ı) ve 22q11.2 mikrodelesyonuna bağlıdır; fenotipi yüz anormallikleri, kardiyovasküler malformasyonlar ve timusun yetersiz gelişimidir. Psödohipoparatiroidizmde PTH direnci olduğu için PTH yüksektir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — APS-1 üçlüsü: kandida + hipoparatiroidizm + Addison. AIRE mutasyonu.",
-        "B": "YANLIS — APS-2 (Schmidt): Addison + otoimmün tiroidit ± Tip 1 DM; mukokutanöz kandida yoktur.",
-        "C": "YANLIS — Açık genetik mekanizma var: AIRE mutasyonu.",
-        "D": "YANLIS — DiGeorge'da kardiyak anomali, timik hipoplazi, düşük Ca (paratiroid aplazisi) vardır; mukokutanöz kandida tipik değil.",
-        "E": "YANLIS — Psödohipoparatiroidizmde PTH yüksek (direnç), Albright bulguları (kısa boy, yuvarlak yüz, kısa 4. metakarpal); bu tabloda PTH düşük."
+        "A": "DOĞRU — Kandidiazis + hipoparatiroidizm + Addison; otozomal resesif AIRE mutasyonu. Kaynak tanı için triyadın iki bileşenini yeterli sayar.",
+        "B": "YANLIŞ — Kaynak APS tip 1'i kandidiazisle birlikte tanımlar; bu olguda mukokutanöz kandidiazis ve anti-paratiroid antikor pozitifliği APS-1'i gösterir.",
+        "C": "YANLIŞ — Açık genetik mekanizma vardır: AIRE gen mutasyonu.",
+        "D": "YANLIŞ — DiGeorge çocukluk çağı hipoparatiroidisinin en sık genetik nedenidir ama fenotipi yüz anormallikleri, kardiyovasküler malformasyon ve timik gelişim yetersizliğidir; mukokutanöz kandidiazis onun bulgusu değildir.",
+        "E": "YANLIŞ — Psödohipoparatiroidizmde PTH direnci olduğu için PTH YÜKSEKTİR; bu olguda PTH düşüktür."
       },
       "etiketler": [
         "APS-1",
@@ -182,27 +210,32 @@
         "Otoimmün Hipoparatiroidizm"
       ],
       "zorluk": "orta",
-      "kaynak": "Husebye et al. Endocr Rev 2019; Finnish-German APECED Consortium 1997"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 28 (Çocuklarda Paratiroid Hastalıkları) ve Bölüm 3/24 okundu: APS tip 1'in otozomal resesif oluşu, AIRE mutasyonu, triyadın iki bileşeninin tanı için yeterliliği, anti-NALP5 ve anti-CaSR antikor duyarlılık/özgüllükleri, DiGeorge'un %60 payı ve 22q11.2 fenotipi doğrulandı. Sette yazılı \"APS-2 otozomal dominant (CTLA-4, PTPN22)\" ve \"kandida genellikle ilk, çocuklukta başlar / sırayla gelişir\" ifadeleri Drive kaynaklarında YOK, çıkarıldı. \"Biallelik mutasyon\" yerine kaynağın kendi ifadesi (otozomal resesif, AIRE mutasyonu) kullanıldı."
+      }
     },
     {
       "id": "s7",
-      "metin": "Kırk beş yaşında kadın hasta, geçirilmiş total paratiroidektomi sonrası kronik hipoparatiroidizm tanılı. Oral kalsiyum 2.5 g/gün + kalsitriol 1.0 µg/gün kullanırken Ca 7.9 mg/dL, idrar Ca 410 mg/gün. Konvansiyonel tedaviye geçiş sırasında PTH 1-84 (rekombinant) başlanması planlanıyor.\n\nPTH analoglarının konvansiyonel tedaviye (Ca + kalsitriol) üstünlüğünün patofizyolojik temeli nedir?",
+      "metin": "Kırk beş yaşında kadın hasta, geçirilmiş boyun cerrahisi sonrası kalıcı hipoparatiroidizm tanılı. Oral kalsiyum 2.5 g/gün + kalsitriol 1.0 µg/gün kullanırken Ca 7.9 mg/dL, 24 saatlik idrar Ca 410 mg/gün. İkinci basamakta rekombinant insan PTH (1-84) eklenmesi planlanıyor.\n\nPTH'nın kalsiyum homeostazındaki etkileri hangi şıkta doğru verilmiştir?",
       "secenekler": {
         "A": "PTH analogları D vitamini aktivasyonunu tamamen engeller ve kalsiyumun bağırsaktan emilimini azaltarak güvenli etki gösterir.",
-        "B": "Rekombinant PTH; renal tübüler Ca geri emilimini artırırken kemik rezorbsiyonunu da artırarak çift yönlü kalsemik etki gösterir; idrar Ca artışı olmaksızın serum Ca'yı korur.",
+        "B": "PTH, PTH1R üzerinden kemik rezorbsiyonunu artırır, distal nefronda (kortikal kalın çıkan kol ve distal kıvrımlı tübül) kalsiyum geri emilimini uyarır, proksimal tübülde fosfat geri emilimini azaltır ve 1-alfa-hidroksilazı uyararak kalsidiolü kalsitriole çevirir — böylece bağırsak kalsiyum emilimini de artırır.",
         "C": "PTH analogları yalnızca paratiroid bezlerini uyararak endojen PTH sentezini tetikler.",
         "D": "PTH analogları karaciğerde kalsitriol üretimini artırır; D vitamini etkisiyle aynı mekanizmayı kullanır.",
         "E": "PTH analogları hipokalsemi nöbetlerini engeller ancak serum Ca düzeyi üzerinde etkisi yoktur."
       },
       "dogru": "B",
-      "aciklama_kisa": "PTH: (1) Böbrekte tübüler Ca geri emilimi artırır → idrar Ca azalır, (2) Kemik rezorbsiyonunu ve 1-alfa-hidroksilazı aktive eder → Ca mobilizasyonu. Net etki: serum Ca korunur + idrar Ca artmaz → konvansiyonel tedavinin nefrokalsinozis tuzağı aşılır.",
-      "aciklama_detay": "Hipoparatiroidizmde konvansiyonel tedavi (Ca + kalsitriol) serum Ca'yı yükseltirken böbrekte PTH etkisi olmadığından tübüler Ca geri emilimi artmaz → idrar Ca dramatik yükselir → nefrokalsinozis. PTH analogları ise: (1) Renal tübüler Ca geri emilimini artırır (PTH1R uyarısı), (2) Kemik rezorbsiyonunu artırır (kısa süreli etkiyle), (3) Renal 1-alfa-hidroksilazı uyarır → kalsitriol üretimi. Bu çok yönlü etki, serum Ca'yı korurken idrar Ca'yı artırmadan tutar — konvansiyonel tedavinin böbrek komplikasyonunu önler.",
+      "aciklama_kisa": "PTH üç kapıdan çalışır: kemik rezorbsiyonu, distal nefronda kalsiyum geri emilimi (ve proksimalde fosfat atılımı) ve 1-alfa-hidroksilaz üzerinden kalsitriol sentezi — kalsitriol de bağırsak kalsiyum emilimini artırır.",
+      "aciklama_detay": "Kaynak PTH'nın biyolojik etkilerini şöyle sıralar: (1) PTH salgısı arttıktan dakikalar içinde kemik rezorbsiyonunun artması, (2) bir gün ya da daha sonra, kalsitriol üretiminin artmasına bağlı olarak bağırsak kalsiyum emiliminin artması, (3) distal nefronda kalsiyum geri emiliminin uyarılmasıyla idrarla kalsiyum atılımının azalması. PTH distal tübülde hem kortikal kalın çıkan kolda hem distal kıvrımlı tübülde kalsiyum geri emilimini uyarır; proksimal tübülde ise Npt2A/Npt2C sodyum-fosfat kotransporterlarını azaltarak fosfat geri emilimini engeller ve 1-alfa-hidroksilazı uyararak kalsidiolü kalsitriole çevirir. PTH'nın kemikteki NET etkisi süreye bağlıdır: kronik yüksek PTH (primer/sekonder hiperparatiroidi) net rezorbsiyon yaparken, aralıklı uygulanan rekombinant PTH (1-84 ya da 1-34) rezorbsiyondan çok kemik yapımını uyarır. Hipoparatiroidide bu renal etkinin yokluğu nedeniyle hastalar aynı serum kalsiyum düzeyine sahip bireylere göre idrarla daha fazla kalsiyum kaybeder. Rekombinant PTH'nın idrar kalsiyumu üzerindeki etkisi uygulama biçimine göre değişir: kaynak, PTH (1-34)'ün sürekli infüzyonunda üriner kalsiyum atılımının %50'den fazla düştüğünü, buna karşılık günlük ÇOKLU doz uygulanan olgularda idrar sitratının azalıp kalsiyum/sitrat oranının yükseldiğini ve bu olguların renal komplikasyon açısından dikkatli izlenmesi gerektiğini söyler. Yani \"PTH idrar kalsiyumunu hiç artırmaz\" denemez.",
       "secenekAciklamalari": {
-        "A": "YANLIS — PTH analogları D vitamini aktivasyonunu engellemez; aksine 1-alfa-hidroksilazı uyarır.",
-        "B": "DOGRU — Renal Ca geri emilimi + kemik mobilizasyonu → serum Ca korunur, idrar Ca artmaz.",
-        "C": "YANLIS — Kalıcı hipoparatiroidizmde paratiroid dokusu yok; uyarılacak bez mevcut değil.",
-        "D": "YANLIS — PTH analogları primer olarak böbrek ve kemikte PTH1R agonisti olarak çalışır; karaciğer değil.",
-        "E": "YANLIS — PTH analogları serum Ca'yı doğrudan etkiler; bu onların temel kalsemik etkisidir."
+        "A": "YANLIŞ — PTH D vitamini aktivasyonunu engellemez; 1-alfa-hidroksilazı UYARIR ve bağırsak kalsiyum emilimini artırır.",
+        "B": "DOĞRU — Kemik rezorbsiyonu + distal nefronda kalsiyum geri emilimi + proksimalde fosfatüri + 1-alfa-hidroksilaz uyarımı.",
+        "C": "YANLIŞ — PTH hedefi paratiroid bezi değil kemik ve böbrekteki PTH1R'dir; kalıcı hipoparatiroidide uyarılacak bez de yoktur.",
+        "D": "YANLIŞ — 1-alfa-hidroksilasyon karaciğerde değil proksimal tübülde olur; PTH orada 1-alfa-hidroksilazı uyarır.",
+        "E": "YANLIŞ — Serum iyonize kalsiyumun dakika dakika denetimi PTH ile sağlanır; serum kalsiyumu üzerindeki etki PTH'nın temel işidir."
       },
       "etiketler": [
         "PTH Analogu",
@@ -212,7 +245,12 @@
         "Hipoparatiroidizm Tedavi"
       ],
       "zorluk": "zor",
-      "kaynak": "Bilezikian et al. J Bone Miner Res 2022; Rejnmark et al. J Clin Endocrinol Metab 2014"
+      "kaynak": "UpToDate — Parathyroid hormone secretion and action (son güncelleme 25 Şubat 2025, Drive/Güncel PDF.ler/İndirilenler) · TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "UpToDate — Parathyroid hormone secretion and action (son güncelleme 25 Şubat 2025, Drive/Güncel PDF.ler/İndirilenler) · TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "UpToDate \"Parathyroid hormone secretion and action\" biyolojik etkiler, kalsiyum geri emilimi, fosfat geri emilimi ve kalsitriol sentezi başlıkları okundu: kemik rezorbsiyonu, cTAL + DCT'de kalsiyum geri emilimi, Npt2A/Npt2C üzerinden fosfatüri, proksimal tübülde 1-alfa-hidroksilaz uyarımı ve kronik/aralıklı PTH'nın kemikte farklı net etkisi birebir doğrulandı; 1-alfa-hidroksilasyonun karaciğerde olmadığı da aynı kayıttan. Sette doğru şıkta yazılı \"idrar Ca artışı OLMAKSIZIN serum Ca'yı korur\" mutlak iddiası kaynaklarda bu genellikle YOK: TEMD, sürekli infüzyonda idrar kalsiyumunun %50'den fazla düştüğünü ama günlük çoklu dozda kalsiyum/sitrat oranının yükseldiğini ve renal komplikasyon açısından dikkat gerektiğini söylüyor — ifade kayda göre düzeltildi. Olgu metnindeki \"total paratiroidektomi sonrası\" ifadesi kalıcı hipoparatiroidi için kaynağın verdiği tabloyla uyumlu olacak şekilde \"boyun cerrahisi sonrası\" yapıldı."
+      }
     },
     {
       "id": "s8",
@@ -220,19 +258,19 @@
       "secenekler": {
         "A": "Serum Ca normal aralıkta olduğundan tedavi değiştirilmeden yıllık izleme devam edilmelidir.",
         "B": "Kalsitriol kesilip yerine kolekalsiferol 50.000 IU/hafta başlanmalıdır.",
-        "C": "Kalsiyum ve kalsitriol dozu azaltılarak serum Ca normalin alt sınırına yakın tutulmalı; hiperkalsiüri sürerse düşük tuzlu diyet ve tiyazid eklenmelidir.",
+        "C": "Kalsiyum ve kalsitriol dozu azaltılarak serum Ca düşük-normal (8–8,5 mg/dL) aralığında tutulmalı; hiperkalsiüri sürerse diyette sodyum kısıtlaması ve tiyazid eklenmelidir.",
         "D": "İdrar Ca'sını azaltmak için furosemid eklenmelidir.",
         "E": "Hiperkalsiüri nedeniyle kalsiyum tümüyle kesilip yalnız kalsitriolle devam edilmelidir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Kronik hipoparatiroidizmde hedef serum Ca'yı normalin alt sınırına yakın ya da hafifçe altında, semptomsuz tutmaktır. PTH olmadığı için böbrek kalsiyumu geri ememez; üst-normal serum Ca hiperkalsiüri demektir. Doz azaltılır, sürerse tiyazid + düşük tuz.",
-      "aciklama_detay": "PTH yokluğunda distal tübülde kalsiyum geri emilimi azaldığından, serum Ca'yı normalin üst yarısına çıkaran her doz orantısız hiperkalsiüriye, zamanla nefrokalsinozise, taşa ve böbrek fonksiyon kaybına yol açar. 2022 uluslararası kılavuzu konvansiyonel tedavide şu hedefleri önerir: serum Ca normalin alt sınırına yakın ya da hafifçe altında ve semptomsuz, 24 saatlik idrar Ca cinsiyete göre normal aralıkta, serum fosfor normal, Ca×P çarpımı <55 mg²/dL², Mg normal. Bu hastada serum Ca 9.9 mg/dL ile hedefin üstünde ve idrar Ca 380 mg/gün ile yüksektir; ilk adım kalsitriol ve kalsiyum dozunu azaltmaktır. Hiperkalsiüri sürerse sodyum kısıtlaması ve tiyazid, distal tübülde kalsiyum geri emilimini artırarak idrar Ca'sını düşürür. Konvansiyonel tedaviyle hedeflere ulaşılamazsa PTH tedavisi düşünülür.",
+      "aciklama_kisa": "Kronik hipoparatiroidide hedef serum kalsiyumu düşük-normal (8–8,5 mg/dL) aralıkta tutmaktır; yüksek-normal tutmak önerilmez, çünkü PTH'nın renal kalsiyum tutucu etkisi olmadığı için hiperkalsiüri gelişir. İdrar Ca >300 mg/gün ise dozlar azaltılır, sürerse sodyum kısıtlaması + tiyazid.",
+      "aciklama_detay": "Kılavuzun kronik hipoparatiroidi tedavi hedefleri: semptomatik hipokalsemiyi engellemek, serum kalsiyumu düşük-normal aralıkta (8–8,5 mg/dL) tutmak, serum fosforu normale yakın tutmak, normal serum magnezyumu sağlamak, kalsiyum × fosfor çarpımını 55 mg²/dL² altında tutmak, hiperkalsiüriyi önlemek, iskelet dışı komplikasyonları (nefrokalsinozis, nefrolitiazis, beyin kalsifikasyonu) engellemek ve yaşam kalitesini yükseltmek. Serum kalsiyumun yüksek-normal aralıkta tutulması AÇIKÇA önerilmez; PTH'nın renal kalsiyum tutucu etkisi ortadan kalktığı için bu aralık hiperkalsiüriye yol açar. İdrar kalsiyumu >300 mg/24 saat ise kalsiyum ve aktif D vitamini dozları azaltılır; doz azaltmaya rağmen hiperkalsiüri sürerse diyette sodyum kısıtlamasıyla birlikte hidroklorotiyazid 12,5–50 mg/gün eklenir (idrar kalsiyumu 250 mg'a ulaştığında eklenebilir). Bu olguda serum kalsiyum 9,9 mg/dL ile hedefin üstünde, idrar kalsiyumu 380 mg/gün ile eşiğin üstündedir. Kalsidiolün kalsitriole renal dönüşümü PTH gerektirdiği için hipoparatiroidide nutrisyonel D vitamini tek başına yetersizdir ve tedavide kalsitriol öncelenir; kılavuz ayrıca serum 25(OH)D düzeyinin 20 ng/mL üzerinde tutulmasını ister.",
       "secenekAciklamalari": {
-        "A": "YANLIS — 'Normal aralıkta' olmak hipoparatiroidizmde yeterli değildir; üst-normal serum Ca hiperkalsiüriyle birlikte böbrek hasarı riskidir.",
-        "B": "YANLIS — Nutrisyonel D vitamini PTH'ye bağımlı 1-alfa-hidroksilasyon yapılamadığı için tek başına yetersizdir; sorun doz fazlalığıdır, ajan seçimi değil.",
-        "C": "DOGRU — Hedef alt-normal serum Ca; doz azaltma ilk adım, hiperkalsiüri sürerse düşük tuz + tiyazid.",
-        "D": "YANLIS — Kıvrım diüretikleri idrar Ca atılımını ARTIRIR; hipoparatiroidizmde hem hiperkalsiüriyi hem hipokalsemiyi kötüleştirir.",
-        "E": "YANLIS — Kalsiyumu tümüyle kesmek hipokalsemiye yol açar; kalsitriol tek başına bırakılmaz, iki ajan birlikte titre edilir."
+        "A": "YANLIŞ — Kılavuz serum kalsiyumun yüksek-normal tutulmasını önermez; hedef düşük-normal (8–8,5 mg/dL) aralıktır ve idrar kalsiyumu 380 mg/gün ile eşiğin üstündedir.",
+        "B": "YANLIŞ — Kalsidiolün kalsitriole dönüşümü PTH gerektirir; nutrisyonel D vitamini tek başına yetersizdir. Burada sorun ajan seçimi değil doz fazlalığıdır.",
+        "C": "DOĞRU — Hedef düşük-normal serum kalsiyum; ilk adım doz azaltma, hiperkalsiüri sürerse sodyum kısıtlaması + tiyazid.",
+        "D": "YANLIŞ — Kıvrım diüretikleri Henle kulpunda kalsiyum geri emilimini bloke eder, idrar kalsiyumunu ARTIRIR; bu yüzden hiperkalsemi tedavisinde kullanılırlar.",
+        "E": "YANLIŞ — Kalsiyumu tümüyle kesmek hipokalsemiye yol açar; iki ajan birlikte titre edilir."
       },
       "etiketler": [
         "Kronik Hipoparatiroidizm",
@@ -242,7 +280,12 @@
         "İzlem"
       ],
       "zorluk": "orta",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022 (Second International Workshop hipoparatiroidizm kılavuzu)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 tedavi hedefleri listesi (sekiz madde), düşük-normal aralığın 8–8,5 mg/dL olarak verilmesi, Ca×P <55 mg²/dL², yüksek-normalin önerilmemesi, idrar Ca >300 mg/gün eşiği, 250 mg'da tiyazid eklenmesi, sodyum kısıtlaması ve 25(OH)D >20 ng/mL hedefi birebir doğrulandı. Sette \"24 saatlik idrar Ca cinsiyete göre normal aralıkta\" biçiminde yazılı hedef kaynağın kendi eşiğiyle (>300 mg/24 saat) değiştirildi; \"2022 uluslararası kılavuzu\" atfı Drive'da olmayan bir kaynağa işaret ettiği için kaldırıldı."
+      }
     },
     {
       "id": "s9",
@@ -252,17 +295,17 @@
         "B": "Yalnız IV kalsiyum glukonat infüzyonu yeterlidir; Mg düzeyi kalsiyumla birlikte kendiliğinden düzelir.",
         "C": "Rekombinant PTH tedavisi başlanmalıdır.",
         "D": "Paratiroid otoantikorları ve genetik test sonuçlanmadan tedavi başlanmamalıdır.",
-        "E": "Magnezyum replasmanı (IV magnezyum sülfat) yapılmalı, PPI'nın kesilmesi ya da değiştirilmesi değerlendirilmeli; kalsiyum ancak Mg düzeltilince kalıcı olarak yükselir."
+        "E": "Magnezyum replasmanı yapılmalı, PPI kullanımı gözden geçirilmeli ve ishal nedeni araştırılmalıdır; kalsiyum ancak magnezyum düzeltilince kalıcı olarak yükselir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Ağır hipomagnezemi hem PTH salgısını hem de PTH'nin hedef dokudaki etkisini bozar; Mg düzeltilmeden kalsiyum kalıcı olarak yükselmez. Neden (PPI, ishal) ele alınır.",
-      "aciklama_detay": "Mg <1 mg/dL civarındaki ağır hipomagnezemi, paratiroid hücresinde PTH salgısını baskılar ve böbrek/kemikte PTH direnci yaratır; sonuç 'fonksiyonel hipoparatiroidizm'dir: düşük ya da uygunsuz normal PTH ile hipokalsemi. Bu tablo Mg replasmanıyla genellikle günler içinde geri döner. Uzun süreli PPI kullanımı bağırsakta TRPM6/7 aracılı aktif Mg emilimini azaltarak hipomagnezemiye yol açabilir; ishal kaybı artırır. Semptomatik ve QTc uzamış hastada IV magnezyum sülfat verilir, hipokalemi de düzeltilir (hipomagnezemi böbrekten K kaybını sürdürdüğü için K da Mg düzelmeden tam düzelmez). Semptom sürerse IV kalsiyum eklenebilir, ancak Mg eksikliği sürdükçe kalsiyum düzeyi kalıcı olarak yükselmez. PPI endikasyonu gözden geçirilmelidir.",
+      "aciklama_kisa": "Hipomagnezemi hem PTH salgısını azaltır hem PTH direnci yaratır; bu \"fonksiyonel\" tabloda magnezyum düzeltilmeden kalsiyum kalıcı olarak yükselmez. Kaynak PPI'ların hipomagnezemi ve hipokalsemiyi kötüleştirebileceğini ve dikkatli kullanılmaları gerektiğini söyler.",
+      "aciklama_detay": "Kaynak hipomagnezemiyi serum magnezyumun 1 mg/dL altına inmesi olarak tanımlar ve \"hipomagnezemi PTH'ya direnç oluşturarak ya da PTH salgılanmasını azaltarak hipokalsemiye neden olabilir\" der; magnezyum düşüklüğü PTH direncini veya eksikliğini indükler, bu nedenle nedeni belli olmayan her hipokalsemide serum magnezyum ölçülmelidir ve hipomagnezemiye bağlı hipokalsemi genellikle replasman sonrası HIZLA düzelir. Daha ayrıntılı ifadeyle: magnezyum düzeyi düşük olduğunda PTH salınımı uyarılır, ancak ÇOK düşük magnezyum düzeylerinde PTH salınımı inhibe olur; ayrıca magnezyum hedef organların PTH uyarısına duyarlılığı için de gereklidir. Kılavuz hipokalsemi tedavisinde \"eğer mevcutsa öncelikle magnezyum eksikliğinin düzeltilmesi\" gerektiğini ayrıca vurgular. Nedene gelince, kaynak proton pompası inhibitörlerini açıkça sayar: \"bazı ilaçlar, örneğin proton pompa inhibitörleri hipomagnezemi ve hipokalsemiyi kötüleştirebilir ve kardiyak aritmi ve nöbetlerden kaçınmak için dikkatli kullanılmalıdırlar.\" Magnezyumun ince bağırsaktaki aktif emiliminde SLC41A1, MagT1, TRPM6 ve TRPM7 taşıyıcıları rol oynar. Malabsorpsiyon, kronik alkolizm, sisplatin, uzun süreli intravenöz sıvı, uygunsuz diüretik kullanımı ve bazı antibiyotikler diğer hipomagnezemi nedenleridir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Boyun cerrahisi yok ve ağır hipomagnezemi var; PTH düşüklüğü büyük olasılıkla fonksiyoneldir ve Mg ile düzelir. Kalıcı tanı konmaz.",
-        "B": "YANLIS — Mg eksikliği sürdükçe PTH salgısı ve etkisi bozuk kalır; kalsiyum infüzyonu geçici etki yapar, Mg kendiliğinden düzelmez.",
-        "C": "YANLIS — Sorun PTH eksikliği değil Mg eksikliğine bağlı fonksiyonel baskılanmadır; PTH tedavisinin yeri yoktur.",
-        "D": "YANLIS — Semptomatik hipokalsemi ve QTc uzaması tetkik beklemeden tedavi gerektirir; ayrıca tablo otoimmün ya da genetik nedeni düşündürmez.",
-        "E": "DOGRU — Önce Mg replasmanı; neden (PPI, ishal) ele alınır, hipokalemi de düzeltilir."
+        "A": "YANLIŞ — Boyun cerrahisi öyküsü yok ve ağır hipomagnezemi var; kaynak bu tabloda PTH düşüklüğünü magnezyum eksikliğine bağlar ve replasmanla hızla düzeldiğini söyler.",
+        "B": "YANLIŞ — Magnezyum eksikliği sürdükçe PTH salgısı ve etkisi bozuk kalır; kılavuz hipokalsemi tedavisinde önce magnezyum eksikliğinin düzeltilmesini ister.",
+        "C": "YANLIŞ — Sorun PTH eksikliği değil magnezyum eksikliğine bağlı baskılanma ve dirençtir; kılavuz rekombinant PTH'yı klasik tedaviyle kontrol edilemeyen kalıcı hipoparatiroidi için ayırır.",
+        "D": "YANLIŞ — Semptomatik hipokalsemi ve uzun QTc tetkik beklemeden tedavi gerektirir; ayrıca ölçülmesi gereken ilk şey zaten magnezyumdur.",
+        "E": "DOĞRU — Önce magnezyum replasmanı; neden (PPI, ishal) ele alınır."
       },
       "etiketler": [
         "Hipomagnezemi",
@@ -272,7 +315,12 @@
         "Hipokalsemi Ayırıcı Tanı"
       ],
       "zorluk": "orta",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022; Konu anlatımı (MediSea premium)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 23 (Hipokalsemi Ayırıcı Tanısı), Bölüm 4 (Kalsiyum/Fosfor/Magnezyum metabolizması), Bölüm 3 ve Bölüm 26 okundu: hipomagnezemi tanımı (<1 mg/dL), PTH direnci/eksikliği indüklemesi, replasmanla hızlı düzelme, \"çok düşük Mg'da PTH salınımı inhibe olur\", magnezyumun hedef organ duyarlılığı için gerekliliği, PPI'ların hipomagnezemi ve hipokalsemiyi kötüleştirebilmesi ve Mg taşıyıcıları (SLC41A1, MagT1, TRPM6, TRPM7) birebir doğrulandı. Sette yazılı \"PPI bağırsakta TRPM6/7 aracılı aktif Mg emilimini azaltır\" mekanizma atfı kaynakta kurulmuyor (iki bilgi ayrı yerlerde duruyor), bu nedenle mekanizma iddiası kaldırıldı. \"Hipomagnezemi böbrekten K kaybını sürdürdüğü için K da Mg düzelmeden tam düzelmez\" ifadesi de Drive kaynaklarında bulunmadığı için çıkarıldı. Set \"Konu anlatımı (MediSea premium)\" künyesini taşıyordu — site kendi kendini kaynak gösteriyordu; kaldırıldı."
+      }
     },
     {
       "id": "s10",
@@ -280,19 +328,19 @@
       "secenekler": {
         "A": "Semptom beklenmeden oral kalsiyum ve kalsitriol başlanmalı, serum Ca yakın izlenmeli; taburculukta doz ve izlem planı verilmelidir.",
         "B": "Serum Ca normale yakın ve hasta semptomsuz olduğundan tedavi başlanmamalı; semptom çıkarsa değerlendirilmelidir.",
-        "C": "Kalıcı hipoparatiroidizm kesinleştiğinden rekombinant PTH başlanmalıdır.",
+        "C": "Kalıcı hipoparatiroidizm kesinleştiğinden rekombinant PTH (1-84) başlanmalıdır.",
         "D": "Profilaktik IV kalsiyum infüzyonu 72 saat sürdürülmeli, oral tedaviye gerek yoktur.",
         "E": "PTH düşüklüğü anestezi etkisidir; 1 hafta sonra PTH tekrarlanmadan karar verilmemelidir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Tiroidektomi sonrası ilk 24 saatte ölçülen düşük PTH (yaklaşık <15 pg/mL), serum Ca henüz düşmeden hipokalsemiyi öngörür; semptom beklenmeden oral kalsiyum + aktif D vitamini başlanır.",
-      "aciklama_detay": "Postoperatif hipoparatiroidizm, tiroidektominin en sık uzun dönem komplikasyonudur. Serum Ca, PTH düştükten sonra saatler içinde yavaş düştüğü için erken dönemde normal görünebilir; bu nedenle ameliyattan sonraki ilk 24 saatte ölçülen PTH daha iyi bir öngörücüdür. Belirgin düşük PTH (kılavuzlarda sıklıkla <15 pg/mL eşiği) ya da hızla düşen Ca varlığında, semptom beklenmeden oral kalsiyum ve kalsitriol başlanması semptomatik hipokalsemiyi ve yeniden yatışı önler. PTH normal ise rutin kalsitriol gerekmez. Hastaya hipokalsemi belirtileri öğretilir, taburculuk sonrası serum Ca ilk günlerde kontrol edilir ve doz azaltılarak kesilmeye çalışılır. Kalıcılık kararı için 12 ay beklenir.",
+      "aciklama_kisa": "Kılavuz, hipokalsemi riski yüksek hastalarda postoperatif dönemde serum kalsiyuma BAKILMAKSIZIN erkenden rutin kalsiyum + kalsitriol başlanmasını aktaran yaklaşımı tanımlar; bazı merkezler riski erken postoperatif PTH ölçümüyle değerlendirir. Replasman 3–6 hafta civarında azaltılarak kesilmeye çalışılır.",
+      "aciklama_detay": "Kılavuz, tiroidektomi sonrası serum kalsiyum ve gerektiğinde albümin düzeyinin ameliyatı takiben ve postoperatif 1. gün mutlaka kontrol edilmesini ister. Bazı merkezler hipokalsemi gelişme riski yüksek hastalarda postoperatif dönemde serum kalsiyum seviyelerine bakılmaksızın erkenden rutin kalsiyum ve aktif D vitamini (kalsitriol) başlanmasını önermektedir; bu yaklaşımın hem hipokalsemi gelişmesini engellediği hem de hastaların daha erken taburcu olabilmesine olanak sağladığı düşünülür. Ayrıca bazı merkezlerde erken postoperatif serum PTH düzeyleri ölçülerek hipokalsemi riski değerlendirilir. Postoperatif hipoparatiroidi için risk faktörleri total tiroidektomi, geniş boyun diseksiyonu, tekrarlayan boyun cerrahisi, Graves öyküsü, cerrahi sırasında paratiroid bezlerin izlenmemesi, postoperatif 24 saat içinde serum kalsiyumun <7,5 mg/dL olması ve postoperatif kanamadır. Tablo çoğunlukla 3–6 hafta içinde düzeldiği için oral kalsiyum replasmanı 3–6 hafta civarında azaltılarak sonlandırılır; kesildikten sonra yeniden hipokalsemi gelişirse hipoparatiroidi kalıcı kabul edilir. Kılavuzun ayrı bölümü kalıcı hipoparatiroidiyi cerrahiden 6 ay sonra süren tablo olarak tanımlar ve kronik hipoparatiroidi tanısı için hipokalsemi ile PTH düşüklüğünün 6 ay içinde en az iki kez gösterilmesini ister.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Düşük erken PTH hipokalsemiyi öngörür; semptomdan önce oral Ca + kalsitriol ve yakın izlem.",
-        "B": "YANLIS — Ca'nın erken dönemde normale yakın olması yanıltıcıdır; PTH 6 pg/mL ile hipokalsemi gelişmesi beklenir.",
-        "C": "YANLIS — Postoperatif ilk günlerde kalıcılık bilinemez; bezlerin çoğu haftalar–aylar içinde toparlanır. Kalıcı tanı 12 ay sonra konur.",
-        "D": "YANLIS — Semptomsuz hastada profilaksi oral tedaviyle yapılır; IV kalsiyum semptomatik ya da ağır hipokalsemiye ayrılır.",
-        "E": "YANLIS — Postoperatif erken PTH ölçümü tam da karar vermek için kullanılır; 1 hafta beklemek semptomatik hipokalsemi riskini göze almaktır."
+        "A": "DOĞRU — Kılavuz, riski yüksek hastada serum kalsiyuma bakılmaksızın erken kalsiyum + kalsitriol başlanmasını ve yakın izlemi aktarır; replasman 3–6 haftada azaltılarak kesilmeye çalışılır.",
+        "B": "YANLIŞ — Kalsiyumun erken dönemde normale yakın olması yanıltıcıdır; kılavuz postoperatif 1. gün kontrolünü ister ve riskli hastada erken replasmanı aktarır.",
+        "C": "YANLIŞ — Kalıcılık ilk günlerde bilinemez; tablo çoğunlukla 3–6 haftada düzelir ve kalıcı tanı cerrahiden 6 ay sonra süren hipoparatiroidi için konur. Ayrıca başlangıç tedavisi rekombinant PTH değildir.",
+        "D": "YANLIŞ — İV kalsiyum, kılavuzda belirgin semptom ya da düzeltilmiş kalsiyumun ≤7,5 mg/dL'ye inmesi için ayrılmıştır; bu hastada oral tedavi uygundur.",
+        "E": "YANLIŞ — Erken postoperatif PTH ölçümü tam da riski değerlendirmek için kullanılır; bir hafta beklemek semptomatik hipokalsemi riskini göze almaktır."
       },
       "etiketler": [
         "Postoperatif PTH",
@@ -302,7 +350,12 @@
         "Geçici Hipoparatiroidizm"
       ],
       "zorluk": "orta",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022; Konu anlatımı (MediSea premium)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 postoperatif hipoparatiroidi başlığı ve Bölüm 24 risk faktörleri/tanım bölümleri okundu: postoperatif 1. gün kontrolü, riskli hastada serum kalsiyuma bakılmaksızın erken rutin kalsiyum + kalsitriol, erken postoperatif PTH ile risk değerlendirmesi, risk faktörleri listesi, 3–6 haftada düzelme ve azaltarak kesme, kalıcı tanım (6 ay) ve kronik tanı için 6 ayda iki ölçüm birebir doğrulandı. Sette iki kez geçen \"<15 pg/mL eşiği (kılavuzlarda sıklıkla)\" Drive kaynaklarında YOK — eşik iddiası kaldırıldı, yerine kaynağın kendi ifadesi (belirgin düşük PTH ile risk değerlendirmesi, riskli hastada erken replasman) kondu. \"Tiroidektominin en sık uzun dönem komplikasyonudur\" ve \"kalıcılık kararı için 12 ay beklenir\" ifadeleri de kaynakta bulunmadığı için düzeltildi. \"Konu anlatımı (MediSea premium)\" künyesi kaldırıldı."
+      }
     },
     {
       "id": "s11",
@@ -315,14 +368,14 @@
         "E": "Kalsitriol kesilip yerine rekombinant PTH başlanmalıdır."
       },
       "dogru": "D",
-      "aciklama_kisa": "Laktasyonda meme dokusunun salgıladığı PTHrP, PTH benzeri etkiyle kalsiyum ve aktif D vitamini ihtiyacını azaltır; önceki dozlarla hiperkalsemi gelişir. Doz azaltılır, Ca sık izlenir, emzirme sürdürülebilir.",
-      "aciklama_detay": "Hipoparatiroidizmli kadında gebelik ve emzirme, kalsiyum gereksinimini değişken hâle getirir. Gebelikte gereksinim artabilir ya da azalabilir; bu nedenle serum Ca 3–4 haftada bir izlenir. Gebeliğin sonunda ve özellikle emzirme döneminde meme dokusunun salgıladığı PTHrP, PTH reseptörünü uyararak kemikten kalsiyum mobilizasyonunu ve böbrekte kalsiyum geri emilimini artırır; hastanın kalsitriol ve kalsiyum ihtiyacı belirgin azalır ve önceki dozlarla hiperkalsemi gelişebilir. Doğru yaklaşım dozları azaltmak, gerekirse kalsitriolü geçici olarak kesmek ve serum Ca'yı sık izlemektir. Emzirmenin kesilmesi gerekmez; emzirme bırakıldığında ise ihtiyaç yeniden artacağından doz o dönemde tekrar yükseltilir. PTH tedavisi gebelik ve emzirmede önerilmez.",
+      "aciklama_kisa": "Laktasyonda kalsitriol ihtiyacı azalır (artan 1,25(OH)₂D ve PTHrP düzeyleriyle bağırsak kalsiyum emilimi ve kemik rezorbsiyonu artar); doz azaltılmazsa hiperkalsemi çıkar. Doz azaltılır, kalsiyum sık izlenir, emzirme sürdürülebilir; laktasyon kesilince gebelik öncesi dozlara dönülür.",
+      "aciklama_detay": "Kaynak, kalsitriol tedavisinin gebelikte kullanımı konusunda çelişkili öneriler olsa da LAKTASYON döneminde kalsitriol ihtiyacının azaldığı konusunda genel görüş bulunduğunu söyler. Normal gebelikte serum 1,25(OH)₂D konsantrasyonu iki katına çıkar, intakt PTH düşük-normaldir; bu artış hipoparatiroidi hastalarında da çoğunlukla normal düzeyde olan PTHrP, prolaktin, östrojen ve plasental büyüme hormonuyla ilişkilendirilir. Gebeliğin ilerleyen döneminde ya da laktasyonda kalsitriol ihtiyacının azalması bu bilgiye dayandırılır: \"Eğer doz azaltılmazsa, artan serum 1,25(OH)₂D ve PTHrP seviyeleriyle kalsiyumun intestinal emilimi artmakta, kemik rezorpsiyonu artmakta ve hiperkalsemi ortaya çıkabilmektedir.\" Laktasyonun kesilmesiyle gebelik öncesi kalsitriol dozlarına geri dönülür. Gebelikte tedavi hedefi, gebe olmayanlardaki gibi annenin serum kalsiyumunu laboratuvar normal aralığının alt sınırlarında tutmaktır; ihtiyacı öngörmek güç olduğu için her 3–4 haftada bir (gerekirse daha sık) kalsiyum, fosfor, magnezyum ve GFR takibi yapılır. Maternal serum kalsiyum doğum sonrası ilk bir ay HAFTALIK, laktasyonda AYLIK izlenir; yenidoğanın da klinik izlemi yapılır. PTH analogları gebelikte Kategori C'dedir ve gebelik tanısıyla ilk trimestrde kesilmeleri önerilir (hidroklorotiyazid Kategori B); detaylı risk değerlendirmesi sonrası kullanımları gündeme alınabilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Emzirmeyi kesmek gerekmez; asıl sorun ihtiyacın azaldığı dönemde dozun değişmemesidir. Aynı dozla devam hiperkalsemiyi sürdürür.",
-        "B": "YANLIS — Semptomlarla uyumlu hiperkalsemi gerçek kabul edilmeli ve hemen doz azaltılmalıdır; 3 ay beklemek hiperkalsiüri ve böbrek hasarı riskidir.",
-        "C": "YANLIS — Tiyazid idrar kalsiyum atılımını AZALTIR ve serum Ca'yı yükseltir; hiperkalsemide yanlış yöndedir.",
-        "D": "DOGRU — PTHrP etkisiyle ihtiyaç azalmıştır; doz azaltma, sık Ca izlemi, emzirmeye devam.",
-        "E": "YANLIS — Sorun ilaç yetersizliği değil fazlalığıdır; PTH tedavisi gebelik ve emzirmede önerilmez."
+        "A": "YANLIŞ — Emzirmeyi kesmek gerekmez; kaynak laktasyonda kalsitriol ihtiyacının azaldığını ve laktasyon kesildiğinde gebelik öncesi dozlara dönüldüğünü söyler. Aynı dozla devam hiperkalsemiyi sürdürür.",
+        "B": "YANLIŞ — Semptomlarla uyumlu hiperkalsemi gerçek kabul edilmeli ve doz azaltılmalıdır; kaynak doğum sonrası ilk ay haftalık, laktasyonda aylık kalsiyum izlemi ister.",
+        "C": "YANLIŞ — Tiyazid distal tübülde kalsiyum geri emilimini artırıp idrar kalsiyum atılımını AZALTIR ve hiperkalsemiyi kötüleştirir; bu yüzden hiperkalsemik hastada kullanılmaz.",
+        "D": "DOĞRU — Laktasyonda kalsitriol ihtiyacı azalır; doz azaltılır, serum kalsiyum sık izlenir, emzirme sürdürülebilir.",
+        "E": "YANLIŞ — Sorun ilaç yetersizliği değil fazlalığıdır. Ayrıca kaynak PTH analoglarını gebelikte Kategori C sayar ve gebelik tanısıyla ilk trimestrde kesilmelerini önerir."
       },
       "etiketler": [
         "Laktasyon",
@@ -332,27 +385,32 @@
         "Doz Ayarlama"
       ],
       "zorluk": "zor",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022 (Second International Workshop hipoparatiroidizm kılavuzu)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 \"Gebelik ve Laktasyon Döneminde Kronik Hipoparatiroidi Yönetimi\" ve PTH analogları alt başlığı okundu: laktasyonda kalsitriol ihtiyacının azalması, PTHrP/1,25(OH)₂D ile hiperkalsemi mekanizması, laktasyon kesilince gebelik öncesi doza dönüş, gebelikte alt-normal kalsiyum hedefi, 3–4 haftalık izlem, doğum sonrası haftalık ve laktasyonda aylık izlem birebir doğrulandı. Sette yazılı \"PTH tedavisi gebelik ve emzirmede önerilmez\" ifadesi kaynağın kendi ifadesiyle değiştirildi: PTH analogları gebelikte Kategori C, gebelik tanısıyla ilk trimestrde kesilmeleri önerilir. \"Meme dokusunun salgıladığı PTHrP, PTH reseptörünü uyararak…\" biçimindeki mekanizma kaynakta bu kurguyla geçmiyor; kaynağın ifadesi (artan 1,25(OH)₂D ve PTHrP düzeyleri) kullanıldı."
+      }
     },
     {
       "id": "s12",
-      "metin": "Kırk dokuz yaşında kadın hasta, 8 yıldır tiroidektomi sonrası kalıcı hipoparatiroidizm tanılı. Kalsiyum karbonat 4 g/gün (elementer 1.6 g) ve kalsitriol 1.5 µg/gün kullanmasına rağmen haftada birkaç kez parestezi yaşıyor, serum Ca 7.9–9.6 mg/dL arasında dalgalanıyor. 24 saatlik idrar Ca 360 mg/gün, eGFR son 3 yılda 92'den 68 mL/dk/1.73 m²'ye düşmüş. Hastaya günlük sc PTH replasmanı (palopegteriparatid) başlanmasına karar veriliyor.\n\nTedaviye geçişte en uygun yaklaşım hangisidir?",
+      "metin": "Kırk dokuz yaşında kadın hasta, 8 yıldır boyun cerrahisi sonrası kalıcı hipoparatiroidizm tanılı. Kalsiyum karbonat 4 g/gün (elementer 1.6 g) ve kalsitriol 1.5 µg/gün kullanmasına rağmen haftada birkaç kez parestezi yaşıyor, serum Ca 7.9–9.6 mg/dL arasında dalgalanıyor. 24 saatlik idrar Ca 360 mg/gün, eGFR son 3 yılda 92'den 68 mL/dk/1.73 m²'ye düşmüş.\n\nBu hastada ikinci basamak tedavi kararı ve uygulaması için en uygun yaklaşım hangisidir?",
       "secenekler": {
-        "A": "Kalsiyum ve kalsitriol aynı dozlarda sürdürülmeli; PTH bunlara ek olarak verilmelidir.",
-        "B": "PTH başlanırken aktif D vitamini azaltılıp çoğu hastada kesilmeli, kalsiyum desteği azaltılmalı ve ilk haftalarda serum Ca sık ölçülerek hem hiperkalsemi hem hipokalsemi yönünden izlenmelidir.",
-        "C": "Kalsiyum ve kalsitriol PTH'den 1 ay önce tümüyle kesilmeli ki PTH'nin etkisi net değerlendirilebilsin.",
-        "D": "PTH tedavisi yalnız eGFR <30 mL/dk/1.73 m² olduğunda endikedir; bu hastada erken bir karardır.",
-        "E": "PTH tedavisinde serum Ca izlemine gerek yoktur; yalnız 6 ayda bir idrar Ca bakılması yeterlidir."
+        "A": "Klasik tedavi yeterlidir; yalnızca kalsiyum dozu 4 g/gün üzerine çıkarılmalı, ek tedavi düşünülmemelidir.",
+        "B": "Hastanın tablosu (yüksek kalsiyum/aktif D vitamini gereksinimi, hiperkalsiüri, renal fonksiyonda bozulma, süren semptomlar) klasik tedavinin yeterli olmadığını gösterir; günde bir kez subkutan rekombinant insan PTH (1-84) 25–100 mcg eklenebilir, serum ve idrar kalsiyumu izlenir ve ilacın ansızın kesilmesinin ağır hipokalsemiye yol açabileceği hatırlanır.",
+        "C": "Rekombinant PTH başlanmadan önce kalsiyum ve aktif D vitamini 1 ay boyunca tümüyle kesilmeli ki PTH'nın etkisi net değerlendirilebilsin.",
+        "D": "Rekombinant PTH tedavisi yalnız eGFR <30 mL/dk/1.73 m² olduğunda endikedir; bu hastada erken bir karardır.",
+        "E": "Rekombinant PTH başlandıktan sonra serum ve idrar kalsiyum izlemine gerek yoktur; yılda bir kontrol yeterlidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "PTH replasmanı böbrekte kalsiyum geri emilimini ve 1-alfa-hidroksilasyonu geri getirir; eski dozlar sürdürülürse hiperkalsemi gelişir. Aktif D vitamini azaltılıp çoğunlukla kesilir, kalsiyum azaltılır, ilk haftalarda serum Ca sık izlenir.",
-      "aciklama_detay": "2022 uluslararası kılavuzu, konvansiyonel tedaviyle yeterli kontrol sağlanamayan hastada PTH tedavisini önerir: süren semptomlar ya da dalgalanan serum Ca, hiperkalsiüri, nefrolitiyazis/nefrokalsinozis, azalan eGFR, hiperfosfatemi, yüksek kalsiyum/kalsitriol ihtiyacı ve kötü yaşam kalitesi. Bu hastada semptomlar, hiperkalsiüri ve eGFR düşüşü birliktedir. Palopegteriparatid (TransCon PTH), PTH 1-34'ü sürekli salan günde tek doz bir ön ilaçtır; faz 3 PaTHway çalışmasında hastaların çoğu aktif D vitamini ve yüksek doz kalsiyum olmadan normal serum Ca'ya ulaştı ve idrar Ca azaldı. PTH hem böbrekte kalsiyum geri emilimini hem de 1,25(OH)₂D sentezini geri getirdiği için, geçişte eski kalsitriol ve kalsiyum dozlarının sürdürülmesi hiperkalsemiye yol açar. Bu nedenle başlangıçta aktif D vitamini azaltılır (çoğu hastada kesilir), kalsiyum azaltılır ve doz titrasyonu süresince serum Ca birkaç günde bir ölçülür; kalsiyum ve kalsitriolün önceden tümüyle kesilmesi ise ağır hipokalsemiye yol açar. Uzun dönemde serum Ca, fosfor, Mg, kreatinin ve idrar Ca izlenir.",
+      "aciklama_kisa": "Klasik tedavinin yetersiz sayıldığı durumlar: kalsiyum kontrol altına alınamaması ya da >2,5 g/gün elementer kalsiyum / yüksek doz aktif D vitamini gereksinimi, hiperfosfatemi veya yüksek Ca×P, hiperkalsiüri/nefrolitiazis/nefrokalsinozis ya da renal fonksiyon bozulması, yaşam kalitesinde belirgin bozulma, malabsorpsiyon. İkinci basamak: tiyazid ya da rekombinant insan PTH (1-84), günde bir kez subkutan 25–100 mcg.",
+      "aciklama_detay": "Kılavuz hipoparatiroidiyi \"eksikliği olan hormonun sentetik formu ile tedavi edilmeyen, öksüz bir hormonal yetmezlik tablosu\" diye tanımlar: oral aktif D vitamini ve kalsiyum semptomları baskılayabilir ama normal fizyolojiyi taklit edemez. Klasik tedavinin yeterli olmadığı durumlar şöyle sıralanır: serum kalsiyum düzeylerinin kontrol altına alınamaması ya da 2,5 g/gün üzerinde elementer kalsiyum veya yüksek dozlarda aktif D vitamini gereksinimi; hiperfosfatemi ve/veya kalsiyum-fosfat çarpımının yüksek olması; hiperkalsiüri, nefrolitiazis, nefrokalsinozis varlığı ya da renal fonksiyonlarda bozulma; yaşam kalite skorlarında anlamlı bozukluk; malabsorpsiyonla karakterize gastrointestinal bozukluk. Bu olguda bunlardan üçü birden vardır. İkinci basamakta tiyazid diüretikler ya da rekombinant insan PTH kullanımı söz konusudur; FDA 2014'te günde bir kez subkutan rhPTH (1-84) (Natpara) 25–100 mcg/gün uygulamasına onay vermiştir, ardından EMA onayı alınmıştır ama ilaç tüm Avrupa ülkelerinde bulunmamaktadır. Kılavuz bu ikinci basamak uygulamalar için hasta seçimi ve klinik kazanımlar konusunda halen net bir görüş birliği olmadığını açıkça yazar. Önemli bir güvenlik noktası: hem rhPTH (1-84) hem PTH (1-34) uygulamasının KESİLMESİ ile şiddetli hipokalsemi izlenmiştir ve bunun düzeltilmesi için klasik oral kalsiyum ve aktif D vitamini dozlarının çok üzerinde replasman gerekebilir; bu çekilme hipokalsemisinin kemik döngüsündeki hızlı değişikliklere bağlı, aç kemik sendromuna benzer bir tablo olduğu düşünülmektedir. İzlemde kalsiyum parametreleri, yılda bir 24 saatlik idrar kalsiyum ve kreatinin klirensi takip edilir; hedefe ulaşılamayan hastalarda izlem sık aralıklarla yapılır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — PTH, kalsitriolün işini de üstlenir; eski dozlar sürerse hiperkalsemi gelişir.",
-        "B": "DOGRU — Aktif D vitamini azaltılıp çoğunlukla kesilir, kalsiyum azaltılır, ilk haftalarda Ca sık izlenir.",
-        "C": "YANLIS — PTH başlanmadan tedavinin tümüyle kesilmesi ağır, semptomatik hipokalsemiye yol açar; geçiş eşzamanlı ve kademeli yapılır.",
-        "D": "YANLIS — Böyle bir eGFR alt sınırı yoktur; azalan böbrek fonksiyonu, hiperkalsiüri ve kontrolsüz semptomlar birlikte PTH tedavisi için güçlü gerekçedir.",
-        "E": "YANLIS — Titrasyon döneminde serum Ca sık izlenmelidir; hem hiperkalsemi hem hipokalsemi görülebilir."
+        "A": "YANLIŞ — Kılavuz 2,5 g/gün üzerinde elementer kalsiyum gereksinimini tam da klasik tedavinin YETERSİZLİK ölçütü sayar; dozu daha da artırmak çözüm değildir.",
+        "B": "DOĞRU — Yetersizlik ölçütleri karşılanmıştır; günde bir kez subkutan rhPTH (1-84) 25–100 mcg eklenebilir, izlem sürdürülür ve ani kesilmenin ağır hipokalsemi yaptığı bilinir.",
+        "C": "YANLIŞ — Tedavinin önceden tümüyle kesilmesi ağır hipokalsemiye yol açar; kılavuz PTH uygulamasının kesilmesiyle bile şiddetli hipokalsemi görüldüğünü bildirir.",
+        "D": "YANLIŞ — Kılavuzun yetersizlik ölçütlerinde böyle bir eGFR alt sınırı yoktur; renal fonksiyonlarda BOZULMA tek başına ikinci basamak gerekçesidir.",
+        "E": "YANLIŞ — Kılavuz kalsiyum parametrelerinin ve yılda bir 24 saatlik idrar kalsiyum/kreatinin klirensinin izlenmesini, hedefe ulaşılamayanlarda daha sık izlemi ister."
       },
       "etiketler": [
         "PTH Replasmanı",
@@ -362,27 +420,32 @@
         "Hiperkalsiüri"
       ],
       "zorluk": "zor",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022; Khan AA et al. J Bone Miner Res 2023 (PaTHway)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 \"Klasik Hipoparatiroidi Tedavisi ile Kontrol Altına Alınamayan Olgulara Yaklaşım\" okundu: yetersizlik ölçütleri listesi, ikinci basamakta tiyazid ya da rhPTH, FDA 2014 rhPTH (1-84) 25–100 mcg/gün onayı, EMA onayı ve bulunurluk sorunu, hasta seçiminde görüş birliği olmadığı, PTH kesilmesiyle şiddetli hipokalsemi ve izlem sıklığı birebir doğrulandı. Soru YENİDEN KURULDU (doğru harf B korundu): sette \"palopegteriparatid\" ve \"faz 3 PaTHway çalışması\" geçiyordu; Drive kaynaklarında palopegteriparatid adı HİÇ YOK, TEMD 2023 TransCon PTH (1-34) için \"henüz araştırma aşamasında\" diyor ve yalnızca faz 2 PaTHForward çalışmasını aktarıyor. Araştırma aşamasındaki bir ilacı başlanmış gibi sunan kurgu, kılavuzun gerçekten onaylı saydığı rhPTH (1-84) üzerine taşındı. \"Çoğu hastada aktif D vitamini kesilir\" ifadesi kaynakta rhPTH (1-84) için değil TransCon faz 2 çalışması için geçtiği için doğru şıktan çıkarıldı."
+      }
     },
     {
       "id": "s13",
       "metin": "Elli sekiz yaşında erkek hasta, 10 yıldır idiyopatik hipoparatiroidizm nedeniyle kalsitriol 1 µg/gün ve kalsiyum karbonat 2.5 g/gün kullanıyor. Semptomu yok. Göz muayenesinde bilateral erken katarakt, beyin BT'de bazal ganglion kalsifikasyonları saptanmış.\n\nTetkikler:\nSerum Ca (düzeltilmiş): 8.4 mg/dL\nFosfor: 6.9 mg/dL ↑ (N: 2.5–4.5)\nCa × P: 58 mg²/dL²\nMg: 1.9 mg/dL\n24 saatlik idrar Ca: 210 mg/gün\neGFR: 84 mL/dk/1.73 m²\n\nBu hastada ilk yapılması gereken hangisidir?",
       "secenekler": {
         "A": "Serum Ca'yı yükseltmek için kalsitriol dozu iki katına çıkarılmalıdır.",
-        "B": "Fosforu düşürmek için alüminyum hidroksit içeren fosfat bağlayıcı uzun süreli başlanmalıdır.",
+        "B": "Kalsiyum preparatı fosfat bağlamasın diye öğünlerden uzak, aç karnına alınmalıdır.",
         "C": "Kalsiyum ve kalsitriol kesilmeli, fosfor normale inince yeniden başlanmalıdır.",
-        "D": "Diyette fosfat kısıtlaması (işlenmiş gıda, kola, fosfat katkıları) yapılmalı ve serum Ca alt-normalde tutulacak şekilde tedavi gözden geçirilmeli; hiperfosfatemi sürerse PTH tedavisi değerlendirilmelidir.",
+        "D": "Düşük fosforlu diyet uygulanmalı ve serum fosfor >6,5 mg/dL olduğu için fosfor bağlayıcı eklenmeli, serum kalsiyum düşük-normalde tutulacak şekilde dozlar gözden geçirilmelidir; kontrol sağlanamazsa ikinci basamak (rekombinant PTH) değerlendirilir.",
         "E": "Hiperfosfatemi hipoparatiroidizmin beklenen bulgusudur; tedavi değişikliği gerekmez."
       },
       "dogru": "D",
-      "aciklama_kisa": "PTH yokluğunda böbrek fosfor atamaz; kalsitriol bağırsaktan fosfor emilimini de artırır. Hedef normal fosfor ve Ca×P <55'tir. İlk adım diyet fosfat kısıtlaması ve tedavinin gözden geçirilmesi; sürerse PTH tedavisi.",
-      "aciklama_detay": "Hipoparatiroidizmde PTH'nin fosfatüri etkisi olmadığından serum fosfor yükselir; kalsitriol bağırsaktan hem kalsiyum hem fosfor emilimini artırarak bunu ağırlaştırır. Yüksek Ca×P çarpımı yumuşak dokuda kalsifikasyonla ilişkilidir: bazal ganglion kalsifikasyonu, katarakt, nefrokalsinozis ve damar kalsifikasyonu. 2022 uluslararası kılavuzu serum fosforun normal aralıkta ve Ca×P'nin <55 mg²/dL² (4.4 mmol²/L²) tutulmasını hedefler. İlk adım, fosfat katkılı işlenmiş gıdaları ve kolalı içecekleri azaltan diyet fosfat kısıtlamasıdır; kalsiyumun öğünlerle alınması bir miktar fosfat bağlayıcı etki de sağlar. Serum Ca normalin alt sınırına yakın tutulacak şekilde dozlar yeniden değerlendirilir. Konvansiyonel tedaviyle hiperfosfatemi kontrol edilemiyorsa PTH tedavisi, hem fosfatüri sağladığı hem de kalsitriol ihtiyacını azalttığı için iyi bir seçenektir.",
+      "aciklama_kisa": "PTH yokluğunda fosfatüri etkisi kalkar, kalsitriol bağırsaktan fosfor emilimini de artırır. Kılavuz hedefi: serum fosfor normale yakın ve Ca×P <55 mg²/dL². Fosfor >6,5 mg/dL ise fosfor bağlayıcı ve düşük fosforlu diyet önerilir; hiperfosfatemi ve yüksek çarpım aynı zamanda ikinci basamak tedavi gerekçesidir.",
+      "aciklama_detay": "Kılavuzun tedavi hedefleri arasında serum fosforu normale yakın tutmak ve kalsiyum × fosfor çarpımını 55 mg²/dL² altında tutmak açıkça yer alır; iskelet dışı komplikasyonlardan (nefrokalsinozis, nefrolitiazis, beyin kalsifikasyonu) korunmak da hedeflerdendir. Fosfor seviyesi >6,5 mg/dL olan olgularda fosfor bağlayıcılar ve düşük fosforlu diyetler önerilir. Kalsiyum yemeklerle birlikte alındığında fosfat bağlayıcı olarak da görev yapar — bu yüzden kalsiyumun öğünlerden uzak alınması bu olguda yanlış yöndedir. Hiperfosfatemi varlığı ve/veya kalsiyum-fosfat çarpımının yüksek olması, kılavuzun \"klasik hipoparatiroidi tedavisinin yeterli olmadığı durumlar\" listesinde yer alır; yani kontrol sağlanamazsa ikinci basamak (tiyazid ya da rekombinant insan PTH) gündeme gelir. İzlemde nörolojik bulgu varlığında beyin bilgisayarlı tomografisi istenir, tüm hastalar düzenli oftalmolojik incelemeye gönderilir; kılavuzun görüntüleme tablosu katarakt için tanıda ve klinik gereklilikte oftalmolog takibini, intraserebral kalsifikasyon için klinik gereklilikte kontrastsız BT'yi önerir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Kalsitriolü artırmak bağırsaktan fosfor emilimini de artırır; Ca×P daha da yükselir. Serum Ca zaten hedeftedir.",
-        "B": "YANLIS — Alüminyum içeren bağlayıcılar uzun süreli kullanımda alüminyum birikimi nedeniyle önerilmez.",
-        "C": "YANLIS — Tedavinin tümüyle kesilmesi ağır hipokalsemiye yol açar.",
-        "D": "DOGRU — Diyet fosfat kısıtlaması + dozların alt-normal Ca hedefiyle gözden geçirilmesi; kontrol sağlanamazsa PTH tedavisi.",
-        "E": "YANLIS — Hiperfosfatemi beklenen bir bulgu olsa da hedef normal fosfor ve Ca×P <55'tir; yüksek çarpım yumuşak doku kalsifikasyonuyla ilişkilidir."
+        "A": "YANLIŞ — Kalsitriolü artırmak bağırsaktan fosfor emilimini de artırır ve Ca×P'yi daha da yükseltir; serum kalsiyum zaten düşük-normal hedefte.",
+        "B": "YANLIŞ — Tam tersi: kılavuz kalsiyumun yemeklerle alındığında fosfat bağlayıcı olarak da görev yaptığını söyler; hiperfosfatemide öğünlerle almak işe yarar.",
+        "C": "YANLIŞ — Tedavinin tümüyle kesilmesi ağır hipokalsemiye yol açar.",
+        "D": "DOĞRU — Düşük fosforlu diyet + fosfor bağlayıcı (fosfor >6,5 mg/dL) + dozların düşük-normal kalsiyum hedefiyle gözden geçirilmesi; kontrol sağlanamazsa ikinci basamak.",
+        "E": "YANLIŞ — Kılavuz serum fosforun normale yakın ve Ca×P'nin <55 mg²/dL² tutulmasını hedefler; yüksek çarpım iskelet dışı kalsifikasyonla ilişkilidir ve ikinci basamak gerekçesidir."
       },
       "etiketler": [
         "Hiperfosfatemi",
@@ -392,7 +455,12 @@
         "PTH Tedavisi Endikasyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022 (Second International Workshop hipoparatiroidizm kılavuzu)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 tedavi hedefleri, fosfor >6,5 mg/dL'de fosfor bağlayıcı + düşük fosforlu diyet önerisi, kalsiyumun öğünlerle alındığında fosfat bağlayıcı etkisi, yetersizlik ölçütleri listesindeki hiperfosfatemi/yüksek Ca×P maddesi ve izlem görüntüleme tablosu (katarakt, intraserebral kalsifikasyon) birebir doğrulandı. Sette yanlış şık \"alüminyum içeren bağlayıcılar alüminyum birikimi nedeniyle önerilmez\" gerekçesine dayanıyordu; Drive kaynaklarında alüminyum YALNIZCA paratiroid bezinde metal birikimi yapan hipoparatiroidi nedeni olarak geçiyor, fosfat bağlayıcı bağlamında geçmiyor — şık, kaynakta gerçekten bulunan bir yanlışla (kalsiyumun aç karnına alınması) değiştirildi. Doğru şıkka kaynağın kendi fosfor bağlayıcı önerisi eklendi; \"2022 uluslararası kılavuzu\" atfı kaldırıldı."
+      }
     },
     {
       "id": "s14",
@@ -400,19 +468,19 @@
       "secenekler": {
         "A": "Ödem nedeniyle furosemid başlanmalıdır; kalsiyum metabolizmasına etkisi yoktur.",
         "B": "Hiçbir diüretik kullanılmamalıdır; tüm diüretikler hipoparatiroidizmde kontrendikedir.",
-        "C": "Tiyazid grubu bir diüretik (ör. hidroklorotiyazid ya da klortalidon) tercih edilmeli; serum Ca, Na, K ve Mg başlangıçtan 1–2 hafta sonra kontrol edilmelidir.",
+        "C": "Tiyazid grubu bir diüretik (hidroklorotiyazid 12,5–50 mg/gün) tercih edilmeli; diyette sodyum kısıtlamasıyla birlikte verilmeli ve hipopotasemi ile hipomagnezemi açısından izlenmelidir.",
         "D": "Kalsiyum kanal blokeri başlanmalı ve kalsiyum desteği aynı anda kesilmelidir.",
         "E": "Asetazolamid başlanmalıdır; idrarı alkalileştirerek taş riskini azaltır."
       },
       "dogru": "C",
-      "aciklama_kisa": "Tiyazidler distal tübülde kalsiyum geri emilimini artırır: hipoparatiroidizmde hem hiperkalsiüriyi azaltır hem serum Ca'yı destekler. Kıvrım diüretikleri tersine kalsiyum atılımını artırıp hipokalsemiyi kötüleştirir. Tiyazid sonrası Ca yükselebileceği ve hiponatremi/hipokalemi/hipomagnezemi gelişebileceği için elektrolitler izlenir.",
-      "aciklama_detay": "Hipoparatiroidizmde diüretik seçimi kalsiyum dengesini doğrudan etkiler. Tiyazidler distal kıvrımlı tübülde NCC'yi bloke eder; hücre içi Na düşüşü bazolateral Na/Ca değişimini artırarak kalsiyum geri emilimini yükseltir. Bu nedenle kılavuzlar hiperkalsiürisi olan hipoparatiroidizmli hastada düşük tuzlu diyetle birlikte tiyazidi önerir; bu hastada hem hipertansiyon hem hiperkalsiüri olduğu için tiyazid iki amaca hizmet eder. Başladıktan sonra serum Ca yükselebilir (kalsitriol dozu azaltılması gerekebilir); hiponatremi, hipokalemi ve hipomagnezemi açısından izlenir — gelişecek hipomagnezemi kalsiyum dengesini ayrıca bozabilir. Kıvrım diüretikleri (furosemid) Henle kulpunda kalsiyum geri emilimini azaltarak idrar Ca atılımını artırır; hipoparatiroidizmde hipokalsemiyi kötüleştirir ve hiperkalsemi tedavisinde kullanılmalarının nedeni de budur. Otozomal dominant hipokalsemide (ADH) de tiyazid dikkatli izlemle kullanılır.",
+      "aciklama_kisa": "Hipoparatiroidide hiperkalsiüri doz azaltmayla düzelmezse kılavuz sodyum kısıtlamasıyla birlikte hidroklorotiyazid 12,5–50 mg/gün önerir; bu hastada hem hipertansiyon hem hiperkalsiüri var. Kıvrım diüretikleri kalsiyum geri emilimini bloke edip idrar kalsiyumunu artırır.",
+      "aciklama_detay": "Kılavuz, kalsiyum ve aktif D vitamini dozlarının azaltılmasına rağmen hiperkalsiürisi düzelmeyen hastalarda diyette sodyum kısıtlamasıyla birlikte tiyazid diüretik eklenmesini önerir: hidroklorotiyazid 12,5–50 mg, günde 1 ya da 2 kez; 24 saatlik idrar kalsiyumu 250 mg'a ulaştığında tiyazidler eklenebilir. Tiyazide bağlı hipopotasemi veya hipomagnezemi gelişebileceği bilinmelidir; bu olgularda tedaviye potasyum eklenmesi ya da tiyazide ek olarak potasyum ve magnezyum tutucu diüretik (amilorid 2,5–5 mg, günde 1 ya da 2 kez) kullanılması uygundur. Önemli bir kısıtlama: tiyazid diüretikler, otoimmün poliglandüler sendrom tip 1 bileşeni konjenital hipoparatiroidi ya da Addison hastalığı olan olgularda ÖNERİLMEZ — bu hastada tablo cerrahi sonrasıdır, o kısıtlama geçerli değildir. Kıvrım diüretikleri Henle kulpunun kalın çıkan bacağında sodyum ve kalsiyum reabsorbsiyonunu bloke eder; bu yüzden idrar kalsiyum atılımını artırırlar ve geleneksel olarak hiperkalsemi tedavisinde kullanılmışlardır. Buna karşılık tiyazid diüretikleri kalsiyum reabsorbsiyonunu artırdıkları için hiperkalsemik hastalarda kullanılmaz. Kılavuz, tiyazidin hipoparatiroidideki klinik yararlarıyla ilgili yeterli kanıt bulunmadığını da ayrıca belirtir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Furosemid kalsiyum atılımını artırır; hipoparatiroidizmde hem hiperkalsiüriyi hem hipokalsemiyi kötüleştirir.",
-        "B": "YANLIS — Tiyazid hipoparatiroidizmde kontrendike değildir; tersine hiperkalsiüride önerilen ajandır.",
-        "C": "DOGRU — Tiyazid KB'yi düşürürken idrar Ca'yı azaltır ve serum Ca'yı destekler; elektrolit izlemiyle kullanılır.",
-        "D": "YANLIS — Kalsiyum kanal blokerleri serum Ca'yı etkilemez; kalsiyum desteğini kesmek hipokalsemiye yol açar.",
-        "E": "YANLIS — Asetazolamid hipertansiyon tedavisinde yeri olmayan bir karbonik anhidraz inhibitörüdür; idrarı alkalileştirip kalsiyum fosfat taşı riskini artırabilir."
+        "A": "YANLIŞ — Kıvrım diüretikleri Henle kulpunda kalsiyum reabsorbsiyonunu bloke eder ve idrar kalsiyumunu artırır; hipoparatiroidide yanlış yöndedir.",
+        "B": "YANLIŞ — Tiyazid hipoparatiroidide hiperkalsiüri için ÖNERİLEN ajandır; kılavuzun kısıtlaması yalnızca APS tip 1 bileşeni konjenital hipoparatiroidi ya da Addison olgularınadır.",
+        "C": "DOĞRU — Hidroklorotiyazid 12,5–50 mg/gün, sodyum kısıtlamasıyla birlikte; hipopotasemi ve hipomagnezemi açısından izlem (gerekirse potasyum ya da amilorid eklenir).",
+        "D": "YANLIŞ — Kalsiyum desteğini kesmek hipokalsemiye yol açar; kılavuz iki ajanı birlikte titre eder.",
+        "E": "YANLIŞ — Asetazolamid kılavuzda hipoparatiroidi ya da hiperkalsiüri yönetiminde yer almayan bir ajandır."
       },
       "etiketler": [
         "Tiyazid",
@@ -422,7 +490,12 @@
         "İlaç Seçimi"
       ],
       "zorluk": "orta",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022; Konu anlatımı (MediSea premium)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 26 hiperkalsiüri yönetimi okundu: hidroklorotiyazid 12,5–50 mg/gün dozu, sodyum kısıtlaması birlikteliği, 250 mg eşiği, tiyazide bağlı hipopotasemi/hipomagnezemi ve amilorid seçeneği, APS tip 1 konjenital hipoparatiroidi ve Addison'da tiyazidin önerilmemesi, tiyazidin klinik yararı için \"yeterli kanıt bulunmamaktadır\" ifadesi; kıvrım ve tiyazid diüretiklerinin kalsiyum üzerindeki ters etkileri Bölüm 20 (Hiperkalsemi Acil Tedavisi) kaydından doğrulandı. Sette geçen \"klortalidon\" kaynakta YOK, kaldırıldı; \"NCC bloke edilir, hücre içi Na düşüşü bazolateral Na/Ca değişimini artırır\" moleküler mekanizması da Drive kaynaklarında kurulmadığı için çıkarıldı. \"ADH'de de tiyazid dikkatli izlemle kullanılır\" ifadesi kaynak içinde çelişkili olduğu için kaldırıldı — ayrıntı s5'teki \"Kaynak içi fark\" notunda. \"Konu anlatımı (MediSea premium)\" künyesi kaldırıldı."
+      }
     },
     {
       "id": "s15",
@@ -432,17 +505,17 @@
         "B": "22q11.2 delesyonu için FISH istenmelidir; kardiyak anomali olmaması tanıyı dışlamaz ve bu tablonun en olası nedenidir.",
         "C": "AIRE geni dizilemesi yapılmalıdır.",
         "D": "Etiyolojik tetkike gerek yoktur; cerrahi dışı hipoparatiroidizmde tedavi etiyolojiden bağımsızdır.",
-        "E": "GATA3 geni için genetik test yapılmalı; tanı doğrulanırsa birinci derece akrabalar işitme, böbrek ve kalsiyum yönünden taranmalıdır."
+        "E": "Aile öyküsü ve sendromik bulgular genetik değerlendirme endikasyonudur; hipoparatiroidi + sensörinöral işitme kaybı + renal displazi birlikteliği GATA3 ile ilişkili hipoparatiroidi-sağırlık-renal sendromu düşündürür ve GATA3 geni için genetik test yapılmalıdır."
       },
       "dogru": "E",
-      "aciklama_kisa": "Hipoparatiroidizm + sensörinöral işitme kaybı + böbrek displazisi = HDR (Barakat) sendromu; GATA3 haployetmezliği, otozomal dominant. Cerrahi dışı hipoparatiroidizmde, özellikle genç yaş, aile öyküsü ya da sendromik bulgu varsa genetik test önerilir.",
-      "aciklama_detay": "Cerrahi dışı hipoparatiroidizmde etiyoloji aranır: önce Mg düzeyi ve aile öyküsü, ardından otoimmün (APS-1) ve genetik nedenler. 2022 uluslararası kılavuzu, özellikle genç hastada, aile öyküsü ya da sendromik bulgular varsa genetik test yapılmasını önerir; çünkü tanı prognozu, eşlik eden organ taramasını, aile danışmanlığını ve bazen tedaviyi (ör. ADH'de hiperkalsiüri tuzağı) değiştirir. Bu hastada hipoparatiroidizm, sensörinöral işitme kaybı ve böbrek hipoplazisi birlikteliği HDR (Barakat) sendromunu düşündürür; neden GATA3 transkripsiyon faktörünün haployetmezliğidir ve otozomal dominant geçer (babadaki benzer öykü ile uyumlu). İdrar Ca'nın düşük olması ADH'yi (CaSR aktive edici mutasyon, göreli hiperkalsiüri) düşündürmez. Tanı doğrulanınca aile bireyleri taranır; hastada böbrek fonksiyonu ve işitme izlemi sürdürülür.",
+      "aciklama_kisa": "Hipoparatiroidi + sensörinöral işitme kaybı + renal displazi = hipoparatiroidi-sağırlık-renal sendrom; GATA3 transkripsiyon faktöründe fonksiyon kaybı. Kılavuz, aile ve kişisel öyküsü uyumlu olan hastada genetik değerlendirme önerir.",
+      "aciklama_detay": "Kılavuz cerrahi dışı hipoparatiroidide etiyolojinin aranmasını ister: öyküde boyun cerrahisi, ışınlama, diğer endokrin hastalıklar, böbrek taşı, kırık, ek kalsiyum/D vitamini kullanımı ve ailede paratiroid, otoimmün ve diğer endokrin hastalık öyküsü sorgulanır; fizik muayenede vitiligo ve kandidiazis aranır. Tanısal değerlendirme tablosunda \"genetik değerlendirme\" için ölçüt açıkça yazılıdır: aile ve kişisel öyküsü uyumlu ise. Genetik hastalıklar hipoparatiroidi olgularının %10'undan azını oluşturur. Kılavuz hipoparatiroidiye yol açabilecek ender genetik sendromlar arasında hipoparatiroidi-sağırlık-renal hastalık sendromunu sayar; paratiroid gelişiminde rol alan transkripsiyon faktörlerinden GATA3'teki fonksiyon kaybı mutasyonlarının insanlarda hipoparatiroidiye neden olduğu gösterilmiştir. Ayırıcı tanıda DiGeorge sendromu (22q11.2 mikrodelesyonu) çocukluk çağı hipoparatiroidisinin en sık genetik nedenidir ama fenotipi yüz anormallikleri, kardiyovasküler malformasyonlar ve timusun yetersiz gelişimidir. APS tip 1 (AIRE) mukokutanöz kandidiazis ve adrenal yetmezlikle seyreder ve otozomal resesiftir. Otozomal dominant hipokalsemide ise düşük kalsiyuma rağmen idrar kalsiyumu uygunsuz olarak normal ya da artmıştır; bu olgudaki düşük idrar kalsiyumu o yöne işaret etmez.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Otoimmün izole hipoparatiroidizm işitme kaybı ve böbrek hipoplazisini açıklamaz; aile öyküsü genetik nedeni düşündürür.",
-        "B": "YANLIS — 22q11.2 delesyonunda (DiGeorge) timik hipoplazi, konotrunkal kalp anomalisi, yüz dismorfisi ve damak anomalileri beklenir; işitme kaybı + böbrek displazisi üçlüsü GATA3'ü düşündürür.",
-        "C": "YANLIS — AIRE (APS-1) mukokutanöz kandidiyaz ve adrenal yetmezlikle birlikte seyreder; bu hastada yoktur ve kalıtım otozomal resesiftir.",
-        "D": "YANLIS — Etiyoloji aile taramasını, eşlik eden organ izlemini ve tedavi hedeflerini değiştirir; kılavuz genç ve aile öyküsü olan hastada genetik test önerir.",
-        "E": "DOGRU — HDR sendromu: hipoparatiroidizm + sağırlık + böbrek displazisi; GATA3 testi ve aile taraması."
+        "A": "YANLIŞ — Otoimmün izole hipoparatiroidi işitme kaybı ve böbrek hipoplazisini açıklamaz; kılavuz aile öyküsü uyumlu hastada genetik değerlendirme önerir.",
+        "B": "YANLIŞ — 22q11.2 delesyonunda yüz anormallikleri, kardiyovasküler malformasyon ve timik gelişim yetersizliği beklenir; işitme kaybı + renal displazi birlikteliği GATA3'ü düşündürür.",
+        "C": "YANLIŞ — AIRE (APS tip 1) mukokutanöz kandidiazis ve adrenal yetmezlikle seyreder, otozomal resesiftir; bu hastada ikisi de yoktur.",
+        "D": "YANLIŞ — Kılavuz cerrahi dışı hipoparatiroidide etiyolojinin aranmasını ve aile/kişisel öyküsü uyumlu hastada genetik değerlendirmeyi ister.",
+        "E": "DOĞRU — Hipoparatiroidi-sağırlık-renal sendrom; GATA3 için genetik test."
       },
       "etiketler": [
         "HDR Sendromu",
@@ -452,7 +525,12 @@
         "Aile Taraması"
       ],
       "zorluk": "zor",
-      "kaynak": "Khan AA, Bilezikian JP et al. J Bone Miner Res 2022 (Second International Workshop hipoparatiroidizm kılavuzu)"
+      "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+      "dogrulama": {
+        "tarih": "2026-12-06",
+        "kaynak": "TEMD Paratiroid Hastalıkları (ed. Bekir Çakır), TEMD Yayınları, Ankara 2023 (PARATIROIDHASTALIKLARI.pdf, Drive/Güncel PDF.ler/İndirilenler)",
+        "yontem": "Bölüm 24 (etiyoloji, tanıya gidiş ve tanısal değerlendirme tablosu), Bölüm 28 (çocuklarda genetik nedenler) ve Bölüm 1 (paratiroid embriyolojisi, transkripsiyon faktörleri) okundu: \"genetik değerlendirme — aile ve kişisel öyküsü uyumlu ise\" ölçütü, genetik nedenlerin %10'dan az payı, hipoparatiroidi-sağırlık-renal hastalık sendromunun ender genetik sendromlar arasında sayılması, GATA3 fonksiyon kaybının insanlarda hipoparatiroidiye yol açtığı, DiGeorge'un payı ve fenotipi, APS tip 1'in otozomal resesif oluşu ve ADH'nin uygunsuz normal/artmış idrar kalsiyumu birebir doğrulandı. Sette geçen \"Barakat sendromu\" adı, \"GATA3 haployetmezliği\" ifadesi, \"otozomal dominant geçer\" ve \"birinci derece akrabalar işitme, böbrek ve kalsiyum yönünden taranmalıdır\" önerisi Drive kaynaklarında YOK — çıkarıldı, yerine kaynağın kendi sendrom adı ve genetik değerlendirme ölçütü kondu. \"2022 uluslararası kılavuzu\" atfı kaldırıldı."
+      }
     }
   ]
 }
