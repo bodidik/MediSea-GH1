@@ -1362,3 +1362,11 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 
 ## Tur 143 — PPGL krizi
 - s. 92: "Yoğun bakımda doz" (Akula, Ong, Shifrin, Young — Acute Adrenal Hypertensive Emergencies, Drive Feokromasitoma): fentolamin, nikardipin, klevidipin, nitroprussid; TEMD fentolamin dozuyla ayrışma "Tercih sizin". Kaynakta labetalol satırı Cushing krizine ait, ALINMADI.
+
+## Tur 144 — tiroid ve diyabet güvenlik sayfaları
+- s. 14: "Kaçamayan bez: iyotla gelen hipotiroidi" (UpToDate, Iodine-induced thyroid dysfunction, Surks).
+- s. 15: "Yaşlıda tedaviyi seçmek" (Jasim & Papaleontiou, Thyroid 2025;35:624): RAI geleneği, uzun süreli MMI, kırılganlık ve cerrahi.
+- s. 19: "Doz neden çoğu kez yetersiz kalır?" (UpToDate, Central hypothyroidism): %39 vs %13, 1,9 vs 1,6 µg/kg, östrojen/GH, cerrahi sonrası azaltma.
+- s. 76: "Ketonu kanda bak" (TEMD DM 2026 keton ölçümü). s. 82: "Göz ve böbrek" (TEMD DM 2026 GLP-1 RA sınıfı: retinopati, NAION; tirzepatid eGFR <15).
+- Not: kenar sütuna eklenen kutu boşluğu azaltmaz; ölçüm en uzun sütunun dibine bakar — ekleme ana sütuna.
+- Doldurulmadı: s. 36, 54, 64 kısım açık sayfaları (tasarım: zaman çizelgesi/şekil + sayılar; ayrıntı sonraki sayfalarda). s. 93 vaka/başvuru tablosu (önceki turlarda bilerek dokunulmayan sınıf).
