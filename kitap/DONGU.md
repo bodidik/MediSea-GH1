@@ -1341,3 +1341,8 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - s. 150: HHD tetikleyici · kimde aranır · karışık DKA-HHD satırları.
 - s. 151: nakil sonrası diyabet (OGTT) ve steroid/PI3Kα metformin kutuları.
 - s. 154: egzersiz enjeksiyon yeri, sırasında KH, bırakma belirtileri, proliferatif retinopati.
+
+## Tur 139 — osteoporoz boşlukları
+- s. 69: GK satırları "Herkese" ve "FRAX düşükse" (UpToDate, site amiral sayfasından).
+- s. 70: "Kimde DXA, nasıl okunur?" — TEMD 2025 KMY ölçüm endikasyonları, ölçüm alanı kuralları, FRAX algoritması (PDF metninden doğrulandı); kitapta kadın tarama endikasyonu hiç yoktu. "Kısım 10’dedir" → "’dadır".
+- s. 99: nedene göre yaklaşım (hiperkalsiüri, malabsorpsiyon, ADT; UpToDate) + TEMD 5.7 vertebra görüntüleme endikasyonları (PDF’le doğrulandı).
