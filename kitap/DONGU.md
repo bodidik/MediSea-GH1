@@ -1335,3 +1335,9 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 137 — s. 102 boşluğu
 - "Bisfosfonat ne kadar sürer?" eklendi (site amiral sayfasından; TEMD 2025 Böl. 5 + UpToDate): erkekte uzlaşı yok, alendronat 5 / zoledronat 3 yıl sonra ara, osteofit uyarısı; DXA aralıkları s. 97 göndermesiyle (tekrar edilmedi).
 - Boşluğu >60 mm kalan sayfalar: 14, 15, 19, 36, 54, 64, 69, 70, 76, 82, 92, 93, 99, 110, 119, 120, 124, 127, 134, 135, 137, 141, 143, 146, 147, 149–152, 154.
+
+## Tur 138 — diyabet başvuru boşlukları (TEMD DM 2026)
+- s. 149: hipoglisemi farkındalık kaybı kutusu (otonom nöropati, CGM, pankreas nakli).
+- s. 150: HHD tetikleyici · kimde aranır · karışık DKA-HHD satırları.
+- s. 151: nakil sonrası diyabet (OGTT) ve steroid/PI3Kα metformin kutuları.
+- s. 154: egzersiz enjeksiyon yeri, sırasında KH, bırakma belirtileri, proliferatif retinopati.
