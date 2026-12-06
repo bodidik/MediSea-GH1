@@ -1331,3 +1331,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 - Silinen: eski 75 (açılış), 76, 77, 79, 83, 84. Tekil satırları taşındı: ALP↑/lenfopeni (s.4), fırtına tetikleyicisi doğum/DKA, dirençli Graves paragrafı + TBII/TSI ve tionamid kutuları (Graves sayfası), öteki TEMD bölümünün fırtına dozları "Tercih sizin" ile.
 - Amiodaron tekrarı s. 8'e (AİT) bırakıldı; iyot sonrası sintigrafi kutusu eklendi.
 - Diyabet açılışı sağa düşsün diye bir Notlar sayfası eklendi. Taşma yok, CR 0.
+
+## Tur 137 — s. 102 boşluğu
+- "Bisfosfonat ne kadar sürer?" eklendi (site amiral sayfasından; TEMD 2025 Böl. 5 + UpToDate): erkekte uzlaşı yok, alendronat 5 / zoledronat 3 yıl sonra ara, osteofit uyarısı; DXA aralıkları s. 97 göndermesiyle (tekrar edilmedi).
+- Boşluğu >60 mm kalan sayfalar: 14, 15, 19, 36, 54, 64, 69, 70, 76, 82, 92, 93, 99, 110, 119, 120, 124, 127, 134, 135, 137, 141, 143, 146, 147, 149–152, 154.
