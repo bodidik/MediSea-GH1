@@ -1325,3 +1325,9 @@ Fark notları: amiodaron karışık olguda sıra (ATA/UpToDate ↔ TEMD/ETA), te
 Gönderme düzeltmesi: "deneysel biyolojikler s. 87" yanlış sayfayı gösteriyordu → s. 88. İçindekiler sayfa türü sayıları (dış ve kısım içi) yeniden sayıldı; Kısım 12–14'ün bayat iç satırları da düzeltildi.
 Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem koması, şiddetli Cushing, perioperatif, hasta günleri, PPGL krizi), MEN sürveyans takvimi (tablo doğası gereği), MEN1/MEN2 sayfaları (zaten ~%45 anlatı), vaka ve "Kırk soruda" sayfaları.
 Ölçüm: taşma yok (yalnız kapak, bilinen). Not: yeni anlatı sayfalarının bir kısmında 80–110 mm boşluk var (105, 108, 74, 80); eski sayfaların bir kısmında da benzer. CR 0.
+
+## Tur 136 — Kısım 1 ve 9 birleşti (159 → 154 sayfa)
+- Kısım 9 (Hipertiroidi ve Graves) Kısım 1'e katıldı; Kısım 10–14 → 9–13.
+- Silinen: eski 75 (açılış), 76, 77, 79, 83, 84. Tekil satırları taşındı: ALP↑/lenfopeni (s.4), fırtına tetikleyicisi doğum/DKA, dirençli Graves paragrafı + TBII/TSI ve tionamid kutuları (Graves sayfası), öteki TEMD bölümünün fırtına dozları "Tercih sizin" ile.
+- Amiodaron tekrarı s. 8'e (AİT) bırakıldı; iyot sonrası sintigrafi kutusu eklendi.
+- Diyabet açılışı sağa düşsün diye bir Notlar sayfası eklendi. Taşma yok, CR 0.
