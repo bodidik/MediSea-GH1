@@ -1414,3 +1414,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 
 ## Tur 153 — kapanış
 - Tur 152'de eşlenemeyen yedi iddianın hepsi kaynak satırıyla eşlendi (aramayı Türkçe harf kaybı engellemişti); değişiklik gerekmedi. Süre doldu, PDF üretildi. Dolmayan: 24, 29, 74, 32, 31, 73, 130 (her biri ~42–43 mm).
+
+## Tur 154 — kalan yedi sayfa (24, 29, 31, 32, 73, 74, 130)
+- s. 24 selenyum ve gluten (Zhang meta-analiz; Nutrients 2025). s. 29 süren yakınmada tiroidektomi çalışması (Front Endocrinol 2025). s. 31 Hashimoto ensefalopatisinde seyir (UpToDate). s. 32 doz tutmuyorsa (ATA 2014). s. 73 akut KY ve kırılgan hasta (RCM 2026; J Clin Med 2026). s. 74 lipid ve pulmoner hipertansiyon (Cureus 2026; Circ Heart Fail). s. 130 hiponatremide hız sınırı (SEEN uzlaşı). Hepsi Drive'da.
+- Taşma yok; yedi sayfa ≤19 mm.
