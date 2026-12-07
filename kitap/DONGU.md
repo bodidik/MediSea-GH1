@@ -1427,3 +1427,6 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 
 ## Tur 157 — sayfa 21, 70, 87, 96, 116, 138
 - s. 21 TSH ölçümünü bozanlar (TEMD 2025). s. 70 kalsitonin ve raloksifen, s. 87 sınırda sonuç ve atak, s. 96 erkekte gözden kaçanlar, s. 116 agonist yanıtı (UpToDate). s. 138 ultrasonun sınırları (TEMD Paratiroid 2023). Taşma yok.
+
+## Tur 158 — sayfa 42, 105, 108, 118, 126, 147
+- s. 42 anne ve fetüste hormonun payı, s. 105 nakilde kırık riski, s. 118 ağızdan SRL (UpToDate). s. 108 bezin ölçüsü ve kanı (Christian). s. 126 geç çıkan yetmezlik (UpToDate; Pituitary 2025). s. 147 ağrılı ve otonom nöropati, kitapta hiç yoktu (TEMD DM 2026). Taşma yok.
