@@ -1424,3 +1424,6 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 
 ## Tur 156 — sayfa 38, 46, 68, 80, 128, 135
 - s. 38 gebede testi tekrarla okumak, s. 46 fizyolojik hiperkortizolizm, s. 68 döngü belirteciyle yanıt (UpToDate). s. 80 tirzepatide yanıt oranları (TEMD Obezite 2024). s. 128 apopleksi sonrası (Seitz ve Ishii; Gamito 2023). s. 135 PTH dışı hiperkalsemi mekanizmaları (TEMD Paratiroid 2023). Taşma yok.
+
+## Tur 157 — sayfa 21, 70, 87, 96, 116, 138
+- s. 21 TSH ölçümünü bozanlar (TEMD 2025). s. 70 kalsitonin ve raloksifen, s. 87 sınırda sonuç ve atak, s. 96 erkekte gözden kaçanlar, s. 116 agonist yanıtı (UpToDate). s. 138 ultrasonun sınırları (TEMD Paratiroid 2023). Taşma yok.
