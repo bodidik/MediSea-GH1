@@ -1421,3 +1421,6 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 
 ## Tur 155 — sayfa 4 ve 150
 - s. 4 başka hastalık sanılan bulgular (UpToDate). s. 150 DKA/HHD izleminde yanıltanlar (TEMD DM 2026). s. 74 LDL kutusunda kaynaksız statin ifadesi çıkarıldı, kaynak farkı yazıldı. Taşma yok.
+
+## Tur 156 — sayfa 38, 46, 68, 80, 128, 135
+- s. 38 gebede testi tekrarla okumak, s. 46 fizyolojik hiperkortizolizm, s. 68 döngü belirteciyle yanıt (UpToDate). s. 80 tirzepatide yanıt oranları (TEMD Obezite 2024). s. 128 apopleksi sonrası (Seitz ve Ishii; Gamito 2023). s. 135 PTH dışı hiperkalsemi mekanizmaları (TEMD Paratiroid 2023). Taşma yok.
