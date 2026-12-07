@@ -18,11 +18,11 @@
       "aciklama_kisa": "Galaktoz eksikliği olan IgA1 (Gd-IgA1) üretimi Vuruş 1'dir; mukozal lenfoid dokulardan (GALT, NALT) kaynaklanır. Bu patogenezin başlangıç noktasıdır.",
       "aciklama_detay": "Dört Vuruş Hipotezinin ilk aşamasında (Vuruş 1), genetik, epigenetik ve mukozal çevresel faktörlerin (mikrobiyota vb.) etkisiyle IgA1'in menteşe bölgesindeki O-glikan zincirlerinde galaktoz eksikliği oluşur. Bu şekilde ortaya çıkan galaktoz eksikliği olan IgA1 (Gd-IgA1) molekülleri dolaşımda artar ve mukozal kaynaklıdır — özellikle bağırsak ilişkili lenfoid doku (GALT) ve nazofarinks ilişkili lenfoid doku (NALT). Sonraki aşamalarda (Vuruş 2: otoantikor gelişimi, Vuruş 3: immün kompleks oluşumu, Vuruş 4: glomerüler birikim/hasar) bu başlangıç molekülü üzerine inşa edilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Vuruş 4 glomerüler birikim/hasar aşamasıdır, Gd-IgA1 üretimini değil sonucunu tanımlar.",
-        "B": "YANLIS — Otoantikor gelişimi Vuruş 2'dir ve Gd-IgA1'e karşı gelişir, dalak germinal merkezi spesifik bir kaynak olarak tanımlanmamıştır.",
-        "C": "DOGRU — Gd-IgA1 üretimi = Vuruş 1; mukozal kaynak (GALT/NALT).",
-        "D": "YANLIS — İmmün kompleks oluşumu Vuruş 3'tür; karaciğer Kupffer hücreleri bu sürecin kaynağı değildir.",
-        "E": "YANLIS — Bu bulgu tam olarak dört vuruş hipotezinin ilk ve temel basamağıdır."
+        "A": "YANLIŞ — Vuruş 4 glomerüler birikim/hasar aşamasıdır, Gd-IgA1 üretimini değil sonucunu tanımlar.",
+        "B": "YANLIŞ — Otoantikor gelişimi Vuruş 2'dir ve Gd-IgA1'e karşı gelişir, dalak germinal merkezi spesifik bir kaynak olarak tanımlanmamıştır.",
+        "C": "DOĞRU — Gd-IgA1 üretimi = Vuruş 1; mukozal kaynak (GALT/NALT).",
+        "D": "YANLIŞ — İmmün kompleks oluşumu Vuruş 3'tür; karaciğer Kupffer hücreleri bu sürecin kaynağı değildir.",
+        "E": "YANLIŞ — Bu bulgu tam olarak dört vuruş hipotezinin ilk ve temel basamağıdır."
       },
       "etiketler": [
         "Dört Vuruş Hipotezi",
@@ -32,7 +32,12 @@
         "Patogenez"
       ],
       "zorluk": "orta",
-      "kaynak": "Suzuki et al. J Am Soc Nephrol 2011; Rodrigues et al. Kidney Int Rep 2021"
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Pathogenesis (konu son guncelleme 5 Subat 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Pathogenesis (konu son guncelleme 5 Subat 2025)",
+        "yontem": "Dort vurus hipotezi ve Gd-IgA1'in mukozal (GALT/NALT) kokeni UpToDate Pathogenesis kaydindan birebir dogrulandi; govde, bes sik ve bes sik aciklamasi karsilastirildi. Drive'da bulunmayan primer calisma kunyeleri (Suzuki 2011 vb.) yerine gercekten okunan kayit yazildi."
+      }
     },
     {
       "id": "s2",
@@ -46,13 +51,13 @@
       },
       "dogru": "A",
       "aciklama_kisa": "GWAS: CFHR1/CFHR3 gen delesyonu IgAN'ye karşı KORUYUCUDUR (kompleman regülasyonu üzerinden); C1GALT1 polimorfizmleri (O-glikozilasyon yolağı enzimi) hastalık YATKINLIĞINI belirler.",
-      "aciklama_detay": "IgAN'de yapılan GWAS analizleri, hastalıkla ilişkili MHC sınıf II genlerinin yanı sıra iki önemli bulguyu ortaya koymuştur: (1) Kompleman regülasyonunda görevli CFHR1 (Complement Factor H Related 1) ve CFHR3 genlerindeki delesyonun IgAN'ye karşı KORUYUCU olduğu gösterilmiştir — bu, kompleman regülasyon sisteminin hastalık patogenezindeki merkezi rolünü destekler. (2) O-glikozilasyon yolağında görevli C1GALT1 (Core 1 β1,3-galactosyltransferase) genindeki polimorfizmlerin hastalık yatkınlığını belirlediği saptanmıştır — bu gen, IgA1'in galaktozilasyonundan sorumlu enzimi kodladığından Vuruş 1 mekanizmasıyla doğrudan ilişkilidir.",
+      "aciklama_detay": "IgAN'de yapılan GWAS analizleri, hastalıkla ilişkili MHC sınıf II genlerinin yanı sıra iki önemli bulguyu ortaya koymuştur: (1) Kompleman regülasyonunda görevli CFHR1 (Complement Factor H Related 1) ve CFHR3 genlerindeki delesyonun IgAN'ye karşı KORUYUCU olduğu gösterilmiştir — bu, kompleman regülasyon sisteminin hastalık patogenezindeki merkezi rolünü destekler. (2) O-glikozilasyon yolağında görevli C1GALT1 (Core 1 β1,3-galactosyltransferase) genindeki polimorfizmlerin hastalık yatkınlığını belirlediği saptanmıştır — bu gen, IgA1'in O-galaktozilasyonundan sorumlu enzimlerden birini (core 1 sentaz) kodladığından Vuruş 1 mekanizmasıyla doğrudan ilişkilidir.\n\nKaynaktaki şerh: Beyaz Avrupalı ve Çinli popülasyonlarda yapılan bir çalışmada bu ilişki YALNIZCA IgAN hastalarına özgü bulunmamış; sağlıklı kişilerde ve membranöz nefropatili hastalarda da saptanmıştır. Yani C1GALT1 varyantı tek başına IgAN'ye özgü bir belirteç değildir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — CFHR1/CFHR3 delesyonu koruyucu, C1GALT1 polimorfizmi yatkınlık belirleyici.",
-        "B": "YANLIS — PKD1 polikistik böbrek hastalığıyla, NPHS2 nefrotik sendrom (steroid dirençli) ile ilişkilidir; IgAN GWAS bulguları değildir.",
-        "C": "YANLIS — Yönler ters verilmiş: CFHR1/CFHR3 KORUYUCU, C1GALT1 YATKINLIK oluşturur — soru tam tersini iddia ediyor.",
-        "D": "YANLIS — ARMC5, PBMAH (adrenal hiperplazi) ile ilişkilidir, IgAN genetik bulgusu değildir.",
-        "E": "YANLIS — CFHR1/CFHR3 delesyonu net olarak koruyucu bir varyant olarak tanımlanmıştır."
+        "A": "DOĞRU — CFHR1/CFHR3 delesyonu koruyucu, C1GALT1 polimorfizmi Gd-IgA1 düzeyi üzerinden yatkınlık belirleyici. (Kayıt, C1GALT1 ilişkisinin IgAN'ye özgü olmadığını, sağlıklı kişilerde ve membranöz nefropatide de görüldüğünü ekler.)",
+        "B": "YANLIŞ — PKD1 polikistik böbrek hastalığıyla, NPHS2 nefrotik sendrom (steroid dirençli) ile ilişkilidir; IgAN GWAS bulguları değildir.",
+        "C": "YANLIŞ — Yönler ters verilmiş: CFHR1/CFHR3 KORUYUCU, C1GALT1 YATKINLIK oluşturur — soru tam tersini iddia ediyor.",
+        "D": "YANLIŞ — ARMC5, PBMAH (adrenal hiperplazi) ile ilişkilidir, IgAN genetik bulgusu değildir.",
+        "E": "YANLIŞ — CFHR1/CFHR3 delesyonu net olarak koruyucu bir varyant olarak tanımlanmıştır."
       },
       "etiketler": [
         "GWAS",
@@ -62,27 +67,32 @@
         "Kompleman"
       ],
       "zorluk": "zor",
-      "kaynak": "Kiryluk et al. Nat Genet 2014; Gharavi et al. Nat Genet 2011"
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Pathogenesis (konu son guncelleme 5 Subat 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Pathogenesis (konu son guncelleme 5 Subat 2025)",
+        "yontem": "CFHR3/CFHR1 delesyonunun koruyucu oldugu ve C1GALT1 polimorfizminin Gd-IgA1 duzeyiyle iliskisi kayittan birebir dogrulandi. Kayittaki serh (iliskinin IgAN'ye OZGU olmadigi) eklendi; Drive'da olmayan GWAS kunyeleri cikarildi."
+      }
     },
     {
       "id": "s3",
-      "metin": "IgA nefropatisi tanılı bir hastanın böbrek biyopsisi Oxford MEST-C sistemine göre değerlendiriliyor. Raporda kortikal alanın %35'inde tübülointerstisyel fibrozis/tübüler atrofi (T1) ve glomerüllerin %30'unda kresent (C2) bildiriliyor.\n\nBu iki bulgunun prognostik önemi hakkında en doğru ifade hangisidir?",
+      "metin": "IgA nefropatisi tanılı bir hastanın böbrek biyopsisi Oxford MEST-C sistemine göre değerlendiriliyor. Raporda kortikal alanın %35'inde tübülointerstisyel fibrozis/tübüler atrofi ve glomerüllerin %30'unda hücresel/fibroselüler kresent bildiriliyor. Bu bulguların skorlanması ve MEST-C skorunun klinik rolü hakkında en doğru ifade hangisidir?",
       "secenekler": {
-        "A": "T skoru yalnızca araştırma amaçlıdır, klinik karar vermede kullanılmaz; yalnızca M ve E skorları önemlidir.",
-        "B": "T skoru (tübülointerstisyel fibrozis/atrofi), olumsuz renal prognozun (ESKD riskinin) en güçlü ve bağımsız belirleyicisidir; C2 skoru (≥%25 kresent) ise immünsüpresif tedavi durumundan bağımsız olarak güçlü bir kötü gidişat belirleyicisidir.",
-        "C": "C1 ve C2 arasında prognostik fark yoktur, her ikisi de aynı derecede kötü prognoz taşır.",
-        "D": "T skoru yalnızca M skoru ile birlikte değerlendirildiğinde anlam kazanır, tek başına prognostik değeri yoktur.",
-        "E": "Bu hastada T1 ve C2 bulguları iyi prognozu işaret eder çünkü aktif, geri döndürülebilir lezyonlardır."
+        "A": "T skoru yalnızca araştırma amaçlıdır; prognoz öngörüsünde yalnızca M ve E skorları kullanılır.",
+        "B": "Kortikal alanın %35'i T1 (%26-50), glomerüllerin %30'u ise C2 (en az %25) olarak skorlanır; MEST-C'nin beş değişkeninin her biri, biyopsi anındaki klinik verilerden bağımsız olarak böbrek sonlanımını öngörmeye katkı verir — ancak skor, tek başına hangi tedavinin uygun olduğuna karar vermek veya belirli bir rejime yanıtı öngörmek için kullanılamaz.",
+        "C": "C1 skoru glomerüllerin %1-24'ünde kresent bulunması anlamına gelir; bir tek glomerülde kresent görülmesi C0 olarak skorlanır.",
+        "D": "Fibröz kresentler de C skoruna katılır; bu nedenle kronik fibröz kresentler C2 skorunu tek başına oluşturabilir.",
+        "E": "Sekizden az glomerül içeren biyopsiler de MEST-C ile tam güvenle skorlanabilir; glomerül sayısının skorun güvenilirliğine etkisi yoktur."
       },
       "dogru": "B",
-      "aciklama_kisa": "T skoru (tübülointerstisyel fibrozis) ESKD riskinin en güçlü bağımsız belirleyicisidir. C2 (≥%25 kresent) tedavi durumundan bağımsız kötü gidişatla ilişkilidir. Bu hastada her iki olumsuz bulgu da mevcuttur.",
-      "aciklama_detay": "Oxford MEST-C sınıflandırmasında her parametrenin farklı klinik/prognostik ağırlığı vardır. T (Tübülointerstisyel fibrozis/tübüler atrofi — kortikal alanın fibrozis yüzdesi: T0 <%25, T1 %26-50, T2 >%50) olumsuz renal prognozun (ESKD riskinin) EN GÜÇLÜ ve BAĞIMSIZ belirleyicisidir; bu bulgu geri dönüşümsüz kronik hasarı yansıtır. C (Kresent — C1: %1-24, C2: ≥%25) skorunda C2, immünsüpresif tedavi durumundan bağımsız olarak güçlü bir kötü gidişat belirleyicisidir; kresentler aktif, potansiyel olarak geri döndürülebilir lezyonlar olsa da yüksek oranda (≥%25) bulunmaları ciddi hastalık aktivitesini gösterir. Bu hastada hem T1 hem C2 varlığı, agresif izlem ve tedavi kararlarını destekleyen olumsuz prognostik bulgulardır.",
+      "aciklama_kisa": "Kayıttaki tanımlar: T0/T1/T2 = tutulan kortikal alanın %0-25, %26-50, >%50'si; C1 = en az BİR glomerülde hücresel/fibroselüler kresent, C2 = en az %25 glomerülde, C0 = yok. Fibröz kresentler bu skora KATILMAZ. Her değişken klinik verilerden bağımsız öngörü verir, ancak skor tek başına tedavi seçimi için kullanılamaz.",
+      "aciklama_detay": "Oxford MEST-C tanımları (kayıttan birebir):\n• Tübüler atrofi/interstisyel fibrozis — tutulan kortikal alanın yüzdesi ölçülür; %0-25 ise T0, %26-50 ise T1, >%50 ise T2. Bu parametre global glomerülosklerozun yerine seçilmiştir, çünkü ölçümü subkapsüler örnekleme ya da biyopside az glomerül bulunmasına bağlı hataya daha az açıktır.\n• Kresentler — hücresel ve/veya fibroselüler kresent en az bir glomerülde varsa C1, en az %25 glomerülde varsa C2, yoksa C0. Fibröz kresentler bu skora katılmaz.\n• Sekizden az glomerül içeren biyopsiler belirsiz değerde kabul edilmelidir.\n\nBu hastada kortikal fibrozis %35 → T1; kresent %30 → C2.\n\nPrognostik rol: Kayıt, beş histolojik değişkenin her birinin, biyopsi anındaki klinik verilerden bağımsız olarak böbrek sonlanımını öngörmeye katkı verdiğini bildirir; MEST-C skorunun biyopsi sonrası iki yıla kadarki uzunlamasına klinik verilerle birleştirilmesi de ek değer sağlar. Buna karşılık kayıt, Oxford MEST-C skorunun — Uluslararası IgAN Tahmin Aracı gibi — tek başına hangi tedavinin uygun olduğuna karar vermek ya da belirli bir rejime yanıtı öngörmek için KULLANILAMAYACAĞINI açıkça belirtir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — T skoru MEST-C'nin klinik olarak en güçlü prognostik bileşenidir, yalnızca araştırma amaçlı değildir.",
-        "B": "DOGRU — T skoru = en güçlü bağımsız ESKD belirleyicisi; C2 = tedaviden bağımsız kötü gidişat belirleyicisi.",
-        "C": "YANLIS — C1 ve C2 arasında belirgin prognostik fark vardır; C2 (≥%25) çok daha güçlü kötü gidişat işaretidir.",
-        "D": "YANLIS — T skoru tek başına da bağımsız prognostik değer taşır, M skoru ile birlikte değerlendirilmesi zorunlu değildir.",
-        "E": "YANLIS — T1 ve C2 KÖTÜ prognostik bulgulardır, iyi prognoz göstergesi değildir; yalnızca E (endokapiller proliferasyon) 'aktif, geri döndürülebilir' olarak nitelendirilir, T ve yüksek C skoru değil."
+        "A": "YANLIŞ — Kayıt, beş değişkenin her birinin klinik verilerden bağımsız öngörü katkısı verdiğini bildirir; T araştırma amaçlı bir parametre değildir.",
+        "B": "DOĞRU — %35 kortikal fibrozis T1 (%26-50), %30 kresent C2 (≥%25); her değişken bağımsız öngörü verir, ancak skor tek başına tedavi kararı için kullanılamaz.",
+        "C": "YANLIŞ — Kayıttaki tanım farklıdır: kresent EN AZ BİR glomerülde varsa C1'dir; C0 yalnızca kresent hiç yoksa verilir. '%1-24' biçiminde bir eşik kayıtta yoktur.",
+        "D": "YANLIŞ — Kayıt açıkça 'fibröz kresentler bu skora katılmaz' der; C skoru hücresel ve/veya fibroselüler kresentlere dayanır.",
+        "E": "YANLIŞ — Kayıt, sekizden az glomerül içeren biyopsilerin belirsiz değerde kabul edilmesi gerektiğini belirtir."
       },
       "etiketler": [
         "Oxford MEST-C",
@@ -92,7 +102,12 @@
         "Böbrek Biyopsisi"
       ],
       "zorluk": "orta",
-      "kaynak": "Trimarchi et al. Kidney Int 2017 (Oxford Classification Update); Working Group of IgAN Classification 2009"
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026) · Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026) · Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+        "yontem": "Eski dogru yanit 'T skoru EN GUCLU bagimsiz belirleyicidir' ve 'C2 tedaviden bagimsizdir' iddialarina dayaniyordu; iki iddia da Drive kayitlarinda YOK (kayit degiskenleri siralamiyor, her birinin klinik verilerden bagimsiz ongoru verdigini soyluyor). Soru, kaydin kendi MEST-C tanimlari ve 'skor tek basina tedavi karari icin kullanilamaz' ifadesi uzerine yeniden kuruldu; dogru harf B korundu."
+      }
     },
     {
       "id": "s4",
@@ -102,17 +117,17 @@
         "B": "Bu tablo yalnızca pediatrik hastalarda görülür, 22 yaşındaki bir hastada IgAN düşünülmemelidir.",
         "C": "Kresentik glomerülonefrit; ANCA ilişkili vaskülitten ayrımı yalnızca biyopsi ile mümkündür, klinik özellik ayırt edici değildir.",
         "D": "Bu tablo IgAN için atipiktir; tekrarlayan makroskopik hematüri IgAN'de görülmez.",
-        "E": "'Sinfarenjitik' makroskopik hematüri; enfeksiyonla EŞ ZAMANLI (gecikmesiz) ortaya çıkması, tipik olarak enfeksiyondan 1-3 hafta SONRA gelişen postenfeksiyöz/poststreptokoksik glomerülonefritten onu ayırt eder."
+        "E": "'Sinfarenjitik' makroskopik hematüri; enfeksiyonla EŞ ZAMANLI (gecikmesiz) ortaya çıkması, öncül hastalık ile hematüri arasındaki sürenin tipik olarak daha uzun olduğu (poststreptokoksik GN'de 10 günden fazla, IgAN'de 5 günden az) poststreptokoksik glomerülonefritten onu ayırt eder."
       },
       "dogru": "E",
-      "aciklama_kisa": "Sinfarenjitik hematüri = enfeksiyonla EŞ ZAMANLI makroskopik hematüri, IgAN'nin ayırıcı tezahürüdür. Postenfeksiyöz GN'de ise hematüri enfeksiyondan 1-3 hafta SONRA (latent periyot ile) gelişir — bu zamanlama farkı ayırıcı tanıda kritiktir.",
-      "aciklama_detay": "IgA nefropatisinin en ayırıcı klinik tezahürlerinden biri, bir üst solunum yolu veya gastrointestinal enfeksiyon sırasında (enfeksiyonla EŞ ZAMANLI, 'synpharyngitic' = 'sin-farenjitik') alevlenen ataklar halindeki makroskopik hematüridir. Bu zamanlama, poststreptokoksik/postenfeksiyöz glomerülonefritten temel ayırıcı özelliktir — postenfeksiyöz GN'de tipik olarak enfeksiyondan 1-3 hafta SONRA (latent bir dönemin ardından, immün kompleks oluşumu için gereken süre) hematüri/nefritik tablo gelişir. Tekrarlayan ataklar (bu vakada 8 ay arayla iki atak) da IgAN ile tipik uyumludur ve genç erişkinlerde sık görülür.",
+      "aciklama_kisa": "Sinfarenjitik hematüri = enfeksiyonla EŞ ZAMANLI makroskopik hematüri, IgAN'nin ayırıcı tezahürüdür. Poststreptokoksik GN'de öncül hastalık ile hematüri arasındaki süre tipik olarak daha uzundur: kayıt bu süreyi PSGN'de 10 günden FAZLA, IgAN'de 5 günden AZ olarak verir. Ayrıca tekrarlayan makroskopik hematüri atakları IgAN'de görülürken PSGN'de nadirdir.",
+      "aciklama_detay": "IgA nefropatisinin en ayırıcı klinik tezahürlerinden biri, bir üst solunum yolu veya gastrointestinal enfeksiyon sırasında (enfeksiyonla EŞ ZAMANLI, 'synpharyngitic' = 'sin-farenjitik') alevlenen ataklar halindeki makroskopik hematüridir. Bu zamanlama, poststreptokoksik/postenfeksiyöz glomerülonefritten temel ayırıcı özelliktir — kayıt bu farkı şöyle verir: öncül hastalık ile hematürinin ortaya çıkışı arasındaki süre poststreptokoksik GN'de genellikle daha uzundur — PSGN'de 10 günden FAZLA, IgAN'de 5 günden AZ. Kayıt ikinci bir ayırıcı özellik de ekler: IgAN hastalarında yinelenen makroskopik hematüri atakları görülebilirken, bu ataklar PSGN'de nadirdir. Tekrarlayan ataklar (bu vakada 8 ay arayla iki atak) da IgAN ile tipik uyumludur ve genç erişkinlerde sık görülür.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tabloda nefrotik sendrom bulgusu (masif proteinüri, ödem, hipoalbüminemi) tanımlanmamıştır; hematüri ön plandadır.",
-        "B": "YANLIS — IgAN sıklıkla genç erişkinlerde (2.-3. dekat) görülür; 22 yaş tipik başvuru yaş aralığındadır.",
-        "C": "YANLIS — Bu vakada kresentik GN bulgusu (hızlı ilerleyen böbrek yetmezliği) tanımlanmamıştır; klinik tablo basit tekrarlayan hematüri atağıdır.",
-        "D": "YANLIS — Tekrarlayan makroskopik hematüri ile alevlenen ataklar tam olarak IgAN'nin karakteristik, sık görülen bir tezahürüdür.",
-        "E": "DOGRU — Sinfarenjitik hematüri (eş zamanlı) postenfeksiyöz GN'den (gecikmeli, 1-3 hafta sonra) zamanlama ile ayrılır."
+        "A": "YANLIŞ — Tabloda nefrotik sendrom bulgusu (masif proteinüri, ödem, hipoalbüminemi) tanımlanmamıştır; hematüri ön plandadır.",
+        "B": "YANLIŞ — IgAN sıklıkla genç erişkinlerde (2.-3. dekat) görülür; 22 yaş tipik başvuru yaş aralığındadır.",
+        "C": "YANLIŞ — Bu vakada kresentik GN bulgusu (hızlı ilerleyen böbrek yetmezliği) tanımlanmamıştır; klinik tablo basit tekrarlayan hematüri atağıdır.",
+        "D": "YANLIŞ — Tekrarlayan makroskopik hematüri ile alevlenen ataklar tam olarak IgAN'nin karakteristik, sık görülen bir tezahürüdür.",
+        "E": "DOĞRU — Sinfarenjitik hematüri (eş zamanlı, kayıtta <5 gün) poststreptokoksik GN'den (>10 gün) zamanlama ile ayrılır; tekrarlayan ataklar da IgAN lehinedir."
       },
       "etiketler": [
         "Sinfarenjitik Hematüri",
@@ -122,7 +137,12 @@
         "Makroskopik Hematüri"
       ],
       "zorluk": "orta",
-      "kaynak": "Wyatt & Julian N Engl J Med 2013; KDIGO 2021 Glomerular Diseases Guideline"
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026)",
+        "yontem": "Sinfarenjitik hematuri terimi ve PSGN ayrimi UpToDate kaydindan dogrulandi. Kayit latansi GUN olarak veriyor (PSGN >10 gun, IgAN <5 gun); sorudaki '1-3 hafta' kayitta YOK ve kaydin kendi sayilariyla degistirildi. Kaydin ikinci ayirici ozelligi (IgAN'de tekrarlayan ataklar, PSGN'de nadir) eklendi."
+      }
     },
     {
       "id": "s5",
@@ -131,18 +151,18 @@
         "A": "Bu yaklaşım doğrudur; 1 g/gün altındaki proteinüri IgAN'de ESKD riskini pratik olarak sıfırlar.",
         "B": "Bu hastanın gerçek riskini yalnızca Oxford MEST-C skoru belirler, proteinüri düzeyinin hiçbir katkısı yoktur.",
         "C": "Proteinüri düzeyi IgAN'de prognozla hiçbir şekilde ilişkili değildir, tamamen göz ardı edilebilir.",
-        "D": "Optimize RAS blokajına rağmen zaman ağırlıklı proteinürisi 0.44-0.88 g/gün arasında olan hastaların dahi %30'unun 10 yıl içinde ESKD geliştirdiği gösterilmiştir; bu nedenle 1 g/gün eşiği tek başına güvenli bir 'düşük risk' garantisi vermez.",
+        "D": "RaDaR çalışmasında zaman ağırlıklı proteinürisi 0.88 g/g kreatinin altında olan hastaların yaklaşık %30'u, 0.44 g/g altında olanların ise yaklaşık %20'si 10 yıl içinde ESKD'ye ulaşmıştır; bu nedenle 1 g/gün eşiği tek başına güvenli bir 'düşük risk' garantisi vermez.",
         "E": "0.65 g/gün proteinüri, IIgAN-PT (International IgAN Prediction Tool) hesaplamasına dahil edilmeyen bir parametredir."
       },
       "dogru": "D",
-      "aciklama_kisa": "Optimize RAS blokajına rağmen 0.44-0.88 g/gün proteinürisi olan hastaların %30'u 10 yılda ESKD geliştirir — 'düşük' görünen proteinüri düzeyleri bile önemli risk taşıyabilir; >1 g/gün eşiğine güvenmek yanıltıcı olabilir.",
-      "aciklama_detay": "Geleneksel olarak >1 g/gün proteinüri IgAN'de 'yüksek risk' barajı olarak kabul edilmiştir. Ancak güncel çalışmalar, optimize edilmiş RAS blokajına rağmen zaman ağırlıklı (time-averaged) proteinürisi 0.44 ile 0.88 g/gün arasında değişen — yani klasik eşiğin altında kalan — hastaların dahi %30'unun 10 yıl içinde ESKD geliştirdiğini göstermiştir. Bu bulgu, tek başına 1 g/gün eşiğine dayanan risk stratifikasyonunun yetersiz olduğunu, daha kapsamlı araçların (İIgAN-PT gibi eGFR, yaş, ırk, kan basıncı, proteinüri, RAS inhibitörü kullanımı ve Oxford MEST skorunu birleştiren) kullanılması gerektiğini vurgular. Düşük görünen proteinüri düzeyi yanlış güvenceye yol açmamalıdır.",
+      "aciklama_kisa": "RaDaR: zaman ağırlıklı proteinürisi 0.88 g/g kreatinin altında olan hastaların yaklaşık %30'u 10 yılda ESKD'ye ulaşmıştır (0.44 g/g altında olanların ~%20'si). 'Düşük' görünen proteinüri düzeyleri bile önemli risk taşır; >1 g/gün eşiğine güvenmek yanıltıcı olabilir.",
+      "aciklama_detay": "Geleneksel olarak >1 g/gün proteinüri IgAN'de 'yüksek risk' eşiği kabul edilmiştir; kayıt KDIGO'nun >0.75-1 g/gün proteinüriyi yüksek risk, <1 g/gün'e indirmeyi makul bir hedef saydığını aktarır. Ancak daha düşük düzeydeki hastalar da açıkça ilerleyebilir.\n\nRaDaR çalışmasının sayıları iki kaynakta şöyle geçiyor:\n• Front Immunol 2024 (Filippone ve ark.): zaman ağırlıklı proteinürisi 0.88 g/g kreatinin ALTINDA (yaklaşık <1 g/gün) olan hastaların yaklaşık %30'u 10 yılda ESKD'ye ulaşmıştır; 0.44 g/g altında (yaklaşık <0.5 g/gün) olanlarda bu oran yaklaşık %20'dir.\n• Semin Nephrol 2025 (Ghaddar ve ark.): zaman ağırlıklı proteinürisi 0.44 g/g altında olanların %22'si, 0.44 ile 0.88 g/g ARASINDA olanların %31'i 10 yıl içinde ESKD geliştirmiştir.\n\nKaynaklar arası fark: iki kayıt aynı çalışmayı farklı çerçeveliyor — biri eşik altı (<0.88 ve <0.44), diğeri bantlar (<0.44 ve 0.44-0.88) olarak veriyor; buna bağlı olarak düşük banttaki oran %20 ile %22 arasında değişiyor. Tercih sizin.\n\nHer iki çerçeveleme de aynı sonuca çıkar: tek başına 1 g/gün eşiğine dayanan risk sınıflaması yetersizdir. Kayıt, bireysel riskin Uluslararası IgAN Tahmin Aracı (IIgAN-PT) ile tahmin edilebileceğini belirtir; araç, biyopsi anındaki (ya da biyopsiden bir-iki yıl sonraki) klinik ve histolojik değerlere dayanarak eGFR'de %50 düşüş veya ESKD'ye ilerlemenin beş yıllık riskini hesaplar. Kayıt aracın sınırlarını da yazar: hematüriyi ve biyopsideki tübülointerstisyel inflamasyonu hesaba katmaz, bu da bazı hastalarda prognozun ciddiyetinin olduğundan hafif tahmin edilmesine yol açabilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tam tersine, bu düzey proteinüri bile önemli (%30) ESKD riski taşıyabilir; sıfır risk garantisi yoktur.",
-        "B": "YANLIS — MEST-C skoru önemli bir bileşendir ancak tek başına yeterli değildir; proteinüri de İIgAN-PT'ye dahildir.",
-        "C": "YANLIS — Proteinüri prognozla güçlü şekilde ilişkilidir; IIgAN-PT'nin bir bileşenidir, göz ardı edilemez.",
-        "D": "DOGRU — 0.44-0.88 g/gün proteinüri bile %30 10 yıllık ESKD riski taşır; eşik-temelli yaklaşım yanıltıcı olabilir.",
-        "E": "YANLIS — Proteinüri düzeyi İIgAN-PT hesaplama aracının doğrudan bir bileşenidir."
+        "A": "YANLIŞ — Tam tersine, bu düzeydeki proteinüri bile önemli ESKD riski taşır (RaDaR'da 0.88 g/g altında ~%30, 0.44 g/g altında ~%20); sıfır risk garantisi yoktur.",
+        "B": "YANLIŞ — MEST-C skoru önemli bir bileşendir ancak tek başına yeterli değildir; kayıt, IIgAN-PT'nin klinik VE histolojik değerlere birlikte dayandığını belirtir.",
+        "C": "YANLIŞ — Proteinüri prognozla güçlü şekilde ilişkilidir; kayıt proteinüri azalmasını böbrek sonlanımlarının geçerli bir vekil göstergesi sayar, göz ardı edilemez.",
+        "D": "DOĞRU — 0.88 g/g kreatinin altındaki proteinüri bile ~%30 10 yıllık ESKD riski taşır; eşik-temelli yaklaşım yanıltıcı olabilir.",
+        "E": "YANLIŞ — Proteinüri, IIgAN-PT'nin dayandığı klinik değerler arasındadır; dışlanan parametreler kayıtta hematüri ve tübülointerstisyel inflamasyon olarak belirtilir."
       },
       "etiketler": [
         "Proteinüri Eşiği",
@@ -152,27 +172,32 @@
         "RAS Blokajı"
       ],
       "zorluk": "zor",
-      "kaynak": "Barbour et al. JAMA Intern Med 2019; Inker et al. Am J Kidney Dis 2016"
+      "kaynak": "Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923 · Ghaddar M, Canney M, Barbour SJ. IgA Nephropathy: Epidemiology and Disease Risk Across the World. Semin Nephrol 2025;44:151564 · Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923 · Ghaddar M, Canney M, Barbour SJ. IgA Nephropathy: Epidemiology and Disease Risk Across the World. Semin Nephrol 2025;44:151564 · Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+        "yontem": "RaDaR sayilari iki Drive kaydinda FARKLI cercevelenmis: Front Immunol 2024 '<0.88 g/g ~%30, <0.44 g/g ~%20' derken Semin Nephrol 2025 '<0.44 g/g %22 ve 0.44-0.88 g/g arasi %31' diyor. Ikisi de yazildi ve 'Tercih sizin' notu eklendi. Birim g/GUN degil g/g kreatinin olarak duzeltildi. IIgAN-PT'nin kayitta sayilmayan degisken listesi cikarilip kaydin kendi tanimi yazildi."
+      }
     },
     {
       "id": "s6",
       "metin": "IgA nefropatili bir hastada progresyon riskini azaltmak amacıyla RAS blokajına ek tedavi planlanıyor. Non-immünsüpresif bir renal hemodinamik modülatör olan SGLT2 inhibitörü ekleniyor.\n\nSGLT2 inhibitörlerinin IgAN'de progresyon riskini azaltmasının mekanizması ve destekleyici kanıt hangisidir?",
       "secenekler": {
-        "A": "Spesifik olmayan bir mekanizma ile — tübüloglomerüler geri bildirim yoluyla glomerül içi basıncı azaltarak — etki gösterirler; DAPA-CKD ve EMPA-KIDNEY çalışmaları IgAN alt grubunda progresyon riskini anlamlı ölçüde (dapagliflozin için ~%71) azalttığını göstermiştir.",
+        "A": "Spesifik olmayan bir mekanizma ile — tübüloglomerüler geri bildirim yoluyla glomerül içi basıncı azaltarak — etki gösterirler; DAPA-CKD ve EMPA-KIDNEY çalışmalarının IgAN alt gruplarında progresyon riskini anlamlı ölçüde azalttığı (DAPA-CKD'nin 270 IgAN hastalık ön tanımlı analizinde birincil bileşik sonlanım dapagliflozin kolunda 6 hastada [%4], plasebo kolunda 20 hastada [%15]; risk oranı 0.29, %95 GA 0.12-0.73)nı göstermiştir.",
         "B": "SGLT2 inhibitörleri doğrudan Gd-IgA1 üretimini baskılayarak IgAN'ye özgü immünolojik bir etki gösterir.",
         "C": "SGLT2 inhibitörleri yalnızca eşlik eden diyabeti olan IgAN hastalarında etkilidir, diyabetik olmayanlarda fayda gösterilmemiştir.",
         "D": "SGLT2 inhibitörleri kompleman sistemini doğrudan inhibe ederek mesangiyal hasarı önler.",
         "E": "SGLT2 inhibitörlerinin IgAN'de kullanımı deneyseldir; herhangi bir randomize kontrollü çalışma verisi yoktur."
       },
       "dogru": "A",
-      "aciklama_kisa": "SGLT2 inhibitörleri IgAN'ye özgü olmayan bir mekanizmayla (tübüloglomerüler geri bildirim → glomerül içi basınç azalması) etki gösterir. DAPA-CKD ve EMPA-KIDNEY, IgAN alt grubunda anlamlı progresyon azalması (dapagliflozin ~%71) göstermiştir.",
-      "aciklama_detay": "SGLT2 inhibitörleri (dapagliflozin, empagliflozin), IgAN patogenezine özgü immünolojik bir mekanizma yerine, tüm proteinürik kronik böbrek hastalıklarında ortak olan spesifik olmayan bir hemodinamik mekanizma ile etki gösterir: tübüloglomerüler geri bildirimin (TGF) restorasyonu yoluyla glomerül içi (intraglomerüler) basıncı azaltırlar. Bu, hiperfiltrasyona bağlı ilerleyici nefron kaybını yavaşlatır. DAPA-CKD ve EMPA-KIDNEY çalışmaları, diyabetik olsun olmasın çeşitli proteinürik KBH etiyolojilerini (IgAN dahil) kapsamış ve IgAN alt grubunda progresyon riskini (dapagliflozin için yaklaşık %71 ve empagliflozin için de anlamlı oranda) azalttığını göstermiştir. Bu nedenle KDIGO kılavuzları SGLT2 inhibitörlerini RAS blokajına ek non-immünsüpresif temel tedavi olarak önerir.",
+      "aciklama_kisa": "SGLT2 inhibitörleri IgAN'ye özgü olmayan bir mekanizmayla (tübüloglomerüler geri bildirim → glomerül içi basınç azalması) etki gösterir. DAPA-CKD ve EMPA-KIDNEY, IgAN alt gruplarında anlamlı progresyon azalması göstermiştir (DAPA-CKD IgAN alt grubu: %4'e karşı %15, risk oranı 0.29 [%95 GA 0.12-0.73]).",
+      "aciklama_detay": "SGLT2 inhibitörleri (dapagliflozin, empagliflozin), IgAN patogenezine özgü immünolojik bir mekanizma yerine, tüm proteinürik kronik böbrek hastalıklarında ortak olan spesifik olmayan bir hemodinamik mekanizma ile etki gösterir: tübüloglomerüler geri bildirimin (TGF) restorasyonu yoluyla glomerül içi (intraglomerüler) basıncı azaltırlar. Bu, hiperfiltrasyona bağlı ilerleyici nefron kaybını yavaşlatır. DAPA-CKD ve EMPA-KIDNEY çalışmaları, diyabetik olsun olmasın çeşitli proteinürik KBH etiyolojilerini (IgAN dahil) kapsamıştır. DAPA-CKD'nin 270 IgAN hastasını içeren ön tanımlı analizinde birincil bileşik sonlanım (eGFR'de ≥%50 sürekli düşüş, ESKD ya da böbrek/kardiyovasküler nedenli ölüm) dapagliflozin kolunda 6 hastada (%4), plasebo kolunda 20 hastada (%15) görülmüş; risk oranı 0.29 (%95 GA 0.12-0.73) bulunmuş, albümin/kreatinin oranı plaseboya kıyasla %26 azalmıştır. EMPA-KIDNEY 817 IgAN hastası içermiş ve aynı yönde (%33 azalma) sonuç vermiştir. Bu nedenle KDIGO kılavuzları SGLT2 inhibitörlerini RAS blokajına ek non-immünsüpresif temel tedavi olarak önerir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Hemodinamik (TGF restorasyonu) mekanizma; DAPA-CKD/EMPA-KIDNEY IgAN alt grup verisi.",
-        "B": "YANLIS — SGLT2 inhibitörlerinin Gd-IgA1 üretimini baskıladığına dair bir mekanizma tanımlanmamıştır; etki hemodinamiktir.",
-        "C": "YANLIS — Fayda diyabetik olmayan proteinürik KBH hastalarında da (IgAN dahil) gösterilmiştir; diyabetle sınırlı değildir.",
-        "D": "YANLIS — Kompleman inhibisyonu SGLT2 inhibitörlerinin mekanizması değildir; bu, İptacopan/Avacopan gibi ayrı bir ajan sınıfının etki mekanizmasıdır.",
-        "E": "YANLIS — DAPA-CKD ve EMPA-KIDNEY, IgAN alt grubu dahil randomize kontrollü çalışma verisi sunmuştur; deneysel değildir."
+        "A": "DOĞRU — Hemodinamik (tübüloglomerüler geri bildirim) mekanizma; DAPA-CKD IgAN alt grubunda risk oranı 0.29 (%4'e karşı %15), EMPA-KIDNEY'de aynı yönde sonuç.",
+        "B": "YANLIŞ — SGLT2 inhibitörlerinin Gd-IgA1 üretimini baskıladığına dair bir mekanizma tanımlanmamıştır; etki hemodinamiktir.",
+        "C": "YANLIŞ — Fayda diyabetik olmayan proteinürik KBH hastalarında da (IgAN dahil) gösterilmiştir; diyabetle sınırlı değildir.",
+        "D": "YANLIŞ — Kompleman inhibisyonu SGLT2 inhibitörlerinin mekanizması değildir; bu, İptacopan/Avacopan gibi ayrı bir ajan sınıfının etki mekanizmasıdır.",
+        "E": "YANLIŞ — DAPA-CKD ve EMPA-KIDNEY, IgAN alt grubu dahil randomize kontrollü çalışma verisi sunmuştur; deneysel değildir."
       },
       "etiketler": [
         "SGLT2 İnhibitörleri",
@@ -182,27 +207,32 @@
         "Hemodinamik Tedavi"
       ],
       "zorluk": "orta",
-      "kaynak": "Heerspink et al. N Engl J Med 2020 (DAPA-CKD); Barratt et al. Kidney Int 2024 (EMPA-KIDNEY IgAN subgroup)"
+      "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923",
+        "yontem": "SGLT2 inhibitorlerinin hemodinamik mekanizmasi ve IgAN alt grup verisi kayitlardan dogrulandi. Sorudaki '~%71' hicbir kayitta YOK; kaydin kendi sayilari yazildi (DAPA-CKD IgAN alt grubunda 270 hasta, birincil sonlanim 6/%4 ve 20/%15, HR 0.29 [%95 GA 0.12-0.73], albumin/kreatinin oraninda %26 azalma; EMPA-KIDNEY'de 817 IgAN hastasi, %33 azalma)."
+      }
     },
     {
       "id": "s7",
       "metin": "IgA nefropatili bir hasta, RAS blokajına rağmen belirgin proteinürisi devam etmesi üzerine dual endotelin/anjiyotensin reseptör antagonisti tedavisine geçiriliyor.\n\nSparsentan'ın mekanizması ve PROTECT faz 3 çalışmasının temel bulgusu hangisidir?",
       "secenekler": {
         "A": "Sparsentan yalnızca anjiyotensin II Tip 1 (AT1) reseptörünü bloke eder; bu yönüyle irbesartandan farksızdır.",
-        "B": "Sparsentan hem endotelin Tip A (ETA) hem anjiyotensin II Tip 1 (AT1) reseptörünü bloke eden dual bir antagonisttir (DEARA); PROTECT çalışmasında irbesartana kıyasla proteinüride %40 daha fazla düşüş sağlamış ve eGFR kaybını korumuştur, bu verilerle hızlandırılmış onay almıştır.",
+        "B": "Sparsentan hem endotelin Tip A (ETA) hem anjiyotensin II Tip 1 (AT1) reseptörünü bloke eden dual bir antagonisttir (DEARA); PROTECT çalışmasında aktif komparatör irbesartana kıyasla 110. haftada proteinüride belirgin daha fazla düşüş (-%42.8'e karşı -%4.4) ve daha yavaş eGFR kaybı sağlamıştır; ABD'de FDA onayı proteinüriyi azaltma ve böbrek işlev kaybını yavaşlatma endikasyonuyla verilmiştir, hızlandırılmış onay almıştır.",
         "C": "Sparsentan yalnızca kompleman C5aR reseptörünü hedefler, endotelin veya anjiyotensin sistemiyle ilgisi yoktur.",
         "D": "PROTECT çalışması Sparsentan'ın plasebo ile karşılaştırıldığını ve proteinüri üzerinde hiçbir fark göstermediğini ortaya koymuştur.",
         "E": "Sparsentan yalnızca diyaliz hastalarında kullanım için onaylanmıştır."
       },
       "dogru": "B",
-      "aciklama_kisa": "Sparsentan (DEARA) = dual ETA + AT1 reseptör antagonisti. PROTECT faz 3: irbesartana kıyasla proteinüride %40 daha fazla düşüş + eGFR kaybı korunması → hızlandırılmış onay.",
-      "aciklama_detay": "Sparsentan, hem endotelin Tip A (ETA) hem de anjiyotensin II Tip 1 (AT1) reseptörünü aynı anda bloke eden dual bir endotelin-anjiyotensin reseptör antagonistidir (DEARA — Dual Endothelin Angiotensin Receptor Antagonist). Bu ikili blokaj, glomerüler hipertansiyonu ve fibrozisi (endotelin yolağı üzerinden) ve sistemik/glomerüler hemodinamiyi (anjiyotensin yolağı üzerinden) eşzamanlı hedefler — yalnızca AT1 blokajı yapan geleneksel ARB'lerden (irbesartan gibi) mekanistik olarak üstündür. PROTECT faz 3 çalışmasında Sparsentan, aktif komparatör olan irbesartana (yalnızca AT1 antagonisti) kıyasla proteinüride %40 daha fazla düşüş sağlamış ve eGFR kaybını korumuştur; bu güçlü sonuçlarla hızlandırılmış onay almıştır. Seçici ETA antagonisti Atrasentan da (ALIGN çalışması) benzer bir hedefe yöneliktir.",
+      "aciklama_kisa": "Sparsentan (DEARA) = dual ETA + AT1 reseptör antagonisti. PROTECT faz 3 (aktif komparatör irbesartan): 110. haftada proteinüride -%42.8'e karşı -%4.4, tam remisyon %31'e karşı %11, kronik eGFR eğimi -2.7'ye karşı -3.8 mL/dk/1.73 m²/yıl (fark 1.1; %95 GA 0.1-2.1). Böbrek yetmezliği bileşik sonlanımındaki fark (%9'a karşı %13) istatistiksel olarak anlamlı değildir.",
+      "aciklama_detay": "Sparsentan, hem endotelin Tip A (ETA) hem de anjiyotensin II Tip 1 (AT1) reseptörünü bloke eden tek moleküllü bir antagonisttir (DEARA — Dual Endothelin Angiotensin Receptor Antagonist) ve ABD'de FDA tarafından IgAN hastalarında proteinüriyi azaltmak ve böbrek işlev kaybını yavaşlatmak için onaylanmıştır. Kayıt, sparsentan bir ACE inhibitörü veya ARB alan hastada kullanılacaksa o ilacın kesilmesi gerektiğini belirtir.\n\nPROTECT faz 3 çalışmasının kayıttaki sayıları: hastalar destekleyici bakıma (maksimum tolere edilen ACE inhibitörü veya ARB dahil) ek olarak günde bir kez sparsentan 400 mg ya da irbesartan 300 mg almak üzere randomize edilmiştir; başlangıçta ortalama proteinüri 1.8 g/gün, ortalama eGFR yaklaşık 57 mL/dk/1.73 m² idi (hastaların yaklaşık %37'sinde RAS blokajının etiket dozuna ulaşılamamıştı).\n• Proteinüride başlangıçtan 110. haftaya değişim: sparsentan -%42.8, irbesartan -%4.4.\n• Tam remisyon (proteinüri <0.3 g/gün): %31'e karşı %11.\n• Kronik eGFR eğimi (6.-110. hafta): -2.7'ye karşı -3.8 mL/dk/1.73 m²/yıl (fark 1.1; %95 GA 0.1-2.1).\n• Böbrek yetmezliği bileşik sonlanımı (doğrulanmış %40 eGFR düşüşü, ESKD veya tüm nedenli ölüm): %9'a karşı %13 — bu fark istatistiksel olarak anlamlı DEĞİLDİR.\n• Ciddi tedaviyle ilişkili yan olay oranları benzerdi (%35-37); hipotansiyon (ortostatik dahil), baş dönmesi ve akut böbrek hasarı sparsentan kolunda daha sıktı.\n\nSeçici ETA antagonisti atrasentan da proteinüriyi azaltmak için FDA'dan hızlandırılmış onay almıştır; sparsentandan farklı olarak AT1 inhibisyonu yapmaz, bu nedenle ikili blokaj isteniyorsa bir ACE inhibitörü veya ARB ile birlikte kullanılır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Sparsentan AT1'e ek olarak ETA'yı da bloke eder; bu onu irbesartandan (yalnız AT1 antagonisti) mekanistik olarak ayırır.",
-        "B": "DOGRU — Dual ETA+AT1 antagonisti; PROTECT'te irbesartana üstünlük gösterdi (proteinüride %40 fazla düşüş).",
-        "C": "YANLIS — Sparsentan kompleman sistemini hedeflemez; bu, İptacopan/Avacopan gibi ayrı bir sınıfın mekanizmasıdır.",
-        "D": "YANLIS — PROTECT, plasebo değil aktif komparatör (irbesartan) ile karşılaştırma yapmıştır ve Sparsentan lehine anlamlı fark göstermiştir.",
-        "E": "YANLIS — Sparsentan diyaliz hastalarına özgü değildir; proteinürik IgAN hastalarında genel kullanım için onaylıdır."
+        "A": "YANLIŞ — Sparsentan AT1'e ek olarak ETA'yı da bloke eder; bu onu irbesartandan (yalnız AT1 antagonisti) mekanistik olarak ayırır ve PROTECT'te irbesartan aktif komparatör olarak kullanılmıştır.",
+        "B": "DOĞRU — İkili ETA+AT1 antagonisti; PROTECT'te irbesartana kıyasla proteinüride çok daha fazla düşüş (-%42.8'e karşı -%4.4) ve daha yavaş eGFR kaybı (fark 1.1 mL/dk/1.73 m²/yıl).",
+        "C": "YANLIŞ — Sparsentan kompleman sistemini hedeflemez; bu, İptacopan/Avacopan gibi ayrı bir sınıfın mekanizmasıdır.",
+        "D": "YANLIŞ — PROTECT, plasebo değil aktif komparatör (irbesartan) ile karşılaştırma yapmıştır ve proteinüri ile eGFR eğiminde sparsentan lehine anlamlı fark göstermiştir. (Kayıt, böbrek yetmezliği bileşik sonlanımındaki %9-%13 farkının anlamlı olmadığını ekler.)",
+        "E": "YANLIŞ — Sparsentan diyaliz hastalarına özgü değildir; proteinürik IgAN hastalarında genel kullanım için onaylıdır."
       },
       "etiketler": [
         "Sparsentan",
@@ -212,7 +242,12 @@
         "Dual Blokaj"
       ],
       "zorluk": "zor",
-      "kaynak": "Heerspink et al. Lancet 2023 (PROTECT); Rovin et al. Kidney Int 2023"
+      "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+        "yontem": "Sparsentan'in ikili ETA+AT1 antagonizmasi ve PROTECT verisi kayittan dogrulandi; '%40 daha fazla dusus' ve 'hizlandirilmis onay' kayitta YOK. Kaydin kendi sayilari yazildi (110. haftada proteinuride -%42.8'e karsi -%4.4, tam remisyon %31'e karsi %11, kronik eGFR egimi -2.7'ye karsi -3.8 mL/dk/1.73 m2/yil, fark 1.1 [%95 GA 0.1-2.1]; bobrek yetmezligi bilesik sonlanimindaki %9-%13 farki ISTATISTIKSEL OLARAK ANLAMLI DEGIL). Kayit sparsentan icin FDA onayini 'proteinuriyi azaltma ve bobrek islev kaybini yavaslatma' olarak veriyor."
+      }
     },
     {
       "id": "s8",
@@ -226,13 +261,13 @@
       },
       "dogru": "C",
       "aciklama_kisa": "TRF-Budesonid, ileal Peyer plaklarındaki B hücrelerini lokal baskılayarak Vuruş 1'i (Gd-IgA1 üretimini) hedefler. NefIgArd: 9 ay tedavi + 15 ay ilaçsız izlemde dahi eGFR korunması sürdü (+5.05 mL/dk/1.73m² fark) — kalıcı etki.",
-      "aciklama_detay": "TRF-Budesonid (Nefecon), patogenezin 1. Vuruşuna (Hit 1 — patojenik Gd-IgA1 üretimi) müdahale etmek üzere tasarlanmış hedefe yönelik salınımlı bir formülasyondur; distal ileumdaki Peyer plaklarında yoğunlaşan patojenik B hücrelerini lokal olarak baskılayarak Gd-IgA1 seviyesini düşürür. NefIgArd çalışmasında, 9 aylık tedavinin ardından 15 aylık ilaçsız izlem döneminde DAHİ plaseboya kıyasla eGFR korunması sürdürülmüştür (+5.05 mL/dk/1.73 m² fark) — bu, ilacın yalnızca semptomatik değil, hastalığın kök nedenine (mukozal Gd-IgA1 üretimi) kalıcı bir etki gösterdiğini destekler. Özellikle aktif karaciğer ilk geçiş (first-pass) metabolizması sayesinde ilaç büyük ölçüde lokal etki gösterir ve sistemik glukokortikoid yan etkilerinden büyük ölçüde kaçınılır — bu, FDA onayının önemli bir gerekçesidir.",
+      "aciklama_detay": "TRF-Budesonid (Nefecon), patogenezin 1. Vuruşuna (Hit 1 — patojenik Gd-IgA1 üretimi) müdahale etmek üzere tasarlanmış hedefe yönelik salınımlı bir formülasyondur; distal ileumdaki Peyer plaklarında yoğunlaşan patojenik B hücrelerini lokal olarak baskılayarak Gd-IgA1 seviyesini düşürür. NefIgArd çalışmasında, 9 aylık tedavinin ardından 15 aylık ilaçsız izlem döneminde DAHİ plaseboya kıyasla eGFR korunması sürdürülmüştür (+5.05 mL/dk/1.73 m² fark) — bu, ilacın yalnızca semptomatik değil, hastalığın kök nedenine (mukozal Gd-IgA1 üretimi) kalıcı bir etki gösterdiğini destekler. Çalışmanın kayıttaki ayrıntıları: 364 hasta, eGFR ≥35 ile ≤90 mL/dk/1.73 m², üç ay optimize ACE inhibitörü ve/veya ARB tedavisine karşın süren proteinüri; başlangıçta ortanca UPCR 1.26 g/g ve eGFR 55 mL/dk/1.73 m²; 9 ay boyunca 16 mg/gün TRF-budesonid ya da plasebo. İki yıllık zaman ağırlıklı ortalama eGFR'de 5.05 mL/dk/1.73 m² fark (p<0.0001) ölçülmüştür.\n\nKaydın kendi şerhleri: (1) TRF-budesonid'in yararlı etkisini distal ileumdaki Peyer plakları üzerindeki YEREL etkiyle gösterdiği hipotezi KANITLANMAMIŞTIR; (2) bu faz 3 çalışmanın sınırlarından biri, randomizasyon anında hastaların Oxford MEST-C skoruna göre tabakalandırılmamış olmasıdır; (3) TRF-budesonid kolunda plaseboya kıyasla daha sık görülen bazı yan etkiler, sistemik bir glukokortikoid etkisine işaret edebilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tam tersine, ilk geçiş metabolizması sistemik maruziyeti AZALTIR (lokal etki); ve etkisi ilaç kesildikten sonra da (15 ay) sürmüştür.",
-        "B": "YANLIS — Mekanizma Vuruş 1'e (mukozal IgA üretimine) yöneliktir, Vuruş 4'e (glomerüler birikime) değil; mesangiyal hücreleri doğrudan hedeflemez.",
-        "C": "DOGRU — Lokal ileal B hücre baskısı → Vuruş 1 hedeflemesi; NefIgArd'da ilaçsız izlemde dahi eGFR korunması sürdü.",
-        "D": "YANLIS— Aktif ilk geçiş metabolizması SİSTEMİK glukokortikoid yan etkilerinden KAÇINILMASINI sağlar, aynı profili taşımaz.",
-        "E": "YANLIS — NefIgArd, TRF-Budesonid'in plaseboya üstünlüğünü açıkça göstermiştir; bu FDA onayının temelidir."
+        "A": "YANLIŞ — Tam tersine, ilk geçiş metabolizması sistemik maruziyeti AZALTIR (lokal etki); ve etkisi ilaç kesildikten sonra da (15 ay) sürmüştür.",
+        "B": "YANLIŞ — Mekanizma Vuruş 1'e (mukozal IgA üretimine) yöneliktir, Vuruş 4'e (glomerüler birikime) değil; mesangiyal hücreleri doğrudan hedeflemez.",
+        "C": "DOĞRU — Lokal ileal B hücre baskısı → Vuruş 1 hedeflemesi; NefIgArd'da ilaçsız izlemde dahi eGFR korunması sürdü.",
+        "D": "YANLIŞ — Hedefe yönelik salınım + ilk geçiş metabolizması sistemik maruziyeti azaltmak üzere tasarlanmıştır; aynı yan etki profilini taşıdığı kayıtta söylenmez. (Kayıt yine de TRF-budesonid kolunda bazı yan etkilerin daha sık olduğunu ve bunun sistemik bir glukokortikoid etkisine işaret edebileceğini belirtir.)",
+        "E": "YANLIŞ — NefIgArd, TRF-Budesonid'in plaseboya üstünlüğünü açıkça göstermiştir; bu FDA onayının temelidir."
       },
       "etiketler": [
         "TRF-Budesonid",
@@ -242,27 +277,32 @@
         "Mukozal İmmünite"
       ],
       "zorluk": "orta",
-      "kaynak": "Lafayette et al. Lancet 2023 (NefIgArd); Barratt et al. Kidney Int Rep 2023"
+      "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Cheung CK & Barratt J. The Rapidly Changing Treatment Landscape of IgA Nephropathy. Semin Nephrol 2025;44:151573",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Cheung CK & Barratt J. The Rapidly Changing Treatment Landscape of IgA Nephropathy. Semin Nephrol 2025;44:151573",
+        "yontem": "Nefecon'un ileal Peyer plaklarini hedefleyen mekanizmasi ve NefIgArd verisi kayitlardan dogrulandi: 364 hasta, eGFR 35-90, baslangic UPCR 1.26 g/g, 16 mg/gun 9 ay + 2 yillik izlem, iki yillik zaman agirlikli eGFR'de 5.05 mL/dk/1.73 m2 fark (p<0.0001). Kaydin serhi de eklendi: ilacin etkisini ileumdaki yerel etkiyle gosterdigi varsayimi KANITLANMAMISTIR."
+      }
     },
     {
       "id": "s9",
       "metin": "IgA nefropatili yüksek riskli bir hastada sistemik kortikosteroid tedavisi tartışılıyor. Klinisyen TESTING ve STOP-IgAN çalışmalarının sonuçlarını gözden geçiriyor.\n\nBu iki çalışmanın ortaya koyduğu temel mesaj hangisidir?",
       "secenekler": {
         "A": "Her iki çalışma da sistemik kortikosteroidlerin güvenli ve yan etkisiz olduğunu, tüm yüksek riskli IgAN hastalarında rutin olarak kullanılması gerektiğini göstermiştir.",
-        "B": "TESTING, oral metilprednizolonun böbrek sağkalımını iyileştirdiğini gösterse de ciddi enfeksiyonlar (Pneumocystis jirovecii dahil) ve ölümcül yan etkiler nedeniyle çalışmaya ara verilmiştir; STOP-IgAN ise immünsüpresyonun uzun dönemde destekleyici bakıma kıyasla net fayda sağlamadığını ve toksisitenin ağır bastığını göstermiştir — bu nedenle sistemik steroid kullanımı ciddi soru işaretleri taşır.",
+        "B": "TESTING, yüksek doz oral metilprednizolonun (0.6-0.8 mg/kg/gün) böbrek sonlanımını iyileştirdiğini gösterse de çoğu ciddi enfeksiyon olmak üzere ciddi yan etki fazlalığı nedeniyle erken sonlandırılmış, protokol azaltılmış dozla (0.4 mg/kg/gün) ve Pneumocystis profilaksisiyle revize edilmiştir; STOP-IgAN ise immünsüpresyonun uzun dönemde destekleyici bakıma kıyasla net fayda sağlamadığını ve toksisitenin ağır bastığını göstermiştir — bu nedenle sistemik steroid kullanımı ciddi soru işaretleri taşır.",
         "C": "STOP-IgAN, immünsüpresyonun tüm hastalarda dramatik fayda sağladığını ve toksisitenin ihmal edilebilir olduğunu göstermiştir.",
         "D": "TESTING çalışması hiçbir yan etki bildirmeden tamamlanmış ve steroidin rutin ilk basamak tedavi olmasını önermiştir.",
         "E": "Bu iki çalışma yalnızca pediatrik IgAN hastalarında yürütülmüştür, erişkin pratiği için geçerli değildir."
       },
       "dogru": "B",
-      "aciklama_kisa": "TESTING: metilprednizolon böbrek sağkalımını iyileştirdi AMA ciddi enfeksiyon/ölüm riski nedeniyle ara verildi. STOP-IgAN: immünsüpresyon uzun dönemde net fayda göstermedi, toksisite ağır bastı. İkisi de sistemik steroid kullanımını sorgulatan sonuçlar.",
-      "aciklama_detay": "TESTING çalışması, oral metilprednizolonun yüksek riskli IgAN hastalarında böbrek sağkalımını iyileştirdiğini göstermiştir; ancak çalışma, ciddi enfeksiyonlara (Pneumocystis jirovecii pnömonisi dahil) ve ölümcül yan etkilere yol açması nedeniyle ERKEN SONLANDIRILMIŞ (ara verilmiş), ardından düşük doz steroid rejimi ve enfeksiyon profilaksisi (örn. PCP profilaksisi) kullanılarak revize edilmiş protokolle devam edilmiştir. STOP-IgAN çalışması ise immünsüpresif tedavinin (steroid ± siklofosfamid/azatioprin) uzun dönemde yalnızca optimize destekleyici bakıma (RAS blokajı vb.) kıyasla eGFR korunmasında net bir fayda sağlamadığını, buna karşın toksisitenin (enfeksiyon, metabolik yan etkiler) belirgin şekilde ağır bastığını göstermiştir. Bu iki çalışma birlikte, sistemik kortikosteroid kullanımının IgAN'de rutin, sorgusuz bir yaklaşım olamayacağını, risk-fayda dengesinin dikkatle değerlendirilmesi gerektiğini ortaya koymuş ve modern tedavi paradigmasının hedefe yönelik, daha az toksik ajanlara (TRF-Budesonid, SGLT2i, endotelin blokerleri, B hücre/kompleman inhibitörleri) kaymasına zemin hazırlamıştır.",
+      "aciklama_kisa": "TESTING: yüksek doz metilprednizolon (0.6-0.8 mg/kg/gün) böbrek sonlanımını iyileştirdi AMA çoğu ciddi enfeksiyon olmak üzere ciddi yan etki fazlalığı nedeniyle erken sonlandırıldı; protokol 0.4 mg/kg/gün + ilk 3 ay Pneumocystis profilaksisiyle revize edildi. STOP-IgAN: 10. yılda ESKD ve >%40 eGFR kaybında anlamlı fark yok, immünsüpresyon kolunda bozulmuş glukoz toleransı ve kilo artışı daha sık.",
+      "aciklama_detay": "TESTING çalışması (kayıttaki sayılarla): eGFR 20-120 mL/dk/1.73 m² ve en az üç aylık destekleyici tedaviye karşın ≥1 g/gün proteinürisi olan 262 hastada yüksek doz oral glukokortikoid, destekleyici tedavi ile karşılaştırılmıştır; başlangıçta ortalama eGFR 59.4 mL/dk/1.73 m², ortalama proteinüri 2.40 g/gün. Hastalar iki ay boyunca oral metilprednizolon (0.6-0.8 mg/kg/gün) ya da plasebo, ardından aylık azaltımla toplam altı-sekiz ay tedavi almıştır. Çalışma, ara analizde metilprednizolon kolunda ciddi yan etki (ÇOĞU CİDDİ ENFEKSİYON) fazlalığı görülmesi üzerine erken sonlandırılmıştır.\n\nBağımsız veri izleme komitesinin güvenlilik uyarısı sonrasında protokol revize edilmiş: 241 ek hasta azaltılmış doz oral metilprednizolon (0.4 mg/kg/gün, maksimum 32 mg/gün) ya da plasebo almak üzere alınmış ve özgün yüksek doz kohortu dahil tüm katılımcıların izlemi sürdürülmüştür (toplam 503 hasta). Sonraki tüm katılımcılar tedavi döneminin ilk ÜÇ AYINDA Pneumocystis pnömonisi için antibiyotik profilaksisi almıştır. Ortalama 4.2 yılda birincil sonlanım glukokortikoid kolunda daha az hastada görülmüştür (%29'a karşı %43).\n\nSTOP-IgAN çalışması: eGFR ≥30 mL/dk/1.73 m² ve altı aylık destekleyici tedaviye (ACE inhibitörü ve/veya ARB, hedef kan basıncı <125/75 mmHg) karşın 0.75-3.5 g/gün proteinürisi olan 162 hasta, yalnız destekleyici bakım ya da immünsüpresyon + destekleyici bakıma randomize edilmiştir (başlangıçta ortalama eGFR 57 mL/dk/1.73 m², proteinüri 1.6 g/gün). İmmünsüpresyon alan hastalarda bozulmuş glukoz toleransı ve kilo artışı daha sık görülmüş; 10 yıllık izlemde ESKD ya da >%40 eGFR kaybı oranlarında gruplar arasında anlamlı fark saptanmamıştır.\n\nKayıt, günde ≥20 mg prednizon eşdeğeri bir doz bir ay veya daha uzun süre alacak TÜM hastalara Pneumocystis jirovecii pnömonisi profilaksisi verildiğini belirtir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tam tersine, her iki çalışma da ciddi güvenlik endişeleri ve/veya yetersiz net fayda ortaya koymuştur.",
-        "B": "DOGRU — TESTING: fayda + ciddi toksisite (ara verildi); STOP-IgAN: net fayda yok + toksisite baskın.",
-        "C": "YANLIS — STOP-IgAN tam tersine immünsüpresyonun net fayda sağlamadığını ve toksisitenin ağır bastığını göstermiştir.",
-        "D": "YANLIS — TESTING ciddi yan etkiler (enfeksiyon, ölüm) nedeniyle ara verilmiştir; sorunsuz tamamlanmamıştır.",
-        "E": "YANLIS — Her iki çalışma da esas olarak erişkin IgAN popülasyonunda yürütülmüştür."
+        "A": "YANLIŞ — Tam tersine, her iki çalışma da ciddi güvenlik endişeleri ve/veya yetersiz net fayda ortaya koymuştur.",
+        "B": "DOĞRU — TESTING: sonlanımda fayda, ancak çoğu ciddi enfeksiyon olmak üzere yan etki fazlalığı nedeniyle erken sonlandırma ve azaltılmış dozla revizyon; STOP-IgAN: 10. yılda anlamlı fayda yok, immünsüpresyon kolunda metabolik toksisite daha sık.",
+        "C": "YANLIŞ — STOP-IgAN tam tersine immünsüpresyonun net fayda sağlamadığını ve toksisitenin ağır bastığını göstermiştir.",
+        "D": "YANLIŞ — TESTING, çoğu ciddi enfeksiyon olmak üzere ciddi yan etki fazlalığı nedeniyle erken sonlandırılmış ve azaltılmış dozla revize edilmiştir; sorunsuz tamamlanmamıştır.",
+        "E": "YANLIŞ — Her iki çalışma da esas olarak erişkin IgAN popülasyonunda yürütülmüştür."
       },
       "etiketler": [
         "TESTING Çalışması",
@@ -272,7 +312,12 @@
         "Toksisite"
       ],
       "zorluk": "orta",
-      "kaynak": "Lv et al. JAMA 2017 (TESTING); Rauen et al. N Engl J Med 2015 (STOP-IgAN)"
+      "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+        "yontem": "TESTING ve STOP-IgAN kayittan dogrulandi. Sorudaki iki sayi/iddia kayitla uyusmuyordu: TESTING'in dozu 0.6-0.8 mg/kg/gun (tek bir '0.8' degil) ve erken sonlandirma gerekcesi 'cogu ciddi ENFEKSIYON olmak uzere ciddi yan etki fazlaligi' — kayit TESTING olaylari arasinda Pneumocystis jirovecii'yi ADLANDIRMAZ; PCP profilaksisi revize protokolde ilk 3 ay icin eklenmistir. Kaydin sayilari yazildi (revize doz 0.4 mg/kg/gun, maks 32 mg; toplam 503 hasta; ortalama 4.2 yilda birincil sonlanim %29'a karsi %43). STOP-IgAN: 162 hasta, proteinuri 0.75-3.5 g/gun, 10. yilda ESKD ve >%40 eGFR kaybinda anlamli fark YOK, immunsupresyon kolunda bozulmus glukoz toleransi ve kilo artisi daha sik."
+      }
     },
     {
       "id": "s10",
@@ -280,19 +325,19 @@
       "secenekler": {
         "A": "APRIL/BAFF inhibitörleri (Sibeprenlimab, Zigakibart, Atacicept) — Gd-IgA1 üreten hücrelerin sağkalım sinyallerini keser.",
         "B": "Anti-CD38 ajanlar (Felzartamab, Mezagitamab) — uzun ömürlü plazma hücrelerini doğrudan hedefleyip tüketerek otoantikor üretimini kaynağından durdurur.",
-        "C": "Kompleman yolu blokerleri (İptacopan — Faktör B, Avacopan — C5aR, Narsoplimab — MASP-2) — alternatif ve lektin yolakları baskılayarak inflamasyonu azaltır.",
+        "C": "Kompleman yolu blokerleri (İptacopan — Faktör B, Avacopan — C5 reseptörü, Narsoplimab — MASP-2) — alternatif ve lektin yolakları baskılayarak inflamasyonu azaltır.",
         "D": "Her üç sınıf da aynı moleküler hedefi (Gd-IgA1'in kendisini) doğrudan nötralize eder, aralarında mekanistik fark yoktur.",
         "E": "İptacopan, APPLAUSE-IgAN çalışması sonucunda onay almış bir Faktör B inhibitörüdür."
       },
       "dogru": "D",
       "aciklama_kisa": "Üç sınıfın hedefleri FARKLIDIR: APRIL/BAFF inhibitörleri patojenik hücrelerin sağkalım sinyalini keser, anti-CD38 doğrudan plazma hücrelerini tüketir, kompleman blokerleri alternatif/lektin yolağı inflamasyonunu baskılar — hiçbiri Gd-IgA1'in kendisini doğrudan nötralize etmez.",
-      "aciklama_detay": "Yeni nesil IgAN ajanları farklı patogenez basamaklarını hedefler: (1) APRIL/BAFF inhibitörleri (Sibeprenlimab, Zigakibart/BION-1301 — spesifik APRIL blokerleri; Atacicept, Telitacicept, Povetacicept — hem APRIL hem BAFF blokerleri), bu sitokinleri engelleyerek Gd-IgA1 üreten patojenik plazma hücrelerinin SAĞKALIM SİNYALİNİ keser — hücreler yaşayamaz hale gelir. (2) Anti-CD38 ajanlar (Felzartamab, Mezagitamab), uzun ömürlü plazma hücrelerini yüzey CD38 antijeni üzerinden DOĞRUDAN hedefleyip tüketerek otoantikor üretimini kaynağından durdurur. (3) Kompleman yolu blokerleri (İptacopan — Faktör B inhibitörü, APPLAUSE-IgAN çalışmasıyla onaylı; Avacopan — C5aR antagonisti; Ravulizumab — terminal yol inhibitörü; Narsoplimab — Lektin/MASP-2 inhibitörü), Vuruş 4'teki kompleman aracılı glomerüler hasarı ve inflamasyonu baskılar. Üç sınıf da FARKLI moleküler hedeflere sahiptir ve hiçbiri Gd-IgA1 molekülünün kendisini doğrudan nötralize etmez — D seçeneği bu nedenle yanlıştır.",
+      "aciklama_detay": "Yeni nesil IgAN ajanları farklı patogenez basamaklarını hedefler: (1) APRIL/BAFF inhibitörleri (Sibeprenlimab, Zigakibart/BION-1301 — spesifik APRIL blokerleri; Atacicept, Telitacicept, Povetacicept — hem APRIL hem BAFF blokerleri), bu sitokinleri engelleyerek Gd-IgA1 üreten patojenik plazma hücrelerinin SAĞKALIM SİNYALİNİ keser — hücreler yaşayamaz hale gelir. (2) Anti-CD38 ajanlar (Felzartamab, Mezagitamab), uzun ömürlü plazma hücrelerini yüzey CD38 antijeni üzerinden DOĞRUDAN hedefleyip tüketerek otoantikor üretimini kaynağından durdurur. (3) Kompleman yolu blokerleri Vuruş 4'teki kompleman aracılı glomerüler hasarı ve inflamasyonu baskılar: İptacopan, alternatif yolağı inhibe eden oral bir kompleman faktör B inhibitörüdür ve APPLAUSE-IgAN faz 3 çalışmasının ara analizine dayanarak hızlı ilerleme riski taşıyan (UPCR ≥1.5 g/g) IgAN hastalarında proteinüriyi azaltmak üzere FDA'dan HIZLANDIRILMIŞ onay almıştır — böbrek işlev kaybını yavaşlatıp yavaşlatmadığı henüz bilinmemektedir. Avacopan C5 reseptörünü, ravulizumab C5'i, narsoplimab ise lektin yolağının MASP-2 enzimini hedefler; narsoplimabın faz 3 çalışması (ARTEMIS-IGAN) sponsor tarafından etkisizlik nedeniyle SONLANDIRILMIŞTIR. Anti-CD38 ajanlardan felzartamab faz 2'de değerlendirilmiş, mezagitamab çalışması sürmektedir. Üç sınıf da FARKLI moleküler hedeflere sahiptir ve hiçbiri Gd-IgA1 molekülünün kendisini doğrudan nötralize etmez — D seçeneği bu nedenle yanlıştır.",
       "secenekAciklamalari": {
         "A": "DOĞRU eşleştirme — yanlış DEĞİL. APRIL/BAFF inhibitörleri sağkalım sinyalini keser.",
         "B": "DOĞRU eşleştirme — yanlış DEĞİL. Anti-CD38 doğrudan plazma hücresi tüketimi yapar.",
         "C": "DOĞRU eşleştirme — yanlış DEĞİL. Kompleman blokerleri alternatif/lektin yolağını hedefler.",
         "D": "YANLIŞ EŞLEŞTİRME — bu DOĞRU CEVAP. Üç sınıfın hedefleri birbirinden farklıdır; hiçbiri Gd-IgA1'i doğrudan nötralize etmez.",
-        "E": "DOĞRU eşleştirme — yanlış DEĞİL. İptacopan gerçekten APPLAUSE-IgAN çalışmasıyla onay almış bir Faktör B inhibitörüdür."
+        "E": "DOĞRU eşleştirme — yanlış DEĞİL. İptacopan gerçekten bir kompleman faktör B inhibitörüdür ve APPLAUSE-IgAN faz 3 çalışmasının ara analizine dayanarak (UPCR ≥1.5 g/g) FDA'dan hızlandırılmış onay almıştır."
       },
       "etiketler": [
         "APRIL/BAFF İnhibitörleri",
@@ -302,7 +347,12 @@
         "Yeni Nesil Tedaviler"
       ],
       "zorluk": "zor",
-      "kaynak": "Barratt et al. Kidney Int 2024; Mathur et al. J Am Soc Nephrol 2024 (APPLAUSE-IgAN)"
+      "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923 · Cheung CK & Barratt J. The Rapidly Changing Treatment Landscape of IgA Nephropathy. Semin Nephrol 2025;44:151573",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923 · Cheung CK & Barratt J. The Rapidly Changing Treatment Landscape of IgA Nephropathy. Semin Nephrol 2025;44:151573",
+        "yontem": "Uc sinifin hedefleri ve ornek ajanlari kayitlardan dogrulandi: iptacopan = oral kompleman faktor B inhibitoru, APPLAUSE-IgAN faz 3 ara analizine dayanarak (UPCR ≥1.5 g/g) FDA hizlandirilmis onayi; avacopan tabloda C5 RESEPTORU altinda; narsoplimab MASP-2 (ANCAK faz 3 ARTEMIS-IGAN sponsor tarafindan etkisizlik nedeniyle SONLANDIRILDI — bu serh eklendi); felzartamab faz 2, mezagitamab calismasi suruyor; sibeprenlimab APRIL, atacicept/telitacicept/povetacicept APRIL+BAFF."
+      }
     },
     {
       "id": "s11",
@@ -315,48 +365,60 @@
         "E": "Hit 4 (4. Vuruş): Dolaşan immün komplekslerin mesangiumda birikmesi; öncelikli olarak Klasik Yolak aktivasyonu (C1q birikimi) üzerinden glomerüler inflamasyon yaratır ve C3 birikimi görülmez."
       },
       "dogru": "E",
-      "aciklama_kisa": "Klasik kompleman yolağının spesifik göstergesi olan C1q birikimi IgAN vakalarının büyük çoğunluğunda negatiftir veya hafiftir. Buna karşın, böbrek biyopsilerinin %90'ından fazlasında mesangiumda IgA ile birlikte C3 birikimi saptanır.",
-      "aciklama_detay": "IgA nefropatisinin Hit 4 (4. Vuruş) basamağında glomerüler hasarı tetikleyen ana kompleman yolları Alternatif Yolak ve Lektin Yolağıdır. Klasik kompleman yolağının spesifik göstergesi olan C1q birikimi IgAN vakalarının büyük çoğunluğunda negatiftir veya hafiftir. Buna karşın, böbrek biyopsilerinin %90'ından fazlasında mesangiumda IgA ile birlikte C3 birikimi saptanır. Bu nedenle Classic pathway / C1q baskınlığı ifadesi ve C3 birikiminin görülmediği iddiası tamamen yanlıştır.",
+      "aciklama_kisa": "Klasik kompleman yolağının göstergesi olan C1q, kayıtta IgAN'de 'neredeyse her zaman YOK' olarak tanımlanır. Buna karşın, böbrek biyopsilerinin %90'ından fazlasında mesangiumda IgA ile birlikte C3 birikimi saptanır.",
+      "aciklama_detay": "IgA nefropatisinin Hit 4 (4. Vuruş) basamağında glomerüler hasarı tetikleyen ana kompleman yolları Alternatif Yolak ve Lektin Yolağıdır. Klasik kompleman yolağının göstergesi olan C1q, kayıtta IgAN'de 'neredeyse her zaman YOK' olarak tanımlanır — bu da kompleman aktivasyonunun alternatif ve/veya lektin yolağı üzerinden olduğunu ima eder. (Belirgin C1q birikimi, mesangiyal IgA birikimi de gösterebilen lupus nefritinin ayırıcı özelliğidir.) Buna karşın, böbrek biyopsilerinin %90'ından fazlasında mesangiumda IgA ile birlikte C3 birikimi saptanır. Bu nedenle Classic pathway / C1q baskınlığı ifadesi ve C3 birikiminin görülmediği iddiası tamamen yanlıştır.",
       "secenekAciklamalari": {
-        "A": "DOGRU ifade — Hit 1, barsak ilişkili lenfoid dokuda (GALT) Toll-like reseptörlerin (TLR) aktivasyonu ve BAFF (B-cell activating factor) ile APRIL (A proliferation-inducing ligand) aşırı salınımı sonucu B hücrelerinin sınıf değişimi yapması ve menteşe (hinge) O-glikan zincirlerinde galaktoz eksikliği olan Gd-IgA1 üretmesi sürecidir.",
-        "B": "DOGRU ifade — Hit 2, galaktozu eksik menteşe bölgesinde açığa çıkan terminal N-asetilgalaktozamin (GalNAc) artıklarının vücut tarafından \"yabancı antijen\" olarak algılanarak bunlara karşı spesifik IgG (veya IgA) otoantikorlarının oluşturulmasıdır.",
-        "C": "DOGRU ifade — Hit 3, Gd-IgA1 antijenleri ile anti-Gd-IgA1 otoantikorlarının birleşerek dolaşımda nefrijenik potansiyele sahip immün kompleksler (CIC) meydana getirmesidir.",
-        "D": "DOGRU ifade — Modern tedavi ajanları patogenezin spesifik basamaklarını hedefler:\n• Nefecon (TRF-budesonid): Distal ileumda Peyer plaklarını hedef alarak lokal B hücre aktivasyonunu baskılar ve Gd-IgA1 sentezini (Hit 1) azaltır.\n• Sibeprenlimab / Zigakibart: Monoklonal anti-APRIL antikorlarıdır.\n• Atacicept / Telitacicept: TACI-Fc füzyon proteinleri olup hem BAFF hem APRIL sinyallerini bloke ederek patojenik B/plazma hücresi sağkalımını durdurur.\n• İptacopan: Alternatif kompleman yolağındaki Faktör B'yi inhibe ederek Hit 4 inflamasyonunu engeller.",
-        "E": "YANLIS ifade (doğru yanıt) — Klasik kompleman yolağının spesifik göstergesi olan C1q birikimi IgAN vakalarının büyük çoğunluğunda negatiftir veya hafiftir. Buna karşın, böbrek biyopsilerinin %90'ından fazlasında mesangiumda IgA ile birlikte C3 birikimi saptanır."
+        "A": "DOĞRU ifade — Hit 1, barsak ilişkili lenfoid dokuda (GALT) Toll-like reseptörlerin (TLR) aktivasyonu ve BAFF (B-cell activating factor) ile APRIL (A proliferation-inducing ligand) aşırı salınımı sonucu B hücrelerinin sınıf değişimi yapması ve menteşe (hinge) O-glikan zincirlerinde galaktoz eksikliği olan Gd-IgA1 üretmesi sürecidir.",
+        "B": "DOĞRU ifade — Hit 2, galaktozu eksik menteşe bölgesinde açığa çıkan terminal N-asetilgalaktozamin (GalNAc) artıklarının vücut tarafından \"yabancı antijen\" olarak algılanarak bunlara karşı spesifik IgG (veya IgA) otoantikorlarının oluşturulmasıdır.",
+        "C": "DOĞRU ifade — Hit 3, Gd-IgA1 antijenleri ile anti-Gd-IgA1 otoantikorlarının birleşerek dolaşımda nefrijenik potansiyele sahip immün kompleksler (CIC) meydana getirmesidir.",
+        "D": "DOĞRU ifade — Modern tedavi ajanları patogenezin spesifik basamaklarını hedefler:\n• Nefecon (TRF-budesonid): Distal ileumda Peyer plaklarını hedef alarak lokal B hücre aktivasyonunu baskılar ve Gd-IgA1 sentezini (Hit 1) azaltır.\n• Sibeprenlimab / Zigakibart: Monoklonal anti-APRIL antikorlarıdır.\n• Atacicept / Telitacicept: TACI-Fc füzyon proteinleri olup hem BAFF hem APRIL sinyallerini bloke ederek patojenik B/plazma hücresi sağkalımını durdurur.\n• İptacopan: Alternatif kompleman yolağındaki Faktör B'yi inhibe ederek Hit 4 inflamasyonunu engeller.",
+        "E": "YANLIŞ ifade (doğru yanıt) — Klasik kompleman yolağının göstergesi olan C1q, kayıtta IgAN'de 'neredeyse her zaman YOK' olarak tanımlanır. Buna karşın, böbrek biyopsilerinin %90'ından fazlasında mesangiumda IgA ile birlikte C3 birikimi saptanır."
       },
       "etiketler": [
         "Moleküler Patogenez",
         "Dört Vuruş Hipotezi",
         "Hücresel Hedefler"
       ],
-      "zorluk": "zor"
+      "zorluk": "zor",
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026) · Cheung CK & Barratt J, UpToDate — IgA nephropathy: Pathogenesis (konu son guncelleme 5 Subat 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026) · Cheung CK & Barratt J, UpToDate — IgA nephropathy: Pathogenesis (konu son guncelleme 5 Subat 2025)",
+        "yontem": "Kayit birebir: 'Glomerular deposition of complement component C3 is found in over 90 percent of cases. C1q is almost always absent, implying that complement is activated via the alternative and/or lectin pathways.' Lupus nefritinde belirgin C1q birikimi ayrimi da kayittan alindi. 'Negatif veya hafif' ifadesi kaydin kendi sozcukleriyle ('neredeyse her zaman yok') degistirildi."
+      }
     },
     {
       "id": "s12",
       "metin": "Persistan mikroskopik hematüri ve 1.8 g/gün proteinürisi bulunan 30 yaşındaki kadın hastaya yapılan böbrek biyopsisinde ışık mikroskopisinde şu bulgular saptanmıştır:\n• Glomerüllerin %65'inde mesangiyal matriks ve hücre artışı (mesangiyal alanda >4 hücre/alan).\n• Glomerüler kapiller lümenlerde endokapillar tıkanmaya yol açan hücresel proliferasyon (3 glomerülde).\n• Glomerüler yumağın %30'unu tutan segmental skleroz ve Bowman kapsülüne yapışıklık.\n• Tübüler atrofi ve interstisyel fibrozis alanı korteksin %15'ini kapsamaktadır.\n• Biyopsi kesitlerindeki glomerüllerin %30'unda hücresel/fibroselüler kresent (yarımay) izlenmiştir.\n\nHastanın Oxford MEST-C skorlaması ve lezyonların prognostik değerleri ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
       "secenekler": {
-        "A": "Hastanın MEST-C skoru M1, E1, S1, T0, C2 olarak derecelendirilir ve T skoru (Tübülointerstisyel fibrozis) renal kitle kaybını ve SDBY gidişatını öngörmede çoklu değişkenli analizlerde en güçlü ve tutarlı bağımsız faktördür.",
-        "B": "E1 (Endokapiller proliferasyon) varlığı, immünsüpresif tedavi alsa da almasa da böbrek yetmezliğine gidişte her koşulda T skoru kadar geri dönüşsüz kronik skarı temsil eder.",
-        "C": "C2 skoru (%25'ten fazla glomerülde kresent), hastaya aktif immünsüpresif tedavi verilmesi durumunda prognoz üzerindeki olumsuz etkisini tamamen kaybeder.",
+        "A": "Hastanın MEST-C skoru M1, E1, S1, T0, C2 olarak derecelendirilir; kaydın 'aktif lezyon' saydığı bulgular (M1, E1, C1 veya C2 skorları ya da podosit hipertrofisi gösteren S1 lezyonu) destekleyici bakıma karşın proteinürisi ve hematürisi süren bu hastada immünsüpresif tedavi lehine değerlendirilir.",
+        "B": "Kortikal alanın %15'i tübüler atrofi/interstisyel fibrozis ile tutulduğu için T1 skoru verilir.",
+        "C": "Kresentler glomerüllerin %30'unda bulunduğu için C1 skoru verilir; C2 ancak glomerüllerin yarısından fazlasında kresent varsa verilir.",
         "D": "KDIGO 2021/2025 Kılavuzları, Oxford MEST-C skorunun tek başına immünsüpresif tedavi başlanması kararı için prospektif klinik çalışmalarda doğrulanmış ana yönlendirici ölçüt olduğunu bildirmektedir.",
         "E": "S1 (Segmental glomerüloskleroz) lezyonu biyopsilerde tamamen homojendir; podosit hipertrofisi veya \"tip lesion\" varlığı immünsüpresif yanıtı değiştirmeyen pasif bir bulgudur."
       },
       "dogru": "A",
-      "aciklama_kisa": "Literatürde ve meta-analizlerde böbrek fonksiyonlarının kaybı (eGFR'de %50 düşüş veya ESKD) ile en tutarlı ve en güçlü bağımsız korelasyon gösteren MEST-C parametresi T skorudur (Tübülointerstisyel fibrozis ve atrofi).",
-      "aciklama_detay": "Skorlama Değerlendirmesi:\n• Mesangiyal proliferasyon >%50 glomerülde olduğu için M1.\n• Kapiller lümeni daraltan hücresel proliferasyon mevcut olduğu için E1.\n• Segmental skleroz / kapsüler yapışıklık olduğu için S1.\n• Tübülointerstisyel fibrozis/atrofi <%25 olduğu için T0.\n• Kresent varlığı glomerüllerin %30'unda (>%25) olduğu için C2.\n\nPrognostik Güç: Literatürde ve meta-analizlerde böbrek fonksiyonlarının kaybı (eGFR'de %50 düşüş veya ESKD) ile en tutarlı ve en güçlü bağımsız korelasyon gösteren MEST-C parametresi T skorudur (Tübülointerstisyel fibrozis ve atrofi).",
+      "aciklama_kisa": "Skorlama: mesangiyal hiperselülarite M1, endokapiller hiperselülarite E1, segmental skleroz S1, kortikal fibrozis %15 olduğu için T0 (%0-25), kresent %30 olduğu için C2 (≥%25). Kayıt bu aktif lezyonları (M1, E1, C1/C2, podosit hipertrofili S1) immünsüpresyon kararında destekleyici bakıma karşın süren proteinüri ve hematüriyle birlikte değerlendirir — ama skorun tek başına tedavi seçimi için kullanılamayacağını da belirtir.",
+      "aciklama_detay": "Skorlama değerlendirmesi (kayıttaki tanımlarla):\n• Mesangiyal hiperselülarite — glomerüllerin yarısından fazlasında mesangiyal hücre artışı: M1.\n• Endokapiller hiperselülarite — glomerüler kapiller lümenler içinde, lümenleri daraltan hiperselülarite varsa E1.\n• Segmental glomerüloskleroz — glomerüler yumağın herhangi bir bölümü skleroza katılmışsa S1.\n• Tübüler atrofi/interstisyel fibrozis — tutulan kortikal alan %15, yani %0-25 aralığında: T0.\n• Kresentler — hücresel/fibroselüler kresent glomerüllerin %30'unda, yani en az %25'inde: C2.\n\nKaydın klinik kullanımı: Kayıt, 'yakın zamanlı böbrek biyopsisinde bir ya da daha fazla AKTİF lezyon varlığını' (örnek olarak Oxford M1, E1 ya da C1/C2 skorları — özellikle glomerüllerin >%10'unu tutan kresentler — veya podosit hipertrofisi gösteren bir S1 lezyonu) hızlı ilerleme için çok yüksek risk ölçütleri arasında sayar; bu ölçütlerden üç ya da daha fazlası bulunan hastalarda destekleyici bakımla birlikte immünsüpresif tedavi önerilir. Podosit hipertrofisi, kayda göre glukokortikoid yanıtıyla ilişkili aktif bir lezyonu yansıtır gibi görünmektedir.\n\nKaydın sınırı: Oxford MEST-C skoru — Uluslararası IgAN Tahmin Aracı gibi — tek başına hangi tedavinin uygun olduğuna karar vermek ya da belirli bir rejime yanıtı öngörmek için kullanılamaz. Kayıt ayrıca daha kronik lezyonları (daha yüksek S ya da T skorları) olan hastaların immünsüpresif tedaviye yanıt verme olasılığının daha düşük olduğunu belirtir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Literatürde ve meta-analizlerde böbrek fonksiyonlarının kaybı (eGFR'de %50 düşüş veya ESKD) ile en tutarlı ve en güçlü bağımsız korelasyon gösteren MEST-C parametresi T skorudur (Tübülointerstisyel fibrozis ve atrofi).",
-        "B": "YANLIS — E1 (Endokapiller proliferasyon), immünsüpresif tedavi almayan hastalarda kötü prognozla ilişkilidir; ancak immünsüpresif tedavi alan grupta bu olumsuz ilişki ortadan kalkar. Bu durum E1 lezyonunun tedaviye yanıt verebilen, aktif ve geri döndürülebilir (reversible) bir inflamatuar süreç olduğunu gösterir.",
-        "C": "YANLIS — Kresent varlığında C1 skoru (%1-24) tedavi almayanlarda risk yaratırken; C2 skoru (glomerüllerin >%25'inde kresent varlığı), hastanın immünsüpresif tedavi alıp almadığına bakılmaksızın bağımsız bir şekilde kötü böbrek sağkalımını öngörür.",
-        "D": "YANLIS — KDIGO kılavuzları, Oxford MEST-C skorunun veya Uluslararası IgAN Tahmin Aracı'nın prospektif klinik çalışmalarda tedavi kararlarını yönlendirmek amacıyla dizayn edilmediğini belirterek, bu skorların tek başına immünsüpresyon başlama kararı için kullanılmasını açıkça önermemektedir (discourage eder).",
-        "E": "YANLIS — S1 lezyonu alt tiplendirildiğinde, eşlik eden podosit hipertrofisi veya \"tip lesion\" varlığı olan hastaların ciddi podosit hasarına sahip olduğu ve bu hastaların immünsüpresyondan (örneğin glukokortikoidlerden) belirgin yarar gördüğü gösterilmiştir."
+        "A": "DOĞRU — M1, E1, S1, T0 (kortikal fibrozis %15), C2 (kresent %30); kaydın aktif lezyon saydığı bulgular immünsüpresyon lehine değerlendirilir.",
+        "B": "YANLIŞ — Kayıttaki tanıma göre tutulan kortikal alan %0-25 ise T0 verilir; %15 bu aralıktadır. T1 ancak %26-50 için verilir.",
+        "C": "YANLIŞ — Kayıttaki tanıma göre kresent en az %25 glomerülde ise C2 verilir; %30 bu eşiğin üstündedir. 'Yarısından fazla' biçiminde bir eşik kayıtta yoktur.",
+        "D": "YANLIŞ — Kayıt, Oxford MEST-C skorunun — Uluslararası IgAN Tahmin Aracı gibi — tek başına hangi tedavinin uygun olduğuna karar vermek ya da belirli bir rejime yanıtı öngörmek için KULLANILAMAYACAĞINI açıkça belirtir; prospektif olarak doğrulanmış bir tedavi yönlendirme ölçütü değildir.",
+        "E": "YANLIŞ — S1 lezyonu alt tiplendirildiğinde, eşlik eden podosit hipertrofisi veya \"tip lesion\" varlığı olan hastaların ciddi podosit hasarına sahip olduğu ve bu hastaların immünsüpresyondan (örneğin glukokortikoidlerden) belirgin yarar gördüğü gösterilmiştir."
       },
       "etiketler": [
         "Histopatoloji",
         "Oxford MEST-C Skorlaması",
         "Prognostik Göstergeler"
       ],
-      "zorluk": "zor"
+      "zorluk": "zor",
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026) · Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026) · Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026)",
+        "yontem": "Eski dogru yanit 'T skoru en guclu ve tutarli bagimsiz faktordur' iddiasina dayaniyordu; kayit degiskenleri SIRALAMAZ, her birinin klinik verilerden bagimsiz ongoru verdigini soyler. Ayrica @B (E1'in olumsuz iliskisinin immunsupresyonla ortadan kalkmasi) ve @C ('C1 = %1-24') kayitlarda YOK. Dogru harf A korunarak sik A, B ve C kaydin kendi ifadeleri uzerine yeniden kuruldu; @D (skor tek basina tedavi karari icin kullanilamaz) ve @E (S1 + podosit hipertrofisi/tip lezyonu glukokortikoide yanit verir) kayittan dogrulandi."
+      }
     },
     {
       "id": "s13",
@@ -365,78 +427,96 @@
         "A": "İdrar proteinürisi 3.5 g/gün altında olduğu için destekleyici bakım yeterlidir; ek bir spesifik tedavi verilmemeli ve hasta takipten çıkarılmalıdır.",
         "B": "Yüksek doz İntravenöz Siklofosfamid ve Plazmaferez derhal kombine edilmelidir.",
         "C": "TESTING çalışması protokolü gereği, hastaya profilaksi verilmeksizin 1 mg/kg/gün sistemik yüksek doz oral prednizolon başlanmalı ve 6 ay kesintisiz sürdürülmelidir.",
-        "D": "DAPA-CKD ve PROTECT çalışmaları nefron kaybına ikincil süreçleri baskılasa da, immünolojik odaklı riski devam eden bu hastada patojene ve hastalığa spesifik TRF-Budesonid (Nefecon), Sparsentan (DEARA) veya klinik çalışma kapsamında B hücresi/kompleman blokerleri (ör. İptacopan, Sibeprenlimab) tedaviye eklenmelidir.",
+        "D": "DAPA-CKD ve PROTECT çalışmaları nefron kaybına ikincil süreçleri baskılasa da, immünolojik olarak aktif riski devam eden bu hastada (≥1 g/gün süren proteinüri + orta düzeyde süren mikroskopik hematüri + biyopside aktif lezyon olarak M1) hastalığa yönelik tedavi — TRF-Budesonid (Nefecon), Sparsentan (DEARA) ya da sistemik glukokortikoide uygun olmayan hastalarda Sibeprenlimab/İptacopan — tedaviye eklenmelidir.",
         "E": "SGLT2 inhibitörleri IgA nefropatisinde proteinüriyi düşürmediği için Dapagliflozin kesilmeli, yerine Rituksimab monoterapisi başlanmalıdır."
       },
       "dogru": "D",
-      "aciklama_kisa": "Optimal destekleyici bakıma rağmen (3-6 ay süresince) proteinürisi >0.75 - 1 g/gün seyreden ve eGFR kaybı riski taşıyan hastalarda hedefe yönelik spesifik tedaviler indikasyon alır.",
-      "aciklama_detay": "Modern IgAN tedavi konsepti iki ana sütun üzerinden yürütülmektedir:\n1. Nefron Kaybını ve Hemodinamik Stresi Engelleme: Maksimum RAS blokajı + SGLT2i (Dapagliflozin/Empagliflozin) + Çift Endotelin/Anjiyotensin reseptör antagonisti (Sparsentan - DEARA) veya Atrasentan.\n2. İmmünolojik / Patojenik Süreci Durdurma: Optimal destekleyici bakıma rağmen (3-6 ay süresince) proteinürisi >0.75 - 1 g/gün seyreden ve eGFR kaybı riski taşıyan hastalarda hedefe yönelik spesifik tedaviler indikasyon alır:\n• TRF-Budesonid (Nefecon): NefIgArd çalışmasında 9 aylık kullanım ile 2 yıllık eGFR kaybını anlamlı ölçüde yavaşlatmıştır (+5.05 mL/dk korunma).\n• Sparsentan (PROTECT Çalışması): İrbesartana kıyasla proteinüride ekstra %40 düşüş sağlamış ve kronik eGFR eğimini korumuştur.\n• İptacopan (APPLAUSE-IgAN Çalışması): Alternatif kompleman Faktör B inhibitörü olarak proteinüride %38.3 düşüş ve eGFR koruması göstermiştir.\n• Sibeprenlimab / Atacicept: APRIL/BAFF aksını hedefleyen yeni nesil antikor/füzyon proteinleridir.",
+      "aciklama_kisa": "Kayıt, hızlı ilerleme için 'çok yüksek risk' ölçütlerinden ÜÇ ya da daha fazlası bulunan hastalarda destekleyici bakımla birlikte hastalığa yönelik tedavi önerir: en az iki ayrı ölçümde ≥1 g/gün süren proteinüri (bazı yazarlar ≥0.5 g/gün eşiğini kullanıyor), süren orta düzeyde mikroskopik hematüri, biyopside aktif lezyon ve ilerleyen eGFR kaybı.",
+      "aciklama_detay": "Modern IgAN tedavisi iki sütun üzerinden yürür:\n\n1. Nefron kaybını ve hemodinamik stresi engelleme: maksimum tolere edilen RAS blokajı; proteinüri hedefine (<0.5 g/gün) ulaşılamazsa SGLT2 inhibitörü, endotelin reseptör antagonisti (atrasentan) veya ikili endotelin/anjiyotensin reseptör antagonisti (sparsentan) eklenir. Kayıt, maksimum tolere edilen dozla en az üç ay tedavi edip ek tedavi gerekip gerekmediğine sonra karar verilmesini belirtir.\n\n2. İmmünolojik/patojenik süreci durdurma: Kayıt, hastaları risk değerlendirmesine göre seçer ve şu ölçütlerden ÜÇ ya da daha fazlasını taşıyanları hızlı ilerleme için çok yüksek riskli sayar:\n• En az iki ayrı ölçümde ≥1 g/gün süren proteinüri (bazı UpToDate yazarları ≥0.5 g/gün eşiğini kullanıyor).\n• Süren orta düzeyde mikroskopik hematüri/hemoglobinüri (idrar çubuğunda 1+ ve üzeri ya da >10 eritrosit/büyük büyütme alanı, başka olası bir neden yokken, en az iki ayrı ölçümde).\n• Yakın zamanlı biyopside bir ya da daha fazla aktif lezyon (M1, E1, C1/C2 — özellikle glomerüllerin >%10'unu tutan kresentler — ya da podosit hipertrofisi gösteren S1).\n• İlerleyen böbrek işlev kaybı (eGFR <60 mL/dk/1.73 m² ya da yılda >3 mL/dk/1.73 m² düşüş).\nFront Immunol 2024 derlemesi, KDIGO'nun >0.75-1 g/gün proteinüriyi yüksek risk, <1 g/gün'e indirmeyi makul bir hedef saydığını aktarır.\n\nBu hastada ölçütlerden üçü vardır: 1.6 g/gün süren proteinüri, her sahada 15-20 dismorfik eritrosit ve biyopside M1.\n\nSeçenekler:\n• TRF-Budesonid (Nefecon): NefIgArd'da 9 aylık kullanımla iki yıllık zaman ağırlıklı eGFR'de 5.05 mL/dk/1.73 m² fark.\n• Sparsentan (PROTECT): irbesartana kıyasla 110. haftada proteinüride -%42.8'e karşı -%4.4 ve daha yavaş eGFR kaybı.\n• İptacopan (APPLAUSE-IgAN): faz 3 ara analizinde 9. ayda ortalama 24 saatlik UPCR plaseboya göre %38 daha düşük (Semin Nephrol 2025 aynı ara analizi başlangıçtan %43.8'e karşı %9.0 düşüş olarak aktarır — aynı çalışmanın iki farklı ölçüm çerçevesi). Faktör B inhibitörü olarak hızlandırılmış onay aldı; eGFR kaybını yavaşlatıp yavaşlatmadığı henüz bilinmiyor.\n• Sibeprenlimab: APRIL'i bağlayan monoklonal antikor; faz 3 ara analizine dayanarak hızlandırılmış onay aldı. Kayıt, sibeprenlimab ve iptacopanı sistemik glukokortikoid, MMF + düşük doz glukokortikoid ve TRF-budesonide uygun OLMAYAN hastalar için saklar.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Eski anlayışta >1 g/gün proteinüri sınır kabul edilse de, güncel kohort verileri zaman ağırlıklı proteinürisi 0.44-0.88 g/gün olan hastaların dahi %30'unun 10 yıl içinde ESKD'ye ilerlediğini göstermiştir. 1.6 g/gün proteinüri yüksek riskli kabul edilir ve ek tedavi gerektirir.",
-        "B": "YANLIS — Siklofosfamid ve plazmaferez kombinasyonu rutin IgAN'de kullanılmaz; yalnızca Rapidly Progressive Glomerulonephritis (RPGN / Kresentik IgAN) gibi kriz tablolarında tipleşir.",
-        "C": "YANLIS — TESTING çalışmasının ilk evresinde yüksek doz metilprednizolon (0.8 mg/kg/gün) verilmiş ancak ciddi enfeksiyonlar (Pnömosistis jirovecii dâhil) ve ölümler nedeniyle çalışma durdurulmuştur. Çalışmanın ikinci evresinde azaltılmış doz steroid (0.4 mg/kg/gün) ile birlikte mutlaka P. jirovecii profilaksisi (Ko-trimoksazol) verilerek güvenlilik sağlanabilmiştir. Profilaksisiz yüksek doz steroid vermek malpraktis düzeyinde tehlikelidir.",
-        "D": "DOGRU — Optimal destekleyici bakıma rağmen (3-6 ay süresince) proteinürisi >0.75 - 1 g/gün seyreden ve eGFR kaybı riski taşıyan hastalarda hedefe yönelik spesifik tedaviler indikasyon alır.",
-        "E": "YANLIS — SGLT2 inhibitörleri (DAPA-CKD IgAN alt grubunda) renal kompozit sonlanım riskini %71 oranında azaltmıştır. Ayrıca Rituksimab (anti-CD20), IgAN'de yapılan randomize kontrollü çalışmada (Lafayette et al.) proteinüri ve eGFR üzerinde hiçbir fayda sağlamamıştır (B hücreleri tükenirken plazma hücreleri Gd-IgA1 üretmeye devam eder)."
+        "A": "YANLIŞ — Eski anlayışta >1 g/gün proteinüri sınır kabul edilse de, RaDaR verileri zaman ağırlıklı proteinürisi 0.88 g/g kreatinin altında olan hastaların dahi yaklaşık %30'unun 10 yıl içinde ESKD'ye ulaştığını göstermiştir. 1.6 g/gün proteinüri, süren hematüri ve biyopsideki aktif lezyonla birlikte kaydın çok yüksek risk ölçütlerinden üçünü karşılar ve ek tedavi gerektirir.",
+        "B": "YANLIŞ — Siklofosfamid ve plazmaferez kombinasyonu rutin IgAN'de kullanılmaz; yalnızca Rapidly Progressive Glomerulonephritis (RPGN / Kresentik IgAN) gibi kriz tablolarında tipleşir.",
+        "C": "YANLIŞ — TESTING çalışmasının ilk evresinde oral metilprednizolon 0.6-0.8 mg/kg/gün verilmiş, ancak çoğu ciddi enfeksiyon olmak üzere ciddi yan etki fazlalığı nedeniyle çalışma erken sonlandırılmıştır. Revize protokolde doz 0.4 mg/kg/güne (maksimum 32 mg/gün) indirilmiş ve sonraki tüm katılımcılar tedavinin ilk üç ayında Pneumocystis pnömonisi profilaksisi almıştır. Kayıt ayrıca günde ≥20 mg prednizon eşdeğerini bir ay veya daha uzun alacak tüm hastalara bu profilaksinin verildiğini belirtir; sorudaki 1 mg/kg/gün dozu ve profilaksisiz altı aylık kesintisiz rejim kayıtta vermek malpraktis düzeyinde tehlikelidir.",
+        "D": "DOĞRU — Optimal destekleyici bakıma rağmen (3-6 ay süresince) proteinürisi >0.75 - 1 g/gün seyreden ve eGFR kaybı riski taşıyan hastalarda hedefe yönelik spesifik tedaviler indikasyon alır.",
+        "E": "YANLIŞ — SGLT2 inhibitörleri DAPA-CKD'nin 270 IgAN hastalık alt grubunda birincil bileşik sonlanımı azaltmıştır (risk oranı 0.29; %4'e karşı %15); kesilmeleri için bir gerekçe yoktur. Rituksimab için ise kayıt, IgAN'de değerlendirilen ajanlar arasında saydığı rituksimabı 'bu hasta grubunda etkinliğini destekleyen açık kanıt bulunmadığı için' rutin olarak kullanmadığını belirtir."
       },
       "etiketler": [
         "Tedavi Paradigmaları",
         "Klinik Çalışmalar",
         "KDIGO Kılavuz Yaklaşımları"
       ],
-      "zorluk": "zor"
+      "zorluk": "zor",
+      "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923 · Cheung CK & Barratt J. The Rapidly Changing Treatment Landscape of IgA Nephropathy. Semin Nephrol 2025;44:151573",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cattran DC, Appel GB, Coppo R, UpToDate — IgA nephropathy: Treatment and prognosis (konu son guncelleme 4 Mart 2026) · Filippone EJ, Gulati R, Farber JL. Contemporary review of IgA nephropathy. Front Immunol 2024;15:1436923 · Cheung CK & Barratt J. The Rapidly Changing Treatment Landscape of IgA Nephropathy. Semin Nephrol 2025;44:151573",
+        "yontem": "Hedefe yonelik tedavi endikasyonu kaydin kendi olcutleriyle degistirildi (UpToDate: uc ya da daha fazla cok yuksek risk ozelligi, proteinuri esigi ≥1 g/gun — bazi yazarlar ≥0.5; Front Immunol 2024 KDIGO'nun >0.75-1 g/gun yuksek risk cercevesini aktarir). TESTING dozu kayittan duzeltildi (0.6-0.8 mg/kg/gun, revize 0.4 mg/kg/gun maks 32 mg + ilk 3 ay profilaksi). Iptacopan sayisi: UpToDate 9. ayda ortalama 24 saatlik UPCR'de plaseboya gore %38 daha dusuk; Semin Nephrol 2025 ara analizi baslangictan %43.8'e karsi %9.0 dusus olarak veriyor (ayni calisma, iki farkli olcum cercevesi) — sorudaki '%38.3' hicbir kayitta yok. Rituksimab iddiasi kaydin ifadesine cekildi."
+      }
     },
     {
       "id": "s14",
-      "metin": "38 yaşında erkek hastaya, primer IgA nefropatisine bağlı SDBY nedeniyle canlı akraba dışı vericiden böbrek nakli yapılmıştır. Nakilden 3.5 yıl sonra hastanın rutin takiplerinde mikroskopik hematüri ve idrar protein/kreatinin oranında 0.9 g/g yükselme tespit ediliyor. Serum kreatinin değeri 1.1 mg/dL'den 1.5 mg/dL'ye yükseliyor. Yapılan transplant böbrek biyopsisinde immünofloresan incelemede mesangiumda baskın granüler IgA ve C3 birikimi görülüyor.\n\nRenal transplantasyon hastalarında rekürren (tekrarlayan) IgA Nefropatisi ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+      "metin": "Elli dört yaşında, alkol ilişkili sirozu olan erkek hastaya proteinüri nedeniyle yapılan böbrek biyopsisinde immünofloresan incelemede mesangiyal IgA birikimi saptanıyor. İkincil IgA birikimi ve IgA nefropatisine eşlik eden durumlar hakkında aşağıdaki ifadelerden hangisi DOĞRUDUR?",
       "secenekler": {
-        "A": "Transplant böbrekte IgA birikimi şeklinde histolojik rekürrens oranı son derece düşüktür (<%5) ve nakil böbrek kaybına hiçbir zaman yol açmaz.",
-        "B": "Rekürren IgAN tanısı biyopsi yapılmaksızın sadece idrarda hematüri görülmesiyle kesinleştirilir ve biyopsi yapılması kontrendikedir.",
-        "C": "Canlı akraba vericilerden yapılan nakillerde HLA tam uyumu (0 mismatch) olması rekürren IgAN riskini tamamen ortadan kaldırır.",
-        "D": "Transplant böbrek biyopsisinde Oxford MEST-C skorlaması uygulanmaz; MEST-C skorunun nakil böbrek sağkalımı ile hiçbir korelasyonu yoktur.",
-        "E": "Transplantasyon anında serumda ölçülen yüksek düzeydeki Gd-IgA1-spesifik IgG otoantikor seviyeleri, nakil sonrası nüks gelişimi için bağımsız bir risk faktörüdür."
+        "A": "Mesangiyal IgA birikimi sağlıklı kişilerde hiç görülmez; bu nedenle biyopside IgA birikimi saptanması her zaman klinik olarak anlamlı bir glomerüler hastalığı kanıtlar.",
+        "B": "Çölyak hastalığında glomerüler IgA birikimi son derece nadirdir (hastaların %1'inden azı) ve saptandığında neredeyse her zaman klinik böbrek hastalığıyla birliktedir.",
+        "C": "Böbrek açısından anlamlı monoklonal gamopatide (MGRS) monoklonal IgA birikimi, IgG birikiminden daha SIK görülür.",
+        "D": "IgA nefropatisi tanısı konduktan sonra ikincil nedenlerin araştırılması gereksizdir; birincil ve ikincil IgA birikiminin klinik sonuçları aynıdır.",
+        "E": "Kronik karaciğer hastalığı — özellikle alkolik siroz — ikincil IgA nefropatisinin en sık biçimidir; ileri karaciğer hastalığında glomerüler IgA birikimi sık olmasına karşın erişkinlerin çoğunda glomerüler hastalığın klinik belirtisi yoktur."
       },
       "dogru": "E",
-      "aciklama_kisa": "Çalışmalar (örneğin Berthoux ve ark.), nakil öncesinde veya transplantasyon anında alıcının serumunda ölçülen Gd-IgA1-spesifik IgG otoantikor düzeylerinin yüksek olmasının, transplant böbrekte IgAN rekürrensi gelişme riskini yaklaşık 3 kat artırdığını (RR: 2.96) göstermiştir.",
-      "aciklama_detay": "Çalışmalar (örneğin Berthoux ve ark.), nakil öncesinde veya transplantasyon anında alıcının serumunda ölçülen Gd-IgA1-spesifik IgG otoantikor düzeylerinin yüksek olmasının, transplant böbrekte IgAN rekürrensi gelişme riskini yaklaşık 3 kat artırdığını (RR: 2.96) göstermiştir.",
+      "aciklama_kisa": "Kayıt: mesangiyal IgA birikimiyle giden ikincil IgAN'nin en sık biçimi kronik karaciğer hastalığı, özellikle alkolik sirozdur; ileri karaciğer hastalığında glomerüler IgA birikimi sık olmasına karşın erişkinlerin çoğunda glomerüler hastalığın klinik belirtisi yoktur.",
+      "aciklama_detay": "Kayıttaki ikincil IgA birikimi ve eşlik eden durumlar:\n• Kronik karaciğer hastalığı — özellikle alkolik sirozla ilişkili mesangiyal IgA birikimi, ikincil IgAN'nin EN SIK biçimidir. Hepatit B ve C dahil başka nedenlere bağlı kronik karaciğer hastalığında, çocuklarda ise çoğunlukla alfa-1 antitripsin eksikliği ya da biliyer atreziye bağlı son dönem karaciğer hastalığında da görülebilir. İleri karaciğer hastalığında glomerüler IgA birikiminin sıklığına karşın erişkinlerin çoğunda glomerüler hastalığın klinik belirtisi yoktur. Birincil IgAN'de olduğu gibi baskın biriken izotip polimerik IgA1'dir.\n• Çölyak hastalığı — glomerüler IgA birikimi sıktır, hastaların üçte birine kadarında görülür. Karaciğer hastalığında olduğu gibi etkilenen hastaların büyük çoğunluğunda böbrek hastalığının klinik belirtisi yoktur; bunun bir nedeni eşlik eden kompleman aktivasyonunun bulunmaması olabilir.\n• MGRS — monoklonal IgA birikimi, IgG'ye kıyasla DAHA AZ sıklıkta olur. İki glomerülopati alt tipi tanımlanmıştır: alfa-ağır zincir birikim hastalığı ve monoklonal immünoglobulin birikimli IgA-proliferatif glomerülonefrit (IgA-PGNMID). Poliklonal IgA'nın biriktiği IgAN'den ayrımı önemlidir, çünkü IgA ilişkili MGRS klona yönelik tedavilere yanıt verebilir.\n• Kayıt, mesangiyal IgA birikiminin genel popülasyonda sık olduğunu ve bu nedenle başka yaygın hastalıklarla rastlantısal birlikteliğin olasılığının göreli olarak yüksek olduğunu vurgular; ince bazal membran nefropatisi, lupus nefriti, diyabetik nefropati ve membranöz nefropatide bildirilen IgA birikimleri — IgA baskın Staphylococcus ilişkili postenfeksiyöz glomerülonefrit dışında — büyük olasılıkla rastlantısal birlikteliklerdir.\n• Kayıt, IgAN tanısı konduktan sonra hastanın eşlik eden durumlarına göre ikincil IgAN nedenlerinin (örneğin karaciğer sirozu) düşünülmesi gerektiğini belirtir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Transplantasyon sonrası histolojik rekürrens %50-60 gibi oldukça yüksek oranlarda görülür. Uzun dönem takip verilerine (örneğin TANGO kohortu) göre rekürren IgAN, 10-15 yıllık süreçte greft kayıplarının %7-10 veya daha fazlasından sorumludur ve benign bir tablo değildir.",
-        "B": "YANLIS — Rekürren IgAN tanısının altın standardı transplant böbrek biyopsisidir. İdrarda hematüri saptanması tek başına yeterli değildir; cerrahi, ürolojik nedenler veya rejeksiyonlar da hematüri yapabileceği için ayırıcı tanı için biyopsi şarttır.",
-        "C": "YANLIS — Akraba vericilerden yapılan nakillerde ve özellikle 0 HLA mismatch olan durumlarda rekürrens riski azalmaz, aksine bazı serilerde artmış veya benzer bulunmuştur. Bunun nedeni alıcı ile verici arasındaki ortak genetik yatkınlık ve immünolojik moleküler benzerliklerdir. Canlı akraba nakli kontrendike değildir ancak rekürrens açısından yakından izlenmelidir.",
-        "D": "YANLIS — Güncellenmiş Oxford MEST-C sınıflandırması transplant böbrek biyopsilerinde de geçerlidir; yüksek M, S, T ve C skorları greft kaybı ve progresyon ile güçlü şekilde koreledir.",
-        "E": "DOGRU — Çalışmalar (örneğin Berthoux ve ark.), nakil öncesinde veya transplantasyon anında alıcının serumunda ölçülen Gd-IgA1-spesifik IgG otoantikor düzeylerinin yüksek olmasının, transplant böbrekte IgAN rekürrensi gelişme riskini yaklaşık 3 kat artırdığını (RR: 2.96) göstermiştir."
+        "A": "YANLIŞ — Kayıt, IgA birikiminin genel popülasyonda sık olduğunu belirtir; bu nedenle başka hastalıklarla birlikte bulunması çoğu kez rastlantısaldır ve tek başına klinik glomerüler hastalığı kanıtlamaz.",
+        "B": "YANLIŞ — Kayda göre çölyak hastalığında glomerüler IgA birikimi SIKTIR (hastaların üçte birine kadar) ve etkilenenlerin büyük çoğunluğunda böbrek hastalığının klinik belirtisi YOKTUR.",
+        "C": "YANLIŞ — Kayıt tersini söyler: MGRS'de monoklonal IgA birikimi IgG'ye kıyasla daha AZ sıklıkta görülür.",
+        "D": "YANLIŞ — Kayıt, tanı konduktan sonra hastanın eşlik eden durumlarına göre ikincil IgAN nedenlerinin düşünülmesi gerektiğini belirtir; IgA ilişkili MGRS ayrımı klona yönelik tedaviyi değiştirdiği için önemlidir.",
+        "E": "DOĞRU — Kronik karaciğer hastalığı, özellikle alkolik siroz, ikincil IgAN'nin en sık biçimidir; ileri karaciğer hastalığında IgA birikimi sık olmasına karşın erişkinlerin çoğunda klinik glomerüler hastalık bulgusu yoktur."
       },
       "etiketler": [
         "Renal Transplantasyon",
         "IgAN Rekürrensi"
       ],
-      "zorluk": "zor"
+      "zorluk": "zor",
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026)",
+        "yontem": "Eski soru nakil sonrasi rekurren IgAN uzerineydi ve tum sayilari (Berthoux RR 2.96, %50-60 histolojik rekurrens, TANGO %7-10 greft kaybi, 0 HLA uyumsuzlugu) Drive'da KAYNAGI OLMAYAN iddialardi — UpToDate'in 'Recurrence after transplantation' konusu yalnizca capraz baslik olarak geciyor, indirilmis degil. Soru, kaydin gercekten dogrulanabilen 'Associated conditions / ikincil IgAN' bolumu uzerine yeniden kuruldu; dogru harf E korundu."
+      }
     },
     {
       "id": "s15",
-      "metin": "62 yaşında tip 2 diyabet ve kronik Staphylococcus aureus osteomiyeliti öyküsü olan erkek hasta; bacaklarda ödem, makroskopik hematüri ve hipertansiyon ile başvuruyor.\n• Serum Kreatinin: 3.2 mg/dL (1 ay önce: 1.0 mg/dL)\n• Serum C3 Düzeyi: 42 mg/dL (Belirgin Düşük / Hipokomplementemi)\n• Serum C4 Düzeyi: Normal\nBöbrek biyopsisinde ışık mikroskopisinde yaygın nötrofil infiltrasyonu içeren endokapiller proliferasyon; immünofloresan incelemede glomerüler kapiller duvar boyunca ve mesangiumda kaba granüler baskın IgA ve C3 boyanması; elektron mikroskopisinde ise subepitelyal yerleşimli dev \"hörgüç\" (hump-like) elektron-yoğun birikimler saptanıyor.\n\nBu hastadaki tabloyu (Stafilokok İlişkili IgA-Dominant Enfeksiyon Sonrası Glomerülonefrit) primer IgA Nefropatisinden (IgAN) ayıran en karakteristik özellikler ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+      "metin": "Altmış sekiz yaşında, tip 2 diyabeti ve kronik Staphylococcus aureus osteomiyeliti öyküsü olan erkek hasta bacaklarda ödem, makroskopik hematüri ve hipertansiyon ile başvuruyor. Serum kreatinin 1 ay önce 1.0 mg/dL iken 3.2 mg/dL'ye yükselmiş; idrarda proteinüri var. Böbrek biyopsisinde ışık mikroskopisinde yaygın nötrofil infiltrasyonu içeren diffüz proliferatif glomerülonefrit; immünofloresan incelemede baskın IgA boyanması; elektron mikroskopisinde subepitelyal ve subendotelyal elektron-dens birikimler saptanıyor. Bu tablo ve ayırıcı tanı hakkında aşağıdaki ifadelerden hangisi DOĞRUDUR?",
       "secenekler": {
-        "A": "Primer IgAN hastalarında serum C3 düzeyleri hemen her zaman belirgin düşüktür (hipokomplementemi), enfeksiyon sonrası GN'de ise C3 her zaman normaldir.",
-        "B": "Primer IgAN'de elektron mikroskopisinde karakteristik ana bulgu subepitelyal dev \"hump\" birikimleridir.",
-        "C": "Stafilokok ilişkili IgA-dominant enfeksiyon sonrası GN; yaşlı/diyabetik hastalarda görülmesi, hipokomplementemi varlığı, nötrofilik kapiller tutulum ve subepitelyal hörgüç (hump) birikimleri ile primer IgAN'den ayrılır.",
-        "D": "IgA Vasküliti (IgAV / Henoch-Schönlein), böbrek biyopsisindeki ışık ve immünofloresan mikroskopisi bulguları ile primer IgAN'den %100 kesinlikle ayırt edilebilir.",
-        "E": "Monoklonal IgA birikimli proliferatif glomerülonefrit (PGNMID-IgA) vakalarında biyopside poliklonal kappa ve lambda hafif zincir boyanması izlenir."
+        "A": "Poststreptokoksik glomerülonefritte de glomerüler birikim IgA baskınlığındadır; bu nedenle immünofloresan bulgusu iki tabloyu ayırmaya yaramaz.",
+        "B": "IgA baskın Staphylococcus ilişkili glomerülonefrit en sık çocuklarda ve genç erişkinlerde görülür; yaşlı ve diyabetik hastalarda beklenmez.",
+        "C": "IgA baskın Staphylococcus ilişkili postenfeksiyöz glomerülonefrit tipik olarak akut böbrek hasarı, hematüri ve proteinüri ile başvurur; en sık yaşlı erişkinleri ve diyabetlileri tutar, bildirilen olguların çoğu S. aureus ile ilişkilidir. Poststreptokoksik glomerülonefritten immünofloresanda IgA baskınlığıyla (PSGN'de IgG ve/veya C3 baskındır), birincil IgA nefropatisinden ise nötrofil infiltrasyonlu diffüz proliferatif glomerülonefrit ile subepitelyal ve subendotelyal elektron-dens birikimlerin daha sık olmasıyla ayrılır.",
+        "D": "IgA vasküliti (Henoch-Schönlein) nefriti, böbrek biyopsisindeki ışık ve immünofloresan bulgularıyla birincil IgA nefropatisinden kesin olarak ayırt edilebilir.",
+        "E": "Monoklonal immünoglobulin birikimli IgA-proliferatif glomerülonefrit (IgA-PGNMID) vakalarında biyopside poliklonal kappa ve lambda hafif zincir boyanması izlenir."
       },
       "dogru": "C",
-      "aciklama_kisa": "IgA-PIGN'de serum C3 düzeyi düşüktür (hipokomplementemi), primer IgAN'de ise serum C3 düzeyi neredeyse daima normaldir. IgA-PIGN'de subepitelyal dev hörgüçler (humps) görülürken, primer IgAN'de birikimler esas olarak mesangiyal alandadır.",
-      "aciklama_detay": "İkincil IgA Dominant Enfeksiyon Sonrası GN (IgA-PIGN): Özellikle yaşlı, diyabetik veya kronik stafilokokal (örneğin osteomiyelit, endokardit, derin apse) enfeksiyonu olan bireylerde gelişir.\n\nKarakteristik Farkları:\n1. Kompleman: IgA-PIGN'de serum C3 düzeyi düşüktür (hipokomplementemi), primer IgAN'de ise serum C3 düzeyi neredeyse daima normaldir.\n2. Histoloji: IgA-PIGN'de belirgin nötrofil lökosit infiltrasyonu ve kapiller duvar boyunca boyanma vardır.\n3. Elektron Mikroskopisi: IgA-PIGN'de subepitelyal dev hörgüçler (humps) görülürken, primer IgAN'de birikimler esas olarak mesangiyal alandadır.\n\nÖzet Tablosu (Özellik / Parametre — Primer IgA Nefropatisi (IgAN) — Stafilokok İlişkili IgA-PIGN — IgA Vasküliti (IgAV) Nefriti):\n• Klinik Sunum — Sinfarenjitik hematüri, asemptomatik hematüri/proteinüri — Yaşlı/diyabetik hastada akut böbrek hasarı, ödem — Çocuk/gençte purpura, artralji, GI ağrı + hematüri\n• Serum C3 Düzeyi — Normal — Düşük (Hipokomplementemi) — Normal\n• EM Birikim Yeri — Baskın Mesangiyal — Subepitelyal Dev Hörgüçler (Humps) — Baskın Mesangiyal (IgAN ile aynı)\n• En Güçlü Histolojik Prognostik Gösterge — Oxford T Skoru (Tübülointerstisyel fibrozis) — Enfeksiyonun kontrolü ve doku hasarı — Kresent Oranı (ISKDC evrelemesi)\n• Spesifik İmmünolojik Ajanlar — Nefecon, Sparsentan, İptacopan, APRIL/BAFF blokerleri — Antibiyoterapi + Destekleyici — Steroid / İmmünsüpresifler (Şiddetli nefritte)",
+      "aciklama_kisa": "IgA baskın Staphylococcus ilişkili postenfeksiyöz GN: akut böbrek hasarı, hematüri ve proteinüri; en sık yaşlı erişkinler ve diyabetliler; olguların çoğu S. aureus. PSGN'den IgA baskınlığıyla (PSGN'de IgG ve/veya C3 baskın), birincil IgAN'den nötrofil infiltrasyonlu diffüz proliferatif GN ve subepitelyal/subendotelyal elektron-dens birikimlerin daha sık olmasıyla ayrılır.",
+      "aciklama_detay": "Kayıttaki ayırıcı tanı:\n• IgA baskın Staphylococcus ilişkili glomerülonefrit tipik olarak akut böbrek hasarı, hematüri ve proteinüri ile başvurur. En sık yaşlı erişkinler ve diyabetes mellituslu hastalar etkilenir; bildirilen olguların çoğu Staphylococcus aureus enfeksiyonuyla ilişkilidir. Glomerüler birikimin IgG ve/veya C3 baskın olduğu poststreptokoksik glomerülonefritin tersine, bu tablo IgA birikimiyle karakterlidir. Nötrofil infiltrasyonu içeren diffüz proliferatif glomerülonefrit ile subepitelyal ve subendotelyal elektron-dens birikimler, Staphylococcus ilişkili glomerülonefritte daha sık görülür.\n• Poststreptokoksik glomerülonefrit de üst solunum yolu enfeksiyonunun ardından makroskopik hematüri ile başvurabilir; ayrımda öncül hastalıkla hematüri arasındaki süre de kullanılır (PSGN'de 10 günden fazla, IgAN'de 5 günden az).\n• IgA vasküliti (Henoch-Schönlein) nefritinin böbrek bulguları birincil IgAN ile histolojik olarak ÖZDEŞTİR; ayrım, döküntü, artralji ve karın ağrısı gibi ekstrarenal bulgularla yapılır.\n• IgA-PGNMID'de biriken immünoglobulin monotipiktir; birincil IgAN'de biriken IgA ise poliklonaldir. Bu ayrım, IgA ilişkili MGRS'nin klona yönelik tedavilere yanıt verebilmesi nedeniyle önemlidir.\n\nÖlçüm notu: Bu soru bir dönem ayrımı serum C3 düşüklüğüne dayandırıyordu. Drive kaynaklarında IgAN için verilen kompleman verisi GLOMERÜLER birikimdir (olguların %90'ından fazlasında C3, C1q ise neredeyse her zaman yok); kayıtlar serum kompleman düzeyleri hakkında bir ifade taşımadığı için serum C3 ekseni sorudan çıkarılmıştır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — İfadenin tam tersi doğrudur. Primer IgAN'de serum C3 düzeyi genellikle normaldir; enfeksiyon sonrası GN'de ise C3 düşüktür.",
-        "B": "YANLIS — Primer IgAN'de elektron mikroskopik birikimler mesangial alana (mesangial matrix) sınırlıdır. Subepitelyal hörgüçler (humps) post-streptokokal veya stafilokokal post-enfeksiyöz GN'nin ayırıcı özelliğidir.",
-        "C": "DOGRU — IgA-PIGN'de serum C3 düzeyi düşüktür (hipokomplementemi), primer IgAN'de ise serum C3 düzeyi neredeyse daima normaldir. IgA-PIGN'de subepitelyal dev hörgüçler (humps) görülürken, primer IgAN'de birikimler esas olarak mesangiyal alandadır.",
-        "D": "YANLIS — IgA Vasküliti (IgAV) nefriti ile primer IgAN'in böbrek biyopsisi bulguları (ışık, İF ve EM) birbirinin tamamen aynısıdır ve histolojik olarak ayırt edilemezler. Ayırıcı tanı renal biyopsi ile değil, ekstrarenal sistemik bulguların (palpabl purpura, artralji, karın ağrısı) varlığı ile konur.",
-        "E": "YANLIS — Monoklonal IgA birikimli PGNMID tablosunda boyanma poliklonal değil, monotiptiktir (sadece IgA-kappa veya sadece IgA-lambda kısıtlılığı)."
+        "A": "YANLIŞ — Kayıt tersini söyler: poststreptokoksik glomerülonefritte glomerüler birikim IgG ve/veya C3 baskındır; IgA baskınlığı Staphylococcus ilişkili tabloyu ayırır.",
+        "B": "YANLIŞ — Kayda göre en sık YAŞLI erişkinler ve diyabetes mellituslu hastalar etkilenir.",
+        "C": "DOĞRU — Klinik tablo, etkilenen hasta grubu, etken ve histolojik/elektron mikroskopik ayırıcı özellikler kayıtla birebir örtüşür.",
+        "D": "YANLIŞ — Kayıt, IgA vasküliti nefritinin böbrek bulgularının birincil IgAN ile histolojik olarak özdeş olduğunu belirtir; ayrım ekstrarenal bulgularla yapılır.",
+        "E": "YANLIŞ — IgA-PGNMID'de birikim monotipiktir (yalnız IgA-kappa ya da yalnız IgA-lambda kısıtlılığı); poliklonal IgA biriken tablo birincil IgAN'dir."
       },
       "etiketler": [
         "IgA Birikimli Glomerülopatiler",
         "İkincil Nedenler",
         "Ayırıcı Tanı"
       ],
-      "zorluk": "zor"
+      "zorluk": "zor",
+      "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Cheung CK & Barratt J, UpToDate — IgA nephropathy: Clinical features and diagnosis (konu son guncelleme 5 Ocak 2024; literatur taramasi Subat 2026)",
+        "yontem": "IgA baskin Staphylococcus iliskili postenfeksiyoz GN'nin ayirici ozellikleri kayittan dogrulandi: akut bobrek hasari + hematuri + proteinuri ile basvurur, en sik yasli eriskinler ve diyabetliler etkilenir, bildirilen olgularin cogu S. aureus iliskilidir; PSGN'de IgG ve/veya C3 baskinken burada IgA baskindir; notrofil infiltrasyonlu diffuz proliferatif GN ile subepitelyal ve subendotelyal elektron-dens birikimler daha sik gorulur. IgAV nefritinin histolojik olarak ozdes oldugu ve IgA-PGNMID'de birikimin monotipik oldugu da kayitta. Serum C3 ekseni CIKARILDI: kayit glomeruler C3 birikimini (>%90) veriyor, SERUM kompleman duzeyleri hakkinda bir ifade tasimiyor — 'primer IgAN'de serum C3 neredeyse daima normaldir' ve 'IgA-PIGN'de hipokomplementemi' iddialari desteksizdi. 'Dev horguc (hump)' terimi de kayitta gecmiyor, kaydin kendi ifadesi (subepitelyal ve subendotelyal elektron-dens birikimler) yazildi. Dogru harf C korundu."
+      }
     }
   ]
 }
