@@ -15,14 +15,14 @@
         "E": "4Ts skoru 8; heparin kesilmeli ancak trombositopeni nedeniyle yalnızca profilaktik doz antikoagülasyon verilmelidir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Dört bileşenin tümü 2 puan alır (düşüş >%50 ve nadir ≥20 × 10⁹/L · 5-10. gün · kanıtlanmış yeni tromboz · başka neden yok) ve skor 8'dir; yüksek olasılıkta laboratuvar beklenmeden tüm heparinler kesilir ve TERAPÖTİK doz non-heparin antikoagülan başlanır.",
-      "aciklama_detay": "4Ts bileşenleri: trombosit düşüşü bazale göre %66 (>%50) ve nadir 88 × 10⁹/L (≥20) → 2 puan; düşüşün 5-10. günde başlaması → 2 puan; kanıtlanmış yeni tromboz → 2 puan; açıklayıcı başka neden olmaması → 2 puan; toplam 8 (yüksek olasılık, HİT riski yaklaşık %50-64). Yüksek ve orta olasılıkta yönetim kuralı aynıdır: tanısal doğrulama beklenmez, çünkü tedavi edilmeyen HİT'te tromboz riski günlük yaklaşık %5-10'dur. Kritik iki nokta: (1) yalnızca heparini kesmek yetersizdir — heparin kesilse bile hastaların yaklaşık yarısında yeni tromboz gelişir, çünkü patojenik antikorlar dolaşımdan kaybolana kadar trombin jenerasyonu sürer; (2) trombositopeni varlığında dahi doz PROFİLAKTİK değil terapötik olmalıdır. Düşük molekül ağırlıklı heparine geçmek çözüm değildir: HİT antikorları LMWH-PF4 kompleksleriyle de çapraz reaksiyon verir.",
+      "aciklama_kisa": "Dort bilesenin tumu 2 puan alir (>%50 dusus ve nadir >=20 x 10⁹/L, cerrahi 3 gunden eski · 5-10. gun · kanitlanmis yeni tromboz · baska neden yok) ve skor 8'dir; 6-8 puan yuksek olasiliktir ve bu bantta laboratuvar beklenmeden tum heparinler kesilip TERAPÖTIK doz non-heparin antikoagulan baslanir.",
+      "aciklama_detay": "4Ts bilesenleri (UpToDate tablosu): trombosit dususu bazale gore %66 (>%50), nadir 88 x 10⁹/L (>=20.000/microL) ve cerrahi onceki 3 gunden daha eski → 2 puan; dususun 5-10. gunde baslamasi → 2 puan; kanitlanmis yeni tromboz → 2 puan; aciklayici baska neden olmamasi → 2 puan; toplam 8. Puan bantlari: <=3 dusuk olasilik (HIT riski <%1), 4-5 orta (~%10), 6-8 yuksek (~%50).\n\nYonetim kurali orta ve yuksek olasilikta aynidir: kayit, orta ya da yuksek 4Ts skorunda antikor sonucu beklenmeden HIT'in varsayimsal tanisini koyup tedaviye baslamayi soyler. Kritik nokta, yalnizca heparini kesmenin YETERSIZ olmasi: kaydin aktardigi retrospektif seride tromboz insidansi erken ve gec gruplarda %45 ve %34'tu ve bu olaylarin %61 ile %40'i heparin kesildikten 24 saatten SONRA oldu. Gerekce, HIT antikoru trombositleri aktive etmeye devam ettigi surece tromboz riskinin surmesidir.\n\nIkinci nokta doz: trombositopeni varliginda dahi terapotik doz verilir. Kaydin tek istisnasi dardir — bazi uzmanlar, ORTA 4Ts skorlu, terapotik antikoagulasyon icin baska endikasyonu olmayan ve kanama riski yuksek hastalarda profilaktik yogunlugu (ornegin fondaparinuks 2,5 mg/gun) tartisir; bu olgu yuksek skorlu ve kanitlanmis trombozludur, istisnaya girmez.\n\nDusuk molekul agirlikli heparine gecmek cozum degildir: kayitlar 'HIT tedavisinde LMWH KULLANMA' uyarisini dogrudan veriyor ve tani konan hastanin LMWH ve heparin yikamalari dahil tum heparin kaynaklarindan yasam boyu kacinmasi gerektigini soyluyor.\n\nKaynaklar arasi fark: UpToDate 6-8 puanlik bant icin 'HIT riski yaklasik %50' derken, Ferri kaydindaki Textbook of Critical Care 8. baski (2024) tablosu ayni bandin pozitif prediktif degerini ~%64 veriyor (orta bant icin ~%14); UpToDate'in kendi aktardigi prospektif calismada yuksek skorun fonksiyonel test pozitifligi icin PPD'si 0,64. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Dört bileşen de tam puan alıyor; skor 4 değil 8'dir ve heparinin sürdürülmesi kontrendikedir.",
-        "B": "YANLIS — Skor doğru hesaplanmış ancak yönetim yanlış: orta/yüksek olasılıkta test sonucu beklenmeden heparin kesilir.",
-        "C": "DOGRU — Skor 8 (yüksek olasılık); tüm heparinler kesilir, terapötik doz non-heparin antikoagülan hemen başlanır.",
-        "D": "YANLIS — LMWH, HİT antikorlarıyla çapraz reaksiyon verir; yasak olan heparin sınıfının tamamıdır (kateter yıkama dozları dahil).",
-        "E": "YANLIS — Profilaktik doz yetersizdir; HİT primer bir hiperkoagülabilite tablosudur ve trombositopeniye rağmen tam doz antikoagülasyon gerekir."
+        "A": "YANLIS — Dort bilesen de tam puan aliyor; skor 4 degil 8'dir ve heparinin surdurulmesi kaydin acik uyarisina aykiridir.",
+        "B": "YANLIS — Skor dogru hesaplanmis ancak yonetim yanlis: kayit, orta/yuksek olasilikta antikor sonucu beklenmeden varsayimsal tani koyup heparini kesmeyi soyler.",
+        "C": "DOGRU — Skor 8 (yuksek olasilik bandi 6-8); tum heparinler kesilir, terapotik doz non-heparin antikoagulan hemen baslanir.",
+        "D": "YANLIS — Kayitlar 'HIT tedavisinde LMWH kullanma' der ve yasak olan heparin sinifinin tamamidir (kateter yikama dozlari dahil).",
+        "E": "YANLIS — Kayit terapotik doz onerir. Profilaktik yogunluk yalnizca ORTA 4Ts skorlu, terapotik antikoagulasyon icin baska endikasyonu olmayan ve kanama riski yuksek hastalarda tartisilan bir istisnadir; bu olgu yuksek skorlu ve kanitlanmis trombozludur."
       },
       "etiketler": [
         "4Ts Skoru",
@@ -32,7 +32,12 @@
         "Kardiyak Cerrahi"
       ],
       "zorluk": "orta",
-      "kaynak": "Arachchillage ve ark. Br J Haematol 2024 (HİT tanı ve yönetim kılavuzu, 3. baskı)"
+      "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026); Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026); Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026)",
+        "yontem": "4Ts tablosunun dort bileseni ve puanlari UpToDate tanı konusundan birebir okundu (trombositopeni 2 puan icin >%50 dusus VE nadir >=20.000/microL VE onceki 3 gun icinde cerrahi olmamasi); 6-8 puan = yuksek olasilik, HIT riski yaklasik %50 (UpToDate). Ayni bandin pozitif prediktif degerini Ferri kaydindaki Textbook of Critical Care 8. baski (2024) tablosu ~%64 veriyor — iki sayi ayni sey degil, ikisi de yazildi ve 'Kaynaklar arasi fark' notu eklendi. 'Yalnizca heparini kesmek yetersiz' iddiasi UpToDate yonetim konusundaki retrospektif serinin kendi sayilariyla degistirildi (%45 ve %34 tromboz; olaylarin %61 ve %40'i heparin kesildikten 24 saatten sonra). Kaynakta OLMAYAN iki sayi cikarildi: 'tedavi edilmeyen HIT'te gunluk %5-10 tromboz riski' hicbir kayitta yok; 'heparin kesilse bile hastalarin yaklasik yarisinda yeni tromboz' ifadesi kaydin kendi oranlariyla degistirildi. @E'ye kaydin kendi istisnasi eklendi: profilaktik yogunluk yalnizca ORTA 4Ts skorlu, terapotik antikoagulasyon icin baska endikasyonu olmayan ve kanama riski yuksek hastalarda tartisilir."
+      }
     },
     {
       "id": "s2",
@@ -45,14 +50,14 @@
         "E": "Poliklonal IgM/IgA antikorları ölçülmediği için test geçersizdir; polispesifik ELISA ile tekrarlanmalıdır."
       },
       "dogru": "A",
-      "aciklama_kisa": "OD 0.40-1.99 aralığı belirsiz/orta pozitifliktir: SRA pozitifliği olasılığı bu aralıkta %1 ile %58 arasında değişir, dolayısıyla fonksiyonel doğrulama gerekir; bu sırada non-heparin antikoagülasyon kesilmez.",
-      "aciklama_detay": "ELISA ikili (pozitif/negatif) değil, BÜYÜKLÜĞÜYLE okunur. OD <0.40'ta SRA pozitifliği olasılığı %0-0.1'dir (HİT ekarte edilir); OD 0.40-0.99'da %1-5, OD 1.00-1.39'da %18-30, OD 1.40-1.99'da %50-58, OD ≥2.00'da %89-100'dür. Bu hastada OD 0.85 zayıf pozitiftir: antikor saptanmıştır ama bu antikorların TROMBOSİT AKTİVE EDİCİ (patojenik) olup olmadığı gösterilmemiştir — ELISA duyarlılığı >%98 olmasına karşın özgüllüğü düşüktür ve klinik önemi olmayan antikorları da yakalar (kardiyak cerrahi sonrası hastaların önemli bir kısmı seropozitiftir, çok azında HİT gelişir). Bu nedenle ara değerlerde altın standart fonksiyonel test (SRA) veya HIPA ile doğrulama gerekir. Doğrulama beklenirken 4Ts orta olduğu için non-heparin antikoagülasyon sürdürülür; aşırı tanının bedeli kanama, eksik tanının bedeli uzuv/yaşam kaybıdır.",
+      "aciklama_kisa": "OD 0,40-1,99 araligi kaydin kendi tablosunda 'belirsiz'dir: SRA pozitifligi olasiligi bu araligin alt ucunda %1-5, ust ucunda %50-58'e cikar; bu nedenle fonksiyonel dogrulama gerekir ve bu sirada non-heparin antikoagulasyon kesilmez.",
+      "aciklama_detay": "ELISA ikili (pozitif/negatif) degil, BUYUKLUGUYLE okunur. Kaydin aktardigi calismada SRA pozitifligi olasiligi OD <0,40'ta %0-0,1; OD 0,40-<1,00'da %1-5; OD 1,00-<1,40'ta %18-30; OD 1,40-<2,00'da %50-58; OD >2,00'da %89-100'dur. Ayni kaydin yorum tablosu uc basamak tanimlar: OD <0,40 → HIT dislanir; OD 0,40-1,99 → BELIRSIZ, non-heparin antikoagulan surdurulur ve fonksiyonel test istenir; OD >=2,00 → HIT dogrulanir, yuksek olasilikli 4Ts skorunda bu esik >=1,50'ye iner.\n\nBu hastada 4Ts 5 (orta) ve OD 0,85: antikor saptanmistir ama bu antikorlarin TROMBOSIT AKTIVE EDICI olup olmadigi gosterilmemistir. ELISA'nin duyarliligi yuksektir (kayitta bildirilen duyarliliklar %91 ile %97'nin uzeri), buna karsin ozgullugu dusuktur ve klinik onemi olmayan antikorlari da yakalar. Fonksiyonel test (SRA) deneyimli laboratuvarlarda >%95 duyarlilik ve ozgullukle calisir.\n\nIki pratik uyari kayittan: (1) esikler kite gore degisir — bazi testlerde 'HIT yok' olcutu OD <0,60'tir, bu yuzden laboratuvarin kendi esigi raporlanmalidir; (2) fonksiyonel testler tikagrelor alan hastalarda guvenilmez olabilir — urun bilgisi, ilacin HIT fonksiyonel testleriyle etkilesip testi yalanci negatif gosterebilecegi yonunde guncellenmistir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — OD 0.40-1.99 belirsiz aralıktır; fonksiyonel test doğrulaması gerekir ve bu sürede non-heparin antikoagülasyon sürer.",
-        "B": "YANLIS — Bu OD değeri kesin tanı koydurmaz; ayrıca HİT'te antikoagülasyon süresi trombozun varlığına göre belirlenir, ömür boyu değildir.",
-        "C": "YANLIS — Negatiflik eşiği OD <0.40'tır; 0.85 negatif değildir ve heparine dönmek tehlikelidir.",
-        "D": "YANLIS — ELISA'nın duyarlılığı yüksek, ÖZGÜLLÜĞÜ düşüktür; kesin tanı ancak OD ≥2.00 gibi güçlü pozitiflikte veya fonksiyonel testle konur.",
-        "E": "YANLIS — Tam tersine IgG-spesifik kit tercih edilir; IgM/IgA antikorları klinik olarak anlamsızdır ve polispesifik kit özgüllüğü düşürür."
+        "A": "DOGRU — OD 0,40-1,99 kaydin kendi tablosunda belirsiz araliktir; fonksiyonel test dogrulamasi gerekir ve bu surede non-heparin antikoagulasyon surer.",
+        "B": "YANLIS — Bu OD degeri kesin tani koydurmaz (orta olasilikta esik >=2,00); ayrica kayit antikoagulasyon suresini trombozun varligina gore belirler, omur boyu degil.",
+        "C": "YANLIS — Dislama esigi OD <0,40'tir (bazi kitlerde <0,60); 0,85 negatif degildir ve kayit bu durumda heparinden kacinmayi soyler.",
+        "D": "YANLIS — ELISA'nin duyarliligi yuksek, OZGULLUGU dusuktur; kesin tani OD >=2,00 (yuksek olasilikli 4Ts'te >=1,50) veya pozitif fonksiyonel testle konur, fonksiyonel test istemi OD <0,40 ile sinirli degildir.",
+        "E": "YANLIS — Kayit IgG'ye ozgu kiti tercih eder; IgG/IgA/IgM'i birlikte olcen kitlerden biri icin bildirilen duyarlilik 0,27 ve yuksek yalanci pozitiflik oranidir."
       },
       "etiketler": [
         "Anti-PF4 ELISA",
@@ -62,7 +67,12 @@
         "Tanı Algoritması"
       ],
       "zorluk": "orta",
-      "kaynak": "Pishko & Crowther, UpToDate — HİT tanısı; Arachchillage ve ark. Br J Haematol 2024"
+      "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026)",
+        "yontem": "OD bantlari UpToDate tanı konusundan birebir okundu: OD <0,40 → SRA pozitifligi %0-0,1; 0,40-<1,00 → %1-5; 1,00-<1,40 → %18-30; 1,40-<2,00 → %50-58; >2,00 → %89-100. Yorum tablosu: OD <0,40 HIT dislanir; 0,40-1,99 belirsiz, non-heparin antikoagulan surdurulup fonksiyonel test istenir; OD >=2,00 (yuksek olasilikli 4Ts'te >=1,50) HIT dogrulanir. Kaynakta OLMAYAN sayi duzeltildi: 'ELISA duyarliligi >%98' — kayit 'bildirilen duyarliliklar %91 ile %97'nin uzeri' diyor. Kaydin esiklerin kite gore degistigi uyarisi ve bazi testlerde OD <0,60 olcutu de eklendi. Fonksiyonel testin >%95 duyarlilik/ozgulluk degeri ayni kayittan."
+      }
     },
     {
       "id": "s3",
@@ -75,14 +85,14 @@
         "E": "Salınım oranı %80'in altında kaldığı için sonuç negatif kabul edilir."
       },
       "dogru": "D",
-      "aciklama_kisa": "Terapötik heparin konsantrasyonunda >%20 salınım POZİTİFLİK, supraterapötik konsantrasyonda (100 IU/mL) salınımın BASKILANMASI ise heparin bağımlılığının doğrulanmasıdır; ikisi birlikte klasik HİT'i gösterir.",
-      "aciklama_detay": "SRA'nın iki basamaklı okunması patofizyolojiden doğar. İmmün kompleks oluşumu için PF4:heparin molar oranı dar bir aralıkta (yaklaşık 1:1-1:2) olmalıdır; terapötik konsantrasyonda (0.1-0.3 IU/mL, bazı laboratuvarlarda 0.5 IU/mL'ye kadar) ultra-büyük kompleksler oluşur, FcγRIIa çapraz bağlanır ve trombositler serotonin salar (>%20 pozitif kabul edilir). Supraterapötik heparin (100 IU/mL) ise PF4'ü tek tek bağlayarak stokiyometriyi bozar, kompleksleri çözer ve aktivasyonu BASKILAR. Bu inhibisyonun gösterilmesi, sonucun heparin bağımlı gerçek HİT reaktivitesi olduğunu doğrular; inhibisyon yoksa (özellikle heparinsiz ortamda güçlü salınım varsa) otoimmün HİT/VITT spektrumu düşünülür. Bu olguda heparinsiz salınım %4'tür, yani otoimmün fenotip yoktur. Bir ek tuzak: tikagrelor alan hastaların serumu test donör trombositlerini inhibe ederek SRA'da yalancı negatiflik yapabilir.",
+      "aciklama_kisa": "Kaydin pozitiflik olcutu bir yuzde tabani degil bir ORUNTUDUR: terapotik heparin konsantrasyonunda (0,1-0,3 U/mL) guclu salinim, heparinsiz ortamda ve supraterapotik konsantrasyonda (10-100 U/mL) minimal salinim. Bu oruntu heparin bagimliligini dogrular ve klasik HIT'i gosterir.",
+      "aciklama_detay": "SRA'nin iki basamakli okunmasi patofizyolojiden dogar. Kayit, antijenik komplekslerin dar bir PF4:heparin molar orani aralifinda olustugunu soyler; PF4 tetramerlerinin heparin molekullerine orani 1:1 oldugunda daha fazla ultra-buyuk kompleks olusur ve immunojenite artar ('stokiyometrik immunizasyon modeli'). Terapotik konsantrasyonda (0,1-0,3 U/mL) bu kompleksler olusur, FcγRIIa caprazlanir ve trombositler serotonin salar. Supraterapotik heparin (10-100 U/mL) ise stokiyometriyi bozarak aktivasyonu BASKILAR — kaydin 'HIT'in benzersiz laboratuvar ozelligi' dedigi budur. Ayni model, kardiyopulmoner baypas gibi cok yuksek heparin dozuna maruz kalanlarda HIT'in neden standart doza gore daha az gorulduguna da aciklama getirir.\n\nBu olguda oruntu tamdir: 0,1 IU/mL'de %62, 100 IU/mL'de %6, heparinsiz ortamda %4. Heparinsiz ortamda guclu aktivasyon olmadigi icin otoimmun fenotip yoktur — BSH kilavuzunun spontan HIT olcutu heparinsiz ortamda >%50 serotonin salinimi ister.\n\nKayitta fonksiyonel testin duyarliligi/ozgullugu deneyimli laboratuvarlarda >%95'tir (BSH tablosunda SRA icin duyarlilik 1,00, ozgulluk >0,95; akim sitometrisi 1,00 ve 0,80). Bir ek tuzak: tikagrelor alan hastalarda fonksiyonel testler guvenilmez olabilir ve testi yalanci negatif gosterebilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Kriter tam tersidir: terapötik dozda salınım, yüksek dozda İNHİBİSYON beklenir.",
-        "B": "YANLIS — Yüksek heparinde baskılanma yalancı pozitifliğin değil, gerçek heparin bağımlılığının kanıtıdır.",
-        "C": "YANLIS — Otoimmün HİT için heparinsiz (0 IU/mL) ortamda güçlü aktivasyon (spontan HİT'te >%50 salınım) gerekir; burada bu değer %4'tür.",
-        "D": "DOGRU — Terapötik dozda >%20 salınım + yüksek dozda inhibisyon = pozitif SRA, klasik heparin bağımlı HİT.",
-        "E": "YANLIS — Pozitiflik eşiği %20'dir; %80 gibi bir eşik yoktur."
+        "A": "YANLIS — Olcut tam tersidir: terapotik konsantrasyonda salinim, supraterapotik konsantrasyonda INHIBISYON beklenir.",
+        "B": "YANLIS — Yuksek heparinde baskilanma yalanci pozitifligin degil, gercek heparin bagimliliginin kanitidir; kayit bunu HIT'in benzersiz laboratuvar ozelligi olarak tanimlar.",
+        "C": "YANLIS — BSH kilavuzunun spontan HIT olcutu heparinsiz (0 IU/mL) ortamda >%50 serotonin salinimi ister; burada bu deger %4'tur.",
+        "D": "DOGRU — Terapotik konsantrasyonda guclu salinim + supraterapotik konsantrasyonda inhibisyon = pozitif SRA, klasik heparin bagimli HIT.",
+        "E": "YANLIS — Kayitlar klasik HIT pozitifligi icin bir yuzde tabani vermez; tek yuzdelik esik olan >%80 tepe serotonin salinimi, Warkentin'in SPONTAN HIT tani olcutlerinden biridir ve burada sorulan sey degildir."
       },
       "etiketler": [
         "Serotonin Salınım Testi",
@@ -92,7 +102,12 @@
         "Altın Standart"
       ],
       "zorluk": "zor",
-      "kaynak": "Arachchillage ve ark. Br J Haematol 2024; Konu anlatımı (MediSea premium)"
+      "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+        "yontem": "SRA'nin okunma kurali UpToDate kaydindan birebir alindi: 'pozitif test, terapotik heparin konsantrasyonunda (0,1 U/mL) serotonin salinimi, cok daha yuksek konsantrasyonda (100 U/mL) salinim OLMAMASIDIR'; ayni kayit 'heparin yoklugunda ve yuksek heparin konsantrasyonunda (10-100 U/mL) minimal aktivasyon, dusuk konsantrasyonda (0,1-0,3 U/mL) guclu aktivasyon' der. Kaynakta OLMAYAN iki sayi duzeltildi: (1) '>%20 salinim pozitiflik esigi' hicbir Drive kaydinda yok — kayitlar esigi YUZDE ile degil heparin konsantrasyonu ORUNTUSU ile tanimliyor; (2) 'PF4:heparin molar orani 1:1-1:2' — kayit 'PF4 tetramerlerinin heparin molekullerine molar orani 1:1' diyor. @E, kaydin tek yuzdelik esigi olan >%80 tepe saliniminin KLASIK HIT pozitifligi degil Warkentin'in SPONTAN HIT olcutlerinden biri oldugunu ogretecek sekilde yeniden yazildi. Supraterapotik heparinin inhibisyonu ve stokiyometrik immunizasyon modeli Hoffman Bolum 131'den; >%50 (0 IU/mL) spontan HIT olcutu BSH kilavuzundan."
+      }
     },
     {
       "id": "s4",
@@ -105,14 +120,14 @@
         "E": "Tablo kompartman sendromudur; acil fasyotomi ve heparin infüzyonunun sürdürülmesi gerekir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Akut HİT zemininde varfarin verilmesi kısa yarı ömürlü Protein C'yi hızla tüketir, prokoagülan faktörler dolaşımda kalır ve nabızların korunduğu mikrovasküler tromboz (venöz uzuv gangreni) gelişir; varfarin kesilir, IV K vitamini verilir, tam doz non-heparin antikoagülasyon sürdürülür.",
-      "aciklama_detay": "Akut HİT'te masif trombin jenerasyonu vardır. Bu zeminde K vitamini antagonisti verildiğinde, yarı ömrü yaklaşık 6 saat olan Protein C (ve Protein S) hızla düşerken, Faktör II ve X henüz baskılanmamıştır; denge aşırı protrombotik yöne kayar ve DVT olan ekstremitede mikrovasküler yatak tıkanır. Ayırt edici klinik imza, arteriyel nabızların KORUNMUŞ olmasına karşın distal doku nekrozunun ilerlemesidir — tıkanıklık arteriyel değil mikrovaskülerdir. INR'nin >4.0-5.0 yükselmesi burada antikoagülasyonu değil Protein C çöküşünü yansıtır; bu nedenle INR'ye bakarak antikoagülanı azaltmak ölümcül bir yanılgıdır. Yönetim: varfarini kes, IV K vitamini (5-10 mg) ile Protein C sentezini geri kazandır, tam doz non-heparin antikoagülanı sürdür. Varfarin ancak non-heparin antikoagülan altında trombositler ≥150 × 10⁹/L düzeyine geldikten sonra, düşük dozda (2.5-5 mg) ve en az 5 gün çakıştırmayla başlanabilir.",
+      "aciklama_kisa": "Akut HIT zemininde varfarin verilmesi, Faktor II ve X'e gore kisa yarI omurlu Protein C'yi (ve Protein S'yi) hizla tuketir; denge protrombotik yone kayar ve trombozlu ekstremitede venoz uzuv gangreni gelisir. Varfarin kesilir, K vitamini 5-10 mg IV (30-60 dakikada) verilir, tam doz non-heparin antikoagulasyon surdurulur.",
+      "aciklama_detay": "Kayit mekanizmayi soyle koyar: varfarin baslangicinda (ilk bir-iki gun) geciс bir hiperkoagulabl durum olusur, cunku islevsel Protein C'nin yarI omru pihtilasma faktorleri II ve X'e gore KISADIR; islevsel Protein S de tukenir. Antikoagulan proteinlerin bu hizli tukenmesi, trombozu olan hastalarda venoz uzuv gangreni dahil tromboz riskini artirir. Tablo altta yatan Protein C eksikliginde gozlenmistir ama digerlerinde de olabilir.\n\nAyirt edici klinik imza Hoffman Bolum 131'de birebir yazar: kumarin antikoagulani HIT kaynakli yaygin damar ici pihtilasma zemininde venoz iskemiye (phlegmasia cerulea dolens) ya da venoz uzuv gangrenine yol acabilir ve UZUV KAYBI, uzuv nabizlari PALPABL olsa bile gelisebilir — tikaniklik makrovaskuler arteriyel degildir. (Ayni kayit, nabizlarin YOK olmasini HIT'in arteriyel tromboembolisi icin bir ipucu olarak ayrica tanimlar.)\n\nYonetim kayitlardan birebir: HIT tanisi varfarin alirken konduysa varfarin kesilir ve K vitamini ile geri cevrilir — tipik olarak intravenoz, 5-10 mg, 30-60 dakikada. Gerekce ikilidir: kumarin nekrozu riskini azaltmak ve varfarinin aPTT'yi uzatmasi nedeniyle dogrudan trombin inhibitorunun YETERSIZ dozlanmasini onlemek. Es zamanli olarak non-heparin antikoagulan baslanir/surdurulur. Varfarin ancak non-heparin antikoagulan altinda hasta stabil antikoagule edildikten ve trombosit sayisi >150 x 10⁹/L'ye dondukten sonra, dusuk baslangic dozunda (5 mg veya daha az) ve en az 5 gun cakistirmayla verilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Nabızların palpabl olması makrovasküler arteriyel tıkanıklığı dışlar; sorun mikrovasküler trombozdur.",
-        "B": "DOGRU — Varfarin ilişkili venöz uzuv gangreni; varfarini kes, IV K vitamini ver, tam doz non-heparin antikoagülana geç.",
-        "C": "YANLIS — INR yüksekliği Protein C çöküşünün göstergesidir; antikoagülasyonu azaltmak trombozu hızlandırır.",
-        "D": "YANLIS — Tablo trombotiktir, kanama değildir; ayrıca HİT'te profilaktik trombosit transfüzyonu trombozu şiddetlendirir.",
-        "E": "YANLIS — Kompartman sendromu bu tabloyu açıklamaz ve heparinin sürdürülmesi mutlak kontrendikedir."
+        "A": "YANLIS — Nabizlarin palpabl olmasi makrovaskuler arteriyel tikanikligi dislar; kayit bu tabloda uzuv kaybinin nabizlar palpabl olsa bile gelistigini soyler.",
+        "B": "DOGRU — Varfarin iliskili venoz uzuv gangreni; varfarini kes, K vitamini 5-10 mg IV (30-60 dakikada) ver, tam doz non-heparin antikoagulana gec.",
+        "C": "YANLIS — Kayit bu tabloda varfarinin KESILIP geri cevrilmesini soyler; antikoagulasyonu azaltarak izlemek degil.",
+        "D": "YANLIS — Tablo trombotiktir, kanama degildir; ayrica kayitlar HIT'te profilaktik trombosit transfuzyonu vermemeyi soyler.",
+        "E": "YANLIS — Kompartman sendromu bu tabloyu aciklamaz ve kayitlar HIT tanisinda tum heparin kaynaklarindan kacinmayi soyler."
       },
       "etiketler": [
         "Venöz Uzuv Gangreni",
@@ -122,7 +137,12 @@
         "Mikrovasküler Tromboz"
       ],
       "zorluk": "zor",
-      "kaynak": "Crowther & Pishko, UpToDate — HİT yönetimi; Konu anlatımı (MediSea premium)"
+      "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026)",
+        "yontem": "Mekanizma UpToDate yonetim konusundan: varfarinin ilk bir-iki gununde Protein C'nin — Faktor II ve X'e gore KISA yarI omru nedeniyle — tukenmesiyle geciс bir hiperkoagulabl durum olusur, Protein S de duser ve trombozlu hastada venoz uzuv gangreni riski artar. Nabizlarin korunmasi Hoffman Bolum 131'den birebir: 'uzuv kaybi, uzuv nabizlari palpabl olsa bile olabilir'. K vitamini dozu ClinicalKey ve Ferri kayitlarindan birebir: 5-10 mg IV, 30-60 dakikada; gerekce 'kumarin nekrozu riskini azaltmak VE varfarinin aPTT'yi uzatmasi nedeniyle DTI'nin yetersiz dozlanmasini onlemek'. Kaynakta OLMAYAN iki sayi cikarildi: 'Protein C yarI omru yaklasik 6 saat' (kayit sayI vermiyor, yalnizca 'kisa' der) ve 'INR >4,0-5,0 Protein C cokusunu yansitir' (kayitta boyle bir esik yok). Varfarinin yeniden baslatilma kurali kayitlardan: trombosit >150 x 10⁹/L, baslangic dozu 5 mg veya daha az, en az 5 gun parenteral ajanla cakistirma."
+      }
     },
     {
       "id": "s5",
@@ -135,14 +155,14 @@
         "E": "Argatroban; hepatobiliyer yolla elimine edildiği için böbrek yetmezliğinde doz ayarı gerektirmez."
       },
       "dogru": "E",
-      "aciklama_kisa": "Argatroban yalnızca hepatobiliyer yolla atılır; böbrek yetmezliği ve hemodiyalizde doz ayarı gerekmediği için ilk tercihtir (yarı ömrü 40-50 dakika, aPTT ile bazalin 1.5-3.0 katı hedeflenir).",
-      "aciklama_detay": "HİT'te non-heparin antikoagülan seçimi organ fonksiyonuna göre yapılır. Argatroban hepatobiliyer klirensli bir doğrudan trombin inhibitörüdür: böbrek yetmezliğinde/diyalizde doz ayarı gerekmez (1-2 µg/kg/dk), buna karşın karaciğer yetmezliği, yoğun bakım, kalp yetmezliği veya kardiyak cerrahi sonrası başlangıç dozu 0.5 µg/kg/dk'ya düşürülür. Bivalirudin ise %80 enzimatik, %20 renal atılımlıdır; böbrek yetmezliğinde doz azaltılır. Fondaparinuks böbrekle atılır ve CrCl <30 mL/dk'da kontrendikedir — PF4 ile oligomer yapmaması onu immünolojik olarak güvenli kılar ama farmakokinetik engeli kaldırmaz. Diyaliz devresinin kendisi için heparin yerine sitrat antikoagülasyonu kullanılır. Varfarin akut fazda trombositler ≥150 × 10⁹/L olmadan asla başlanmaz (venöz uzuv gangreni riski). DOAC'lar idame ve klinik olarak stabil hastalarda onay dışı seçenektir; ağır böbrek yetmezliğinde rivaroksaban da kısıtlıdır.",
+      "aciklama_kisa": "Argatroban cogunlukla karacigerde metabolize edilir ve IZOLE bobrek yetmezliginde doz ayari gerekmez; kayit kronik bobrek hastaligi + normal karaciger islevinde argatrobani terapotik dozda ilk tercih sayar (1-2 µg/kg/dk, aPTT bazalin 1,5-3 kati, 100 saniyeyi gecmeyecek).",
+      "aciklama_detay": "HIT'te non-heparin antikoagulan secimi organ islevine gore yapilir ve kayit bunu acikca ayirir. Kronik bobrek hastaligi (normal karaciger islevi) → argatroban terapotik dozda; argatroban bulunamazsa bivalirudin, bobrek bozuklugunun derecesine gore azaltilmis baslangic dozu ve yakin izlemle. Argatroban cogunlukla karacigerde metabolize edildigi icin IZOLE bobrek bozuklugunda doz ayari GEREKMEZ; standart baslangic dozu 1-2 mcg/kg/dk surekli infuzyondur, aPTT bazalin 1,5-3 kati (100 saniyeyi gecmeyecek) hedefiyle ayarlanir. Yarı omru 24 dakikadir; kararli duruma 1-3 saatte ulasilir ve kesildikten sonra aPTT iki saat icinde normale doner.\n\nBivalirudin bir hirudin analogu dogrudan trombin inhibitorudur; yarI omru yaklasik 25 dakika (son donem bobrek hastaliginda yaklasik 3,5 saate uzar), hemodiyalizle uzaklastirilabilir ve bobrek yetmezliginde azaltilmis dozlarla guvenle kullanilmistir (ornegin bobrek ya da birlesik karaciger/bobrek bozuklugunda 0,03-0,05 mg/kg/saat). Fondaparinuks bobrekle atilir: CrCl 30-50 mL/dk'da doz ayari gerekir ve CrCl <30 mL/dk'da KULLANILMAMALIDIR; uzun yarI omru (17-21 saat) ve antidotunun olmamasi ek kisitlardir.\n\nDiyaliz devresinin antikoagulasyonu ayri bir karardir ve kaynak burada sitrati ONERMEZ: BSH kilavuzu, aktif HIT'i olup hemofiltrasyon gereken hastanin sitrat yerine argatroban ya da danaparoid gibi bir non-heparin antikoagulan almasini onerir (2B); HIT oykusu olup hemofiltrasyon gerekenlerde argatroban, danaparoid veya sitrat secenekleri birlikte sunulur (1C). Varfarin akut fazda, hasta stabil antikoagule edilip trombositler >150 x 10⁹/L'ye donmeden baslanmaz.\n\nKaynaklar arasi fark: UpToDate tablosu fondaparinuks icin 'CrCl <30 mL/dk ise kullanilmamali' der; buna karsin Eur J Clin Pharmacol 2025 sistematik derlemesi hemodiyaliz hastasi 37 HIT olgusunu toplar (en sik baslangic dozu 2,5 mg/gun), cogunda trombosit toparlanmasi, kanama %10,8, trombotik olay %5,4 bildirir ve fondaparinuksun 'ozellikle birinci secenek ajanlar bulunamadiginda potansiyel bir alternatif olabilecegi, dikkatle ve hastaya gore uyarlanarak kullanilmasi gerektigi' sonucuna varir; ayni derleme surekli olmayan diyaliz kiplerinde hastalarin %18,9'unda devre pihtilasmasi bildirir. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Fondaparinuks renal atılımlıdır ve CrCl <30 mL/dk'da kontrendikedir.",
-        "B": "YANLIS — LMWH dahil tüm heparinler HİT'te mutlak kontrendikedir (çapraz reaktivite).",
-        "C": "YANLIS — Akut fazda ve trombositler ≥150 × 10⁹/L'ye çıkmadan varfarin başlamak venöz uzuv gangreni riskini doğurur.",
-        "D": "YANLIS — Akut, ağır trombositopenik ve diyalize bağlı bu tabloda parenteral ve kısa yarı ömürlü bir ajan tercih edilir; ağır böbrek yetmezliğinde rivaroksaban da uygun değildir.",
-        "E": "DOGRU — Argatroban hepatobiliyer eliminasyonu sayesinde böbrek yetmezliği ve hemodiyalizde doz ayarı gerektirmez."
+        "A": "YANLIS — Fondaparinuks bobrekle atilir ve UpToDate tablosu CrCl <30 mL/dk'da kullanilmamasi gerektigini soyler; 2025 sistematik derlemesi onu 'birinci secenek ajanlar bulunamadiginda potansiyel alternatif' sayar, ILK TERCIH degil.",
+        "B": "YANLIS — Kayitlar 'HIT tedavisinde LMWH kullanma' uyarisini dogrudan verir ve tanili hastada LMWH dahil tum heparin kaynaklarindan yasam boyu kacinilmasini soyler.",
+        "C": "YANLIS — Varfarin, hasta non-heparin antikoagulanla stabil antikoagule edilip trombositler >150 x 10⁹/L'ye donmeden baslanmaz; aksi halde venoz uzuv gangreni riski dogar.",
+        "D": "YANLIS — Akut trombozda kayit once parenteral bir ajan onerir (argatroban, bivalirudin, danaparoid, fondaparinuks); agir bobrek yetmezliginde dogrudan Faktor Xa inhibitorleri de kisitlidir.",
+        "E": "DOGRU — Argatroban cogunlukla karacigerde metabolize edilir ve izole bobrek bozuklugunda doz ayari gerektirmez; kayit bu durumda onu terapotik dozda ilk tercih sayar."
       },
       "etiketler": [
         "Argatroban",
@@ -152,7 +172,12 @@
         "İlaç Seçimi"
       ],
       "zorluk": "orta",
-      "kaynak": "Stojadinovic ve ark. Eur J Clin Pharmacol 2025; Arachchillage ve ark. Br J Haematol 2024"
+      "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Stojadinovic M ve ark. Safety and efficacy of fondaparinux use in hemodialysis patients with heparin-induced thrombocytopenia: a systematic review. Eur J Clin Pharmacol 2025;81:1759-1772",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Stojadinovic M ve ark. Safety and efficacy of fondaparinux use in hemodialysis patients with heparin-induced thrombocytopenia: a systematic review. Eur J Clin Pharmacol 2025;81:1759-1772",
+        "yontem": "Secim kurali UpToDate yonetim konusundan birebir: 'kronik bobrek hastaligi (ve normal karaciger islevi) olanlarda argatrobani terapotik dozda kullaniriz'; argatroban cogunlukla karacigerde metabolize edilir ve 'IZOLE bobrek yetmezliginde doz ayari gerekmez'. Doz ve izlem ayni kayittan: 1-2 mcg/kg/dk, aPTT bazalin 1,5-3 kati, 100 saniyeyi gecmeyecek. Kaynakta OLMAYAN iki sayi duzeltildi: argatroban yarI omru 'yaklasik 40-50 dakika' — kayit 24 DAKIKA diyor; bivalirudin icin '%80 enzimatik/%20 renal' dagilimi hicbir kayitta yok, kaydin verdigi sey ~25 dakikalik yarI omur (son donem bobrek hastaliginda ~3,5 saat), bobrek yetmezliginde azaltilmis doz ve hemodiyalizle uzaklastirilabilirlik. Diyaliz devresinin kendisi icin 'sitrat kullanilir' iddiasi CIKARILDI ve kaynakla TERS oldugu icin duzeltildi: BSH kilavuzu aktif HIT'te hemofiltrasyon gerektiren hastada sitrat yerine argatroban veya danaparoid onerir (2B). Fondaparinuks icin kaynaklar arasi fark notu eklendi."
+      }
     },
     {
       "id": "s6",
@@ -160,19 +185,19 @@
       "secenekler": {
         "A": "Argatroban standart dozda (2 µg/kg/dk) başlanmalı; karaciğer yetmezliği farmakokinetiğini etkilemez.",
         "B": "Fondaparinuks tercih edilmeli; karaciğer yetmezliğinde en güvenli ajandır.",
-        "C": "Bivalirudin tercih edilebilir; plazma esterazlarıyla yıkıldığı için karaciğer yetmezliğinde doz ayarı gerekmez, argatroban seçilirse doz 0.5 µg/kg/dk'ya düşürülmelidir.",
+        "C": "Danaparoid (varsa), fondaparinuks veya bivalirudin terapotik dozda kullanilabilir; argatroban baska secenek yoksa ve dusurulmus baslangic dozuyla (0,5-1,2 µg/kg/dk) verilmelidir.",
         "D": "Antikoagülasyondan kaçınılmalı; sirozun kendisi yeterli otoantikoagülasyon sağlar.",
         "E": "Apiksaban oral yolla başlanmalı; yoğun bakımda parenteral ajanlara üstündür."
       },
       "dogru": "C",
-      "aciklama_kisa": "Bivalirudin başlıca enzimatik (plazma esterazları) yolla temizlendiği için karaciğer yetmezliğinde doz ayarı gerektirmez; argatroban kullanılacaksa hepatobiliyer eliminasyonu nedeniyle başlangıç dozu 0.5 µg/kg/dk'ya düşürülmelidir.",
-      "aciklama_detay": "İki doğrudan trombin inhibitörünün eliminasyon yolları birbirinin aynası gibidir ve seçim buna göre yapılır. Argatroban hepatobiliyer atılımlıdır: karaciğer yetmezliği, yoğun bakım hastası, kalp yetmezliği veya kardiyak cerrahi sonrası dönemde başlangıç dozu 0.5 µg/kg/dk'ya indirilir, aksi halde birikip kanama yapar. Bivalirudin %80 plazma esterazları/proteolizle, %20 böbrekle temizlenir; yarı ömrü yaklaşık 25 dakikadır, karaciğer yetmezliğinde doz ayarı gerekmezken ağır böbrek yetmezliğinde doz azaltılır. Sirozda uzamış bazal aPTT ve INR ek bir tuzaktır: bu değerler antikoagülan etkinliği değil sentez yetersizliğini yansıtır, dolayısıyla aPTT hedefi bazal değere göre tanımlanmalı, gerekirse anti-IIa kromojenik düzey kullanılmalıdır. Sirozda kanama ve tromboz riski birlikte artar; 'otoantikoagülasyon' kavramı yanlıştır ve HİT'te antikoagülasyondan kaçınmak uzuv/yaşam kaybı riskini artırır.",
+      "aciklama_kisa": "Kayit belirgin karaciger bozuklugunda (bobrek islevi normalken) danaparoid (varsa), fondaparinuks veya bivalirudini terapotik dozda onerir ve argatrobandan baska secenek yoksa kacinmayi soyler; argatroban kullanilacaksa hepatobiliyer eliminasyonu nedeniyle baslangic dozu 0,5-1,2 µg/kg/dk'ya indirilir.",
+      "aciklama_detay": "Secim eliminasyon yoluna gore yapilir ve kaydin karaciger hastaligi icin verdigi liste nettir: belirgin hepatik bozukluk ve normal bobrek islevi varsa danaparoid (bulunabiliyorsa), fondaparinuks ya da bivalirudin terapotik dozda kullanilir; dogrudan oral Faktor Xa inhibitorleri hafif hepatik yetersizlikte dikkatle kullanilabilir ama orta-agir hepatik bozuklukta genellikle kullanilmamalidir; ARGATROBAN baska secenek yoksa kacinilmalidir.\n\nArgatroban cogunlukla karacigerde metabolize edilir, bu yuzden hepatik bozuklukta doz ayari ZORUNLUDUR: kayit total serum bilirubini >1,5 mg/dL olanlarda, birlesik hepatik/renal bozuklukta, kalp yetmezliginde, agir anazarkada ve kardiyak cerrahi sonrasi donemde 0,5-1,2 mcg/kg/dk gibi muhafazakar bir baslangic dozu onerir ve bu hastalarda ilac baslangicindan/doz degisikliginden sonra aPTT'nin dort saatlik araliklarla kontrol edilmesini soyler. Cok organ yetmezligi olan kritik hastalarda 0,5 mcg/kg/dk ile baslanir (kucuk bir calisma 0,2 mcg/kg/dk'yi dusundurmustur).\n\nBivalirudin icin kayit 'doz ayari gerekmez' demez; standart baslangic dozu yaklasik 0,15 mg/kg/saat, aPTT bazalin 1,5-2,5 katina ayarlanacak sekildedir ve HEPATIK bozuklukta 0,14 mg/kg/saat, bobrek ya da birlesik bozuklukta 0,03-0,05 mg/kg/saat dozlari basariyla kullanilmistir. Yarı omru yaklasik 25 dakikadir, hemodiyalizle uzaklastirilabilir ve PT/INR'yi argatrobandan daha az uzatir. Kaydin bivalirudin icin verdigi mekanizma proteolizdir.\n\nSirozda uzamis bazal aPTT ek bir tuzaktir: kayitlar aPTT'yi yukselten 'baska aciklamalar' arasinda karaciger hastaligini, varfarin tedavisini ve antifosfolipid sendromunu sayar ve bu zeminde aPTT ile izlenen dogrudan trombin inhibitoru tedavisinin karistirilmasina karsi uyarir. 'Sirozun otoantikoagulasyon sagladigi' iddiasinin kayitlarda karsiligi yoktur ve kayit akut HIT'te antikoagulasyonu zorunlu sayar.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Karaciğer yetmezliğinde argatroban birikir; başlangıç dozu 0.5 µg/kg/dk'ya düşürülmelidir.",
-        "B": "YANLIS — Fondaparinuks karaciğer yetmezliğinde doz ayarı gerektirmese de uzun yarı ömrü (17 saat) ve antidotsuzluğu nedeniyle kanama riski yüksek yoğun bakım hastasında ilk tercih değildir.",
-        "C": "DOGRU — Bivalirudin karaciğer yetmezliğinde doz ayarı gerektirmez; argatroban seçilirse doz 0.5 µg/kg/dk'ya düşürülür.",
-        "D": "YANLIS — Siroz koruyucu değildir; akut HİT'te tam doz antikoagülasyon zorunludur.",
-        "E": "YANLIS — Akut fazda, hemodinamisi kırılgan yoğun bakım hastasında kısa yarı ömürlü parenteral ajan tercih edilir; DOAC'lar stabil/idame dönem seçeneğidir."
+        "A": "YANLIS — Kayit hepatik bozuklukta argatrobandan baska secenek yoksa kacinmayi soyler ve kullanilacaksa baslangic dozunun 0,5-1,2 µg/kg/dk'ya indirilmesini ister; standart 2 µg/kg/dk degildir.",
+        "B": "YANLIS — Fondaparinuks karaciger bozuklugunda doz ayari gerektirmez ve kaydin listesinde yer alir; ancak 'en guvenli ajan' degildir: uzun yarI omru (17-21 saat) ve antidotunun olmamasi nedeniyle kayit onu acil invaziv girisim olasiligi olan hastada uygun gormez.",
+        "C": "DOGRU — Kaydin karaciger hastaligi listesi danaparoid (varsa), fondaparinuks veya bivalirudindir; argatroban baska secenek yoksa ve 0,5-1,2 µg/kg/dk gibi dusurulmus bir baslangic dozuyla verilir.",
+        "D": "YANLIS — Kayitlarda 'otoantikoagulasyon' diye bir koruma yok; kayit HIT tanisinda tam doz non-heparin antikoagulasyonu onerir.",
+        "E": "YANLIS — Akut trombotik riskte kayit once parenteral ajan onerir; orta-agir hepatik bozuklukta dogrudan oral Faktor Xa inhibitorleri genellikle kullanilmamalidir."
       },
       "etiketler": [
         "Bivalirudin",
@@ -182,7 +207,12 @@
         "Farmakokinetik"
       ],
       "zorluk": "zor",
-      "kaynak": "Arachchillage ve ark. Br J Haematol 2024; Konu anlatımı (MediSea premium)"
+      "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu)",
+        "yontem": "Kaynak bu soruyu BUYUK olcude degistirdi. UpToDate yonetim konusu 'belirgin hepatik bozukluk (ve normal bobrek islevi)' icin danaparoid (varsa), fondaparinuks VEYA bivalirudini terapotik dozda onerir ve 'argatroban baska secenek yoksa kacinilmalidir' der. Kaynakta OLMAYAN iki iddia duzeltildi: (1) 'bivalirudin plazma esterazlariyla yikilir, karaciger yetmezliginde doz ayari GEREKMEZ' — kayit hepatik bozuklukta 0,14 mg/kg/saat doz verir (standart ~0,15 mg/kg/saat, aPTT bazalin 1,5-2,5 kati), yani ayari olan bir doz tarifi var ve 'plazma esterazlari' ifadesi hicbir kayitta yok; kayitlarin bivalirudin icin verdigi mekanizma PROTEOLIZDIR. (2) argatroban icin tek bir '0,5 µg/kg/dk' sayisi — kayit hepatik bozuklukta 0,5-1,2 mcg/kg/dk araligini (total bilirubin >1,5 mg/dL, birlesik hepatik/renal bozukluk, kalp yetmezligi, agir anazarka, kardiyak cerrahi sonrasi) verir, cok organ yetmezligi olan yogun bakim hastasinda 0,5 mcg/kg/dk ile baslar. @B, fondaparinuksun karaciger yetmezliginde doz ayari GEREKTIRMEDIGI ve kaydin onu onerdigi gercegi karsisinda yeniden yazildi: yanlislik 'en guvenli ajan' superlatifinde ve uzun yarI omur/antidotsuzluk kisitinda."
+      }
     },
     {
       "id": "s7",
@@ -195,14 +225,14 @@
         "E": "Transfüzyon yapılmalı ve antikoagülan geçici olarak kesilmelidir."
       },
       "dogru": "A",
-      "aciklama_kisa": "HİT'te profilaktik trombosit transfüzyonu kontrendikedir: verilen trombositler dolaşımdaki patojenik antikorlarca anında aktive edilerek arteriyel/venöz tromboz ve uzuv kaybı riskini artırır; yalnızca yaşamı tehdit eden kanama veya zorunlu invaziv girişim varlığında düşünülür.",
-      "aciklama_detay": "HİT'te trombositopeni bir kanama hastalığı değil, tüketim ve aktivasyonun göstergesidir; nadir seviye tipik olarak 20-60 × 10⁹/L bandındadır ve spontan kanama nadirdir. Transfüze edilen trombositler, dolaşımda hâlâ bulunan IgG-PF4-heparin immün kompleksleri için yeni FcγRIIa yüzeyi sunar; sonuç ek trombin jenerasyonu ve trombozdur — yani 'yakıt eklemek'. Bu nedenle transfüzyon yalnızca aktif, yaşamı tehdit eden kanamada veya ertelenemez invaziv girişim öncesinde, antikoagülasyon sürdürülerek düşünülür. Aynı mantıkla akut HİT'te vena kava filtresi takılmasından da kaçınılır (filtrede trombotik oklüzyon ve venöz gangren riski). Trombosit sayısı <10-20 × 10⁹/L'ye inmesi HİT için atipiktir ve DİK ya da otoimmün HİT gibi ek bir süreci düşündürür. Trombopoietin reseptör agonistlerinin HİT'te yeri yoktur; trombosit sayısı etkin antikoagülasyon altında günler içinde kendiliğinden düzelir.",
+      "aciklama_kisa": "Kayitlar HIT'te profilaktik trombosit transfuzyonu vermemeyi soyler: ek trombositler trombotik olaylari tetikleyebilir ('atese yakit eklemek'). Transfuzyon yalnizca hasta kanıyorsa (trombosit <50.000/microL; santral sinir sistemi kanamasinda <100.000/microL), tani belirsizse ya da invaziv girisim gerekiyorsa dusunulur.",
+      "aciklama_detay": "HIT'te trombositopeni bir kanama hastaligi degil, tuketim ve aktivasyonun gostergesidir; kaynagin tablosunda Tip II HIT'in nadir trombosit sayisi genellikle >20.000/microL, medyan 60.000/microL'dir ve kanama nadirdir.\n\nKayitlarin kurali acik: profilaktik trombosit transfuzyonu verilmez. UpToDate gerekceyi iki ayakta kurar — bu sendromda kanama riski dusuktur ve ek trombositlerin trombotik olaylari tetikleme olasiligi vardir ('atese yakit eklemek'). Kaydin dayandigi 6332 HIT hastalik retrospektif derlemede hastalarin yaklasik %7'si trombosit almis; trombosit alanlarda arteriyel tromboz orani %6,9'a karsi %3,1 (mutlak artis %3,8; duzeltilmis OR 3,4, %95 GA 1,2-9,5) iken venoz tromboz oraninda fark bulunmamistir (duzeltilmis OR 0,8, %95 GA 0,4-1,7). Transfuzyon kanama varsa (trombosit <50.000/microL, santral sinir sistemi kanamasinda <100.000/microL), tani belirsizse ya da invaziv girisim gerekiyorsa, hastaya gore bireyselleştirilerek dusunulur.\n\nAyni mantikla akut HIT'te vena kava filtresi takilmasindan da KACINILIR: kayitlar ilerleyici alt ekstremite venoz trombozu ve venoz uzuv gangrenine ilerleme riskinin yuksek oldugunu, bunun kismen HIT'te kullanilan antikoagulanlarin yuzeye bagli trombini iyi inhibe edememesinden ve filtre varliginin terapotik doz antikoagulasyonu caydirmasindan kaynaklanabilecegini soyler.\n\nTrombosit sayisinin cok derin dusmesi HIT icin atipiktir: kaynagin HIT fenotip tablosunda 'yaygin damar ici pihtilasmayla seyreden agir HIT' alisilmadik derecede derin trombositopeni (<20.000/microL) ile tanimlanir. Etkin antikoagulasyon altinda trombositopeni heparin kesildikten sonra tipik olarak yedi gun icinde, siklikla daha erken duzelir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Profilaktik transfüzyon kontrendikedir; trombotik riski artırır.",
-        "B": "YANLIS — HİT'te eşik değere dayalı profilaktik transfüzyon kuralı uygulanmaz; tablo trombotiktir.",
-        "C": "YANLIS — IVIG refrakter otoimmün HİT/VITT ve zorunlu cerrahi öncesinde kullanılır; profilaktik transfüzyonu meşrulaştırmak için değil.",
-        "D": "YANLIS — Trombopoietin reseptör agonistleri HİT tedavisinde yer almaz; trombositler antikoagülasyon altında kendiliğinden yükselir.",
-        "E": "YANLIS — Antikoagülanı kesmek en tehlikeli adımdır; tromboz riski antikoagülasyon kesildiğinde yükselir."
+        "A": "DOGRU — Kayitlar profilaktik trombosit transfuzyonu vermemeyi soyler; trombosit alan HIT hastalarinda arteriyel tromboz orani daha yuksek bulunmustur (%6,9'a karsi %3,1).",
+        "B": "YANLIS — Kayitlar HIT'te esik degere dayali profilaktik transfuzyon kurali uygulamaz; transfuzyon kanama, tani belirsizligi veya invaziv girisim gerekcesine baglanir.",
+        "C": "YANLIS — IVIG, kayitlarda inatci trombositopeni ve/veya yineleyen/dirençli tromboz ile zorunlu cerrahi hazirligi icin tanimlanir; profilaktik transfuzyonu mesrulastirmak icin degil.",
+        "D": "YANLIS — Drive kayitlarinin HIT tedavi secenekleri arasinda trombopoietin reseptor agonisti YOK; kayit trombositopeninin heparin kesildikten sonra tipik olarak yedi gun icinde, siklikla daha erken duzeldigini soyler.",
+        "E": "YANLIS — Kayit HIT'te antikoagulasyonun surdurulmesini onerir; transfuzyon dusunuluyorsa bile antikoagulasyon kesilmez."
       },
       "etiketler": [
         "Trombosit Transfüzyonu",
@@ -212,7 +242,12 @@
         "Tedavi Tuzakları"
       ],
       "zorluk": "kolay",
-      "kaynak": "Crowther & Pishko, UpToDate — HİT yönetimi; Konu anlatımı (MediSea premium)"
+      "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+        "yontem": "Kural kayitlardan birebir: 'Profilaktik trombosit transfuzyonu VERME (transfuzyon hasta kanıyorsa ya da tani belirsizse uygundur)' ve UpToDate 'kanamanin tedavisinin tersine, trombosit transfuzyonlari ve geri cevirme ajanlari HIT'te kanamayi onlemek icin rutin olarak profilaktik kullanilmaz — ek trombositlerin trombotik olaylari tetikleme olasiligi (atese yakit eklemek) nedeniyle' der. Kaynagin kendi sayilari eklendi: 6332 HIT hastasini kapsayan retrospektif derlemede yaklasik %7 trombosit almis, arteriyel tromboz orani %6,9'a karsi %3,1 (mutlak artis %3,8; duzeltilmis OR 3,4, %95 GA 1,2-9,5), venoz tromboz oraninda fark yok (duzeltilmis OR 0,8, %95 GA 0,4-1,7). Kanama esikleri: trombosit <50.000/microL (santral sinir sistemi kanamasinda <100.000/microL). Vena kava filtresi yasagi ve gerekcesi uc kayitta birebir. Kaynakta OLMAYAN iddia duzeltildi: 'trombopoietin reseptor agonistlerinin HIT'te yeri yoktur' — hicbir Drive kaydi TPO reseptor agonistinden soz etmiyor; @D kaydin kendi olgusuna (heparin kesildikten sonra trombositopeni tipik olarak yedi gun icinde, siklikla daha erken duzelir) dayandirildi."
+      }
     },
     {
       "id": "s8",
@@ -225,14 +260,14 @@
         "E": "Trombotik trombositopenik purpura; acil plazma değişimi ve ADAMTS13 düzeyi istenmelidir."
       },
       "dogru": "D",
-      "aciklama_kisa": "Heparin maruziyeti olmaksızın yüksek OD ve heparinsiz ortamda >%50 serotonin salınımı (100 IU/mL'de inhibisyon ile) spontan/otoimmün HİT sendromunun tanımıdır; tedavi non-heparin antikoagülasyon, ağır seyirde yüksek doz IVIG'dir.",
-      "aciklama_detay": "Spontan HİT sendromu, yakın heparin maruziyeti olmaksızın — sıklıkla ortopedik cerrahi (özellikle diz artroplastisi) veya ağır bakteriyel/viral enfeksiyon sonrası — gelişen otoimmün HİT fenotipidir. Bakteriyel hücre duvarı bileşenlerinin (lipid A/polisakkarit) PF4 ile kompleks yapıp ön-immünizasyon oluşturması mekanizma olarak öne sürülür. Tanı üç ayağa dayanır: (1) heparin maruziyetinin olmaması, (2) yüksek ELISA OD pozitifliği, (3) fonksiyonel testte 0 IU/mL heparinde >%50 serotonin salınımı ve 100 IU/mL'de inhibisyon. Otoimmün fenotipte trombositopeni klasik HİT'e göre daha derindir (<20 × 10⁹/L olabilir), seyir daha uzun sürer ve heparin kesilmesiyle düzelmez — çünkü antikorlar heparinden bağımsız çalışır. Tedavide tam doz non-heparin antikoagülan temeldir; refrakter/ağır olgularda FcγRIIa'yı doyuran yüksek doz IVIG (toplam 2 g/kg) ve gerektiğinde plazma değişimi eklenir. Steroid bu tabloda ana tedavi değildir.",
+      "aciklama_kisa": "Heparin maruziyeti olmaksizin guclu pozitif anti-PF4 ve heparinsiz ortamda >%50 serotonin salinimi (100 IU/mL'de inhibisyonla birlikte) spontan HIT olcutlerini karsilar; tedavi tam doz non-heparin antikoagulasyon, inatci trombositopeni veya direncli trombozda IVIG'dir.",
+      "aciklama_detay": "'Spontan HIT', BSH kilavuzunun otoimmun HIT (aHIT) basligi altinda tanimladigi, onceden hic heparin maruziyeti olmadan gelisen nadir bir bicimdir. Hastalar heparin almamis olsa da genellikle cerrahi girisim sonrasi enfeksiyon ya da inflamasyon tasir; kilavuz ortopedik cerrahiler sirasinda salinan glikozaminoglikanlarin ya da enfeksiyonlarda bakteriyel antijenlerin PF4-heparin antikor olusumunu tetikleyebilecegini, bakteri hucre duvarlari ile RNA/DNA nukleotidlerinin PF4'e baglanarak HIT antijenlerini andirdigina dair kanit bulundugunu soyler. Tanimlanan tetikleyiciler arasinda diz replasmani cerrahisi ve enfeksiyon one cikar.\n\nKilavuzun aktardigi Warkentin olcutleri bes maddedir: (1) baska aciklamasi olmayan trombositopeni, (2) tromboz, (3) yakin heparin maruziyetinin olmamasi, (4) ELISA'da (en az iki farkli test) guclu pozitif PF4-heparin antikorlari ile guclu pozitif trombosit aktivasyon testi (>%80 tepe serotonin salinimi), heparinsiz ortamda guclu aktivasyon (0 IU/mL'de >%50 salinim) ve seyreltilmis hasta serumuyla ek heparin bagimli aktivasyon, (5) HIT serumlarinin diger karakteristik ozellikleri (100 IU/mL heparinde ve Fc reseptor blokeri monoklonal antikorla inhibisyon). Bu olgu dort ve besinci maddeyi karsilar: OD 2,9, 0 IU/mL'de %68, 100 IU/mL'de %5. Olcutlerin katiligi bir gerekcedir — ornekler uzmanlasmis laboratuvarlara gonderilmelidir ama bu baslangic tedavisini geciktirmemelidir.\n\nOtoimmun fenotipte antikorlar heparinden bagimsiz calistigi icin tablo heparin kesilmesiyle duzelmez; kaynagin aHIT siniflamasi bunu dogrudan tanimlar ('gecikmis baslangicli HIT': heparin kesildikten sonra baslayan ya da kotulesen trombositopeni; 'inatci HIT': heparin kesildikten bir haftadan uzun suren HIT).\n\nTedavinin temeli tam doz non-heparin antikoagulandir. IVIG, kaynakta heparin maruziyeti olmamasina ragmen inatci trombositopenisi ve/veya yineleyen ya da direncli trombozu olan hastalarla sinirlandirilir; kipler 1 g/kg gunde bir kez iki gun ya da 0,4 g/kg gunde bir kez dort-bes gundur ve kayit — tedavi yaniti birkac gun surdugu icin — 0,4 g/kg'lik kipi tercih edebilecegini belirtir; HIT'te kipleri karsilastiran kanit yoktur. IVIG'in etkisi trombosit Fc reseptorleri uzerinden inhibisyondur; direncli olguda plazma degisimi eklenir. Steroid bu tabloda ana tedavi olarak tanimlanmaz.",
       "secenekAciklamalari": {
-        "A": "YANLIS — İTP masif trombozla seyretmez; ayrıca yüksek titreli anti-PF4 ve fonksiyonel test pozitifliği tanıyı HİT spektrumuna oturtur.",
-        "B": "YANLIS — Antifosfolipid sendromu düşünülebilir ancak anti-PF4 ve fonksiyonel test bulguları HİT spektrumu için tanı koydurucudur.",
-        "C": "YANLIS — Dilüsyonel trombositopeni bu derinlikte olmaz ve pulmoner emboliyi açıklamaz.",
-        "D": "DOGRU — Spontan (otoimmün) HİT; non-heparin antikoagülasyon, ağır seyirde yüksek doz IVIG.",
-        "E": "YANLIS — TTP'de mikroanjiyopatik hemoliz ve şistositler beklenir; burada tablo anti-PF4 aracılı immünotrombozdur."
+        "A": "YANLIS — Guclu pozitif anti-PF4 ve fonksiyonel test bulgulari tabloyu anti-PF4 aracili bozukluklar grubuna oturtur; kaynakta immun trombositopeni bu bulgularla tanimlanmaz.",
+        "B": "YANLIS — Anti-PF4 ve fonksiyonel test oruntusu spontan HIT olcutlerini karsiliyor; kaynak taniyi bu olcutlerle kurar.",
+        "C": "YANLIS — Dilusyonel trombositopeni bu derinlikte olmaz ve pulmoner emboliyi aciklamaz.",
+        "D": "DOGRU — Spontan (otoimmun) HIT; tam doz non-heparin antikoagulasyon, inatci trombositopeni veya yineleyen/direncli trombozda IVIG (1 g/kg x 2 gun ya da 0,4 g/kg x 4-5 gun).",
+        "E": "YANLIS — Trombotik trombositopenik purpurada mikroanjiyopatik hemoliz beklenir; burada bulgular anti-PF4 aracili immunotrombozu gosterir."
       },
       "etiketler": [
         "Spontan HİT",
@@ -242,27 +277,32 @@
         "Diz Artroplastisi"
       ],
       "zorluk": "zor",
-      "kaynak": "Scully & Lester, Hematology Am Soc Hematol Educ Program 2024"
+      "kaynak": "Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Scully M & Lester W. Demystifying autoimmune HIT. Hematology Am Soc Hematol Educ Program 2024:403-409; Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026); Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Scully M & Lester W. Demystifying autoimmune HIT. Hematology Am Soc Hematol Educ Program 2024:403-409; Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026); Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026)",
+        "yontem": "Tani olcutleri BSH kilavuzundaki Warkentin olcutlerinden birebir alindi (bes madde): aciklanamayan trombositopeni, tromboz, yakin heparin maruziyetinin olmamasi, ELISA'da (en az iki farkli testle) guclu pozitif PF4-heparin antikorlari + guclu pozitif trombosit aktivasyon testi (>%80 tepe serotonin salinimi) + heparinsiz ortamda guclu aktivasyon (0 IU/mL'de >%50 salinim) + seyreltilmis serumla heparin bagimli aktivasyon, ve HIT serumlarinin diger ozellikleri (100 IU/mL heparinde ve Fc reseptor blokeri monoklonal antikorla inhibisyon). Tetikleyiciler BSH'den: diz replasmani cerrahisi ve enfeksiyon; ortopedik cerrahide salinan glikozaminoglikanlar ya da bakteriyel antijenler; bakteri hucre duvarlari ve RNA/DNA nukleotidlerinin PF4'e baglandigina dair kanit. Kaynakta OLMAYAN mekanizma duzeltildi: 'lipid A/polisakkarit' ifadesi hicbir kayitta yok. IVIG dozu kaynagin kendi kipleriyle degistirildi: 1 g/kg gunde bir kez iki gun VEYA 0,4 g/kg gunde bir kez dort-bes gun; kayit tedavi yanitinin birkac gun surmesi nedeniyle 0,4 g/kg x 4-5 gun kipini tercih edebilecegini soyler ve IVIG'i inatci trombositopeni ve/veya yineleyen/direncli tromboz olgulariyla sinirlar."
+      }
     },
     {
       "id": "s9",
       "metin": "Adenovirüs vektörlü aşıdan 11 gün sonra şiddetli baş ağrısı ile başvuran 34 yaşında kadın hastada serebral venöz sinüs trombozu ve trombosit sayısı 28 × 10⁹/L saptanıyor. D-dimer ileri derecede yüksek, fibrinojen düşük. Hastanın hiç heparin kullanmadığı biliniyor. Hızlı otomatize kemilüminesans anti-PF4 testi NEGATİF geliyor.\n\nBu aşamada en uygun yaklaşım hangisidir?",
       "secenekler": {
         "A": "Hızlı test negatif olduğu için anti-PF4 aracılı bir bozukluk ekarte edilir; heparin infüzyonu güvenle başlanabilir.",
-        "B": "Aşı ilişkili immün trombotik trombositopeni düşünülmeli: tanı anti-PF4 ELISA ve PF4 eklenmiş fonksiyonel testle konur; heparinden kaçınılarak non-heparin antikoagülan ve yüksek doz IVIG başlanmalıdır.",
+        "B": "Anti-PF4 aracili bir bozukluk (VITT) dusunulmeli: tani standart anti-PF4 ELISA ve heparinden bagimsiz PF4 temelli fonksiyonel testle konur; heparinden kacinilarak non-heparin antikoagulan ve IVIG baslanmalidir.",
         "C": "Tablo dissemine intravasküler koagülasyondur; tek başına taze donmuş plazma ve fibrinojen replasmanı yeterlidir.",
         "D": "Antikoagülasyon kontrendikedir; yalnızca trombosit transfüzyonu ve steroid verilmelidir.",
         "E": "Serebral venöz tromboz nedeniyle acil trombolitik tedavi ilk seçenektir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Adenoviral vektörlü aşı sonrası tromboz + trombositopenide hızlı testlerin (CLIA/LIA) NEGATİF olması tanıyı dışlamaz — tanı anti-PF4 ELISA ve PF4 eklenmiş fonksiyonel testle konur; tedavi heparinden kaçınma, non-heparin antikoagülasyon ve yüksek doz IVIG'dir.",
-      "aciklama_detay": "Aşı ilişkili immün trombotik trombositopenide (VITT) antikorlar PF4 üzerindeki heparin bağlanma bölgesine doğrudan ve yüksek afiniteyle bağlanır; oligo/monoklonaldir ve heparinden bağımsız çalışır. Bu yapısal fark bir laboratuvar paradoksu yaratır: hızlı otomatize testler (CLIA, LIA) bu antikorları KAÇIRIR ve yanlış negatif verir; tanı ancak standart anti-PF4 IgG ELISA'da yüksek OD ve PF4 eklenmiş fonksiyonel testlerle (PF4-enhanced SRA, akım sitometrik P-selektin ekspresyon tayini) konur. Klinik imza tipik olarak aşıdan 5-30 gün sonra atipik bölge trombozu (serebral venöz sinüs, splanknik ven), derin trombositopeni, çok yüksek D-dimer ve düşük fibrinojendir. Tedavide heparinden kaçınılır, non-heparin antikoagülan verilir ve FcγRIIa'yı doyuran yüksek doz IVIG (toplam 2 g/kg) esastır; refrakter olguda plazma değişimi eklenir. Profilaktik trombosit transfüzyonu ve tek başına destek tedavisi yetersizdir.",
+      "aciklama_kisa": "Adenoviral vektorlu asi sonrasi tromboz + trombositopenide hizli (kemiluminesans) PF4/heparin testlerinin NEGATIF olmasi taniyi dislamaz — ilk VITT kohortlarinin tamaminda bu testler negatifti; tani standart anti-PF4 ELISA'da cok yuksek OD ve antikorlarin trombositleri aktive ettiginin gosterilmesiyle konur, tedavi heparinden kacinma, non-heparin antikoagulasyon ve IVIG'dir.",
+      "aciklama_detay": "VITT'te antikorlar PF4 uzerindeki HEPARIN BAGLANMA bolgesine baglanir ve bu baglanma heparinle inhibe edilir; oligoklonal/monoklonaldir. Klasik HIT'in poliklonal anti-PF4 antikorlari ise farkli aminoasitlere baglanir. Bu yapisal fark bir laboratuvar paradoksu yaratir: kemiluminesans yontemi gibi hizli HIT testleri ilk VITT kohortlarinin TAMAMINDA negatif dogrulanmistir, cunku bu testler PF4/HEPARIN antikorlarina ozgudur; HIT ELISA'lari ise (IgG ya da polispesifik) heparinden bagimsiz PF4 antikorlarini da yakalar ve bunlarda OD duzeyleri klasik HIT'te gorulenden belirgin yuksektir. Kaydin ogrenme hedefi bunu iki cumleye indirir: hizli PF4/heparin testleri VITT'te siklikla negatiftir, ancak heparine bagli olmayan hizli PF4 testleri taniya yardim edebilir.\n\nIlk kohortlarin klinik imzasi genc ve onemli ozgecmisi olmayan bireylerde yuksek olumle seyreden tablo, dusuk fibrinojen aktivitesi ve belirgin yuksek D-dimerdir.\n\nTedavide heparinden kacinilir. Kayit, heparin kesilmesinin zorunlu gorunmedigini ama alternatif antikoagulanlar bulundugu icin bunun bir degerlendirme konusu oldugunu, akut donemde varfarinden KACINILMASI gerektigini soyler. IVIG hem aHIT hem VITT icin onerilir — agirlikli olarak trombosit Fc reseptorleri uzerinden inhibisyon saglayarak; yararli olmakla birlikte trombosit sayisinin normalleşmesi daha uzun surebilir ve VITT/aHIT antikorlarinin 'gucu' ile daha yuksek olum orani plazma degisimini one cikarir. UpToDate yonetim konusunun IVIG kipleri 1 g/kg gunde bir kez iki gun ya da 0,4 g/kg gunde bir kez dort-bes gundur.\n\nTerminoloji notu: kayit VITT'i artik 'virus-induced immune thrombotic thrombocytopenia' olarak tanimliyor — baslangicta adenoviral vektorlu COVID-19 asilariyla (cogu artik kullanimda degil) tanimlanmis, sonra ayni ya da neredeyse ayni anti-PF4 otoantikorlari adenoviral enfeksiyon veya monoklonal gamopati gibi baska tetikleyicilerde de gosterilmistir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Hızlı testlerin negatifliği tanıyı dışlamaz; bu tabloda heparin başlamak tehlikelidir.",
-        "B": "DOGRU — ELISA + PF4 eklenmiş fonksiyonel test ile tanı; heparinsiz antikoagülasyon ve yüksek doz IVIG.",
-        "C": "YANLIS — Tüketim koagülopatisi bulguları eşlik etse de altta yatan immünotromboz tedavi edilmeden replasman yeterli değildir.",
-        "D": "YANLIS — Antikoagülasyon (non-heparin) tedavinin temelidir; trombosit transfüzyonu trombozu şiddetlendirir.",
-        "E": "YANLIS — Trombolitik ilk seçenek değildir; tedavinin omurgası non-heparin antikoagülasyon ve immünomodülasyondur."
+        "A": "YANLIS — Hizli PF4/heparin testleri VITT'te siklikla negatiftir ve ilk kohortlarin tamaminda negatifti; negatiflik taniyi dislamaz.",
+        "B": "DOGRU — Standart anti-PF4 ELISA ve heparinden bagimsiz PF4 temelli fonksiyonel testle tani; heparinden kacinma, non-heparin antikoagulasyon ve IVIG.",
+        "C": "YANLIS — Dusuk fibrinojen ve yuksek D-dimer tabloya eslik etse de kayit tedavinin omurgasini antikoagulasyon ve immunomodulasyon olarak tanimlar; replasman tek basina yeterli degildir.",
+        "D": "YANLIS — Kayit non-heparin antikoagulani tedavinin parcasi sayar; HIT spektrumunda profilaktik trombosit transfuzyonu onerilmez.",
+        "E": "YANLIS — Kayitlarda trombolitik ilk secenek olarak tanimlanmaz; tedavi antikoagulasyon ve IVIG/plazma degisimi uzerine kurulur."
       },
       "etiketler": [
         "VITT",
@@ -272,7 +312,12 @@
         "IVIG"
       ],
       "zorluk": "orta",
-      "kaynak": "Scully & Lester, Hematology Am Soc Hematol Educ Program 2024; Konu anlatımı (MediSea premium)"
+      "kaynak": "Scully M & Lester W. Demystifying autoimmune HIT. Hematology Am Soc Hematol Educ Program 2024:403-409; Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Scully M & Lester W. Demystifying autoimmune HIT. Hematology Am Soc Hematol Educ Program 2024:403-409; Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026)",
+        "yontem": "Laboratuvar paradoksu Hematology 2024 ASH Education Program kaydindan birebir: ilk VITT kohortlarinin TAMAMINDA kemiluminesans gibi hizli HIT testleri negatif dogrulanmistir, cunku bu testler PF4/heparin antikorlarina ozguyken HIT ELISA'lari heparinden bagimsiz PF4 antikorlarini da — klasik HIT'te gorulenden cok daha yuksek OD duzeyleriyle — yakalar; ayni kaydin ogrenme hedefi 'hizli PF4/H testleri VITT'te siklikla negatiftir, ancak hizli PF4 testleri taniya yardim edebilir' der. VITT antikorlarinin PF4 uzerindeki heparin baglanma bolgesine baglandigi ve bu baglanmanin heparinle inhibe edildigi, klasik HIT'in poliklonal antikorlarinin ise farkli aminoasitlere baglandigi ayni kayittan. Dusuk fibrinojen ve belirgin yuksek D-dimer de ayni kohort tanimindan. Kaynakta OLMAYAN iki ifade cikarildi: 'asidan 5-30 gun sonra' zaman penceresi hicbir kayitta yok; 'akim sitometrik P-selektin ekspresyon tayini' VITT tanisi icin kayitlarda tanimlanmiyor (BSH kaydi P-selektin akim sitometrisini genel HIT fonksiyonel testi olarak anlatir). IVIG dozu kaynagin kendi kipleriyle yazildi. 2026 UpToDate'in VITT'i artik 'virus-induced immune thrombotic thrombocytopenia' olarak tanimladigi ve adenoviral enfeksiyon ya da monoklonal gamopati gibi tetikleyicileri de kapsadigi eklendi."
+      }
     },
     {
       "id": "s10",
@@ -285,14 +330,14 @@
         "E": "Elektif cerrahi, fonksiyonel antikorlar negatifleşene kadar (tipik olarak yaklaşık 100 gün) ertelenmelidir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Fonksiyonel antikorlar (SRA) hâlâ pozitifken elektif kardiyak cerrahi ertelenir; antikorlar tipik olarak 50-100 gün içinde kaybolur ve ancak negatifleştikten sonra (uzak/remote HİT) intraoperatif kısa süreli heparin düşünülebilir.",
-      "aciklama_detay": "HİT'in evreleri tedavi kararını belirler. Trombosit sayısının normale dönmesi antikorların kaybolduğu anlamına GELMEZ: subakut HİT A evresinde trombositler düzelmiştir ama hem immünolojik hem fonksiyonel testler pozitiftir; bu evrede heparin verilmesi hızlı ve ağır bir anamnestik yanıt doğurabilir. Bu nedenle ertelenebilir (elektif) girişimler, fonksiyonel test negatifleşene kadar — pratikte yaklaşık 100 gün — bekletilir. Uzak (remote) HİT evresinde, yani ELISA ve SRA'nın ikisi de negatifleştiğinde, zorunlu kardiyak cerrahide YALNIZCA intraoperatif kısa süreli heparin kullanılabilir; ameliyat öncesi ve sonrası dönemde tüm heparinler (yıkama dozları dahil) yasaktır, non-heparin antikoagülan kullanılır. Ertelenemeyen acil cerrahide seçenekler bivalirudin temelli kardiyopulmoner baypas, preoperatif plazma değişimi (taze donmuş plazma ile) veya yüksek doz IVIG'dir. Trombosit transfüzyonu bir hazırlık stratejisi değildir.",
+      "aciklama_kisa": "Fonksiyonel antikorlar hala pozitifken elektif kardiyak cerrahi ertelenir; kayit ameliyatin PF4/heparin antikorlari saptanamaz hale gelene kadar — tipik olarak yaklasik uc ay, 100 gune kadar — geciktirilmesini soyler, antikorlar daha uzun da kalabilir.",
+      "aciklama_detay": "HIT'in evreleri tedavi kararini belirler ve kayit bes evre tanimlar. Trombosit sayisinin normale donmesi antikorlarin kayboldugu anlamina GELMEZ: subakut HIT A evresinde fonksiyonel test pozitiftir (genellikle immunoassay de pozitiftir); subakut HIT B'de fonksiyonel test negatif, immunoassay pozitiftir; remote (uzak) HIT'te her ikisi de negatiftir.\n\nGerekce kayitta acikca yazar: klinik anlamli antikorlar (pozitif fonksiyonel test) hala varsa heparin maruziyeti hizli baslangicli klinik HIT'i — trombositopeni ve yasami tehdit edebilecek tromboz — tetikleyebilir. Buna karsin antikorlar saptanamiyorsa heparin maruziyeti bir anamnestik yanit uretebilir ama hastalarda klinik HIT tetiklenmeden once siklikla bir ya da daha fazla gunluk bir pencere bulunur. Bu nedenle mumkun olan her yolla heparinden kacinilir ve girisim geciktirilir: kayit ameliyatin PF4/heparin antikorlari saptanamaz hale gelene kadar — tipik olarak yaklasik uc ay, 100 gune kadar — ertelenmesini soyler ve klinik anlamli antikorlarin yaklasik 100 gun kaldigini, ama daha uzun surebilecegini belirtir.\n\nAntikorlar kayboldugunda (remote HIT) heparin maruziyeti YALNIZCA ameliyat gunune sinirlanir; sonraki antikoagulasyon non-heparin bir ajanla saglanir. Ertelenemeyen girisimde kaydin secenekleri non-heparin antikoagulasyon, plazmaferez, IVIG ya da epoprostenoldur; veri cok kisitlidir ve karar bireyselleştirilir. Trombosit transfuzyonu kayitlarda bir cerrahi hazirlik yontemi olarak tanimlanmaz.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Trombosit normalleşmesi antikor kaybını göstermez; SRA pozitifken heparin anamnestik ağır yanıt doğurur.",
-        "B": "YANLIS — Risk intraoperatif maruziyette de vardır; elektif girişim ertelenebilir olduğu için beklenmelidir.",
-        "C": "YANLIS — LMWH çapraz reaksiyon verir ve hiçbir evrede alternatif değildir.",
-        "D": "YANLIS — Trombosit transfüzyonu bu tabloda trombotik riski artırır ve cerrahi hazırlık yöntemi değildir.",
-        "E": "DOGRU — Elektif cerrahi fonksiyonel antikorlar negatifleşene kadar (yaklaşık 100 gün) ertelenir."
+        "A": "YANLIS — Trombosit normalleşmesi antikor kaybini gostermez; kayit fonksiyonel test pozitifken heparin maruziyetinin hizli baslangicli klinik HIT'i tetikleyebilecegini soyler.",
+        "B": "YANLIS — Risk intraoperatif maruziyette de vardir; kayit ertelenebilir girisimde beklemeyi soyler.",
+        "C": "YANLIS — Kayitlar HIT tanisinda LMWH dahil tum heparin kaynaklarindan kacinmayi soyler; LMWH hicbir evrede alternatif olarak tanimlanmaz.",
+        "D": "YANLIS — Trombosit transfuzyonu kayitlarda cerrahi hazirlik yontemi degildir ve profilaktik kullanimi onerilmez.",
+        "E": "DOGRU — Elektif cerrahi, PF4/heparin antikorlari saptanamaz hale gelene kadar (tipik olarak yaklasik uc ay, 100 gune kadar) ertelenir."
       },
       "etiketler": [
         "Subakut HİT",
@@ -302,27 +347,32 @@
         "Kardiyak Cerrahi"
       ],
       "zorluk": "orta",
-      "kaynak": "Ortel & Welsby, UpToDate — Kardiyak/vasküler cerrahide HİT yönetimi"
+      "kaynak": "Ortel TL & Welsby IJ, UpToDate — Management of heparin-induced thrombocytopenia (HIT) during cardiac or vascular surgery (konu son guncelleme 13 Ekim 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Ortel TL & Welsby IJ, UpToDate — Management of heparin-induced thrombocytopenia (HIT) during cardiac or vascular surgery (konu son guncelleme 13 Ekim 2025)",
+        "yontem": "Erteleme kurali UpToDate kardiyak/vaskuler cerrahi konusundan birebir: 'mumkunse ameliyati PF4/heparin antikorlari saptanamaz hale gelene kadar geciktiririz; bu tipik olarak yaklasik uc ay (100 gune kadar) surer'; klinik anlamli antikorlar (pozitif fonksiyonel test) 'yaklasik 100 gun (yaklasik uc ay) kalir, ama daha uzun da surebilir'. Evre tanimlari ayni kayittan: subakut HIT A pozitif fonksiyonel test (genellikle pozitif immunoassay ile), subakut HIT B negatif fonksiyonel + pozitif immunoassay, remote HIT ikisinin de negatif olmasi. Kaynakta OLMAYAN sayi duzeltildi: '50-100 gun' araligi kayitta yok. Ertelenemeyen cerrahide secenekler kaydin kendi listesine cekildi: non-heparin antikoagulasyon, plazmaferez, IVIG ya da epoprostenol."
+      }
     },
     {
       "id": "s11",
       "metin": "Akut HİT tanılı (SRA pozitif) 59 yaşında hastada, sol ana koroner darlığı ve tekrarlayan istirahat anjinası nedeniyle ERTELENEMEYEN koroner baypas cerrahisi kararı veriliyor. Kardiyopulmoner baypas gerekecek.\n\nİntraoperatif antikoagülasyon için en uygun strateji hangisidir?",
       "secenekler": {
-        "A": "Bivalirudin temelli kardiyopulmoner baypas antikoagülasyonu (bolus + infüzyon, prime solüsyona ek doz, aktive pıhtılaşma zamanı hedefi >480 saniye).",
+        "A": "Bivalirudin temelli kardiyopulmoner baypas antikoagulasyonu (1 mg/kg bolus + 2,5 mg/kg/saat infuzyon, prime solusyona 50 mg).",
         "B": "Standart heparin ile baypas; intraoperatif heparinin kısa süreli olması riski ortadan kaldırır.",
         "C": "Fondaparinuks infüzyonu ile baypas antikoagülasyonu.",
         "D": "Antikoagülansız kardiyopulmoner baypas; devre pıhtılaşması trombositopeni nedeniyle beklenmez.",
         "E": "Varfarin ile INR 3-4 aralığına getirilerek cerrahiye alınması."
       },
       "dogru": "A",
-      "aciklama_kisa": "Akut HİT'te ertelenemeyen kardiyopulmoner baypasta en güvenli seçenek bivalirudin temelli antikoagülasyondur (1.0 mg/kg bolus + 2.5 mg/kg/saat infüzyon, prime solüsyona 50 mg, hedef aktive pıhtılaşma zamanı >480 saniye); alternatif hazırlık yolları plazma değişimi ve yüksek doz IVIG'dir.",
-      "aciklama_detay": "Kardiyopulmoner baypas devresinin çok yüksek doz antikoagülasyon gerektirmesi, akut HİT'te ciddi bir ikilem yaratır. Bivalirudin bu bağlamda heparinin en güvenli alternatifidir: kısa yarı ömrü (yaklaşık 25 dakika) ve büyük ölçüde enzimatik eliminasyonu yönetimi kolaylaştırır. Pratikte 1.0 mg/kg IV bolus ardından 2.5 mg/kg/saat infüzyon uygulanır, prime solüsyona 50 mg eklenir ve hedef aktive pıhtılaşma zamanı >480 saniyedir. Bivalirudinin özgün tuzağı, durgun kan bulunan alanlarda (kardiyotomi rezervuarı, ven greft segmentleri) peptidin proteolitik yıkımı nedeniyle lokal pıhtı oluşabilmesidir; bu yüzden devre içinde sürekli akış sağlanır. İkinci strateji preoperatif antikor yükünü düşürmektir: 1-2 seans plazma değişimi (albümin değil TAZE DONMUŞ PLAZMA ile — donör poliklonal IgG2'si FcγRIIa'yı kompetitif bloke eder) veya yüksek doz IVIG (1-2 g/kg) sonrası standart heparin ile cerrahi mümkün hale gelebilir. Antikoagülansız baypas ölümcül devre trombozu demektir.",
+      "aciklama_kisa": "Akut HIT'te ertelenemeyen kardiyopulmoner baypasta kaydin verdigi kip bivalirudin temelli antikoagulasyondur (pompa ustunde 1 mg/kg bolus + 2,5 mg/kg/saat infuzyon, prime solusyona 50 mg); alternatif hazirlik yollari plazmaferez, IVIG ve epoprostenoldur.",
+      "aciklama_detay": "Kardiyopulmoner baypas devresinin cok yuksek doz antikoagulasyon gerektirmesi, akut HIT'te ciddi bir ikilem yaratir. Kaydin bivalirudin dozlari sunlardir: pompa USTUNDE 1 mg/kg bolus, 2,5 mg/kg/saat infuzyon ve kardiyopulmoner baypas prime solusyonuna eklenen 50 mg; pompa DISINDA 0,75 mg/kg bolus ve 1,75 mg/kg/saat infuzyon (baypasa gecilirse ek 0,25 mg/kg bolus ve infuzyonun 2,5 mg/kg/saate yukseltilmesi).\n\nIzlem konusunda kayit acik bir uyari tasir: aktive pihtilasma zamani (ACT) degerleri baypas sirasinda antikoagulasyon DERECESINI izlemek icin KULLANILMAZ, cunku ACT ile bivalirudin konsantrasyonu arasinda — nadiren bulunabilen ekarin pihtilasma zamaninin tersine — dogrusal bir iliski yoktur. Bazal ACT'nin iki katina cikmasi yalnizca ilacin dolasima girip etki ettiginin kanitidir ve tablodaki bolus/infuzyon kilavuzlari ampiriktir. Bobrek bozuklugunda bolus degismez, infuzyon hedef ACT'yi korumak uzere ayarlanir.\n\nBivalirudinin ozgun tuzagi, proteolize ugramasi nedeniyle ekstrakorporeal devrede durgun kan bulunan alanlarda pihti riski dogurmasidir; kayit bu yuzden ozel cerrahi ve anestezi manevralari gerektigini soyler.\n\nIkinci strateji antikorun etkisini azaltmaktir. Plazmaferez PF4/heparin antikorlarini uzaklastirmak icin kullanilir: akut ya da subakut HIT'li 11 kardiyak cerrahi olgusunu kapsayan bir seride intraoperatif plazmaferezin ardindan intraoperatif heparin verilmis, TEK bir plazmaferez seansi anti-PF4/heparin antikor titresini yaklasik %50-80 azaltmis ve titresi dusen hastalarin hicbirinde klinik HIT gelismemistir. Preoperatif yuksek doz IVIG de antikor aktivitesini azaltmak icin kullanilabilir; kaydin somut verisi tek bir olgu bildirimidir (gunde 90 gram, iki gun) ve bu hastada SRA geciсi olarak negatiflesmistir. Plazmaferez ya da IVIG secimi kurumsal deneyime baglidir; IVIG daha az invazivdir, plazmaferezin antikor titresi uzerindeki etkisi daha uzun surebilir. Ucuncu bir secenek heparinle birlikte intravenoz epoprostenoldur (vazodilatasyon nedeniyle vazopressor infuzyonu gerekir). Antikoagulansiz baypas kayitlarda bir secenek olarak yer almaz.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Bivalirudin temelli baypas antikoagülasyonu; hedef aktive pıhtılaşma zamanı >480 saniye.",
-        "B": "YANLIS — Akut evrede (SRA pozitif) kısa süreli heparin dahi ağır trombotik reaksiyon doğurur; intraoperatif tek doz heparin yalnızca uzak (remote) evrede düşünülür.",
-        "C": "YANLIS — Fondaparinuks uzun yarı ömürlü, izlemi güç ve baypas antikoagülasyonu için onaylı/uygun bir ajan değildir.",
-        "D": "YANLIS — Trombositopeni koruyucu değildir; antikoagülansız baypas devre trombozuyla sonuçlanır.",
-        "E": "YANLIS — Akut HİT'te varfarin venöz uzuv gangreni riski doğurur ve baypas antikoagülasyonu sağlamaz."
+        "A": "DOGRU — Bivalirudin temelli baypas antikoagulasyonu: 1 mg/kg bolus, 2,5 mg/kg/saat infuzyon, prime solusyona 50 mg. (ACT bu baglamda antikoagulasyon derecesini TITRE etmek icin kullanilmaz.)",
+        "B": "YANLIS — Kayit fonksiyonel test pozitifken heparin maruziyetinin hizli baslangicli HIT'i tetikleyebilecegini soyler; ameliyat gunune sinirli heparin yalnizca antikorlarin negatiflestigi remote evrede tanimlanir.",
+        "C": "YANLIS — Fondaparinuks uzun yarI omurlu (17-21 saat), antidotsuzdur ve kayitlarda baypas antikoagulasyonu icin bir kip olarak tanimlanmaz.",
+        "D": "YANLIS — Trombositopeni koruyucu degildir; antikoagulansiz baypas kayitlarin secenek listesinde yer almaz.",
+        "E": "YANLIS — Akut HIT'te varfarin venoz uzuv gangreni riski dogurur (kayit akut donemde varfarinden kacinmayi soyler) ve baypas antikoagulasyonu saglamaz."
       },
       "etiketler": [
         "Kardiyopulmoner Baypas",
@@ -332,7 +382,12 @@
         "Acil Cerrahi"
       ],
       "zorluk": "zor",
-      "kaynak": "Ortel & Welsby, UpToDate — Kardiyak/vasküler cerrahide HİT yönetimi; Konu anlatımı (MediSea premium)"
+      "kaynak": "Ortel TL & Welsby IJ, UpToDate — Management of heparin-induced thrombocytopenia (HIT) during cardiac or vascular surgery (konu son guncelleme 13 Ekim 2025); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Ortel TL & Welsby IJ, UpToDate — Management of heparin-induced thrombocytopenia (HIT) during cardiac or vascular surgery (konu son guncelleme 13 Ekim 2025); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+        "yontem": "Dozlar UpToDate'in kardiyak cerrahi bivalirudin tablosundan birebir: pompa USTUNDE 1 mg/kg bolus + 2,5 mg/kg/saat infuzyon, kardiyopulmoner baypas prime solusyonuna 50 mg; pompa DISINDA 0,75 mg/kg + 1,75 mg/kg/saat. Kaynakla TERS olan iddia duzeltildi: 'aktive pihtilasma zamani hedefi >480 saniye' — ayni tablo 'ACT degerleri kardiyopulmoner baypas sirasinda antikoagulasyon derecesini izlemek icin KULLANILMAZ; ACT degerleriyle bivalirudin konsantrasyonu arasinda dogrusal iliski yoktur (ekarin pihtilasma zamaninin tersine, ki o da nadiren bulunur). Bazal ACT'nin iki katina cikmasi, bivalirudinin dolasima girip etki ettiginin kanitidir. Tablodaki bolus ve infuzyon kilavuzlari ampiriktir' der. Plazmaferez icin kaynakta OLMAYAN mekanizma ('albumin degil taze donmus plazma — donor poliklonal IgG2'si FcγRIIa'yi kompetitif bloke eder') cikarildi; kaydin kendi sayisi konuldu: tek seans anti-PF4/heparin antikor titresini yaklasik %50-80 azaltti (11 kardiyak cerrahi olgusu). Preoperatif IVIG icin '1-2 g/kg' cikarildi: kaydin verdigi sey TEK bir olgu bildirimidir (gunde 90 gram, iki gun). Bivalirudinin durgun kanda pihti riski Hoffman Bolum 131'den (proteoliz). Epoprostenol secenegi eklendi."
+      }
     },
     {
       "id": "s12",
@@ -340,19 +395,19 @@
       "secenekler": {
         "A": "Argatroban kesilip ertesi gün varfarin 10 mg yükleme dozu ile başlanmalı; çakıştırma gereksizdir.",
         "B": "Varfarin başlanmalı ve INR 2-3 aralığına gelince argatroban derhal kesilmelidir.",
-        "C": "Argatroban sürdürülürken düşük dozda (≤5 mg) varfarin başlanmalı, en az 5 gün çakıştırılmalı; argatroban PT/INR'yi yapay yükselttiği için çakıştırma döneminde daha yüksek bir INR hedefi kullanılmalı ve argatroban kesildikten 4-6 saat sonra INR ile doğrulanmalıdır.",
+        "C": "Argatroban surdurulurken dusuk dozda (5 mg veya daha az) varfarin baslanmali, en az bes gun cakistirilmali; hem varfarin hem argatroban PT/INR'yi yukselttigi icin kurumun kendi reaktiflerine gore belirlenmis bir cakistirma INR hedefi kullanilmali ve argatroban ancak INR hedef aralikta oldugunda kesilmelidir.",
         "D": "Varfarin yerine hemen düşük molekül ağırlıklı heparine geçilip ardından varfarin eklenmelidir.",
         "E": "Trombosit sayısı 150 × 10⁹/L'nin üzerine çıktığı için antikoagülasyon tamamen kesilebilir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Varfarin ancak trombositler ≥150 × 10⁹/L olduktan sonra düşük dozda başlanır, en az 5 gün argatrobanla çakıştırılır; argatroban INR'yi yapay yükselttiği için çakıştırmada daha yüksek INR hedefi kullanılır ve gerçek INR ilaç kesildikten 4-6 saat sonra ölçülerek doğrulanır.",
-      "aciklama_detay": "Bu geçişte iki ayrı tuzak üst üste biner. Birincisi zamanlama: trombosit sayısı ≥150 × 10⁹/L'ye ulaşmadan varfarin başlanması Protein C çöküşü yoluyla venöz uzuv gangrenine yol açar; bu yüzden düşük doz (2.5-5 mg) ve en az 5 günlük çakıştırma kuralı vardır. İkincisi laboratuvar: argatroban bir doğrudan trombin inhibitörü olarak protrombin zamanını ve dolayısıyla INR'yi yapay olarak uzatır. Çakıştırma döneminde ölçülen INR, varfarinin gerçek K vitamini bağımlı faktör baskılanmasını olduğundan yüksek gösterir; INR 2-3 görüldüğünde argatroban kesilirse hasta aslında yetersiz antikoagülandır ve rebound tromboz gelişir. Bu nedenle kombinasyon döneminde daha yüksek bir INR hedefi (yaklaşık >4.0) benimsenir ve karar, argatroban kesildikten 4-6 saat sonra ölçülen INR veya kromojenik Faktör X düzeyi ile doğrulanır. Antikoagülasyon süresi trombozun varlığına göre belirlenir; trombositler düzeldi diye kesilmez.",
+      "aciklama_kisa": "Varfarin ancak hasta non-heparin antikoagulanla stabil antikoagule edilip trombositler >=150.000/microL olduktan sonra, dusuk dozda (5 mg veya daha az) baslanir ve en az bes gun cakistirilir; argatroban da INR'yi yukselttigi icin cakistirma INR hedefi kurumun kendi reaktiflerine gore belirlenir, oyle ki argatroban kesildiginde INR 2-3 araliginda olsun.",
+      "aciklama_detay": "Bu gecis iki ayri tuzagi ust uste bindirir.\n\nBirincisi zamanlama. Kayit varfarinin ancak hasta non-heparin antikoagulanla stabil antikoagule edildikten ve trombosit sayisi en az 150.000/microL'ye ciktiktan sonra kullanilabilecegini soyler; daha erken baslamak Protein C'nin hizli tukenmesi yoluyla venoz uzuv gangreni riskini dogurur. Yukleme dozu degil DUSUK baslangic dozu (5 mg veya daha az) kullanilir, non-heparin antikoagulan en az bes gun surdurulur ve kesilmeden once INR hedef aralikta (2-3) olmalidir.\n\nIkincisi laboratuvar. Argatroban bir dogrudan trombin inhibitoru olarak protrombin zamanini ve dolayisiyla INR'yi uzatir — yani cakistirma doneminde olculen INR varfarinin gercek etkisini olduğundan yuksek gosterir. Kayit bu noktada tek bir sayI vermez, bir SUREC tanimlar: hem varfarin hem argatroban PT/INR'yi yukselttigi icin kurum kilavuzlari, argatroban KESILDIGINDE INR'nin 2-3 araliginda olmasini saglayacak uygun bir cakistirma INR hedefi belirlemelidir ve bu hedef her kurumda kullanilan PT/INR reaktiflerine gore DEGISIR. Bivalirudin de PT/INR'yi uzatir ama argatrobandan daha az.\n\nAntikoagulasyon suresi trombozun varligina gore belirlenir; kayit trombozu olan hastada bunu uc aya kadar surdururken, trombozu olmayanlarda daha kisa bir sure (trombosit sayisi normalleşene kadar) secenegini de aktarir. Trombositler duzeldi diye tedavi kesilmez ve HIT tanisi konan hasta LMWH ve heparin yikamalari dahil tum heparin kaynaklarindan yasam boyu kacinir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Yükleme dozu ve çakıştırmasız geçiş, K vitamini bağımlı antikoagülan boşluğu ve Protein C düşüşü riski doğurur.",
-        "B": "YANLIS — Argatroban INR'yi yapay yükselttiği için INR 2-3'te kesmek yetersiz antikoagülasyon bırakır.",
-        "C": "DOGRU — Düşük doz varfarin + en az 5 gün çakıştırma + yüksek INR hedefi + ilaç kesildikten 4-6 saat sonra doğrulama.",
-        "D": "YANLIS — HİT'te heparin sınıfının tamamı kontrendikedir.",
-        "E": "YANLIS — Trombotik olay varlığında antikoagülasyon trombosit normalleşmesiyle kesilmez."
+        "A": "YANLIS — Kayit yukleme dozu degil dusuk baslangic dozu ve en az bes gun cakistirma ister; cakistirmasiz gecis K vitamini bagimli faktorlerin baskilandigi donemde antikoagulan bosluk birakir.",
+        "B": "YANLIS — Argatroban da INR'yi yukseltir; INR 2-3 gorulur gorulmez kesmek, varfarinin gercek etkisi henuz yetersizken antikoagulasyonu birakmak olur. Kayit kesme kararini kurumun belirledigi cakistirma INR hedefine baglar.",
+        "C": "DOGRU — Dusuk doz varfarin (5 mg veya daha az) + en az bes gun cakistirma + kurumun reaktiflerine gore belirlenmis cakistirma INR hedefi; argatroban kesildiginde INR 2-3 araliginda olmali.",
+        "D": "YANLIS — Kayitlar HIT tanisinda LMWH dahil tum heparin kaynaklarindan kacinmayi soyler.",
+        "E": "YANLIS — Trombotik olay varliginda antikoagulasyon trombosit normalleşmesiyle kesilmez; kayit sureyi trombozun varligina gore belirler."
       },
       "etiketler": [
         "Varfarin Geçişi",
@@ -362,27 +417,32 @@
         "İdame Antikoagülasyon"
       ],
       "zorluk": "zor",
-      "kaynak": "Arachchillage ve ark. Br J Haematol 2024; Crowther & Pishko, UpToDate"
+      "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026)",
+        "yontem": "Gecis kurali UpToDate yonetim konusundan birebir: varfarin, hasta non-heparin antikoagulanla stabil antikoagule edildikten ve trombosit sayisi en az 150.000/microL'ye ciktiktan sonra baslanabilir; yukleme dozu degil DUSUK baslangic dozu kullanilir; en az bes gun cakistirma yapilir ve alternatif antikoagulan kesilmeden once INR hedef aralikta olmalidir (hedef INR 2-3). Varfarin dozu ClinicalKey/Ferri kayitlarindan: 5 mg veya daha az. Kaynakta OLMAYAN uc sey duzeltildi: (1) 'cakistirma doneminde yaklasik >4,0 INR hedefi' — kayit sayI VERMEZ, 'hem varfarin hem argatroban PT/INR'yi yukselttigi icin kurum kilavuzlari, argatroban kesildiginde INR'nin 2-3 araliginda olmasini saglayacak uygun cakistirma INR hedefini belirlemelidir; bu hedef her kurumda kullanilan reaktiflere gore degisir' der; (2) 'argatroban kesildikten 4-6 saat sonra INR ile dogrulama' hicbir kayitta yok; (3) 'kromojenik Faktor X duzeyi' bu baglamda kayitlarda tanimlanmiyor. Secenek C bu nedenle kaydin kendi kuralina cekildi."
+      }
     },
     {
       "id": "s13",
       "metin": "Ağır HİT ve yaygın tromboz nedeniyle argatroban alan hastada tüketim koagülopatisi (yaygın damar içi pıhtılaşma) gelişiyor. Bazal aPTT infüzyon öncesinde de uzamış (52 saniye). Argatroban dozu aPTT hedefine göre ayarlanırken doz giderek azaltılmış; bu sırada ayak parmaklarında yeni iskemik lezyonlar ortaya çıkıyor.\n\nBu sorunun kaynağı ve çözümü hangisidir?",
       "secenekler": {
         "A": "Argatroban dozu fazladır; uzamış aPTT toksisiteyi gösterir ve infüzyon kesilmelidir.",
-        "B": "Tüketim koagülopatisi bazal aPTT'yi uzattığı için aPTT hedefine göre doz yapay olarak kısılmış ve hasta yetersiz antikoagülan kalmıştır; izlem anti-IIa kromojenik düzey ile yapılmalıdır.",
+        "B": "Tuketim koagulopatisi bazal aPTT'yi uzattigi icin aPTT hedefine gore doz yapay olarak kisilmis ve hasta yetersiz antikoagulan kalmistir; izlem argatroban konsantrasyonunun olculmesiyle (kromojenik test) yapilmalidir.",
         "C": "Yeni iskemik lezyonlar argatrobanın bilinen bir yan etkisidir; ajan fondaparinuks ile değiştirilmelidir.",
         "D": "aPTT güvenilir bir izlem parametresi olduğundan sorun antikoagülasyon dışı nedenlerde aranmalıdır.",
         "E": "Trombosit sayısı düşük olduğu için antikoagülan dozu bilinçli olarak azaltılmalıdır; iskemi kaçınılmazdır."
       },
       "dogru": "B",
-      "aciklama_kisa": "Tüketim koagülopatisi bazal aPTT'yi uzatır; hedef aPTT'ye ulaşmak için doz gereksiz yere kısılır ve hasta yetersiz antikoagülan kalır — bu olgularda izlem anti-IIa kromojenik doğrudan trombin inhibitörü düzeyi ile yapılmalıdır.",
-      "aciklama_detay": "aPTT, doğrudan trombin inhibitörü izleminde yaygın ama kırılgan bir parametredir. Ağır HİT'te gelişen tüketim koagülopatisi (faktör tüketimi, yüksek D-dimer, düşük fibrinojen) bazal aPTT'yi zaten uzatır; bu zeminde 'bazalin 1.5-3.0 katı' hedefi, aynı aPTT değerine çok daha DÜŞÜK argatroban dozuyla ulaşılması anlamına gelir. Sonuç, kâğıt üzerinde hedefte görünen ama gerçekte yetersiz antikoagülan alan bir hastadır ve mikrovasküler tromboz ilerler — buradaki yeni dijital iskemik lezyonlar tam olarak bunun işaretidir. Aynı yanılgı karaciğer yetmezliği, lupus antikoagülanı ve faktör eksikliklerinde de görülür. Çözüm parametre değiştirmektir: anti-IIa kromojenik doğrudan trombin inhibitörü düzeyi, aPTT'nin karışıklık yaratan etkilerinden bağımsız olarak ilaç maruziyetini ölçer. Antikoagülanı kesmek ya da trombositopeni nedeniyle dozu bilinçli düşürmek bu tabloda trombotik ilerlemeyi hızlandırır.",
+      "aciklama_kisa": "HIT iliskili tuketim koagulopatisi bazal aPTT'yi uzatir; 'bazalin 1,5-3,0 kati' hedefine ayni aPTT degerine daha DUSUK dozla ulasilir ve hasta yetersiz antikoagulan kalir. Kayit bu durumda tercih edilen izlemi argatroban konsantrasyonunun olculmesi (kromojenik test) olarak tanimlar.",
+      "aciklama_detay": "aPTT, dogrudan trombin inhibitoru izleminde yaygin ama kirilgan bir parametredir. Uc Drive kaydi ayni uyariyi birebir tasir: HIT iliskili tuketim koagulopatisi (yaygin damar ici pihtilasma) ile komplike olmus agir HIT'te ya da yuksek aPTT'nin varfarin tedavisi, karaciger hastaligi veya antifosfolipid sendromu gibi baska aciklamalari oldugunda, aPTT ile izlenen dogrudan trombin inhibitoru tedavisinin karistirilmasina dikkat edilmelidir. Hoffman Bolum 131 bunu daha da keskin koyar: onayli dogrudan trombin inhibitoru tedavisi, HIT iliskili koagulopatilerin yol actigi aPTT ile izlenen dozlamanin karistirilmasi nedeniyle BASARISIZ olabilir. Bazal aPTT zaten uzamissa 'bazalin 1,5-3,0 kati' hedefine ayni aPTT degerine cok daha DUSUK bir argatroban dozuyla ulasilir; sonuc kagit uzerinde hedefte gorunen ama gercekte yetersiz antikoagule hastadir ve buradaki yeni dijital iskemik lezyonlar bunun isaretidir.\n\nBSH kilavuzu aPTT'nin kisitlarini sayar: yonteme ve reaktife gore degiskenlik, koagulopatilerin etkisi, lupus antikoagulani ve yuksek Faktor VIII duzeyleri. Ve cozumu acikca yazar: argatroban KONSANTRASYONUNUN olculmesi tercih edilen izlem yontemidir. Bir Isvicre kilavuzu 0,4-1,5 µg/mL, bir Fransiz kilavuzu 0,25-1,5 µg/mL hedefi onerir; Fransiz kilavuzu ozellikle argatroban baslanmadan once bazal aPTT'si uzamis hastalarda aPTT ile izlemenin GUVENLI OLMADIGINI belirtir. Kilavuzun aktardigi 133 hastalik tek merkezli retrospektif calismada kromojenik testle izlenen 75 hasta (hedef 0,4-1,2 µg/mL) ile aPTT ile izlenen 68 hasta (hedef 50-80 saniye) karsilastirilmis; kromojenik kolda argatroban doz gereksinimi yaklasik %67 azalmis, tromboz artisi gorulmemis ve iki grup arasinda kanama sikliginda fark bulunmamistir.\n\nAntikoagulani kesmek ya da trombositopeni nedeniyle dozu bilinсli dusurmek bu tabloda kayitlarin kuralina aykiridir: HIT'te trombositopeniye ragmen terapotik doz antikoagulasyon verilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Uzamış aPTT'nin kaynağı koagülopatidir; infüzyonu kesmek trombozu ağırlaştırır.",
-        "B": "DOGRU — Bazal aPTT uzaması dozun yapay kısılmasına yol açmıştır; anti-IIa kromojenik düzey ile izlenmelidir.",
-        "C": "YANLIS — Yeni iskemi argatroban yan etkisi değil, yetersiz antikoagülasyonun sonucudur; fondaparinuks bu akut tabloda izlem sorununu çözmez.",
-        "D": "YANLIS — aPTT bu bağlamda tam olarak güvenilmez parametredir.",
-        "E": "YANLIS — HİT'te trombositopeniye rağmen tam doz antikoagülasyon kuralı geçerlidir."
+        "A": "YANLIS — Uzamis aPTT'nin kaynagi koagulopatidir; kayitlar bu zeminde aPTT'ye bakip dozu kismanin dogrudan trombin inhibitoru tedavisini basarisiz kildigini soyler.",
+        "B": "DOGRU — Bazal aPTT uzamasi dozun yapay kisilmasina yol acmistir; kayit tercih edilen izlemi argatroban konsantrasyonunun olculmesi (kromojenik test; 0,4-1,5 ya da 0,25-1,5 µg/mL hedefleri) olarak tanimlar.",
+        "C": "YANLIS — Yeni iskemi kayitlarda argatroban yan etkisi olarak tanimlanmaz; sorun izlem parametresinin karistirilmasidir ve fondaparinuks bu izlem sorununu cozmez.",
+        "D": "YANLIS — aPTT tam bu baglamda guvenilmez parametredir; kayitlar karistiricilar arasinda DIC'i, varfarini, karaciger hastaligini ve antifosfolipid sendromunu sayar.",
+        "E": "YANLIS — Kayitlarin kurali HIT'te trombositopeniye ragmen terapotik doz antikoagulasyondur."
       },
       "etiketler": [
         "aPTT Yanılgısı",
@@ -392,7 +452,12 @@
         "Mikrovasküler Tromboz"
       ],
       "zorluk": "zor",
-      "kaynak": "Arachchillage ve ark. Br J Haematol 2024; Konu anlatımı (MediSea premium)"
+      "kaynak": "Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Pou S & Reagan JL. Heparin-Induced Thrombocytopenia — ClinicalKey Clinical Overview (yayim 1 Ocak 2026); Smith SM & Reagan JL. Heparin-Induced Thrombocytopenia — Ferri's Clinical Advisor (ClinicalKey, erisim 22 Eylul 2026); Warkentin TE. Heparin-Induced Thrombocytopenia. Bolum 131, Hoffman R ve ark., Hematology: Basic Principles and Practice, 8. baski, Elsevier 2023 (ClinicalKey, erisim 22 Eylul 2026)",
+        "yontem": "Mekanizma uc kayitta birebir ayni cumleyle gecer: 'HIT iliskili tuketim koagulopatisi (DIC) ile komplike olmus agir HIT'te ya da yuksek aPTT'nin varfarin tedavisi, karaciger hastaligi veya antifosfolipid sendromu gibi baska aciklamalari oldugunda, aPTT ile izlenen dogrudan trombin inhibitoru tedavisinin KARISTIRILMASINA dikkat edin'; Hoffman Bolum 131 ayni seyi 'HIT iliskili koagulopatilerin yol actigi aPTT ile izlenen dozlamanin karistirilmasi nedeniyle onayli DTI tedavisinin BASARISIZ olma potansiyeli' diye yazar. Cozum BSH kilavuzundan birebir: argatroban icin aPTT'nin (bazalin 1,5-3,0 kati) ciddi kisitlari gosterilmistir — yonteme ve reaktife gore degiskenlik, koagulopatiler, lupus antikoagulani ve yuksek Faktor VIII etkisi — ve 'argatroban KONSANTRASYONUNUN olculmesi tercih edilen izlem yontemidir': bir Isvicre kilavuzu 0,4-1,5 µg/mL, bir Fransiz kilavuzu 0,25-1,5 µg/mL hedefi onerir ve Fransiz kilavuzu ozellikle bazal aPTT'si uzamis hastalarda aPTT ile izlemenin GUVENLI OLMADIGINI soyler. 133 hastalik tek merkezli retrospektif calismanin sayilari da eklendi. Ifade 'anti-IIa kromojenik duzey'den kayitlarin kendi sozcugune ('argatroban konsantrasyonu / kromojenik test') cekildi."
+      }
     },
     {
       "id": "s14",
@@ -405,14 +470,14 @@
         "E": "Heparin ilişkili trombositopeni dışlanamaz; hem heparin kesilmeli hem trombosit transfüzyonu yapılmalıdır."
       },
       "dogru": "D",
-      "aciklama_kisa": "İlk 1-4 günde görülen, %30'un altında ve >100 × 10⁹/L düzeyinde kalan, trombozsuz hafif düşüş non-immün Tip I tablosudur; 4Ts skoru düşük olduğu için antikor testi istenmez ve heparin kesilmez.",
-      "aciklama_detay": "Tip I heparin ilişkili trombositopeni, heparinin trombositler üzerindeki doğrudan, antikor bağımsız agregasyon/sekestrasyon etkisiyle ilk 1-4 günde gelişen, hafif (genellikle >100 × 10⁹/L), geçici ve iyi seyirli bir tablodur; heparin kesilmeden kendiliğinden düzelir ve tromboembolik risk taşımaz. Bu olguda 4Ts bileşenleri: düşüş %27 (<%30) → 0 puan; zamanlama ≤4. gün ve son 100 günde maruziyet yok → 0 puan; tromboz yok → 0 puan; başka olası neden yok → 2 puan; toplam 2 puan, yani düşük olasılık. Düşük 4Ts skorunun negatif prediktif değeri >%99'un üzerindedir: bu grupta antikor testi istenmemesi ve heparinin kesilmemesi önerilir. Buradaki asıl kusur sınıfı aşırı tanıdır — HİT, klinikte en sık gereksiz tanı konulan hematolojik acillerden biridir ve gereksiz kesme/alternatif antikoagülan kanama riski ve maliyet doğurur. Yine de trombosit izlemi sürdürülür; 5-10. günlerde belirgin düşüş olursa skor yeniden hesaplanır.",
+      "aciklama_kisa": "Ilk 1-4 gunde gorulen, %30'un altinda ve ~100.000/microL duzeyinde kalan, trombozsuz hafif dusus kaydin tablosunda Tip I'dir: antikor aracili degildir, tromboembolik sekel tasimaz ve yonetimi IZLEMDIR; 4Ts dusuk oldugu icin antikor testi istenmez ve heparin kesilmez.",
+      "aciklama_detay": "Kayit iki HIT bicimini bir karsilastirma tablosunda ayirir. Tip I: siklik %10-20, baslangic 1-4 gun, nadir trombosit sayisi yaklasik 100.000/microL, antikor aracili DEGIL, tromboembolik ve hemorajik sekel YOK, yonetim IZLEM. Tip II: siklik %1-3, baslangic heparin baslangicindan 5-10 gun sonra, nadir genellikle >20.000/microL (medyan 60.000/microL), antikor aracili, tromboembolik sekel %30-80, yonetim heparinin kesilmesi.\n\nTip I'in mekanizmasi heparinin trombositler uzerindeki dogrudan, antikor bagimsiz agregasyon etkisidir; kayit bu bicimi klinik olarak anlamli saymaz, trombozla iliskilendirmez ve hastalarin heparin kesilmeden beklenerek yonetilebilecegini soyler.\n\nBu olguda 4Ts bilesenleri: dusus %27 (<%30) → 0 puan; zamanlama <=4. gun ve son 100 gunde maruziyet yok → 0 puan; tromboz yok → 0 puan; baska olasi neden yok → 2 puan; toplam 2, yani dusuk olasilik (<=3). Dusuk 4Ts skorunun negatif prediktif degeri kayitlarda 0,998'dir (%95 GA 0,97-1,0) ve bu grupta HIT riski <%1'dir; kayit dusuk olasilikta antikor testi istemedigini ve HIT icin varsayimsal tedaviye (heparini kesmek dahil) baslamadigini acikca yazar.\n\nIki kenar not: (1) kayit 4Ts'nin dusuk molekul agirlikli heparin alan hastalarda dogrulanmadigini belirtir ama bu grupta da kullanir — bu hasta unfraksiyone heparin aliyor; (2) kardiyopulmoner baypas ve ECMO hastalarinda dusuk 4Ts skorunun HIT'i dislamaya yetmeyebilecegi, BSH kilavuzunda ayrica uyarilir. Trombosit izlemi her durumda surdurulur; 5-10. gunlerde belirgin dusus olursa skor yeniden hesaplanir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Zamanlama, düşüş derinliği ve tromboz yokluğu Tip II immün tablo ile uyumlu değildir; 4Ts düşüktür.",
-        "B": "YANLIS — Otoimmün HİT derin trombositopeni ve trombozla seyreder; burada böyle bir tablo yok.",
-        "C": "YANLIS — Aşı ilişkili tablo için uyumlu bir aşı öyküsü ve atipik bölge trombozu beklenir.",
-        "D": "DOGRU — Tip I non-immün tablo; 4Ts düşük, test istenmez, heparin sürdürülerek izlem yapılır.",
-        "E": "YANLIS — Hem gereksiz kesme hem de kontrendike olan profilaktik trombosit transfüzyonu önerilmiş."
+        "A": "YANLIS — Zamanlama (1-4 gun), dusus derinligi ve tromboz yoklugu kaydin Tip II tanimina uymaz; 4Ts dusuktur ve kayit bu grupta heparini kesmemeyi soyler.",
+        "B": "YANLIS — Kaydin otoimmun HIT tanimi derin trombositopeni ve tromboz uzerine kuruludur; burada boyle bir tablo yok.",
+        "C": "YANLIS — Asi iliskili tablo icin uyumlu bir tetikleyici oyku ve kaydin tanimladigi klinik bulgular beklenir.",
+        "D": "DOGRU — Kaydin tablosundaki Tip I: antikor aracili degil, tromboembolik sekel yok, yonetim izlem; 4Ts dusuk oldugu icin test istenmez ve heparin surdurulur.",
+        "E": "YANLIS — Hem gereksiz kesme hem de kayitlarin onermedigi profilaktik trombosit transfuzyonu onerilmis."
       },
       "etiketler": [
         "Tip I HİT",
@@ -422,7 +487,12 @@
         "Negatif Prediktif Değer"
       ],
       "zorluk": "kolay",
-      "kaynak": "Pishko & Crowther, UpToDate — HİT klinik tablo ve tanı; Konu anlatımı (MediSea premium)"
+      "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Pishko AM & Crowther M, UpToDate — Clinical presentation and diagnosis of heparin-induced thrombocytopenia (konu son guncelleme 29 Temmuz 2026; literatur taramasi Agustos 2026)",
+        "yontem": "Tip I ve Tip II ayrimi UpToDate tanı konusundaki karsilastirma tablosundan birebir alindi: Tip I sikligi %10-20, baslangic 1-4 gun, nadir trombosit ~100.000/microL, antikor aracili DEGIL, tromboembolik ve hemorajik sekel YOK, yonetim IZLEM; Tip II sikligi %1-3, baslangic heparin baslangicindan 5-10 gun sonra, nadir genellikle >20.000/microL (medyan 60.000/microL), tromboembolik sekel %30-80. Mekanizma ayni kayittan: heparinin trombositler uzerindeki dogrudan, antikor bagimsiz agregasyon etkisi; tablo klinik anlamli degildir, trombozla iliskili degildir ve heparin kesilmeden beklenerek yonetilir. 4Ts dusuk olasilik bandi <=3 ve negatif prediktif deger 0,998 (%95 GA 0,97-1,0) BSH ve UpToDate kayitlarinda birebir; dusuk olasilikta HIT riski <%1. Kaydin 4Ts'yi LMWH alan hastalarda dogrulanmamis saydigi ama yine de kullandigi notu da eklendi."
+      }
     },
     {
       "id": "s15",
@@ -432,17 +502,17 @@
         "B": "Rivaroksaban; oral kullanım kolaylığı nedeniyle tercih edilir.",
         "C": "Unfraksiyone heparine geçilmesi; molekül farkı çapraz reaktiviteyi ortadan kaldırır.",
         "D": "Aspirin ile antiplatelet tedavi; gebelikte antikoagülan yerine kullanılabilir.",
-        "E": "Danaparoid; plasentayı geçmediği için birincil seçenektir, bulunamazsa fondaparinuks veya argatroban kullanılabilir."
+        "E": "Danaparoid, argatroban ve fondaparinuks — ucu de gebelikte HIT icin onerilen alternatiflerdir; danaparoid plasenta bariyerini gecmez, fondaparinuks kucuk bir olcude gecer ama bunun klinik olarak anlamli olmasi beklenmez."
       },
       "dogru": "E",
-      "aciklama_kisa": "Gebelikte HİT'te tüm heparinler kesilir; varfarin ve doğrudan oral antikoagülanlar kontrendikedir. Plasentayı geçmeyen danaparoid birincil seçenektir; bulunamadığında fondaparinuks veya argatroban kullanılabilir.",
-      "aciklama_detay": "Gebelikte HİT nadirdir ama seçenek havuzunu daraltan iki kısıt taşır: teratojenite ve plasenta geçişi. Varfarin embriyopati ve fetal kanama riski nedeniyle (özellikle birinci trimester ve doğuma yakın dönem) kontrendikedir; doğrudan oral antikoagülanlar plasentayı geçer ve gebelikte kullanılmaz. Heparin sınıfının tamamı — unfraksiyone ve düşük molekül ağırlıklı — HİT antikorlarıyla çapraz reaksiyon verdiği için yasaktır; molekül boyutu farkı immünolojik sorunu çözmez. Danaparoid bir heparinoid Faktör Xa inhibitörüdür, plasentayı geçmez ve gebelikte birincil seçenek kabul edilir (heparinle yaklaşık %3 çapraz reaktivite bildirilmiştir, anti-Xa düzeyiyle izlenir). Danaparoid birçok ülkede bulunmadığından pratikte fondaparinuks (böbrek fonksiyonu uygunsa) ya da kısa yarı ömrü nedeniyle doğuma yakın dönemde yönetilmesi kolay olan argatroban kullanılır. Antiplatelet tedavi HİT'te terapötik antikoagülasyonun yerini alamaz.",
+      "aciklama_kisa": "Gebelikte HIT'te tum heparinler kesilir; varfarin (mekanik kapak disinda) ve dogrudan oral antikoagulanlar kullanilmaz. BSH kilavuzu argatroban, danaparoid ve fondaparinuksu onerilen alternatifler olarak birlikte sayar (2C); danaparoid plasenta bariyerini gecmez, fondaparinuks kucuk bir olcude gecer.",
+      "aciklama_detay": "Gebelikte HIT nadirdir — BSH kilavuzu olgularin cogunun unfraksiyone heparin maruziyeti sonrasi gorulduguni, LMWH sonrasi yalnizca az sayida olgu bildirildigini ve bu nedenle yalnizca LMWH ile tedavi ediliyorsa rutin trombosit izleminin gerekli sayilmadigini soyler. Tani gebe olmayanlarla aynidir, ancak skorlama sistemleri kullanilirken trimesterlere gore trombositopeninin geniş ayirici tanisi gozetilmelidir.\n\nKilavuzun onerisi acik ve siralamasizdir: argatroban, danaparoid ve fondaparinuks gebelikte HIT'i tedavi etmek icin onerilen alternatiflerdir (2C). Ajanlarin kayittaki verileri soyledir. Danaparoid: 91 gebelikin gozden gecirilmesinde kullanimi guvenli gorunuyor, plasenta bariyerini gecmiyor (n=6) ve anne sutunde bulunmuyor (n=5). Fondaparinuks: gebelikte iyi tolere edilir (68'den fazla bildirilmis olgu ve kohort calismasi; 120 kadinlik FondaPPP calismasi obstetrik komplikasyon oranini genel obstetrik populasyonla benzer buldu), plasenta bariyerini in vivo kucuk bir olcude gecer ama bunun klinik onemi olmasi beklenmez; profilaktik dozlarda 24-42 saat, tedavi dozlarinda 48 saat kurali gozetilir ve terapotik dozda neuraksiyal blokajdan kacinilmasi onerilir. Argatroban: az sayida basarili olgu bildirimi var; intravenoz verilmesi ve taburculuk oncesi baska bir antitrombotige koprulenmesi gerekir. Kilavuz ayrica ucunun farkli yarI omurleri ve intrapartum/postpartum kanama riski nedeniyle dogum ve erken lohusalik icin bireyselleştirilmis YAZILI bir yonetim plani onerir.\n\nUpToDate yonetim konusu ayni cerceveyi daraltarak verir: gebe bir kadin HIT gelistirirse ya da HIT icin antikoagulan alan bir kadin gebe kalirsa, embriyo/fetusa en az risk tasiyan ajan secilir; secenekler fondaparinuks ya da danaparoid, mekanik kalp kapagi olan kadinda varfarindir. Dogrudan oral antikoagulanlar mekanik kalp kapaginda, gebelikte ve emzirmede kontrendikedir. Heparin sinifinin tamami kayitlarin 'HIT tedavisinde LMWH kullanma' uyarisi ve tani konan hastanin tum heparin kaynaklarindan yasam boyu kacinmasi kurali geregi disaridadir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Varfarin gebelikte kontrendikedir; ayrıca akut HİT'te venöz uzuv gangreni riski taşır.",
-        "B": "YANLIS — Doğrudan oral antikoagülanlar plasentayı geçer ve gebelikte kullanılmaz.",
-        "C": "YANLIS — HİT antikorları unfraksiyone heparinle de reaksiyon verir; heparin sınıfının tamamı yasaktır.",
-        "D": "YANLIS — Antiplatelet tedavi, HİT'in trombin jenerasyonuna dayalı protrombotik durumunda terapötik antikoagülasyonun yerini almaz.",
-        "E": "DOGRU — Danaparoid plasentayı geçmediği için birincil seçenek; yoksa fondaparinuks veya argatroban."
+        "A": "YANLIS — Kayit gebelikte varfarini yalnizca mekanik kalp kapagi olan kadin icin bir secenek olarak tanimlar; bu hastada endikasyon derin ven trombozudur. Ayrica akut HIT'te varfarin venoz uzuv gangreni riski tasir.",
+        "B": "YANLIS — Kayit dogrudan oral antikoagulanlari gebelikte ve emzirmede kontrendike sayar.",
+        "C": "YANLIS — Kayitlar 'HIT tedavisinde LMWH kullanma' uyarisini verir ve tanili hastanin unfraksiyone heparin dahil tum heparin kaynaklarindan kacinmasini soyler; molekul boyutu farki bunu degistirmez.",
+        "D": "YANLIS — Kayitlarda HIT tedavisinin temeli terapotik doz antikoagulasyondur; antiplatelet tedavi bir alternatif olarak tanimlanmaz.",
+        "E": "DOGRU — BSH kilavuzu argatroban, danaparoid ve fondaparinuksu gebelikte onerilen alternatifler olarak birlikte sayar (2C); danaparoid plasenta bariyerini gecmez, fondaparinuks kucuk bir olcude gecer."
       },
       "etiketler": [
         "Gebelikte HİT",
@@ -452,7 +522,12 @@
         "Kontrendikasyon"
       ],
       "zorluk": "orta",
-      "kaynak": "Arachchillage ve ark. Br J Haematol 2024; Konu anlatımı (MediSea premium)"
+      "kaynak": "Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-07",
+        "kaynak": "Arachchillage DJ ve ark. Diagnosis and management of heparin-induced thrombocytopenia: Third edition. Br J Haematol 2024;204:459-475 (BSH kilavuzu); Crowther M & Pishko AM, UpToDate — Management of heparin-induced thrombocytopenia (konu son guncelleme 9 Eylul 2026)",
+        "yontem": "BSH kilavuzunun gebelik onerisi birebir alindi: 'Argatroban, danaparoid ve fondaparinuks gebelikte HIT'i tedavi etmek icin onerilen alternatiflerdir (2C)' — kilavuz aralarinda SIRA KOYMAZ. Kaynakta OLMAYAN iki sey duzeltildi: (1) danaparoidin 'birincil secenek' oldugu iddiasi kilavuzda yok; (2) 'heparinle yaklasik %3 capraz reaktivite' hicbir Drive kaydinda yok. Kilavuzun gercek verileri konuldu: danaparoid ile tedavi edilen 91 gebelikin gozden gecirilmesinde kullanimi guvenli gorunuyor, plasenta bariyerini GECMIYOR (n=6) ve anne sutunde bulunmuyor (n=5); fondaparinuks gebelikte iyi tolere edilir (68'den fazla bildirilmis olgu; 120 kadinlik FondaPPP calismasi obstetrik komplikasyon oranini genel obstetrik populasyonla benzer buldu) ve plasenta bariyerini in vivo KUCUK bir olcude gecer, ama bunun klinik olarak anlamli olmasi beklenmez; argatroban icin az sayida basarili olgu bildirimi var ve intravenoz verilmesi, taburculuk oncesi baska bir ajana koprulenmesi gerekir. UpToDate yonetim konusu gebelikte 'secenekler fondaparinuks ya da danaparoid, mekanik kalp kapagi olan kadinda varfarin' der ve dogrudan oral antikoagulanlari gebelik ve emzirmede kontrendike sayar. Secenek E kilavuzun kendi ifadesine cekildi."
+      }
     }
   ]
 }
