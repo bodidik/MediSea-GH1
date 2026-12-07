@@ -1430,3 +1430,7 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 
 ## Tur 158 — sayfa 42, 105, 108, 118, 126, 147
 - s. 42 anne ve fetüste hormonun payı, s. 105 nakilde kırık riski, s. 118 ağızdan SRL (UpToDate). s. 108 bezin ölçüsü ve kanı (Christian). s. 126 geç çıkan yetmezlik (UpToDate; Pituitary 2025). s. 147 ağrılı ve otonom nöropati, kitapta hiç yoktu (TEMD DM 2026). Taşma yok.
+
+## Tur 159–163
+
+Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50 · 82, 67, 100, 103, 33, 148 · 39, 72, 134, 41, 101, 59 · 47, 8, 58. Hepsi ölçüldü ve önizlemede görüldü; taşma yok. En boş sayfa 76 (22,2 mm): SGLT2 güvenliğinde adayların tümü 71–76 ve 150. sayfalarda vardı, tekrar eklenmedi. Kalanlar 21,5 mm ve altında. Açık: s. 39 yanıt 2 (haftada 1 gün) ile sayfa metni (2 gün) farklı.
