@@ -1936,20 +1936,23 @@
         "eslesen": "Düzeltilmiş Kalsiyum"
       },
       {
+        "slug": "tumor-lizis",
+        "name": "Tümör Lizis Sendromu",
+        "eslesen": "Tümör Lizis Sendromu"
+      },
+      {
         "slug": "egfr",
         "name": "eGFR (CKD-EPI 2021)",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
+        "eslesen": "eGFR"
+      },
+      {
+        "slug": "ktv",
+        "name": "Kt/V — Daugirdas II",
+        "eslesen": "Kt/V"
       },
       {
         "slug": "egfr-sistatin",
         "name": "Sistatin C ile eGFR",
-        "eslesen": "kronik böbrek hastalı",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "kreatinin-klirensi-24s",
-        "name": "24 Saatlik Kreatinin Klirensi",
         "eslesen": "kronik böbrek hastalı",
         "kaynak": "kavram"
       }
@@ -6199,6 +6202,11 @@
         "eslesen": "Tümör Lizis Sendromu"
       },
       {
+        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
+        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
+        "eslesen": "Tümör Lizis Sendromu"
+      },
+      {
         "yol": "onkoloji/tumor-lizis-sendromu-kapsamli",
         "baslik": "Tümör Lizis Sendromu (TLS) Kapsamlı Çalışma Ünitesi (Güncellenmiş)",
         "eslesen": "Tümör Lizis Sendromu"
@@ -6222,12 +6230,6 @@
       {
         "yol": "onkoloji/tls-elektrolit-diyaliz-yonetimi",
         "baslik": "TLS: Elektrolit Yönetimi ve Renal Replasman Tedavisi",
-        "eslesen": "TLS",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "onkoloji/tls-rasburikaz-vs-allopurinol",
-        "baslik": "TLS'de Farmakolojik Karşılaştırma: Rasburikaz vs Allopurinol",
         "eslesen": "TLS",
         "kaynak": "kavram"
       }
@@ -6723,6 +6725,11 @@
       {
         "yol": "nefroloji/diyaliz-tedavisi",
         "baslik": "Diyaliz (Renal Replasman Tedavisi)",
+        "eslesen": "Kt/V"
+      },
+      {
+        "yol": "nefroloji/kbh-hiperfosfatemi-yonetimi",
+        "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi",
         "eslesen": "Kt/V"
       },
       {
@@ -9418,7 +9425,7 @@
     "arac": 281,
     "araciOlanKonu": 359,
     "konusuOlanArac": 181,
-    "bag": 783,
-    "kavramBag": 609
+    "bag": 784,
+    "kavramBag": 608
   }
 }

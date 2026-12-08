@@ -623,11 +623,6 @@
    "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme"
   },
   {
-   "brans": "endokrinoloji",
-   "slug": "kbh-adinamizm-vaskuler-kalsifikasyon",
-   "baslik": "Adinamik Kemik Hastalığı: Vasküler Kalsifikasyon ve Kısır Döngü"
-  },
-  {
    "brans": "nefroloji",
    "slug": "FGF-23 vs PTH",
    "baslik": "FGF-23 ve PTH Arasındaki Moleküler Çapraz Konuşma (Crosstalk)"
@@ -636,11 +631,6 @@
    "brans": "nefroloji",
    "slug": "bobrek-fosfor-homeostazi-fizyoloji",
    "baslik": "Böbrekte Fosfor Homeostazı ve Transport Fizyolojisi"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-mkb-bisfosfonat-kontrendikasyonu",
-   "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
   }
  ],
  "endokrinoloji/hiperparatiroidizm": [
@@ -1105,13 +1095,8 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "sevelamer-derleme",
-   "baslik": "Sevelamer: KBH-Hiperfosfatemi"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-mkb-bisfosfonat-kontrendikasyonu",
-   "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
+   "slug": "kbh-dvitamini-ve-kalsimimetikler",
+   "baslik": "D Vitamini Analogları ve Kalsimimetikler: PTH Yönetimi"
   }
  ],
  "endokrinoloji/kbh-dvitamini-ve-kalsimimetikler": [
@@ -1927,24 +1912,14 @@
  ],
  "endokrinoloji/sevelamer-derleme": [
   {
-   "brans": "endokrinoloji",
-   "slug": "sglt2-inhibitorleri-pleiotropik-ve-yan-etkiler",
-   "baslik": "SGLT2 İnhibitörleri: Pleiotropik Etkiler ve Advers Profil"
-  },
-  {
    "brans": "nefroloji",
    "slug": "kbh-hiperfosfatemi-yonetimi",
    "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
   },
   {
    "brans": "endokrinoloji",
-   "slug": "kbh-adinamizm-vaskuler-kalsifikasyon",
-   "baslik": "Adinamik Kemik Hastalığı: Vasküler Kalsifikasyon ve Kısır Döngü"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-mkb-bisfosfonat-kontrendikasyonu",
-   "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
+   "slug": "sglt2-inhibitorleri-pleiotropik-ve-yan-etkiler",
+   "baslik": "SGLT2 İnhibitörleri: Pleiotropik Etkiler ve Advers Profil"
   }
  ],
  "endokrinoloji/sf3b1-mutasyonu-metastatik-prolaktinoma": [
@@ -7140,14 +7115,14 @@
    "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji"
   },
   {
-   "brans": "nefroloji",
-   "slug": "kronik-bobrek-hastaligi",
-   "baslik": "Kronik Böbrek Hastalığı (KBH)"
-  },
-  {
    "brans": "endokrinoloji",
    "slug": "sevelamer-derleme",
    "baslik": "Sevelamer: KBH-Hiperfosfatemi"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kronik-bobrek-hastaligi",
+   "baslik": "Kronik Böbrek Hastalığı (KBH)"
   },
   {
    "brans": "enfeksiyon",
@@ -7172,21 +7147,6 @@
    "brans": "endokrinoloji",
    "slug": "kbh-osteoporoz-ckd-mbd",
    "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hiperfosfatemi-CKD",
-   "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "kbh-adinamizm-vaskuler-kalsifikasyon",
-   "baslik": "Adinamik Kemik Hastalığı: Vasküler Kalsifikasyon ve Kısır Döngü"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "sevelamer-derleme",
-   "baslik": "Sevelamer: KBH-Hiperfosfatemi"
   }
  ],
  "nefroloji/kbh-mkb-kapsamli-inceleme": [
