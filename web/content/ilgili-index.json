@@ -1123,6 +1123,11 @@
  ],
  "endokrinoloji/kbh-osteoporoz-ckd-mbd": [
   {
+   "brans": "nefroloji",
+   "slug": "kbh-mkb-kapsamli-inceleme",
+   "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme"
+  },
+  {
    "brans": "endokrinoloji",
    "slug": "osteoporoz-TEMDtedavi-ozet",
    "baslik": "TEMD-2025 Kılavuzu: Osteoporoz Yönetimi ve Medikal Tedavi Protokolleri"
@@ -1133,14 +1138,14 @@
    "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
   },
   {
-   "brans": "nefroloji",
-   "slug": "kbh-hiperfosfatemi-yonetimi",
-   "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
+   "brans": "endokrinoloji",
+   "slug": "kbh-pth-analoglari-teriparatid-abaloparatid",
+   "baslik": "ABD Tedavisinde Teriparatid ve Abaloparatid (PTH Analogları)"
   },
   {
    "brans": "nefroloji",
-   "slug": "kbh-mkb-kapsamli-inceleme",
-   "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme"
+   "slug": "kbh-hiperfosfatemi-yonetimi",
+   "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
   }
  ],
  "endokrinoloji/kbh-pth-analoglari-teriparatid-abaloparatid": [
@@ -1148,6 +1153,11 @@
    "brans": "endokrinoloji",
    "slug": "osteoporoz-TEMDtedavi-ozet",
    "baslik": "TEMD-2025 Kılavuzu: Osteoporoz Yönetimi ve Medikal Tedavi Protokolleri"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "kbh-osteoporoz-ckd-mbd",
+   "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
   }
  ],
  "endokrinoloji/kopeptin-ve-ndi-molekuler-analiz": [
@@ -7181,6 +7191,11 @@
  ],
  "nefroloji/kbh-mkb-kapsamli-inceleme": [
   {
+   "brans": "endokrinoloji",
+   "slug": "kbh-osteoporoz-ckd-mbd",
+   "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
+  },
+  {
    "brans": "nefroloji",
    "slug": "FGF-23 vs PTH",
    "baslik": "FGF-23 ve PTH Arasındaki Moleküler Çapraz Konuşma (Crosstalk)"
@@ -7189,11 +7204,6 @@
    "brans": "endokrinoloji",
    "slug": "hiperfosfatemi-CKD",
    "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "kbh-osteoporoz-ckd-mbd",
-   "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
   },
   {
    "brans": "nefroloji",

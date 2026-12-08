@@ -165,6 +165,43 @@
         "eslesen": "Düzeltilmiş Kalsiyum"
       }
     ],
+    "endokrinoloji/kbh-osteoporoz-ckd-mbd": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      },
+      {
+        "slug": "dxa-skoru",
+        "name": "DXA T ve Z Skoru Yorumu",
+        "eslesen": "osteoporoz",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "genant-vertebra",
+        "name": "Genant Vertebral Kırık Derecesi",
+        "eslesen": "osteoporoz",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "osta",
+        "name": "OSTA",
+        "eslesen": "osteoporoz",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "temd-kirik-riski",
+        "name": "Osteoporoz Kırık Riski Kategorisi (TEMD)",
+        "eslesen": "osteoporoz",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "egfr-sistatin",
+        "name": "Sistatin C ile eGFR",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      }
+    ],
     "endokrinoloji/men1-hipokalemi-aritmojenik-sinerji": [
       {
         "slug": "potasyum-replasman",
@@ -3150,44 +3187,6 @@
         "kaynak": "kavram"
       }
     ],
-    "endokrinoloji/kbh-osteoporoz-ckd-mbd": [
-      {
-        "slug": "dxa-skoru",
-        "name": "DXA T ve Z Skoru Yorumu",
-        "eslesen": "osteoporoz",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "genant-vertebra",
-        "name": "Genant Vertebral Kırık Derecesi",
-        "eslesen": "osteoporoz",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "osta",
-        "name": "OSTA",
-        "eslesen": "osteoporoz",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "temd-kirik-riski",
-        "name": "Osteoporoz Kırık Riski Kategorisi (TEMD)",
-        "eslesen": "osteoporoz",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "egfr-sistatin",
-        "name": "Sistatin C ile eGFR",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "kdigo-kbh",
-        "name": "KDIGO KBH Sınıflaması",
-        "eslesen": "KBH",
-        "kaynak": "kavram"
-      }
-    ],
     "endokrinoloji/men-adrenal-kriz-yonetimi": [
       {
         "slug": "acth-stim",
@@ -5290,13 +5289,13 @@
         "eslesen": "eGFR (CKD-EPI 2021)"
       },
       {
-        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
-        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
+        "yol": "endokrinoloji/erkek-osteoporozu-ana-sayfa",
+        "baslik": "Erkek Osteoporozu",
         "eslesen": "eGFR"
       },
       {
-        "yol": "endokrinoloji/erkek-osteoporozu-ana-sayfa",
-        "baslik": "Erkek Osteoporozu",
+        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
+        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
         "eslesen": "eGFR"
       },
       {
