@@ -624,6 +624,11 @@
   },
   {
    "brans": "nefroloji",
+   "slug": "kbh-mkb-bisfosfonat-kontrendikasyonu",
+   "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "FGF-23 vs PTH",
    "baslik": "FGF-23 ve PTH Arasındaki Moleküler Çapraz Konuşma (Crosstalk)"
   },
@@ -1109,8 +1114,8 @@
  "endokrinoloji/kbh-osteoporoz-ckd-mbd": [
   {
    "brans": "nefroloji",
-   "slug": "kbh-mkb-kapsamli-inceleme",
-   "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme"
+   "slug": "kbh-mkb-bisfosfonat-kontrendikasyonu",
+   "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
   },
   {
    "brans": "endokrinoloji",
@@ -1119,18 +1124,13 @@
   },
   {
    "brans": "nefroloji",
-   "slug": "kbh-mkb-bisfosfonat-kontrendikasyonu",
-   "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
+   "slug": "kbh-mkb-kapsamli-inceleme",
+   "baslik": "KBH-Mineral ve Kemik Bozukluğu (CKD-MBD): Kapsamlı İnceleme"
   },
   {
    "brans": "endokrinoloji",
    "slug": "kbh-pth-analoglari-teriparatid-abaloparatid",
    "baslik": "ABD Tedavisinde Teriparatid ve Abaloparatid (PTH Analogları)"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "kbh-hiperfosfatemi-yonetimi",
-   "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
   }
  ],
  "endokrinoloji/kbh-pth-analoglari-teriparatid-abaloparatid": [
@@ -7125,14 +7125,14 @@
    "baslik": "Kronik Böbrek Hastalığı (KBH)"
   },
   {
+   "brans": "nefroloji",
+   "slug": "kbh-mkb-bisfosfonat-kontrendikasyonu",
+   "baslik": "Bisfosfonatların Adinamik Kemik Hastalığında (AKH) Kontrendikasyonu"
+  },
+  {
    "brans": "enfeksiyon",
    "slug": "vanco-bobrek",
    "baslik": "Vankomisin ve Böbrek: Klerens, Nefrotoksisite ve Böbrek İşlevine Göre Doz"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "kbh-osteoporoz-ckd-mbd",
-   "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
   }
  ],
  "nefroloji/kbh-ilerlemeyi-yavaslatma": [
@@ -7147,18 +7147,28 @@
    "brans": "endokrinoloji",
    "slug": "kbh-osteoporoz-ckd-mbd",
    "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "hiperfosfatemi-CKD",
+   "baslik": "KBH'da Hiperfosfatemi: Kapsamlı Yönetim ve Patofizyoloji"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kbh-hiperfosfatemi-yonetimi",
+   "baslik": "Kronik Böbrek Hastalığında Hiperfosfatemi Yönetimi"
   }
  ],
  "nefroloji/kbh-mkb-kapsamli-inceleme": [
   {
-   "brans": "endokrinoloji",
-   "slug": "kbh-osteoporoz-ckd-mbd",
-   "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
-  },
-  {
    "brans": "nefroloji",
    "slug": "FGF-23 vs PTH",
    "baslik": "FGF-23 ve PTH Arasındaki Moleküler Çapraz Konuşma (Crosstalk)"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "kbh-osteoporoz-ckd-mbd",
+   "baslik": "KBH İlişkili Osteoporoz (CKD-MBD)"
   },
   {
    "brans": "endokrinoloji",

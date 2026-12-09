@@ -1980,6 +1980,13 @@
         "kaynak": "kavram"
       }
     ],
+    "nefroloji/kbh-mkb-bisfosfonat-kontrendikasyonu": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      }
+    ],
     "nefroloji/kbh-mkb-kapsamli-inceleme": [
       {
         "slug": "egfr",
@@ -9423,9 +9430,9 @@
   "olcum": {
     "konu": 493,
     "arac": 281,
-    "araciOlanKonu": 359,
+    "araciOlanKonu": 360,
     "konusuOlanArac": 181,
-    "bag": 784,
+    "bag": 785,
     "kavramBag": 608
   }
 }
