@@ -763,6 +763,11 @@
   },
   {
    "brans": "endokrinoloji",
+   "slug": "hipofiz-yetmezligi-klinik-tablo",
+   "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi"
+  },
+  {
+   "brans": "endokrinoloji",
    "slug": "men1-somatotropinoma-akromegali",
    "baslik": "MEN1'de Akromegali ve Somatotropinoma: Tanısal Zorluklar ve Yönetim"
   },
@@ -780,11 +785,6 @@
    "brans": "endokrinoloji",
    "slug": "hipofiz-yetmezligi-hormon-replasman-tedavisi",
    "baslik": "Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hipofiz-yetmezligi-klinik-tablo",
-   "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi"
   }
  ],
  "endokrinoloji/hipofiz-yetmezligi": [
@@ -812,6 +812,11 @@
   },
   {
    "brans": "endokrinoloji",
+   "slug": "hipofiz-yetmezligi-klinik-tablo",
+   "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi"
+  },
+  {
+   "brans": "endokrinoloji",
    "slug": "hipopituitarizm-ve-sheehan-sendromu",
    "baslik": "Hipopitüitarizm ve Sheehan Sendromu"
   },
@@ -824,11 +829,6 @@
    "brans": "endokrinoloji",
    "slug": "hipofiz-yetmezligi-hormon-replasman-tedavisi",
    "baslik": "Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hipofiz-yetmezligi-klinik-tablo",
-   "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi"
   }
  ],
  "endokrinoloji/hipofiz-yetmezligi-hormon-replasman-tedavisi": [
@@ -876,6 +876,16 @@
   },
   {
    "brans": "endokrinoloji",
+   "slug": "hipofiz-hastaliklari-klinik-akademik-kilavuz",
+   "baslik": "Hipofiz Hastalıkları"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "hipopituitarizm-ve-sheehan-sendromu",
+   "baslik": "Hipopitüitarizm ve Sheehan Sendromu"
+  },
+  {
+   "brans": "endokrinoloji",
    "slug": "hipofiz-yetmezligi-hormon-replasman-tedavisi",
    "baslik": "Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri"
   },
@@ -883,16 +893,6 @@
    "brans": "endokrinoloji",
    "slug": "hipofiz-yetmezligi-ozel-klinik-durumlar",
    "baslik": "Hipofiz Yetmezliği: Özel Klinik Durumlar"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hipofiz-yetmezligi-tanisal-degerlendirme",
-   "baslik": "Hipofiz Yetmezliği: Tanısal Değerlendirme ve Biyokimyasal Testler"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hipofiz-yetmezligi-ve-enfeksiyonlar",
-   "baslik": "Hipofiz Yetmezliği ve Enfeksiyonlar"
   }
  ],
  "endokrinoloji/hipofiz-yetmezligi-ozel-klinik-durumlar": [
@@ -1006,11 +1006,6 @@
  "endokrinoloji/hipopituitarizm-ve-sheehan-sendromu": [
   {
    "brans": "endokrinoloji",
-   "slug": "santral-adrenal-yetmezlik",
-   "baslik": "Santral Adrenal Yetmezlik (Sekonder ve Tersiyer)"
-  },
-  {
-   "brans": "endokrinoloji",
    "slug": "hipofiz-yetmezligi",
    "baslik": "Hipofiz Yetmezliği (Anterior Hipofiz Yetersizliği / Hipopitüitarizm) Klinik ve Akademik Rehberi"
   },
@@ -1023,6 +1018,16 @@
    "brans": "endokrinoloji",
    "slug": "hipofiz-yetmezligi-hormon-replasman-tedavisi",
    "baslik": "Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "hipofiz-yetmezligi-klinik-tablo",
+   "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "santral-adrenal-yetmezlik",
+   "baslik": "Santral Adrenal Yetmezlik (Sekonder ve Tersiyer)"
   }
  ],
  "endokrinoloji/hipotiroidi-hashimoto-miksoedem": [
