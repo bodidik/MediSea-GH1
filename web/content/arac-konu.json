@@ -419,37 +419,6 @@
         "eslesen": "eGFR"
       }
     ],
-    "endokrinoloji/siadh-sendromu": [
-      {
-        "slug": "acth-stim",
-        "name": "ACTH Stimülasyon Testi",
-        "eslesen": "ACTH Stimülasyon Testi"
-      },
-      {
-        "slug": "fraksiyonel-atilim",
-        "name": "Fraksiyonel Magnezyum ve Ürik Asit Atılımı",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "hiponatremi-algoritma",
-        "name": "Hiponatremi Tanı Algoritması",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "serbest-su-klirensi",
-        "name": "Elektrolitsiz Serbest Su Klirensi",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "sodium",
-        "name": "Sodyum Yönetimi",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      }
-    ],
     "endokrinoloji/siadh-tedavi-protokolleri": [
       {
         "slug": "potasyum-replasman",
@@ -3541,6 +3510,32 @@
         "kaynak": "kavram"
       }
     ],
+    "endokrinoloji/siadh-sendromu": [
+      {
+        "slug": "fraksiyonel-atilim",
+        "name": "Fraksiyonel Magnezyum ve Ürik Asit Atılımı",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "hiponatremi-algoritma",
+        "name": "Hiponatremi Tanı Algoritması",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "serbest-su-klirensi",
+        "name": "Elektrolitsiz Serbest Su Klirensi",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "sodium",
+        "name": "Sodyum Yönetimi",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      }
+    ],
     "endokrinoloji/siadh-tani-algoritmasi": [
       {
         "slug": "fraksiyonel-atilim",
@@ -5163,11 +5158,6 @@
         "eslesen": "ACTH Stimülasyon Testi"
       },
       {
-        "yol": "endokrinoloji/siadh-sendromu",
-        "baslik": "Uygunsuz Antidiürez Sendromu (SIAD/SIADH): Kapsamlı Uzmanlık Rehberi",
-        "eslesen": "ACTH Stimülasyon Testi"
-      },
-      {
         "yol": "endokrinoloji/addison",
         "baslik": "Addison Hastalığı (Primer Adrenal Yetmezlik)",
         "eslesen": "adrenal yetmezli",
@@ -5194,6 +5184,12 @@
       {
         "yol": "endokrinoloji/hipofiz-yetmezligi-hormon-replasman-tedavisi",
         "baslik": "Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi-klinik-tablo",
+        "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi",
         "eslesen": "hipofiz yetmezli",
         "kaynak": "kavram"
       }
@@ -9434,7 +9430,7 @@
     "arac": 281,
     "araciOlanKonu": 360,
     "konusuOlanArac": 181,
-    "bag": 786,
+    "bag": 785,
     "kavramBag": 607
   }
 }
