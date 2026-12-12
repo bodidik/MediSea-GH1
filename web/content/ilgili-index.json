@@ -8,24 +8,19 @@
  ],
  "endokrinoloji/adrenal-fizyoloji-ve-steroidogenez": [
   {
+   "brans": "nefroloji",
+   "slug": "fizyoloji-acth-adrenal-mekanizmalar",
+   "baslik": "ACTH, Adrenal bezde Aldesteron biyosentezini etkiler mi?"
+  },
+  {
    "brans": "endokrinoloji",
    "slug": "primer-hiperaldosteronizm-conn",
    "baslik": "Primer Hiperaldosteronizm (Conn Sendromu)"
   },
   {
    "brans": "nefroloji",
-   "slug": "kronik-bobrek-hastaligi",
-   "baslik": "Kronik Böbrek Hastalığı (KBH)"
-  },
-  {
-   "brans": "nefroloji",
    "slug": "zona-glomeruloza-steroid",
    "baslik": "Temel Bilimler: Zona Glomerulosa Neden Kortizol Üretemez?"
-  },
-  {
-   "brans": "nefroloji",
-   "slug": "fizyoloji-acth-adrenal-mekanizmalar",
-   "baslik": "ACTH, Adrenal bezde Aldesteron biyosentezini etkiler mi?"
   }
  ],
  "endokrinoloji/adrenal-kriz": [
@@ -159,6 +154,11 @@
  ],
  "endokrinoloji/arka-hipofiz-bozukluklari-di-ve-siadh": [
   {
+   "brans": "endokrinoloji",
+   "slug": "siadh-ods-ve-relowering",
+   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
+  },
+  {
    "brans": "nefroloji",
    "slug": "hiponatremi",
    "baslik": "Hiponatremi: Patofizyolojik Mekanizmalar, Etiyolojik Sınıflandırma, Tanısal Yaklaşım ve Tedavi Protokolleri"
@@ -209,7 +209,7 @@
   {
    "brans": "endokrinoloji",
    "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
+   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
   },
   {
    "brans": "hematoloji",
@@ -558,11 +558,6 @@
    "brans": "endokrinoloji",
    "slug": "siadh-ods-derin-analiz",
    "baslik": "Modül 5 (Genişletilmiş): ODS Patofizyolojisi ve Aktif Re-lowering Yönetimi"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
   }
  ],
  "endokrinoloji/hashimoto-ensefalopati-alfa-enolaz-otoantikor": [
@@ -575,11 +570,6 @@
    "brans": "endokrinoloji",
    "slug": "siadh-ods-derin-analiz",
    "baslik": "Modül 5 (Genişletilmiş): ODS Patofizyolojisi ve Aktif Re-lowering Yönetimi"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
   }
  ],
  "endokrinoloji/he-vs-miksodem-psikozu": [
@@ -684,7 +674,7 @@
   {
    "brans": "endokrinoloji",
    "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
+   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
   },
   {
    "brans": "endokrinoloji",
@@ -2025,7 +2015,7 @@
   {
    "brans": "endokrinoloji",
    "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
+   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
   },
   {
    "brans": "endokrinoloji",
@@ -2062,14 +2052,19 @@
  ],
  "endokrinoloji/siadh-ods-ve-relowering": [
   {
+   "brans": "nefroloji",
+   "slug": "hiponatremi",
+   "baslik": "Hiponatremi: Patofizyolojik Mekanizmalar, Etiyolojik Sınıflandırma, Tanısal Yaklaşım ve Tedavi Protokolleri"
+  },
+  {
    "brans": "endokrinoloji",
    "slug": "siadh-tedavi-protokolleri",
    "baslik": "Modül 3: Akut ve Kronik Hiponatremi Yönetimi ve ODS Protokolü"
   },
   {
-   "brans": "nefroloji",
-   "slug": "hiponatremi",
-   "baslik": "Hiponatremi: Patofizyolojik Mekanizmalar, Etiyolojik Sınıflandırma, Tanısal Yaklaşım ve Tedavi Protokolleri"
+   "brans": "endokrinoloji",
+   "slug": "arka-hipofiz-bozukluklari-di-ve-siadh",
+   "baslik": "Arka Hipofiz Bozuklukları: Diabetes İnsipidus ve SIADH"
   },
   {
    "brans": "endokrinoloji",
@@ -2080,16 +2075,6 @@
    "brans": "hematoloji",
    "slug": "von-willebrand-hastaligi-vwd",
    "baslik": "von Willebrand Hastalığı (vWD)"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hashimoto-ensefaliti",
-   "baslik": "Hashimoto Ensefalopatisi (SREAT) ve Miksödem Psikozu Ayrımı"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "hashimoto-ensefalopati-alfa-enolaz-otoantikor",
-   "baslik": "Hashimoto Ensefalopatisinde Alfa-Enolaz Otoantikorları ve Klinik Önemi"
   }
  ],
  "endokrinoloji/siadh-onb-derin-analiz": [
@@ -2167,7 +2152,7 @@
   {
    "brans": "endokrinoloji",
    "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
+   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
   },
   {
    "brans": "endokrinoloji",
@@ -5696,7 +5681,7 @@
   {
    "brans": "endokrinoloji",
    "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
+   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
   },
   {
    "brans": "hematoloji",
@@ -6885,13 +6870,13 @@
  "nefroloji/fizyoloji-acth-adrenal-mekanizmalar": [
   {
    "brans": "endokrinoloji",
-   "slug": "men1-ektopik-cushing-sendromu",
-   "baslik": "MEN1'de Ektopik Cushing Sendromu: Diagnostik Kusursuz Fırtına"
+   "slug": "adrenal-fizyoloji-ve-steroidogenez",
+   "baslik": "Adrenal Fizyoloji ve Steroidogenez"
   },
   {
    "brans": "endokrinoloji",
-   "slug": "adrenal-fizyoloji-ve-steroidogenez",
-   "baslik": "Adrenal Fizyoloji ve Steroidogenez"
+   "slug": "men1-ektopik-cushing-sendromu",
+   "baslik": "MEN1'de Ektopik Cushing Sendromu: Diagnostik Kusursuz Fırtına"
   },
   {
    "brans": "nefroloji",
@@ -6985,13 +6970,13 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "siadh-sendromu",
-   "baslik": "Uygunsuz Antidiürez Sendromu (SIAD/SIADH): Kapsamlı Uzmanlık Rehberi"
+   "slug": "siadh-ods-ve-relowering",
+   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
   },
   {
    "brans": "endokrinoloji",
-   "slug": "siadh-ods-ve-relowering",
-   "baslik": "Modül 5: ODS Patofizyolojisi ve Re-lowering (Geri Düşürme) Stratejileri"
+   "slug": "siadh-sendromu",
+   "baslik": "Uygunsuz Antidiürez Sendromu (SIAD/SIADH): Kapsamlı Uzmanlık Rehberi"
   },
   {
    "brans": "endokrinoloji",
@@ -7211,11 +7196,6 @@
   }
  ],
  "nefroloji/kronik-bobrek-hastaligi": [
-  {
-   "brans": "endokrinoloji",
-   "slug": "adrenal-fizyoloji-ve-steroidogenez",
-   "baslik": "Adrenal Fizyoloji ve Steroidogenez"
-  },
   {
    "brans": "nefroloji",
    "slug": "kbh-hiperfosfatemi-yonetimi",
