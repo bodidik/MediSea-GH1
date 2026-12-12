@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kortizol ve ACTH'nin sirkadiyen ve nabız şeklinde salgısı (şematik)</title>
+<desc id="d">Şematik 24 saatlik eğri; dikey eksen göreli düzeydir, ölçülmüş değer değildir. ACTH nabızlar hâlinde salgılanır ve kortizol bu nabızları izler. Akşam geç saatlerde ve uykunun ilk saatlerinde kortizol düşüktür; uykunun 3. ile 5. saatlerinde artış başlar, büyük salgı atakları uykunun 6. ile 8. saatlerinde olur. Düzey uyanışta en yüksektir, gün boyunca azalır ve akşam ile gece yarısında en düşük değere iner. Günlük kortizol üretiminin yaklaşık yüzde 75'i sabah 04.00 ile 10.00 arasında olur. Sabah 05–09 arasında ACTH nabız genliği artar, 18.00 ile gece yarısı arasında nabız sıklığı azalır. Yemek ve egzersiz kortizolü artırır. Vardiyalı çalışma ve saat dilimi değişikliği ritmi bozar; yeniden ayarlanma 2 haftayı bulabilir.</desc>
+<!-- 14 sn, tek seferlik; son kare = statik şema. Hareket azaltmada animasyon çalışmaz. Kaynak: Williams Bölüm 13 (Şekil 13.8); Ganong Bölüm 19; TEMD 2025 Bölüm 1 -->
+<style>
+.a{animation-duration:14s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both;transform-box:fill-box}
+.gir{animation-name:gir}@keyframes gir{0%,3%{opacity:0}8%,100%{opacity:1}}
+.bant{animation-name:bant}@keyframes bant{0%,55%{opacity:0}62%,100%{opacity:1}}
+.egri{stroke-dasharray:1;animation-name:egri;animation-timing-function:linear}@keyframes egri{0%,8%{stroke-dashoffset:1}52%,100%{stroke-dashoffset:0}}
+rect.a{transform-origin:50% 100%}
+.n1{animation-name:n1}@keyframes n1{0%,9%{transform:scaleY(0)}12%,100%{transform:scaleY(1)}}
+.n2{animation-name:n2}@keyframes n2{0%,13%{transform:scaleY(0)}16%,100%{transform:scaleY(1)}}
+.n3{animation-name:n3}@keyframes n3{0%,16%{transform:scaleY(0)}19%,100%{transform:scaleY(1)}}
+.n4{animation-name:n4}@keyframes n4{0%,18%{transform:scaleY(0)}21%,100%{transform:scaleY(1)}}
+.n5{animation-name:n5}@keyframes n5{0%,20%{transform:scaleY(0)}23%,100%{transform:scaleY(1)}}
+.n6{animation-name:n6}@keyframes n6{0%,22%{transform:scaleY(0)}25%,100%{transform:scaleY(1)}}
+.n7{animation-name:n7}@keyframes n7{0%,24%{transform:scaleY(0)}27%,100%{transform:scaleY(1)}}
+.n8{animation-name:n8}@keyframes n8{0%,27%{transform:scaleY(0)}30%,100%{transform:scaleY(1)}}
+.n9{animation-name:n9}@keyframes n9{0%,31%{transform:scaleY(0)}34%,100%{transform:scaleY(1)}}
+.n10{animation-name:n10}@keyframes n10{0%,35%{transform:scaleY(0)}38%,100%{transform:scaleY(1)}}
+.n11{animation-name:n11}@keyframes n11{0%,40%{transform:scaleY(0)}43%,100%{transform:scaleY(1)}}
+.n12{animation-name:n12}@keyframes n12{0%,45%{transform:scaleY(0)}48%,100%{transform:scaleY(1)}}
+.n13{animation-name:n13}@keyframes n13{0%,49%{transform:scaleY(0)}52%,100%{transform:scaleY(1)}}
+.not1{animation-name:not1}@keyframes not1{0%,64%{opacity:0;transform:translateY(6px)}70%,100%{opacity:1;transform:none}}
+.not2{animation-name:not2}@keyframes not2{0%,74%{opacity:0;transform:translateY(6px)}80%,100%{opacity:1;transform:none}}
+.not3{animation-name:not3}@keyframes not3{0%,84%{opacity:0;transform:translateY(6px)}90%,100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.a{animation:none!important}}
+</style>
+<rect width="640" height="640" fill="#ffffff"/>
+<text x="320" y="30" font-size="17" font-weight="900" text-anchor="middle" fill="#0f172a">Kortizol ve ACTH: 24 saatlik ritim (şematik)</text>
+
+<!-- uyku ve %75 bandı -->
+<g class="a gir"><rect x="60" y="60" width="157.5" height="330" fill="#eef2ff"/><rect x="577.5" y="60" width="22.5" height="330" fill="#eef2ff"/><text x="138" y="78" font-size="11.5" font-weight="700" text-anchor="middle" fill="#4338ca">uyku</text></g>
+<g class="a bant"><rect x="150" y="92" width="135" height="298" fill="#fde68a" fill-opacity=".35" stroke="#d97706" stroke-dasharray="4 4"/><text x="217.5" y="368" font-size="12" font-weight="900" text-anchor="middle" fill="#92400e">04.00–10.00</text><text x="217.5" y="383" font-size="11" text-anchor="middle" fill="#92400e">günlük üretimin ≈%75'i</text></g>
+
+<!-- eksenler -->
+<g class="a gir" font-size="11" fill="#475569">
+<path d="M60,60 L60,390 L600,390" stroke="#94a3b8" stroke-width="1.5" fill="none"/>
+<text x="52" y="146" text-anchor="end" font-weight="700" fill="#1e3a8a">yüksek</text><text x="52" y="384" text-anchor="end">düşük</text>
+<text transform="translate(22,260) rotate(-90)" text-anchor="middle" font-weight="700" fill="#1e3a8a">kortizol (göreli)</text>
+<text x="60" y="406" text-anchor="middle">00</text><text x="127.5" y="406" text-anchor="middle">03</text><text x="195" y="406" text-anchor="middle">06</text><text x="262.5" y="406" text-anchor="middle">09</text><text x="330" y="406" text-anchor="middle">12</text><text x="397.5" y="406" text-anchor="middle">15</text><text x="465" y="406" text-anchor="middle">18</text><text x="532.5" y="406" text-anchor="middle">21</text><text x="600" y="406" text-anchor="middle">24</text>
+<text x="330" y="422" text-anchor="middle" font-size="10.5" fill="#64748b">saat</text>
+</g>
+
+<!-- kortizol eğrisi -->
+<path class="a egri" pathLength="1" d="M60,360.8 L82.5,365.6 L105,363.2 L127.5,344 L138.75,356 L150,327.2 L172.5,272 L183.75,288.8 L195,224 L206.25,248 L217.5,176 L228.75,200 L240,140 L251.25,183.2 L262.5,192.8 L285,231.2 L307.5,255.2 L330,240.8 L341.25,264.8 L352.5,279.2 L375,288.8 L397.5,293.6 L420,303.2 L442.5,308 L465,322.4 L487.5,332 L510,344 L532.5,351.2 L555,356 L577.5,360.8 L600,360.8" stroke="#1d4ed8" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+
+<!-- ACTH nabızları -->
+<g class="a gir"><text x="52" y="476" text-anchor="end" font-size="11" font-weight="700" fill="#15803d">ACTH</text><text x="52" y="490" text-anchor="end" font-size="10.5" fill="#15803d">nabızları</text><path d="M60,520 L600,520" stroke="#94a3b8" stroke-width="1.5"/></g>
+<g fill="#16a34a">
+<rect class="a n1" x="78.5" y="506" width="8" height="14" rx="2"/>
+<rect class="a n2" x="123.5" y="502" width="8" height="18" rx="2"/>
+<rect class="a n3" x="157.25" y="494" width="8" height="26" rx="2"/>
+<rect class="a n4" x="179.75" y="476" width="8" height="44" rx="2"/>
+<rect class="a n5" x="202.25" y="464" width="8" height="56" rx="2"/>
+<rect class="a n6" x="224.75" y="458" width="8" height="62" rx="2"/>
+<rect class="a n7" x="247.25" y="470" width="8" height="50" rx="2"/>
+<rect class="a n8" x="281" y="490" width="8" height="30" rx="2"/>
+<rect class="a n9" x="326" y="488" width="8" height="32" rx="2"/>
+<rect class="a n10" x="371" y="498" width="8" height="22" rx="2"/>
+<rect class="a n11" x="427.25" y="502" width="8" height="18" rx="2"/>
+<rect class="a n12" x="483.5" y="506" width="8" height="14" rx="2"/>
+<rect class="a n13" x="551" y="508" width="8" height="12" rx="2"/>
+</g>
+<g class="a not1"><text x="210" y="452" font-size="10.5" text-anchor="middle" fill="#166534">05–09: nabız GENLİĞİ ↑</text><text x="520" y="494" font-size="10.5" text-anchor="middle" fill="#166534">18–24: nabız SIKLIĞI ↓</text></g>
+
+<!-- notlar -->
+<g class="a not1"><path d="M240,140 L300,108" stroke="#1d4ed8" stroke-width="1.2"/><text x="304" y="100" font-size="12" font-weight="800" fill="#1e3a8a">uyanışta tepe</text><text x="304" y="116" font-size="11" fill="#1e40af">büyük ataklar uykunun 6.–8. saatinde başlar</text></g>
+<g class="a not2"><path d="M330,240.8 L352,212" stroke="#d97706" stroke-width="1.2"/><text x="356" y="206" font-size="11" fill="#92400e">yemek ve egzersiz kortizolü artırır</text><text x="520" y="318" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">akşam / gece yarısı: dip</text></g>
+
+<g class="a not3"><rect x="20" y="546" width="600" height="62" rx="12" fill="#fff7ed" stroke="#fdba74"/><text x="34" y="570" font-size="12" font-weight="800" fill="#9a3412">Ritmi bozanlar: vardiyalı çalışma, saat dilimi değişikliği, Cushing sendromu,</text><text x="34" y="590" font-size="12" fill="#9a3412">karaciğer hastalığı, KBY, alkolizm · yeni düzene uyum 2 haftayı bulabilir</text></g>
+
+<text x="320" y="630" font-size="10.5" text-anchor="middle" fill="#64748b">Şematik; dikey eksen göreli. Kaynak: Williams Bölüm 13 (Şekil 13.8); Ganong Bölüm 19; TEMD 2025 Bölüm 1</text>
+</svg>
