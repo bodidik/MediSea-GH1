@@ -43,6 +43,11 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
           </h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <li>
+              <Link href="/topics/endokrinoloji/hipofiz-yetmezligi-tanisal-degerlendirme" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Hipofiz Yetmezliği: Tanısal Değerlendirme ve Biyokimyasal Testler
+              </Link>
+            </li>
+            <li>
               <Link href="/topics/endokrinoloji/hipofiz-yetmezligi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Hipofiz Yetmezliği (Anterior Hipofiz Yetersizliği / Hipopitüitarizm) Klinik ve Akademik Rehberi
               </Link>
@@ -55,11 +60,6 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
             <li>
               <Link href="/topics/endokrinoloji/hipofiz-yetmezligi-hormon-replasman-tedavisi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri
-              </Link>
-            </li>
-            <li>
-              <Link href="/topics/endokrinoloji/hipofiz-yetmezligi-klinik-tablo" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi
               </Link>
             </li>
           </ul>

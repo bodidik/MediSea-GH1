@@ -158,6 +158,25 @@
         "eslesen": "Deksametazon Süpresyon Testi (DST)"
       }
     ],
+    "endokrinoloji/hipofiz-yetmezligi-tanisal-degerlendirme": [
+      {
+        "slug": "gh-test",
+        "name": "Büyüme Hormonu Testleri",
+        "eslesen": "Büyüme Hormonu Testleri"
+      },
+      {
+        "slug": "acth-stim",
+        "name": "ACTH Stimülasyon Testi",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "steroid-dose",
+        "name": "Steroid Eşdeğer Doz",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      }
+    ],
     "endokrinoloji/hipopituitarizm-ve-sheehan-sendromu": [
       {
         "slug": "metabolik-sendrom",
@@ -3096,26 +3115,6 @@
         "kaynak": "kavram"
       }
     ],
-    "endokrinoloji/hipofiz-yetmezligi-tanisal-degerlendirme": [
-      {
-        "slug": "acth-stim",
-        "name": "ACTH Stimülasyon Testi",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "gh-test",
-        "name": "Büyüme Hormonu Testleri",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "steroid-dose",
-        "name": "Steroid Eşdeğer Doz",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      }
-    ],
     "endokrinoloji/hipofiz-yetmezligi-ve-enfeksiyonlar": [
       {
         "slug": "acth-stim",
@@ -5530,6 +5529,55 @@
         "kaynak": "kavram"
       }
     ],
+    "gh-test": [
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi-tanisal-degerlendirme",
+        "baslik": "Hipofiz Yetmezliği: Tanısal Değerlendirme ve Biyokimyasal Testler",
+        "eslesen": "Büyüme Hormonu Testleri"
+      },
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi",
+        "baslik": "Hipofiz Yetmezliği (Anterior Hipofiz Yetersizliği / Hipopitüitarizm) Klinik ve Akademik Rehberi",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi-etiyoloji-ve-patofizyoloji",
+        "baslik": "Hipofiz Yetmezliği: Etiyoloji ve Patofizyoloji",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi-hormon-replasman-tedavisi",
+        "baslik": "Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi-klinik-tablo",
+        "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi-ozel-klinik-durumlar",
+        "baslik": "Hipofiz Yetmezliği: Özel Klinik Durumlar",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/hipofiz-yetmezligi-ve-enfeksiyonlar",
+        "baslik": "Hipofiz Yetmezliği ve Enfeksiyonlar",
+        "eslesen": "hipofiz yetmezli",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "endokrinoloji/men1-somatotropinoma-akromegali",
+        "baslik": "MEN1'de Akromegali ve Somatotropinoma: Tanısal Zorluklar ve Yönetim",
+        "eslesen": "somatotropinoma",
+        "kaynak": "kavram"
+      }
+    ],
     "metabolik-sendrom": [
       {
         "yol": "gastroenteroloji/colyak-akdeniz-beslenme",
@@ -7332,56 +7380,6 @@
         "yol": "romatoloji/seropozitif-ra-antikor-takibi-ve-biyolojik-ajan-secimi",
         "baslik": "Seropozitif RA'da Antikor Titrelerinin Takibi ve Biyolojik Ajan Seçimi",
         "eslesen": "SDAI"
-      }
-    ],
-    "gh-test": [
-      {
-        "yol": "endokrinoloji/hipofiz-yetmezligi",
-        "baslik": "Hipofiz Yetmezliği (Anterior Hipofiz Yetersizliği / Hipopitüitarizm) Klinik ve Akademik Rehberi",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/hipofiz-yetmezligi-etiyoloji-ve-patofizyoloji",
-        "baslik": "Hipofiz Yetmezliği: Etiyoloji ve Patofizyoloji",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/hipofiz-yetmezligi-hormon-replasman-tedavisi",
-        "baslik": "Hipofiz Yetmezliği: Hormon Replasman Tedavisi İlkeleri",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/hipofiz-yetmezligi-klinik-tablo",
-        "baslik": "Hipofiz Yetmezliği: Klinik Tablo ve Hormonal Kayıp Hiyerarşisi",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/hipofiz-yetmezligi-ozel-klinik-durumlar",
-        "baslik": "Hipofiz Yetmezliği: Özel Klinik Durumlar",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/hipofiz-yetmezligi-tanisal-degerlendirme",
-        "baslik": "Hipofiz Yetmezliği: Tanısal Değerlendirme ve Biyokimyasal Testler",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/hipofiz-yetmezligi-ve-enfeksiyonlar",
-        "baslik": "Hipofiz Yetmezliği ve Enfeksiyonlar",
-        "eslesen": "hipofiz yetmezli",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "endokrinoloji/men1-somatotropinoma-akromegali",
-        "baslik": "MEN1'de Akromegali ve Somatotropinoma: Tanısal Zorluklar ve Yönetim",
-        "eslesen": "somatotropinoma",
-        "kaynak": "kavram"
       }
     ],
     "fraksiyonel-atilim": [
@@ -9437,6 +9435,6 @@
     "araciOlanKonu": 360,
     "konusuOlanArac": 181,
     "bag": 786,
-    "kavramBag": 608
+    "kavramBag": 607
   }
 }
