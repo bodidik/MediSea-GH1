@@ -158,6 +158,25 @@
         "eslesen": "Deksametazon Süpresyon Testi (DST)"
       }
     ],
+    "endokrinoloji/hipopituitarizm-ve-sheehan-sendromu": [
+      {
+        "slug": "metabolik-sendrom",
+        "name": "Metabolik Sendrom",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "slug": "acth-stim",
+        "name": "ACTH Stimülasyon Testi",
+        "eslesen": "hipopitüitarizm",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "steroid-dose",
+        "name": "Steroid Eşdeğer Doz",
+        "eslesen": "Sheehan",
+        "kaynak": "kavram"
+      }
+    ],
     "endokrinoloji/kalsiyum-homeostazi-fizyoloji": [
       {
         "slug": "corrected-calcium",
@@ -3137,20 +3156,6 @@
         "kaynak": "kavram"
       }
     ],
-    "endokrinoloji/hipopituitarizm-ve-sheehan-sendromu": [
-      {
-        "slug": "acth-stim",
-        "name": "ACTH Stimülasyon Testi",
-        "eslesen": "hipopitüitarizm",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "steroid-dose",
-        "name": "Steroid Eşdeğer Doz",
-        "eslesen": "Sheehan",
-        "kaynak": "kavram"
-      }
-    ],
     "endokrinoloji/hipotiroidi-hashimoto-miksoedem": [
       {
         "slug": "tft",
@@ -5525,6 +5530,48 @@
         "kaynak": "kavram"
       }
     ],
+    "metabolik-sendrom": [
+      {
+        "yol": "gastroenteroloji/colyak-akdeniz-beslenme",
+        "baslik": "Çölyak Hastalığında Akdeniz Tipi Glutensiz Beslenme",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "yol": "endokrinoloji/hipopituitarizm-ve-sheehan-sendromu",
+        "baslik": "Hipopitüitarizm ve Sheehan Sendromu",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "yol": "nefroloji/polikistik-bobrek-hastaligi-pkd",
+        "baslik": "Polikistik Böbrek hastalığı (ADPKD)",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "yol": "kardiyoloji/statin-intolerans-ezetimibe",
+        "baslik": "Statin İntoleransı (SAMS) Yönetimi ve Non-Statin Lipid Düşürücü Ajanlar",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "yol": "gastroenteroloji/colyak-beslenme",
+        "baslik": "Çölyak Hastalığında Beslenme ve Güncel Kılavuz Yaklaşımları",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "yol": "endokrinoloji/primer-hiperaldosteronizm-conn",
+        "baslik": "Primer Hiperaldosteronizm (Conn Sendromu)",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "yol": "nefroloji/polikistik-bobrek-metabolik-sendrom",
+        "baslik": "ADPKD İleri Okuma: Metabolik Sendrom ve Hastalık Progresyonu",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "yol": "gastroenteroloji/colyak-diyetsel-yag-riski",
+        "baslik": "Çölyak Hastalığında Diyetsel Yağ Riski ve Akdeniz Modeli",
+        "eslesen": "Metabolik Sendrom"
+      }
+    ],
     "corrected-calcium": [
       {
         "yol": "endokrinoloji/kalsiyum-homeostazi-fizyoloji",
@@ -5773,49 +5820,6 @@
         "baslik": "MRA ve ENaC İnhibitörlerinin Karşılaştırmalı Analizi",
         "eslesen": "MRA",
         "kaynak": "kavram"
-      }
-    ],
-    "metabolik-sendrom": [
-      {
-        "yol": "gastroenteroloji/colyak-akdeniz-beslenme",
-        "baslik": "Çölyak Hastalığında Akdeniz Tipi Glutensiz Beslenme",
-        "eslesen": "Metabolik Sendrom"
-      },
-      {
-        "yol": "endokrinoloji/primer-hiperaldosteronizm-conn",
-        "baslik": "Primer Hiperaldosteronizm (Conn Sendromu)",
-        "eslesen": "Metabolik Sendrom"
-      },
-      {
-        "yol": "nefroloji/polikistik-bobrek-hastaligi-pkd",
-        "baslik": "Polikistik Böbrek hastalığı (ADPKD)",
-        "eslesen": "Metabolik Sendrom"
-      },
-      {
-        "yol": "kardiyoloji/statin-intolerans-ezetimibe",
-        "baslik": "Statin İntoleransı (SAMS) Yönetimi ve Non-Statin Lipid Düşürücü Ajanlar",
-        "eslesen": "Metabolik Sendrom"
-      },
-      {
-        "yol": "gastroenteroloji/colyak-beslenme",
-        "baslik": "Çölyak Hastalığında Beslenme ve Güncel Kılavuz Yaklaşımları",
-        "eslesen": "Metabolik Sendrom"
-      },
-      {
-        "yol": "endokrinoloji/tirzepatid-vs-semaglutid",
-        "baslik": "Tirzepatid ve Semaglutid Karşılaştırması: Obezite ve T2DM Yönetimi",
-        "eslesen": "obezite",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "nefroloji/polikistik-bobrek-metabolik-sendrom",
-        "baslik": "ADPKD İleri Okuma: Metabolik Sendrom ve Hastalık Progresyonu",
-        "eslesen": "Metabolik Sendrom"
-      },
-      {
-        "yol": "gastroenteroloji/colyak-diyetsel-yag-riski",
-        "baslik": "Çölyak Hastalığında Diyetsel Yağ Riski ve Akdeniz Modeli",
-        "eslesen": "Metabolik Sendrom"
       }
     ],
     "anion-gap": [
@@ -9432,7 +9436,7 @@
     "arac": 281,
     "araciOlanKonu": 360,
     "konusuOlanArac": 181,
-    "bag": 785,
+    "bag": 786,
     "kavramBag": 608
   }
 }
