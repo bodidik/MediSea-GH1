@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Tiroid hormonunun yapım-salgı-dönüşüm zinciri ve tirotoksikoz ilaçlarının etki yerleri</title>
+<desc id="d">Tiroid hücresinde iyot organifiye edilir ve iyodotirozinler birleşerek T4 ve T3 oluşur; metimazol ve PTU (tiyonamidler) bu iki basamağı engeller. İnorganik iyot (SSKI, Lugol) hormon salgısını ve bezin kanlanmasını azaltır; fırtınada tiyonamidden en az 30 dakika ile 1 saat sonra verilir. Salgılanan T4 dokularda T3'e dönüşür; PTU tip 1 deiyodinazı baskılar, 160 mg/gün üstü propranolol ve stres dozu glukokortikoid de T4'ten T3'e dönüşümü azaltır. Beta blokerler adrenerjik belirtileri azaltır. Radyoaktif iyot doku nekrozu yapar. Kolestiramin ağır olguda kullanılır. Salisilat serbest hormonu artırdığı için fırtınada kullanılmaz.</desc>
+<rect width="640" height="460" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Zincirin her halkasına bir ilaç</text>
+<rect x="20" y="44" width="380" height="200" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="36" y="66" font-size="13" font-weight="800" fill="#064e3b">Tiroid hücresi</text>
+<g font-size="12" font-weight="800" text-anchor="middle">
+<rect x="36" y="80" width="100" height="40" rx="8" fill="#fff" stroke="#059669"/><text x="86" y="105" fill="#064e3b">iyot</text>
+<rect x="160" y="80" width="110" height="40" rx="8" fill="#fff" stroke="#059669"/><text x="215" y="98" fill="#064e3b">iyodo-</text><text x="215" y="113" fill="#064e3b">tirozinler</text>
+<rect x="294" y="80" width="92" height="40" rx="8" fill="#fff" stroke="#059669"/><text x="340" y="105" fill="#064e3b">T4 + T3</text>
+</g>
+<path d="M136 100 L158 100" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M270 100 L292 100" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="147" y="138" text-anchor="middle" font-size="11" fill="#334155">organifikasyon</text>
+<text x="281" y="138" text-anchor="middle" font-size="11" fill="#334155">birleşme</text>
+<rect x="100" y="150" width="230" height="40" rx="8" fill="#fee2e2" stroke="#dc2626"/>
+<text x="215" y="168" text-anchor="middle" font-size="12" font-weight="800" fill="#7f1d1d">⊣ metimazol · PTU</text>
+<text x="215" y="183" text-anchor="middle" font-size="11" fill="#7f1d1d">iki basamağı da engeller</text>
+<rect x="36" y="200" width="350" height="36" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="211" y="223" text-anchor="middle" font-size="11.5" fill="#78350f">RAI: 6–18 haftada doku nekrozu (%80–90)</text>
+<path d="M386 100 L470 100" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="428" y="90" text-anchor="middle" font-size="11" fill="#334155">salgı</text>
+<rect x="410" y="112" width="210" height="58" rx="8" fill="#fee2e2" stroke="#dc2626"/>
+<text x="515" y="133" text-anchor="middle" font-size="12" font-weight="800" fill="#7f1d1d">⊣ inorganik iyot</text>
+<text x="515" y="150" text-anchor="middle" font-size="11" fill="#7f1d1d">salgı ↓ · kanlanma ↓</text>
+<text x="515" y="164" text-anchor="middle" font-size="10.5" fill="#7f1d1d">fırtınada tiyonamidden SONRA</text>
+<rect x="472" y="44" width="148" height="56" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="546" y="68" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e3a8a">Dolaşımda T4</text>
+<text x="546" y="88" text-anchor="middle" font-size="11" fill="#1e3a8a">(salisilat serbest ↑)</text>
+<path d="M546 170 L546 268" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M546 100 L546 110" stroke="#334155" stroke-width="2"/>
+<rect x="20" y="270" width="600" height="80" rx="14" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="36" y="292" font-size="13" font-weight="800" fill="#1e293b">Dokuda T4 → T3 (etkin hormon)</text>
+<text x="36" y="314" font-size="11.5" fill="#1e293b">⊣ PTU (tip 1 deiyodinaz) · propranolol &gt; 160 mg/gün (T3 %30'a kadar ↓) · stres dozu glukokortikoid</text>
+<text x="36" y="334" font-size="11.5" fill="#1e293b">Fırtınada ilk 24 saatte T3: PTU ile %45, metimazolle %10–15 düşer</text>
+<path d="M320 350 L320 378" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="380" width="380" height="64" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="36" y="402" font-size="12.5" font-weight="800" fill="#78350f">Hedef dokuda etki</text>
+<text x="36" y="422" font-size="11.5" fill="#78350f">taşikardi, tremor, terleme, AF</text>
+<text x="36" y="438" font-size="11.5" fill="#78350f">⊣ beta bloker (belirti kontrolü, nedeni değil)</text>
+<rect x="416" y="380" width="204" height="64" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="430" y="402" font-size="12.5" font-weight="800" fill="#4c1d95">Ağır olguda ek</text>
+<text x="430" y="422" font-size="11.5" fill="#4c1d95">kolestiramin</text>
+<text x="430" y="438" font-size="11.5" fill="#4c1d95">lityum (iyot verilemezse)</text>
+</svg>
