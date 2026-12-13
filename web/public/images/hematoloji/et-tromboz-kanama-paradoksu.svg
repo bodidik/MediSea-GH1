@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Esansiyel trombositemide trombosit sayısı, tromboz ve kanama</title>
+<desc id="d">Esansiyel trombositemide tromboksana bağlı trombosit etkinleşmesi ve arteriyel mikrovasküler tromboz vazomotor belirtilerden (eritromelalji, akral parestezi, migren benzeri baş ağrısı) ve dijital iskemiden sorumlu tutulur; düşük ya da standart doz aspirin bunları kontrol eder. ET'de trombosit COX-1'i hızlı yenilendiği için günde iki doz aspirin COX-1'i daha iyi baskılar. Arteriyel tromboz riskini 60 yaş üstü, tromboz öyküsü, kardiyovasküler risk, lökosit 11.000 üstü ve JAK2 V617F artırır. Trombosit 1.000 × 10⁹/L'yi aşınca, büyük olasılıkla edinsel von Willebrand sendromu nedeniyle, arteriyel tromboz riski azalır (HR 0,42) ve kanama eğilimi öne çıkar; bu düzeyde edinsel von Willebrand aranır ve belirgin olanda aspirin yerine yalnız hidroksiüre tercih edilebilir.</desc>
+<rect width="640" height="400" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Daha çok trombosit ≠ daha çok tromboz</text>
+<rect x="20" y="46" width="290" height="190" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+<text x="34" y="68" font-size="13" font-weight="800" fill="#7f1d1d">Tromboz yönü</text>
+<text x="34" y="90" font-size="11.5" fill="#7f1d1d">tromboksana bağlı trombosit etkinleşmesi</text>
+<text x="34" y="108" font-size="11.5" fill="#7f1d1d">→ arteriyel mikrovasküler tromboz</text>
+<text x="34" y="126" font-size="11.5" fill="#7f1d1d">→ eritromelalji, parestezi, dijital iskemi</text>
+<text x="34" y="152" font-size="11.5" font-weight="800" fill="#7f1d1d">Arteriyel risk ↑:</text>
+<text x="34" y="170" font-size="11.5" fill="#7f1d1d">&gt; 60 yaş · tromboz öyküsü · KV risk</text>
+<text x="34" y="188" font-size="11.5" fill="#7f1d1d">lökosit &gt; 11.000/µL · JAK2 V617F</text>
+<text x="34" y="216" font-size="11.5" fill="#7f1d1d">(IPSET HR: JAK2 2,04 · öykü 1,93)</text>
+<rect x="330" y="46" width="290" height="190" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<text x="344" y="68" font-size="13" font-weight="800" fill="#1e3a8a">Aspirin neden, neden iki doz?</text>
+<text x="344" y="92" font-size="11.5" fill="#1e3a8a">aspirin ⊣ trombosit COX-1</text>
+<text x="344" y="110" font-size="11.5" fill="#1e3a8a">→ tromboksan ↓ → vazomotor belirti ↓</text>
+<text x="344" y="138" font-size="11.5" fill="#1e3a8a">ET'de COX-1 hızlı yenilenir</text>
+<text x="344" y="156" font-size="11.5" fill="#1e3a8a">→ tek doz etkisi gün içinde azalır</text>
+<text x="344" y="174" font-size="11.5" fill="#1e3a8a">→ günde iki doz daha iyi baskılar</text>
+<text x="344" y="202" font-size="11.5" fill="#1e3a8a">(245 hastalık randomize çalışma)</text>
+<text x="20" y="268" font-size="13" font-weight="800" fill="#0f172a">Trombosit sayısı (× 10⁹/L)</text>
+<rect x="20" y="280" width="600" height="24" fill="#e2e8f0"/>
+<rect x="20" y="280" width="160" height="24" fill="#bbf7d0"/>
+<rect x="180" y="280" width="260" height="24" fill="#fecaca"/>
+<rect x="440" y="280" width="180" height="24" fill="#fde68a"/>
+<line x1="180" y1="274" x2="180" y2="310" stroke="#b91c1c" stroke-width="2"/>
+<line x1="440" y1="274" x2="440" y2="310" stroke="#b45309" stroke-width="2"/>
+<g font-size="11.5" font-weight="700">
+<text x="180" y="326" text-anchor="middle" fill="#b91c1c">450</text>
+<text x="440" y="326" text-anchor="middle" fill="#b45309">1.000</text>
+<text x="310" y="297" text-anchor="middle" fill="#7f1d1d">ET tanı eşiği üstü</text>
+<text x="530" y="297" text-anchor="middle" fill="#78350f">edinsel vWS</text>
+</g>
+<rect x="330" y="338" width="290" height="52" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="344" y="358" font-size="11.5" font-weight="800" fill="#78350f">&gt; 1.000: arteriyel tromboz ↓ (HR 0,42)</text>
+<text x="344" y="377" font-size="11.5" fill="#78350f">kanama ↑ → vWF'ye bak; belirginse aspirinsiz</text>
+</svg>
