@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ektopik ACTH sendromunun mekanizması: geri bildirime sağır POMC ve 11β-HSD2'nin aşılması</title>
+<desc id="d">Hipofiz dışı tümörde POMC geni farklı promotorlardan okunup normal hipofizdekinden uzun transkriptler oluşabilir; dokuya özgü transkripsiyon faktörleri ve promotorun metillenmemesi de öne sürülür. Ektopik ACTH yapımı normal glukokortikoid geri bildirimine yanıt vermez, ama bu direnç mutlak değildir; akciğer nöroendokrin tümörlerinin bir kısmı yüksek doz deksametazonla baskılanabilir. Dolaşımda pro-ACTH gibi öncüller artabilir. Böbrekte 11β-HSD2 kortizolü kortizona çevirerek mineralokortikoid reseptörünü korur; çok yüksek kortizol bu korumayı aşar ve hastaların yüzde 95'inden fazlasında hipokalemik alkaloz gelişir (Cushing hastalığında yüzde 10'dan az).</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Geri bildirimi duymayan tümör, aşılan böbrek kalkanı</text>
+<rect x="20" y="46" width="290" height="124" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="34" y="68" font-size="12.5" font-weight="800" fill="#4c1d95">Tümörde POMC (akciğer NET, KHAK…)</text>
+<text x="34" y="90" font-size="11.5" fill="#4c1d95">farklı promotor → uzun transkript</text>
+<text x="34" y="108" font-size="11.5" fill="#4c1d95">promotor metillenmemiş (öne sürülür)</text>
+<text x="34" y="126" font-size="11.5" fill="#4c1d95">dokuya özgü yıkım → pro-ACTH ↑</text>
+<text x="34" y="150" font-size="12" font-weight="800" fill="#4c1d95">→ ACTH, çoğu kez çok yüksek</text>
+<rect x="330" y="46" width="290" height="124" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+<text x="344" y="68" font-size="12.5" font-weight="800" fill="#1e293b">Glukokortikoid geri bildirimi</text>
+<text x="344" y="90" font-size="11.5" fill="#1e293b">hipofizde: kortizol ACTH'yi baskılar</text>
+<text x="344" y="108" font-size="11.5" fill="#1e293b">tümörde: yanıt yok (reseptör/sinyal</text>
+<text x="344" y="126" font-size="11.5" fill="#1e293b">kusuru) — ama mutlak değil</text>
+<text x="344" y="150" font-size="11" fill="#1e293b">bazı akciğer NET'leri deksametazonla baskılanır</text>
+<path d="M165 170 L165 196" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="198" width="290" height="40" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="165" y="223" text-anchor="middle" font-size="12.5" font-weight="800" fill="#78350f">adrenal → kortizol çok yüksek</text>
+<path d="M475 170 L310 214" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<text x="420" y="204" font-size="11" fill="#475569">fren tutmaz</text>
+<path d="M165 238 L165 262" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="264" width="600" height="104" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+<text x="34" y="286" font-size="12.5" font-weight="800" fill="#7f1d1d">Böbrek: 11β-HSD2 kalkanı</text>
+<text x="34" y="306" font-size="11.5" fill="#7f1d1d">normalde kortizol → kortizon; mineralokortikoid reseptörü korunur</text>
+<text x="34" y="326" font-size="11.5" fill="#7f1d1d">kortizol çok yüksek → enzim yetişemez → kortizol reseptörü uyarır</text>
+<text x="34" y="350" font-size="12" font-weight="800" fill="#7f1d1d">→ hipokalemik alkaloz: ektopikte &gt;%95 · Cushing hastalığında &lt;%10</text>
+<rect x="20" y="380" width="600" height="32" rx="8" fill="#ecfdf5" stroke="#059669"/>
+<text x="34" y="401" font-size="11.5" fill="#064e3b">kanıtı: idrarda kortizol/kortizon metabolit oranı ↑</text>
+</svg>
