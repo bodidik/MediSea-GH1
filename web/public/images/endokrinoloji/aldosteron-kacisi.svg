@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Aldosteron kaçışı: neden ödem olmaz ama hipokalemi sürer</title>
+<desc id="d">Aldosteron fazlası önce sodyum ve su tutar; insanda yaklaşık 3 kg kilo alımından sonra kendiliğinden bir diürez başlar. Olası mekanizmalar hipervoleminin artırdığı ANP, distal tübülde tiyazide duyarlı NaCl taşıyıcısının azalması ve basınç natriürezidir. Toplayıcı tübüldeki sodyum kanalının miktarı ise değişmez, bu yüzden potasyum kaybı sürer. Yeni dengede hücre dışı sıvı hafif artmıştır, ödem yoktur, potasyum düşük ama sabittir; hipokaleminin kendisi potasyum kaybını frenler. Hafif hacim fazlası ADH ve susama eşiğini yukarı kaydırır ve plazma sodyumu 143-147 mEq/L arasında durur.</desc>
+<rect width="640" height="370" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aldosteron kaçışı: sodyum dengelenir, potasyum dengelenmez</text>
+<rect x="20" y="50" width="180" height="62" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="110" y="76" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">Aldosteron fazlası</text>
+<text x="110" y="96" text-anchor="middle" font-size="11.5" fill="#78350f">Na ve su tutulur</text>
+<path d="M200 81 L238 81" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="240" y="50" width="160" height="62" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="320" y="76" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">Hacim ↑</text>
+<text x="320" y="96" text-anchor="middle" font-size="11.5" fill="#1e3a8a">≈ 3 kg kilo alımı</text>
+<path d="M400 81 L438 81" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="440" y="50" width="180" height="62" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="530" y="76" text-anchor="middle" font-size="13" font-weight="800" fill="#064e3b">Kaçış diürezi</text>
+<text x="530" y="96" text-anchor="middle" font-size="11.5" fill="#064e3b">birkaç günde</text>
+<rect x="20" y="132" width="290" height="110" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="34" y="154" font-size="12.5" font-weight="800" fill="#064e3b">Değişen (natriürez)</text>
+<text x="34" y="176" font-size="11.5" fill="#064e3b">• ANP ↑ (hipervolemi)</text>
+<text x="34" y="196" font-size="11.5" fill="#064e3b">• distal tübülde tiyazide duyarlı</text>
+<text x="44" y="214" font-size="11.5" fill="#064e3b">NaCl taşıyıcısı ↓</text>
+<text x="34" y="234" font-size="11.5" fill="#064e3b">• basınç natriürezi</text>
+<rect x="330" y="132" width="290" height="110" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="344" y="154" font-size="12.5" font-weight="800" fill="#7f1d1d">Değişmeyen</text>
+<text x="344" y="176" font-size="11.5" fill="#7f1d1d">toplayıcı tübül Na kanalı (ENaC)</text>
+<text x="344" y="196" font-size="11.5" fill="#7f1d1d">miktarı aynı kalır</text>
+<text x="344" y="220" font-size="11.5" font-weight="800" fill="#7f1d1d">→ K kaybı sürer</text>
+<rect x="20" y="262" width="600" height="94" rx="12" fill="#f1f5f9" stroke="#64748b"/>
+<text x="34" y="284" font-size="13" font-weight="800" fill="#1e293b">Yeni denge</text>
+<text x="34" y="306" font-size="11.5" fill="#1e293b">Hücre dışı sıvı hafif ↑, ödem YOK · Na ve K atılımı alıma eşit</text>
+<text x="34" y="326" font-size="11.5" fill="#1e293b">K düşük ama sabit: hipokaleminin kendisi K kaybını frenler (aldosteron ↑ ya da diüretik yoksa ilerlemez)</text>
+<text x="34" y="346" font-size="11.5" fill="#1e293b">ADH ve susama eşiği birkaç mEq/L yukarı kayar → plazma Na 143–147 mEq/L</text>
+</svg>
