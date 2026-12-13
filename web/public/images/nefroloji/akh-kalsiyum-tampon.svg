@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Adinamik kemikte kalsiyum tampon kapasitesinin kaybı ve damar kalsifikasyonu</title>
+<desc id="d">Diyaliz hastalarında kalsiyum içeren fosfat bağlayıcının dozu ile kemik etkinliği arasında anlamlı etkileşim bulundu: aynı kalsiyum yükü, kemik etkinliği korunmuş hastalara göre adinamik kemik hastalığı olanlarda aort kalsifikasyonu ve sertliği üzerinde belirgin biçimde daha büyük etki yaptı. Düşük döngülü kemik kalsiyum yükünü tamponlayamadığı için aynı doz daha fazla damar hasarına çevrilir.</desc>
+<rect width="640" height="300" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aynı kalsiyum yükü, iki farklı kader</text>
+<rect x="230" y="44" width="180" height="44" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+<text x="320" y="64" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e293b">kalsiyumlu bağlayıcı</text>
+<text x="320" y="80" text-anchor="middle" font-size="11" fill="#1e293b">aynı doz</text>
+<path d="M260 88 L170 120" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M380 88 L470 120" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="122" width="290" height="160" rx="12" fill="#ecfdf5" stroke="#059669"/>
+<text x="34" y="146" font-size="13" font-weight="800" fill="#064e3b">Kemik etkinliği korunmuş</text>
+<text x="34" y="170" font-size="11.5" fill="#064e3b">kemik kalsiyumu alır (tampon)</text>
+<rect x="34" y="186" width="120" height="30" rx="6" fill="#059669"/><text x="94" y="206" text-anchor="middle" font-size="11.5" font-weight="800" fill="#fff">kemik</text>
+<rect x="164" y="186" width="40" height="30" rx="6" fill="#fca5a5"/><text x="184" y="206" text-anchor="middle" font-size="11" font-weight="800" fill="#7f1d1d">aort</text>
+<text x="34" y="244" font-size="11.5" fill="#064e3b">aort kalsifikasyonu, sertlik: daha az</text>
+<rect x="330" y="122" width="290" height="160" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+<text x="344" y="146" font-size="13" font-weight="800" fill="#7f1d1d">Adinamik kemik</text>
+<text x="344" y="170" font-size="11.5" fill="#7f1d1d">kemik alamaz → tampon yok</text>
+<rect x="344" y="186" width="40" height="30" rx="6" fill="#86efac"/><text x="364" y="206" text-anchor="middle" font-size="11" font-weight="800" fill="#064e3b">kemik</text>
+<rect x="394" y="186" width="120" height="30" rx="6" fill="#dc2626"/><text x="454" y="206" text-anchor="middle" font-size="11.5" font-weight="800" fill="#fff">aort</text>
+<text x="344" y="244" font-size="11.5" fill="#7f1d1d">aynı doz → aort kalsifikasyonu ve</text>
+<text x="344" y="262" font-size="11.5" fill="#7f1d1d">sertliği belirgin DAHA FAZLA</text>
+</svg>
