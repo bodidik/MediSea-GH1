@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Akut kalp yetersizliğinde muayene bulgularının kaynağı ve neden yanıltabildikleri</title>
+<desc id="d">Konjesyon iki yöne birikir. Pulmoner konjesyon nefes darlığı, ortopne, paroksismal noktürnal dispne ve inspiratuvar raller yapar; ancak kronik kalp yetersizliğinde lenfatik drenaj arttığından raller çoğu kez duyulmaz ve ral yokluğu dolum basıncının normal olduğunu göstermez. Sistemik venöz konjesyonda juguler venöz basınç yükselir; JVP tek başına en yararlı bulgudur, özgüllüğü yüzde 93, duyarlılığı yüzde 57'dir ve izole sağ ventrikül yetersizliğinde sol dolum basıncını yansıtmayabilir. Karaciğer konjesyonu ve kapsülün gerilmesi karın hassasiyeti yapar. Periferik ödemin saptanabilmesi için yaklaşık 4 litre hücre dışı sıvı birikmesi gerekir. Muayenenin çerçevesi perfüzyon (sıcak ya da soğuk) ve konjesyondur (ıslak ya da kuru).</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Sıvı nereye birikiyor, bulgu ne kadar güvenilir?</text>
+<rect x="220" y="44" width="200" height="44" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="320" y="64" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7f1d1d">dolum basıncı ↑</text>
+<text x="320" y="80" text-anchor="middle" font-size="11" fill="#7f1d1d">konjesyon (ıslak)</text>
+<path d="M240 88 L170 112" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M400 88 L470 112" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="114" width="290" height="180" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<text x="34" y="136" font-size="13" font-weight="800" fill="#1e3a8a">Akciğer (pulmoner)</text>
+<text x="34" y="158" font-size="11.5" fill="#1e3a8a">nefes darlığı (en sık yakınma)</text>
+<text x="34" y="176" font-size="11.5" fill="#1e3a8a">ortopne · PND · hışıltı, gece öksürüğü</text>
+<text x="34" y="198" font-size="12" font-weight="800" fill="#1e3a8a">raller: en sık bulgu (%66–87)</text>
+<rect x="30" y="208" width="270" height="76" rx="8" fill="#fff" stroke="#2563eb"/>
+<text x="42" y="228" font-size="11.5" font-weight="800" fill="#1e3a8a">tuzak: kronik KY</text>
+<text x="42" y="246" font-size="11.5" fill="#1e3a8a">lenfatik drenaj ↑ → ral duyulmaz</text>
+<text x="42" y="264" font-size="11.5" fill="#1e3a8a">ral yok ≠ dolum basıncı normal</text>
+<rect x="330" y="114" width="290" height="180" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="344" y="136" font-size="13" font-weight="800" fill="#78350f">Sistemik venöz</text>
+<text x="344" y="158" font-size="11.5" fill="#78350f">JVP ↑: tek başına en yararlı bulgu</text>
+<text x="344" y="176" font-size="11.5" fill="#78350f">özgüllük %93 · duyarlılık %57</text>
+<text x="344" y="196" font-size="11.5" fill="#78350f">karaciğer kapsülü gerilir → karın ağrısı</text>
+<text x="344" y="214" font-size="11.5" fill="#78350f">bendopne, erken doyma, kilo artışı</text>
+<rect x="340" y="224" width="270" height="62" rx="8" fill="#fff" stroke="#d97706"/>
+<text x="352" y="244" font-size="11.5" fill="#78350f">ödem ancak ~4 L hücre dışı sıvıda görünür</text>
+<text x="352" y="262" font-size="11.5" fill="#78350f">izole sağ KY'de JVP sol basıncı</text>
+<text x="352" y="278" font-size="11.5" fill="#78350f">yansıtmayabilir</text>
+<rect x="20" y="310" width="600" height="96" rx="12" fill="#f1f5f9" stroke="#64748b"/>
+<text x="34" y="332" font-size="12.5" font-weight="800" fill="#1e293b">Muayenenin iki ekseni</text>
+<g font-size="12" font-weight="800" text-anchor="middle">
+<rect x="34" y="344" width="135" height="48" rx="8" fill="#ecfdf5" stroke="#059669"/><text x="101" y="364" fill="#064e3b">sıcak – kuru</text>
+<rect x="179" y="344" width="135" height="48" rx="8" fill="#fef3c7" stroke="#d97706"/><text x="246" y="364" fill="#78350f">sıcak – ıslak</text>
+<rect x="324" y="344" width="135" height="48" rx="8" fill="#e0e7ff" stroke="#4f46e5"/><text x="391" y="364" fill="#312e81">soğuk – kuru</text>
+<rect x="469" y="344" width="137" height="48" rx="8" fill="#fee2e2" stroke="#dc2626"/><text x="537" y="364" fill="#7f1d1d">soğuk – ıslak</text>
+</g>
+<g font-size="11" text-anchor="middle">
+<text x="101" y="382" fill="#064e3b">perfüzyon iyi</text><text x="246" y="382" fill="#78350f">konjesyon</text><text x="391" y="382" fill="#312e81">perfüzyon kötü</text><text x="537" y="382" fill="#7f1d1d">ikisi birden</text>
+</g>
+</svg>
