@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Bağırsak mikrobiyotası konakla nasıl konuşur? Denge ve disbiyoz</title>
+<desc id="d">Şematik karşılaştırma. Solda denge: lifli diyet, çeşitli mikrobiyota, bütirat başta kısa zincirli yağ asitleri, sekonder safra asitleri ve indoller üretilir; sıkı bağlantılar sağlamdır, lümende oksijen düşüktür, kolonizasyon direnci vardır. Sonuç: düzenleyici T hücresi ve IL-22, GLP-1 ve PYY salgısı, insülin duyarlılığı. Sağda disbiyoz: Batı tipi diyet, antibiyotik ve ilaçlar; çeşitlilik ve bütirat üreticileri azalır, fakültatif anaeroblar artar; bariyer gevşer ve lipopolisakkarit dolaşıma geçer (metabolik endotoksemi); imidazol propiyonat, dallı zincirli amino asitler ve TMAO artar. Sonuç: düşük dereceli inflamasyon, Th17 baskınlığı, insülin direnci, kardiyovasküler risk, patojen yerleşimi. Alt sırada eksenler: karaciğer ve metabolizma, beyin (vagus, serotoninin yaklaşık yüzde 90'ı bağırsakta), akciğer, damar. Kaynak: Kim 2024, Baars 2024, Sasidharan Pillai 2024, Deng 2024, Mhanna 2024.</desc>
+<!-- 12 sn, tek seferlik; son kare = statik şema. Hareket azaltmada animasyon çalışmaz. -->
+<style>
+.a{animation-duration:12s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.f0{animation-name:f0}@keyframes f0{0%{opacity:0}8%,100%{opacity:1}}
+.f1{animation-name:f1}@keyframes f1{0%,10%{opacity:0}20%,100%{opacity:1}}
+.f2{animation-name:f2}@keyframes f2{0%,24%{opacity:0}34%,100%{opacity:1}}
+.f3{animation-name:f3}@keyframes f3{0%,40%{opacity:0}50%,100%{opacity:1}}
+.f4{animation-name:f4}@keyframes f4{0%,56%{opacity:0}66%,100%{opacity:1}}
+.f5{animation-name:f5}@keyframes f5{0%,72%{opacity:0}84%,100%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.a{animation:none}}
+</style>
+<rect width="640" height="760" fill="#ffffff"/>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Mikrobiyota konakla nasıl konuşur?</text>
+<text x="320" y="48" text-anchor="middle" font-size="12" fill="#475569">Şematik · KZYA = kısa zincirli yağ asidi · LPS = lipopolisakkarit</text>
+
+<!-- başlıklar -->
+<g class="a f0">
+  <rect x="16" y="62" width="296" height="30" rx="8" fill="#dcfce7"/>
+  <text x="164" y="82" text-anchor="middle" font-size="14" font-weight="800" fill="#14532d">Denge (ökbiyoz)</text>
+  <rect x="328" y="62" width="296" height="30" rx="8" fill="#fee2e2"/>
+  <text x="476" y="82" text-anchor="middle" font-size="14" font-weight="800" fill="#7f1d1d">Disbiyoz</text>
+  <text x="164" y="112" text-anchor="middle" font-size="11" fill="#334155">Lifli diyet</text>
+  <text x="476" y="112" text-anchor="middle" font-size="11" fill="#334155">Batı tipi diyet · antibiyotik · ilaçlar</text>
+</g>
+
+<!-- lümen -->
+<g class="a f1">
+  <rect x="16" y="122" width="296" height="128" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <rect x="328" y="122" width="296" height="128" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="24" y="138" font-size="10" fill="#64748b">lümen</text>
+  <text x="336" y="138" font-size="10" fill="#64748b">lümen</text>
+  <!-- çeşitli bakteriler -->
+  <g fill="#16a34a"><ellipse cx="50" cy="160" rx="11" ry="6"/><ellipse cx="200" cy="158" rx="11" ry="6"/><ellipse cx="270" cy="170" rx="11" ry="6"/></g>
+  <g fill="#0284c7"><circle cx="90" cy="168" r="6"/><circle cx="160" cy="166" r="6"/><circle cx="240" cy="150" r="6"/></g>
+  <g fill="#9333ea"><rect x="114" y="152" width="18" height="8" rx="4"/><rect x="214" y="172" width="18" height="8" rx="4"/></g>
+  <g fill="#ca8a04"><circle cx="130" cy="176" r="5"/><circle cx="290" cy="152" r="5"/></g>
+  <text x="164" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">çeşitli · bütirat üreticileri bol</text>
+  <!-- tekdüze bakteriler -->
+  <g fill="#dc2626"><ellipse cx="360" cy="160" rx="11" ry="6"/><ellipse cx="400" cy="170" rx="11" ry="6"/><ellipse cx="440" cy="156" rx="11" ry="6"/><ellipse cx="480" cy="170" rx="11" ry="6"/><ellipse cx="520" cy="158" rx="11" ry="6"/><ellipse cx="560" cy="170" rx="11" ry="6"/><ellipse cx="600" cy="158" rx="11" ry="6"/></g>
+  <g fill="#0284c7"><circle cx="458" cy="178" r="5"/></g>
+  <text x="476" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#7f1d1d">çeşitlilik ↓ · fakültatif anaerob ↑</text>
+</g>
+
+<!-- metabolitler -->
+<g class="a f2">
+  <text x="164" y="216" text-anchor="middle" font-size="11" fill="#14532d">KZYA (bütirat) · sekonder safra asidi · indol</text>
+  <text x="164" y="232" text-anchor="middle" font-size="11" fill="#14532d">O₂ düşük → kolonizasyon direnci</text>
+  <text x="476" y="216" text-anchor="middle" font-size="11" fill="#7f1d1d">bütirat ↓ · LPS ↑ · imidazol propiyonat ↑</text>
+  <text x="476" y="232" text-anchor="middle" font-size="11" fill="#7f1d1d">dallı zincirli amino asit ↑ · TMAO ↑</text>
+</g>
+
+<!-- epitel -->
+<g class="a f3">
+  <g fill="#fde68a" stroke="#b45309" stroke-width="1.2">
+    <rect x="16" y="262" width="56" height="44" rx="4"/><rect x="76" y="262" width="56" height="44" rx="4"/><rect x="136" y="262" width="56" height="44" rx="4"/><rect x="196" y="262" width="56" height="44" rx="4"/><rect x="256" y="262" width="56" height="44" rx="4"/>
+    <rect x="328" y="262" width="50" height="44" rx="4"/><rect x="392" y="262" width="50" height="44" rx="4"/><rect x="456" y="262" width="50" height="44" rx="4"/><rect x="520" y="262" width="50" height="44" rx="4"/><rect x="584" y="262" width="40" height="44" rx="4"/>
+  </g>
+  <g stroke="#15803d" stroke-width="4"><line x1="74" y1="264" x2="74" y2="276"/><line x1="134" y1="264" x2="134" y2="276"/><line x1="194" y1="264" x2="194" y2="276"/><line x1="254" y1="264" x2="254" y2="276"/></g>
+  <text x="164" y="322" text-anchor="middle" font-size="11" fill="#334155">sıkı bağlantılar sağlam</text>
+  <g fill="#dc2626"><circle cx="385" cy="284" r="4"/><circle cx="449" cy="296" r="4"/><circle cx="513" cy="280" r="4"/><circle cx="577" cy="292" r="4"/></g>
+  <text x="476" y="322" text-anchor="middle" font-size="11" fill="#334155">bariyer gevşek · LPS geçer</text>
+  <text x="320" y="288" text-anchor="middle" font-size="10" fill="#64748b" transform="rotate(-90 320 288)">epitel</text>
+</g>
+
+<!-- sonuçlar -->
+<g class="a f4">
+  <rect x="16" y="336" width="296" height="150" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="28" y="360" font-size="12" font-weight="800" fill="#14532d">Konakta</text>
+  <text x="28" y="384" font-size="12" fill="#1e293b">• Treg ↑, IL-22 → mukozal savunma</text>
+  <text x="28" y="406" font-size="12" fill="#1e293b">• GLP-1 ve PYY salgısı ↑</text>
+  <text x="28" y="428" font-size="12" fill="#1e293b">• insülin duyarlılığı korunur</text>
+  <text x="28" y="450" font-size="12" fill="#1e293b">• patojen yerleşemez</text>
+  <text x="28" y="472" font-size="12" fill="#1e293b">  (ör. <tspan font-style="italic">Salmonella</tspan>, <tspan font-style="italic">C. difficile</tspan>)</text>
+  <rect x="328" y="336" width="296" height="150" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="340" y="360" font-size="12" font-weight="800" fill="#7f1d1d">Konakta</text>
+  <text x="340" y="384" font-size="12" fill="#1e293b">• metabolik endotoksemi (LPS–TLR4)</text>
+  <text x="340" y="406" font-size="12" fill="#1e293b">• Th17 baskın, Treg yetersiz</text>
+  <text x="340" y="428" font-size="12" fill="#1e293b">• insülin direnci (İmP → mTORC1)</text>
+  <text x="340" y="450" font-size="12" fill="#1e293b">• TMAO → tromboz, ateroskleroz</text>
+  <text x="340" y="472" font-size="12" fill="#1e293b">• kolonizasyon direnci kırılır</text>
+</g>
+
+<!-- eksenler -->
+<g class="a f5">
+  <text x="320" y="518" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">Metabolitler dolaşıma geçer: uzak organ eksenleri</text>
+  <g font-size="11" text-anchor="middle">
+    <rect x="16" y="532" width="146" height="96" rx="10" fill="#fef3c7"/>
+    <text x="89" y="554" font-weight="800" fill="#78350f">Karaciğer · metabolizma</text>
+    <text x="89" y="576" fill="#1e293b">safra asidi (FXR, TGR5)</text>
+    <text x="89" y="594" fill="#1e293b">obezite, tip 2 diyabet</text>
+    <text x="89" y="612" fill="#1e293b">metformin etkisinin bir kısmı</text>
+    <rect x="170" y="532" width="146" height="96" rx="10" fill="#ede9fe"/>
+    <text x="243" y="554" font-weight="800" fill="#4c1d95">Beyin</text>
+    <text x="243" y="576" fill="#1e293b">vagus · HPA · metabolitler</text>
+    <text x="243" y="594" fill="#1e293b">serotoninin ~%90'ı bağırsakta</text>
+    <text x="243" y="612" fill="#1e293b">Parkinson, depresyon, otizm</text>
+    <rect x="324" y="532" width="146" height="96" rx="10" fill="#e0f2fe"/>
+    <text x="397" y="554" font-weight="800" fill="#0c4a6e">Akciğer · tümör</text>
+    <text x="397" y="576" fill="#1e293b">bağırsak–akciğer ekseni</text>
+    <text x="397" y="594" fill="#1e293b">tüberküloz</text>
+    <text x="397" y="612" fill="#1e293b">immünoterapi yanıtı</text>
+    <rect x="478" y="532" width="146" height="96" rx="10" fill="#fce7f3"/>
+    <text x="551" y="554" font-weight="800" fill="#831843">Damar · hormon</text>
+    <text x="551" y="576" fill="#1e293b">TMAO, üremik toksin</text>
+    <text x="551" y="594" fill="#1e293b">estrobolom (östrojen)</text>
+    <text x="551" y="612" fill="#1e293b">PKOS, endometrium Ca</text>
+  </g>
+  <rect x="16" y="646" width="608" height="96" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="320" y="670" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">Okuma notu</text>
+  <text x="320" y="692" text-anchor="middle" font-size="11" fill="#334155">Okların çoğu hayvan deneyi ve ilişki çalışmasına dayanır; nedensellik çoğunlukla kanıtlanmamıştır.</text>
+  <text x="320" y="712" text-anchor="middle" font-size="11" fill="#334155">Klinikte yerleşik tek mikrobiyota tedavisi: tekrarlayan C. difficile'de FMT.</text>
+  <text x="320" y="732" text-anchor="middle" font-size="10" fill="#64748b">Kim 2024 · Baars 2024 · Sasidharan Pillai 2024 · Deng 2024 · Mhanna 2024</text>
+</g>
+</svg>
