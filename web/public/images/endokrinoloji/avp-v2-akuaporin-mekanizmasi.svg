@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">V2 reseptörü ile toplayıcı kanalda su geri emilimi</title>
+<desc id="d">Toplayıcı kanal esas hücresi. Kan tarafında AVP, bazolateral zardaki V2 reseptörüne bağlanır. Gs proteini adenilat siklazı uyarır, cAMP artar, protein kinaz A aktive olur. PKA, sitoplazmadaki veziküllerde bekleyen akuaporin-2 kanallarını apikal zara taşır. Su lümenden AQP2 ile hücreye girer, bazolateral AQP3 ve AQP4 ile kana geçer. Ayrıca UT-A1 üre taşıyıcısı ve ENaC aktive olur; bu medüller ozmotik gradiyenti güçlendirir. Sonuç: idrar konsantre olur, serbest su tutulur. SIADH'de bu zincir uygunsuz biçimde açık kalır.</desc>
+<rect width="640" height="500" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+<marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0284c7"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Toplayıcı kanal esas hücresi — V2 kaskadı</text>
+<rect x="20" y="44" width="110" height="380" rx="10" fill="#e0f2fe"/>
+<text x="75" y="66" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0c4a6e">LÜMEN</text>
+<text x="75" y="83" text-anchor="middle" font-size="11" fill="#0c4a6e">(idrar)</text>
+<rect x="510" y="44" width="110" height="380" rx="10" fill="#fee2e2"/>
+<text x="565" y="66" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7f1d1d">KAN</text>
+<text x="565" y="83" text-anchor="middle" font-size="11" fill="#7f1d1d">(interstisyum)</text>
+<rect x="140" y="44" width="360" height="380" rx="18" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<text x="148" y="62" font-size="10.5" fill="#475569">apikal zar</text>
+<text x="492" y="62" text-anchor="end" font-size="10.5" fill="#475569">bazolateral zar</text>
+<circle cx="565" cy="128" r="22" fill="#fbbf24" stroke="#b45309"/>
+<text x="565" y="133" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">AVP</text>
+<path d="M543 128 L506 128" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#o)"/>
+<rect x="452" y="108" width="56" height="40" rx="8" fill="#059669"/>
+<text x="480" y="133" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">V2</text>
+<g font-size="12.5" font-weight="700" fill="#0f172a">
+<path d="M452 128 L420 128" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="352" y="110" width="66" height="36" rx="8" fill="#ede9fe" stroke="#7c3aed"/><text x="385" y="133" text-anchor="middle">Gs</text>
+<path d="M385 146 L385 170" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="312" y="172" width="146" height="34" rx="8" fill="#ede9fe" stroke="#7c3aed"/><text x="385" y="194" text-anchor="middle">adenilat siklaz</text>
+<path d="M385 206 L385 228" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="335" y="230" width="100" height="34" rx="8" fill="#ede9fe" stroke="#7c3aed"/><text x="385" y="252" text-anchor="middle">cAMP ↑</text>
+<path d="M385 264 L385 286" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="320" y="288" width="130" height="36" rx="8" fill="#7c3aed"/><text x="385" y="311" text-anchor="middle" fill="#fff">PKA aktive</text>
+</g>
+<g fill="#bae6fd" stroke="#0284c7">
+<circle cx="250" cy="300" r="15"/><circle cx="215" cy="330" r="15"/><circle cx="262" cy="345" r="15"/>
+</g>
+<g font-size="9" font-weight="800" fill="#0c4a6e" text-anchor="middle"><text x="250" y="303">AQP2</text><text x="215" y="333">AQP2</text><text x="262" y="348">AQP2</text></g>
+<text x="238" y="378" text-anchor="middle" font-size="11" fill="#334155">veziküllerde bekleyen AQP2</text>
+<path d="M320 306 L280 306" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#o)"/>
+<path d="M226 286 C200 240 175 200 158 172" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="6 4" fill="none" marker-end="url(#s)"/>
+<text x="168" y="290" font-size="11.5" font-weight="700" fill="#0c4a6e" transform="rotate(-58 168 290)">translokasyon</text>
+<rect x="134" y="140" width="26" height="54" rx="6" fill="#0284c7"/>
+<text x="147" y="212" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0c4a6e">AQP2</text>
+<path d="M60 167 L130 167" stroke="#0284c7" stroke-width="3" fill="none" marker-end="url(#s)"/>
+<text x="75" y="158" text-anchor="middle" font-size="13" font-weight="800" fill="#0c4a6e">H₂O</text>
+<rect x="488" y="200" width="24" height="60" rx="6" fill="#38bdf8"/>
+<text x="470" y="282" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0c4a6e">AQP3/4</text>
+<path d="M170 218 L484 218" stroke="#0284c7" stroke-width="2" stroke-dasharray="3 5" fill="none"/>
+<path d="M514 218 L590 218" stroke="#0284c7" stroke-width="3" fill="none" marker-end="url(#s)"/>
+<text x="565" y="208" text-anchor="middle" font-size="13" font-weight="800" fill="#0c4a6e">H₂O</text>
+<rect x="150" y="392" width="340" height="26" rx="8" fill="#fef3c7" stroke="#d97706"/>
+<text x="320" y="410" text-anchor="middle" font-size="11.5" font-weight="700" fill="#78350f">ek etki: UT-A1 (üre) + ENaC → medüller ozmotik gradiyent ↑</text>
+<rect x="20" y="436" width="600" height="54" rx="12" fill="#0f172a"/>
+<text x="320" y="459" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fff">Sonuç: idrar konsantre, serbest su tutulur</text>
+<text x="320" y="478" text-anchor="middle" font-size="12" fill="#cbd5e1">SIADH: tonisite düşükken de bu zincir açık kalır → dilüsyonel hiponatremi</text>
+</svg>

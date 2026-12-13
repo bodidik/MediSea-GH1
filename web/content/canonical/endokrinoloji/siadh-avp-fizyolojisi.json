@@ -2,7 +2,7 @@
   "title": "Modül 1: AVP Fizyolojisi, Reseptör Dinamikleri ve Kopeptin",
   "meta": {
     "kaynakca": "siadh",
-    "updatedAt": "18 Mar 2026",
+    "updatedAt": "13 Ara 2026",
     "tags": ["Fizyoloji", "AVP", "Vazopressin", "V1-V2 Reseptörler", "Kopeptin"],
     "parent": "siadh-sendromu",
     "order": 1
@@ -10,15 +10,15 @@
   "sections": [
     {
       "heading": "🧠 AVP Sentezi ve Salınımı",
-      "html": "<p>Arjinin Vazopressin (AVP), hipotalamustaki magnoselüler nöronlarda sentezlenir ve arka hipofizde depolanır. Salınımı, anterior hipotalamustaki <strong>ozmoreseptörler</strong> (tonisite artışı) ve arkus aortadaki <strong>baroreseptörler</strong> (basınç düşüşü) tarafından milimetrik hassasiyetle yönetilir.</p>"
+      "html": "<p>Arjinin Vazopressin (AVP), hipotalamustaki magnoselüler nöronlarda sentezlenir ve arka hipofizde depolanır. Salınımı, anterior hipotalamustaki <strong>ozmoreseptörler</strong> (tonisite artışı) ve arkus aortadaki <strong>baroreseptörler</strong> (basınç düşüşü) tarafından milimetrik hassasiyetle yönetilir.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/avp-salinim-kontrolu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/avp-salinim-kontrolu.svg\" width=\"640\" height=\"470\" loading=\"lazy\" alt=\"Akış şeması. Ozmoreseptörler tonisite artışını, baroreseptörler basınç düşüşünü algılar; ikisi magnoselüler nöronları uyarır. AVP arka hipofizde depolanır, kopeptinle birlikte salınır ve V1a (vazokonstriksiyon), V1b (ACTH salınımı), V2 (böbrekte su geri emilimi) reseptörlerine bağlanır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. AVP salınımının iki uyaranı ve hedef reseptörler (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🧬 Reseptör Alt Tipleri ve Fonksiyonları",
-      "html": "<ul class=\"mb-4\"><li><strong>V1a:</strong> Vasküler düz kaslarda vazokonstriksiyon.</li><li><strong>V1b (V3):</strong> Ön hipofizde ACTH salınımı.</li><li><strong>V2 (Kritik):</strong> Böbrek toplayıcı kanallarda <strong>PKA kaskadını</strong> aktive ederek <strong>Akuaporin-2 (AQP2)</strong> kanallarını apikal membrana taşır (translokasyon). Ayrıca UT-A1 ve ENaC aktivasyonu ile medüller ozmotik gradiyenti güçlendirir.</li></ul>"
+      "html": "<ul class=\"mb-4\"><li><strong>V1a:</strong> Vasküler düz kaslarda vazokonstriksiyon.</li><li><strong>V1b (V3):</strong> Ön hipofizde ACTH salınımı.</li><li><strong>V2 (Kritik):</strong> Böbrek toplayıcı kanallarda <strong>PKA kaskadını</strong> aktive ederek <strong>Akuaporin-2 (AQP2)</strong> kanallarını apikal membrana taşır (translokasyon). Ayrıca UT-A1 ve ENaC aktivasyonu ile medüller ozmotik gradiyenti güçlendirir.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/avp-v2-akuaporin-mekanizmasi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/avp-v2-akuaporin-mekanizmasi.svg\" width=\"640\" height=\"500\" loading=\"lazy\" alt=\"Hücre şeması. AVP bazolateral V2 reseptörüne bağlanır; Gs, adenilat siklaz, cAMP ve PKA zinciri veziküllerdeki AQP2'yi apikal zara taşır. Su lümenden AQP2 ile girer, AQP3/4 ile kana geçer. UT-A1 ve ENaC medüller gradiyenti güçlendirir. SIADH'de zincir tonisite düşükken de açık kalır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Toplayıcı kanalda V2 kaskadı ve akuaporin-2 translokasyonu (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🧪 Kopeptin: AVP'nin Stabil Aynası",
-      "html": "<p>AVP'nin yarı ömrü kısa ve ölçümü zordur. <strong>Kopeptin</strong>, pre-pro-AVP'den birebir eşmolar oranda salınır ve plazmada çok daha stabildir. Diabetes İnsipidus ve SIADH ayırıcı tanısında 'Altın Standart' biyobelirteç olarak klinik pratiğe girmiştir.</p>"
+      "html": "<p>AVP'nin yarı ömrü kısa ve ölçümü zordur. <strong>Kopeptin</strong>, pre-pro-AVP'den birebir eşmolar oranda salınır ve plazmada çok daha stabildir. Diabetes İnsipidus ve SIADH ayırıcı tanısında 'Altın Standart' biyobelirteç olarak klinik pratiğe girmiştir.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/avp-kopeptin-prepro.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/avp-kopeptin-prepro.svg\" width=\"640\" height=\"300\" loading=\"lazy\" alt=\"Pre-pro-AVP şeması: sinyal peptit, AVP, nörofizin II, kopeptin. Bölünmede AVP ve kopeptin eşmolar salınır; AVP kısa ömürlü, kopeptin stabil olduğu için ölçülür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 3. Pre-pro-AVP'den AVP ve kopeptin (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }

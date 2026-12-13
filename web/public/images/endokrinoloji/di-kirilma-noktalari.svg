@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Antidiürez zincirinin kırılma noktaları</title>
+<desc id="d">Antidiürez dört halkalı bir zincirdir: AVP salınımı, V2 reseptörü, akuaporin-2 ve medüller ozmotik gradiyent. Santral DI'de AVP salınımı yetersizdir. Konjenital nefrojenik DI'nin yüzde 90'ı X'e bağlı resesif AVPR2 mutasyonudur: yanlış katlanan reseptör hücre yüzeyine çıkamaz. Yüzde 10'u otozomal AQP2 mutasyonudur. Primer polidipside kronik aşırı su alımı medüller gradiyenti yıkar (wash-out) ve sürekli hipoozmolalite AQP2 sentezini azaltır; geçici vazopressin direnci doğar ve tablo parsiyel santral DI ile karışabilir.</desc>
+<rect width="640" height="430" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="320" y="26" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">Zincirin hangi halkası kırık?</text>
+<g font-size="13" font-weight="800" text-anchor="middle">
+<rect x="20" y="44" width="130" height="52" rx="10" fill="#fbbf24" stroke="#b45309"/><text x="85" y="66" fill="#78350f">AVP salınımı</text><text x="85" y="84" font-size="11" font-weight="600" fill="#78350f">arka hipofiz</text>
+<rect x="176" y="44" width="130" height="52" rx="10" fill="#059669"/><text x="241" y="66" fill="#fff">V2 reseptörü</text><text x="241" y="84" font-size="11" font-weight="600" fill="#ecfdf5">bazolateral zar</text>
+<rect x="332" y="44" width="130" height="52" rx="10" fill="#0284c7"/><text x="397" y="66" fill="#fff">AQP2</text><text x="397" y="84" font-size="11" font-weight="600" fill="#e0f2fe">apikal su kanalı</text>
+<rect x="488" y="44" width="132" height="52" rx="10" fill="#7c3aed"/><text x="554" y="66" fill="#fff">Medüller gradiyent</text><text x="554" y="84" font-size="11" font-weight="600" fill="#ede9fe">suyu çeken güç</text>
+</g>
+<g stroke="#334155" stroke-width="2"><path d="M150 70 L174 70" marker-end="url(#o)"/><path d="M306 70 L330 70" marker-end="url(#o)"/><path d="M462 70 L486 70" marker-end="url(#o)"/></g>
+<g font-size="22" font-weight="900" fill="#dc2626" text-anchor="middle"><text x="85" y="128">✕</text><text x="241" y="128">✕</text><text x="397" y="128">✕</text><text x="554" y="128">✕</text></g>
+<g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"><path d="M85 134 L85 152"/><path d="M241 134 L241 152"/><path d="M397 134 L397 152"/><path d="M554 134 L554 152"/></g>
+<rect x="20" y="154" width="130" height="150" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="85" y="178" text-anchor="middle" font-size="13.5" font-weight="800" fill="#78350f">Santral DI</text>
+<text x="85" y="202" text-anchor="middle" font-size="11.5" fill="#78350f">AVP yetersiz</text>
+<text x="85" y="222" text-anchor="middle" font-size="11.5" fill="#78350f">uyarılmış kopeptin</text>
+<text x="85" y="240" text-anchor="middle" font-size="11.5" font-weight="800" fill="#78350f">≤ 4,9 pmol/L</text>
+<rect x="176" y="154" width="130" height="150" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="241" y="178" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7f1d1d">NDI — %90</text>
+<text x="241" y="200" text-anchor="middle" font-size="11.5" fill="#7f1d1d">X'e bağlı resesif</text>
+<text x="241" y="218" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7f1d1d">AVPR2</text>
+<text x="241" y="240" text-anchor="middle" font-size="11.5" fill="#7f1d1d">yanlış katlanma →</text>
+<text x="241" y="257" text-anchor="middle" font-size="11.5" fill="#7f1d1d">yüzeye çıkamaz</text>
+<text x="241" y="285" text-anchor="middle" font-size="11" fill="#7f1d1d">kopeptin ↑ (&gt;21,4)</text>
+<rect x="332" y="154" width="130" height="150" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+<text x="397" y="178" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7f1d1d">NDI — %10</text>
+<text x="397" y="200" text-anchor="middle" font-size="11.5" fill="#7f1d1d">otozomal</text>
+<text x="397" y="218" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7f1d1d">AQP2</text>
+<text x="397" y="240" text-anchor="middle" font-size="11.5" fill="#7f1d1d">sinyal var,</text>
+<text x="397" y="257" text-anchor="middle" font-size="11.5" fill="#7f1d1d">kanal bozuk</text>
+<rect x="488" y="154" width="132" height="150" rx="12" fill="#ecfdf5" stroke="#059669"/>
+<text x="554" y="178" text-anchor="middle" font-size="13.5" font-weight="800" fill="#064e3b">Primer polidipsi</text>
+<text x="554" y="200" text-anchor="middle" font-size="11.5" fill="#064e3b">kronik su yükü</text>
+<text x="554" y="218" text-anchor="middle" font-size="11.5" font-weight="800" fill="#064e3b">gradiyent wash-out</text>
+<text x="554" y="240" text-anchor="middle" font-size="11.5" fill="#064e3b">+ hipoozmolalite →</text>
+<text x="554" y="257" text-anchor="middle" font-size="11.5" fill="#064e3b">AQP2 sentezi ↓</text>
+<text x="554" y="285" text-anchor="middle" font-size="11" fill="#064e3b">GEÇİCİ direnç</text>
+<rect x="20" y="322" width="600" height="92" rx="12" fill="#0f172a"/>
+<text x="320" y="348" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fff">Tuzak: primer polidipsi iki halkayı birden zayıflatır</text>
+<text x="320" y="372" text-anchor="middle" font-size="12" fill="#cbd5e1">gradiyent yıkılmış + AQP2 azalmış → AVP verilse de idrar tam konsantre olmaz</text>
+<text x="320" y="394" text-anchor="middle" font-size="12" fill="#fde68a">su kısıtlama testi bunu "parsiyel santral DI" sanabilir</text>
+</svg>

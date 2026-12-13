@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pre-pro-AVP'den AVP ve kopeptin</title>
+<desc id="d">Pre-pro-AVP öncül molekülü sırasıyla sinyal peptidi, AVP, nörofizin II ve kopeptinden oluşur. Molekül bölündüğünde AVP ve kopeptin birebir eşmolar oranda salınır. AVP'nin yarı ömrü kısa ve ölçümü zordur; kopeptin plazmada çok daha stabildir. Bu yüzden kopeptin AVP salınımının aynası olarak ölçülür ve diabetes insipidus ile SIADH ayırıcı tanısında kullanılır.</desc>
+<rect width="640" height="300" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tek öncül, iki ürün: neden kopeptin ölçülür?</text>
+<text x="20" y="58" font-size="12.5" font-weight="700" fill="#334155">Pre-pro-AVP</text>
+<g font-size="12.5" font-weight="800" text-anchor="middle">
+<rect x="20" y="68" width="100" height="42" fill="#e2e8f0" stroke="#64748b"/><text x="70" y="94" fill="#334155">sinyal peptit</text>
+<rect x="120" y="68" width="110" height="42" fill="#fbbf24" stroke="#b45309"/><text x="175" y="94" fill="#78350f">AVP</text>
+<rect x="230" y="68" width="230" height="42" fill="#e0e7ff" stroke="#4f46e5"/><text x="345" y="94" fill="#312e81">nörofizin II</text>
+<rect x="460" y="68" width="160" height="42" fill="#34d399" stroke="#047857"/><text x="540" y="94" fill="#064e3b">kopeptin</text>
+</g>
+<path d="M175 110 L175 150" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#o)"/>
+<path d="M540 110 L540 150" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#o)"/>
+<text x="357" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">bölünme → 1 : 1 (eşmolar) salınım</text>
+<rect x="60" y="154" width="230" height="86" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="175" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="#78350f">AVP</text>
+<text x="175" y="200" text-anchor="middle" font-size="12" fill="#78350f">yarı ömrü kısa</text>
+<text x="175" y="220" text-anchor="middle" font-size="12" fill="#78350f">ölçümü zor</text>
+<rect x="420" y="154" width="200" height="86" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="520" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="#064e3b">Kopeptin</text>
+<text x="520" y="200" text-anchor="middle" font-size="12" fill="#064e3b">plazmada stabil</text>
+<text x="520" y="220" text-anchor="middle" font-size="12" fill="#064e3b">AVP'nin ölçülebilir aynası</text>
+<text x="355" y="203" text-anchor="middle" font-size="22" font-weight="800" fill="#334155">=</text>
+<rect x="20" y="254" width="600" height="36" rx="10" fill="#0f172a"/>
+<text x="320" y="277" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">Kullanım: diabetes insipidus ↔ SIADH ayırıcı tanısı</text>
+</svg>
