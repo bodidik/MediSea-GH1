@@ -268,6 +268,11 @@
  ],
  "endokrinoloji/diyabet-farmakolojik-tedavi": [
   {
+   "brans": "gastroenteroloji",
+   "slug": "bagirsak-mikrobiyotasi",
+   "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık"
+  },
+  {
    "brans": "nefroloji",
    "slug": "polikistik-bobrek-metabolik-sendrom",
    "baslik": "ADPKD İleri Okuma: Metabolik Sendrom ve Hastalık Progresyonu"
@@ -2910,6 +2915,11 @@
    "brans": "endokrinoloji",
    "slug": "graves-nuks-ongorusu-great-skoru",
    "baslik": "Graves Hastalığında Nüks Öngörüsü: GREAT ve GREAT+ Skorları"
+  },
+  {
+   "brans": "gastroenteroloji",
+   "slug": "bagirsak-mikrobiyotasi",
+   "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık"
   }
  ],
  "enfeksiyon/fosfomisin-beta-laktam-sinerji": [
@@ -3678,6 +3688,23 @@
    "baslik": "Kısa Bağırsak Sendromunda Antikoagülasyon: Emilim Kapasitesine Göre Tabakalama"
   }
  ],
+ "gastroenteroloji/bagirsak-mikrobiyotasi": [
+  {
+   "brans": "enfeksiyon",
+   "slug": "fidaksomisin-ileri-duzey",
+   "baslik": "Fidaksomisin: C. difficile Enfeksiyonunda Yeri ve Kanıtı"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "diyabet-farmakolojik-tedavi",
+   "baslik": "Diyabet Farmakoterapisi: OAD ve Yeni Nesil Ajanlar"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "polikistik-bobrek-metabolik-sendrom",
+   "baslik": "ADPKD İleri Okuma: Metabolik Sendrom ve Hastalık Progresyonu"
+  }
+ ],
  "gastroenteroloji/colyak": [
   {
    "brans": "endokrinoloji",
@@ -3922,6 +3949,11 @@
  "gastroenteroloji/gastrointestinal-motilite-hastaliklari": [
   {
    "brans": "gastroenteroloji",
+   "slug": "bagirsak-mikrobiyotasi",
+   "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık"
+  },
+  {
+   "brans": "gastroenteroloji",
    "slug": "colyak",
    "baslik": "Çölyak Hastalığı (Gluten Enteropatisi)"
   },
@@ -3944,11 +3976,6 @@
    "brans": "gastroenteroloji",
    "slug": "ozofagus-hastaliklarina-yaklasim",
    "baslik": "Özofagus Hastalıklarına Yaklaşım ve Tanı"
-  },
-  {
-   "brans": "gastroenteroloji",
-   "slug": "ozofagus-motilite-bozukluklari",
-   "baslik": "Özofagus Motilite Bozuklukları"
   }
  ],
  "gastroenteroloji/gastroozofageal-reflu-gorh": [
@@ -4069,6 +4096,11 @@
   }
  ],
  "gastroenteroloji/kisa-bagirsak-sendromu": [
+  {
+   "brans": "gastroenteroloji",
+   "slug": "bagirsak-mikrobiyotasi",
+   "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık"
+  },
   {
    "brans": "gastroenteroloji",
    "slug": "colyak",
@@ -6345,6 +6377,11 @@
    "brans": "nefroloji",
    "slug": "kbh-ilerlemeyi-yavaslatma",
    "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kbh-potasyum-diyet",
+   "baslik": "KBH'de Potasyum Kontrolü ve Diyet: Neyi Kısıtlamalı, Neyi Değil"
   }
  ],
  "kardiyoloji/lipidoloji-guncel-kilavuz": [
@@ -6655,13 +6692,18 @@
  "nefroloji/aldosteron-mekanizmalari": [
   {
    "brans": "nefroloji",
+   "slug": "enac-epitelyal-sodyum-kanali",
+   "baslik": "Epitelyal Sodyum Kanalı (ENaC)"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "kbh-diyet-protein-bitkisel",
    "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda"
   },
   {
    "brans": "nefroloji",
-   "slug": "enac-epitelyal-sodyum-kanali",
-   "baslik": "Epitelyal Sodyum Kanalı (ENaC)"
+   "slug": "kbh-potasyum-diyet",
+   "baslik": "KBH'de Potasyum Kontrolü ve Diyet: Neyi Kısıtlamalı, Neyi Değil"
   },
   {
    "brans": "nefroloji",
@@ -6883,6 +6925,11 @@
  "nefroloji/farmakoloji-finerenon-kalp-yetmezligi": [
   {
    "brans": "nefroloji",
+   "slug": "finerenon-sglt2-inhibitoru-birlikteligi",
+   "baslik": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
    "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
   }
@@ -6929,6 +6976,11 @@
    "brans": "nefroloji",
    "slug": "finerenon-neredeyiz",
    "baslik": "Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "finerenon-sglt2-inhibitoru-birlikteligi",
+   "baslik": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi"
   }
  ],
  "nefroloji/finerenon-neredeyiz": [
@@ -6941,6 +6993,43 @@
    "brans": "nefroloji",
    "slug": "finerenon-aldosteron-sentaz-inhibitorleri",
    "baslik": "Finerenon ve Aldosteron Sentaz İnhibitörleri: Karşılaştırma"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "finerenon-sglt2-inhibitoru-birlikteligi",
+   "baslik": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kbh-ilerlemeyi-yavaslatma",
+   "baslik": "KBH'de İlerlemeyi Yavaşlatma: Kanıta Dayalı Tedavi"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "kronik-bobrek-hastaligi",
+   "baslik": "Kronik Böbrek Hastalığı (KBH)"
+  }
+ ],
+ "nefroloji/finerenon-sglt2-inhibitoru-birlikteligi": [
+  {
+   "brans": "nefroloji",
+   "slug": "farmakoloji-finerenon-kalp-yetmezligi",
+   "baslik": "Finerenon ve Kalp Yetersizliği"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "finerenon-aldosteron-sentaz-inhibitorleri",
+   "baslik": "Finerenon ve Aldosteron Sentaz İnhibitörleri: Karşılaştırma"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "finerenon-neredeyiz",
+   "baslik": "Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
+   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
   },
   {
    "brans": "nefroloji",
@@ -7169,6 +7258,11 @@
  ],
  "nefroloji/kbh-diyet-protein-bitkisel": [
   {
+   "brans": "nefroloji",
+   "slug": "kbh-potasyum-diyet",
+   "baslik": "KBH'de Potasyum Kontrolü ve Diyet: Neyi Kısıtlamalı, Neyi Değil"
+  },
+  {
    "brans": "endokrinoloji",
    "slug": "kalsiyum-homeostazi-fizyoloji",
    "baslik": "Kalsiyum Homeostazı: PTH ve Vitamin D Fizyolojisi"
@@ -7219,6 +7313,11 @@
   },
   {
    "brans": "nefroloji",
+   "slug": "finerenon-sglt2-inhibitoru-birlikteligi",
+   "baslik": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "finerenon-neredeyiz",
    "baslik": "Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar"
   }
@@ -7262,6 +7361,23 @@
    "baslik": "Böbrekte Fosfor Homeostazı ve Transport Fizyolojisi"
   }
  ],
+ "nefroloji/kbh-potasyum-diyet": [
+  {
+   "brans": "nefroloji",
+   "slug": "kbh-diyet-protein-bitkisel",
+   "baslik": "KBH'de Diyet: Protein Miktarı, Bitkisel Kaynak ve İşlenmiş Gıda"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "aldosteron-mekanizmalari",
+   "baslik": "Aldosteronun Nefrondaki Etkileri ve Sinyal Yolakları"
+  },
+  {
+   "brans": "kardiyoloji",
+   "slug": "lipidoloji-diyet-ve-ldl",
+   "baslik": "Diyet ve LDL-Kolesterol Düşürme"
+  }
+ ],
  "nefroloji/kolesterol-emboli-sendromu": [
   {
    "brans": "nefroloji",
@@ -7299,6 +7415,11 @@
   },
   {
    "brans": "nefroloji",
+   "slug": "finerenon-sglt2-inhibitoru-birlikteligi",
+   "baslik": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi"
+  },
+  {
+   "brans": "nefroloji",
    "slug": "finerenon-neredeyiz",
    "baslik": "Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar"
   },
@@ -7326,13 +7447,13 @@
   },
   {
    "brans": "nefroloji",
-   "slug": "aldosteron-bobrek-fizyolojisi",
-   "baslik": "Aldosteron ve Böbrek Fizyolojisi"
+   "slug": "mineralokortikoid-fazlaligi-ayirici-tani",
+   "baslik": "Primer Hiperaldosteronizm, Meyan Kökü ve Liddle Sendromu: Ayırıcı Tanı"
   },
   {
    "brans": "nefroloji",
-   "slug": "mineralokortikoid-fazlaligi-ayirici-tani",
-   "baslik": "Primer Hiperaldosteronizm, Meyan Kökü ve Liddle Sendromu: Ayırıcı Tanı"
+   "slug": "aldosteron-bobrek-fizyolojisi",
+   "baslik": "Aldosteron ve Böbrek Fizyolojisi"
   }
  ],
  "nefroloji/membranoz-nefropati-klinik": [
@@ -7526,6 +7647,11 @@
    "brans": "nefroloji",
    "slug": "farmakoloji-finerenon-kalp-yetmezligi",
    "baslik": "Finerenon ve Kalp Yetersizliği"
+  },
+  {
+   "brans": "nefroloji",
+   "slug": "finerenon-sglt2-inhibitoru-birlikteligi",
+   "baslik": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi"
   }
  ],
  "nefroloji/polikistik-bobrek-ekstrarenal": [
@@ -7597,13 +7723,18 @@
   },
   {
    "brans": "endokrinoloji",
+   "slug": "polikistik-over-sendromu-pcos",
+   "baslik": "Polikistik Over Sendromu (PCOS)"
+  },
+  {
+   "brans": "endokrinoloji",
    "slug": "diyabet-farmakolojik-tedavi",
    "baslik": "Diyabet Farmakoterapisi: OAD ve Yeni Nesil Ajanlar"
   },
   {
-   "brans": "endokrinoloji",
-   "slug": "polikistik-over-sendromu-pcos",
-   "baslik": "Polikistik Over Sendromu (PCOS)"
+   "brans": "gastroenteroloji",
+   "slug": "bagirsak-mikrobiyotasi",
+   "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık"
   }
  ],
  "nefroloji/polikistik-bobrek-molekuler": [

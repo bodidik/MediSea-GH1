@@ -1,0 +1,91 @@
+{
+  "title": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi",
+  "meta": {
+    "updatedAt": "13 Ara 2026",
+    "tags": ["Nefroloji", "Kardiyoloji", "Finerenon", "SGLT2 İnhibitörleri", "MRA", "Hiperkalemi", "Diyabetik Böbrek Hastalığı"],
+    "parent": "farmakoloji-finerenon",
+    "order": 3,
+    "kaynaklar": [
+      {
+        "ad": "Rossing P, Anker SD, Filippatos G, ve ark. Finerenone in Patients With Chronic Kidney Disease and Type 2 Diabetes by Sodium–Glucose Cotransporter 2 Inhibitor Treatment: The FIDELITY Analysis. Diabetes Care 2022;45(12):2991-2998",
+        "yil": 2022,
+        "url": "https://doi.org/10.2337/dc22-0294",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rossing P, Filippatos G, Agarwal R, ve ark. Finerenone in Predominantly Advanced CKD and Type 2 Diabetes With or Without Sodium-Glucose Cotransporter-2 Inhibitor Therapy. Kidney Int Rep 2022;7(1):36-45",
+        "yil": 2022,
+        "url": "https://doi.org/10.1016/j.ekir.2021.10.008",
+        "tur": "makale"
+      },
+      {
+        "ad": "Agarwal R, Joseph A, Anker SD, ve ark. Hyperkalemia Risk with Finerenone: Results from the FIDELIO-DKD Trial. J Am Soc Nephrol 2022;33(1):225-237",
+        "yil": 2022,
+        "url": "https://doi.org/10.1681/ASN.2021070942",
+        "tur": "makale"
+      },
+      {
+        "ad": "Neuen BL, Oshima M, Agarwal R, ve ark. Sodium-Glucose Cotransporter 2 Inhibitors and Risk of Hyperkalemia in People With Type 2 Diabetes: A Meta-Analysis of Individual Participant Data From Randomized, Controlled Trials. Circulation 2022;145(19):1460-1470",
+        "yil": 2022,
+        "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.057736",
+        "tur": "makale"
+      },
+      {
+        "ad": "Vaduganathan M, Claggett BL, Kulac IJ, ve ark. Effects of the Nonsteroidal MRA Finerenone With and Without Concomitant SGLT2 Inhibitor Use in Heart Failure. Circulation 2025;151(2):149-158",
+        "yil": 2025,
+        "url": "https://doi.org/10.1161/CIRCULATIONAHA.124.072055",
+        "tur": "makale"
+      },
+      {
+        "ad": "Agarwal R, Green JB, Heerspink HJL, ve ark. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med 2025;393(6):533-543",
+        "yil": 2025,
+        "url": "https://doi.org/10.1056/NEJMoa2410659",
+        "tur": "makale"
+      },
+      {
+        "ad": "Agarwal R, Green JB, Heerspink HJL, ve ark. Risk of Hyperkalemia With Empagliflozin, Finerenone, or Both: Secondary Analysis of the CONFIDENCE Randomized Trial. J Am Coll Cardiol 2026;87(7):772-784",
+        "yil": 2026,
+        "url": "https://doi.org/10.1016/j.jacc.2025.10.049",
+        "tur": "makale"
+      },
+      {
+        "ad": "De P, Khine MT, Frankel A, ve ark. Finerenone in the management of diabetes kidney disease. BMC Nephrol 2025;26:63",
+        "yil": 2025,
+        "url": "https://doi.org/10.1186/s12882-025-03985-9",
+        "tur": "makale"
+      },
+      {
+        "ad": "Haq N, Uppal P, Abedin T, Lala A. Finerenone: Potential Clinical Application Across the Spectrum of Cardiovascular Disease and Chronic Kidney Disease. J Clin Med 2025;14(9):3213",
+        "yil": 2025,
+        "url": "https://doi.org/10.3390/jcm14093213",
+        "tur": "makale"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Genel Bakış: neden birlikte düşünülüyor?",
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SGLT2 inhibitörleri diyabetik böbrek hastalığında standart tedavi oldu; ama RAS blokajı ve SGLT2 inhibitörüne karşın ilerleme riski belirgin biçimde sürüyor (De 2025). İki ilacın etkisi kâğıt üzerinde birbirini tamamlıyor: SGLT2 inhibitörünün böbrek koruması ağırlıkla <strong>hiperfiltrasyonu azaltmaya</strong>, finerenonunki <strong>MR üzerinden inflamasyon ve fibrozu baskılamaya</strong> bağlanıyor (De 2025). Bu sayfa üç soruya kanıtla bakıyor: Finerenonun yararı SGLT2 inhibitörü alanda sürüyor mu? Birlikte başlamak ne kazandırıyor? SGLT2 inhibitörü finerenonun hiperkalemisini azaltıyor mu?</p><figure class=\"my-6\" data-hareketli><a href=\"/images/nefroloji/finerenon-sglt2-iki-kol.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/finerenon-sglt2-iki-kol.svg\" width=\"640\" height=\"640\" loading=\"lazy\" alt=\"SGLT2 inhibitörü proksimal tübülde sodyum ve glukoz geri emilimini ve glomerüler hiperfiltrasyonu azaltır, meta-analizde ciddi hiperkalemiyi azaltmıştır; finerenon toplayıcı kanal ve epitel dışı MR'yi bloke eder, inflamasyon ve fibrozu azaltır, serum potasyumunu yükseltir. Kanıt: FIDELITY'de KV bileşik HR SGLT2i olmayanlarda 0,87, olanlarda 0,67, etkileşim yok; FINEARTS-HF'de oran oranı 0,85 ve 0,83, etkileşim yok. CONFIDENCE'ta birlikte başlamak UACR'yi tek ilaca göre yüzde 29 ve 32 daha fazla düşürdü. Hiperkalemi: SGLT2i meta-analizinde ciddi hiperkalemi HR 0,84; FIDELIO-DKD'de SGLT2i alanlarda finerenonla yüzde 8,1, almayanlarda 18,7 (randomize değil); CONFIDENCE'ta birlikte başlamak 180 günde anlamlı azaltmadı.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><button type=\"button\" data-sekil-oynat class=\"mt-3 mx-auto flex items-center gap-1.5 min-h-[44px] px-4 rounded-full border border-sky-200 bg-sky-50 text-sm font-bold text-sky-800 hover:bg-sky-100\"><span aria-hidden=\"true\">▶</span> Tekrar oynat</button><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. İki ayrı kol ve potasyumda zıt yön; altta üç sorunun kanıt özeti. Büyütmek için şekle dokunun.</figcaption></figure>"
+    },
+    {
+      "heading": "1. Finerenonun yararı SGLT2 inhibitörü alanda sürüyor mu?",
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ana çalışmalar SGLT2 inhibitörlerinin standartlaşmasından önce tasarlandı; bu yüzden ilacı alan hasta azdı. Kanıt <strong>alt grup</strong> analizlerinden geliyor.</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"SGLT2 inhibitörü kullanımına göre finerenon etkisi\" tabindex=\"0\"><table class=\"w-full min-w-[560px] text-left text-[11px] border-collapse bg-white rounded-xl overflow-hidden shadow-sm border border-slate-200\"><thead class=\"bg-slate-100 text-slate-700 font-black uppercase\"><tr><th class=\"p-3 border-b\">Analiz</th><th class=\"p-3 border-b\">Başlangıçta SGLT2i</th><th class=\"p-3 border-b\">SGLT2i yok</th><th class=\"p-3 border-b\">SGLT2i var</th><th class=\"p-3 border-b\">Etkileşim</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"p-3 font-bold border-b\">FIDELITY, KV bileşik</td><td class=\"p-3 border-b\" rowspan=\"2\">877 / 13.026 (%6,7)</td><td class=\"p-3 border-b\">HR 0,87 (0,79–0,96)</td><td class=\"p-3 border-b\">HR 0,67 (0,42–1,07)</td><td class=\"p-3 border-b\">p = 0,46</td></tr><tr><td class=\"p-3 font-bold border-b\">FIDELITY, böbrek bileşiği</td><td class=\"p-3 border-b\">HR 0,80 (0,69–0,92)</td><td class=\"p-3 border-b\">HR 0,42 (0,16–1,08)</td><td class=\"p-3 border-b\">p = 0,29</td></tr><tr><td class=\"p-3 font-bold border-b\">FIDELIO-DKD, UACR</td><td class=\"p-3 border-b\">259 / 5674 (%4,6)</td><td class=\"p-3 border-b\">oran 0,69</td><td class=\"p-3 border-b\">oran 0,75</td><td class=\"p-3 border-b\">p = 0,31</td></tr><tr><td class=\"p-3 font-bold border-b\">FINEARTS-HF, birincil</td><td class=\"p-3 border-b\">817 / 6001 (%13,6)</td><td class=\"p-3 border-b\">oran oranı 0,85 (0,74–0,98)</td><td class=\"p-3 border-b\">oran oranı 0,83 (0,60–1,16)</td><td class=\"p-3 border-b\">p = 0,76</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hiçbir analizde SGLT2 inhibitörü finerenonun etkisini değiştirmedi; çalışma sırasında SGLT2 inhibitörüne başlananlar hesaba katıldığında da sonuç aynı kaldı (Rossing 2022, Diabetes Care; Vaduganathan 2025). FINEARTS-HF'de izlemde SGLT2 inhibitörüne başlama finerenon kolunda daha seyrekti (%17,7'ye karşı %20,1). Yazarlar iki ilacın birlikte kullanımının KV olaylara karşı <strong>ek koruma sağlayabileceğini</strong> yorumluyor (Vaduganathan 2025).</p>"
+    },
+    {
+      "heading": "2. Birlikte başlamak: CONFIDENCE",
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Alt grup analizleri \"zaten SGLT2 inhibitörü alana finerenon eklemek\" sorusuna cevap veriyordu. CONFIDENCE ilk kez <strong>ikisine aynı anda başlamayı</strong> randomize olarak sınadı: T2D + KBH (eGFR 30–90, UACR 100–5000), RAS inhibitörü alan hastalar finerenon, empagliflozin 10 mg ya da ikisi birden kollarına ayrıldı (Agarwal 2025).</p><ul class=\"text-[11.5px] text-slate-700 leading-relaxed space-y-1 list-disc list-inside mb-3\"><li>180 günde UACR kombinasyonla tek başına finerenona göre <strong>%29</strong>, tek başına empagliflozine göre <strong>%32</strong> daha fazla düştü.</li><li>Belirtili hipotansiyon, akut böbrek hasarı ve ilacı bıraktıran hiperkalemi seyrekti.</li><li>Birincil sonlanım albüminüridir; böbrek yetmezliği ya da ölüm üzerine bir sonuç vermez.</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Birlikte kullanımın sert sonlanımlarını gerçek yaşamda izleyecek gözlemsel FLAMINGO çalışması sürüyor; tahmini bitiş Ocak 2028 (Haq 2025). Finerenonun diğer yeni sonuçları için <a href=\"/topics/nefroloji/finerenon-neredeyiz\" class=\"text-sky-700 underline font-semibold\">Finerenonda Neredeyiz?</a> sayfasına bakın.</p>"
+    },
+    {
+      "heading": "3. SGLT2 inhibitörü hiperkalemiyi azaltıyor mu?",
+      "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Azaltır diyen veri</h4><ul class=\"text-[11px] text-sky-900 leading-relaxed space-y-1 list-disc list-inside\"><li><strong>SGLT2 inhibitörü meta-analizi</strong> (6 çalışma, 49.875 T2D'li): ciddi hiperkalemi (K⁺ ≥6,0) HR 0,84 (0,76–0,93); MRA kullananlarda da tutarlı. Hipokalemi artmadı (Neuen 2022).</li><li><strong>FIDELIO-DKD:</strong> SGLT2 inhibitörü kullanımı hiperkalemi riskini azaltan bağımsız etkenler arasındaydı (Agarwal 2022). Finerenon alanlarda hiperkalemi SGLT2 inhibitörü alanlarda %8,1, almayanlarda %18,7 (Rossing 2022, KIR).</li></ul></div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Azaltmadı diyen veri</h4><ul class=\"text-[11px] text-amber-900 leading-relaxed space-y-1 list-disc list-inside\"><li><strong>CONFIDENCE ön tanımlı analizi:</strong> hiperkalemi kombinasyonda %15,1, finerenonda %18,8, empagliflozinde %9,7. Kombinasyon ile tek başına finerenon arasında potasyum değişiminde (p = 0,91) ve hiperkalemi olasılığında (p = 0,85) fark yoktu. Albüminüri yararı hiperkalemi gelişse de korundu (Agarwal 2026).</li></ul></div></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Neden çelişiyor?</strong> İki taraf aynı soruyu sormuyor. FIDELIO-DKD karşılaştırması randomize değildir: SGLT2 inhibitörü alanlar almayanlardan başka açılardan da farklı olabilir. Meta-analiz yıllara yayılan ve plaseboyla karşılaştıran çalışmalardır. CONFIDENCE ise ilaçların <strong>aynı anda başlandığı</strong> ilk 180 günü ölçer. Klinik sonuç: SGLT2 inhibitörünün varlığı potasyum izlemini gevşetmek için gerekçe değildir.</p>"
+    },
+    {
+      "heading": "4. Pratikte sıralama",
+      "html": "<ul class=\"text-[11.5px] text-slate-700 leading-relaxed space-y-2 list-disc list-inside mb-3\"><li>ADA–KDIGO uzlaşısına göre T2D ve diyabetik böbrek hastalığında ns-MRA'dan önce genellikle hem RAS inhibitörü hem SGLT2 inhibitörü başlanır; SGLT2 inhibitörünü tolere edemeyen ya da alamayan hastada finerenon yalnız RAS inhibitörüne eklenebilir (De 2025).</li><li>De 2025 bunu basamak olarak özetler: SGLT2 inhibitörü kullanılamıyorsa ikinci basamak (ACEi/ARB + finerenon), kullanılabiliyorsa üçüncü basamak (ACEi/ARB + SGLT2i + finerenon).</li><li>Haq 2025, finerenonun en yüksek tolere edilen RAS inhibitörüyle birlikte, hastanın ihtiyacına göre SGLT2 inhibitörüyle ya da onun yerine kullanılabileceğini yazar; kılavuzların kombinasyon için daha fazla veri istediğini de not eder.</li><li>CONFIDENCE \"sırayla\" yerine \"birlikte başlamayı\" albüminüri düzeyinde destekler; kılavuz önerisine dönüşüp dönüşmediği bu sayfanın kaynaklarında yok.</li><li>Doz ve potasyum izlemi için ana sayfaya ve <a href=\"/topics/nefroloji/mra-asi-hiperkalemi-sglt2-kombinasyonu\" class=\"text-sky-700 underline font-semibold\">MRA, Hiperkalemi ve SGLT2 Birlikteliği</a> sayfasına bakın.</li></ul>"
+    },
+    {
+      "heading": "Okurken Dikkat",
+      "html": "<ul class=\"text-[11.5px] text-slate-700 leading-relaxed space-y-3 list-none\"><li>• <strong>SGLT2 inhibitörü alan alt gruplar küçük.</strong> FIDELITY'de \"SGLT2i var\" grubundaki HR'ler daha düşük görünse de güven aralıkları 1'i geçiyor; bu \"daha çok yarar\" değil, \"yarar farklı değil\" demektir.</li><li>• <strong>Mekanizma kanıt değildir.</strong> \"Tamamlayıcı etki\" akla yatkın bir açıklama; yarar sert sonlanımlarda birlikte başlama tasarımıyla henüz gösterilmedi.</li><li>• <strong>Kaynaklar arası fark:</strong> mevcut <a href=\"/topics/nefroloji/mra-asi-hiperkalemi-sglt2-kombinasyonu\" class=\"text-sky-700 underline font-semibold\">MRA, Hiperkalemi ve SGLT2 Birlikteliği</a> sayfası SGLT2 inhibitörünü hiperkalemi riskini \"ortadan kaldıran\" bir emniyet supabı olarak anlatır; CONFIDENCE'ın ön tanımlı analizi 180 günde anlamlı azalma bulmadı. Tercih sizin.</li><li>• <strong>Çalışmaların hepsi üretici desteklidir</strong> (finerenon: Bayer).</li></ul>"
+    }
+  ]
+}

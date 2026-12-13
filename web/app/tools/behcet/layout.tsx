@@ -48,6 +48,11 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
+              <Link href="/topics/gastroenteroloji/bagirsak-mikrobiyotasi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık
+              </Link>
+            </li>
+            <li>
               <Link href="/topics/romatoloji/behcet-hastaligi-yonetimi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Behçet Hastalığı: Patogenez, Klinik ve Yönetim Algoritması
               </Link>
@@ -55,11 +60,6 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
             <li>
               <Link href="/topics/romatoloji/behcet-vaskuler-tutulum" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Behçet Sendromunda Vasküler Tutulum ve Yönetimi
-              </Link>
-            </li>
-            <li>
-              <Link href="/topics/romatoloji/hughes-stovin-sendromu" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Hughes-Stovin Sendromu: Vasküler Behçet Varyantı
               </Link>
             </li>
           </ul>

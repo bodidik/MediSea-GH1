@@ -47,6 +47,11 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
                 Polikistik Over Sendromu (PCOS)
               </Link>
             </li>
+            <li>
+              <Link href="/topics/gastroenteroloji/bagirsak-mikrobiyotasi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık
+              </Link>
+            </li>
           </ul>
         </div>
       </nav>

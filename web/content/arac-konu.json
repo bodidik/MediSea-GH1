@@ -734,6 +734,23 @@
         "eslesen": "Asit Sıvısı Analizi"
       }
     ],
+    "gastroenteroloji/bagirsak-mikrobiyotasi": [
+      {
+        "slug": "metabolik-sendrom",
+        "name": "Metabolik Sendrom",
+        "eslesen": "Metabolik Sendrom"
+      },
+      {
+        "slug": "homa-ir",
+        "name": "HOMA-IR",
+        "eslesen": "HOMA-IR"
+      },
+      {
+        "slug": "behcet",
+        "name": "Behçet — ICBD 2014",
+        "eslesen": "Behçet"
+      }
+    ],
     "gastroenteroloji/colyak-akdeniz-beslenme": [
       {
         "slug": "metabolik-sendrom",
@@ -1872,6 +1889,19 @@
         "kaynak": "kavram"
       }
     ],
+    "nefroloji/finerenon-sglt2-inhibitoru-birlikteligi": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      },
+      {
+        "slug": "hiperkalemi-tedavi",
+        "name": "Hiperkalemi Tedavisi",
+        "eslesen": "hiperkalemi",
+        "kaynak": "kavram"
+      }
+    ],
     "nefroloji/hiponatremi": [
       {
         "slug": "serbest-su-klirensi",
@@ -2026,6 +2056,25 @@
       }
     ],
     "nefroloji/kbh-mkb-kapsamli-inceleme": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      },
+      {
+        "slug": "egfr-sistatin",
+        "name": "Sistatin C ile eGFR",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "kdigo-kbh",
+        "name": "KDIGO KBH Sınıflaması",
+        "eslesen": "KBH",
+        "kaynak": "kavram"
+      }
+    ],
+    "nefroloji/kbh-potasyum-diyet": [
       {
         "slug": "egfr",
         "name": "eGFR (CKD-EPI 2021)",
@@ -5612,8 +5661,8 @@
     ],
     "metabolik-sendrom": [
       {
-        "yol": "gastroenteroloji/colyak-akdeniz-beslenme",
-        "baslik": "Çölyak Hastalığında Akdeniz Tipi Glutensiz Beslenme",
+        "yol": "gastroenteroloji/bagirsak-mikrobiyotasi",
+        "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık",
         "eslesen": "Metabolik Sendrom"
       },
       {
@@ -5632,8 +5681,8 @@
         "eslesen": "Metabolik Sendrom"
       },
       {
-        "yol": "gastroenteroloji/colyak-beslenme",
-        "baslik": "Çölyak Hastalığında Beslenme ve Güncel Kılavuz Yaklaşımları",
+        "yol": "gastroenteroloji/colyak-akdeniz-beslenme",
+        "baslik": "Çölyak Hastalığında Akdeniz Tipi Glutensiz Beslenme",
         "eslesen": "Metabolik Sendrom"
       },
       {
@@ -5647,8 +5696,8 @@
         "eslesen": "Metabolik Sendrom"
       },
       {
-        "yol": "gastroenteroloji/colyak-diyetsel-yag-riski",
-        "baslik": "Çölyak Hastalığında Diyetsel Yağ Riski ve Akdeniz Modeli",
+        "yol": "gastroenteroloji/colyak-beslenme",
+        "baslik": "Çölyak Hastalığında Beslenme ve Güncel Kılavuz Yaklaşımları",
         "eslesen": "Metabolik Sendrom"
       }
     ],
@@ -5884,6 +5933,12 @@
         "eslesen": "Hiperkalemi Tedavisi"
       },
       {
+        "yol": "nefroloji/finerenon-sglt2-inhibitoru-birlikteligi",
+        "baslik": "Finerenon ve SGLT2 İnhibitörü: Birlikte mi, Sırayla mı? Kanıt ve Hiperkalemi",
+        "eslesen": "hiperkalemi",
+        "kaynak": "kavram"
+      },
+      {
         "yol": "nefroloji/mra-asi-hiperkalemi-sglt2-kombinasyonu",
         "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu",
         "eslesen": "hiperkalemi",
@@ -5892,12 +5947,6 @@
       {
         "yol": "nefroloji/finerenon-aldosteron-sentaz-inhibitorleri",
         "baslik": "Finerenon ve Aldosteron Sentaz İnhibitörleri: Karşılaştırma",
-        "eslesen": "finerenon",
-        "kaynak": "kavram"
-      },
-      {
-        "yol": "nefroloji/finerenon-neredeyiz",
-        "baslik": "Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar",
         "eslesen": "finerenon",
         "kaynak": "kavram"
       }
@@ -6150,6 +6199,56 @@
         "baslik": "Asit Sıvısı Enfeksiyonlarında Antibiyotik Tedavisi ve Profilaksi (SBP)",
         "eslesen": "asit sıvı",
         "kaynak": "kavram"
+      }
+    ],
+    "behcet": [
+      {
+        "yol": "romatoloji/behcet-hasar-indeksleri",
+        "baslik": "Behçet Sendromunda Hasar İndeksleri: BODI ve BDI",
+        "eslesen": "Behçet"
+      },
+      {
+        "yol": "gastroenteroloji/bagirsak-mikrobiyotasi",
+        "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık",
+        "eslesen": "Behçet"
+      },
+      {
+        "yol": "romatoloji/behcet-hastaligi-yonetimi",
+        "baslik": "Behçet Hastalığı: Patogenez, Klinik ve Yönetim Algoritması",
+        "eslesen": "Behçet"
+      },
+      {
+        "yol": "romatoloji/behcet-vaskuler-tutulum",
+        "baslik": "Behçet Sendromunda Vasküler Tutulum ve Yönetimi",
+        "eslesen": "Behçet"
+      },
+      {
+        "yol": "romatoloji/hughes-stovin-sendromu",
+        "baslik": "Hughes-Stovin Sendromu: Vasküler Behçet Varyantı",
+        "eslesen": "Behçet"
+      },
+      {
+        "yol": "romatoloji/norobehcet-tedavi-algoritmasi",
+        "baslik": "Nöro-Behçet: Siklosporin Kontrendikasyonu ve Tedavi Algoritması",
+        "eslesen": "Behçet"
+      },
+      {
+        "yol": "romatoloji/vaskulit-sendromlari",
+        "baslik": "Vaskülit Sendromları",
+        "eslesen": "Behçet"
+      }
+    ],
+    "homa-ir": [
+      {
+        "yol": "endokrinoloji/polikistik-over-sendromu-pcos",
+        "baslik": "Polikistik Over Sendromu (PCOS)",
+        "eslesen": "polikistik over",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "gastroenteroloji/bagirsak-mikrobiyotasi",
+        "baslik": "Bağırsak Mikrobiyotası: Metabolizma, Bağışıklık ve Hastalık",
+        "eslesen": "HOMA-IR"
       }
     ],
     "meld-na": [
@@ -7232,38 +7331,6 @@
         "eslesen": "Palyatif Prognostik İndeks"
       }
     ],
-    "behcet": [
-      {
-        "yol": "romatoloji/behcet-hasar-indeksleri",
-        "baslik": "Behçet Sendromunda Hasar İndeksleri: BODI ve BDI",
-        "eslesen": "Behçet"
-      },
-      {
-        "yol": "romatoloji/behcet-hastaligi-yonetimi",
-        "baslik": "Behçet Hastalığı: Patogenez, Klinik ve Yönetim Algoritması",
-        "eslesen": "Behçet"
-      },
-      {
-        "yol": "romatoloji/behcet-vaskuler-tutulum",
-        "baslik": "Behçet Sendromunda Vasküler Tutulum ve Yönetimi",
-        "eslesen": "Behçet"
-      },
-      {
-        "yol": "romatoloji/hughes-stovin-sendromu",
-        "baslik": "Hughes-Stovin Sendromu: Vasküler Behçet Varyantı",
-        "eslesen": "Behçet"
-      },
-      {
-        "yol": "romatoloji/norobehcet-tedavi-algoritmasi",
-        "baslik": "Nöro-Behçet: Siklosporin Kontrendikasyonu ve Tedavi Algoritması",
-        "eslesen": "Behçet"
-      },
-      {
-        "yol": "romatoloji/vaskulit-sendromlari",
-        "baslik": "Vaskülit Sendromları",
-        "eslesen": "Behçet"
-      }
-    ],
     "hscore": [
       {
         "yol": "enfeksiyon/bruselloz-hematolojik-komplikasyonlar",
@@ -7686,14 +7753,6 @@
         "yol": "endokrinoloji/insulin-ve-diyabet-teknolojileri",
         "baslik": "İnsülin Tedavisi ve Modern Diyabet Teknolojileri",
         "eslesen": "insülin tedavi",
-        "kaynak": "kavram"
-      }
-    ],
-    "homa-ir": [
-      {
-        "yol": "endokrinoloji/polikistik-over-sendromu-pcos",
-        "baslik": "Polikistik Over Sendromu (PCOS)",
-        "eslesen": "polikistik over",
         "kaynak": "kavram"
       }
     ],
@@ -9473,11 +9532,11 @@
     ]
   },
   "olcum": {
-    "konu": 495,
+    "konu": 498,
     "arac": 281,
-    "araciOlanKonu": 362,
+    "araciOlanKonu": 365,
     "konusuOlanArac": 181,
-    "bag": 790,
-    "kavramBag": 609
+    "bag": 798,
+    "kavramBag": 612
   }
 }
