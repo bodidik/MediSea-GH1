@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">ARNİ'nin iki kolu: neprilisin inhibisyonu ve AT1 blokajı; neden ARB ile, neden BNP yanıltır</title>
+<desc id="d">Neprilisin natriüretik peptitleri (ANP, BNP, CNP), bradikinini, adrenomedullini, endotelini ve anjiyotensin II'yi yıkar. Sakubitril neprilisini inhibe eder; bu peptitler artar, diürez, natriürez, vazodilatasyon ve miyokard gevşemesi desteklenir, hipertrofi ve fibroz frenlenir. Neprilisin anjiyotensin II'yi de yıktığından inhibitör tek başına anjiyotensin II'yi artırır; bu yüzden RAS blokeriyle birlikte verilir. Valsartan AT1 reseptörünü bloke ederek vazokonstriksiyonu, tuz-su tutulumunu ve hipertrofiyi azaltır. ACE de neprilisin de bradikinini yıktığından ikisini birden inhibe etmek anjiyoödem riskini belirgin artırır; ARB kininaz II'yi inhibe etmez, bu yüzden güvenlidir ve ACE inhibitöründen geçişte 36 saat beklenir. BNP neprilisinin substratı olduğundan ARNİ altında yükselir; NT-proBNP neprilisinle yıkılmaz, izlemde o kullanılır.</desc>
+<rect width="640" height="450" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Sakubitril + valsartan: iki kol, bir zorunluluk</text>
+<rect x="20" y="46" width="290" height="160" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="34" y="68" font-size="13" font-weight="800" fill="#064e3b">Sakubitril ⊣ neprilisin</text>
+<text x="34" y="90" font-size="11.5" fill="#064e3b">yıkılamayan: ANP · BNP · CNP</text>
+<text x="34" y="108" font-size="11.5" fill="#064e3b">bradikinin · adrenomedullin</text>
+<text x="34" y="132" font-size="11.5" font-weight="800" fill="#064e3b">→ diürez, natriürez</text>
+<text x="34" y="150" font-size="11.5" font-weight="800" fill="#064e3b">→ vazodilatasyon</text>
+<text x="34" y="168" font-size="11.5" font-weight="800" fill="#064e3b">→ hipertrofi, fibroz ↓</text>
+<text x="34" y="192" font-size="11" fill="#064e3b">bedeli: hipotansiyon ~%14</text>
+<rect x="330" y="46" width="290" height="160" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="344" y="68" font-size="13" font-weight="800" fill="#1e3a8a">Valsartan ⊣ AT1 reseptörü</text>
+<text x="344" y="92" font-size="11.5" fill="#1e3a8a">vazokonstriksiyon ↓</text>
+<text x="344" y="110" font-size="11.5" fill="#1e3a8a">tuz-su tutulumu ↓</text>
+<text x="344" y="128" font-size="11.5" fill="#1e3a8a">miyokard hipertrofisi ↓</text>
+<text x="344" y="156" font-size="11.5" font-weight="800" fill="#1e3a8a">neden şart? neprilisin anjiyo-</text>
+<text x="344" y="174" font-size="11.5" font-weight="800" fill="#1e3a8a">tensin II'yi de yıkar → tek başına</text>
+<text x="344" y="192" font-size="11.5" font-weight="800" fill="#1e3a8a">sakubitril Ang II'yi artırırdı</text>
+<rect x="20" y="222" width="600" height="110" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+<text x="34" y="244" font-size="12.5" font-weight="800" fill="#7f1d1d">Neden ACE inhibitörü DEĞİL? Bradikinin iki yoldan yıkılır</text>
+<g font-size="12" font-weight="800" text-anchor="middle">
+<rect x="34" y="256" width="130" height="30" rx="6" fill="#fff" stroke="#dc2626"/><text x="99" y="276" fill="#7f1d1d">neprilisin ⊣</text>
+<rect x="180" y="256" width="130" height="30" rx="6" fill="#fff" stroke="#dc2626"/><text x="245" y="276" fill="#7f1d1d">ACE ⊣</text>
+<rect x="340" y="256" width="266" height="30" rx="6" fill="#dc2626"/><text x="473" y="276" fill="#fff">bradikinin birikir → anjiyoödem ↑</text>
+</g>
+<path d="M310 271 L338 271" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="34" y="310" font-size="11.5" fill="#7f1d1d">ARB kininaz II'yi inhibe etmez → güvenli · ACEi ↔ ARNİ geçişte en az 36 saat ara</text>
+<text x="34" y="326" font-size="11.5" fill="#7f1d1d">geçirilmiş anjiyoödem (her nedenden): mutlak kontrendikasyon</text>
+<rect x="20" y="346" width="600" height="92" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="34" y="368" font-size="12.5" font-weight="800" fill="#78350f">İzlem tuzağı: hangi peptidi ölçmeli?</text>
+<text x="34" y="390" font-size="11.5" fill="#78350f">BNP neprilisinin substratı → ARNİ altında YÜKSELİR (ilacın beklenen etkisi)</text>
+<text x="34" y="410" font-size="11.5" fill="#78350f">NT-proBNP neprilisinle yıkılmaz → güvenilir izlem göstergesi</text>
+<text x="34" y="428" font-size="11" fill="#78350f">PARADIGM-HF: ARNİ kolunda BNP daha yüksek, NT-proBNP daha düşük</text>
+</svg>
