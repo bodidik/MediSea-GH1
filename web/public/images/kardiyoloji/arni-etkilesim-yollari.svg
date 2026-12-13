@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">ARNİ etkileşimlerinin iki mekanizma yolu: bradikinin ve potasyum-böbrek</title>
+<desc id="d">Birinci yol bradikinindir: hem ACE hem neprilisin bradikinini yıkar. ARNİ neprilisini, ACE inhibitörü ACE'yi baskılar; ikisi birlikte bradikinin yıkımının iki yolunu da kapatır ve anjiyoödem riski belirgin artar. Bu yüzden birlikte kullanım kontrendikedir ve iki yönde de en az 36 saat beklenir. ARB'den geçişte ara gerekmez. İkinci yol potasyum ve böbrektir: ARNİ, ARB, ACE inhibitörü, aliskiren ve MRA'nın birlikte kullanımı hiperkalemi ve böbrek işlev bozukluğu riskini artırır; NSAİİ böbrek işlevini kötüleştirir ve kaçınılır. SGLT2 inhibitörü MRA'ya bağlı hiperkalemiyi hafifletir.</desc>
+<rect width="640" height="380" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">ARNİ etkileşimleri iki yoldan geçer</text>
+<rect x="20" y="44" width="290" height="322" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="34" y="66" font-size="13" font-weight="800" fill="#7f1d1d">1. Bradikinin yolu</text>
+<rect x="105" y="80" width="120" height="32" rx="6" fill="#fff" stroke="#dc2626"/><text x="165" y="101" text-anchor="middle" font-size="12" font-weight="800" fill="#7f1d1d">bradikinin</text>
+<path d="M140 112 L80 150" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M190 112 L250 150" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="165" y="138" text-anchor="middle" font-size="11" fill="#7f1d1d">yıkım</text>
+<rect x="34" y="152" width="110" height="32" rx="6" fill="#fff" stroke="#64748b"/><text x="89" y="173" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">ACE</text>
+<rect x="186" y="152" width="110" height="32" rx="6" fill="#fff" stroke="#64748b"/><text x="241" y="173" text-anchor="middle" font-size="12" font-weight="800" fill="#1e293b">neprilisin</text>
+<text x="89" y="204" text-anchor="middle" font-size="11.5" fill="#7f1d1d">⊣ ACE inhibitörü</text>
+<text x="241" y="204" text-anchor="middle" font-size="11.5" fill="#7f1d1d">⊣ ARNİ (sakubitril)</text>
+<rect x="34" y="220" width="262" height="40" rx="8" fill="#dc2626"/>
+<text x="165" y="245" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">iki yol kapalı → anjiyoödem ↑</text>
+<text x="34" y="284" font-size="11.5" font-weight="800" fill="#7f1d1d">birlikte kontrendike (sınıf 3)</text>
+<text x="34" y="304" font-size="11.5" fill="#7f1d1d">geçişte iki yönde de ≥36 saat ara</text>
+<text x="34" y="324" font-size="11.5" fill="#7f1d1d">ARB → ARNİ: ara gerekmez</text>
+<text x="34" y="344" font-size="11" fill="#7f1d1d">(ARB bradikinin yıkımını kapatmaz)</text>
+<rect x="330" y="44" width="290" height="322" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="344" y="66" font-size="13" font-weight="800" fill="#1e3a8a">2. Potasyum–böbrek yolu</text>
+<text x="344" y="92" font-size="11.5" fill="#1e3a8a">ARNİ + ARB / ACE inhibitörü / aliskiren</text>
+<text x="344" y="110" font-size="11.5" fill="#1e3a8a">→ aynı sınıf, birlikte verilmez</text>
+<text x="344" y="138" font-size="11.5" fill="#1e3a8a">+ MRA → K ↑ (asıl sınır)</text>
+<text x="344" y="156" font-size="11" fill="#1e3a8a">ciddi hiperkalemi %2–5,5 (K &gt;6)</text>
+<text x="344" y="184" font-size="11.5" fill="#1e3a8a">+ NSAİİ → böbrek işlevi ↓</text>
+<text x="344" y="202" font-size="11" fill="#1e3a8a">kreatinin yükselirse önce bırakılır</text>
+<rect x="344" y="220" width="262" height="40" rx="8" fill="#2563eb"/>
+<text x="475" y="245" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">hiperkalemi + böbrek bozukluğu</text>
+<rect x="344" y="274" width="262" height="76" rx="8" fill="#ecfdf5" stroke="#059669"/>
+<text x="356" y="296" font-size="11.5" font-weight="800" fill="#064e3b">SGLT2 inhibitörü</text>
+<text x="356" y="316" font-size="11.5" fill="#064e3b">MRA hiperkalemisini hafifletir</text>
+<text x="356" y="336" font-size="11" fill="#064e3b">böbrek kötüleşme riskini ↓</text>
+</svg>
