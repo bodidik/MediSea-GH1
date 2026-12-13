@@ -1,0 +1,465 @@
+
+> medknowledge-web@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.18
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ ⚠ Compiled with warnings in 4.8s
+
+./node_modules/jose/dist/webapi/lib/deflate.js
+A Node.js API is used (CompressionStream at line: 10) which is not supported in the Edge Runtime.
+Learn more: https://nextjs.org/docs/api-reference/edge-runtime
+
+Import trace for requested module:
+./node_modules/jose/dist/webapi/lib/deflate.js
+./node_modules/jose/dist/webapi/jwe/flattened/encrypt.js
+./node_modules/jose/dist/webapi/index.js
+./node_modules/@auth/core/jwt.js
+./node_modules/@auth/core/lib/init.js
+./node_modules/@auth/core/lib/index.js
+./node_modules/@auth/core/index.js
+./node_modules/next-auth/index.js
+
+./node_modules/jose/dist/webapi/lib/deflate.js
+A Node.js API is used (DecompressionStream at line: 26) which is not supported in the Edge Runtime.
+Learn more: https://nextjs.org/docs/api-reference/edge-runtime
+
+Import trace for requested module:
+./node_modules/jose/dist/webapi/lib/deflate.js
+./node_modules/jose/dist/webapi/jwe/flattened/encrypt.js
+./node_modules/jose/dist/webapi/index.js
+./node_modules/@auth/core/jwt.js
+./node_modules/@auth/core/lib/init.js
+./node_modules/@auth/core/lib/index.js
+./node_modules/@auth/core/index.js
+./node_modules/next-auth/index.js
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled successfully in 2.2min
+   Linting and checking validity of types ...
+
+   We detected TypeScript in your project and reconfigured your tsconfig.json file for you. Strict-mode is set to false by default.
+   The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+   	- include was updated to add '.next-opr/types/**/*.ts'
+
+   Collecting page data ...
+   Generating static pages (0/1189) ...
+   Generating static pages (297/1189) 
+   Generating static pages (594/1189) 
+   Generating static pages (891/1189) 
+ ✓ Generating static pages (1189/1189)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                                        Size  First Load JS  Revalidate  Expire
+┌ ○ /                                                           3.03 kB         116 kB          1h      1y
+├ ○ /_not-found                                                   305 B         103 kB
+├ ƒ /[lang]/premium                                             6.34 kB         124 kB
+├ ● /[lang]/premium/ydus                                          12 kB         125 kB          1h      1y
+├   └ /tr/premium/ydus                                                                          1h      1y
+├ ● /[lang]/premium/ydus/[branch]                               3.39 kB         109 kB          1d      1y
+├   ├ /tr/premium/ydus/endokrinoloji                                                            1d      1y
+├   ├ /tr/premium/ydus/enfeksiyon                                                               1d      1y
+├   ├ /tr/premium/ydus/gastroenteroloji                                                         1d      1y
+├   └ [+7 more paths]
+├ ƒ /[lang]/premium/ydus/[branch]/[topic]                        4.3 kB         110 kB
+├ ƒ /[lang]/premium/ydus/hizli-tekrar                            4.5 kB         115 kB
+├ ƒ /[lang]/premium/ydus/inciler                                3.08 kB         109 kB
+├ ƒ /[lang]/premium/ydus/liderlik                               3.51 kB         112 kB
+├ ƒ /[lang]/premium/ydus/opengraph-image-f96s5                    305 B         103 kB
+├ ƒ /[lang]/premium/ydus/profil                                 3.94 kB         122 kB
+├ ƒ /[lang]/premium/ydus/quiz-coz                               4.96 kB         118 kB
+├ ƒ /[lang]/premium/ydus/soru-cozum                             4.59 kB         110 kB
+├ ƒ /[lang]/premium/ydus/vaka-coz                               3.67 kB         116 kB
+├ ○ /admin/content                                              2.72 kB         108 kB
+├ ○ /admin/content/topics                                       3.83 kB         109 kB
+├ ƒ /admin/content/topics/[slug]                                2.25 kB         108 kB
+├ ○ /admin/erisim                                               1.55 kB         104 kB
+├ ○ /admin/import                                                2.3 kB         105 kB
+├ ○ /admin/kayseritip                                           1.71 kB         104 kB
+├ ○ /admin/kayseritip/duyuru                                    2.16 kB         104 kB
+├ ○ /admin/kt-yetki                                             2.16 kB         104 kB
+├ ○ /admin/sections/audit                                       1.11 kB         103 kB
+├ ○ /admin/studio                                               1.72 kB         104 kB
+├ ○ /admin/studio/topics                                        3.57 kB         109 kB
+├ ƒ /api/admin/access                                             305 B         103 kB
+├ ƒ /api/admin/durum                                              305 B         103 kB
+├ ƒ /api/admin/kayseritip/duyuru                                  305 B         103 kB
+├ ƒ /api/admin/kayseritip/slayt                                   305 B         103 kB
+├ ƒ /api/admin/kt-yetki                                           305 B         103 kB
+├ ƒ /api/ai/ask                                                   305 B         103 kB
+├ ƒ /api/auth/[...nextauth]                                       305 B         103 kB
+├ ƒ /api/auth/register                                            305 B         103 kB
+├ ƒ /api/auth/sifre-sifirlama/istek                               305 B         103 kB
+├ ƒ /api/auth/sifre-sifirlama/uygula                              305 B         103 kB
+├ ○ /api/branch-counts                                            305 B         103 kB
+├ ƒ /api/gunun-sorusu                                             305 B         103 kB
+├ ƒ /api/kayseritip/dosya/[id]                                    305 B         103 kB
+├ ƒ /api/kayseritip/yukle                                         305 B         103 kB
+├ ƒ /api/pdf-hak                                                  305 B         103 kB
+├ ƒ /api/programs/[...path]                                       305 B         103 kB
+├ ƒ /api/revalidate                                               305 B         103 kB
+├ ƒ /api/review/answer                                            305 B         103 kB
+├ ƒ /api/review/next                                              305 B         103 kB
+├ ƒ /api/review/seed                                              305 B         103 kB
+├ ƒ /api/review/submit                                            305 B         103 kB
+├ ƒ /api/sections                                                 305 B         103 kB
+├ ƒ /api/study                                                    305 B         103 kB
+├ ƒ /api/topics                                                   305 B         103 kB
+├ ƒ /api/topics/[slug]                                            305 B         103 kB
+├ ƒ /api/topics/search                                            305 B         103 kB
+├ ƒ /api/user/ensure                                              305 B         103 kB
+├ ƒ /api/user/me                                                  305 B         103 kB
+├ ƒ /api/user/profile                                             305 B         103 kB
+├ ƒ /api/user/update                                              305 B         103 kB
+├ ○ /apple-icon                                                   305 B         103 kB
+├ ○ /calisma-alanim                                             9.46 kB         131 kB
+├ ○ /en/opengraph-image                                           305 B         103 kB
+├ ○ /giris                                                      2.81 kB         112 kB
+├ ○ /guidelines                                                   957 B         107 kB
+├ ○ /icon.svg                                                       0 B            0 B
+├ ● /ikon/[ad]                                                    305 B         103 kB
+├   ├ /ikon/192.png
+├   ├ /ikon/512.png
+├   └ /ikon/maskable-512.png
+├ ○ /kayit                                                      2.89 kB         112 kB
+├ ● /kaynakca/[ad]                                                957 B         107 kB
+├   ├ /kaynakca/hipofiz
+├   ├ /kaynakca/hipertiroidi
+├   ├ /kaynakca/hashimoto
+├   └ [+47 more paths]
+├ ƒ /kayseritip                                                   957 B         107 kB
+├ ƒ /kayseritip/duyurular                                         305 B         103 kB
+├ ƒ /kayseritip/slaytlar                                          957 B         107 kB
+├ ƒ /kayseritip/slaytlar/[id]                                   1.41 kB         107 kB
+├ ƒ /kayseritip/staj/[stajId]                                     957 B         107 kB
+├ ƒ /kayseritip/staj/[stajId]/[alanId]                          2.17 kB         108 kB
+├ ○ /manifest.webmanifest                                         305 B         103 kB
+├ ● /manifest/arac/[slug]                                         305 B         103 kB
+├   ├ /manifest/arac/4at
+├   ├ /manifest/arac/4t-hit
+├   ├ /manifest/arac/abbey
+├   └ [+278 more paths]
+├ ○ /opengraph-image                                              305 B         103 kB
+├ ○ /profile                                                    3.41 kB         121 kB
+├ ○ /robots.txt                                                   305 B         103 kB
+├ ○ /sifre-sifirla                                              2.03 kB         108 kB
+├ ○ /sifremi-unuttum                                            1.63 kB         107 kB
+├ ○ /sitemap.xml                                                  305 B         103 kB
+├ ○ /tekrar                                                     6.55 kB         117 kB
+├ ○ /tools                                                      17.9 kB         124 kB
+├ ○ /tools/4at                                                  4.24 kB         120 kB
+├ ○ /tools/4t-hit                                               4.49 kB         121 kB
+├ ○ /tools/abbey                                                3.99 kB         120 kB
+├ ○ /tools/abc2-hematom                                         4.51 kB         121 kB
+├ ○ /tools/abcd2                                                3.11 kB         119 kB
+├ ○ /tools/abg                                                  5.62 kB         128 kB
+├ ○ /tools/act                                                   3.5 kB         120 kB
+├ ○ /tools/acth-stim                                            4.29 kB         120 kB
+├ ○ /tools/ad8                                                  3.83 kB         120 kB
+├ ○ /tools/ado                                                  3.31 kB         119 kB
+├ ○ /tools/adrenal-yikanma                                      4.19 kB         120 kB
+├ ○ /tools/aims65                                               3.71 kB         120 kB
+├ ○ /tools/aldosteron-renin                                     4.99 kB         121 kB
+├ ○ /tools/anaphylaxis                                          3.63 kB         120 kB
+├ ○ /tools/anc                                                  3.58 kB         120 kB
+├ ○ /tools/anca-vaskulit                                        4.45 kB         121 kB
+├ ○ /tools/anion-gap                                            2.15 kB         124 kB
+├ ○ /tools/ann-arbor-lugano                                     3.61 kB         120 kB
+├ ○ /tools/anthonisen                                           3.52 kB         120 kB
+├ ○ /tools/antikoagulan-geri-dondurme                           5.86 kB         122 kB
+├ ○ /tools/antikolinerjik-yuk                                   4.79 kB         121 kB
+├ ○ /tools/apache2                                              4.51 kB         121 kB
+├ ○ /tools/apri                                                 3.66 kB         120 kB
+├ ○ /tools/aps-2023                                             4.61 kB         121 kB
+├ ○ /tools/aria-rinit                                           3.39 kB         119 kB
+├ ○ /tools/ariscat                                              5.12 kB         121 kB
+├ ○ /tools/asas-axspa                                           4.21 kB         120 kB
+├ ○ /tools/asdas                                                4.31 kB         120 kB
+├ ○ /tools/asit-analizi                                          4.3 kB         120 kB
+├ ○ /tools/aspects                                              3.93 kB         120 kB
+├ ○ /tools/bap65                                                5.19 kB         121 kB
+├ ○ /tools/barthel                                              3.57 kB         120 kB
+├ ○ /tools/basdai                                               3.94 kB         120 kB
+├ ○ /tools/bazal-bolus-insulin                                  5.13 kB         121 kB
+├ ○ /tools/behcet                                               3.64 kB         120 kB
+├ ○ /tools/berlin-ards                                          3.95 kB         120 kB
+├ ○ /tools/bikarbonat-infuzyon                                  3.46 kB         120 kB
+├ ○ /tools/bisap                                                3.89 kB         120 kB
+├ ○ /tools/bmi                                                  3.99 kB         120 kB
+├ ○ /tools/bmr                                                  3.14 kB         119 kB
+├ ○ /tools/bode                                                 4.48 kB         121 kB
+├ ○ /tools/braden                                               4.55 kB         121 kB
+├ ○ /tools/bsa                                                  2.31 kB         118 kB
+├ ○ /tools/burch-wartofsky                                      4.09 kB         120 kB
+├ ○ /tools/calvert                                              2.58 kB         119 kB
+├ ○ /tools/cam                                                  3.82 kB         120 kB
+├ ○ /tools/cam-icu                                              3.76 kB         120 kB
+├ ○ /tools/canadian-ct                                          3.75 kB         120 kB
+├ ○ /tools/caprini                                              6.19 kB         122 kB
+├ ○ /tools/capture-koah                                         4.79 kB         121 kB
+├ ○ /tools/caspar                                               3.95 kB         120 kB
+├ ○ /tools/cat-copd                                              3.5 kB         120 kB
+├ ○ /tools/cccr                                                 3.75 kB         120 kB
+├ ○ /tools/cdai                                                 3.94 kB         120 kB
+├ ○ /tools/chads-vasc                                            3.7 kB         120 kB
+├ ○ /tools/charlson                                             3.81 kB         120 kB
+├ ○ /tools/child-pugh                                           2.99 kB         119 kB
+├ ○ /tools/cisne                                                3.87 kB         120 kB
+├ ○ /tools/ciwa-ar                                               4.5 kB         121 kB
+├ ○ /tools/cll-ipi                                              3.71 kB         120 kB
+├ ○ /tools/cns-ipi                                               3.7 kB         120 kB
+├ ○ /tools/cockcroft-gault                                      5.96 kB         122 kB
+├ ○ /tools/conut                                                3.65 kB         120 kB
+├ ○ /tools/corrected-calcium                                     3.2 kB         119 kB
+├ ○ /tools/corrected-sodium                                      3.7 kB         120 kB
+├ ○ /tools/crusade                                              3.94 kB         120 kB
+├ ○ /tools/ctcae-laboratuvar                                     4.8 kB         121 kB
+├ ○ /tools/curb65                                               3.63 kB         120 kB
+├ ○ /tools/dapsa                                                3.94 kB         120 kB
+├ ○ /tools/das28                                                3.61 kB         120 kB
+├ ○ /tools/decaf                                                3.79 kB         120 kB
+├ ○ /tools/demir-parametreleri                                  5.22 kB         121 kB
+├ ○ /tools/deri-prick-testi                                     4.49 kB         121 kB
+├ ○ /tools/dev-hucreli-arterit                                  4.59 kB         121 kB
+├ ○ /tools/digoksin-toksisitesi                                 4.44 kB         121 kB
+├ ○ /tools/dipss                                                3.71 kB         120 kB
+├ ○ /tools/diyabetik-ayak                                       4.48 kB         121 kB
+├ ○ /tools/dka-hhs                                              4.75 kB         121 kB
+├ ○ /tools/dka-infuzyon                                         4.17 kB         120 kB
+├ ○ /tools/dlqi                                                 3.55 kB         120 kB
+├ ○ /tools/dose-indeksi                                         3.66 kB         120 kB
+├ ○ /tools/dst                                                  4.13 kB         120 kB
+├ ○ /tools/duke-kosu-bandi                                      4.68 kB         121 kB
+├ ○ /tools/dxa-skoru                                            4.63 kB         121 kB
+├ ○ /tools/ecog                                                 3.13 kB         119 kB
+├ ○ /tools/edmonton-kirilganlik                                 4.42 kB         121 kB
+├ ○ /tools/egfr                                                 3.53 kB         120 kB
+├ ○ /tools/egfr-sistatin                                        4.29 kB         120 kB
+├ ○ /tools/egris                                                3.74 kB         120 kB
+├ ○ /tools/eln-2022-aml                                         4.25 kB         120 kB
+├ ○ /tools/endocarditis                                         3.32 kB         119 kB
+├ ○ /tools/eozinofil-sayisi                                     4.89 kB         121 kB
+├ ○ /tools/epworth                                              3.93 kB         120 kB
+├ ○ /tools/esas                                                 3.02 kB         119 kB
+├ ○ /tools/esc-pe-risk                                          3.59 kB         120 kB
+├ ○ /tools/essdai                                                4.3 kB         120 kB
+├ ○ /tools/ffs-2009                                             4.04 kB         120 kB
+├ ○ /tools/fib-4                                                4.51 kB         121 kB
+├ ○ /tools/fibromiyalji                                         3.41 kB         119 kB
+├ ○ /tools/findrisc                                              3.4 kB         119 kB
+├ ○ /tools/fisher                                               4.36 kB         120 kB
+├ ○ /tools/flipi                                                 3.6 kB         120 kB
+├ ○ /tools/fomepizol                                            3.34 kB         119 kB
+├ ○ /tools/fosfat-replasman                                      5.2 kB         121 kB
+├ ○ /tools/four                                                 4.45 kB         121 kB
+├ ○ /tools/frail                                                3.66 kB         120 kB
+├ ○ /tools/fraksiyonel-atilim                                   4.18 kB         120 kB
+├ ○ /tools/fried-fenotip                                        6.23 kB         122 kB
+├ ○ /tools/g8                                                   4.05 kB         120 kB
+├ ○ /tools/ganzoni                                              4.24 kB         120 kB
+├ ○ /tools/gap-ipf                                              3.69 kB         120 kB
+├ ○ /tools/gcs                                                     3 kB         119 kB
+├ ○ /tools/gds-15                                               3.54 kB         120 kB
+├ ○ /tools/genant-vertebra                                      4.17 kB         120 kB
+├ ○ /tools/gh-test                                              4.69 kB         121 kB
+├ ○ /tools/glasgow-blatchford                                   4.08 kB         120 kB
+├ ○ /tools/glim                                                 3.32 kB         119 kB
+├ ○ /tools/gnri                                                 2.73 kB         125 kB
+├ ○ /tools/gold-koah                                            4.82 kB         121 kB
+├ ○ /tools/gout-acr                                             4.39 kB         120 kB
+├ ○ /tools/grace                                                3.74 kB         120 kB
+├ ○ /tools/graves-cas                                           4.05 kB         120 kB
+├ ○ /tools/groningen-kirilganlik                                4.14 kB         120 kB
+├ ○ /tools/h2fpef                                                3.8 kB         120 kB
+├ ○ /tools/hachinski                                            3.75 kB         120 kB
+├ ○ /tools/haq-di                                               3.69 kB         120 kB
+├ ○ /tools/harvey-bradshaw                                      4.94 kB         121 kB
+├ ○ /tools/has-bled                                             4.07 kB         120 kB
+├ ○ /tools/hba1c-eag                                            3.21 kB         119 kB
+├ ○ /tools/heart                                                4.96 kB         121 kB
+├ ○ /tools/hep-skoru                                            5.07 kB         121 kB
+├ ○ /tools/heparin-nomogram                                     4.02 kB         120 kB
+├ ○ /tools/hiperkalemi-tedavi                                   6.28 kB         122 kB
+├ ○ /tools/hiponatremi-algoritma                                4.06 kB         120 kB
+├ ○ /tools/hodgkin-ips                                          3.75 kB         120 kB
+├ ○ /tools/homa-ir                                              3.48 kB         120 kB
+├ ○ /tools/hrs-aki                                              4.68 kB         121 kB
+├ ○ /tools/hscore                                               3.97 kB         120 kB
+├ ○ /tools/hunt-hess                                            3.74 kB         120 kB
+├ ○ /tools/improve-vte                                             4 kB         120 kB
+├ ○ /tools/infusion                                              3.1 kB         119 kB
+├ ○ /tools/ipi                                                  2.98 kB         119 kB
+├ ○ /tools/ipss-r                                               3.67 kB         120 kB
+├ ○ /tools/isar                                                 3.82 kB         120 kB
+├ ○ /tools/isth-dic                                             3.62 kB         120 kB
+├ ○ /tools/kalsiyum-infuzyon                                    6.44 kB         123 kB
+├ ○ /tools/karnofsky                                            3.02 kB         119 kB
+├ ○ /tools/katz-adl                                             3.83 kB         120 kB
+├ ○ /tools/kdigo-aki                                            3.97 kB         120 kB
+├ ○ /tools/kdigo-kbh                                            4.74 kB         121 kB
+├ ○ /tools/khorana                                              4.55 kB         121 kB
+├ ○ /tools/killip                                               3.35 kB         119 kB
+├ ○ /tools/klinik-kirilganlik                                   4.24 kB         120 kB
+├ ○ /tools/kll-evreleme                                         5.01 kB         121 kB
+├ ○ /tools/kml-risk                                             4.35 kB         120 kB
+├ ○ /tools/kreatinin-klirensi-24s                               4.76 kB         121 kB
+├ ○ /tools/ktv                                                  4.78 kB         121 kB
+├ ○ /tools/lawton-iadl                                          4.15 kB         120 kB
+├ ○ /tools/ldl-hesaplama                                        4.09 kB         120 kB
+├ ○ /tools/lee-indeksi                                          5.08 kB         121 kB
+├ ○ /tools/light-kriterleri                                     4.48 kB         121 kB
+├ ○ /tools/lille                                                4.75 kB         121 kB
+├ ○ /tools/lipid-emulsiyon                                      3.75 kB         120 kB
+├ ○ /tools/maddrey                                              4.27 kB         120 kB
+├ ○ /tools/magnezyum-infuzyon                                   5.38 kB         121 kB
+├ ○ /tools/makroprolaktin                                       3.99 kB         120 kB
+├ ○ /tools/mascc                                                3.63 kB         120 kB
+├ ○ /tools/mayo-uc                                              4.09 kB         120 kB
+├ ○ /tools/mehran-kin                                           4.88 kB         121 kB
+├ ○ /tools/meld-na                                              2.88 kB         119 kB
+├ ○ /tools/mentzer                                              4.27 kB         120 kB
+├ ○ /tools/metabolik-sendrom                                    4.54 kB         121 kB
+├ ○ /tools/mini-cog                                             3.89 kB         120 kB
+├ ○ /tools/mipi                                                 4.82 kB         121 kB
+├ ○ /tools/miyozit-2017                                         4.94 kB         121 kB
+├ ○ /tools/mmrc                                                 3.04 kB         119 kB
+├ ○ /tools/mna                                                  2.91 kB         119 kB
+├ ○ /tools/morse-fall                                           3.58 kB         120 kB
+├ ○ /tools/mpn-tromboz                                          3.45 kB         120 kB
+├ ○ /tools/mrc-kas-gucu                                         3.93 kB         120 kB
+├ ○ /tools/mrss                                                 3.46 kB         120 kB
+├ ○ /tools/murray                                               3.63 kB         120 kB
+├ ○ /tools/must                                                 2.99 kB         119 kB
+├ ○ /tools/nac-infuzyon                                         3.41 kB         119 kB
+├ ○ /tools/nafld-fibrozis                                       4.98 kB         121 kB
+├ ○ /tools/naloksan-infuzyon                                     4.3 kB         120 kB
+├ ○ /tools/news2                                                3.86 kB         120 kB
+├ ○ /tools/nihss                                                5.39 kB         121 kB
+├ ○ /tools/norton                                               3.79 kB         120 kB
+├ ○ /tools/nrs-2002                                             4.13 kB         120 kB
+├ ○ /tools/nutrition-needs                                      2.94 kB         119 kB
+├ ○ /tools/ogtt                                                 5.44 kB         122 kB
+├ ○ /tools/opengraph-image                                        305 B         103 kB
+├ ○ /tools/opioid-donusum                                       5.69 kB         122 kB
+├ ○ /tools/orbit                                                3.77 kB         120 kB
+├ ○ /tools/osmolal-gap                                          5.07 kB         121 kB
+├ ○ /tools/osta                                                 3.88 kB         120 kB
+├ ○ /tools/ottawa-sak                                           3.53 kB         120 kB
+├ ○ /tools/otur-kalk-5                                          4.34 kB         120 kB
+├ ○ /tools/padua                                                 3.9 kB         120 kB
+├ ○ /tools/painad                                               4.14 kB         120 kB
+├ ○ /tools/pap-score                                            3.43 kB         120 kB
+├ ○ /tools/perc                                                 4.07 kB         120 kB
+├ ○ /tools/pesi                                                 5.08 kB         121 kB
+├ ○ /tools/plasmic                                              3.84 kB         120 kB
+├ ○ /tools/pmr-2012                                             4.56 kB         121 kB
+├ ○ /tools/pni                                                  2.29 kB         124 kB
+├ ○ /tools/potasyum-replasman                                   3.53 kB         120 kB
+├ ○ /tools/ppi                                                  3.27 kB         119 kB
+├ ○ /tools/pps                                                  3.08 kB         119 kB
+├ ○ /tools/prisma-7                                             3.69 kB         120 kB
+├ ○ /tools/psi-port                                             4.84 kB         121 kB
+├ ○ /tools/qsofa                                                3.57 kB         120 kB
+├ ○ /tools/qtc                                                  5.17 kB         121 kB
+├ ○ /tools/r-iss                                                4.93 kB         121 kB
+├ ○ /tools/ra-2010                                              4.07 kB         120 kB
+├ ○ /tools/rankin                                               4.68 kB         121 kB
+├ ○ /tools/ranson                                               3.14 kB         119 kB
+├ ○ /tools/rapid-plevral                                        3.73 kB         120 kB
+├ ○ /tools/rapid3                                               3.83 kB         120 kB
+├ ○ /tools/rass                                                 3.26 kB         119 kB
+├ ○ /tools/rdos                                                 4.02 kB         120 kB
+├ ○ /tools/recist                                                4.8 kB         121 kB
+├ ○ /tools/refeeding-risk                                       3.65 kB         120 kB
+├ ○ /tools/retikulosit-indeksi                                  4.26 kB         120 kB
+├ ○ /tools/revize-cenevre                                       3.96 kB         120 kB
+├ ○ /tools/rockall                                              3.31 kB         119 kB
+├ ○ /tools/roma-alevlenme                                       3.96 kB         120 kB
+├ ○ /tools/rosier                                                3.9 kB         120 kB
+├ ○ /tools/rox-indeksi                                          4.26 kB         120 kB
+├ ○ /tools/rts                                                  3.35 kB         119 kB
+├ ○ /tools/rucam                                                6.38 kB         122 kB
+├ ○ /tools/same-tt2r2                                           3.87 kB         120 kB
+├ ○ /tools/sarc-f                                               5.29 kB         121 kB
+├ ○ /tools/scorad                                               3.88 kB         120 kB
+├ ○ /tools/sdai                                                 3.92 kB         120 kB
+├ ○ /tools/sedasyon-infuzyon                                    5.28 kB         121 kB
+├ ○ /tools/serbest-su-klirensi                                  4.43 kB         121 kB
+├ ○ /tools/sga                                                  3.39 kB         119 kB
+├ ○ /tools/sgarbossa                                            4.33 kB         120 kB
+├ ○ /tools/sins                                                  4.1 kB         120 kB
+├ ○ /tools/sjogren-2016                                         3.88 kB         120 kB
+├ ○ /tools/sle                                                  3.45 kB         120 kB
+├ ○ /tools/sle-2019                                             5.03 kB         121 kB
+├ ○ /tools/sodium                                               7.16 kB         123 kB
+├ ○ /tools/sof-kirilganlik                                      3.73 kB         120 kB
+├ ○ /tools/sofa                                                 3.48 kB         120 kB
+├ ○ /tools/spesifik-ige                                         4.37 kB         120 kB
+├ ○ /tools/spict                                                4.14 kB         120 kB
+├ ○ /tools/spot-urine                                            6.1 kB         122 kB
+├ ○ /tools/sppb                                                 3.81 kB         120 kB
+├ ○ /tools/ssc-2013                                             4.17 kB         120 kB
+├ ○ /tools/star-evreleme                                        3.76 kB         120 kB
+├ ○ /tools/status-epileptikus                                   4.75 kB         121 kB
+├ ○ /tools/steroid-dose                                          1.8 kB         118 kB
+├ ○ /tools/stess                                                 3.8 kB         120 kB
+├ ○ /tools/stone-skoru                                          3.86 kB         120 kB
+├ ○ /tools/stop-bang                                            3.96 kB         120 kB
+├ ○ /tools/surucu-basinc                                        4.09 kB         120 kB
+├ ○ /tools/temd-kirik-riski                                     5.71 kB         122 kB
+├ ○ /tools/tft                                                  4.34 kB         120 kB
+├ ○ /tools/tilburg-kirilganlik                                  4.26 kB         120 kB
+├ ○ /tools/timi-stemi                                           3.94 kB         120 kB
+├ ○ /tools/timi-ua                                              3.25 kB         119 kB
+├ ○ /tools/tinetti                                              4.92 kB         121 kB
+├ ○ /tools/tirads                                               5.45 kB         122 kB
+├ ○ /tools/tmp-gfr                                              4.25 kB         120 kB
+├ ○ /tools/tnss                                                 3.16 kB         119 kB
+├ ○ /tools/tromboliz-doz                                        4.19 kB         120 kB
+├ ○ /tools/trombosit-cci                                        4.72 kB         121 kB
+├ ○ /tools/tumor-lizis                                          5.07 kB         121 kB
+├ ○ /tools/uas7                                                 3.75 kB         120 kB
+├ ○ /tools/ucus-pao2                                            3.58 kB         120 kB
+├ ○ /tools/unit-converter                                       3.93 kB         120 kB
+├ ○ /tools/vazoaktif-infuzyon                                   4.46 kB         121 kB
+├ ○ /tools/ves-13                                               4.33 kB         120 kB
+├ ○ /tools/vte-bleed                                            3.79 kB         120 kB
+├ ○ /tools/wells-dvt                                            5.49 kB         122 kB
+├ ○ /tools/wells-pe                                             5.22 kB         121 kB
+├ ○ /tools/wfns                                                 4.01 kB         120 kB
+├ ○ /tools/who-kanama                                           3.91 kB         120 kB
+├ ○ /tools/yamaguchi                                            3.82 kB         120 kB
+├ ○ /topics                                                     2.05 kB         108 kB          1h      1y
+├ ● /topics/[slug]                                              3.01 kB         109 kB          1h      1y
+├   ├ /topics/endokrinoloji                                                                     1h      1y
+├   ├ /topics/enfeksiyon                                                                        1h      1y
+├   ├ /topics/gastroenteroloji                                                                  1h      1y
+├   └ [+10 more paths]
+├ ● /topics/[slug]/[topicSlug]                                  7.94 kB         117 kB          1h      1y
+├   ├ /topics/endokrinoloji/addison                                                             1h      1y
+├   ├ /topics/endokrinoloji/adrenal-fizyoloji-ve-steroidogenez                                  1h      1y
+├   ├ /topics/endokrinoloji/adrenal-kriz                                                        1h      1y
+├   └ [+486 more paths]
+├ ƒ /topics/[slug]/[topicSlug]/opengraph-image-1o7cd8             305 B         103 kB
+├ ƒ /topics/[slug]/opengraph-image-8mlh9                          305 B         103 kB
+├ ○ /topics/opengraph-image-1pfvtt                                305 B         103 kB
+├ ○ /uyelik                                                       957 B         107 kB
+└ ○ /uyelik/opengraph-image-1qa0f5                                305 B         103 kB
++ First Load JS shared by all                                    102 kB
+  ├ chunks/31255-c7473391749ab718.js                              46 kB
+  ├ chunks/4bd1b696-bad92808725a934a.js                         54.2 kB
+  └ other shared chunks (total)                                 2.04 kB
+
+
+ƒ Middleware                                                    87.4 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

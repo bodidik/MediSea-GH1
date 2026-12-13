@@ -143,6 +143,23 @@
         "AUTH_URL": "http://localhost:3710",
         "AUTH_SECRET": "2b55c997aeaff687c9332d875e1c7a3874df1dd86eafabfaa9a87834ea0042c9"
       }
+    },
+    {
+      "name": "akademik",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:\\Users\\hucig\\akademik", "start"],
+      "port": 3520
+    },
+    {
+      "name": "akademik-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:\\Users\\hucig\\akademik\\sunucu.mjs"],
+      "port": 3521,
+      "env": {
+        "PORT": "3521",
+        "AKADEMIK_HTTPS_PORT": "3544",
+        "AKADEMIK_VERI": "C:\\Users\\hucig\\AppData\\Local\\Temp\\claude\\C--Users-hucig-Medknowledge\\26fe5227-5f4b-4d94-b48b-320ea95deeab\\scratchpad\\veri-test"
+      }
     }
   ]
 }
