@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hipotiroidi belirtilerinin iki kaynağı ve organlara yansıması</title>
+<desc id="d">Tiroid hormonu eksikliği iki mekanizmayla belirti verir. Birincisi metabolik yavaşlamadır: yorgunluk, üşüme, kabızlık, bradikardi, miyokard kasılmasında ve atım hacminde azalma, reflekslerin gevşeme fazında uzama. Lipid yıkımı sentezden fazla azalır; bunun lipolitik aktivite ve LDL reseptörlerindeki azalmayı yansıtabileceği düşünülür, LDL ve trigliserit yükselir. Solunum kası zayıflığı ve hipoksik-hiperkapnik dürtünün baskılanması hipoventilasyona yol açabilir. İkincisi interstisyel glikozaminoglikan (hiyalüronik asit) birikimidir: su tutarak deride godesiz kalınlaşma (miksödem), yüzde şişme, ses kısıklığı, dilde büyüme ve sınırlı kilo artışı yapar. Perikardiyal efüzyon hastaların yüzde 30'una kadar görülür; periferik direnç artışına diyastolik hipertansiyon eşlik edebilir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tek eksiklik, iki mekanizma</text>
+<rect x="220" y="42" width="200" height="42" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="320" y="68" text-anchor="middle" font-size="13" font-weight="800" fill="#7f1d1d">Doku T4/T3 yetersiz</text>
+<path d="M260 84 L170 116" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M380 84 L470 116" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="118" width="290" height="44" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="165" y="145" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">1. Metabolik yavaşlama</text>
+<rect x="330" y="118" width="290" height="44" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="475" y="145" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">2. Glikozaminoglikan birikimi</text>
+<g font-size="11.5">
+<rect x="20" y="172" width="290" height="226" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="34" y="194" font-weight="800" fill="#1e3a8a">Kalp</text>
+<text x="34" y="212" fill="#1e293b">kasılma ↓, nabız ↓ → atım hacmi ↓</text>
+<text x="34" y="236" font-weight="800" fill="#1e3a8a">Lipid</text>
+<text x="34" y="254" fill="#1e293b">yıkım sentezden fazla ↓ → LDL, TG ↑</text>
+<text x="34" y="272" fill="#1e293b">(LDL reseptörü ↓ olabilir)</text>
+<text x="34" y="296" font-weight="800" fill="#1e3a8a">Solunum</text>
+<text x="34" y="314" fill="#1e293b">kas zayıflığı + dürtü baskısı</text>
+<text x="34" y="332" fill="#1e293b">→ hipoventilasyon, CO₂ birikimi</text>
+<text x="34" y="356" font-weight="800" fill="#1e3a8a">Sinir-kas ve genel</text>
+<text x="34" y="374" fill="#1e293b">yorgunluk, üşüme, kabızlık,</text>
+<text x="34" y="390" fill="#1e293b">reflekste gevşeme fazı uzar</text>
+<rect x="330" y="172" width="290" height="226" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="344" y="194" font-weight="800" fill="#78350f">Mekanizma</text>
+<text x="344" y="212" fill="#1e293b">dermiste hiyalüronik asit suyu tutar</text>
+<text x="344" y="236" font-weight="800" fill="#78350f">Deri</text>
+<text x="344" y="254" fill="#1e293b">gode bırakmayan kalınlaşma (miksödem)</text>
+<text x="344" y="272" fill="#1e293b">yüzde ve göz çevresinde şişme</text>
+<text x="344" y="296" font-weight="800" fill="#78350f">Ses ve dil</text>
+<text x="344" y="314" fill="#1e293b">ses kısıklığı, dilde büyüme</text>
+<text x="344" y="338" font-weight="800" fill="#78350f">Kilo</text>
+<text x="344" y="356" fill="#1e293b">iştah ↓ ama kilo ↑; artış sınırlı,</text>
+<text x="344" y="374" fill="#1e293b">çoğu miksödemli dokudaki sıvı</text>
+</g>
+</svg>

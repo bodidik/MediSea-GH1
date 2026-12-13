@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Otoimmün hipotiroidide tiroid hücresinin yıkımı</title>
+<desc id="d">Genetik yatkınlık (en iyi belgelenen HLA-DR3, DR4, DR5; PTPN22 ve CTLA4 ile zayıf ilişki) ve çevre etkenleri (yüksek iyot, düşük selenyum, çocuklukta az mikroorganizma teması; sigarayı bırakma geçici olarak artırır) otoimmüniteyi başlatır. Yıkım esas olarak CD8 pozitif sitotoksik T hücreleriyle olur. TNF, IL-1 ve interferon gibi sitokinler tiroid hücresini Fas aracılı apoptoza ve oksidatif strese duyarlı kılabilir. TPO ve tiroglobulin antikorları hastaların yüzde 95'inden fazlasında bulunur ama otoimmünitenin belirtecidir, patojenik rolleri ikincildir. Hastaların yüzde 20'ye kadarında TSH reseptörünü uyarmadan bloke eden antikor vardır; bu antikor plasentadan geçerek geçici yenidoğan hipotiroidisi yapabilir. Sonuç folikül kaybı, lenfosit infiltrasyonu ve fibrozdur; atrofik tiroidit Hashimoto'nun son evresi sayılır.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tiroid hücresi nasıl kaybedilir?</text>
+<rect x="20" y="44" width="290" height="76" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+<text x="34" y="66" font-size="12.5" font-weight="800" fill="#1e293b">Genetik yatkınlık</text>
+<text x="34" y="86" font-size="11.5" fill="#1e293b">HLA-DR3 / DR4 / DR5 (en güçlü)</text>
+<text x="34" y="104" font-size="11.5" fill="#1e293b">PTPN22, CTLA4 (zayıf)</text>
+<rect x="330" y="44" width="290" height="76" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+<text x="344" y="66" font-size="12.5" font-weight="800" fill="#1e293b">Çevre</text>
+<text x="344" y="86" font-size="11.5" fill="#1e293b">yüksek iyot · düşük selenyum</text>
+<text x="344" y="104" font-size="11.5" fill="#1e293b">az mikrop teması · sigarayı bırakma</text>
+<path d="M165 120 L280 150" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 120 L360 150" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="200" y="152" width="240" height="44" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="320" y="179" text-anchor="middle" font-size="13" font-weight="800" fill="#4c1d95">Otoimmünite başlar</text>
+<path d="M260 196 L140 236" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M380 196 L500 236" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="238" width="290" height="112" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="34" y="260" font-size="12.5" font-weight="800" fill="#7f1d1d">Hücresel yol (asıl yıkım)</text>
+<text x="34" y="281" font-size="11.5" fill="#7f1d1d">CD8+ sitotoksik T hücresi</text>
+<text x="34" y="299" font-size="11.5" fill="#7f1d1d">sitokinler: TNF, IL-1, interferon</text>
+<text x="34" y="317" font-size="11.5" fill="#7f1d1d">→ Fas aracılı apoptoz</text>
+<text x="34" y="335" font-size="11.5" fill="#7f1d1d">→ oksidatif strese duyarlılık</text>
+<rect x="330" y="238" width="290" height="112" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="344" y="260" font-size="12.5" font-weight="800" fill="#1e3a8a">Antikorlar</text>
+<text x="344" y="281" font-size="11.5" fill="#1e3a8a">anti-TPO / anti-Tg: &gt;%95, BELİRTEÇ</text>
+<text x="344" y="299" font-size="11.5" fill="#1e3a8a">(rolü ikincil; fetüse geçse de zarar yok)</text>
+<text x="344" y="317" font-size="11.5" fill="#1e3a8a">TSHR bloke edici: ≤%20</text>
+<text x="344" y="335" font-size="11.5" fill="#1e3a8a">TSH bağlanamaz · yenidoğanda geçici</text>
+<rect x="20" y="368" width="600" height="58" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="34" y="391" font-size="12.5" font-weight="800" fill="#78350f">Doku: lenfosit infiltrasyonu (germinal merkez), oksifil metaplazi, kolloid kaybı, fibroz</text>
+<text x="34" y="411" font-size="11.5" fill="#78350f">Atrofik tiroidit: yaygın fibroz, folikül neredeyse yok → çoğunlukla Hashimoto'nun son evresi</text>
+</svg>
