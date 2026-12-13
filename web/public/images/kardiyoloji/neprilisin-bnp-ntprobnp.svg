@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">ARNİ altında BNP ve NT-proBNP neden ayrışır?</title>
+<desc id="d">Pro-BNP furin ya da diğer konvertazlarla etkin BNP'ye ve etkisiz NT-proBNP'ye bölünür. BNP neprilisinin substratıdır; sakubitril neprilisini kapatınca BNP yükselir ve bu ilacın beklenen etkisidir. NT-proBNP neprilisinle yıkılmaz, inhibisyondan etkilenmez; ARNİ alan hastada izlem için NT-proBNP kullanılır, BNP ölçülmez. Kaynak: Braunwald 55, 59; UpToDate Meyer; Cecil 46.</desc>
+<!-- 9 sn, tek seferlik; son kare = statik şema. Kaynak: metindeki Bölüm 2 ve 5 -->
+<style>
+.a{animation-duration:9s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.s1{animation-name:s1}@keyframes s1{0%{opacity:0}10%,100%{opacity:1}}
+.s2{animation-name:s2}@keyframes s2{0%,16%{opacity:0}30%,100%{opacity:1}}
+.s3{animation-name:s3}@keyframes s3{0%,38%{opacity:0}52%,100%{opacity:1}}
+.s4{animation-name:s4}@keyframes s4{0%,62%{opacity:0}76%,100%{opacity:1}}
+.s5{animation-name:s5}@keyframes s5{0%,82%{opacity:0}94%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.a{animation:none}}
+.t{fill:#0f172a;font-size:14px;font-weight:700}.m{fill:#334155;font-size:12.5px}.k{fill:#475569;font-size:11.5px}
+</style>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="640" height="400" fill="#ffffff"/>
+<text x="320" y="30" text-anchor="middle" class="t" font-size="16">ARNİ altında BNP ↔ NT-proBNP ayrışması</text>
+
+<g class="a s1">
+<rect x="230" y="48" width="180" height="40" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="320" y="73" text-anchor="middle" class="t">pro-BNP</text>
+<text x="320" y="110" text-anchor="middle" class="k">furin / diğer konvertazlar</text>
+</g>
+
+<g class="a s2">
+<path d="M290 90L170 140" stroke="#475569" stroke-width="2" marker-end="url(#o)"/><path d="M350 90L470 140" stroke="#475569" stroke-width="2" marker-end="url(#o)"/>
+<rect x="50" y="142" width="240" height="56" rx="10" fill="#dcfce7" stroke="#16a34a"/>
+<text x="170" y="166" text-anchor="middle" class="t">BNP (etkin, 32 aa)</text>
+<text x="170" y="186" text-anchor="middle" class="k">neprilisin substratı</text>
+<rect x="350" y="142" width="240" height="56" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+<text x="470" y="166" text-anchor="middle" class="t">NT-proBNP (etkisiz)</text>
+<text x="470" y="186" text-anchor="middle" class="k">neprilisinle yıkılmaz</text>
+</g>
+
+<g class="a s3">
+<rect x="230" y="216" width="180" height="34" rx="17" fill="#7c3aed"/>
+<text x="320" y="238" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Sakubitril: NEP kapalı</text>
+<path d="M240 240L170 268" stroke="#475569" stroke-width="2" marker-end="url(#o)"/><path d="M400 240L470 268" stroke="#475569" stroke-width="2" marker-end="url(#o)"/>
+</g>
+
+<g class="a s4">
+<rect x="50" y="272" width="240" height="56" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="170" y="296" text-anchor="middle" class="t">BNP ↑</text>
+<text x="170" y="316" text-anchor="middle" class="k">ilacın beklenen etkisi</text>
+<rect x="350" y="272" width="240" height="56" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="470" y="296" text-anchor="middle" class="t">NT-proBNP etkilenmez</text>
+<text x="470" y="316" text-anchor="middle" class="k">izlemde bu kullanılır</text>
+</g>
+
+<g class="a s5">
+<rect x="20" y="344" width="600" height="44" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+<text x="320" y="371" text-anchor="middle" class="t">ARNİ alan hastada izlem: NT-proBNP · BNP ölçme</text>
+</g>
+</svg>
