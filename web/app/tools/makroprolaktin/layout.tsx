@@ -48,6 +48,11 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
+              <Link href="/topics/endokrinoloji/hipofiz-hastaliklari-klinik-akademik-kilavuz" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Hipofiz Hastalıkları
+              </Link>
+            </li>
+            <li>
               <Link href="/topics/endokrinoloji/prolaktinoma-yeni-biyobelirtecler" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Prolaktinoma: Yeni Moleküler ve Genetik Biyobelirteçler
               </Link>
@@ -55,11 +60,6 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
             <li>
               <Link href="/topics/endokrinoloji/hipofiz-adenomlari" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
                 Hipofiz Nöroendokrin Tümörleri
-              </Link>
-            </li>
-            <li>
-              <Link href="/topics/endokrinoloji/sf3b1-mutasyonu-metastatik-prolaktinoma" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                SF3B1 Mutasyonu: Agresif ve Metastatik Prolaktinomalar
               </Link>
             </li>
           </ul>

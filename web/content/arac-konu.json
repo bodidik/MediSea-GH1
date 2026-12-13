@@ -158,6 +158,13 @@
         "eslesen": "Deksametazon Süpresyon Testi (DST)"
       }
     ],
+    "endokrinoloji/hipofiz-hastaliklari-klinik-akademik-kilavuz": [
+      {
+        "slug": "makroprolaktin",
+        "name": "Makroprolaktin (PEG Geri Kazanımı)",
+        "eslesen": "Makroprolaktin"
+      }
+    ],
     "endokrinoloji/hipofiz-yetmezligi-tanisal-degerlendirme": [
       {
         "slug": "gh-test",
@@ -5410,6 +5417,11 @@
         "eslesen": "Makroprolaktin"
       },
       {
+        "yol": "endokrinoloji/hipofiz-hastaliklari-klinik-akademik-kilavuz",
+        "baslik": "Hipofiz Hastalıkları",
+        "eslesen": "Makroprolaktin"
+      },
+      {
         "yol": "endokrinoloji/prolaktinoma-yeni-biyobelirtecler",
         "baslik": "Prolaktinoma: Yeni Moleküler ve Genetik Biyobelirteçler",
         "eslesen": "Makroprolaktin"
@@ -9428,9 +9440,9 @@
   "olcum": {
     "konu": 493,
     "arac": 281,
-    "araciOlanKonu": 360,
+    "araciOlanKonu": 361,
     "konusuOlanArac": 181,
-    "bag": 785,
+    "bag": 786,
     "kavramBag": 607
   }
 }
