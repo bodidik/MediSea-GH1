@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 530" width="640" height="530" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Son evre RA: değerlendirme ve yönetim</title>
+<desc id="d">Son evre RA şüphesi: istirahatte ağrı, kas atrofisi, işlev kaybı ve grafide ağır eklem aralığı kaybı ya da erozyon. Önce tedavi edilmemiş aktif sinovit, belirtilere katkıda bulunan başka etkenler ve eklem dışı tutulum dışlanır. Aktif hastalık varsa ya da şüpheliyse antiromatizmal tedavi gözden geçirilir; aktivite belirsizse düşük doz oral glukokortikoid denemesi yapılır. Aktivite yoksa, genellikle kan sayımı, akut faz reaktanları ve albümin inflamasyon göstermez; analjezik ve eklem içi ya da düşük doz oral glukokortikoid yararlı olabilir. Her hasta fizik ve iş-uğraşı tedavisine yönlendirilir ve ağır servikal tutulum dahil cerrahi açısından değerlendirilir.</desc>
+<!-- 8 sn; son kare = statik şemanın tamamı. Hareket azaltmada animasyon çalışmaz. -->
+<style>
+.a{animation-duration:8s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.m{transform-box:fill-box;transform-origin:center}
+.ciz{stroke-dasharray:1}
+.s1{animation-name:s1}@keyframes s1{0%,0%{opacity:0;transform:translateY(8px)}3%,100%{opacity:1;transform:none}}
+.s1 .ciz{animation-name:c1}@keyframes c1{0%,0%{stroke-dashoffset:1}5%,100%{stroke-dashoffset:0}}
+.s2{animation-name:s2}@keyframes s2{0%,25%{opacity:0;transform:translateY(8px)}28%,100%{opacity:1;transform:none}}
+.s2 .ciz{animation-name:c2}@keyframes c2{0%,25%{stroke-dashoffset:1}30%,100%{stroke-dashoffset:0}}
+.s3{animation-name:s3}@keyframes s3{0%,50%{opacity:0;transform:translateY(8px)}53%,100%{opacity:1;transform:none}}
+.s3 .ciz{animation-name:c3}@keyframes c3{0%,50%{stroke-dashoffset:1}55%,100%{stroke-dashoffset:0}}
+.s4{animation-name:s4}@keyframes s4{0%,75%{opacity:0;transform:translateY(8px)}78%,100%{opacity:1;transform:none}}
+.s4 .ciz{animation-name:c4}@keyframes c4{0%,75%{stroke-dashoffset:1}80%,100%{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){.a{animation:none!important}}
+</style>
+<defs><marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="640" height="530" fill="#ffffff"/>
+<g class="a s2"><path class="a ciz" pathLength="1" d="M320,106 L320,136" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/></g>
+<g class="a s3"><path class="a ciz" pathLength="1" d="M320,240 L165,276" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/></g>
+<g class="a s3"><path class="a ciz" pathLength="1" d="M320,240 L475,276" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/></g>
+<g class="a s4"><path class="a ciz" pathLength="1" d="M165,376 L250,412" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/></g>
+<g class="a s4"><path class="a ciz" pathLength="1" d="M475,376 L390,412" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/></g>
+<g class="a m s1"><rect x="90" y="20" width="460" height="86" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="320" y="51" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">Son evre RA şüphesi</text><text x="320" y="73" text-anchor="middle" font-size="12.5" fill="#334155">İstirahatte ağrı · kas atrofisi · işlev kaybı</text><text x="320" y="90" text-anchor="middle" font-size="12.5" fill="#334155">Grafide ağır aralık kaybı / erozyon</text></g>
+<g class="a m s2"><rect x="90" y="140" width="460" height="100" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/><text x="320" y="169.5" text-anchor="middle" font-size="15" font-weight="800" fill="#78350f">Önce dışla</text><text x="320" y="191.5" text-anchor="middle" font-size="12.5" fill="#334155">Tedavi edilmemiş aktif sinovit</text><text x="320" y="208.5" text-anchor="middle" font-size="12.5" fill="#334155">Belirtilere katkıda bulunan başka etken</text><text x="320" y="225.5" text-anchor="middle" font-size="12.5" fill="#334155">Eklem dışı tutulum</text></g>
+<g class="a m s3"><rect x="15" y="280" width="300" height="96" rx="12" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/><text x="165" y="307.5" text-anchor="middle" font-size="15" font-weight="800" fill="#7f1d1d">Aktif hastalık var / şüpheli</text><text x="165" y="329.5" text-anchor="middle" font-size="12.5" fill="#334155">Antiromatizmal tedaviyi gözden geçir</text><text x="165" y="346.5" text-anchor="middle" font-size="12.5" fill="#334155">Belirsizse düşük doz</text><text x="165" y="363.5" text-anchor="middle" font-size="12.5" fill="#334155">oral GK denemesi</text></g>
+<g class="a m s3"><rect x="325" y="280" width="300" height="96" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="475" y="307.5" text-anchor="middle" font-size="15" font-weight="800" fill="#1e3a8a">Aktivite yok</text><text x="475" y="329.5" text-anchor="middle" font-size="12.5" fill="#334155">Kan sayımı · akut faz · albümin normal</text><text x="475" y="346.5" text-anchor="middle" font-size="12.5" fill="#334155">Analjezik · eklem içi GK</text><text x="475" y="363.5" text-anchor="middle" font-size="12.5" fill="#334155">düşük doz oral GK</text></g>
+<g class="a m s4"><rect x="90" y="416" width="460" height="90" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="320" y="449" text-anchor="middle" font-size="15" font-weight="800" fill="#064e3b">Her hastada</text><text x="320" y="471" text-anchor="middle" font-size="12.5" fill="#334155">Fizik ve/veya iş-uğraşı tedavisi</text><text x="320" y="488" text-anchor="middle" font-size="12.5" fill="#334155">Cerrahi değerlendirme (ağır servikal tutulum dahil)</text></g>
+</svg>
