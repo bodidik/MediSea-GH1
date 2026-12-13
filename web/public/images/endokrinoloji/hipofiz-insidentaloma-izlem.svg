@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hipofiz insidentalomasında değerlendirme ve izlem</title>
+<desc id="d">Tesadüfen bulunan hipofiz kitlesinde hipofiz MR çekilir. Her hastada PRL ve IGF-1 ölçülür; hiperkortizolemi bulgusu varsa 1 mg deksametazon, 24 saatlik idrar ya da gece kortizolü; hipertiroidi bulgusunda TSH ve sT4; MEN1 öyküsünde hiperkalsemi araştırılır. Hiperfonksiyonlu adenomda prolaktinomaya dopamin agonisti, diğerlerine cerrahi. Fonksiyonsuz mikroinsidentalomada (1 cm altı) 12. ayda MR, büyükçe olanda 4 yıl boyunca 2 yılda bir MR. Fonksiyonsuz makroinsidentalomada başlangıçta görme alanı ve hormon eksiklikleri, 6. ayda MR, görme alanı ve eksiklikler; sonra 3 yıl her yıl, 6 yıl 2 yılda bir, ardından 5 yılda bir MR. Cerrahi: kiazma basısına bağlı görme ya da nörolojik bozukluk, 1–2 yılda hızlı büyüme ya da kiazmaya ulaşma. Hipopituitarizm göreceli endikasyon; baş ağrısı tek başına yetmez; kiazmaya yakın adenomu olup gebelik planlayan kadın deneyimli merkezde cerrahiden yarar görebilir.</desc>
+<!-- Statik şema. Kaynak: TEMD Hipofiz Hastalıkları Kılavuzu 2022, Bölüm 3 (Şekil 3.1, Tablo 3.3) -->
+<defs>
+<marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+</defs>
+<rect width="640" height="900" fill="#ffffff"/>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Hipofiz insidentaloması: değerlendirme ve izlem</text>
+<text x="320" y="48" text-anchor="middle" font-size="12" fill="#475569">Kaynak: TEMD Hipofiz Kılavuzu 2022, Bölüm 3 (Şekil 3.1, Tablo 3.3)</text>
+
+<!-- 1 -->
+<rect x="40" y="62" width="560" height="44" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="320" y="89" text-anchor="middle" font-size="13" font-weight="800" fill="#0f172a">1 · Tesadüfi kitle (BT ya da MR) → hipofize yönelik MR</text>
+<line x1="320" y1="106" x2="320" y2="122" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+
+<!-- 2 -->
+<rect x="40" y="124" width="560" height="104" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="56" y="146" font-size="13" font-weight="800" fill="#1e3a8a">2 · Bazal değerlendirme: öykü + muayene + hormon fazlalığı</text>
+<text x="56" y="167" font-size="11.5" font-weight="800" fill="#1e3a8a">Herkese: PRL (kanca etkisi, ilaç) + yaş-cinsiyete göre IGF-1</text>
+<text x="56" y="185" font-size="11" fill="#1e3a8a">Hiperkortizolemi bulgusu → 1 mg DST · 24 saatlik idrar kortizolü · gece kortizolü</text>
+<text x="56" y="202" font-size="11" fill="#1e3a8a">Hipertiroidi bulgusu → TSH + sT4 · LH, FSH, α-subünit rutin değil</text>
+<text x="56" y="219" font-size="11" fill="#1e3a8a">Ailede MEN1 → hiperkalsemi vb. sendrom tetkikleri</text>
+<line x1="320" y1="228" x2="320" y2="240" stroke="#475569" stroke-width="2"/>
+<line x1="130" y1="240" x2="460" y2="240" stroke="#475569" stroke-width="2"/>
+<line x1="130" y1="240" x2="130" y2="256" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+<line x1="460" y1="240" x2="460" y2="256" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+
+<!-- Hiperfonksiyon -->
+<rect x="40" y="258" width="180" height="120" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.6"/>
+<text x="130" y="280" text-anchor="middle" font-size="13" font-weight="800" fill="#9f1239">Hiperfonksiyonlu</text>
+<text x="54" y="304" font-size="11" font-weight="800" fill="#881337">Prolaktinoma</text>
+<text x="54" y="320" font-size="11" fill="#881337">→ dopamin agonisti</text>
+<text x="54" y="346" font-size="11" font-weight="800" fill="#881337">Diğerleri (GH, ACTH, TSH)</text>
+<text x="54" y="362" font-size="11" fill="#881337">→ cerrahi (± ilaç)</text>
+
+<!-- Fonksiyonsuz -->
+<rect x="236" y="258" width="364" height="44" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+<text x="418" y="285" text-anchor="middle" font-size="13" font-weight="800" fill="#14532d">Klinik olarak fonksiyonsuz</text>
+<line x1="418" y1="302" x2="418" y2="312" stroke="#475569" stroke-width="2"/>
+<line x1="330" y1="312" x2="510" y2="312" stroke="#475569" stroke-width="2"/>
+<line x1="330" y1="312" x2="330" y2="326" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+<line x1="510" y1="312" x2="510" y2="326" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+
+<!-- Mikro -->
+<rect x="236" y="328" width="178" height="300" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="325" y="350" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d">Mikro (&lt; 1 cm)</text>
+<text x="248" y="374" font-size="10.5" font-weight="800" fill="#166534">Başlangıç</text>
+<text x="248" y="390" font-size="10.5" fill="#14532d">MR · hormon fazlalığı</text>
+<text x="248" y="405" font-size="10.5" fill="#14532d">Büyükçe (&gt; 4 mm) ise</text>
+<text x="248" y="420" font-size="10.5" fill="#14532d">hormon eksiklikleri</text>
+<line x1="248" y1="432" x2="402" y2="432" stroke="#bbf7d0"/>
+<text x="248" y="452" font-size="10.5" font-weight="800" fill="#166534">İlk kontrol</text>
+<text x="248" y="468" font-size="10.5" fill="#14532d">12. ayda MR</text>
+<line x1="248" y1="480" x2="402" y2="480" stroke="#bbf7d0"/>
+<text x="248" y="500" font-size="10.5" font-weight="800" fill="#166534">Sonra</text>
+<text x="248" y="516" font-size="10.5" fill="#14532d">Büyükçe olanda 4 yıl</text>
+<text x="248" y="531" font-size="10.5" fill="#14532d">boyunca 2 yılda bir MR</text>
+<line x1="248" y1="543" x2="402" y2="543" stroke="#bbf7d0"/>
+<text x="248" y="563" font-size="10.5" fill="#14532d">Muayene ya da MR'da</text>
+<text x="248" y="578" font-size="10.5" fill="#14532d">değişiklik → endokrin</text>
+<text x="248" y="593" font-size="10.5" fill="#14532d">değerlendirme</text>
+<text x="248" y="615" font-size="9.5" fill="#64748b">Çok küçükte eksiklik aranmaz</text>
+
+<!-- Makro -->
+<rect x="422" y="328" width="178" height="300" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="511" y="350" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d">Makro (≥ 1 cm)</text>
+<text x="434" y="374" font-size="10.5" font-weight="800" fill="#166534">Başlangıç</text>
+<text x="434" y="390" font-size="10.5" fill="#14532d">MR · görme alanı</text>
+<text x="434" y="405" font-size="10.5" fill="#14532d">Hormon fazlalığı</text>
+<text x="434" y="420" font-size="10.5" fill="#14532d">Hormon eksiklikleri</text>
+<line x1="434" y1="432" x2="588" y2="432" stroke="#bbf7d0"/>
+<text x="434" y="452" font-size="10.5" font-weight="800" fill="#166534">İlk kontrol</text>
+<text x="434" y="468" font-size="10.5" fill="#14532d">6. ayda MR · görme</text>
+<text x="434" y="483" font-size="10.5" fill="#14532d">alanı · eksiklikler</text>
+<line x1="434" y1="495" x2="588" y2="495" stroke="#bbf7d0"/>
+<text x="434" y="515" font-size="10.5" font-weight="800" fill="#166534">Sonra MR</text>
+<text x="434" y="531" font-size="10.5" fill="#14532d">3 yıl her yıl</text>
+<text x="434" y="547" font-size="10.5" fill="#14532d">→ 6 yıl 2 yılda bir</text>
+<text x="434" y="563" font-size="10.5" fill="#14532d">→ sonra 5 yılda bir</text>
+<line x1="434" y1="575" x2="588" y2="575" stroke="#bbf7d0"/>
+<text x="434" y="595" font-size="10.5" fill="#14532d">Her MR'da hormon</text>
+<text x="434" y="610" font-size="10.5" fill="#14532d">eksiklikleri yeniden</text>
+
+<!-- Eksiklik oranı kutusu -->
+<rect x="40" y="394" width="180" height="234" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="54" y="416" font-size="12" font-weight="800" fill="#0f172a">Büyük insidentalomada</text>
+<text x="54" y="432" font-size="12" font-weight="800" fill="#0f172a">eksiklik sıklığı</text>
+<text x="54" y="458" font-size="11" fill="#1e293b">Gonadotropin  %30</text>
+<text x="54" y="478" font-size="11" fill="#1e293b">TSH  %28</text>
+<text x="54" y="498" font-size="11" fill="#1e293b">ACTH  %18</text>
+<text x="54" y="518" font-size="11" fill="#1e293b">GH  %8</text>
+<line x1="54" y1="532" x2="206" y2="532" stroke="#cbd5e1"/>
+<text x="54" y="552" font-size="10.5" fill="#334155">Kiazmaya yakın ya da</text>
+<text x="54" y="567" font-size="10.5" fill="#334155">dokunan her kitlede</text>
+<text x="54" y="582" font-size="10.5" font-weight="800" fill="#334155">görme alanı</text>
+<text x="54" y="606" font-size="10" fill="#64748b">Kiazma hipofizin</text>
+<text x="54" y="619" font-size="10" fill="#64748b">~1 cm üzerinde</text>
+
+<line x1="420" y1="628" x2="420" y2="650" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+
+<!-- Cerrahi -->
+<rect x="40" y="652" width="560" height="160" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="56" y="675" font-size="13" font-weight="800" fill="#991b1b">3 · Ne zaman cerrahi?</text>
+<text x="56" y="698" font-size="11.5" font-weight="800" fill="#7f1d1d">Kuvvetle önerilir</text>
+<text x="56" y="716" font-size="11" fill="#7f1d1d">• Kiazma basısına bağlı görme defekti ya da nörolojik bozukluk</text>
+<text x="56" y="733" font-size="11" fill="#7f1d1d">• 1–2 yılda hızlı büyüme ya da kiazmaya ulaşıp görmeyi yakında tehdit etme</text>
+<text x="56" y="757" font-size="11.5" font-weight="800" fill="#7f1d1d">Göreceli / yetersiz</text>
+<text x="56" y="775" font-size="11" fill="#7f1d1d">• Hipopituitarizm: göreceli endikasyon · baş ağrısı tek başına yetmez</text>
+<text x="56" y="792" font-size="11" fill="#7f1d1d">• Kiazmaya yakın adenom + gebelik planı → deneyimli merkezde cerrahiden yarar olabilir</text>
+
+<rect x="40" y="826" width="560" height="56" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+<text x="56" y="848" font-size="10.5" fill="#78350f"><tspan font-weight="800">Not:</tspan> TEMD'de "büyükçe mikroinsidentaloma" eşiği izlem tablosunda &gt; 4 mm,</text>
+<text x="56" y="866" font-size="10.5" fill="#78350f">özet ve şekil notunda &gt; 6 mm olarak geçiyor. Şemada tablodaki değer kullanıldı.</text>
+</svg>
