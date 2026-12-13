@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İnotrop ve vazopressörlerin etki yerleri ve beta bloker alan hastada seçim</title>
+<desc id="d">Dobutamin beta reseptör agonistidir; beta bloker alan hastada yanıtı azalabilir, 24-48 saati aşan infüzyonda taşifilaksi gelişir. Milrinon fosfodiesteraz-3 inhibitörüdür, beta reseptörden bağımsız çalışır ve sistemik ve pulmoner vazodilatördür; en sık sınırlayıcı yan etkisi hipotansiyondur, böbrekten atılır. Beta blokerin sürdürülmesi isteniyorsa dobutamin yerine milrinon önerilir. Levosimendan kalsiyum duyarlaştırıcı ve vasküler potasyum kanalı açıcıdır, bir miktar fosfodiesteraz inhibisyonu da yapar ve vazodilatasyona yol açar. Norepinefrin kalpte beta, damarda alfa reseptörüne etki eder; inotrop ve güçlü vazokonstriktördür, hipotansiyonlu kardiyojenik şokta tercih edilir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Dört ilaç, dört kapı: kasılmayı nereden artırıyorlar?</text>
+<rect x="20" y="46" width="290" height="110" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="34" y="68" font-size="13" font-weight="800" fill="#1e3a8a">Dobutamin → β reseptörü</text>
+<text x="34" y="90" font-size="11.5" fill="#1e3a8a">düşük KB ya da KBH'de tercih</text>
+<text x="34" y="108" font-size="11.5" fill="#1e3a8a">β bloker alanda yanıt ↓</text>
+<text x="34" y="126" font-size="11.5" fill="#1e3a8a">24–48 sa sonra taşifilaksi</text>
+<text x="34" y="144" font-size="11.5" fill="#1e3a8a">aritmi</text>
+<rect x="330" y="46" width="290" height="110" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="344" y="68" font-size="13" font-weight="800" fill="#064e3b">Milrinon → PDE-3 ⊣</text>
+<text x="344" y="90" font-size="11.5" fill="#064e3b">β reseptörden BAĞIMSIZ</text>
+<text x="344" y="108" font-size="11.5" fill="#064e3b">sistemik + pulmoner vazodilatör</text>
+<text x="344" y="126" font-size="11.5" fill="#064e3b">bedeli: hipotansiyon, aritmi</text>
+<text x="344" y="144" font-size="11.5" fill="#064e3b">böbrekten atılır</text>
+<rect x="20" y="168" width="290" height="92" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="34" y="190" font-size="13" font-weight="800" fill="#4c1d95">Levosimendan</text>
+<text x="34" y="212" font-size="11.5" fill="#4c1d95">Ca²⁺ duyarlaştırıcı + damar K⁺ kanalı</text>
+<text x="34" y="230" font-size="11.5" fill="#4c1d95">açıcı (+ biraz PDE ⊣) → vazodilatasyon</text>
+<text x="34" y="248" font-size="11" fill="#4c1d95">belirgin hipotansiyonsuz hipoperfüzyonda</text>
+<rect x="330" y="168" width="290" height="92" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="344" y="190" font-size="13" font-weight="800" fill="#7f1d1d">Norepinefrin</text>
+<text x="344" y="212" font-size="11.5" fill="#7f1d1d">kalp β + damar α reseptörü</text>
+<text x="344" y="230" font-size="11.5" fill="#7f1d1d">inotrop + güçlü vazokonstriktör</text>
+<text x="344" y="248" font-size="11" fill="#7f1d1d">hipotansiyonlu kardiyojenik şokta</text>
+<rect x="20" y="276" width="600" height="130" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="34" y="298" font-size="12.5" font-weight="800" fill="#78350f">Beta bloker alan hastada neden milrinon?</text>
+<g font-size="12" font-weight="800" text-anchor="middle">
+<rect x="34" y="312" width="150" height="34" rx="6" fill="#fff" stroke="#d97706"/><text x="109" y="334" fill="#78350f">β bloker</text>
+<rect x="234" y="312" width="150" height="34" rx="6" fill="#fff" stroke="#2563eb"/><text x="309" y="334" fill="#1e3a8a">dobutamin ↓</text>
+<rect x="434" y="312" width="172" height="34" rx="6" fill="#fff" stroke="#059669"/><text x="520" y="334" fill="#064e3b">milrinon çalışır</text>
+</g>
+<path d="M184 329 L232 329" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="208" y="320" text-anchor="middle" font-size="10.5" fill="#78350f">aynı</text>
+<text x="34" y="370" font-size="11.5" fill="#78350f">dobutamin ile β bloker genelde kesilir; β bloker sürecekse milrinon</text>
+<text x="34" y="390" font-size="11.5" fill="#78350f">β bloker kesilmesi kötü sonuçla ilişkili → şok yoksa yatışta sürdür</text>
+</svg>
