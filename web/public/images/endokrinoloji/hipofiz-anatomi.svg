@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hipofizin anatomisi ve komşulukları</title>
+<desc id="d">Şematik sagital kesit. Hipotalamustaki çekirdekler median eminensteki kapiller ağa salgı yapar; uzun ve kısa portal damarlar hipotalamik hormonları ön hipofize taşır. Arka hipofiz supraoptikohipofizer yolla doğrudan sinirsel bağlantı alır ve AVP ile oksitosin salar. Optik kiazma sapın önünde, diafragma sellanın hemen üzerindedir. Bez sella tursikada, sfenoid sinüsün üzerinde durur; yanlarda kavernöz sinüs ve içinde III, IV, VI. kafa çiftleri ile internal karotis arter bulunur. Erişkin bez yaklaşık 600 mg ağırlığında, enine 13 mm, yükseklikte 6–9 mm, ön-arka 9 mm'dir.</desc>
+<!-- Statik şema. Kaynak: Williams Textbook of Endocrinology 15. baskı, Bölüm 6 (Kaiser, Ho) -->
+<defs>
+<marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+</defs>
+<rect width="640" height="560" fill="#ffffff"/>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Hipofiz: anatomi ve komşuluklar</text>
+<text x="320" y="48" text-anchor="middle" font-size="12" fill="#475569">Şematik sagital kesit · ön taraf solda</text>
+
+<!-- Hipotalamus -->
+<path d="M150,70 Q320,58 490,70 L470,170 Q320,182 170,170 Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="320" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#5b21b6">Hipotalamus</text>
+<circle cx="250" cy="125" r="9" fill="#a78bfa"/><text x="250" y="150" text-anchor="middle" font-size="10.5" fill="#4c1d95">Salgılatıcı / baskılayıcı</text><text x="250" y="163" text-anchor="middle" font-size="10.5" fill="#4c1d95">hormon nöronları</text>
+<circle cx="400" cy="120" r="9" fill="#f59e0b"/><text x="414" y="118" font-size="10.5" fill="#78350f">Supraoptik ve</text><text x="414" y="131" font-size="10.5" fill="#78350f">paraventriküler çekirdek</text>
+
+<!-- Optik kiazma -->
+<ellipse cx="185" cy="212" rx="46" ry="14" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="185" y="216" text-anchor="middle" font-size="11.5" font-weight="700" fill="#78350f">Optik kiazma</text>
+<text x="92" y="244" font-size="10.5" fill="#78350f">Sapın önünde,</text>
+<text x="92" y="257" font-size="10.5" fill="#78350f">diafragmanın hemen üstünde</text>
+
+<!-- Median eminens + sap -->
+<path d="M290,172 L350,172 L338,205 L302,205 Z" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/>
+<text x="470" y="198" font-size="10.5" fill="#9d174d">Median eminens</text><line x1="466" y1="195" x2="352" y2="190" stroke="#9d174d" stroke-width="1"/>
+<text x="470" y="211" font-size="10" fill="#9d174d">(kan-beyin bariyeri dışında)</text>
+<rect x="306" y="205" width="28" height="95" fill="#fbcfe8" stroke="#db2777" stroke-width="1.5"/>
+<text x="470" y="250" font-size="10.5" fill="#9d174d">Hipofiz sapı</text><line x1="466" y1="247" x2="336" y2="247" stroke="#9d174d" stroke-width="1"/>
+
+<!-- Portal damarlar -->
+<path d="M300,190 C270,220 270,260 262,310" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ok)"/>
+<path d="M310,262 C300,280 292,295 285,318" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#ok)"/>
+<text x="20" y="300" font-size="10.5" font-weight="700" fill="#b91c1c">Uzun portal damarlar</text>
+<text x="20" y="313" font-size="10.5" fill="#b91c1c">(infundibular pleksus)</text>
+<text x="20" y="330" font-size="10.5" font-weight="700" fill="#b91c1c">Kısa portal damarlar (sap)</text>
+<text x="20" y="343" font-size="10" fill="#b91c1c">Ön hipofizin asıl kanlanması</text>
+
+<!-- Sinir yolu -->
+<path d="M398,129 C370,150 338,180 331,215 L331,300 C331,312 338,320 345,326" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ok)"/>
+
+<!-- Diafragma sella -->
+<line x1="215" y1="304" x2="300" y2="304" stroke="#334155" stroke-width="3"/>
+<line x1="340" y1="304" x2="430" y2="304" stroke="#334155" stroke-width="3"/>
+<text x="436" y="300" font-size="10.5" fill="#334155">Diafragma sella (dura)</text>
+
+<!-- Sella ve bez -->
+<path d="M210,304 L210,400 Q320,450 432,400 L432,304" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+<path d="M222,312 Q218,395 300,412 L318,412 L318,312 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="272" y="355" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">Ön hipofiz</text>
+<text x="272" y="372" text-anchor="middle" font-size="10.5" fill="#1e3a8a">Rathke kökenli</text>
+<text x="272" y="386" text-anchor="middle" font-size="10.5" fill="#1e3a8a">5 salgı hücresi</text>
+<path d="M322,312 L322,412 L345,412 Q420,398 420,312 Z" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+<text x="372" y="358" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">Arka</text>
+<text x="372" y="374" text-anchor="middle" font-size="10.5" fill="#78350f">AVP · oksitosin</text>
+<text x="372" y="388" text-anchor="middle" font-size="10" fill="#78350f">nöral ektoderm</text>
+<text x="452" y="340" font-size="10.5" font-weight="700" fill="#b45309">Supraoptikohipofizer yol</text>
+<text x="452" y="353" font-size="10" fill="#b45309">Arka hipofiz doğrudan</text>
+<text x="452" y="366" font-size="10" fill="#b45309">sinirsel bağlantı alır</text>
+
+<!-- Sfenoid -->
+<path d="M180,432 Q320,500 460,432 L460,500 L180,500 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="320" y="485" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">Sfenoid sinüs</text>
+<text x="452" y="420" font-size="10.5" fill="#475569">Sella tursika: sfenoid</text>
+<text x="452" y="433" font-size="10.5" fill="#475569">sinüsün ince kemik tavanı</text>
+
+<!-- Kavernöz sinüs kutusu -->
+<rect x="20" y="380" width="170" height="92" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.2"/>
+<text x="30" y="399" font-size="11.5" font-weight="800" fill="#9a3412">Yanlarda: kavernöz sinüs</text>
+<text x="30" y="416" font-size="10.5" fill="#7c2d12">III · IV · VI. kafa çiftleri</text>
+<text x="30" y="431" font-size="10.5" fill="#7c2d12">İnternal karotis arter</text>
+<text x="30" y="450" font-size="10" fill="#7c2d12">Sella içi büyümede</text>
+<text x="30" y="463" font-size="10" fill="#7c2d12">ilk etkilenen yan komşu</text>
+
+<!-- Ölçüler -->
+<rect x="20" y="512" width="600" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="320" y="530" text-anchor="middle" font-size="11.5" fill="#0f172a"><tspan font-weight="800">Erişkin bez ≈ 600 mg</tspan> · enine ≈ 13 mm · yükseklik 6–9 mm · ön-arka ≈ 9 mm</text>
+<text x="320" y="544" text-anchor="middle" font-size="10" fill="#475569">Gebelikte her boyutta büyüyebilir, ağırlık 1 g'a kadar çıkar · Kaynak: Williams, Bölüm 6</text>
+</svg>
