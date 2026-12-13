@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" width="640" height="780" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Finerenon nefronda ne yapar? Üç hedef: glomerül, tübülointerstisyum, DCT2 ve toplayıcı kanal</title>
+<desc id="d">Şematik nefron. Mineralokortikoid reseptörünün (MR) aşırı etkinleşmesi böbrekte glomerüler hipertrofi, glomerüloskleroz, mezanjiyal proliferasyon, proteinüri, kan basıncı artışı ve tübülointerstisyel fibroz yapar; oksidatif stres ve inflamasyon eşlik eder. Finerenon MR'yi hem epitelde (özellikle geç distal kıvrımlı tübül DCT2) hem de epitel dışı dokularda yarışmalı olarak engeller. Epitel dışında MR'ye yardımcı protein (kofaktör) toplanmasını engelleyerek proinflamatuvar ve profibrotik gen yollarını aldosterondan bağımsız baskılar; sonuçta albüminüri azalır. DCT2 ve toplayıcı kanalda aldosteron MR üzerinden sodyum geri emilimini ve potasyum atılımını artırır; finerenon bunu azaltır: kan basıncı yalnızca 2–3 mmHg düşer, potasyum atılımı azaldığı için hiperkalemi riski artar (FIDELITY'de ilaca bağlı hiperkalemi yüzde 8,8'e karşı 3,8). Steroid yapılı MRA'lar böbrekte daha çok birikir ve tübüler (diüretik, antihipertansif) etkileri daha güçlüdür; finerenon böbrek ve kalpte dengeli dağılır.</desc>
+<!-- 14 sn, tek seferlik; son kare = statik şema. Hareket azaltmada animasyon çalışmaz. Kaynak: Alhomoud 2025; Haq 2025; Hakim 2025; Taub 2025 -->
+<style>
+.a{animation-duration:14s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both;transform-box:fill-box;transform-origin:center}
+.n0{stroke-dasharray:1400;animation-name:n0}@keyframes n0{0%{stroke-dashoffset:1400}14%,100%{stroke-dashoffset:0}}
+.f0{animation-name:f0}@keyframes f0{0%,10%{opacity:0}16%,100%{opacity:1}}
+.p1{animation-name:p1}@keyframes p1{0%,18%{opacity:0;transform:scale(.6)}24%,100%{opacity:1;transform:none}}
+.b1{animation-name:b1}@keyframes b1{0%,20%{opacity:0;transform:translateX(12px)}28%,100%{opacity:1;transform:none}}
+.g1{animation-name:g1}@keyframes g1{0%,30%{opacity:0;transform:translateY(6px)}36%,100%{opacity:1;transform:none}}
+.p2{animation-name:p2}@keyframes p2{0%,38%{opacity:0;transform:scale(.6)}44%,100%{opacity:1;transform:none}}
+.b2{animation-name:b2}@keyframes b2{0%,40%{opacity:0;transform:translateX(12px)}48%,100%{opacity:1;transform:none}}
+.g2{animation-name:g2}@keyframes g2{0%,50%{opacity:0;transform:translateY(6px)}56%,100%{opacity:1;transform:none}}
+.p3{animation-name:p3}@keyframes p3{0%,58%{opacity:0;transform:scale(.6)}64%,100%{opacity:1;transform:none}}
+.b3{animation-name:b3}@keyframes b3{0%,60%{opacity:0;transform:translateX(12px)}68%,100%{opacity:1;transform:none}}
+.g3{animation-name:g3}@keyframes g3{0%,70%{opacity:0;transform:translateY(6px)}76%,100%{opacity:1;transform:none}}
+.s4{animation-name:s4}@keyframes s4{0%,80%{opacity:0;transform:translateY(7px)}88%,100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.a{animation:none}}
+</style>
+<rect width="640" height="780" fill="#ffffff"/>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Finerenon nefronda ne yapar?</text>
+<text x="320" y="48" text-anchor="middle" font-size="12" fill="#475569">Şematik · MR = mineralokortikoid reseptörü</text>
+
+<!-- interstisyum zemini -->
+<g class="a f0"><rect x="148" y="200" width="90" height="380" rx="20" fill="#f1f5f9"/><text x="193" y="596" text-anchor="middle" font-size="11" fill="#64748b">interstisyum</text></g>
+
+<!-- nefron -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path class="a n0" d="M 128 132 C 170 132, 190 150, 190 190 L 190 540 C 190 560, 230 560, 230 540 L 230 330 C 230 300, 250 286, 268 286 C 286 286, 292 270, 292 250 L 292 640" stroke="#94a3b8" stroke-width="12"/>
+</g>
+<g class="a f0">
+  <circle cx="92" cy="132" r="40" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <circle cx="84" cy="124" r="9" fill="#fca5a5"/><circle cx="100" cy="128" r="9" fill="#fca5a5"/><circle cx="90" cy="143" r="9" fill="#fca5a5"/>
+  <text x="92" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="#7f1d1d">glomerül</text>
+  <text x="176" y="228" text-anchor="end" font-size="10" fill="#475569">proksimal</text>
+  <text x="210" y="575" text-anchor="middle" font-size="10" fill="#475569">Henle</text>
+  <text x="246" y="262" text-anchor="end" font-size="10" font-weight="700" fill="#1e3a8a">DCT2</text>
+  <text x="282" y="690" text-anchor="end" font-size="10" font-weight="700" fill="#1e3a8a">toplayıcı kanal</text>
+  <path d="M 292 640 L 292 712" stroke="#94a3b8" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <text x="292" y="732" text-anchor="middle" font-size="10" fill="#475569">idrar</text>
+</g>
+
+<!-- 1 glomerül -->
+<g class="a p1"><circle cx="92" cy="132" r="50" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/><circle cx="40" cy="84" r="13" fill="#dc2626"/><text x="40" y="89" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">1</text></g>
+<g class="a b1">
+  <line x1="142" y1="120" x2="330" y2="104" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="330" y="66" width="290" height="96" rx="10" fill="#fef2f2" stroke="#dc2626"/>
+  <text x="342" y="88" font-size="13" font-weight="800" fill="#991b1b">1 · Glomerül: MR aşırı etkinse</text>
+  <text x="342" y="108" font-size="11" fill="#7f1d1d">glomerüler hipertrofi · glomerüloskleroz</text>
+  <text x="342" y="124" font-size="11" fill="#7f1d1d">mezanjiyal proliferasyon · proteinüri</text>
+  <text x="342" y="140" font-size="11" fill="#7f1d1d">kan basıncı artışı</text>
+</g>
+<g class="a g1"><rect x="330" y="166" width="290" height="30" rx="8" fill="#059669"/><text x="475" y="186" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">Finerenon → albüminüri ↓</text></g>
+
+<!-- 2 interstisyum -->
+<g class="a p2"><rect x="148" y="200" width="90" height="380" rx="20" fill="none" stroke="#ea580c" stroke-width="3" stroke-dasharray="6 4"/><circle cx="148" cy="400" r="13" fill="#ea580c"/><text x="148" y="405" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">2</text>
+  <g fill="#fb923c"><circle cx="212" cy="420" r="4"/><circle cx="208" cy="450" r="4"/><circle cx="214" cy="480" r="4"/><circle cx="170" cy="380" r="4"/><circle cx="172" cy="500" r="4"/></g>
+  <path d="M 200 440 l 6 6 l -6 6 M 166 340 l 6 6 l -6 6" stroke="#c2410c" stroke-width="2" fill="none"/></g>
+<g class="a b2">
+  <line x1="238" y1="320" x2="330" y2="290" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="330" y="218" width="290" height="110" rx="10" fill="#fff7ed" stroke="#ea580c"/>
+  <text x="342" y="240" font-size="13" font-weight="800" fill="#9a3412">2 · Epitel dışı MR (interstisyum)</text>
+  <text x="342" y="260" font-size="11" fill="#7c2d12">oksidatif stres · inflamasyon</text>
+  <text x="342" y="276" font-size="11" fill="#7c2d12">tübülointerstisyel fibroz</text>
+  <text x="342" y="300" font-size="11" font-style="italic" fill="#7c2d12">Finerenonun bu yolu RAS blokajının</text>
+  <text x="342" y="316" font-size="11" font-style="italic" fill="#7c2d12">üstüne ek baskıladığı varsayılır</text>
+</g>
+<g class="a g2"><rect x="330" y="334" width="290" height="62" rx="8" fill="#059669"/>
+  <text x="475" y="356" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">Finerenon: MR'ye kofaktör toplanmasını</text>
+  <text x="475" y="374" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">engeller → inflamasyon ve fibroz genleri ↓</text>
+  <text x="475" y="390" text-anchor="middle" font-size="10" fill="#d1fae5">aldosterondan bağımsız</text></g>
+
+<!-- 3 DCT2 + toplayıcı kanal -->
+<g class="a p3"><rect x="246" y="240" width="64" height="420" rx="14" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 4"/><circle cx="312" cy="520" r="13" fill="#2563eb"/><text x="312" y="525" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">3</text></g>
+<g class="a b3">
+  <line x1="326" y1="514" x2="330" y2="470" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="330" y="414" width="290" height="96" rx="10" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="342" y="436" font-size="13" font-weight="800" fill="#1e3a8a">3 · Epitel MR: DCT2 + toplayıcı kanal</text>
+  <text x="342" y="458" font-size="11" fill="#1e3a8a">Aldosteron → MR →</text>
+  <text x="342" y="476" font-size="11" fill="#1e3a8a">Na⁺ geri emilimi ↑ (sıvı, kan basıncı)</text>
+  <text x="342" y="494" font-size="11" fill="#1e3a8a">K⁺ atılımı ↑</text>
+</g>
+<g class="a g3"><rect x="330" y="516" width="290" height="80" rx="8" fill="#0f766e"/>
+  <text x="342" y="538" font-size="12" font-weight="800" fill="#ffffff">Finerenon: Na⁺ geri emilimi ↓</text>
+  <text x="352" y="554" font-size="11" fill="#ccfbf1">kan basıncı yalnız ~2–3 mmHg ↓</text>
+  <text x="342" y="574" font-size="12" font-weight="800" fill="#fde68a">K⁺ atılımı ↓ → hiperkalemi</text>
+  <text x="352" y="590" font-size="11" fill="#fef3c7">FIDELITY: %8,8 / plasebo %3,8</text></g>
+
+<!-- steroid MRA farkı -->
+<g class="a s4">
+  <rect x="330" y="610" width="290" height="150" rx="10" fill="#f8fafc" stroke="#64748b"/>
+  <text x="342" y="632" font-size="13" font-weight="800" fill="#1e293b">Steroid MRA'dan fark</text>
+  <text x="342" y="654" font-size="11" fill="#334155">Spironolakton, eplerenon böbrekte</text>
+  <text x="342" y="670" font-size="11" fill="#334155">birikir: tübüler (diüretik,</text>
+  <text x="342" y="686" font-size="11" fill="#334155">antihipertansif) etki daha güçlü</text>
+  <text x="342" y="710" font-size="11" fill="#334155">Finerenon böbrek = kalp dağılır;</text>
+  <text x="342" y="726" font-size="11" fill="#334155">tübüler etkisi daha ılımlı</text>
+  <text x="342" y="748" font-size="10" font-style="italic" fill="#64748b">dağılımla açıklama bir yorumdur</text>
+</g>
+</svg>
