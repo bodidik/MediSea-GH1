@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "akut-koroner-sendromlar-vaka-2",
+    "baslik": "Ağrısız EKG'de Gizli Tehlike — LAD Uyarı Paternleri",
+    "branch": "kardiyoloji",
+    "topic": "akut-koroner-sendromlar",
+    "guncelleme": "2026-12"
+  },
+  "adimlar": [
+    {
+      "adim": 1,
+      "baslik": "Ağrısız Dönem EKG'si",
+      "klinik_bilgi": "Kırk dokuz yaşında erkek hasta, son 3 gündür kendiliğinden başlayıp 10–15 dakikada geçen göğüs ağrısı atakları nedeniyle acil servise başvuruyor. Sigara içiyor; başka bilinen hastalığı yok. Başvuru anında ağrısı yok.\n\nFizik muayene: KB 132/82 mmHg, nabız 74/dk. Kardiyovasküler muayene doğal.\n\nAğrısız dönemde çekilen EKG aşağıdadır.",
+      "gorsel": {
+        "src": "/images/kardiyoloji/vaka/aks-vaka-2-ekg-1.svg",
+        "alt": "Şematik EKG, göğüs derivasyonları V1 ile V4, göğüs ağrısı yokken çekilmiş. Belirgin ST yükselmesi yok. V2 ve V3'te derin, simetrik T dalgası negatifliği, yaklaşık 5 mm; V1 ve V4'te T negatifliği daha sığ.",
+        "aciklama": "Ağrısız dönemde EKG (şematik; 25 mm/sn, 10 mm/mV)."
+      },
+      "soru": "Bu EKG bulgusu için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "Sağ koroner arter tıkanmasına bağlı inferior iskemiyi gösterir.",
+        "B": "Wellens paternidir; kritik proksimal LAD darlığını işaret eder.",
+        "C": "Sol dal bloğu zemininde MI'yı gösterir; Sgarbossa skoru hesaplanmalıdır.",
+        "D": "Ağrısız dönemde çekildiği için iskemik anlamı yoktur; tanı efor testiyle konmalıdır.",
+        "E": "de Winter paternidir; STEMI eşdeğeri olarak kateter laboratuvarı aktive edilmelidir."
+      },
+      "dogru": "B",
+      "aciklama_kisa": "Göğüs ağrısının geçtiği dönemde V2–V3'te derin, simetrik T negatifliği Wellens sendromudur: kritik proksimal LAD darlığını işaret eder, ön duvar enfarktüsünün habercisi olabilir. Efor testi kontrendike kabul edilir.",
+      "aciklama_detay": "Wellens sendromu, göğüs ağrısının geçtiği (ağrısız) dönemde V2–V3 derivasyonlarında bifazik T dalgaları ya da derin simetrik T inversiyonlarıyla tanınır. Belirgin ST yükselmesi yoktur. Kritik proksimal LAD stenozunu işaret eder ve ön duvar enfarktüsünün habercisi olabilir.\n\nAnterior MI ve ani kardiyak ölüm tehlikesi nedeniyle efor testi kontrendike kabul edilir. Kılavuzlarda Wellens sendromuna özgü bir yönetim önerisi yoktur.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Bulgu V2–V3'te, yani ön duvar derivasyonlarında; Wellens paterni LAD'e işaret eder.",
+        "B": "DOGRU — Ağrısız dönemde V2–V3'te derin simetrik T negatifliği: Wellens, kritik proksimal LAD darlığı.",
+        "C": "YANLIS — QRS dar; sol dal bloğu yok. Sgarbossa ölçütleri sol dal bloğu ya da ventriküler pacing zemininde kullanılır.",
+        "D": "YANLIS — Wellens bulgusu tam da ağrısız dönemde görülür; efor testi anterior MI ve ani ölüm tehlikesi nedeniyle kontrendike kabul edilir.",
+        "E": "YANLIS — de Winter'da yukarı eğimli ST çökmesinden yükselen uzun, simetrik, POZİTİF T dalgaları vardır; bu EKG'de T dalgaları negatif."
+      },
+      "sonraki_bilgi": "Hasta kardiyoloji gözlemine alınıyor, efor testi planlanmıyor. Gözlemin 6. saatinde göğüs ağrısı yeniden başlıyor ve bu kez geçmiyor."
+    },
+    {
+      "adim": 2,
+      "baslik": "Ağrı Yeniden Başladığında",
+      "klinik_bilgi": "Göğüs ağrısı 20 dakikadır sürüyor, terleme eşlik ediyor. KB 128/78 mmHg, nabız 96/dk.\n\nAğrı sırasında çekilen EKG aşağıdadır.",
+      "gorsel": {
+        "src": "/images/kardiyoloji/vaka/aks-vaka-2-ekg-2.svg",
+        "alt": "Şematik EKG, göğüs ağrısı sürerken. V2, V3 ve V4'te J noktasında yaklaşık 2 mm ST çökmesi; ST yukarı eğimle yükselip uzun, simetrik, sivri T dalgalarına geçiyor. aVR'de yaklaşık 1 mm ST yükselmesi. Belirgin ST yükselmesi göğüs derivasyonlarında yok.",
+        "aciklama": "Ağrı sırasında EKG (şematik; 25 mm/sn, 10 mm/mV)."
+      },
+      "soru": "Bu aşamada en uygun yaklaşım aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Göğüs derivasyonlarında ST yükselmesi olmadığından NSTE-AKS kabul edilip 24 saat içinde erken invaziv strateji",
+        "B": "Seri troponin ve GRACE risk skoruyla risk sınıflamasından sonra anjiyografi kararı",
+        "C": "Ağrı geçince efor testiyle iskemi yükünün belirlenmesi",
+        "D": "STEMI eşdeğeri kabul edilip kateter laboratuvarının acil aktive edilmesi",
+        "E": "ST çökmesi yukarı eğimli olduğundan iskemik kabul edilmemesi ve başka tanıya yönelinmesi"
+      },
+      "dogru": "D",
+      "aciklama_kisa": "V2–V4'te yukarı eğimli ST çökmesinden yükselen uzun, simetrik T dalgaları ve aVR'de ST yükselmesi: de Winter paterni. LAD oklüzyonuyla ilişkilidir, STEMI eşdeğeri sayılır; kateter laboratuvarı acil aktive edilir.",
+      "aciklama_detay": "de Winter paterninde V2–V6 derivasyonlarında yukarı eğimli (upsloping) ST çökmesinden yükselen, görece uzun ve simetrik T dalgaları görülür; bazen aVR'de ST yükselmesi eşlik eder. LAD oklüzyonu ve diğer koroner lezyonlarla ilişkilidir. ST yükselmesi olmamasına karşın STEMI eşdeğeri kabul edilir ve kateter laboratuvarı acil aktive edilmelidir.\n\nBu hastada önceki Wellens paterni kritik proksimal LAD darlığını düşündürüyordu; ağrının geri dönmesiyle gelişen de Winter paterni LAD'in tıkandığına işaret eder.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — de Winter, ST yükselmesi olmadan da STEMI eşdeğeridir; 24 saatlik erken invaziv strateji tıkanmış LAD için fazla geç kalır.",
+        "B": "YANLIS — Risk skoru ve seri troponin NSTE-AKS'de karar araçlarıdır; STEMI eşdeğerinde reperfüzyonu geciktirir.",
+        "C": "YANLIS — Bu hasta Wellens ile başvurmuştu ve şimdi LAD oklüzyonu düşündüren patern var; efor testi kontrendike kabul edilir.",
+        "D": "DOGRU — de Winter paterni STEMI eşdeğeridir; kateter laboratuvarı acil aktive edilir.",
+        "E": "YANLIS — Yukarı eğimli ST çökmesi NSTE-AKS'nin ST çökmesi ölçütüne (yatay ya da aşağı eğimli) girmez; ama uzun simetrik T ile birlikteyse de Winter paternidir ve LAD oklüzyonunu düşündürür."
+      }
+    }
+  ]
+}

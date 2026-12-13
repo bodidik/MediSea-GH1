@@ -12,6 +12,13 @@ interface Adim {
   adim: number;
   baslik: string;
   klinik_bilgi: string;
+  /**
+   * İSTEĞE BAĞLI — klinik bilginin görseli (EKG, görüntü). `src` site içi
+   * yol (/images/...), `alt` görseli GÖREMEYEN okura aynı bilgiyi verir:
+   * bulguyu tarif eder, yorumu (tanıyı) söylemez — cevap sorudadır.
+   * Varlığı ve alt metni soru-denetim CI'da sınar.
+   */
+  gorsel?: { src: string; alt: string; aciklama?: string };
   soru: string;
   /**
    * İSTEĞE BAĞLI — AÇIK UÇLU ADIM (13 Eyl 2026). Şık da doğru cevap da
@@ -236,6 +243,18 @@ function AdimKarti({
           Klinik Bilgi
         </div>
         <KlinikMetin metin={adim.klinik_bilgi} />
+        {adim.gorsel && (
+          <figure style={{ margin: '.9rem 0 0' }}>
+            <a href={adim.gorsel.src} target="_blank" rel="noopener" style={{ display: 'block' }}>
+              {/* eslint-disable-next-line @next/next/no-img-element -- statik SVG, optimizasyon gerekmez */}
+              <img src={adim.gorsel.src} alt={adim.gorsel.alt} loading="lazy"
+                style={{ width: '100%', height: 'auto', borderRadius: '8px', border: '0.5px solid #b8cfe8', background: '#fff' }} />
+            </a>
+            <figcaption style={{ fontSize: '13px', color: '#4a5a6a', marginTop: '.35rem' }}>
+              {adim.gorsel.aciklama ? adim.gorsel.aciklama + ' ' : ''}Büyütmek için görsele dokunun.
+            </figcaption>
+          </figure>
+        )}
       </div>
 
       {/* SORU */}

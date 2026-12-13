@@ -196,6 +196,18 @@ function vakaDenetle(kusurlar) {
       adimSayisi++;
       const yer = `adım #${i + 1}`;
 
+      /* Görsel (EKG vb.) isteğe bağlı; varsa dosya public/ altında GERÇEKTEN
+         durmalı ve alt metni olmalı — kırık görsel soruyu cevapsız bırakır. */
+      if (a?.gorsel !== undefined) {
+        const src = String(a.gorsel?.src ?? '');
+        if (!src.startsWith('/') || !fs.existsSync(path.join(KOK, 'public', src))) {
+          kusurlar.push({ dosya: ad, kusur: `${yer}: görsel bulunamadı (${src || 'src yok'})` });
+        }
+        if (!a.gorsel?.alt || String(a.gorsel.alt).trim().length < 20) {
+          kusurlar.push({ dosya: ad, kusur: `${yer}: görselin alt metni yok ya da çok kısa` });
+        }
+      }
+
       const metin = a?.soru ?? a?.metin ?? a?.text;
       if (!metin || String(metin).trim().length < 5) {
         kusurlar.push({ dosya: ad, kusur: `${yer}: soru metni yok ya da çok kısa` });

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "id": "akut-koroner-sendromlar-vaka-1",
+    "baslik": "Göğüs Ağrısı, PCI'siz Merkez — EKG'den Reperfüzyona",
+    "branch": "kardiyoloji",
+    "topic": "akut-koroner-sendromlar",
+    "guncelleme": "2026-12"
+  },
+  "adimlar": [
+    {
+      "adim": 1,
+      "baslik": "Başvuru EKG'si",
+      "klinik_bilgi": "Elli sekiz yaşında kadın hasta, 45 dakikadır süren, sol kola yayılan baskı tarzında retrosternal ağrı ve terleme ile ilçe devlet hastanesi acil servisine başvuruyor. Bilinen hipertansiyonu ve tip 2 diyabeti var.\n\nFizik muayene: KB 138/84 mmHg, nabız 92/dk, SpO₂ %96. Akciğer sesleri doğal, üfürüm yok.\n\nİlk tıbbi temasta çekilen EKG aşağıdadır (önceki EKG'si yok).",
+      "gorsel": {
+        "src": "/images/kardiyoloji/vaka/aks-vaka-1-ekg-1.svg",
+        "alt": "Şematik EKG, göğüs derivasyonları V1 ile V4. Sinüs ritmi. J noktasında izoelektrik düzeye göre ST: V1 0,5 mm yukarı, V2 1,5 mm yukarı, V3 2 mm yukarı, V4 1,5 mm yukarı. T dalgaları pozitif ve geniş.",
+        "aciklama": "Başvuru EKG'si (şematik; 25 mm/sn, 10 mm/mV)."
+      },
+      "soru": "Bu hastanın EKG'si ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": {
+        "A": "V2–V3'te ST yükselmesi eşiği ≥2,5 mm olduğundan STEMI ölçütü karşılanmamıştır; seri troponinle NSTE-AKS olarak izlenmelidir.",
+        "B": "ST sapması T dalgasının tepesinde ölçülür; bu ölçümle STEMI ölçütü karşılanır.",
+        "C": "Kadında V2–V3 eşiği yaştan bağımsız ≥1,5 mm, V4'te ≥1 mm'dir; komşu V2–V4 derivasyonlarında ölçüt karşılandığından tablo STEMI'dir.",
+        "D": "STEMI tanısı için ST yükselmesinin en az üç komşu derivasyonda bulunması gerekir.",
+        "E": "STEMI tanısı ancak troponin yüksekliği gösterildikten sonra konabilir."
+      },
+      "dogru": "C",
+      "aciklama_kisa": "ST yükselmesi J noktasında ölçülür. Kadında V2–V3 eşiği yaştan bağımsız ≥1,5 mm, diğer derivasyonlarda ≥1 mm; V2 (1,5 mm), V3 (2 mm) ve V4 (1,5 mm) komşu derivasyonlarda eşiği aşıyor: STEMI.",
+      "aciklama_detay": "STEMI'nin EKG ölçütü, J noktasında anatomik olarak komşu en az 2 derivasyonda yeni ST yükselmesidir. V2–V3 için eşik yaşa ve cinsiyete göre değişir: <40 yaş erkekte ≥2,5 mm (0,25 mV), ≥40 yaş erkekte ≥2,0 mm (0,2 mV), kadında yaştan bağımsız ≥1,5 mm (0,15 mV). Diğer tüm derivasyonlarda eşik ≥1,0 mm (0,1 mV).\n\nBu hastada V2'de 1,5 mm, V3'te 2 mm, V4'te 1,5 mm ST yükselmesi var: kadın eşiğiyle V2–V3 ölçütü karşılanıyor, V4 de ≥1 mm eşiğini aşıyor. V1'deki 0,5 mm yükselme eşiğin altında. Bulgu, transmural iskemiyi ve epikardiyal koroner arterin akut tam tıkanmasını düşündürür; acil reperfüzyon gerekir.",
+      "secenekAciklamalari": {
+        "A": "YANLIS — ≥2,5 mm eşiği yalnız 40 yaş altı ERKEK içindir. Kadında V2–V3 eşiği yaştan bağımsız ≥1,5 mm'dir.",
+        "B": "YANLIS — ST sapması J noktasında (QRS'in bittiği yerde) izoelektrik düzeye göre ölçülür; T dalgasının tepesi ölçüm noktası değildir.",
+        "C": "DOGRU — Kadında V2–V3 eşiği ≥1,5 mm, diğer derivasyonlarda ≥1 mm. V2–V4'te ölçüt komşu derivasyonlarda karşılanıyor.",
+        "D": "YANLIS — Ölçüt, anatomik olarak komşu en az İKİ derivasyondur.",
+        "E": "YANLIS — STEMI, EKG ölçütüyle tanımlanır ve acil reperfüzyon gerektirir; reperfüzyon kararı troponin sonucunu beklemez."
+      },
+      "sonraki_bilgi": "Hastaya STEMI tanısı konuyor. Başvurduğu hastanede PCI yapılamıyor."
+    },
+    {
+      "adim": 2,
+      "baslik": "Reperfüzyon Stratejisi",
+      "klinik_bilgi": "STEMI tanısı konmuştur. Semptom başlangıcından bu yana yaklaşık 1 saat geçmiştir.\n\nHastanede PCI imkânı yoktur. En yakın PCI merkezine transfer ve hazırlık süresi hesaba katıldığında tanıdan PCI'ye beklenen süre yaklaşık 150 dakikadır.\n\nFibrinolitik tedavi için kontrendikasyon saptanmamıştır.",
+      "soru": "Bu aşamada en uygun reperfüzyon yaklaşımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Fibrinoliz yapılmadan PCI merkezine transfer edilip primer PCI uygulanması",
+        "B": "Semptomun 12–48. saatleri arasında planlanacak rutin primer PCI",
+        "C": "NSTE-AKS akışına göre 24 saat içinde erken invaziv strateji",
+        "D": "Fibrinolitik kararı için iki saatlik troponin sonucunun beklenmesi",
+        "E": "Tanıdan sonraki ≤10 dakika içinde fibrinolitik bolus, ardından PCI merkezine sevk"
+      },
+      "dogru": "E",
+      "aciklama_kisa": "PCI'siz merkezde tanıdan PCI'ye beklenen süre 120 dakikayı aşıyorsa, semptomu <12 saat ve kontrendikasyonu olmayan hastaya fibrinoliz uygulanır. Hedef: tanıdan bolusa ≤10 dakika.",
+      "aciklama_detay": "Reperfüzyon stratejisi başvuru süresine ve merkezin PCI imkânına göre belirlenir. PCI merkezine doğrudan başvuruda tanı→tel geçişi hedefi ≤60 dakika, transfer edilen hastada ≤90 dakikadır; beklenen tanı→PCI gecikmesi >120 dakika ise fibrinoliz tercih edilir.\n\nBu hastada beklenen süre ~150 dakika, semptom süresi ~1 saat ve kontrendikasyon yok: fibrinolitik tedavi endikedir, STEMI tanısından bolusa hedef ≤10 dakikadır. Fibrinoliz sonrası hasta PCI merkezine sevk edilir: başarılı fibrinolizde (ST gerilemesi >%50) 2–24 saat içinde rutin koroner anjiyografi yapılır (farmako-invaziv strateji).",
+      "secenekAciklamalari": {
+        "A": "YANLIS — Beklenen tanı→PCI süresi 120 dakikayı aştığı için (≈150 dk) primer PCI için transfer, fibrinolize tercih edilmez.",
+        "B": "YANLIS — 12–48 saat penceresi GEÇ başvuran hasta içindir; bu hasta 1. saatinde.",
+        "C": "YANLIS — Hasta STEMI'dir; NSTE-AKS invaziv zamanlama akışı uygulanmaz.",
+        "D": "YANLIS — STEMI'de reperfüzyon kararı EKG'ye dayanır; troponin beklemek zaman kaybıdır.",
+        "E": "DOGRU — Beklenen gecikme >120 dk, semptom <12 saat, kontrendikasyon yok: fibrinoliz, tanıdan bolusa ≤10 dk; ardından PCI merkezine sevk."
+      },
+      "sonraki_bilgi": "Fibrinolitik bolus tanıdan 8 dakika sonra uygulanıyor. Hasta monitörize izleniyor."
+    },
+    {
+      "adim": 3,
+      "baslik": "Fibrinoliz Sonrası Değerlendirme",
+      "klinik_bilgi": "Fibrinolitik tedaviden 75 dakika sonra hastanın göğüs ağrısı azalmakla birlikte sürmektedir. KB 126/80 mmHg, nabız 88/dk.\n\nTekrarlanan EKG aşağıdadır. Başvuru EKG'sinde J noktasında ST yükselmesi V2 1,5 mm, V3 2 mm, V4 1,5 mm idi.",
+      "gorsel": {
+        "src": "/images/kardiyoloji/vaka/aks-vaka-1-ekg-2.svg",
+        "alt": "Şematik EKG, göğüs derivasyonları V1 ile V4, fibrinolitik tedaviden 75 dakika sonra. J noktasında ST: V1 0,5 mm yukarı, V2 1,2 mm yukarı, V3 1,6 mm yukarı, V4 1,2 mm yukarı. Başvuru kaydında V2 1,5, V3 2, V4 1,5 mm idi.",
+        "aciklama": "Fibrinolitikten 75 dakika sonra EKG (şematik; 25 mm/sn, 10 mm/mV)."
+      },
+      "soru": "Bu aşamada en uygun yaklaşım aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Derhal kurtarıcı (rescue) PCI için PCI merkezine sevk",
+        "B": "Fibrinoliz başarılı sayılarak 2–24 saat içinde rutin koroner anjiyografi planlanması",
+        "C": "ST gerilemesinin değerlendirilmesi için 24 saat EKG izlemi",
+        "D": "Semptom süresi kısa olduğundan medikal tedaviyle izlem ve taburculuk öncesi efor testi",
+        "E": "Tıkalı enfarkt arterine PCI'nin önerilmediğinin kabul edilip konservatif izlem"
+      },
+      "dogru": "A",
+      "aciklama_kisa": "Fibrinolitikten 60–90 dakika sonra ST gerilemesi %50'nin altında (V3: 2 → 1,6 mm, yaklaşık %20) ve ağrı sürüyor: fibrinoliz başarısız, derhal kurtarıcı PCI.",
+      "aciklama_detay": "Başarılı fibrinolizin ölçütü ST gerilemesinin >%50 olmasıdır; bu hastalar 2–24 saat içinde rutin koroner anjiyografiye gider. Fibrinolitik verildikten 60–90 dakika içinde ST gerilemesi <%50 kalırsa ya da hemodinamik veya elektriksel instabilite, kötüleşen iskemi veya süren göğüs ağrısı varsa derhal kurtarıcı PCI yapılmalıdır.\n\nBu hastada en yüksek yükselmenin olduğu V3'te ST 2 mm'den 1,6 mm'ye inmiş (yaklaşık %20 gerileme); V2 ve V4'te de gerileme %20 düzeyinde. Üstelik ağrı sürüyor. İki gerekçe de kurtarıcı PCI'yi gösterir.",
+      "secenekAciklamalari": {
+        "A": "DOGRU — 75. dakikada ST gerilemesi <%50 ve süren göğüs ağrısı: başarısız fibrinoliz → derhal kurtarıcı PCI.",
+        "B": "YANLIS — 2–24 saatlik rutin anjiyografi BAŞARILI fibrinoliz (ST gerilemesi >%50) içindir; bu hastada gerileme ~%20.",
+        "C": "YANLIS — Başarı 60–90. dakikada değerlendirilir; başarısız fibrinolizde beklemek kurtarıcı PCI'yi geciktirir.",
+        "D": "YANLIS — Süren iskemi varken medikal izlem ve efor testi uygun değildir; kurtarıcı PCI gerekir.",
+        "E": "YANLIS — 'Tıkalı arterine rutin PCI önerilmez' kuralı >48 saat geçmiş ve semptomu sürmeyen hasta içindir; bu hasta 3. saatinde ve ağrısı sürüyor."
+      }
+    }
+  ]
+}
