@@ -220,13 +220,18 @@
  "endokrinoloji/diabetes-mellitus-ana": [
   {
    "brans": "endokrinoloji",
-   "slug": "tirzepatid-genel-profil",
-   "baslik": "Tirzepatid: Genel Farmakolojik ve Klinik Profili"
+   "slug": "inkretin-tedaviler-ve-pankreas-kanseri-riski",
+   "baslik": "İnkretin Temelli Tedaviler ve Pankreas Kanseri Riski: Farmakoepidemiyolojik, Preklinik ve Klinik Kanıt Matrisi"
   },
   {
    "brans": "endokrinoloji",
    "slug": "on-hipofiz-hastaliklari-giris",
    "baslik": "Ön Hipofiz Hastalıklarına Giriş"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "tirzepatid-genel-profil",
+   "baslik": "Tirzepatid: Genel Farmakolojik ve Klinik Profili"
   },
   {
    "brans": "nefroloji",
@@ -235,11 +240,6 @@
   }
  ],
  "endokrinoloji/diyabet-farmakolojik-tedavi": [
-  {
-   "brans": "onkoloji",
-   "slug": "pankreas-kanseri-neden-inkretin",
-   "baslik": "İnkretin Temelli Tedaviler ve Pankreas Kanseri Riski: Farmakoepidemiyolojik, Preklinik ve Klinik Kanıt Matrisi"
-  },
   {
    "brans": "nefroloji",
    "slug": "polikistik-bobrek-metabolik-sendrom",
@@ -1059,6 +1059,23 @@
    "brans": "endokrinoloji",
    "slug": "erkek-hipogonadizmi",
    "baslik": "Erkek Hipogonadizmi: Tanı ve Tedavi"
+  }
+ ],
+ "endokrinoloji/inkretin-tedaviler-ve-pankreas-kanseri-riski": [
+  {
+   "brans": "endokrinoloji",
+   "slug": "tirzepatid-genel-profil",
+   "baslik": "Tirzepatid: Genel Farmakolojik ve Klinik Profili"
+  },
+  {
+   "brans": "onkoloji",
+   "slug": "pankreas-kanseri-neden-ilaç-vs",
+   "baslik": "Pankreas Duktal Adenokarsinomunda (PDAC) Farmakolojik, Çevresel ve Yaşam Tarzı Risk Faktörleri"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "diabetes-mellitus-ana",
+   "baslik": "Diabetes Mellitus"
   }
  ],
  "endokrinoloji/insulin-ve-diyabet-teknolojileri": [
@@ -2227,6 +2244,11 @@
   }
  ],
  "endokrinoloji/tirzepatid-genel-profil": [
+  {
+   "brans": "endokrinoloji",
+   "slug": "inkretin-tedaviler-ve-pankreas-kanseri-riski",
+   "baslik": "İnkretin Temelli Tedaviler ve Pankreas Kanseri Riski: Farmakoepidemiyolojik, Preklinik ve Klinik Kanıt Matrisi"
+  },
   {
    "brans": "endokrinoloji",
    "slug": "diabetes-mellitus-ana",
@@ -7813,23 +7835,23 @@
  "onkoloji/hepatosellular-karsinom-kapsamli-klinik-rehber": [
   {
    "brans": "onkoloji",
-   "slug": "febril-notropeni-konu",
-   "baslik": "Febril Nötropeni: Tanı, Risk Sınıflaması ve Ampirik Tedavi"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "kanser-agrisi-yonetimi",
-   "baslik": "Kanser Ağrısı Yönetimi"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "onkolojik-aciller",
-   "baslik": "Onkolojik Aciller"
-  },
-  {
-   "brans": "onkoloji",
    "slug": "pankreas-kanseri-ana-sayfa",
    "baslik": "Pankreas Kanseri"
+  },
+  {
+   "brans": "onkoloji",
+   "slug": "pankreas-kanseri-ileri-tedaviler",
+   "baslik": "Pankreas Duktal Adenokarsinomunda İleri Onkolojik Tedavi Protokolleri"
+  },
+  {
+   "brans": "onkoloji",
+   "slug": "pankreas-kanseri-kras-mutasyonu",
+   "baslik": "Pankreas Duktal Adenokarsinomunda (PDAC) KRAS Mutasyon Haritası ve Yeni Nesil İnhibitör Protokolleri"
+  },
+  {
+   "brans": "onkoloji",
+   "slug": "tumor-lizis-sendromu-kapsamli",
+   "baslik": "Tümör Lizis Sendromu (TLS) Kapsamlı Çalışma Ünitesi (Güncellenmiş)"
   }
  ],
  "onkoloji/kanser-agrisi-yonetimi": [
@@ -8078,31 +8100,9 @@
  ],
  "onkoloji/pankreas-kanseri-neden-ilaç-vs": [
   {
-   "brans": "onkoloji",
-   "slug": "pankreas-kanseri-diabetes",
-   "baslik": "Diabetes Mellitus ve Pankreas Duktal Adenokarsinomu (PDAC) Arasındaki Çift Yönlü Patofizyolojik İlişki"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "pankreas-kanseri-ileri-tedaviler",
-   "baslik": "Pankreas Duktal Adenokarsinomunda İleri Onkolojik Tedavi Protokolleri"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "pankreas-kanseri-smad4",
-   "baslik": "Pankreas Duktal Adenokarsinomunda SMAD4 (DPC4) Gen İnaktivasyonu"
-  },
-  {
-   "brans": "onkoloji",
-   "slug": "pankreas-kanseri-surveyans",
-   "baslik": "Yüksek Riskli Popülasyonlarda Pankreas Kanseri Tarama ve Sürveyans Protokolleri"
-  }
- ],
- "onkoloji/pankreas-kanseri-neden-inkretin": [
-  {
    "brans": "endokrinoloji",
-   "slug": "diyabet-farmakolojik-tedavi",
-   "baslik": "Diyabet Farmakoterapisi: OAD ve Yeni Nesil Ajanlar"
+   "slug": "inkretin-tedaviler-ve-pankreas-kanseri-riski",
+   "baslik": "İnkretin Temelli Tedaviler ve Pankreas Kanseri Riski: Farmakoepidemiyolojik, Preklinik ve Klinik Kanıt Matrisi"
   }
  ],
  "onkoloji/pankreas-kanseri-rna-asilar": [
@@ -8115,23 +8115,23 @@
  "onkoloji/pankreas-kanseri-setidegrasib-protokolu": [
   {
    "brans": "onkoloji",
-   "slug": "febril-notropeni-konu",
-   "baslik": "Febril Nötropeni: Tanı, Risk Sınıflaması ve Ampirik Tedavi"
+   "slug": "pankreas-kanseri-ana-sayfa",
+   "baslik": "Pankreas Kanseri"
   },
   {
    "brans": "onkoloji",
-   "slug": "kanser-agrisi-yonetimi",
-   "baslik": "Kanser Ağrısı Yönetimi"
+   "slug": "pankreas-kanseri-ileri-tedaviler",
+   "baslik": "Pankreas Duktal Adenokarsinomunda İleri Onkolojik Tedavi Protokolleri"
   },
   {
    "brans": "onkoloji",
-   "slug": "karaciger-kanserleri",
-   "baslik": "Karaciğer Kanserleri"
+   "slug": "tumor-lizis-sendromu-kapsamli",
+   "baslik": "Tümör Lizis Sendromu (TLS) Kapsamlı Çalışma Ünitesi (Güncellenmiş)"
   },
   {
    "brans": "onkoloji",
-   "slug": "onkolojik-aciller",
-   "baslik": "Onkolojik Aciller"
+   "slug": "akciger-kanseri-ana-sayfa",
+   "baslik": "Akciğer Kanseri Epidemiyolojisi, Tarama Protokolleri ve Klinik Semptomatoloji Rehberi - Bölüm 1"
   }
  ],
  "onkoloji/pankreas-kanseri-smad4": [

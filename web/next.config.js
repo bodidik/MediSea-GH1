@@ -97,6 +97,7 @@ module.exports = {
   //    hiçbir sayfanın oluşturulma biçimine dokunmaz.
   async redirects() {
     return [
+      { source: '/topics/onkoloji/pankreas-kanseri-neden-inkretin', destination: '/topics/endokrinoloji/inkretin-tedaviler-ve-pankreas-kanseri-riski', permanent: true },
       { source: '/topics/hematoloji/hodgkin-lenfoma', destination: '/topics/hematoloji/hodgkin', permanent: true },
       { source: '/topics/hematoloji/nhl', destination: '/topics/hematoloji/nhl-genel', permanent: true },
       { source: '/topics/hematoloji/burkitt-lenfoma', destination: '/topics/hematoloji/burkitt', permanent: true },

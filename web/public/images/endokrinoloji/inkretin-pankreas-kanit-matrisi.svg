@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İnkretin temelli tedaviler ve pankreas kanseri: sınıf sınıf kanıt matrisi</title>
+<desc id="d">Her sınıf için endişe sinyali ile geniş klinik veri karşılaştırılır. GLP-1 reseptör agonistleri: hayvan modellerinde pankreatik enflamasyon, lipaz artışı ve kolumnar hücre atipisi, eksenatid ve liraglutidde yüksek pankreatit oranları, bazı farmakovijilans veritabanlarında insüline göre risk sinyali; buna karşılık Wang ve arkadaşlarının 15 yıllık kohortunda insüline göre daha düşük insidans, Sun ve arkadaşları (65.328 hasta) OR 0,78, Dankner ve arkadaşları (33.370 hasta) HR 0,50, artış yok. DPP-4 inhibitörleri: Elashoff ve arkadaşları (1.863 hasta) advers olay veritabanında sinyal artışı; Wang ve arkadaşları (344.550 hasta) ve Shah ve arkadaşları (5.359 hasta) olumsuz etki saptamadı. Tirzepatid: pankreatit yoluyla teorik endişe ve yaklaşık 20 yıllık latent dönem nedeniyle uzun dönem verisi için erken; RCT meta-analizlerinde genel kanser riski anlamlı değişmedi. Sonuç: risk artışı geniş klinik veride doğrulanmadı; bireysel değerlendirme ve pazarlama sonrası izlem sürer.</desc>
+<!-- 12 sn, tek seferlik; son kare = statik şema. Hareket azaltmada animasyon çalışmaz. Kaynak: sayfanın 1–3. bölümleri -->
+<style>
+.a{animation-duration:12s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both;transform-box:fill-box;transform-origin:center}
+.s0{animation-name:s0}@keyframes s0{0%{opacity:0}6%,100%{opacity:1}}
+.l1{animation-name:l1}@keyframes l1{0%,8%{opacity:0;transform:translateX(-12px)}16%,100%{opacity:1;transform:none}}
+.r1{animation-name:r1}@keyframes r1{0%,18%{opacity:0;transform:translateX(12px)}26%,100%{opacity:1;transform:none}}
+.l2{animation-name:l2}@keyframes l2{0%,30%{opacity:0;transform:translateX(-12px)}38%,100%{opacity:1;transform:none}}
+.r2{animation-name:r2}@keyframes r2{0%,40%{opacity:0;transform:translateX(12px)}48%,100%{opacity:1;transform:none}}
+.l3{animation-name:l3}@keyframes l3{0%,52%{opacity:0;transform:translateX(-12px)}60%,100%{opacity:1;transform:none}}
+.r3{animation-name:r3}@keyframes r3{0%,62%{opacity:0;transform:translateX(12px)}70%,100%{opacity:1;transform:none}}
+.s8{animation-name:s8}@keyframes s8{0%,76%{opacity:0;transform:translateY(7px)}86%,100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.a{animation:none}}
+</style>
+<rect width="640" height="640" fill="#ffffff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="800" fill="#1e293b">Sinyal mi, risk mi? Sınıf sınıf kanıt</text>
+<g class="a s0">
+  <rect x="130" y="46" width="240" height="28" rx="6" fill="#fef3c7"/><text x="250" y="65" text-anchor="middle" font-size="12" font-weight="800" fill="#92400e">⚠ Endişe sinyali</text>
+  <rect x="380" y="46" width="240" height="28" rx="6" fill="#d1fae5"/><text x="500" y="65" text-anchor="middle" font-size="12" font-weight="800" fill="#065f46">✓ Geniş klinik veri</text>
+</g>
+
+<!-- GLP-1RA -->
+<g class="a s0"><rect x="20" y="84" width="102" height="150" rx="10" fill="#1e3a8a"/><text x="71" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">GLP-1RA</text><text x="71" y="172" text-anchor="middle" font-size="10" fill="#bfdbfe">eksenatid · liraglutid</text><text x="71" y="186" text-anchor="middle" font-size="10" fill="#bfdbfe">semaglutid</text></g>
+<g class="a l1"><rect x="130" y="84" width="240" height="150" rx="10" fill="#fffbeb" stroke="#d97706"/>
+  <text x="142" y="106" font-size="11" fill="#78350f">• Hayvan: pankreatit, lipaz ↑,</text>
+  <text x="152" y="122" font-size="11" fill="#78350f">kolumnar hücre atipisi</text>
+  <text x="142" y="146" font-size="11" fill="#78350f">• Eksenatid/liraglutid:</text>
+  <text x="152" y="162" font-size="11" fill="#78350f">yüksek pankreatit oranı</text>
+  <text x="142" y="186" font-size="11" fill="#78350f">• Farmakovijilans: insüline</text>
+  <text x="152" y="202" font-size="11" fill="#78350f">göre risk sinyali</text></g>
+<g class="a r1"><rect x="380" y="84" width="240" height="150" rx="10" fill="#ecfdf5" stroke="#059669"/>
+  <text x="392" y="106" font-size="11" fill="#064e3b">• Wang, 15 yıl: insüline göre</text>
+  <text x="402" y="122" font-size="11" fill="#064e3b">insidans DAHA DÜŞÜK</text>
+  <text x="392" y="146" font-size="11" fill="#064e3b">• Sun, n=65.328:</text>
+  <text x="402" y="162" font-size="11" font-weight="800" fill="#064e3b">OR 0,78 — artış yok</text>
+  <text x="392" y="186" font-size="11" fill="#064e3b">• Dankner, n=33.370:</text>
+  <text x="402" y="202" font-size="11" font-weight="800" fill="#064e3b">HR 0,50 — artış yok</text></g>
+
+<!-- DPP-4i -->
+<g class="a s0"><rect x="20" y="246" width="102" height="120" rx="10" fill="#4c1d95"/><text x="71" y="302" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">DPP-4i</text><text x="71" y="320" text-anchor="middle" font-size="10" fill="#ddd6fe">CD26</text></g>
+<g class="a l2"><rect x="130" y="246" width="240" height="120" rx="10" fill="#fffbeb" stroke="#d97706">
+  </rect><text x="142" y="270" font-size="11" fill="#78350f">• Elashoff, n=1.863:</text>
+  <text x="152" y="286" font-size="11" fill="#78350f">advers olay veritabanında</text>
+  <text x="152" y="302" font-size="11" fill="#78350f">sinyal artışı (retrospektif)</text>
+  <text x="142" y="330" font-size="11" fill="#78350f">• Pankreas dokusunda CD26</text>
+  <text x="152" y="346" font-size="11" fill="#78350f">minimal → sağkalım faydası yok</text></g>
+<g class="a r2"><rect x="380" y="246" width="240" height="120" rx="10" fill="#ecfdf5" stroke="#059669"/>
+  <text x="392" y="270" font-size="11" fill="#064e3b">• Wang, n=344.550:</text>
+  <text x="402" y="286" font-size="11" font-weight="800" fill="#064e3b">olumsuz etki yok</text>
+  <text x="392" y="314" font-size="11" fill="#064e3b">• Shah, n=5.359:</text>
+  <text x="402" y="330" font-size="11" font-weight="800" fill="#064e3b">gelişim ve sağkalımda</text>
+  <text x="402" y="346" font-size="11" font-weight="800" fill="#064e3b">anlamlı olumsuz etki yok</text></g>
+
+<!-- Tirzepatid -->
+<g class="a s0"><rect x="20" y="378" width="102" height="120" rx="10" fill="#9a3412"/><text x="71" y="432" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">Tirzepatid</text><text x="71" y="450" text-anchor="middle" font-size="10" fill="#fed7aa">GIP/GLP-1</text></g>
+<g class="a l3"><rect x="130" y="378" width="240" height="120" rx="10" fill="#fffbeb" stroke="#d97706"/>
+  <text x="142" y="402" font-size="11" fill="#78350f">• GLP-1R uyarımı → subklinik</text>
+  <text x="152" y="418" font-size="11" fill="#78350f">pankreatit (teorik endişe)</text>
+  <text x="142" y="446" font-size="11" fill="#78350f">• PDAC için ~20 yıl latent dönem</text>
+  <text x="152" y="462" font-size="11" font-weight="800" fill="#78350f">→ uzun dönem için ERKEN</text></g>
+<g class="a r3"><rect x="380" y="378" width="240" height="120" rx="10" fill="#ecfdf5" stroke="#059669"/>
+  <text x="392" y="410" font-size="11" fill="#064e3b">• RCT meta-analizleri:</text>
+  <text x="402" y="426" font-size="11" font-weight="800" fill="#064e3b">genel kanser riski</text>
+  <text x="402" y="442" font-size="11" font-weight="800" fill="#064e3b">anlamlı değişmedi</text></g>
+
+<g class="a s8">
+  <rect x="20" y="514" width="600" height="110" rx="12" fill="#0f172a"/>
+  <text x="320" y="542" text-anchor="middle" font-size="14" font-weight="800" fill="#7dd3fc">Bugünkü tablo</text>
+  <text x="320" y="566" text-anchor="middle" font-size="12" fill="#e2e8f0">Veritabanı sinyalleri geniş kohort ve RCT'lerde DOĞRULANMADI</text>
+  <text x="320" y="588" text-anchor="middle" font-size="12" fill="#e2e8f0">İhtiyat: pankreatit · ailesel pankreas kanseri · medüller tiroid kanseri öyküsü</text>
+  <text x="320" y="610" text-anchor="middle" font-size="12" fill="#e2e8f0">Bireysel değerlendirme + pazarlama sonrası izlem (FDA, EMA)</text>
+</g>
+</svg>

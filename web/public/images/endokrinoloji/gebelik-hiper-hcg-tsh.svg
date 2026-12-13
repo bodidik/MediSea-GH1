@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" width="640" height="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Gebelikte hCG ile TSH'ın ayna seyri ve hipertiroidinin iki ana nedeni</title>
+<desc id="d">hCG gebeliğin 10–12. haftalarında zirve yapar. hCG'nin beta alt birimi TSH'ın beta alt birimine yapısal olarak benzediği için hCG tiroidi zayıfça uyarır: TSH baskılanır, sT4 ve T3 geçici artar (gestasyonel tirotoksikoz). 14–18. haftalarda hCG düşünce tablo normale döner. Gebelikte hipertiroidinin en sık nedeni Graves hastalığıdır; ikinci en sık neden gestasyonel geçici tirotoksikoz, hiperemezis gravidarum ve trofoblastik hastalıklara bağlı hCG aracılı hipertiroidizmdir. Hiperemezis gravidarumda hCG ve östradiol normal gebelere göre çok daha yüksektir; sT4 hafif artar. Eğriler nitel çizilmiştir, ölçekli değildir.</desc>
+<!-- 12 sn, tek seferlik; son kare = statik şema. Hareket azaltmada animasyon çalışmaz. Kaynak: sayfanın 1. bölümü (TEMD 2025) -->
+<style>
+.a{animation-duration:12s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.f0{animation-name:f0}@keyframes f0{0%{opacity:0}6%,100%{opacity:1}}
+.d1{stroke-dasharray:700;animation-name:d1}@keyframes d1{0%,6%{stroke-dashoffset:700}34%,100%{stroke-dashoffset:0}}
+.f2{animation-name:f2}@keyframes f2{0%,26%{opacity:0}32%,100%{opacity:1}}
+.d3{stroke-dasharray:700;animation-name:d3}@keyframes d3{0%,34%{stroke-dashoffset:700}58%,100%{stroke-dashoffset:0}}
+.f4{animation-name:f4}@keyframes f4{0%,50%{opacity:0}56%,100%{opacity:1}}
+.f5{animation-name:f5}@keyframes f5{0%,60%{opacity:0}68%,100%{opacity:1}}
+.f6{animation-name:f6}@keyframes f6{0%,72%{opacity:0}82%,100%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.a{animation:none}}
+</style>
+<rect width="640" height="600" fill="#ffffff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="800" fill="#1e293b">hCG yükselir, TSH ayna gibi iner</text>
+<text x="320" y="50" text-anchor="middle" font-size="12" fill="#475569">β-hCG ile β-TSH yapısal homolog → hCG tiroidi zayıfça uyarır</text>
+
+<g class="a f0">
+  <rect x="291" y="70" width="44" height="200" fill="#fef3c7"/>
+  <text x="313" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">zirve</text>
+  <text x="313" y="97" text-anchor="middle" font-size="10" fill="#92400e">10–12. hf</text>
+  <rect x="379" y="70" width="88" height="200" fill="#dcfce7"/>
+  <text x="423" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#166534">normale dönüş</text>
+  <text x="423" y="97" text-anchor="middle" font-size="10" fill="#166534">14–18. hf</text>
+  <line x1="70" y1="270" x2="600" y2="270" stroke="#334155" stroke-width="1.5"/>
+  <line x1="70" y1="70" x2="70" y2="270" stroke="#334155" stroke-width="1.5"/>
+  <g font-size="11" fill="#475569" text-anchor="middle">
+    <text x="70" y="287">0</text><text x="158" y="287">4</text><text x="247" y="287">8</text>
+    <text x="335" y="287">12</text><text x="423" y="287">16</text><text x="512" y="287">20</text><text x="600" y="287">24</text>
+  </g>
+  <text x="335" y="305" text-anchor="middle" font-size="11" fill="#475569">gebelik haftası</text>
+  <text x="60" y="170" text-anchor="middle" font-size="10" fill="#64748b" transform="rotate(-90 60 170)">göreli düzey (ölçeksiz)</text>
+</g>
+
+<path class="a d1" d="M 80 255 C 170 250, 230 112, 305 106 C 330 104, 340 110, 350 118 C 395 170, 430 212, 470 220 L 600 224" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round"/>
+<g class="a f2"><rect x="476" y="196" width="50" height="20" rx="4" fill="#7c3aed"/><text x="501" y="210" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">hCG</text></g>
+
+<path class="a d3" d="M 80 160 C 190 162, 240 236, 313 240 C 355 242, 410 176, 470 164 L 600 162" fill="none" stroke="#0369a1" stroke-width="4" stroke-dasharray="700" stroke-linecap="round"/>
+<g class="a f4"><rect x="540" y="136" width="50" height="20" rx="4" fill="#0369a1"/><text x="565" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">TSH</text>
+  <text x="313" y="258" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">TSH baskılı · sT4/T3 geçici ↑</text></g>
+
+<g class="a f5">
+  <text x="320" y="340" text-anchor="middle" font-size="14" font-weight="800" fill="#1e293b">Gebelikte hipertiroidi: iki ana neden</text>
+  <rect x="30" y="356" width="280" height="150" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="170" y="380" text-anchor="middle" font-size="14" font-weight="800" fill="#9f1239">1. Graves hastalığı</text>
+  <text x="170" y="400" text-anchor="middle" font-size="12" fill="#9f1239">EN SIK neden</text>
+  <text x="170" y="428" text-anchor="middle" font-size="12" fill="#881337">Otoimmün · TRAb pozitif</text>
+  <text x="170" y="448" text-anchor="middle" font-size="12" fill="#881337">hCG düşünce geçmez</text>
+  <text x="170" y="476" text-anchor="middle" font-size="11" fill="#881337">Ayırıcı tanı → 2. bölüm</text>
+  <rect x="330" y="356" width="280" height="150" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="470" y="380" text-anchor="middle" font-size="14" font-weight="800" fill="#5b21b6">2. hCG aracılı</text>
+  <text x="470" y="400" text-anchor="middle" font-size="12" fill="#5b21b6">ikinci sık neden</text>
+  <text x="470" y="426" text-anchor="middle" font-size="12" fill="#4c1d95">• Gestasyonel geçici tirotoksikoz</text>
+  <text x="470" y="446" text-anchor="middle" font-size="12" fill="#4c1d95">• Hiperemezis gravidarum</text>
+  <text x="470" y="466" text-anchor="middle" font-size="12" fill="#4c1d95">• Trofoblastik hastalık</text>
+  <text x="470" y="490" text-anchor="middle" font-size="11" fill="#4c1d95">14–18. haftada kendiliğinden geriler</text>
+</g>
+
+<g class="a f6">
+  <rect x="30" y="522" width="580" height="62" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="320" y="545" text-anchor="middle" font-size="13" font-weight="800" fill="#9a3412">Hiperemezis gravidarum</text>
+  <text x="320" y="566" text-anchor="middle" font-size="12" fill="#7c2d12">Şiddetli bulantı-kusma + kilo kaybı · hCG ve östradiol çok yüksek · sT4 hafif ↑</text>
+</g>
+</svg>
