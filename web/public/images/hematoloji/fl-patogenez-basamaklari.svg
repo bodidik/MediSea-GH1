@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Foliküler lenfomanın basamaklı patogenezi: t(14;18)'den transformasyona</title>
+<desc id="d">Translokasyon kemik iliğinde B hücre gelişiminin erken evresinde, V(D)J rekombinasyonundaki bir hatayla oluşur ve BCL2 genini immünoglobulin ağır zincir (IGH) geniyle yan yana getirir. Foliküler lenfomaların yaklaşık yüzde 85'inde t(14;18)(q32;q21) vardır; daha seyrek olarak BCL2 kappa (t(2;18)) ya da lambda (t(18;22)) zinciri genleriyle birleşir. Sonuçta BCL2 proteini artar ve programlı hücre ölümü engellenir. Ancak t(14;18) tek başına lenfoma için yeterli değildir: kromatini düzenleyen genlerde (KMT2D, CREBBP, EZH2) mutasyonlar ve tümör mikroçevresiyle etkileşim gerekir. Sonuçta germinal merkez B hücrelerinden (sentrosit, sentroblast) oluşan, CD20, CD10, BCL6 ve BCL2 pozitif, CD5 ve CD23 negatif indolen bir lenfoma ortaya çıkar. Yılda yüzde 1-3 olguda agresif lenfomaya transformasyon görülür; 6q23-26 ya da 17p kırıkları (TP53) daha kısa transformasyon süresiyle ilişkilidir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tek vuruş yetmez: foliküler lenfoma basamak basamak</text>
+<text x="20" y="54" font-size="12" font-weight="800" fill="#334155">1. vuruş — kemik iliği, erken B hücresi, V(D)J hatası</text>
+<g font-size="12" font-weight="800" text-anchor="middle">
+<rect x="20" y="64" width="140" height="34" fill="#dbeafe" stroke="#2563eb"/><text x="90" y="86" fill="#1e3a8a">IGH (14q32)</text>
+<rect x="160" y="64" width="110" height="34" fill="#fecaca" stroke="#dc2626"/><text x="215" y="86" fill="#7f1d1d">BCL2 (18q21)</text>
+</g>
+<text x="284" y="78" font-size="11.5" fill="#334155">t(14;18): ~%85</text>
+<text x="284" y="94" font-size="11.5" fill="#334155">seyrek: t(2;18) kappa · t(18;22) lambda</text>
+<path d="M145 98 L145 124" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="126" width="290" height="58" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="34" y="148" font-size="12.5" font-weight="800" fill="#7f1d1d">BCL2 proteini güçlü artar</text>
+<text x="34" y="168" font-size="11.5" fill="#7f1d1d">→ programlı hücre ölümü (apoptoz) engellenir</text>
+<rect x="330" y="126" width="290" height="58" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+<text x="344" y="148" font-size="12" font-weight="800" fill="#1e293b">Ama yeterli değil</text>
+<text x="344" y="168" font-size="11.5" fill="#1e293b">t(14;18) FL'ye özgü de değil</text>
+<path d="M165 184 L165 210" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="20" y="226" font-size="12" font-weight="800" fill="#334155">Ek vuruşlar</text>
+<rect x="20" y="234" width="290" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="34" y="256" font-size="12" font-weight="800" fill="#4c1d95">Kromatin düzenleyici mutasyonlar</text>
+<text x="34" y="276" font-size="11.5" fill="#4c1d95">KMT2D · CREBBP · EZH2 ve diğerleri</text>
+<rect x="330" y="234" width="290" height="58" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="344" y="256" font-size="12" font-weight="800" fill="#064e3b">Tümör mikroçevresi</text>
+<text x="344" y="276" font-size="11.5" fill="#064e3b">bağışıklık yanıtı davranışı ve sonucu etkiler</text>
+<path d="M165 292 L280 316" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 292 L360 316" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="120" y="318" width="400" height="46" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="320" y="338" text-anchor="middle" font-size="12.5" font-weight="800" fill="#78350f">İndolen FL: germinal merkez B hücresi</text>
+<text x="320" y="355" text-anchor="middle" font-size="11.5" fill="#78350f">CD20+ CD10+ BCL6+ BCL2+ · CD5− CD23−</text>
+<path d="M320 364 L320 384" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="120" y="386" width="400" height="28" rx="8" fill="#dc2626"/>
+<text x="320" y="405" text-anchor="middle" font-size="11.5" font-weight="800" fill="#fff">Transformasyon yılda %1–3 · 17p (TP53) ve 6q kırıkları hızlandırır</text>
+</svg>

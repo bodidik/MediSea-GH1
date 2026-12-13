@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Foliküler lenfomada antikor ve T hücre yönlendirici tedavilerin çalışma biçimi</title>
+<desc id="d">Foliküler lenfoma hücresi CD20 taşır. Anti-CD20 antikorlar (rituksimab, obinutuzumab) tek başına ya da kemoterapi veya lenalidomidle birlikte kullanılır. CD20×CD3 bispesifik antikorlar (mosunetuzumab, epkoritamab, odronextamab) bir kolla lenfoma hücresindeki CD20'ye, öbür kolla T hücresindeki CD3'e bağlanarak T hücresini tümöre yönlendirir; en sık yan etki yüzde 44-66 sitokin salınım sendromudur. CAR-T tedavisinde hastanın kendi T hücresi tümörü tanıyacak biçimde değiştirilir; son 6-12 ayda bendamustin maruziyeti ve T hücre tükenmesi etkinliği azaltabilir. T hücre yönlendirici tedaviler çoklu nüks ve erken başarısızlıkta seçenektir.</desc>
+<rect width="640" height="380" fill="#fff"/>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Antikor, bispesifik, CAR-T: bağışıklığı tümöre yöneltmek</text>
+<circle cx="150" cy="170" r="88" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="150" y="166" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">FL hücresi</text>
+<text x="150" y="184" text-anchor="middle" font-size="11" fill="#78350f">BCL2+ CD10+</text>
+<g fill="#2563eb">
+<rect x="232" y="100" width="14" height="22" rx="3"/><rect x="236" y="214" width="14" height="22" rx="3"/><rect x="140" y="76" width="22" height="14" rx="3"/><rect x="60" y="160" width="14" height="22" rx="3"/>
+</g>
+<text x="200" y="76" font-size="11.5" font-weight="800" fill="#1e3a8a">CD20</text>
+<rect x="270" y="56" width="350" height="78" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="284" y="78" font-size="12.5" font-weight="800" fill="#1e3a8a">1. Anti-CD20 antikor</text>
+<text x="284" y="98" font-size="11.5" fill="#1e3a8a">rituksimab · obinutuzumab</text>
+<text x="284" y="116" font-size="11.5" fill="#1e3a8a">tek ajan ya da kemoterapi / lenalidomidle</text>
+<path d="M270 112 L248 112" stroke="#2563eb" stroke-width="3"/>
+<rect x="270" y="146" width="350" height="96" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="284" y="168" font-size="12.5" font-weight="800" fill="#4c1d95">2. CD20×CD3 bispesifik antikor</text>
+<text x="284" y="188" font-size="11.5" fill="#4c1d95">mosunetuzumab · epkoritamab · odronextamab</text>
+<text x="284" y="206" font-size="11.5" fill="#4c1d95">bir kol CD20'ye, öbürü T hücresinde CD3'e</text>
+<text x="284" y="224" font-size="11.5" fill="#4c1d95">→ T hücresi tümöre yönlenir</text>
+<path d="M270 226 L252 226" stroke="#7c3aed" stroke-width="3"/>
+<rect x="270" y="254" width="350" height="78" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="284" y="276" font-size="12.5" font-weight="800" fill="#064e3b">3. CAR-T</text>
+<text x="284" y="296" font-size="11.5" fill="#064e3b">hastanın T hücresi tümörü tanıyacak biçimde değişir</text>
+<text x="284" y="314" font-size="11.5" fill="#064e3b">yakın bendamustin, T hücre tükenmesi → etki ↓</text>
+<rect x="20" y="276" width="230" height="90" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="34" y="298" font-size="12" font-weight="800" fill="#7f1d1d">T hücre yönlendiricilerin</text>
+<text x="34" y="316" font-size="12" font-weight="800" fill="#7f1d1d">bedeli</text>
+<text x="34" y="336" font-size="11.5" fill="#7f1d1d">sitokin salınım sendromu</text>
+<text x="34" y="354" font-size="11.5" fill="#7f1d1d">bispesifikte %44–66</text>
+</svg>
