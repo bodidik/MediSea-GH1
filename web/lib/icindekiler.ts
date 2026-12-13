@@ -32,6 +32,8 @@ export type TocKonu = {
   amiral?: string;
   /** Bütün torunlardaki amiral sayfaların tarihleri. */
   amiralAlt: string[];
+  /** Teğmen sayfasıysa güncelleme tarihi (ISO) — amiralden ayrı, kendi rozetiyle. */
+  tegmen?: string;
   /** Doğrudan çocuklar (birincil ebeveyni bu konu olanlar). */
   cocuklar: TocKonu[];
   /** Bütün torunlar dahil alt konu sayısı. */
@@ -43,6 +45,8 @@ export type TocBolum = {
   /** Gerçek konu slug'ı; sanal bölümde null (bağlantı yok). */
   slug: string | null;
   baslik: string;
+  /** Bölümün kendisi teğmen ise tarihi. */
+  tegmen?: string;
   /** Bölümün kendisi amiral ise tarihi (sanal bölümde yok). */
   amiral?: string;
   cocuklar: TocKonu[];
@@ -51,7 +55,7 @@ export type TocBolum = {
 
 export type TocKisim = { no: number; baslik: string; bolumler: TocBolum[] };
 
-export type DuzKonu = { slug: string; baslik: string; yol: string; amiral?: string };
+export type DuzKonu = { slug: string; baslik: string; yol: string; amiral?: string; tegmen?: string };
 
 export type Icindekiler = {
   kisimlar: TocKisim[];
@@ -61,7 +65,7 @@ export type Icindekiler = {
   duz: DuzKonu[];
 };
 
-type Ham = { slug: string; baslik: string; order: number; ebeveynler: string[]; gizli: boolean; amiral?: string };
+type Ham = { slug: string; baslik: string; order: number; ebeveynler: string[]; gizli: boolean; amiral?: string; tegmen?: string };
 
 type DuzenGirdisi = {
   kisimlar: { baslik: string; bolumler: string[] }[];
@@ -88,6 +92,7 @@ function konulariOku(brans: string): Ham[] {
         ebeveynler: [],
         gizli: veri.meta?.hidden === true,
         amiral: veri.meta?.nisan === "amiral" ? isoTarih(veri.meta?.updatedAt) : undefined,
+        tegmen: veri.meta?.nisan === "tegmen" ? isoTarih(veri.meta?.updatedAt) : undefined,
       });
     } catch {
       // bozuk dosya listeyi düşürmesin
@@ -136,6 +141,7 @@ export function bransIcindekiler(brans: string): Icindekiler {
           slug: c.slug,
           baslik: c.baslik,
           amiral: c.amiral,
+          tegmen: c.tegmen,
           amiralAlt: amiralTopla(cocuklar),
           cocuklar,
           altToplam: cocuklar.reduce((t, x) => t + 1 + x.altToplam, 0),
@@ -168,6 +174,7 @@ export function bransIcindekiler(brans: string): Icindekiler {
         slug: kimlik,
         baslik: gercek.baslik,
         amiral: gercek.amiral,
+        tegmen: gercek.tegmen,
         cocuklar,
         altToplam: cocuklar.reduce((t, x) => t + 1 + x.altToplam, 0),
       };
@@ -177,7 +184,7 @@ export function bransIcindekiler(brans: string): Icindekiler {
       kullanilan.add(kimlik);
       const cocuklar: TocKonu[] = grup.map((k) => {
         const alt = agac(k.slug, new Set([k.slug]));
-        return { slug: k.slug, baslik: k.baslik, amiral: k.amiral, amiralAlt: amiralTopla(alt), cocuklar: alt, altToplam: alt.reduce((t, x) => t + 1 + x.altToplam, 0) };
+        return { slug: k.slug, baslik: k.baslik, amiral: k.amiral, tegmen: k.tegmen, amiralAlt: amiralTopla(alt), cocuklar: alt, altToplam: alt.reduce((t, x) => t + 1 + x.altToplam, 0) };
       });
       return {
         slug: null,
@@ -224,13 +231,13 @@ export function bransIcindekiler(brans: string): Icindekiler {
   const duz: DuzKonu[] = [];
   const gez = (liste: TocKonu[], yol: string) => {
     for (const x of liste) {
-      duz.push({ slug: x.slug, baslik: x.baslik, yol, amiral: x.amiral });
+      duz.push({ slug: x.slug, baslik: x.baslik, yol, amiral: x.amiral, tegmen: x.tegmen });
       gez(x.cocuklar, yol);
     }
   };
   for (const k of kisimlar) {
     for (const b of k.bolumler) {
-      if (b.slug) duz.push({ slug: b.slug, baslik: b.baslik, yol: k.baslik });
+      if (b.slug) duz.push({ slug: b.slug, baslik: b.baslik, yol: k.baslik, amiral: b.amiral, tegmen: b.tegmen });
       gez(b.cocuklar, b.slug ? `${k.baslik} › ${b.baslik}` : k.baslik);
     }
   }

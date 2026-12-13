@@ -184,9 +184,9 @@ function AmiralSimgesi({ soluk, boy = "h-8 w-8" }: { soluk: boolean; boy?: strin
 }
 
 /** Teğmen — tek şeritli omuz işareti. */
-function TegmenSimgesi() {
+function TegmenSimgesi({ boy = "h-8 w-8" }: { boy?: string }) {
   return (
-    <svg aria-hidden="true" viewBox="0 0 32 32" className="h-8 w-8 shrink-0" fill="none">
+    <svg aria-hidden="true" viewBox="0 0 32 32" className={boy + " shrink-0"} fill="none">
       <circle cx="16" cy="16" r="15" fill="#0c4a6e" />
       <circle cx="16" cy="16" r="13" stroke="#7dd3fc" strokeWidth="1.5" />
       <path d="M16 8l1.3 2.7 3 .4-2.2 2 .5 2.9-2.6-1.4-2.6 1.4.5-2.9-2.2-2 3-.4z" fill="#fbbf24" />
@@ -205,5 +205,23 @@ function PasSimgesi() {
         <path d="M16 11.4v13M11.6 14.6h8.8M8.6 18.8c1.4 3.6 4.2 5.6 7.4 5.6s6-2 7.4-5.6" />
       </g>
     </svg>
+  );
+}
+
+/**
+ * İndeksteki TEĞMEN işareti — amiral rozetinden AYRI görünür: deniz mavisi
+ * zemin, tek şerit simgesi, "Teğmen" yazısı (amiral altın/amber). Aynı süre
+ * kuralı: bir yılı aşınca çizilmez.
+ */
+export function TegmenRutbe({ iso, sunucuAni }: { iso: string; sunucuAni: number }) {
+  const [simdi, setSimdi] = useState(sunucuAni);
+  useEffect(() => setSimdi(Date.now()), []);
+  const gun = gecenGun(iso, simdi);
+  if (gun === null || gun > NISAN_SURESI_GUN) return null;
+  return (
+    <span className="inline-flex shrink-0 items-center gap-1 self-center rounded-full border border-sky-300 bg-sky-50 py-0.5 pl-0.5 pr-1.5" title="Teğmen sayfası" aria-label="Teğmen sayfası" role="img">
+      <TegmenSimgesi boy="h-4 w-4" />
+      <span aria-hidden="true" className="text-[10px] font-black uppercase tracking-wider text-sky-900">Teğmen</span>
+    </span>
   );
 }
