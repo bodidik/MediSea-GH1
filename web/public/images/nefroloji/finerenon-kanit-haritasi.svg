@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Finerenonda neredeyiz? Hasta gruplarına göre kanıt haritası, Aralık 2026</title>
+<desc id="d">Hasta grubuna göre finerenon kanıtı. Kanıtlanmış, sert sonlanım: tip 2 diyabete bağlı KBH (FIDELIO-DKD ve FIGARO-DKD, 13.171 hasta; KDIGO 2024 öneri 2A); ejeksiyon fraksiyonu yüzde 40 ve üstü kalp yetersizliği (FINEARTS-HF, 6001 hasta, birincil bileşik oran oranı 0,84). Yeni sonuçlanan: diyabetsiz KBH (FIND-CKD, 1584 hasta, NEJM 2026; yıllık eGFR kaybı 0,7 mL/dk/1,73 m² daha yavaş, böbrek-kalp bileşiği HR 0,77). Vekil sonlanım, albüminüri: tip 1 diyabete bağlı KBH (FINE-ONE, 242 hasta, NEJM 2026; plaseboya göre UACR yüzde 25 daha fazla düştü); finerenon ile empagliflozinin birlikte başlanması (CONFIDENCE, NEJM 2025; UACR tek başına finerenona göre yüzde 29, tek başına empagliflozine göre yüzde 32 daha fazla düştü; birlikte kullanım hiperkalemiyi anlamlı azaltmadı). Sonucu henüz yayımlanmamış: KY ile yatan hasta (REDEFINE-HF, CONFIRMATION-HF), steroid MRA alamayan HFrEF (FINALITY-HF, tahmini bitiş Kasım 2027); ayrıca primer aldosteronizm, IgA nefropatisi ve böbrek nakli çalışmaları.</desc>
+<!-- 14 sn, tek seferlik; son kare = statik şema. Hareket azaltmada animasyon çalışmaz. Kaynak: Haq 2025 Tablo 2; Solomon 2024; Agarwal 2025, 2026; Heerspink 2026 (FINE-ONE, FIND-CKD); PubMed taraması 13 Ara 2026 -->
+<style>
+.a{animation-duration:14s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both;transform-box:fill-box;transform-origin:center}
+.s0{animation-name:s0}@keyframes s0{0%{opacity:0;transform:translateY(7px)}6%,100%{opacity:1;transform:none}}
+.r1{animation-name:r1}@keyframes r1{0%,8%{opacity:0;transform:translateX(-14px)}16%,100%{opacity:1;transform:none}}
+.r2{animation-name:r2}@keyframes r2{0%,16%{opacity:0;transform:translateX(-14px)}24%,100%{opacity:1;transform:none}}
+.r3{animation-name:r3}@keyframes r3{0%,28%{opacity:0;transform:translateX(-14px)}36%,100%{opacity:1;transform:none}}
+.r4{animation-name:r4}@keyframes r4{0%,38%{opacity:0;transform:translateX(-14px)}46%,100%{opacity:1;transform:none}}
+.r5{animation-name:r5}@keyframes r5{0%,48%{opacity:0;transform:translateX(-14px)}56%,100%{opacity:1;transform:none}}
+.r6{animation-name:r6}@keyframes r6{0%,60%{opacity:0;transform:translateX(-14px)}68%,100%{opacity:1;transform:none}}
+.r7{animation-name:r7}@keyframes r7{0%,70%{opacity:0;transform:translateX(-14px)}78%,100%{opacity:1;transform:none}}
+.s8{animation-name:s8}@keyframes s8{0%,80%{opacity:0;transform:translateY(7px)}90%,100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.a{animation:none}}
+</style>
+<rect width="640" height="760" fill="#ffffff"/>
+<text x="320" y="30" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Finerenonda neredeyiz?</text>
+<text x="320" y="50" text-anchor="middle" font-size="12" fill="#475569">Hasta grubuna göre kanıt · Aralık 2026</text>
+
+<g class="a s0" font-size="11" font-weight="700">
+  <rect x="20" y="64" width="14" height="14" rx="3" fill="#047857"/><text x="40" y="76" fill="#065f46">sert sonlanım kanıtlandı</text>
+  <rect x="190" y="64" width="14" height="14" rx="3" fill="#0284c7"/><text x="210" y="76" fill="#075985">yalnız albüminüri (vekil)</text>
+  <rect x="370" y="64" width="14" height="14" rx="3" fill="#94a3b8"/><text x="390" y="76" fill="#475569">sonuç henüz yayımlanmadı</text>
+</g>
+
+<!-- satırlar -->
+<g class="a r1">
+  <rect x="20" y="92" width="600" height="72" rx="10" fill="#ecfdf5" stroke="#047857"/><rect x="20" y="92" width="8" height="72" rx="4" fill="#047857"/>
+  <text x="40" y="114" font-size="14" font-weight="800" fill="#064e3b">Tip 2 diyabet + KBH</text>
+  <text x="40" y="134" font-size="11" fill="#065f46">FIDELIO-DKD + FIGARO-DKD · 13.171 hasta</text>
+  <text x="40" y="152" font-size="11" fill="#065f46">böbrek ve KV olay ↓</text>
+  <rect x="470" y="110" width="138" height="36" rx="18" fill="#047857"/><text x="539" y="133" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">KDIGO 2024 · 2A</text>
+</g>
+<g class="a r2">
+  <rect x="20" y="172" width="600" height="72" rx="10" fill="#ecfdf5" stroke="#047857"/><rect x="20" y="172" width="8" height="72" rx="4" fill="#047857"/>
+  <text x="40" y="194" font-size="14" font-weight="800" fill="#064e3b">Kalp yetersizliği, EF ≥%40</text>
+  <text x="40" y="214" font-size="11" fill="#065f46">FINEARTS-HF · 6001 hasta · NEJM 2024</text>
+  <text x="40" y="232" font-size="11" fill="#065f46">kötüleşen KY + KV ölüm: oran oranı 0,84 · KV ölüm tek başına farksız</text>
+  <rect x="510" y="190" width="98" height="36" rx="18" fill="#047857"/><text x="559" y="213" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">pozitif</text>
+</g>
+<g class="a r3">
+  <rect x="20" y="252" width="600" height="80" rx="10" fill="#ecfdf5" stroke="#047857"/><rect x="20" y="252" width="8" height="80" rx="4" fill="#047857"/>
+  <text x="40" y="274" font-size="14" font-weight="800" fill="#064e3b">Diyabetsiz KBH</text>
+  <rect x="190" y="262" width="56" height="18" rx="9" fill="#f59e0b"/><text x="218" y="275" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">YENİ</text>
+  <text x="40" y="294" font-size="11" fill="#065f46">FIND-CKD · 1584 hasta · NEJM Ağu 2026</text>
+  <text x="40" y="312" font-size="11" fill="#065f46">eGFR kaybı yılda 0,7 mL/dk daha yavaş · böbrek-kalp bileşiği HR 0,77</text>
+  <text x="40" y="326" font-size="10" font-style="italic" fill="#047857">(güven aralığı 0,60–0,99: sınırda)</text>
+  <rect x="490" y="274" width="118" height="36" rx="18" fill="#047857"/><text x="549" y="297" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">pozitif</text>
+</g>
+<g class="a r4">
+  <rect x="20" y="340" width="600" height="72" rx="10" fill="#f0f9ff" stroke="#0284c7"/><rect x="20" y="340" width="8" height="72" rx="4" fill="#0284c7"/>
+  <text x="40" y="362" font-size="14" font-weight="800" fill="#0c4a6e">Tip 1 diyabet + KBH</text>
+  <rect x="210" y="350" width="56" height="18" rx="9" fill="#f59e0b"/><text x="238" y="363" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">YENİ</text>
+  <text x="40" y="382" font-size="11" fill="#075985">FINE-ONE · 242 hasta · 6 ay · NEJM Mar 2026</text>
+  <text x="40" y="400" font-size="11" fill="#075985">UACR plaseboya göre %25 daha fazla ↓ · sert sonlanım yok</text>
+  <rect x="490" y="358" width="118" height="36" rx="18" fill="#0284c7"/><text x="549" y="381" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">albüminüri ↓</text>
+</g>
+<g class="a r5">
+  <rect x="20" y="420" width="600" height="80" rx="10" fill="#f0f9ff" stroke="#0284c7"/><rect x="20" y="420" width="8" height="80" rx="4" fill="#0284c7"/>
+  <text x="40" y="442" font-size="14" font-weight="800" fill="#0c4a6e">Finerenon + empagliflozin birlikte</text>
+  <text x="40" y="462" font-size="11" fill="#075985">CONFIDENCE · T2D + KBH · 180 gün · NEJM 2025</text>
+  <text x="40" y="480" font-size="11" fill="#075985">UACR: finerenona göre %29, empagliflozine göre %32 daha fazla ↓</text>
+  <text x="40" y="494" font-size="10" font-style="italic" fill="#b45309">empagliflozin eklemek hiperkalemiyi anlamlı azaltmadı</text>
+  <rect x="490" y="438" width="118" height="36" rx="18" fill="#0284c7"/><text x="549" y="461" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">albüminüri ↓</text>
+</g>
+<g class="a r6">
+  <rect x="20" y="508" width="600" height="72" rx="10" fill="#f8fafc" stroke="#94a3b8"/><rect x="20" y="508" width="8" height="72" rx="4" fill="#94a3b8"/>
+  <text x="40" y="530" font-size="14" font-weight="800" fill="#334155">KY ile yatan hasta</text>
+  <text x="40" y="550" font-size="11" fill="#475569">REDEFINE-HF (EF ≥%40, ~5200) · CONFIRMATION-HF</text>
+  <text x="40" y="568" font-size="11" fill="#475569">(finerenon + SGLT2i, tüm EF, ~1500)</text>
+  <rect x="490" y="526" width="118" height="36" rx="18" fill="#94a3b8"/><text x="549" y="549" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">bekleniyor</text>
+</g>
+<g class="a r7">
+  <rect x="20" y="588" width="600" height="72" rx="10" fill="#f8fafc" stroke="#94a3b8"/><rect x="20" y="588" width="8" height="72" rx="4" fill="#94a3b8"/>
+  <text x="40" y="610" font-size="14" font-weight="800" fill="#334155">HFrEF, steroid MRA alamayan</text>
+  <text x="40" y="630" font-size="11" fill="#475569">FINALITY-HF · ~2600 · tahmini bitiş Kas 2027</text>
+  <text x="40" y="648" font-size="11" fill="#475569">ayrıca: primer aldosteronizm · IgA nefropatisi · böbrek nakli</text>
+  <rect x="490" y="606" width="118" height="36" rx="18" fill="#94a3b8"/><text x="549" y="629" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">sürüyor</text>
+</g>
+
+<g class="a s8">
+  <rect x="20" y="672" width="600" height="72" rx="12" fill="#0f172a"/>
+  <text x="320" y="698" text-anchor="middle" font-size="13" font-weight="800" fill="#7dd3fc">Kural değişmedi, sınır genişliyor</text>
+  <text x="320" y="720" text-anchor="middle" font-size="12" fill="#e2e8f0">Kılavuz önerisi bu kaynaklarda hâlâ yalnız tip 2 diyabete bağlı KBH için</text>
+  <text x="320" y="736" text-anchor="middle" font-size="11" fill="#94a3b8">Yeni sonuçların rakamları yayın özetlerinden</text>
+</g>
+</svg>

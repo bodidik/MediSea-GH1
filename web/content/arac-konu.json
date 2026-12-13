@@ -1355,6 +1355,11 @@
     ],
     "hematoloji/trombositopenide-antikoagulasyon": [
       {
+        "slug": "chads-vasc",
+        "name": "CHA₂DS₂-VASc Skoru",
+        "eslesen": "CHA2DS2-VASc"
+      },
+      {
         "slug": "4t-hit",
         "name": "4T Skoru — HIT",
         "eslesen": "4T Skoru"
@@ -1846,6 +1851,25 @@
         "slug": "egfr",
         "name": "eGFR (CKD-EPI 2021)",
         "eslesen": "eGFR"
+      }
+    ],
+    "nefroloji/finerenon-neredeyiz": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      },
+      {
+        "slug": "hiperkalemi-tedavi",
+        "name": "Hiperkalemi Tedavisi",
+        "eslesen": "finerenon",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "hba1c-eag",
+        "name": "HbA1c → Ortalama Glukoz",
+        "eslesen": "diyabet",
+        "kaynak": "kavram"
       }
     ],
     "nefroloji/hiponatremi": [
@@ -5872,9 +5896,9 @@
         "kaynak": "kavram"
       },
       {
-        "yol": "nefroloji/farmakoloji-potasyum-tutucu-diuretikler",
-        "baslik": "MRA ve ENaC İnhibitörlerinin Karşılaştırmalı Analizi",
-        "eslesen": "MRA",
+        "yol": "nefroloji/finerenon-neredeyiz",
+        "baslik": "Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar",
+        "eslesen": "finerenon",
         "kaynak": "kavram"
       }
     ],
@@ -6396,6 +6420,11 @@
       {
         "yol": "kardiyoloji/aks-oac-antitrombotik-yonetim",
         "baslik": "AKS ve Oral Antikoagülan: Üçlü ve İkili Antitrombotik Tedavi",
+        "eslesen": "CHA2DS2-VASc"
+      },
+      {
+        "yol": "hematoloji/trombositopenide-antikoagulasyon",
+        "baslik": "Trombositopenik Hastada Antikoagülasyon: Eşikler, Doz Modifikasyonu ve Özel Senaryolar",
         "eslesen": "CHA2DS2-VASc"
       },
       {
@@ -7456,6 +7485,12 @@
       {
         "yol": "endokrinoloji/diyabet-farmakolojik-tedavi",
         "baslik": "Diyabet Farmakoterapisi: OAD ve Yeni Nesil Ajanlar",
+        "eslesen": "diyabet",
+        "kaynak": "kavram"
+      },
+      {
+        "yol": "nefroloji/finerenon-neredeyiz",
+        "baslik": "Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar",
         "eslesen": "diyabet",
         "kaynak": "kavram"
       },
@@ -9438,11 +9473,11 @@
     ]
   },
   "olcum": {
-    "konu": 494,
+    "konu": 495,
     "arac": 281,
-    "araciOlanKonu": 361,
+    "araciOlanKonu": 362,
     "konusuOlanArac": 181,
-    "bag": 786,
-    "kavramBag": 607
+    "bag": 790,
+    "kavramBag": 609
   }
 }

@@ -58,8 +58,8 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
-              <Link href="/topics/endokrinoloji/insulin-ve-diyabet-teknolojileri" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                İnsülin Tedavisi ve Modern Diyabet Teknolojileri
+              <Link href="/topics/nefroloji/finerenon-neredeyiz" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Finerenonda Neredeyiz? Tip 2 Diyabetin Ötesi: 2025–2026 Sonuçları ve Süren Çalışmalar
               </Link>
             </li>
           </ul>
