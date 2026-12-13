@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">SGLT2 inhibitörlerinin yan etki ve yararları üç mekanizmadan türer</title>
+<desc id="d">SGLT2 inhibitörünün yan etkileri ve pleiotropik etkilerinin çoğu birbirine bağlı üç mekanizmadan türetilir. Glukozüri: idrarda şeker artar, genital mantar enfeksiyonu artar; insülin düşer, glukagon artar, keton yapımı artar ve övglisemik DKA riski doğar. Natriürez ve ozmotik diürez: glomerül içi basınç düşer, başta küçük bir eGFR düşüşü olur, uzun vadede akut böbrek hasarı azalır; idrar hacmi ve sitrat artar, böbrek taşı azalır; hemokonsantrasyon olur. Böbrek içi oksijen kullanımının değişmesi: kortikomedüller bileşkede oksijenlenme düşer, HIF-2α uyarılır, eritropoietin salınır; hepsidin ve ferritin azalır; hematokrit yüzde 2-4 artar. Bunlar açıklama önerileridir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tek ilaç, üç kaynak: etkiler nereden geliyor?</text>
+<rect x="200" y="42" width="240" height="40" rx="10" fill="#0f172a"/>
+<text x="320" y="67" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">SGLT2 ⊣ (proksimal tübül)</text>
+<path d="M240 82 L110 112" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M320 82 L320 112" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M400 82 L530 112" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<g font-size="12.5" font-weight="800" text-anchor="middle">
+<rect x="20" y="114" width="190" height="36" rx="8" fill="#fef3c7" stroke="#d97706"/><text x="115" y="137" fill="#78350f">1. glukozüri</text>
+<rect x="225" y="114" width="190" height="36" rx="8" fill="#dbeafe" stroke="#2563eb"/><text x="320" y="137" fill="#1e3a8a">2. natriürez, diürez</text>
+<rect x="430" y="114" width="190" height="36" rx="8" fill="#ede9fe" stroke="#7c3aed"/><text x="525" y="137" fill="#4c1d95">3. böbrek içi O₂</text>
+</g>
+<g font-size="11.5">
+<rect x="20" y="160" width="190" height="196" rx="10" fill="#fffbeb" stroke="#d97706"/>
+<text x="32" y="182" fill="#78350f">idrarda şeker ↑</text>
+<text x="32" y="200" font-weight="800" fill="#7f1d1d">→ genital mantar ↑</text>
+<text x="32" y="218" fill="#78350f">(kadında %10–15)</text>
+<text x="32" y="246" fill="#78350f">insülin ↓, glukagon ↑</text>
+<text x="32" y="264" fill="#78350f">lipoliz → keton ↑</text>
+<text x="32" y="282" font-weight="800" fill="#7f1d1d">→ övglisemik DKA</text>
+<text x="32" y="300" fill="#78350f">0,7–1,6/1000 hasta-yılı</text>
+<rect x="225" y="160" width="190" height="196" rx="10" fill="#eff6ff" stroke="#2563eb"/>
+<text x="237" y="182" fill="#1e3a8a">glomerül içi basınç ↓</text>
+<text x="237" y="200" fill="#1e3a8a">→ başta küçük eGFR ↓</text>
+<text x="237" y="218" font-weight="800" fill="#064e3b">→ ABH riski ↓ (HR 0,64)</text>
+<text x="237" y="246" fill="#1e3a8a">idrar hacmi, sitrat ↑</text>
+<text x="237" y="264" font-weight="800" fill="#064e3b">→ böbrek taşı ↓ (OR 0,61)</text>
+<text x="237" y="292" fill="#1e3a8a">hemokonsantrasyon</text>
+<text x="237" y="310" fill="#1e3a8a">→ hematokrit ↑ (katkı)</text>
+<rect x="430" y="160" width="190" height="196" rx="10" fill="#f5f3ff" stroke="#7c3aed"/>
+<text x="442" y="182" fill="#4c1d95">kortikomedüller</text>
+<text x="442" y="200" fill="#4c1d95">bileşkede O₂ ↓</text>
+<text x="442" y="218" fill="#4c1d95">→ HIF-2α → EPO ↑</text>
+<text x="442" y="236" fill="#4c1d95">hepsidin, ferritin ↓</text>
+<text x="442" y="264" font-weight="800" fill="#7f1d1d">→ hematokrit +%2–4</text>
+<text x="442" y="282" fill="#4c1d95">belirgin eritrositoz</text>
+<text x="442" y="300" fill="#4c1d95">%2–19 (PV'yi dışla)</text>
+</g>
+<rect x="20" y="370" width="600" height="38" rx="8" fill="#f1f5f9" stroke="#64748b"/>
+<text x="34" y="394" font-size="11.5" fill="#1e293b">Kırmızı: artan risk · yeşil: azalan risk · mekanizmaların çoğu açıklama önerisidir</text>
+</svg>
