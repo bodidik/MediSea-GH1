@@ -109,7 +109,7 @@ export default function AmiralNisani({ iso, amiral, tegmen = false, sunucuAni }:
  * (askıdaki nişan listede övülmez). `alt`: satırın gizli alt sayfalarındaki
  * amiral sayısı ("+N" içinde kalan torunlar görünmüyordu).
  */
-export function AmiralRutbe({ isolar, alt = false, sunucuAni }: { isolar: string[]; alt?: boolean; sunucuAni: number }) {
+export function AmiralRutbe({ isolar, alt = false, tur = "amiral", sunucuAni }: { isolar: string[]; alt?: boolean; tur?: Rutbe; sunucuAni: number }) {
   const [simdi, setSimdi] = useState(sunucuAni);
   useEffect(() => setSimdi(Date.now()), []);
   const n = isolar.filter((iso) => {
@@ -117,17 +117,18 @@ export function AmiralRutbe({ isolar, alt = false, sunucuAni }: { isolar: string
     return gun !== null && gun <= NISAN_SURESI_GUN;
   }).length;
   if (!n) return null;
-  const ad = alt ? `${n} amiral alt sayfa` : "Amiral sayfası";
+  const r = RUTBE[tur];
+  const ad = alt ? `${n} ${r.ad} alt sayfa` : `${r.Ad} sayfası`;
   return (
-    <span className="inline-flex shrink-0 items-center gap-1 self-center rounded-full border border-amber-300 bg-amber-50 py-0.5 pl-0.5 pr-1.5" title={ad} aria-label={ad} role="img">
-      <AmiralSimgesi soluk={false} boy="h-4 w-4" />
-      <span aria-hidden="true" className="text-[10px] font-black uppercase tracking-wider text-amber-900">{alt ? `${n} amiral` : "Amiral"}</span>
+    <span className={`inline-flex shrink-0 items-center gap-1 self-center rounded-full border ${r.kap} py-0.5 pl-0.5 pr-1.5`} title={ad} aria-label={ad} role="img">
+      <RutbeSimgesi tur={tur} boy="h-4 w-4" />
+      <span aria-hidden="true" className={`text-[10px] font-black uppercase tracking-wider ${r.yazi}`}>{alt ? `${n} ${r.ad}` : r.Ad}</span>
     </span>
   );
 }
 
 /** İstatistik barı hücresi altında "⚓ 3 amiral" — süresi dolan sayılmaz, sıfırsa çizilmez. */
-export function AmiralSayi({ isolar, ad, sunucuAni }: { isolar: string[]; ad: string; sunucuAni: number }) {
+export function AmiralSayi({ isolar, ad, tur = "amiral", sunucuAni }: { isolar: string[]; ad: string; tur?: Rutbe; sunucuAni: number }) {
   const [simdi, setSimdi] = useState(sunucuAni);
   useEffect(() => setSimdi(Date.now()), []);
   const n = isolar.filter((iso) => {
@@ -136,15 +137,15 @@ export function AmiralSayi({ isolar, ad, sunucuAni }: { isolar: string[]; ad: st
   }).length;
   if (!n) return null;
   return (
-    <span role="img" aria-label={`${n} amiral ${ad}`} title={`${n} amiral ${ad}`} className="mt-1 inline-flex items-center gap-1 whitespace-nowrap">
-      <AmiralSimgesi soluk={false} boy="h-3.5 w-3.5" />
-      <span aria-hidden="true" className="text-[10px] font-bold text-amber-900">{n} amiral</span>
+    <span role="img" aria-label={`${n} ${RUTBE[tur].ad} ${ad}`} title={`${n} ${RUTBE[tur].ad} ${ad}`} className="mt-1 inline-flex items-center gap-1 whitespace-nowrap">
+      <RutbeSimgesi tur={tur} boy="h-3.5 w-3.5" />
+      <span aria-hidden="true" className={`text-[10px] font-bold ${RUTBE[tur].yazi}`}>{n} {RUTBE[tur].ad}</span>
     </span>
   );
 }
 
 /** Ana sayfa branş kartı: "4 amiral sayfa · 7 amiral ileri okuma" — süresi dolan sayılmaz. */
-export function AmiralSayac({ sayfa, ileri, sunucuAni }: { sayfa: string[]; ileri: string[]; sunucuAni: number }) {
+export function AmiralSayac({ sayfa, ileri, tur = "amiral", sunucuAni }: { sayfa: string[]; ileri: string[]; tur?: Rutbe; sunucuAni: number }) {
   const [simdi, setSimdi] = useState(sunucuAni);
   useEffect(() => setSimdi(Date.now()), []);
   const gecerli = (l: string[]) =>
@@ -157,13 +158,24 @@ export function AmiralSayac({ sayfa, ileri, sunucuAni }: { sayfa: string[]; iler
   if (!s && !i) return null;
   // Görünen metin kısa (rütbe simgesi "amiral"i söylüyor); tam ad ekran okuyucuya.
   const kisa = [s ? `${s} sayfa` : "", i ? `${i} ileri okuma` : ""].filter(Boolean).join(" · ");
-  const tam = [s ? `${s} amiral sayfa` : "", i ? `${i} amiral ileri okuma` : ""].filter(Boolean).join(", ");
+  const r = RUTBE[tur];
+  const tam = [s ? `${s} ${r.ad} sayfa` : "", i ? `${i} ${r.ad} ileri okuma` : ""].filter(Boolean).join(", ");
   return (
-    <span role="img" aria-label={tam} title={tam} className="mt-1.5 inline-flex max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border border-amber-300 bg-amber-50 py-0.5 pl-0.5 pr-2">
-      <AmiralSimgesi soluk={false} boy="h-4 w-4" />
-      <span aria-hidden="true" className="text-[11px] font-bold text-amber-900">{kisa}</span>
+    <span role="img" aria-label={tam} title={tam} className={`mt-1.5 inline-flex max-w-full items-center gap-1.5 whitespace-nowrap rounded-full border ${r.kap} py-0.5 pl-0.5 pr-2`}>
+      <RutbeSimgesi tur={tur} boy="h-4 w-4" />
+      <span aria-hidden="true" className={`text-[11px] font-bold ${r.yazi}`}>{kisa}</span>
     </span>
   );
+}
+
+type Rutbe = "amiral" | "tegmen";
+const RUTBE: Record<Rutbe, { ad: string; Ad: string; kap: string; yazi: string }> = {
+  amiral: { ad: "amiral", Ad: "Amiral", kap: "border-amber-300 bg-amber-50", yazi: "text-amber-900" },
+  tegmen: { ad: "teğmen", Ad: "Teğmen", kap: "border-sky-300 bg-sky-50", yazi: "text-sky-900" },
+};
+
+function RutbeSimgesi({ tur, boy }: { tur: Rutbe; boy: string }) {
+  return tur === "tegmen" ? <TegmenSimgesi boy={boy} /> : <AmiralSimgesi soluk={false} boy={boy} />;
 }
 
 function AmiralSimgesi({ soluk, boy = "h-8 w-8" }: { soluk: boolean; boy?: string }) {

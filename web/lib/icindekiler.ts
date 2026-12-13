@@ -34,6 +34,8 @@ export type TocKonu = {
   amiralAlt: string[];
   /** Teğmen sayfasıysa güncelleme tarihi (ISO) — amiralden ayrı, kendi rozetiyle. */
   tegmen?: string;
+  /** Bütün torunlardaki teğmen sayfaların tarihleri (amiral olmayanlar). */
+  tegmenAlt: string[];
   /** Doğrudan çocuklar (birincil ebeveyni bu konu olanlar). */
   cocuklar: TocKonu[];
   /** Bütün torunlar dahil alt konu sayısı. */
@@ -112,6 +114,8 @@ function konulariOku(brans: string): Ham[] {
 
 const amiralTopla = (l: TocKonu[]): string[] =>
   l.flatMap((x) => (x.amiral ? [x.amiral, ...x.amiralAlt] : x.amiralAlt));
+const tegmenTopla = (l: TocKonu[]): string[] =>
+  l.flatMap((x) => (!x.amiral && x.tegmen ? [x.tegmen, ...x.tegmenAlt] : x.tegmenAlt));
 
 export function bransIcindekiler(brans: string): Icindekiler {
   const tum = konulariOku(brans);
@@ -143,6 +147,7 @@ export function bransIcindekiler(brans: string): Icindekiler {
           amiral: c.amiral,
           tegmen: c.tegmen,
           amiralAlt: amiralTopla(cocuklar),
+          tegmenAlt: tegmenTopla(cocuklar),
           cocuklar,
           altToplam: cocuklar.reduce((t, x) => t + 1 + x.altToplam, 0),
         };
@@ -184,7 +189,7 @@ export function bransIcindekiler(brans: string): Icindekiler {
       kullanilan.add(kimlik);
       const cocuklar: TocKonu[] = grup.map((k) => {
         const alt = agac(k.slug, new Set([k.slug]));
-        return { slug: k.slug, baslik: k.baslik, amiral: k.amiral, tegmen: k.tegmen, amiralAlt: amiralTopla(alt), cocuklar: alt, altToplam: alt.reduce((t, x) => t + 1 + x.altToplam, 0) };
+        return { slug: k.slug, baslik: k.baslik, amiral: k.amiral, tegmen: k.tegmen, amiralAlt: amiralTopla(alt), tegmenAlt: tegmenTopla(alt), cocuklar: alt, altToplam: alt.reduce((t, x) => t + 1 + x.altToplam, 0) };
       });
       return {
         slug: null,
@@ -265,21 +270,26 @@ export function roma(n: number): string {
  * "amiral sayfa", daha derindeki "amiral ileri okuma". Tarihler döner;
  * süre (bir yıl) istemcide bugüne göre sayılır — SSG'de donmasın.
  */
-export function bransAmiral(brans: string): { sayfa: string[]; ileri: string[] } {
+export function bransAmiral(brans: string): { sayfa: string[]; ileri: string[]; tegmenSayfa: string[]; tegmenIleri: string[] } {
   const sayfa: string[] = [];
   const ileri: string[] = [];
+  const tegmenSayfa: string[] = [];
+  const tegmenIleri: string[] = [];
   for (const k of bransIcindekiler(brans).kisimlar) {
     for (const b of k.bolumler) {
       // Bölümün kendisi de ana konudur (osteoporoz, KOAH, kalp yetmezliği…);
       // yalnız çocuklara bakınca 23 amiral ana sayfa hiç sayılmıyordu.
       if (b.amiral) sayfa.push(b.amiral);
+      else if (b.tegmen) tegmenSayfa.push(b.tegmen);
       for (const c of b.cocuklar) {
         if (c.amiral) sayfa.push(c.amiral);
+        else if (c.tegmen) tegmenSayfa.push(c.tegmen);
         ileri.push(...c.amiralAlt);
+        tegmenIleri.push(...c.tegmenAlt);
       }
     }
   }
-  return { sayfa, ileri };
+  return { sayfa, ileri, tegmenSayfa, tegmenIleri };
 }
 
 /**
@@ -292,19 +302,24 @@ export function katmanSayilari(branslar: string[]) {
   let ileri = 0;
   const amiralKonu: string[] = [];
   const amiralIleri: string[] = [];
+  const tegmenKonu: string[] = [];
+  const tegmenIleri: string[] = [];
   for (const brans of branslar) {
     for (const k of bransIcindekiler(brans).kisimlar) {
       for (const b of k.bolumler) {
         if (b.slug) konu++;
         if (b.amiral) amiralKonu.push(b.amiral);
+        else if (b.tegmen) tegmenKonu.push(b.tegmen);
         for (const c of b.cocuklar) {
           konu++;
           ileri += c.altToplam;
           if (c.amiral) amiralKonu.push(c.amiral);
+          else if (c.tegmen) tegmenKonu.push(c.tegmen);
           amiralIleri.push(...c.amiralAlt);
+          tegmenIleri.push(...c.tegmenAlt);
         }
       }
     }
   }
-  return { konu, ileri, amiralKonu, amiralIleri };
+  return { konu, ileri, amiralKonu, amiralIleri, tegmenKonu, tegmenIleri };
 }
