@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" width="640" height="700" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Agresif hipofiz tümörü ve karsinom: yaklaşım</title>
+<desc id="d">Agresif tümör: olağan dışı hızlı büyüyen ya da optimal standart tedaviye rağmen anlamlı büyüme veya nüks gösteren, radyolojik olarak invaziv ama metastaz yapmamış tümör. Karsinom ancak santral sinir sistemi ya da uzak organ metastazıyla. Ki-67 en az yüzde 3, p53 pozitifliği, mitoz 2'den fazla malign potansiyeli düşündürür ama tek başına tanı koydurmaz. Önce standart tedaviler: dopamin agonisti ya da somatostatin analoğu, yinelenen cerrahi, radyoterapi. Tükenince temozolomid 150–200 mg/m², 28 günde bir 5 gün; üç kür sonra MR; yanıt varsa en az 6 ay sürdürülür. MGMT aktivitesi olmayan tümörde yanıt daha olası. Yanıtsızsa bağışıklık kontrol noktası, tirozin kinaz, mTOR inhibitörleri ve pasireotid araştırma aşamasında.</desc>
+<!-- Statik şema. Kaynak: TEMD Hipofiz Kılavuzu 2022 -->
+<defs>
+<marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker>
+</defs>
+<rect width="640" height="700" fill="#ffffff"/>
+<text x="320" y="28" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">Agresif hipofiz tümörü ve karsinom</text>
+<text x="320" y="48" text-anchor="middle" font-size="12" fill="#475569">Kaynak: TEMD Hipofiz Kılavuzu 2022</text>
+
+<!-- Tanım -->
+<rect x="40" y="62" width="275" height="120" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="54" y="84" font-size="13" font-weight="800" fill="#9a3412">Agresif tümör</text>
+<text x="54" y="106" font-size="10.5" fill="#7c2d12">• Olağan dışı hızlı büyüme ya da</text>
+<text x="54" y="122" font-size="10.5" fill="#7c2d12">• optimal standart tedaviye rağmen</text>
+<text x="54" y="138" font-size="10.5" fill="#7c2d12">  anlamlı büyüme / nüks</text>
+<text x="54" y="156" font-size="10.5" fill="#7c2d12">• Radyolojik olarak invaziv</text>
+<text x="54" y="172" font-size="10.5" font-weight="800" fill="#7c2d12">• Metastaz YOK</text>
+<rect x="325" y="62" width="275" height="120" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="339" y="84" font-size="13" font-weight="800" fill="#991b1b">Hipofiz karsinomu</text>
+<text x="339" y="106" font-size="10.5" fill="#7f1d1d">Tanı yalnız metastazla konur:</text>
+<text x="339" y="124" font-size="10.5" font-weight="800" fill="#7f1d1d">• santral sinir sistemine ya da</text>
+<text x="339" y="140" font-size="10.5" font-weight="800" fill="#7f1d1d">• uzak organa yayılım</text>
+
+<!-- Patoloji -->
+<rect x="40" y="194" width="560" height="62" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="56" y="216" font-size="12.5" font-weight="800" fill="#4c1d95">Patoloji ipuçları: Ki-67 ≥ %3 · p53 pozitifliği · mitoz &gt; 2</text>
+<text x="56" y="238" font-size="10.5" fill="#4c1d95">Malign potansiyeli düşündürür, ama <tspan font-weight="800">tek başına tanı koydurmaz</tspan></text>
+<line x1="320" y1="256" x2="320" y2="272" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+
+<!-- 1 Standart -->
+<rect x="40" y="274" width="560" height="74" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="56" y="296" font-size="13" font-weight="800" fill="#1e3a8a">1 · Önce standart tedaviler</text>
+<text x="56" y="318" font-size="10.5" fill="#1e3a8a">Dopamin agonisti ya da somatostatin analoğu · yinelenen cerrahi · radyoterapi</text>
+<text x="56" y="336" font-size="10.5" fill="#1e3a8a">Hepsi tükendiğinde ↓</text>
+<line x1="320" y1="348" x2="320" y2="364" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+
+<!-- 2 TMZ -->
+<rect x="40" y="366" width="560" height="112" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="56" y="388" font-size="13" font-weight="800" fill="#991b1b">2 · Temozolomid</text>
+<text x="56" y="410" font-size="11" font-weight="800" fill="#7f1d1d">150–200 mg/m², 28 günde bir 5 gün ardışık</text>
+<text x="56" y="430" font-size="10.5" fill="#7f1d1d">3 kür sonra MR ile yanıt değerlendirilir</text>
+<text x="56" y="448" font-size="10.5" fill="#7f1d1d">Yanıt varsa en az 6 ay sürdürülür</text>
+<text x="56" y="468" font-size="10.5" fill="#7f1d1d">MGMT aktivitesi olmayan tümörde yanıt daha olası</text>
+<line x1="180" y1="478" x2="180" y2="500" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+<line x1="460" y1="478" x2="460" y2="500" stroke="#475569" stroke-width="2" marker-end="url(#ok)"/>
+
+<rect x="40" y="502" width="280" height="70" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+<text x="180" y="526" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d">Yanıt var</text>
+<text x="180" y="548" text-anchor="middle" font-size="10.5" fill="#14532d">En az 6 ay sürdürülür</text>
+
+<rect x="330" y="502" width="270" height="170" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<text x="465" y="526" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">Yanıt yok</text>
+<text x="344" y="548" font-size="10.5" fill="#334155">Araştırma aşamasında:</text>
+<text x="344" y="570" font-size="10.5" fill="#334155">• Bağışıklık kontrol noktası inhibitörleri</text>
+<text x="344" y="588" font-size="10.5" fill="#334155">• Tirozin kinaz inhibitörleri</text>
+<text x="344" y="606" font-size="10.5" fill="#334155">• mTOR inhibitörleri</text>
+<text x="344" y="624" font-size="10.5" fill="#334155">• Pasireotid</text>
+</svg>
