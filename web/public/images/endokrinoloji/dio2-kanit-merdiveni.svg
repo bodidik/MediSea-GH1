@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" width="640" height="600" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">DIO2 Thr92Ala: enzimden kılavuza kanıt merdiveni</title>
+<desc id="d">Tip 2 deiyodinaz (D2) T4'ü dokuda aktif T3'e çevirir. Thr92Ala (rs225014) toplumun yüzde 9–16'sında homozigottur. Enzim düzeyinde: homozigot tip 2 diyabetlilerin iskelet kası ve tiroid dokusunda enzim hızı düşük, ama hücrede ifade edilen varyantın kinetiği farksız; bulgu tutarsız. Serumda: Thr92Ala dolaşan tiroid hormon düzeylerini değiştirmez. LT4 dozunda: bir çalışmada total tiroidektomi sonrası Ala/Ala hastalar TSH baskılanması için daha yüksek doz istedi, daha büyük bir çalışma kanser ve Hashimoto hastalarında fark bulmadı. Kombinasyon yanıtında: 552 hastalık ikincil analizde homozigotlar LT4+LT3 ile iyilik halinde daha çok düzeldi, 92 hastalık başka bir ikincil analizde ilişki yoktu; ikisi de hipotez üretici. Kılavuz: ATA 2014, tedavi seçiminde genetik test önerilmez (güçlü öneri, orta kalite kanıt).</desc>
+<!-- 12 sn, tek seferlik; son kare = statik şema. Hareket azaltmada animasyon çalışmaz. Kaynak: ATA 2014 (Jonklaas) bölüm 13a, 13d; Williams 15. baskı Bölüm 11 -->
+<style>
+.a{animation-duration:12s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both;transform-box:fill-box;transform-origin:center}
+.s0{animation-name:s0}@keyframes s0{0%{opacity:0;transform:translateY(7px)}6%,100%{opacity:1;transform:none}}
+.s1{animation-name:s1}@keyframes s1{0%,10%{opacity:0;transform:translateX(-12px)}18%,100%{opacity:1;transform:none}}
+.s2{animation-name:s2}@keyframes s2{0%,24%{opacity:0;transform:translateX(-12px)}32%,100%{opacity:1;transform:none}}
+.s3{animation-name:s3}@keyframes s3{0%,38%{opacity:0;transform:translateX(-12px)}46%,100%{opacity:1;transform:none}}
+.s4{animation-name:s4}@keyframes s4{0%,52%{opacity:0;transform:translateX(-12px)}60%,100%{opacity:1;transform:none}}
+.s5{animation-name:s5}@keyframes s5{0%,68%{opacity:0;transform:scale(.92)}78%,100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.a{animation:none}}
+</style>
+<rect width="640" height="600" fill="#ffffff"/>
+<text x="320" y="30" text-anchor="middle" font-size="17" font-weight="800" fill="#1e293b">DIO2 Thr92Ala: enzimden kılavuza</text>
+
+<g class="a s0">
+  <rect x="150" y="46" width="340" height="56" rx="12" fill="#eef2ff" stroke="#4f46e5"/>
+  <text x="320" y="70" text-anchor="middle" font-size="14" font-weight="800" fill="#3730a3">T4 → D2 → T3 (dokuda, yerel)</text>
+  <text x="320" y="90" text-anchor="middle" font-size="12" fill="#3730a3">Thr92Ala (rs225014) · homozigot: toplumun %9–16'sı</text>
+</g>
+
+<g class="a s1">
+  <rect x="20" y="118" width="150" height="74" rx="10" fill="#334155"/><text x="95" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">Enzim</text><text x="95" y="170" text-anchor="middle" font-size="11" fill="#cbd5e1">doku · hücre</text>
+  <rect x="180" y="118" width="350" height="74" rx="10" fill="#fffbeb" stroke="#d97706"/>
+  <text x="192" y="142" font-size="12" fill="#78350f">Homozigot T2D'de kas ve tiroid dokusunda hız ↓</text>
+  <text x="192" y="164" font-size="12" fill="#78350f">Hücrede ifade edilen varyantın kinetiği farksız</text>
+  <rect x="540" y="138" width="80" height="34" rx="17" fill="#f59e0b"/><text x="580" y="160" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">tutarsız</text>
+</g>
+<g class="a s2">
+  <rect x="20" y="204" width="150" height="74" rx="10" fill="#334155"/><text x="95" y="236" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">Serum</text><text x="95" y="256" text-anchor="middle" font-size="11" fill="#cbd5e1">T4 · T3 · rT3</text>
+  <rect x="180" y="204" width="350" height="74" rx="10" fill="#f8fafc" stroke="#64748b"/>
+  <text x="192" y="236" font-size="12" fill="#1e293b">Dolaşan tiroid hormon düzeyleri DEĞİŞMEZ</text>
+  <text x="192" y="256" font-size="11" fill="#475569">(dokudaki T3 için insan verisi yok)</text>
+  <rect x="540" y="224" width="80" height="34" rx="17" fill="#64748b"/><text x="580" y="246" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">etki yok</text>
+</g>
+<g class="a s3">
+  <rect x="20" y="290" width="150" height="74" rx="10" fill="#334155"/><text x="95" y="322" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">LT4 dozu</text><text x="95" y="342" text-anchor="middle" font-size="11" fill="#cbd5e1">iki çalışma</text>
+  <rect x="180" y="290" width="350" height="74" rx="10" fill="#fffbeb" stroke="#d97706"/>
+  <text x="192" y="314" font-size="12" fill="#78350f">Torlontano: tiroidektomi sonrası Ala/Ala → doz ↑</text>
+  <text x="192" y="336" font-size="12" fill="#78350f">Heemstra (daha büyük): kanser ve Hashimoto'da</text>
+  <text x="202" y="352" font-size="12" fill="#78350f">doz farkı yok</text>
+  <rect x="540" y="310" width="80" height="34" rx="17" fill="#f59e0b"/><text x="580" y="332" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">çelişkili</text>
+</g>
+<g class="a s4">
+  <rect x="20" y="376" width="150" height="90" rx="10" fill="#334155"/><text x="95" y="412" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">LT4+LT3</text><text x="95" y="432" text-anchor="middle" font-size="11" fill="#cbd5e1">yanıtı</text>
+  <rect x="180" y="376" width="350" height="90" rx="10" fill="#fffbeb" stroke="#d97706"/>
+  <text x="192" y="400" font-size="12" fill="#78350f">Panicker, n=552: homozigotta iyilik hali ↑</text>
+  <text x="202" y="416" font-size="11" fill="#78350f">serum hormonları değişmeden; çoklu test düzeltmesiz</text>
+  <text x="192" y="440" font-size="12" fill="#78350f">Appelhof verisi, n=92: ilişki YOK</text>
+  <text x="202" y="456" font-size="11" fill="#78350f">ikisi de randomize olmayan ikincil analiz</text>
+  <rect x="540" y="404" width="80" height="34" rx="17" fill="#f59e0b"/><text x="580" y="420" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">hipotez</text><text x="580" y="433" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">üretici</text>
+</g>
+
+<g class="a s5">
+  <rect x="20" y="482" width="600" height="102" rx="12" fill="#7f1d1d"/>
+  <text x="320" y="510" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">ATA 2014 · Öneri 13d: tedavi seçiminde genetik test ÖNERİLMEZ</text>
+  <text x="320" y="532" text-anchor="middle" font-size="12" fill="#fecaca">Güçlü öneri · orta kalite kanıt</text>
+  <text x="320" y="554" text-anchor="middle" font-size="12" fill="#fee2e2">Doğrulayıcı kontrollü çalışma yok · test yalnız araştırmada · varyantların</text>
+  <text x="320" y="572" text-anchor="middle" font-size="12" fill="#fee2e2">etkisi küçük, başka etkenler daha belirleyici olabilir</text>
+</g>
+</svg>

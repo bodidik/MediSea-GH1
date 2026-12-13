@@ -239,6 +239,33 @@
    "baslik": "Sistemik Hastalıklarda Glomerüler Tutulumlar"
   }
  ],
+ "endokrinoloji/dio2-thr92ala-polimorfizmi": [
+  {
+   "brans": "endokrinoloji",
+   "slug": "mutsuz-hipotiroidi-kombine-tedavi",
+   "baslik": "Mutsuz Hipotiroidi ve T4+T3 Kombine Tedavisi"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "miksodem-komasi-acil-yonetim",
+   "baslik": "Miksödem Koması: Klinik Tablo ve Acil Yönetim"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "miksodem-psikozu",
+   "baslik": "Miksödem Psikozu (Asher Çılgınlığı) Klinik ve Patofizyolojik Kılavuzu"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "otiroid-hasta-sendromu-ntis",
+   "baslik": "Ötiroid Hasta Sendromu"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "tiroid-yaslanmasi-fizyolojisi",
+   "baslik": "Tiroid Yaşlanması (Thyroid Aging): Fizyolojik TSH Yüksekliği"
+  }
+ ],
  "endokrinoloji/diyabet-farmakolojik-tedavi": [
   {
    "brans": "nefroloji",
@@ -1519,6 +1546,11 @@
  "endokrinoloji/miksodem-komasi-acil-yonetim": [
   {
    "brans": "endokrinoloji",
+   "slug": "dio2-thr92ala-polimorfizmi",
+   "baslik": "DIO2 Thr92Ala Polimorfizmi: Doku T3'ü, LT4 Dozu ve Kombinasyon Tedavisi"
+  },
+  {
+   "brans": "endokrinoloji",
    "slug": "miksodem-psikozu",
    "baslik": "Miksödem Psikozu (Asher Çılgınlığı) Klinik ve Patofizyolojik Kılavuzu"
   },
@@ -1551,30 +1583,25 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "miksodem-komasi-acil-yonetim",
-   "baslik": "Miksödem Koması: Klinik Tablo ve Acil Yönetim"
+   "slug": "dio2-thr92ala-polimorfizmi",
+   "baslik": "DIO2 Thr92Ala Polimorfizmi: Doku T3'ü, LT4 Dozu ve Kombinasyon Tedavisi"
   },
   {
    "brans": "endokrinoloji",
    "slug": "hashimoto-ensefaliti",
    "baslik": "Hashimoto Ensefalopatisi (SREAT) ve Miksödem Psikozu Ayrımı"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "miksodem-komasi-acil-yonetim",
+   "baslik": "Miksödem Koması: Klinik Tablo ve Acil Yönetim"
   }
  ],
  "endokrinoloji/mutsuz-hipotiroidi-kombine-tedavi": [
   {
    "brans": "endokrinoloji",
-   "slug": "miksodem-komasi-acil-yonetim",
-   "baslik": "Miksödem Koması: Klinik Tablo ve Acil Yönetim"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "santral-hipotiroidizm",
-   "baslik": "Santral Hipotiroidizm"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "tiroid-yaslanmasi-fizyolojisi",
-   "baslik": "Tiroid Yaşlanması (Thyroid Aging): Fizyolojik TSH Yüksekliği"
+   "slug": "dio2-thr92ala-polimorfizmi",
+   "baslik": "DIO2 Thr92Ala Polimorfizmi: Doku T3'ü, LT4 Dozu ve Kombinasyon Tedavisi"
   }
  ],
  "endokrinoloji/on-hipofiz-hastaliklari-giris": [
@@ -1736,6 +1763,11 @@
   }
  ],
  "endokrinoloji/otiroid-hasta-sendromu-ntis": [
+  {
+   "brans": "endokrinoloji",
+   "slug": "dio2-thr92ala-polimorfizmi",
+   "baslik": "DIO2 Thr92Ala Polimorfizmi: Doku T3'ü, LT4 Dozu ve Kombinasyon Tedavisi"
+  },
   {
    "brans": "endokrinoloji",
    "slug": "tiroid-yaslanmasi-fizyolojisi",
@@ -2226,6 +2258,11 @@
    "brans": "endokrinoloji",
    "slug": "santral-hipotiroidizm",
    "baslik": "Santral Hipotiroidizm"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "dio2-thr92ala-polimorfizmi",
+   "baslik": "DIO2 Thr92Ala Polimorfizmi: Doku T3'ü, LT4 Dozu ve Kombinasyon Tedavisi"
   },
   {
    "brans": "endokrinoloji",
