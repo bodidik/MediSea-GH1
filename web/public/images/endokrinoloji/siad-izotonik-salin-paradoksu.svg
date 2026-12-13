@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İzotonik salin SIAD'de neden sodyumu düşürebilir</title>
+<desc id="d">Sodyumu yükseltmek için verilen sıvının elektrolit yoğunluğu idrarınkini aşmalıdır. İdrar sodyum artı potasyum toplamı 308 mEq/L olan SIAD hastasına 1 litre izotonik salin (154 mEq sodyum) verildiğinde bu sodyumun tamamı 500 mL idrarla atılır; geride 500 mL elektrolitsiz su kalır ve serum sodyumu daha da düşer. Yüzde 3 salin 513 mEq/L sodyum içerir, idrar yoğunluğunu aşar ve net elektrolit kazancı sağlar; ancak idrar yoğunsa kalıcı artış küçük kalır.</desc>
+<rect width="640" height="360" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kural: verilen sıvı, İDRARDAN yoğun olmalı</text>
+<text x="20" y="48" font-size="12" fill="#475569">Örnek hasta: idrar Na + K = 308 mEq/L (sabit, yoğun idrar)</text>
+<rect x="20" y="66" width="170" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<text x="105" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">Giren</text>
+<text x="105" y="114" text-anchor="middle" font-size="12" fill="#1e3a8a">1 L %0,9 NaCl</text>
+<text x="105" y="134" text-anchor="middle" font-size="12" fill="#1e3a8a">154 mEq Na</text>
+<path d="M190 111 L238 111" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="240" y="66" width="170" height="90" rx="12" fill="#f1f5f9" stroke="#64748b"/>
+<text x="325" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#1e293b">Böbrek</text>
+<text x="325" y="114" text-anchor="middle" font-size="12" fill="#1e293b">154 mEq ÷ 308 mEq/L</text>
+<text x="325" y="134" text-anchor="middle" font-size="12" fill="#1e293b">= 0,5 L idrar</text>
+<path d="M410 111 L458 111" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="460" y="66" width="160" height="90" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+<text x="540" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#7f1d1d">Kalan</text>
+<text x="540" y="114" text-anchor="middle" font-size="12" fill="#7f1d1d">0,5 L saf su</text>
+<text x="540" y="134" text-anchor="middle" font-size="12" font-weight="800" fill="#7f1d1d">Na daha da düşer</text>
+<g font-size="12" font-weight="700">
+<text x="20" y="190" fill="#0f172a">Sıvının Na yoğunluğu (mEq/L) idrarla kıyaslanınca</text>
+<rect x="20" y="202" width="150" height="26" fill="#93c5fd"/><text x="178" y="220" fill="#1e3a8a">%0,9 NaCl 154 → idrardan seyreltik</text>
+<rect x="20" y="236" width="300" height="26" fill="#cbd5e1"/><text x="328" y="254" fill="#334155">idrar Na+K 308</text>
+<rect x="20" y="270" width="500" height="26" fill="#fca5a5"/><text x="528" y="288" fill="#7f1d1d">%3 NaCl 513</text>
+</g>
+<text x="20" y="320" font-size="11.5" fill="#334155">%3 salin idrarı aşar ve net Na kazandırır; ama idrar yoğunsa verilen Na idrarla geri çıkar, kalıcı artış küçük kalır.</text>
+<text x="20" y="340" font-size="11.5" fill="#334155">Aynı nedenle idrar Na+K ≥ serum Na ise sıvı kısıtlaması tek başına sodyumu yükseltmez.</text>
+</svg>

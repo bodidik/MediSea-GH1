@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Beynin hiponatremiye uyumu ve aşırı düzeltmenin bedeli</title>
+<desc id="d">Akut hiponatremide (48 saatten kısa) su beyin hücrelerine girer; derin beyin ödemi ve fıtıklaşma gelişebilir. Kronik hiponatremide beyin hücreleri önce elektrolitleri, 24-48 saatte de organik ozmolitleri dışarı atarak hacmini korur; belirtiler hafif ve özgül değildir. Bu uyum aşırı düzeltmeye duyarlılığı artırır: sodyum hızla yükseltilirse ozmotik demiyelinizasyon sendromu (ODS) gelişir. Bu nedenle riskli hastada sodyum 24 saatte 8 mEq/L'den hızlı yükseltilmez; istemeden aşırı düzeltilen hastada sodyumu 12-24 saat içinde sınırın altına indirmek ODS'yi önleyebilir.</desc>
+<rect width="640" height="380" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Beyin hücresi: zaman her şeyi değiştirir</text>
+<g text-anchor="middle">
+<text x="95" y="62" font-size="12.5" font-weight="800" fill="#334155">Normal</text>
+<circle cx="95" cy="120" r="44" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="95" y="124" font-size="12" fill="#0c4a6e">normal hacim</text>
+<text x="300" y="62" font-size="12.5" font-weight="800" fill="#7f1d1d">Akut (&lt; 48 saat)</text>
+<circle cx="300" cy="120" r="56" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="300" y="116" font-size="12" font-weight="700" fill="#7f1d1d">su girer</text>
+<text x="300" y="134" font-size="12" fill="#7f1d1d">hücre şişer</text>
+<text x="520" y="62" font-size="12.5" font-weight="800" fill="#064e3b">Kronik (uyum)</text>
+<circle cx="520" cy="120" r="44" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="520" y="116" font-size="11.5" fill="#064e3b">solüt dışarı</text>
+<text x="520" y="134" font-size="11.5" fill="#064e3b">hacim korunur</text>
+</g>
+<path d="M140 120 L242 120" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M357 120 L474 120" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="415" y="108" text-anchor="middle" font-size="11" fill="#334155">zaman</text>
+<g font-size="11.5">
+<text x="230" y="200" fill="#7f1d1d">beyin ödemi, fıtıklaşma</text>
+<text x="230" y="216" fill="#7f1d1d">yüksek ölüm</text>
+<text x="450" y="194" fill="#064e3b">1) önce elektrolitler</text>
+<text x="450" y="210" fill="#064e3b">2) 24–48 saatte</text>
+<text x="450" y="226" fill="#064e3b">organik ozmolitler</text>
+</g>
+<rect x="20" y="250" width="600" height="114" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="36" y="274" font-size="13" font-weight="800" fill="#78350f">Uyumlu hücrede hızlı düzeltme → ODS</text>
+<text x="36" y="296" font-size="11.5" fill="#78350f">Ozmolitlerini atmış hücre, Na hızla yükselince aynı hızla geri kazanamaz → ozmotik demiyelinizasyon.</text>
+<text x="36" y="316" font-size="11.5" fill="#78350f">Bu yüzden kronik hasta aşırı düzeltmenin zararına akut hastadan DAHA duyarlıdır.</text>
+<text x="36" y="338" font-size="11.5" font-weight="700" fill="#78350f">Riskli hastada 24 saatte &lt; 8 mEq/L. Sınır aşılırsa Na'yı 12–24 saatte geri indirmek ODS'yi önleyebilir.</text>
+</svg>

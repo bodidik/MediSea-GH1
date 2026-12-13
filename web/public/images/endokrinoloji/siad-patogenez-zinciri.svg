@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">SIAD'de hiponatreminin iki aşaması: su tutulumu ve ikincil solüt kaybı</title>
+<desc id="d">Baskılanamayan AVP böbrekte V2 reseptörü üzerinden su tutar ve hiponatremiyi başlatır. Su tutulumunun yarattığı hacim genişlemesi natriüretik mekanizmaları uyarır; sodyum ve su atılır ve hasta övolemiye yakın bir dengeye döner. Hücrelerin hacim düzenleme yanıtıyla potasyum da kaybedilir. Natriürez AVP'nin kendisinden değil hacim genişlemesinden gelir. Aldosteron ve natriüretik peptid düzenlemesi bozulmadığı için hasta övolemiktir. Kronik SIAD'de sodyum kaybı su tutulumundan daha belirgindir. Hacim genişlemesi ve V1 etkisi ürik asit klirensini artırır, ürik asit genellikle 4 mg/dL altındadır. AVP 1 pg/mL altına baskılanamadığında standart solüt yükünde idrar günde 2-4 litreyi aşamaz; susama da baskılanmadığından alım bunu aşınca dilüsyonel hiponatremi gelişir.</desc>
+<rect width="640" height="430" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Hiponatremi iki adımda kurulur</text>
+<text x="20" y="48" font-size="12" fill="#475569">Sodyumdaki düşüş = su tutulumu + ikincil solüt (Na ve K) kaybı</text>
+<rect x="20" y="64" width="190" height="62" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="115" y="88" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">AVP baskılanamaz</text>
+<text x="115" y="108" text-anchor="middle" font-size="11.5" fill="#78350f">ozmotik uyarı olmadan salgı</text>
+<path d="M210 95 L248 95" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="250" y="64" width="170" height="62" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="335" y="88" text-anchor="middle" font-size="13" font-weight="800" fill="#1e3a8a">V2 → toplayıcı kanal</text>
+<text x="335" y="108" text-anchor="middle" font-size="11.5" fill="#1e3a8a">su geri emilir</text>
+<path d="M420 95 L458 95" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="460" y="64" width="160" height="62" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="540" y="88" text-anchor="middle" font-size="13" font-weight="800" fill="#7f1d1d">1. adım</text>
+<text x="540" y="108" text-anchor="middle" font-size="11.5" fill="#7f1d1d">su tutulumu, Na düşer</text>
+<path d="M540 126 L540 160" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="420" y="162" width="200" height="62" rx="10" fill="#f1f5f9" stroke="#64748b"/>
+<text x="520" y="186" text-anchor="middle" font-size="13" font-weight="800" fill="#1e293b">Hacim genişlemesi</text>
+<text x="520" y="206" text-anchor="middle" font-size="11.5" fill="#1e293b">natriüretik mekanizmalar uyarılır</text>
+<path d="M420 193 L372 193" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="160" y="162" width="210" height="62" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="265" y="186" text-anchor="middle" font-size="13" font-weight="800" fill="#7f1d1d">2. adım: Na + K kaybı</text>
+<text x="265" y="206" text-anchor="middle" font-size="11.5" fill="#7f1d1d">natriürez + hücreden K çıkışı</text>
+<path d="M160 193 L112 193" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="162" width="90" height="62" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="65" y="188" text-anchor="middle" font-size="12.5" font-weight="800" fill="#064e3b">övolemiye</text>
+<text x="65" y="206" text-anchor="middle" font-size="12.5" font-weight="800" fill="#064e3b">yakın denge</text>
+<g font-size="11.5" fill="#334155">
+<text x="20" y="250">• Natriürez AVP'nin kendisinden değil, hacim genişlemesinden gelir.</text>
+<text x="20" y="268">• Aldosteron ve natriüretik peptid düzenlemesi sağlam → hasta övolemik.</text>
+<text x="20" y="286">• Kronik SIAD'de Na kaybı su tutulumundan daha belirgindir.</text>
+<text x="20" y="304">• Hacim genişlemesi + V1 etkisi → ürik asit klirensi artar (genellikle &lt; 4 mg/dL).</text>
+</g>
+<rect x="20" y="320" width="600" height="96" rx="12" fill="#eef2ff" stroke="#4f46e5"/>
+<text x="36" y="344" font-size="13" font-weight="800" fill="#312e81">Neden düşük proteinli diyet kötüleştirir? Su atılımı solüte bağlıdır</text>
+<text x="36" y="366" font-size="11.5" fill="#312e81">AVP 1 pg/mL altına inemeyince idrar seyreltilemez; standart solüt yükünde idrar günde 2–4 L'yi aşamaz.</text>
+<text x="36" y="384" font-size="11.5" fill="#312e81">Solüt: Na ve K tuzları 400–600, protein 300–500 mOsm/gün (her 10 g protein ≈ 50 mOsm üre).</text>
+<text x="36" y="402" font-size="11.5" fill="#312e81">Az solüt → az idrar → az sıvıyla bile hiponatremi. Susama baskılanmaz; alım atılımı aşınca Na düşer.</text>
+</svg>
