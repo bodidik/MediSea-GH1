@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="640" height="410" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Küçük hücreli akciğer kanserinde ektopik vazopressin: tümörden hiponatremiye</title>
+<desc id="d">Vazopressin normalde arka hipofizden salınır. Nöroendokrin özellikli tümörler, başta küçük hücreli akciğer kanseri ve karsinoidler, ektopik vazopressinin en sık kaynağıdır; sinaptofizin, kromogranin ve CD56 nöroendokrin belirteçlerdir. Vazopressin geninin nasıl etkinleştiği bilinmiyor; komşu oksitosin geninin de sık birlikte ifade edilmesi gen bölgesindeki baskının kalktığını düşündürür, ama bu bir yorumdur. Aynı tümör ACTH da üretebilir, bu yüzden ektopik Cushing ve SIADH aynı tümörden çıkabilir. Hipofizin dışında, geri bildirimden bağımsız salınan vazopressin uygunsuz antidiürez yapar: idrar konsantre, serum hipoozmolar, hasta övolemik ve hiponatremik olur. Sisplatin, siklofosfamid ve vinkristin de kendi başına SIADH yapabilir. Tümör tedavisi ektopik üretimi azaltabilir ama yanıt yavaştır ya da hiç olmayabilir.</desc>
+<rect width="640" height="410" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Hipofizin yerine tümör: ektopik AVP</text>
+<rect x="20" y="46" width="290" height="160" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="34" y="68" font-size="13" font-weight="800" fill="#4c1d95">KHAK hücresi (nöroendokrin)</text>
+<text x="34" y="88" font-size="11" fill="#4c1d95">sinaptofizin · kromogranin · CD56</text>
+<rect x="34" y="100" width="124" height="30" rx="6" fill="#fff" stroke="#7c3aed"/><text x="96" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#4c1d95">AVP geni</text>
+<rect x="168" y="100" width="128" height="30" rx="6" fill="#fff" stroke="#7c3aed"/><text x="232" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#4c1d95">oksitosin geni</text>
+<text x="34" y="150" font-size="11.5" fill="#4c1d95">birlikte ifade → baskı kalkmış?</text>
+<text x="34" y="168" font-size="11" fill="#4c1d95">(yorum; mekanizma bilinmiyor)</text>
+<text x="34" y="192" font-size="11.5" font-weight="800" fill="#4c1d95">aynı tümör ACTH da yapabilir</text>
+<rect x="330" y="46" width="290" height="80" rx="12" fill="#f1f5f9" stroke="#64748b"/>
+<text x="344" y="68" font-size="12.5" font-weight="800" fill="#1e293b">Normal kaynak: arka hipofiz</text>
+<text x="344" y="90" font-size="11.5" fill="#1e293b">ozmolaliteye göre ayarlı</text>
+<text x="344" y="110" font-size="11.5" fill="#1e293b">tümör AVP'si bu ayara uymaz</text>
+<rect x="330" y="138" width="290" height="68" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="344" y="160" font-size="12.5" font-weight="800" fill="#78350f">Ek tetik: kemoterapi</text>
+<text x="344" y="180" font-size="11.5" fill="#78350f">sisplatin · siklofosfamid · vinkristin</text>
+<text x="344" y="196" font-size="11" fill="#78350f">kendi başına SIADH yapabilir</text>
+<path d="M165 206 L165 228" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 206 L300 232" stroke="#d97706" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<rect x="20" y="230" width="600" height="96" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+<text x="34" y="252" font-size="12.5" font-weight="800" fill="#1e3a8a">Böbrek: uygunsuz antidiürez</text>
+<text x="34" y="274" font-size="11.5" fill="#1e3a8a">idrar ozmolalitesi &gt;100 mOsm/kg (uygunsuz konsantre)</text>
+<text x="34" y="294" font-size="11.5" fill="#1e3a8a">serum ozmolalitesi &lt;270 · övolemi · idrar Na yüksek</text>
+<text x="34" y="314" font-size="11.5" font-weight="800" fill="#7f1d1d">→ hiponatremi: KHAK'de %11'e, yaygın hastalıkta %33'e kadar</text>
+<rect x="20" y="340" width="600" height="58" rx="12" fill="#ecfdf5" stroke="#059669"/>
+<text x="34" y="362" font-size="12" font-weight="800" fill="#064e3b">Tümör tedavisi üretimi azaltabilir — ama yavaş, bazen hiç</text>
+<text x="34" y="382" font-size="11.5" fill="#064e3b">bu arada: sıvı kısıtlaması, tuz/üre, gerekirse vaptan · yavaş gelişen hiponatremi yavaş düzeltilir</text>
+</svg>
