@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Gut atağının moleküler mekanizması: NLRP3 inflamazomu ve IL-1 beta</title>
+<desc id="d">Çözünürlük sınırını aşan ürat monosodyum ürat (MSÜ) kristali olarak çekirdeklenir. Ataklar vücut ısısının düştüğü, göreli dehidratasyon ve düşük kortizolün olduğu gece ve sabaha karşı iki kat sıktır. MSÜ kristalleri mononükleer hücrelerde NLRP3 inflamazomunu iki sinyalle etkinleştirir; kaspaz-1 pro-IL-1 beta'yı olgun IL-1 beta'ya çevirir. Nötrofiller başlıca IL-8, ayrıca lökotrien B4, IL-1 ve C5a ile eklemde toplanır ve yoğun inflamasyon oluşur. IL-1 inhibitörlerinin atakta etkili olması bu yolu destekler. Serum üratın hızla düşmesi önceden oluşmuş kristal birikintilerinin yüzeyini bozup onları yeniden inflamatuar yapar; bu yüzden ürat düşürücü tedavinin ilk aylarında atak sıklaşabilir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kristalden ateşe: atak bir doğal bağışıklık yanıtıdır</text>
+<rect x="20" y="48" width="170" height="80" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="105" y="72" text-anchor="middle" font-size="12.5" font-weight="800" fill="#78350f">MSÜ kristali</text>
+<text x="105" y="92" text-anchor="middle" font-size="11" fill="#78350f">gece: ısı ↓, dehidratasyon,</text>
+<text x="105" y="108" text-anchor="middle" font-size="11" fill="#78350f">kortizol ↓ → 2 kat sık</text>
+<path d="M190 88 L228 88" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="230" y="44" width="390" height="190" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="425" y="66" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1e293b">Mononükleer hücre (makrofaj)</text>
+<rect x="250" y="80" width="150" height="56" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="325" y="104" text-anchor="middle" font-size="12.5" font-weight="800" fill="#4c1d95">NLRP3</text>
+<text x="325" y="122" text-anchor="middle" font-size="11" fill="#4c1d95">inflamazomu</text>
+<text x="325" y="152" text-anchor="middle" font-size="11" fill="#4c1d95">iki sinyalle etkinleşir</text>
+<path d="M400 108 L438 108" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="440" y="80" width="160" height="56" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="520" y="104" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7f1d1d">kaspaz-1</text>
+<text x="520" y="122" text-anchor="middle" font-size="11" fill="#7f1d1d">etkin</text>
+<path d="M520 136 L520 168" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="330" y="190" font-size="12" fill="#1e293b">pro-IL-1β</text>
+<path d="M392 186 L438 186" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="440" y="170" width="160" height="40" rx="10" fill="#dc2626"/>
+<text x="520" y="195" text-anchor="middle" font-size="12.5" font-weight="800" fill="#fff">olgun IL-1β</text>
+<path d="M520 210 L520 256" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="258" width="290" height="80" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="344" y="280" font-size="12.5" font-weight="800" fill="#7f1d1d">Nötrofil çekimi</text>
+<text x="344" y="300" font-size="11.5" fill="#7f1d1d">başlıca IL-8; ayrıca LTB4, IL-1, C5a</text>
+<text x="344" y="320" font-size="11.5" fill="#7f1d1d">→ kızarıklık, sıcaklık, şişlik, ağrı</text>
+<rect x="20" y="258" width="290" height="80" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="34" y="280" font-size="12.5" font-weight="800" fill="#064e3b">Kanıt ve tedavi</text>
+<text x="34" y="300" font-size="11.5" fill="#064e3b">IL-1 inhibitörlerinin atakta etkili</text>
+<text x="34" y="318" font-size="11.5" fill="#064e3b">olması bu yolu destekler</text>
+<rect x="20" y="352" width="600" height="56" rx="10" fill="#fef3c7" stroke="#d97706"/>
+<text x="34" y="374" font-size="12.5" font-weight="800" fill="#78350f">Paradoks: ürat düşürürken atak</text>
+<text x="34" y="394" font-size="11.5" fill="#78350f">Hızlı ürat düşüşü kristal birikintisinin yüzeyini bozar → kristaller yeniden inflamatuar → ilk aylarda atak sıklaşabilir</text>
+</svg>

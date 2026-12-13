@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ürat dengesi ve ürat düşürücü ilaçların etki yerleri</title>
+<desc id="d">Pürinler hipoksantin ve ksantin üzerinden ksantin oksidazla ürata dönüşür; allopurinol ve febuksostat bu enzimi inhibe eder. Ürat böbrek ve bağırsaktan atılır; hiperüriseminin en az yüzde 85-90'ı böbrekten yetersiz atılımdan kaynaklanır. Hiperürisemiyle ilişkili genlerin çoğu böbrek ve bağırsak ürat taşıyıcılarıdır: SLC2A9 (GLUT9), ABCG2, SLC22A12 (URAT1), SLC22A11 (OAT4), SLC17A1-4. Ürikozürik ilaçlar (probenesid, benzbromaron) böbrekten atılımı artırır; losartan ve fenofibratın hafif ürikozürik etkisi vardır. Pegloticase bir ürikazdır ve üratı yıkar. Serum ürat yaklaşık 6,8 mg/dL'yi aşınca kristal çekirdeklenir; tedavi hedefi 6 mg/dL altı, tofüste 5 mg/dL altıdır.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Ürat havuzu: üretim musluğu, atılım gideri</text>
+<g text-anchor="middle" font-size="12" font-weight="800">
+<rect x="20" y="50" width="110" height="40" rx="8" fill="#f1f5f9" stroke="#64748b"/><text x="75" y="75" fill="#1e293b">Pürinler</text>
+<rect x="160" y="50" width="130" height="40" rx="8" fill="#f1f5f9" stroke="#64748b"/><text x="225" y="75" fill="#1e293b">hipoksantin</text>
+<rect x="320" y="50" width="110" height="40" rx="8" fill="#f1f5f9" stroke="#64748b"/><text x="375" y="75" fill="#1e293b">ksantin</text>
+<rect x="460" y="44" width="160" height="52" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="540" y="75" fill="#78350f">ÜRAT</text>
+</g>
+<path d="M130 70 L158 70" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M290 70 L318 70" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M430 70 L458 70" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="400" y="112" text-anchor="middle" font-size="11.5" fill="#334155">ksantin oksidaz</text>
+<rect x="130" y="122" width="250" height="44" rx="8" fill="#fee2e2" stroke="#dc2626"/>
+<text x="255" y="141" text-anchor="middle" font-size="12" font-weight="800" fill="#7f1d1d">⊣ allopurinol · febuksostat</text>
+<text x="255" y="158" text-anchor="middle" font-size="11" fill="#7f1d1d">üretimi azaltır (ilk seçenek allopurinol)</text>
+<path d="M465 96 L465 174 L150 174 L150 192" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M480 96 L480 192" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M600 96 L570 192" stroke="#7c3aed" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="194" width="260" height="126" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="34" y="216" font-size="12.5" font-weight="800" fill="#1e3a8a">Böbrekten atılım</text>
+<text x="34" y="236" font-size="11.5" fill="#1e3a8a">hiperüriseminin ≥ %85–90'ı: yetersiz atılım</text>
+<text x="34" y="254" font-size="11.5" fill="#1e3a8a">taşıyıcılar: URAT1, GLUT9, OAT4, SLC17A</text>
+<text x="34" y="276" font-size="11.5" font-weight="800" fill="#1e3a8a">+ ürikozürik: probenesid, benzbromaron</text>
+<text x="34" y="294" font-size="11.5" fill="#1e3a8a">hafif: losartan, fenofibrat</text>
+<text x="34" y="312" font-size="11.5" fill="#1e3a8a">− diüretik, düşük doz aspirin, asidoz</text>
+<rect x="300" y="194" width="190" height="126" rx="10" fill="#ecfdf5" stroke="#059669"/>
+<text x="314" y="216" font-size="12.5" font-weight="800" fill="#064e3b">Bağırsaktan atılım</text>
+<text x="314" y="238" font-size="11.5" fill="#064e3b">taşıyıcı: ABCG2</text>
+<text x="314" y="258" font-size="11.5" fill="#064e3b">yetersizliği de</text>
+<text x="314" y="276" font-size="11.5" fill="#064e3b">hiperürisemi yapar</text>
+<rect x="505" y="194" width="115" height="126" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="515" y="216" font-size="12.5" font-weight="800" fill="#4c1d95">Pegloticase</text>
+<text x="515" y="238" font-size="11.5" fill="#4c1d95">ürikaz: üratı</text>
+<text x="515" y="256" font-size="11.5" fill="#4c1d95">yıkar (insanda</text>
+<text x="515" y="274" font-size="11.5" fill="#4c1d95">bu enzim yok)</text>
+<text x="515" y="298" font-size="11" fill="#4c1d95">dirençli tofüs</text>
+<text x="20" y="350" font-size="12.5" font-weight="800" fill="#0f172a">Serum ürat (mg/dL)</text>
+<rect x="20" y="360" width="600" height="20" fill="#e2e8f0"/>
+<rect x="20" y="360" width="250" height="20" fill="#bbf7d0"/>
+<rect x="270" y="360" width="50" height="20" fill="#d9f99d"/>
+<rect x="354" y="360" width="266" height="20" fill="#fecaca"/>
+<line x1="270" y1="354" x2="270" y2="386" stroke="#065f46" stroke-width="2"/>
+<line x1="320" y1="354" x2="320" y2="386" stroke="#065f46" stroke-width="2"/>
+<line x1="354" y1="354" x2="354" y2="386" stroke="#b91c1c" stroke-width="2"/>
+<g font-size="11.5" font-weight="700">
+<text x="270" y="402" text-anchor="middle" fill="#065f46">5</text>
+<text x="320" y="402" text-anchor="middle" fill="#065f46">6</text>
+<text x="360" y="402" fill="#b91c1c">6,8 çözünürlük sınırı → kristal</text>
+<text x="20" y="424" fill="#065f46">hedef &lt; 6 · tofüste &lt; 5 (kristal erir)</text>
+</g>
+</svg>
