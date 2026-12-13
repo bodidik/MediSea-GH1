@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Cushing sendromunda tedavinin hedefleri</title>
+<desc id="d">Hipofiz–adrenal–reseptör ekseni üzerinde tedavi basamakları. Temel tedavi kaynak tümörün cerrahi çıkarılmasıdır: Cushing hastalığında transsfenoidal cerrahi, adrenal kaynakta adrenalektomi. Hipofiz hedefli ilaç pasireotid; yan etkisi hiperglisemi. Adrenalde steroidogenez inhibitörleri: ketokonazol (hepatotoksisite, karaciğer testi izlemi), metirapon, osilodrostat ve damar yoluyla verilen etomidat. Glukokortikoid reseptör antagonisti mifepriston; kortizol yükselebildiği için yanıt hormonla değil klinikle izlenir. Levoketokonazol, ketokonazol, pasireotid, mifepriston ve osilodrostat QT uzatabilir; başlamadan önce EKG.</desc>
+<rect width="640" height="500" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<g font-size="13" fill="#0f172a">
+<rect x="20" y="20" width="200" height="90" rx="12" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="120" y="56" text-anchor="middle" font-size="16" font-weight="800">Hipofiz</text>
+<text x="120" y="80" text-anchor="middle" font-size="12">ACTH salgısı</text>
+<rect x="20" y="170" width="200" height="90" rx="12" fill="#fef3c7" stroke="#d97706"/>
+<text x="120" y="206" text-anchor="middle" font-size="16" font-weight="800">Adrenal korteks</text>
+<text x="120" y="230" text-anchor="middle" font-size="12">kortizol sentezi</text>
+<rect x="20" y="320" width="200" height="90" rx="12" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="120" y="356" text-anchor="middle" font-size="16" font-weight="800">Glukokortikoid</text>
+<text x="120" y="378" text-anchor="middle" font-size="16" font-weight="800">reseptörü (doku)</text>
+<line x1="120" y1="110" x2="120" y2="166" stroke="#475569" stroke-width="2.5" marker-end="url(#o)"/><text x="130" y="143" font-size="12">ACTH</text>
+<line x1="120" y1="260" x2="120" y2="316" stroke="#475569" stroke-width="2.5" marker-end="url(#o)"/><text x="130" y="293" font-size="12">kortizol</text>
+<g stroke="#dc2626" stroke-width="2.5"><line x1="222" y1="65" x2="256" y2="65"/><line x1="222" y1="215" x2="256" y2="215"/><line x1="222" y1="365" x2="256" y2="365"/></g>
+<rect x="258" y="20" width="362" height="90" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="272" y="44" font-weight="800">✂ Transsfenoidal cerrahi (Cushing hastalığı)</text>
+<text x="272" y="68" font-weight="800">Pasireotid</text><text x="358" y="68" font-size="12">aylık IM, başlangıç 10 mg</text>
+<text x="272" y="90" font-size="12" fill="#b91c1c">hiperglisemi · GİS · adrenal yetmezlik · QT</text>
+<rect x="258" y="130" width="362" height="170" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="272" y="154" font-weight="800">✂ Adrenalektomi (adrenal kaynak)</text>
+<text x="272" y="178" font-weight="800">Steroidogenez inhibitörleri:</text>
+<text x="272" y="200">• Ketokonazol <tspan font-size="12" fill="#b91c1c">hepatotoksisite → ALT izlemi</tspan></text>
+<text x="272" y="222">• Metirapon <tspan font-size="12" fill="#334155">günde 3–4 × 500–750 mg</tspan></text>
+<text x="272" y="244">• Osilodrostat <tspan font-size="12" fill="#b91c1c">QT uzaması</tspan></text>
+<text x="272" y="266">• Etomidat <tspan font-size="12" fill="#334155">tek IV seçenek; ağızdan alamayan</tspan></text>
+<text x="272" y="288" font-size="12" fill="#334155">ketokonazol androjeni de düşürür (C17-20 desmolaz)</text>
+<rect x="258" y="320" width="362" height="90" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text x="272" y="344" font-weight="800">Mifepriston (reseptör antagonisti)</text>
+<text x="272" y="366" font-size="12">ACTH ve kortizol yükselebilir →</text>
+<text x="272" y="384" font-size="12" font-weight="800">izlem hormonla değil KLİNİK yanıtla</text>
+<rect x="20" y="430" width="600" height="54" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="320" y="453" text-anchor="middle" font-weight="800" fill="#7f1d1d">QT uzatabilir: levoketokonazol · ketokonazol · pasireotid · mifepriston · osilodrostat</text>
+<text x="320" y="473" text-anchor="middle" font-size="12" fill="#7f1d1d">Başlamadan önce EKG ve risk değerlendirmesi</text>
+</g>
+</svg>
