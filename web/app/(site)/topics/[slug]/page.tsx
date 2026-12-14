@@ -322,9 +322,9 @@ function BolumKarti({ bolum, brans, renk }: { bolum: TocBolum; brans: string; re
       <span className="inline-block rounded-md bg-blue-950 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-white">
         Bölüm {bolum.no}
       </span>
-      {(bolum.amiral || bolum.tegmen) && (
+      {(bolum.amiral || bolum.binbasi || bolum.yuzbasi || bolum.tegmen) && (
         <span className="ml-2 inline-flex align-middle">
-          {bolum.amiral ? <AmiralRutbe isolar={[bolum.amiral]} sunucuAni={Date.now()} /> : <TegmenRutbe iso={bolum.tegmen!} sunucuAni={Date.now()} />}
+          {bolum.amiral ? <AmiralRutbe isolar={[bolum.amiral]} sunucuAni={Date.now()} /> : bolum.binbasi ? <AmiralRutbe isolar={[bolum.binbasi]} tur="binbasi" sunucuAni={Date.now()} /> : bolum.yuzbasi ? <AmiralRutbe isolar={[bolum.yuzbasi]} tur="yuzbasi" sunucuAni={Date.now()} /> : bolum.tegmen ? <TegmenRutbe iso={bolum.tegmen} sunucuAni={Date.now()} /> : null}
         </span>
       )}
       <span className="mt-1.5 block font-serif text-[19px] font-bold leading-snug text-blue-950">
@@ -347,7 +347,7 @@ function BolumKarti({ bolum, brans, renk }: { bolum: TocBolum; brans: string; re
           <p className="mb-1.5 px-1 text-[11px] font-bold uppercase tracking-wider text-slate-600">Alt başlıklar</p>
           <ul className="grid grid-cols-1 gap-1.5 sm:grid-cols-2 sm:gap-2">
             {ilk.map((c) => (
-              <AltSatir key={c.slug} slug={c.slug} baslik={c.baslik} alt={c.altToplam} brans={brans} amiral={c.amiral} tegmen={c.tegmen} amiralAlt={c.amiralAlt} tegmenAlt={c.tegmenAlt} />
+              <AltSatir key={c.slug} slug={c.slug} baslik={c.baslik} alt={c.altToplam} brans={brans} amiral={c.amiral} tegmen={c.tegmen} binbasi={c.binbasi} yuzbasi={c.yuzbasi} amiralAlt={c.amiralAlt} tegmenAlt={c.tegmenAlt} binbasiAlt={c.binbasiAlt} yuzbasiAlt={c.yuzbasiAlt} />
             ))}
           </ul>
           {kalan.length > 0 && (
@@ -358,7 +358,7 @@ function BolumKarti({ bolum, brans, renk }: { bolum: TocBolum; brans: string; re
               </summary>
               <ul className="mt-1.5 grid grid-cols-1 gap-1.5 sm:grid-cols-2 sm:gap-2">
                 {kalan.map((c) => (
-                  <AltSatir key={c.slug} slug={c.slug} baslik={c.baslik} alt={c.altToplam} brans={brans} amiral={c.amiral} tegmen={c.tegmen} amiralAlt={c.amiralAlt} tegmenAlt={c.tegmenAlt} />
+                  <AltSatir key={c.slug} slug={c.slug} baslik={c.baslik} alt={c.altToplam} brans={brans} amiral={c.amiral} tegmen={c.tegmen} binbasi={c.binbasi} yuzbasi={c.yuzbasi} amiralAlt={c.amiralAlt} tegmenAlt={c.tegmenAlt} binbasiAlt={c.binbasiAlt} yuzbasiAlt={c.yuzbasiAlt} />
                 ))}
               </ul>
             </details>
@@ -369,7 +369,7 @@ function BolumKarti({ bolum, brans, renk }: { bolum: TocBolum; brans: string; re
   );
 }
 
-function AltSatir({ slug, baslik, alt, brans, amiral, tegmen, amiralAlt, tegmenAlt }: { slug: string; baslik: string; alt: number; brans: string; amiral?: string; tegmen?: string; amiralAlt: string[]; tegmenAlt: string[] }) {
+function AltSatir({ slug, baslik, alt, brans, amiral, tegmen, binbasi, yuzbasi, amiralAlt, tegmenAlt, binbasiAlt, yuzbasiAlt }: { slug: string; baslik: string; alt: number; brans: string; amiral?: string; tegmen?: string; binbasi?: string; yuzbasi?: string; amiralAlt: string[]; tegmenAlt: string[]; binbasiAlt: string[]; yuzbasiAlt: string[] }) {
   return (
     <li>
       <Link
@@ -379,8 +379,12 @@ function AltSatir({ slug, baslik, alt, brans, amiral, tegmen, amiralAlt, tegmenA
         <span aria-hidden="true" className="text-sky-500">›</span>
         <span className="min-w-0 flex-1">{baslik}</span>
         {amiral && <AmiralRutbe isolar={[amiral]} sunucuAni={Date.now()} />}
+        {!amiral && binbasi && <AmiralRutbe isolar={[binbasi]} tur="binbasi" sunucuAni={Date.now()} />}
+        {!amiral && yuzbasi && <AmiralRutbe isolar={[yuzbasi]} tur="yuzbasi" sunucuAni={Date.now()} />}
         {!amiral && tegmen && <TegmenRutbe iso={tegmen} sunucuAni={Date.now()} />}
         {amiralAlt.length > 0 && <AmiralRutbe isolar={amiralAlt} alt sunucuAni={Date.now()} />}
+        {binbasiAlt.length > 0 && <AmiralRutbe isolar={binbasiAlt} alt tur="binbasi" sunucuAni={Date.now()} />}
+        {yuzbasiAlt.length > 0 && <AmiralRutbe isolar={yuzbasiAlt} alt tur="yuzbasi" sunucuAni={Date.now()} />}
         {tegmenAlt.length > 0 && <AmiralRutbe isolar={tegmenAlt} alt tur="tegmen" sunucuAni={Date.now()} />}
         {alt > 0 && (
           <span className="shrink-0 rounded-full bg-slate-100 px-1.5 text-[11px] font-bold text-slate-600" title={`${alt} ileri okuma`}>

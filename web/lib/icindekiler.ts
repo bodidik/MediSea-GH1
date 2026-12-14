@@ -36,6 +36,11 @@ export type TocKonu = {
   tegmen?: string;
   /** Bütün torunlardaki teğmen sayfaların tarihleri (amiral olmayanlar). */
   tegmenAlt: string[];
+  /** Ara rütbeler (14 Ara 2026): binbaşı (K1–K5'ten 4), yüzbaşı (3) — teğmenle aynı düzen. */
+  binbasi?: string;
+  binbasiAlt: string[];
+  yuzbasi?: string;
+  yuzbasiAlt: string[];
   /** Doğrudan çocuklar (birincil ebeveyni bu konu olanlar). */
   cocuklar: TocKonu[];
   /** Bütün torunlar dahil alt konu sayısı. */
@@ -49,6 +54,8 @@ export type TocBolum = {
   baslik: string;
   /** Bölümün kendisi teğmen ise tarihi. */
   tegmen?: string;
+  binbasi?: string;
+  yuzbasi?: string;
   /** Bölümün kendisi amiral ise tarihi (sanal bölümde yok). */
   amiral?: string;
   cocuklar: TocKonu[];
@@ -57,7 +64,7 @@ export type TocBolum = {
 
 export type TocKisim = { no: number; baslik: string; bolumler: TocBolum[] };
 
-export type DuzKonu = { slug: string; baslik: string; yol: string; amiral?: string; tegmen?: string };
+export type DuzKonu = { slug: string; baslik: string; yol: string; amiral?: string; tegmen?: string; binbasi?: string; yuzbasi?: string };
 
 export type Icindekiler = {
   kisimlar: TocKisim[];
@@ -67,7 +74,7 @@ export type Icindekiler = {
   duz: DuzKonu[];
 };
 
-type Ham = { slug: string; baslik: string; order: number; ebeveynler: string[]; gizli: boolean; amiral?: string; tegmen?: string };
+type Ham = { slug: string; baslik: string; order: number; ebeveynler: string[]; gizli: boolean; amiral?: string; tegmen?: string; binbasi?: string; yuzbasi?: string };
 
 type DuzenGirdisi = {
   kisimlar: { baslik: string; bolumler: string[] }[];
@@ -95,6 +102,8 @@ function konulariOku(brans: string): Ham[] {
         gizli: veri.meta?.hidden === true,
         amiral: veri.meta?.nisan === "amiral" ? isoTarih(veri.meta?.updatedAt) : undefined,
         tegmen: veri.meta?.nisan === "tegmen" ? isoTarih(veri.meta?.updatedAt) : undefined,
+        binbasi: veri.meta?.nisan === "binbasi" ? isoTarih(veri.meta?.updatedAt) : undefined,
+        yuzbasi: veri.meta?.nisan === "yuzbasi" ? isoTarih(veri.meta?.updatedAt) : undefined,
       });
     } catch {
       // bozuk dosya listeyi düşürmesin
@@ -116,6 +125,10 @@ const amiralTopla = (l: TocKonu[]): string[] =>
   l.flatMap((x) => (x.amiral ? [x.amiral, ...x.amiralAlt] : x.amiralAlt));
 const tegmenTopla = (l: TocKonu[]): string[] =>
   l.flatMap((x) => (!x.amiral && x.tegmen ? [x.tegmen, ...x.tegmenAlt] : x.tegmenAlt));
+const binbasiTopla = (l: TocKonu[]): string[] =>
+  l.flatMap((x) => (x.binbasi ? [x.binbasi, ...x.binbasiAlt] : x.binbasiAlt));
+const yuzbasiTopla = (l: TocKonu[]): string[] =>
+  l.flatMap((x) => (x.yuzbasi ? [x.yuzbasi, ...x.yuzbasiAlt] : x.yuzbasiAlt));
 
 export function bransIcindekiler(brans: string): Icindekiler {
   const tum = konulariOku(brans);
@@ -148,6 +161,10 @@ export function bransIcindekiler(brans: string): Icindekiler {
           tegmen: c.tegmen,
           amiralAlt: amiralTopla(cocuklar),
           tegmenAlt: tegmenTopla(cocuklar),
+          binbasi: c.binbasi,
+          binbasiAlt: binbasiTopla(cocuklar),
+          yuzbasi: c.yuzbasi,
+          yuzbasiAlt: yuzbasiTopla(cocuklar),
           cocuklar,
           altToplam: cocuklar.reduce((t, x) => t + 1 + x.altToplam, 0),
         };
@@ -180,6 +197,8 @@ export function bransIcindekiler(brans: string): Icindekiler {
         baslik: gercek.baslik,
         amiral: gercek.amiral,
         tegmen: gercek.tegmen,
+        binbasi: gercek.binbasi,
+        yuzbasi: gercek.yuzbasi,
         cocuklar,
         altToplam: cocuklar.reduce((t, x) => t + 1 + x.altToplam, 0),
       };
@@ -189,7 +208,7 @@ export function bransIcindekiler(brans: string): Icindekiler {
       kullanilan.add(kimlik);
       const cocuklar: TocKonu[] = grup.map((k) => {
         const alt = agac(k.slug, new Set([k.slug]));
-        return { slug: k.slug, baslik: k.baslik, amiral: k.amiral, tegmen: k.tegmen, amiralAlt: amiralTopla(alt), tegmenAlt: tegmenTopla(alt), cocuklar: alt, altToplam: alt.reduce((t, x) => t + 1 + x.altToplam, 0) };
+        return { slug: k.slug, baslik: k.baslik, amiral: k.amiral, tegmen: k.tegmen, amiralAlt: amiralTopla(alt), tegmenAlt: tegmenTopla(alt), binbasi: k.binbasi, binbasiAlt: binbasiTopla(alt), yuzbasi: k.yuzbasi, yuzbasiAlt: yuzbasiTopla(alt), cocuklar: alt, altToplam: alt.reduce((t, x) => t + 1 + x.altToplam, 0) };
       });
       return {
         slug: null,
@@ -236,13 +255,13 @@ export function bransIcindekiler(brans: string): Icindekiler {
   const duz: DuzKonu[] = [];
   const gez = (liste: TocKonu[], yol: string) => {
     for (const x of liste) {
-      duz.push({ slug: x.slug, baslik: x.baslik, yol, amiral: x.amiral, tegmen: x.tegmen });
+      duz.push({ slug: x.slug, baslik: x.baslik, yol, amiral: x.amiral, tegmen: x.tegmen, binbasi: x.binbasi, yuzbasi: x.yuzbasi });
       gez(x.cocuklar, yol);
     }
   };
   for (const k of kisimlar) {
     for (const b of k.bolumler) {
-      if (b.slug) duz.push({ slug: b.slug, baslik: b.baslik, yol: k.baslik, amiral: b.amiral, tegmen: b.tegmen });
+      if (b.slug) duz.push({ slug: b.slug, baslik: b.baslik, yol: k.baslik, amiral: b.amiral, tegmen: b.tegmen, binbasi: b.binbasi, yuzbasi: b.yuzbasi });
       gez(b.cocuklar, b.slug ? `${k.baslik} › ${b.baslik}` : k.baslik);
     }
   }
@@ -270,26 +289,36 @@ export function roma(n: number): string {
  * "amiral sayfa", daha derindeki "amiral ileri okuma". Tarihler döner;
  * süre (bir yıl) istemcide bugüne göre sayılır — SSG'de donmasın.
  */
-export function bransAmiral(brans: string): { sayfa: string[]; ileri: string[]; tegmenSayfa: string[]; tegmenIleri: string[] } {
+export function bransAmiral(brans: string): { sayfa: string[]; ileri: string[]; tegmenSayfa: string[]; tegmenIleri: string[]; binbasiSayfa: string[]; binbasiIleri: string[]; yuzbasiSayfa: string[]; yuzbasiIleri: string[] } {
   const sayfa: string[] = [];
   const ileri: string[] = [];
   const tegmenSayfa: string[] = [];
   const tegmenIleri: string[] = [];
+  const binbasiSayfa: string[] = [];
+  const binbasiIleri: string[] = [];
+  const yuzbasiSayfa: string[] = [];
+  const yuzbasiIleri: string[] = [];
   for (const k of bransIcindekiler(brans).kisimlar) {
     for (const b of k.bolumler) {
       // Bölümün kendisi de ana konudur (osteoporoz, KOAH, kalp yetmezliği…);
       // yalnız çocuklara bakınca 23 amiral ana sayfa hiç sayılmıyordu.
       if (b.amiral) sayfa.push(b.amiral);
       else if (b.tegmen) tegmenSayfa.push(b.tegmen);
+      else if (b.binbasi) binbasiSayfa.push(b.binbasi);
+      else if (b.yuzbasi) yuzbasiSayfa.push(b.yuzbasi);
       for (const c of b.cocuklar) {
         if (c.amiral) sayfa.push(c.amiral);
         else if (c.tegmen) tegmenSayfa.push(c.tegmen);
+        else if (c.binbasi) binbasiSayfa.push(c.binbasi);
+        else if (c.yuzbasi) yuzbasiSayfa.push(c.yuzbasi);
         ileri.push(...c.amiralAlt);
         tegmenIleri.push(...c.tegmenAlt);
+        binbasiIleri.push(...c.binbasiAlt);
+        yuzbasiIleri.push(...c.yuzbasiAlt);
       }
     }
   }
-  return { sayfa, ileri, tegmenSayfa, tegmenIleri };
+  return { sayfa, ileri, tegmenSayfa, tegmenIleri, binbasiSayfa, binbasiIleri, yuzbasiSayfa, yuzbasiIleri };
 }
 
 /**
@@ -304,22 +333,32 @@ export function katmanSayilari(branslar: string[]) {
   const amiralIleri: string[] = [];
   const tegmenKonu: string[] = [];
   const tegmenIleri: string[] = [];
+  const binbasiKonu: string[] = [];
+  const binbasiIleri: string[] = [];
+  const yuzbasiKonu: string[] = [];
+  const yuzbasiIleri: string[] = [];
   for (const brans of branslar) {
     for (const k of bransIcindekiler(brans).kisimlar) {
       for (const b of k.bolumler) {
         if (b.slug) konu++;
         if (b.amiral) amiralKonu.push(b.amiral);
         else if (b.tegmen) tegmenKonu.push(b.tegmen);
+        else if (b.binbasi) binbasiKonu.push(b.binbasi);
+        else if (b.yuzbasi) yuzbasiKonu.push(b.yuzbasi);
         for (const c of b.cocuklar) {
           konu++;
           ileri += c.altToplam;
           if (c.amiral) amiralKonu.push(c.amiral);
           else if (c.tegmen) tegmenKonu.push(c.tegmen);
+          else if (c.binbasi) binbasiKonu.push(c.binbasi);
+          else if (c.yuzbasi) yuzbasiKonu.push(c.yuzbasi);
           amiralIleri.push(...c.amiralAlt);
           tegmenIleri.push(...c.tegmenAlt);
+          binbasiIleri.push(...c.binbasiAlt);
+          yuzbasiIleri.push(...c.yuzbasiAlt);
         }
       }
     }
   }
-  return { konu, ileri, amiralKonu, amiralIleri, tegmenKonu, tegmenIleri };
+  return { konu, ileri, amiralKonu, amiralIleri, tegmenKonu, tegmenIleri, binbasiKonu, binbasiIleri, yuzbasiKonu, yuzbasiIleri };
 }

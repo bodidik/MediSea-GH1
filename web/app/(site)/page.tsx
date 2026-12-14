@@ -116,12 +116,16 @@ export default async function Home() {
                 <div className="text-xl font-black text-blue-950 leading-none">{katman.konu}</div>
                 <div className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mt-1">Konu</div>
                 <AmiralSayi isolar={katman.amiralKonu} ad="konu" sunucuAni={Date.now()} />
+                <AmiralSayi isolar={katman.binbasiKonu} ad="konu" tur="binbasi" sunucuAni={Date.now()} />
+                <AmiralSayi isolar={katman.yuzbasiKonu} ad="konu" tur="yuzbasi" sunucuAni={Date.now()} />
                 <AmiralSayi isolar={katman.tegmenKonu} ad="konu" tur="tegmen" sunucuAni={Date.now()} />
               </div>
               <div className="flex-1 text-center py-3">
                 <div className="text-xl font-black text-blue-950 leading-none">{katman.ileri}</div>
                 <div className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mt-1">İleri okuma</div>
                 <AmiralSayi isolar={katman.amiralIleri} ad="ileri okuma" sunucuAni={Date.now()} />
+                <AmiralSayi isolar={katman.binbasiIleri} ad="ileri okuma" tur="binbasi" sunucuAni={Date.now()} />
+                <AmiralSayi isolar={katman.yuzbasiIleri} ad="ileri okuma" tur="yuzbasi" sunucuAni={Date.now()} />
                 <AmiralSayi isolar={katman.tegmenIleri} ad="ileri okuma" tur="tegmen" sunucuAni={Date.now()} />
               </div>
               <div className="flex-1 text-center py-3">
@@ -222,6 +226,12 @@ export default async function Home() {
                             </p>
                             {(amiral.sayfa.length > 0 || amiral.ileri.length > 0) && (
                               <AmiralSayac sayfa={amiral.sayfa} ileri={amiral.ileri} sunucuAni={Date.now()} />
+                            )}
+                            {(amiral.binbasiSayfa.length > 0 || amiral.binbasiIleri.length > 0) && (
+                              <AmiralSayac sayfa={amiral.binbasiSayfa} ileri={amiral.binbasiIleri} tur="binbasi" sunucuAni={Date.now()} />
+                            )}
+                            {(amiral.yuzbasiSayfa.length > 0 || amiral.yuzbasiIleri.length > 0) && (
+                              <AmiralSayac sayfa={amiral.yuzbasiSayfa} ileri={amiral.yuzbasiIleri} tur="yuzbasi" sunucuAni={Date.now()} />
                             )}
                             {(amiral.tegmenSayfa.length > 0 || amiral.tegmenIleri.length > 0) && (
                               <AmiralSayac sayfa={amiral.tegmenSayfa} ileri={amiral.tegmenIleri} tur="tegmen" sunucuAni={Date.now()} />

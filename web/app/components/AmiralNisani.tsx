@@ -46,8 +46,8 @@ type Props = {
    *   binbaşı — K1–K5'ten dördü
    *   yüzbaşı — K1–K5'ten üçü
    *   teğmen  — kaynakla yenilendi, ölçütün çoğu eksik (çoğu kez tek kaynak)
-   * Değer `meta.nisan`dan gelir ("binbasi" · "yuzbasi"). İndeks ve sayaç
-   * rozetleri şimdilik yalnız amiral ve teğmeni sayar.
+   * Değer `meta.nisan`dan gelir ("binbasi" · "yuzbasi"); branş indeksi, arama
+   * ve ana sayfa sayaçları da dört rütbeyi ayrı rozetle gösterir.
    */
   nisan?: string;
   /** Sunucunun hesapladığı an; istemci kurulunca bugüne güncellenir. */
@@ -211,13 +211,17 @@ export function AmiralSayac({ sayfa, ileri, tur = "amiral", sunucuAni }: { sayfa
   );
 }
 
-type Rutbe = "amiral" | "tegmen";
+export type Rutbe = "amiral" | "binbasi" | "yuzbasi" | "tegmen";
 const RUTBE: Record<Rutbe, { ad: string; Ad: string; kap: string; yazi: string }> = {
   amiral: { ad: "amiral", Ad: "Amiral", kap: "border-amber-300 bg-amber-50", yazi: "text-amber-900" },
+  binbasi: { ad: "binbaşı", Ad: "Binbaşı", kap: "border-violet-300 bg-violet-50", yazi: "text-violet-900" },
+  yuzbasi: { ad: "yüzbaşı", Ad: "Yüzbaşı", kap: "border-emerald-300 bg-emerald-50", yazi: "text-emerald-900" },
   tegmen: { ad: "teğmen", Ad: "Teğmen", kap: "border-sky-300 bg-sky-50", yazi: "text-sky-900" },
 };
 
 function RutbeSimgesi({ tur, boy }: { tur: Rutbe; boy: string }) {
+  if (tur === "binbasi") return <SeritSimgesi zemin={ARA_RUTBE.binbasi.zemin} serit={3} boy={boy} />;
+  if (tur === "yuzbasi") return <SeritSimgesi zemin={ARA_RUTBE.yuzbasi.zemin} serit={2} boy={boy} />;
   return tur === "tegmen" ? <TegmenSimgesi boy={boy} /> : <AmiralSimgesi soluk={false} boy={boy} />;
 }
 
@@ -251,9 +255,9 @@ function TegmenSimgesi({ boy = "h-8 w-8" }: { boy?: string }) {
 }
 
 /** Ara rütbe — yıldız altında şerit sayısı rütbeyi söyler (yüzbaşı 2, binbaşı 3). */
-function SeritSimgesi({ zemin, serit }: { zemin: string; serit: number }) {
+function SeritSimgesi({ zemin, serit, boy = "h-8 w-8" }: { zemin: string; serit: number; boy?: string }) {
   return (
-    <svg aria-hidden="true" viewBox="0 0 32 32" className="h-8 w-8 shrink-0" fill="none">
+    <svg aria-hidden="true" viewBox="0 0 32 32" className={boy + " shrink-0"} fill="none">
       <circle cx="16" cy="16" r="15" fill={zemin} />
       <circle cx="16" cy="16" r="13" stroke="#fcd34d" strokeWidth="1.5" />
       <path d="M16 6l1.3 2.7 3 .4-2.2 2 .5 2.9-2.6-1.4-2.6 1.4.5-2.9-2.2-2 3-.4z" fill="#fbbf24" />
