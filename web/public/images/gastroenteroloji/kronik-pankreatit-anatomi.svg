@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pankreas: normal anatomi ve kronik pankreatitte görülen değişiklikler</title>
+<desc id="d">Üstte normal pankreas: baş duodenumun C kıvrımında, sonra boyun, gövde ve dalağa uzanan kuyruk. Ana pankreas kanalı kuyruktan başa ilerler ve ana safra kanalıyla birlikte duodenal papillaya açılır. Splenik ven bezin arka yüzünde seyreder. Altta kronik pankreatit: bez atrofik, ana kanal yer yer daralmış ve genişlemiş, kanal içinde taşlar ve parankimde kalsifikasyonlar var; baştaki fibroz ana safra kanalını sıkıştırabilir, arka yüzdeki inflamasyon splenik ven trombozuna yol açabilir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Pankreas: normal ve kronik pankreatit</text>
+
+<!-- NORMAL -->
+<text x="20" y="56" font-size="12" font-weight="800" fill="#0369a1">Normal</text>
+<path d="M60 70 C40 90 40 165 70 185 L120 185" fill="none" stroke="#94a3b8" stroke-width="14" stroke-linecap="round"/>
+<text x="24" y="132" font-size="10.5" fill="#475569" transform="rotate(-90 24 132)">duodenum</text>
+<path d="M78 95 C110 80 140 120 160 120 C220 115 300 95 380 90 C440 86 500 82 540 96 C556 102 552 122 536 126 C490 134 430 128 380 134 C300 142 230 150 170 158 C130 166 90 170 76 150 C66 130 66 104 78 95 Z" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<ellipse cx="585" cy="98" rx="32" ry="26" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="585" y="102" text-anchor="middle" font-size="10.5" fill="#581c87">dalak</text>
+<path d="M530 112 C450 112 380 116 300 124 C220 132 160 140 110 146 L72 148" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M100 60 L92 142 L72 148" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="70" cy="149" r="5" fill="#0f172a"/>
+<path d="M120 172 C220 168 380 150 552 132" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="104" y="74" font-size="10.5" fill="#15803d">ana safra kanalı</text>
+<text x="150" y="200" font-size="10.5" fill="#1d4ed8">━ mavi: ana pankreas kanalı (Wirsung), kuyruktan papillaya</text>
+<text x="330" y="176" font-size="10.5" fill="#6d28d9">splenik ven (arka yüz)</text>
+<text x="40" y="200" font-size="10.5" fill="#0f172a">papilla</text>
+<text x="120" y="118" font-size="11" font-weight="700" fill="#78350f">baş</text>
+<text x="190" y="122" font-size="11" font-weight="700" fill="#78350f">boyun</text>
+<text x="390" y="128" font-size="11" font-weight="700" fill="#78350f">gövde</text>
+<text x="500" y="110" font-size="11" font-weight="700" fill="#78350f">kuyruk</text>
+
+<line x1="20" y1="218" x2="620" y2="218" stroke="#e2e8f0" stroke-width="1.5"/>
+
+<!-- KRONİK -->
+<text x="20" y="242" font-size="12" font-weight="800" fill="#b91c1c">Kronik pankreatit</text>
+<path d="M60 256 C40 276 40 351 70 371 L120 371" fill="none" stroke="#94a3b8" stroke-width="14" stroke-linecap="round"/>
+<path d="M80 282 C110 270 140 300 165 302 C230 298 300 286 380 282 C440 279 495 278 530 288 C542 293 540 306 528 309 C490 314 430 310 380 314 C300 320 232 328 172 334 C130 342 92 350 78 332 C68 314 68 292 80 282 Z" fill="#fef3c7" stroke="#92400e" stroke-width="2" stroke-dasharray="3 2"/>
+<ellipse cx="585" cy="290" rx="38" ry="30" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="585" y="294" text-anchor="middle" font-size="10.5" fill="#581c87">dalak</text>
+<path d="M525 298 L470 300 M470 296 C450 296 440 304 420 304 L380 304 M380 300 C350 296 330 310 300 310 L260 312 M260 308 C230 316 210 320 180 322 L110 330 L74 334" fill="none" stroke="#2563eb" stroke-width="7" stroke-linecap="round"/>
+<path d="M470 299 L380 302 M300 311 L260 311" stroke="#2563eb" stroke-width="2"/>
+<g fill="#334155"><circle cx="440" cy="300" r="3.5"/><circle cx="330" cy="306" r="4"/><circle cx="200" cy="320" r="4.5"/><circle cx="150" cy="325" r="4"/><circle cx="120" cy="328" r="3.5"/></g>
+<g fill="#64748b"><circle cx="420" cy="290" r="1.8"/><circle cx="360" cy="318" r="1.8"/><circle cx="240" cy="300" r="1.8"/><circle cx="105" cy="300" r="1.8"/><circle cx="130" cy="310" r="1.8"/><circle cx="500" cy="296" r="1.8"/><circle cx="280" cy="322" r="1.8"/></g>
+<path d="M100 246 L92 300 M92 316 L92 328 L74 334" fill="none" stroke="#16a34a" stroke-width="3"/>
+<path d="M86 300 L98 300 M86 316 L98 316" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="72" cy="335" r="5" fill="#0f172a"/>
+<path d="M120 358 C220 354 300 346 380 338" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M380 338 C450 332 500 326 552 318" fill="none" stroke="#7c3aed" stroke-width="5"/>
+<text x="140" y="396" font-size="10.5" fill="#0f172a">● kanal içi taş   · parankim kalsifikasyonu   ═ daralma ve genişleme (zincir görünümü)</text>
+<text x="104" y="262" font-size="10.5" fill="#b91c1c">baştaki fibroz safra kanalını sıkıştırır</text>
+<text x="400" y="356" font-size="10.5" fill="#6d28d9">splenik ven trombozu</text>
+<text x="400" y="370" font-size="10.5" fill="#6d28d9">→ izole gastrik varis</text>
+<text x="390" y="275" font-size="10.5" fill="#92400e">atrofik, fibrotik bez</text>
+<text x="20" y="414" font-size="10" fill="#64748b">Şematik; ölçeksiz. Kaynak: UpToDate 2026 (tanı, komplikasyonlar), ACR 2026.</text>
+</svg>

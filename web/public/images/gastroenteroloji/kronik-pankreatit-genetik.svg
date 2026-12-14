@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kronik pankreatitin genetiği: asiner hücrede tripsin dengesi ve duktus hücresi</title>
+<desc id="d">Asiner hücrede tripsinojen tripsine dönüşür; erken etkinleşen tripsin öteki sindirim enzimlerini etkinleştirerek hasar yapar. PRSS1 katyonik tripsinojen genidir: kazanç fonksiyonlu mutasyon anormal tripsin üretir, otozomal dominant, penetrans yaklaşık yüzde 80, en sık varyantlar R122H ve N29I. SPINK1 serin proteaz inhibitörüdür ve tripsini frenler; kimotripsin C (CTRC) tripsini yıkan koruyucu enzimdir; bu genlerdeki işlev kaybı freni zayıflatır. CPA1 ve CEL varyantları protein yanlış katlanması ve endoplazmik retikulum stresiyle hasar yapar. Duktus hücresinde CFTR bikarbonattan zengin sıvıyı salgılar; varyant duktus akışını bozar. SPINK1, CFTR ve CTRC değiştirici genlerdir: yatkınlığı artırır ya da ilerlemeyi hızlandırır. Erken başlangıçlı idiyopatik hastalığın yaklaşık yarısında bu üç genden birinde varyant vardır. PRSS1 ilişkili hastaların yüzde 70'inden fazlası 18 yaşından önce başvurur ve 70 yaşa kadar pankreas kanseri insidansı yaklaşık yüzde 40'tır. Genetik test endikasyonları: çocuklukta açıklanamayan atak, nedensiz tekrarlayan atak, 25 yaşından önce başlayan ya da 40 yaş altında idiyopatik kronik pankreatit, aile öyküsü.</desc>
+<rect width="640" height="450" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+<marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16a34a"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Genetik: tripsin gazı ile freni arasındaki denge</text>
+
+<rect x="20" y="42" width="400" height="250" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="34" y="62" font-size="12" font-weight="800" fill="#78350f">Asiner hücre</text>
+<g font-size="10.5">
+<rect x="40" y="80" width="110" height="34" rx="6" fill="#fff" stroke="#64748b"/>
+<text x="95" y="101" text-anchor="middle" font-weight="700" fill="#1e293b">tripsinojen</text>
+<rect x="250" y="80" width="110" height="34" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="305" y="101" text-anchor="middle" font-weight="800" fill="#7f1d1d">tripsin</text>
+<path d="M150 97 L246 97" stroke="#dc2626" stroke-width="2.5" marker-end="url(#o)"/>
+<text x="198" y="90" text-anchor="middle" fill="#b91c1c">erken etkinleşme</text>
+<path d="M305 114 L305 140" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="225" y="142" width="160" height="34" rx="6" fill="#fff" stroke="#dc2626"/>
+<text x="305" y="157" text-anchor="middle" fill="#7f1d1d">öteki enzimler etkin</text>
+<text x="305" y="170" text-anchor="middle" fill="#7f1d1d">→ otodijesyon, hasar</text>
+
+<rect x="36" y="134" width="170" height="44" rx="8" fill="#fef2f2" stroke="#dc2626"/>
+<text x="46" y="152" font-weight="800" fill="#7f1d1d">PRSS1 — GAZ</text>
+<text x="46" y="168" fill="#1e293b">kazanç fonksiyonu: anormal tripsin</text>
+<path d="M120 134 L150 106" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+<rect x="36" y="194" width="170" height="44" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+<text x="46" y="212" font-weight="800" fill="#14532d">SPINK1 — FREN</text>
+<text x="46" y="228" fill="#1e293b">tripsin inhibitörü</text>
+<rect x="225" y="194" width="180" height="44" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+<text x="235" y="212" font-weight="800" fill="#14532d">CTRC — FREN</text>
+<text x="235" y="228" fill="#1e293b">tripsini yıkan koruyucu enzim</text>
+<path d="M206 200 L255 116" stroke="#16a34a" stroke-width="2" marker-end="url(#k)"/>
+<path d="M395 200 C418 170 412 110 364 100" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#k)"/>
+<text x="34" y="262" fill="#1e293b">Fren genlerinde işlev kaybı → koruma zayıflar</text>
+<text x="34" y="280" fill="#1e293b">CPA1, CEL: yanlış katlanma + ER stresi</text>
+
+<rect x="440" y="42" width="180" height="140" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="454" y="62" font-size="12" font-weight="800" fill="#1e3a8a">Duktus hücresi</text>
+<rect x="456" y="76" width="148" height="34" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="530" y="97" text-anchor="middle" font-weight="800" fill="#1e3a8a">CFTR</text>
+<path d="M530 110 L530 134" stroke="#2563eb" stroke-width="2" marker-end="url(#o)"/>
+<text x="530" y="150" text-anchor="middle" fill="#1e293b">bikarbonatlı sıvı salgısı</text>
+<text x="530" y="168" text-anchor="middle" fill="#1e293b">varyant: duktus akışı bozulur</text>
+
+<rect x="440" y="196" width="180" height="96" rx="14" fill="#f8fafc" stroke="#64748b"/>
+<text x="452" y="214" font-weight="800" fill="#0f172a">Kalıtım</text>
+<text x="452" y="232" fill="#1e293b">PRSS1: otozomal dominant,</text>
+<text x="452" y="246" fill="#1e293b">  penetrans ~%80</text>
+<text x="452" y="264" fill="#1e293b">SPINK1, CFTR, CTRC:</text>
+<text x="452" y="278" fill="#1e293b">  değiştirici genler</text>
+
+<rect x="20" y="306" width="300" height="130" rx="12" fill="#fff" stroke="#334155"/>
+<text x="32" y="326" font-size="12" font-weight="800" fill="#0f172a">Akılda tutulacak sayılar</text>
+<text x="32" y="346" fill="#1e293b">Erken başlangıçlı idiyopatikte ~yarısında</text>
+<text x="32" y="360" fill="#1e293b">  SPINK1 / CFTR / CTRC varyantı</text>
+<text x="32" y="378" fill="#1e293b">PRSS1: %70'ten fazlası 18 yaştan önce;</text>
+<text x="32" y="392" fill="#1e293b">  sık varyantlar R122H, N29I</text>
+<text x="32" y="410" fill="#1e293b">PRSS1: 70 yaşa kadar kanser ~%40</text>
+<text x="32" y="426" fill="#1e293b">Avrupa kökeninde %29, Afrika kökeninde %8</text>
+
+<rect x="330" y="306" width="290" height="130" rx="12" fill="#f5f3ff" stroke="#7c3aed"/>
+<text x="342" y="326" font-size="12" font-weight="800" fill="#4c1d95">Genetik test kime?</text>
+<text x="342" y="346" fill="#1e293b">• çocuklukta açıklanamayan akut atak</text>
+<text x="342" y="364" fill="#1e293b">• nedeni bulunamayan tekrarlayan atak</text>
+<text x="342" y="382" fill="#1e293b">• &lt;25 yaşta başlayan ya da &lt;40 yaşta</text>
+<text x="342" y="396" fill="#1e293b">   idiyopatik kronik pankreatit</text>
+<text x="342" y="414" fill="#1e293b">• aile öyküsü, PRSS1 taşıyıcı akraba</text>
+<text x="342" y="430" fill="#64748b">Panel: PRSS1 SPINK1 CPA1 CTRC CEL CFTR</text>
+</g>
+</svg>
