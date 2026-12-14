@@ -39,11 +39,41 @@ type Props = {
    * gelince amirale döner. Amiral gibi bir yıl geçerli.
    */
   tegmen?: boolean;
+  /**
+   * RÜTBE MERDİVENİ (14 Ara 2026, kullanıcı isteği): amiralle teğmen arasına
+   * iki basamak. Ölçüt `scripts/amiral-olcum.cjs`in nesnel K1–K5'i:
+   *   amiral  — K1–K5'in beşi + bağımsız doğrulama + kullanıcı onayı
+   *   binbaşı — K1–K5'ten dördü
+   *   yüzbaşı — K1–K5'ten üçü
+   *   teğmen  — kaynakla yenilendi, ölçütün çoğu eksik (çoğu kez tek kaynak)
+   * Değer `meta.nisan`dan gelir ("binbasi" · "yuzbasi"). İndeks ve sayaç
+   * rozetleri şimdilik yalnız amiral ve teğmeni sayar.
+   */
+  nisan?: string;
   /** Sunucunun hesapladığı an; istemci kurulunca bugüne güncellenir. */
   sunucuAni: number;
 };
 
-export default function AmiralNisani({ iso, amiral, tegmen = false, sunucuAni }: Props) {
+const ARA_RUTBE: Record<string, { Ad: string; aciklama: string; kap: string; baslik: string; zemin: string; serit: number }> = {
+  binbasi: {
+    Ad: "Binbaşı sayfası",
+    aciklama: "Amiral ölçütünün beş nesnel maddesinden dördünü karşılıyor; eksik madde tamamlanınca yükselecek",
+    kap: "border-violet-300 bg-violet-50",
+    baslik: "text-violet-900",
+    zemin: "#4c1d95",
+    serit: 3,
+  },
+  yuzbasi: {
+    Ad: "Yüzbaşı sayfası",
+    aciklama: "Amiral ölçütünün beş nesnel maddesinden üçünü karşılıyor; kaynak ve kapsam tamamlanınca yükselecek",
+    kap: "border-emerald-300 bg-emerald-50",
+    baslik: "text-emerald-900",
+    zemin: "#064e3b",
+    serit: 2,
+  },
+};
+
+export default function AmiralNisani({ iso, amiral, tegmen = false, nisan, sunucuAni }: Props) {
   const [simdi, setSimdi] = useState(sunucuAni);
   useEffect(() => setSimdi(Date.now()), []);
 
@@ -67,6 +97,19 @@ export default function AmiralNisani({ iso, amiral, tegmen = false, sunucuAni }:
             Çalışma tablosu ve kılavuzlar arası fark tablosuyla, yayın metninden derinleştirildi
             {bitis ? ` · nişan ${bitis} tarihine kadar geçerli` : ""}
           </span>
+        </span>
+      </div>
+    );
+  }
+
+  const ara = nisan ? ARA_RUTBE[nisan] : undefined;
+  if (ara && !eskimis) {
+    return (
+      <div className={`mt-3 inline-flex max-w-full items-center gap-2.5 rounded-xl border ${ara.kap} px-3 py-2`}>
+        <SeritSimgesi zemin={ara.zemin} serit={ara.serit} />
+        <span className="min-w-0 leading-tight">
+          <span className={`block text-[12px] font-black uppercase tracking-wider ${ara.baslik}`}>{ara.Ad}</span>
+          <span className="block text-[11px] font-medium text-slate-700">{ara.aciklama}</span>
         </span>
       </div>
     );
@@ -203,6 +246,20 @@ function TegmenSimgesi({ boy = "h-8 w-8" }: { boy?: string }) {
       <circle cx="16" cy="16" r="13" stroke="#7dd3fc" strokeWidth="1.5" />
       <path d="M16 8l1.3 2.7 3 .4-2.2 2 .5 2.9-2.6-1.4-2.6 1.4.5-2.9-2.2-2 3-.4z" fill="#fbbf24" />
       <path d="M9 21h14" stroke="#fbbf24" strokeWidth="2.4" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+/** Ara rütbe — yıldız altında şerit sayısı rütbeyi söyler (yüzbaşı 2, binbaşı 3). */
+function SeritSimgesi({ zemin, serit }: { zemin: string; serit: number }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 32 32" className="h-8 w-8 shrink-0" fill="none">
+      <circle cx="16" cy="16" r="15" fill={zemin} />
+      <circle cx="16" cy="16" r="13" stroke="#fcd34d" strokeWidth="1.5" />
+      <path d="M16 6l1.3 2.7 3 .4-2.2 2 .5 2.9-2.6-1.4-2.6 1.4.5-2.9-2.2-2 3-.4z" fill="#fbbf24" />
+      {Array.from({ length: serit }, (_, i) => (
+        <path key={i} d={`M9.5 ${17.5 + i * 3.2}h13`} stroke="#fbbf24" strokeWidth="2" strokeLinecap="round" />
+      ))}
     </svg>
   );
 }
