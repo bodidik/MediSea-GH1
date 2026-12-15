@@ -1030,7 +1030,24 @@ export default async function TopicDetailPage({
               </nav>
             )}
 
-            {!okumaHatasi && <YoneticiDuzenleyici item={topicItem} />}
+            {/*
+              Düzenleyiciye HAM dosya gider, ekrana basılan hâl değil.
+              topicItem render dönüşümlerinden geçmiş (kısaltma açılımı,
+              kavşak bağı, tablo sarmalayıcı, başlık düzeyi); onu verince her
+              kayıt dönüşümü dosyaya gömüyor, sonraki render bir kat daha
+              ekliyordu: 15 Ara'da üç kayıtta "glomerüler filtrasyon hızı
+              (glomerüler filtrasyon hızı (glomerüler filtrasyon hızı (GFR)))"
+              oldu (kbh-potasyum-diyet, c0642cc3..99eb6226).
+            */}
+            {!okumaHatasi && (
+              <YoneticiDuzenleyici
+                item={{
+                  ...topicItem,
+                  summary: rawData.summary || "",
+                  sections: Array.isArray(rawData.sections) ? rawData.sections : [],
+                }}
+              />
+            )}
           </div>
 
           {/* --- SAĞ KOLON: DİNAMİK SİDEBAR --- */}

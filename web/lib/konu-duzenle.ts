@@ -94,7 +94,10 @@ export function konuDuzenle(ham: string, payload: any, bugun = bugunTr()): strin
   const data = JSON.parse(t);
   const eski = JSON.parse(t);
 
-  if (typeof payload?.summary === "string") data.summary = payload.summary;
+  // Boş özet, özeti olmayan dosyaya "summary": "" anahtarı eklemesin (gürültü diff).
+  if (typeof payload?.summary === "string" && (payload.summary || "summary" in data)) {
+    data.summary = payload.summary;
+  }
   if (Array.isArray(payload?.sections)) {
     data.sections = payload.sections.map((b: any) => {
       const s: Record<string, any> = {
