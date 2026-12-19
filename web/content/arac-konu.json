@@ -426,6 +426,37 @@
         "eslesen": "eGFR"
       }
     ],
+    "endokrinoloji/siadh-tedavi-protokolleri": [
+      {
+        "slug": "child-pugh",
+        "name": "Child-Pugh Sınıflaması",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "slug": "fraksiyonel-atilim",
+        "name": "Fraksiyonel Magnezyum ve Ürik Asit Atılımı",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "hiponatremi-algoritma",
+        "name": "Hiponatremi Tanı Algoritması",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "serbest-su-klirensi",
+        "name": "Elektrolitsiz Serbest Su Klirensi",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "sodium",
+        "name": "Sodyum Yönetimi",
+        "eslesen": "SIADH",
+        "kaynak": "kavram"
+      }
+    ],
     "endokrinoloji/tirzepatid-genel-profil": [
       {
         "slug": "anaphylaxis",
@@ -3617,32 +3648,6 @@
         "kaynak": "kavram"
       }
     ],
-    "endokrinoloji/siadh-tedavi-protokolleri": [
-      {
-        "slug": "fraksiyonel-atilim",
-        "name": "Fraksiyonel Magnezyum ve Ürik Asit Atılımı",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "hiponatremi-algoritma",
-        "name": "Hiponatremi Tanı Algoritması",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "serbest-su-klirensi",
-        "name": "Elektrolitsiz Serbest Su Klirensi",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "sodium",
-        "name": "Sodyum Yönetimi",
-        "eslesen": "SIADH",
-        "kaynak": "kavram"
-      }
-    ],
     "endokrinoloji/siddetli-cushing-sendromu-ileri-okuma": [
       {
         "slug": "dst",
@@ -5989,6 +5994,48 @@
         "eslesen": "Anyon Açığı"
       }
     ],
+    "child-pugh": [
+      {
+        "yol": "enfeksiyon/antibiyotikler-ana-sayfa",
+        "baslik": "Antimikrobiyal Tedavi ve Direnç Mekanizmaları",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "yol": "gastroenteroloji/ascit-enfeksiyonu-antibiyotik-tedavisi",
+        "baslik": "Asit Sıvısı Enfeksiyonlarında Antibiyotik Tedavisi ve Profilaksi (SBP)",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "yol": "kardiyoloji/aprocitentan-direncli-hipertansiyon",
+        "baslik": "Aprocitentan: Dirençli Hipertansiyon Tedavisinde Yeni ERA",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "yol": "onkoloji/hepatosellular-karsinom-kapsamli-klinik-rehber",
+        "baslik": "Hepatosellüler Karsinom (HCC): Etiyoloji, Tanı, Evreleme ve Tedavi",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "yol": "endokrinoloji/siadh-tedavi-protokolleri",
+        "baslik": "SIADH Tedavi Protokolleri: Hipertonik Salin, Kronik Tedavi Basamakları ve İzlem",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "yol": "romatoloji/gut-hastaligi",
+        "baslik": "Gut",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "yol": "enfeksiyon/dalbavansin-derleme",
+        "baslik": "Dalbavansin",
+        "eslesen": "Child-Pugh"
+      },
+      {
+        "yol": "gastroenteroloji/ascit-sıvısı",
+        "baslik": "Sirotik Asit: Patofizyoloji ve Dirençli Asit",
+        "eslesen": "Child-Pugh"
+      }
+    ],
     "anaphylaxis": [
       {
         "yol": "enfeksiyon/dalbavansin-alerji-ve-capraz-duyarlilik",
@@ -6029,48 +6076,6 @@
         "yol": "onkoloji/tumor-lizis-sendromu-kapsamli",
         "baslik": "Tümör Lizis Sendromu (TLS) Kapsamlı Çalışma Ünitesi (Güncellenmiş)",
         "eslesen": "Anafilaksi"
-      }
-    ],
-    "child-pugh": [
-      {
-        "yol": "enfeksiyon/antibiyotikler-ana-sayfa",
-        "baslik": "Antimikrobiyal Tedavi ve Direnç Mekanizmaları",
-        "eslesen": "Child-Pugh"
-      },
-      {
-        "yol": "gastroenteroloji/ascit-enfeksiyonu-antibiyotik-tedavisi",
-        "baslik": "Asit Sıvısı Enfeksiyonlarında Antibiyotik Tedavisi ve Profilaksi (SBP)",
-        "eslesen": "Child-Pugh"
-      },
-      {
-        "yol": "kardiyoloji/aprocitentan-direncli-hipertansiyon",
-        "baslik": "Aprocitentan: Dirençli Hipertansiyon Tedavisinde Yeni ERA",
-        "eslesen": "Child-Pugh"
-      },
-      {
-        "yol": "onkoloji/hepatosellular-karsinom-kapsamli-klinik-rehber",
-        "baslik": "Hepatosellüler Karsinom (HCC): Etiyoloji, Tanı, Evreleme ve Tedavi",
-        "eslesen": "Child-Pugh"
-      },
-      {
-        "yol": "romatoloji/gut-hastaligi",
-        "baslik": "Gut",
-        "eslesen": "Child-Pugh"
-      },
-      {
-        "yol": "enfeksiyon/dalbavansin-derleme",
-        "baslik": "Dalbavansin",
-        "eslesen": "Child-Pugh"
-      },
-      {
-        "yol": "gastroenteroloji/ascit-sıvısı",
-        "baslik": "Sirotik Asit: Patofizyoloji ve Dirençli Asit",
-        "eslesen": "Child-Pugh"
-      },
-      {
-        "yol": "kardiyoloji/aprocitentan-kbh-ve-yasli",
-        "baslik": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)",
-        "eslesen": "Child-Pugh"
       }
     ],
     "gcs": [
@@ -9532,7 +9537,7 @@
     "arac": 281,
     "araciOlanKonu": 365,
     "konusuOlanArac": 181,
-    "bag": 798,
+    "bag": 799,
     "kavramBag": 613
   }
 }
