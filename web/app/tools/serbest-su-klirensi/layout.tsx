@@ -43,8 +43,8 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
           </h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <li>
-              <Link href="/topics/endokrinoloji/siadh-tedavi-protokolleri" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Modül 3: Akut ve Kronik Hiponatremi Yönetimi ve ODS Protokolü
+              <Link href="/topics/endokrinoloji/arka-hipofiz-bozukluklari-di-ve-siadh" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Arka Hipofiz Bozuklukları: Diabetes İnsipidus ve SIADH
               </Link>
             </li>
             <li>
@@ -53,13 +53,13 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
-              <Link href="/topics/endokrinoloji/arka-hipofiz-bozukluklari-di-ve-siadh" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Arka Hipofiz Bozuklukları: Diabetes İnsipidus ve SIADH
+              <Link href="/topics/endokrinoloji/diabetes-insipidus" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Arginin Vazopressin Bozuklukları: AVP-D, SIADH ve Vaptan Tedavileri İleri Klinik Rehberi
               </Link>
             </li>
             <li>
-              <Link href="/topics/endokrinoloji/diabetes-insipidus" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Arginin Vazopressin Bozuklukları: AVP-D, SIADH ve Vaptan Tedavileri İleri Klinik Rehberi
+              <Link href="/topics/endokrinoloji/sclc-paraneoplastik-siadh" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                İleri Okuma: SCLC ve Paraneoplastik SIADH Bağlantısı
               </Link>
             </li>
           </ul>

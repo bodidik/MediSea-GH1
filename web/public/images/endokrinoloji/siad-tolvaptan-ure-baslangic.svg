@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">SIAD'de tolvaptan ve üre başlangıç protokolleri (Acqua 2023)</title>
+<desc id="d">Üst sıra tolvaptan başlangıcıdır ve hastanede yapılır. Birinci gün sabah, kahvaltıdan 20 dakika önce 7,5 mg verilir; hasta susadıkça içer, sıvı kısıtlanmaz. Altıncı saatte sodyum ölçülür: artış 5 mmol/L'nin altındaysa bir şey yapılmaz; 5 ise 2 µg desmopressin deri altına; 6 ise buna ek olarak iki saat boyunca 2 mL/kg/saat %5 dekstroz; 8'in üstündeyse üç saat boyunca 3 mL/kg/saat %5 dekstroz verilir. Yirmi dördüncü saatte artış 8 mmol/L ya da altındaysa doz 15 mg'a çıkarılır; sınır aşıldıysa ya da fren gerektiyse ya da hasta 45 kg'ın altındaysa 7,5 mg sürdürülür. Kırk sekizinci saatte hedefe ulaşılmadıysa doz iki katına çıkarılır. Sonra bir hafta, ilk aylarda ayda bir, uzun dönemde üç ayda bir izlem yapılır. Alt sıra üre başlangıcıdır ve çoğu kez ayaktan yapılır. Birinci gün sabah 15 g verilir. Yirmi dördüncü saatte düzeltme sınırı aşıldıysa doz atlanır, aşılmadıysa 15 g sürer. Kırk sekizinci saatte hedefe ulaşılmadıysa doz 30 g'a çıkarılır. Yedinci günde kontrol yapılır; sonra doz yavaş azaltılarak kesilmeye çalışılır. İki ilaçta da hipovolemi, ishal ya da su bulamama durumunda doz azaltılır ya da ilaç kesilir. Kaynak: Acqua 2023 (Şekil 4 ve 6).</desc>
+<!-- 15 sn, tek seferlik; son kare = statik şemanın tamamı. Kaynak: Barajas Galindo ve ark. (Acqua) Endocrinol Diabetes Nutr 2023;70:7-26, Şekil 4–7 ve metin. -->
+<style>
+.a{animation-duration:15s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.ciz{stroke-dasharray:1}
+.g0{animation-name:g0}@keyframes g0{0%{opacity:0}4%,100%{opacity:1}}
+.t1{animation-name:t1}@keyframes t1{0%,5%{opacity:0;transform:translateY(8px)}9%,100%{opacity:1;transform:none}}
+.t2{animation-name:t2}@keyframes t2{0%,11%{opacity:0;transform:translateY(8px)}15%,100%{opacity:1;transform:none}}
+.t3{animation-name:t3}@keyframes t3{0%,17%{opacity:0;transform:translateY(8px)}22%,100%{opacity:1;transform:none}}
+.t4{animation-name:t4}@keyframes t4{0%,24%{opacity:0;transform:translateY(8px)}28%,100%{opacity:1;transform:none}}
+.t5{animation-name:t5}@keyframes t5{0%,30%{opacity:0;transform:translateY(8px)}34%,100%{opacity:1;transform:none}}
+.u0{animation-name:u0}@keyframes u0{0%,45%{opacity:0}49%,100%{opacity:1}}
+.u1{animation-name:u1}@keyframes u1{0%,50%{opacity:0;transform:translateY(8px)}54%,100%{opacity:1;transform:none}}
+.u2{animation-name:u2}@keyframes u2{0%,56%{opacity:0;transform:translateY(8px)}60%,100%{opacity:1;transform:none}}
+.u3{animation-name:u3}@keyframes u3{0%,62%{opacity:0;transform:translateY(8px)}66%,100%{opacity:1;transform:none}}
+.u4{animation-name:u4}@keyframes u4{0%,68%{opacity:0;transform:translateY(8px)}72%,100%{opacity:1;transform:none}}
+.ok1{animation-name:ok1}@keyframes ok1{0%,8%{stroke-dashoffset:1}36%,100%{stroke-dashoffset:0}}
+.ok2{animation-name:ok2}@keyframes ok2{0%,53%{stroke-dashoffset:1}73%,100%{stroke-dashoffset:0}}
+.g9{animation-name:g9}@keyframes g9{0%,78%{opacity:0;transform:translateY(6px)}84%,100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.a{animation:none!important}}
+</style>
+<rect width="640" height="560" fill="#fff"/>
+<g class="a g0">
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tolvaptan ve üre: başlangıç protokolleri</text>
+<text x="20" y="46" font-size="11.5" fill="#475569">Acqua 2023 · sodyum mmol/L = mEq/L</text>
+<rect x="20" y="58" width="600" height="24" rx="6" fill="#ede9fe"/>
+<text x="30" y="75" font-size="12.5" font-weight="800" fill="#4c1d95">TOLVAPTAN · hastanede başlanır</text>
+</g>
+<line class="a ok1 ciz" pathLength="1" x1="30" y1="96" x2="610" y2="96" stroke="#8b5cf6" stroke-width="3"/>
+<g class="a t1"><circle cx="80" cy="96" r="6" fill="#8b5cf6"/>
+<rect x="20" y="110" width="120" height="96" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+<text x="80" y="128" font-size="11.5" font-weight="800" fill="#4c1d95" text-anchor="middle">1. gün sabah</text>
+<text x="80" y="146" font-size="11" fill="#4c1d95" text-anchor="middle">7,5 mg</text>
+<text x="80" y="162" font-size="10.5" fill="#4c1d95" text-anchor="middle">kahvaltıdan</text>
+<text x="80" y="176" font-size="10.5" fill="#4c1d95" text-anchor="middle">20 dk önce</text>
+<text x="80" y="194" font-size="10.5" fill="#4c1d95" text-anchor="middle">susadıkça içsin</text></g>
+<g class="a t2"><circle cx="210" cy="96" r="6" fill="#8b5cf6"/>
+<rect x="148" y="110" width="186" height="178" rx="8" fill="#fff" stroke="#8b5cf6"/>
+<text x="241" y="128" font-size="11.5" font-weight="800" fill="#4c1d95" text-anchor="middle">6. saat: Na artışı?</text>
+<rect x="156" y="136" width="170" height="26" rx="5" fill="#f0fdf4"/>
+<text x="164" y="153" font-size="10.5" fill="#166534">&lt;5 → işlem yok, 24. saatte bak</text>
+<rect x="156" y="166" width="170" height="26" rx="5" fill="#fefce8"/>
+<text x="164" y="183" font-size="10.5" fill="#713f12">5 → desmopressin 2 µg sc</text>
+<rect x="156" y="196" width="170" height="40" rx="5" fill="#fff7ed"/>
+<text x="164" y="212" font-size="10.5" fill="#7c2d12">6 → desmopressin +</text>
+<text x="164" y="227" font-size="10" fill="#7c2d12">%5 dekstroz 2 mL/kg/sa · 2 sa</text>
+<rect x="156" y="240" width="170" height="40" rx="5" fill="#fef2f2"/>
+<text x="164" y="256" font-size="10.5" fill="#991b1b">&gt;8 → desmopressin +</text>
+<text x="164" y="271" font-size="10" fill="#991b1b">%5 dekstroz 3 mL/kg/sa · 3 sa</text></g>
+<g class="a t3"><circle cx="400" cy="96" r="6" fill="#8b5cf6"/>
+<rect x="342" y="110" width="128" height="122" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+<text x="406" y="128" font-size="11.5" font-weight="800" fill="#4c1d95" text-anchor="middle">24. saat</text>
+<text x="406" y="146" font-size="10.5" fill="#4c1d95" text-anchor="middle">artış ≤8 → 15 mg</text>
+<text x="406" y="166" font-size="10.5" fill="#4c1d95" text-anchor="middle">sınır aşıldı,</text>
+<text x="406" y="180" font-size="10.5" fill="#4c1d95" text-anchor="middle">fren gerekti ya da</text>
+<text x="406" y="194" font-size="10.5" fill="#4c1d95" text-anchor="middle">kilo &lt;45 kg →</text>
+<text x="406" y="208" font-size="10.5" font-weight="700" fill="#4c1d95" text-anchor="middle">7,5 mg sürer</text></g>
+<g class="a t4"><circle cx="530" cy="96" r="6" fill="#8b5cf6"/>
+<rect x="478" y="110" width="142" height="70" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+<text x="549" y="128" font-size="11.5" font-weight="800" fill="#4c1d95" text-anchor="middle">48. saat</text>
+<text x="549" y="146" font-size="10.5" fill="#4c1d95" text-anchor="middle">hedefe ulaşmadıysa</text>
+<text x="549" y="162" font-size="10.5" fill="#4c1d95" text-anchor="middle">doz iki katı</text></g>
+<g class="a t5"><rect x="478" y="188" width="142" height="100" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="549" y="206" font-size="11.5" font-weight="800" fill="#334155" text-anchor="middle">Ayaktan izlem</text>
+<text x="549" y="224" font-size="10.5" fill="#334155" text-anchor="middle">1. hafta · ayda bir</text>
+<text x="549" y="240" font-size="10.5" fill="#334155" text-anchor="middle">sonra 3 ayda bir</text>
+<text x="549" y="258" font-size="10.5" fill="#334155" text-anchor="middle">tolere ettikçe</text>
+<text x="549" y="274" font-size="10.5" fill="#334155" text-anchor="middle">%50 azalt → kes</text></g>
+<g class="a u0"><rect x="20" y="306" width="600" height="24" rx="6" fill="#d1fae5"/>
+<text x="30" y="323" font-size="12.5" font-weight="800" fill="#064e3b">ÜRE · çoğu kez ayaktan başlanır</text></g>
+<line class="a ok2 ciz" pathLength="1" x1="30" y1="344" x2="610" y2="344" stroke="#10b981" stroke-width="3"/>
+<g class="a u1"><circle cx="80" cy="344" r="6" fill="#10b981"/>
+<rect x="20" y="358" width="120" height="70" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+<text x="80" y="376" font-size="11.5" font-weight="800" fill="#064e3b" text-anchor="middle">1. gün sabah</text>
+<text x="80" y="394" font-size="11" fill="#064e3b" text-anchor="middle">15 g</text>
+<text x="80" y="412" font-size="10.5" fill="#064e3b" text-anchor="middle">tek doz</text></g>
+<g class="a u2"><circle cx="210" cy="344" r="6" fill="#10b981"/>
+<rect x="148" y="358" width="186" height="70" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+<text x="241" y="376" font-size="11.5" font-weight="800" fill="#064e3b" text-anchor="middle">24. saat</text>
+<text x="241" y="394" font-size="10.5" fill="#064e3b" text-anchor="middle">sınır aşıldıysa doz atlanır</text>
+<text x="241" y="410" font-size="10.5" fill="#064e3b" text-anchor="middle">aşılmadıysa 15 g sürer</text></g>
+<g class="a u3"><circle cx="400" cy="344" r="6" fill="#10b981"/>
+<rect x="342" y="358" width="128" height="70" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+<text x="406" y="376" font-size="11.5" font-weight="800" fill="#064e3b" text-anchor="middle">48. saat</text>
+<text x="406" y="394" font-size="10.5" fill="#064e3b" text-anchor="middle">hedef yoksa</text>
+<text x="406" y="410" font-size="10.5" font-weight="700" fill="#064e3b" text-anchor="middle">30 g/gün</text></g>
+<g class="a u4"><circle cx="530" cy="344" r="6" fill="#10b981"/>
+<rect x="478" y="358" width="142" height="70" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+<text x="549" y="376" font-size="11.5" font-weight="800" fill="#064e3b" text-anchor="middle">7. gün kontrol</text>
+<text x="549" y="394" font-size="10.5" fill="#064e3b" text-anchor="middle">sonra yavaş azaltıp</text>
+<text x="549" y="410" font-size="10.5" fill="#064e3b" text-anchor="middle">kesmeyi dene</text></g>
+<g class="a g9"><rect x="20" y="446" width="600" height="104" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+<text x="32" y="466" font-size="11.5" font-weight="800" fill="#991b1b">İki ilaçta da</text>
+<text x="32" y="485" font-size="10.5" fill="#991b1b">• İshal, araya giren hastalık, suya ulaşamama ya da hipovolemi: doz azaltılır ya da ilaç kesilir.</text>
+<text x="32" y="502" font-size="10.5" fill="#991b1b">• Tolvaptanla sıvı kaybında hipernatremi riski vardır; hasta ve yakını bilgilendirilir.</text>
+<text x="32" y="519" font-size="10.5" fill="#991b1b">• Tolvaptan karaciğer hastalığında kullanılmaz (FDA); üre sirozda göreli kontrendikedir (UpToDate).</text>
+<text x="32" y="536" font-size="10.5" fill="#991b1b">• Protokoller bir merkezin deneyimine dayanır; doğrulanmış standart değildir.</text></g>
+</svg>

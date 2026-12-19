@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" width="640" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kronik SIAD: Furst oranı ve basamaklı tedavi</title>
+<desc id="d">Furst oranı idrar sodyumu ile idrar potasyumu toplamının serum sodyumuna bölümüdür. Oran 0,5'in altındaysa böbrek yeterince elektrolitsiz su atar ve günde en çok 1 litrelik ılımlı sıvı kısıtlaması denenebilir. Oran 0,5 ile 1 arasındaysa kısıtlamanın işe yaraması için alım günde 0,5 litrenin altına inmelidir; bu uygulanabilir olmadığı için önerilmez. Oran 1'in üstündeyse elektrolitsiz su atılımı yok denecek kadar azdır ve kısıtlama işe yaramaz. Basamaklar: önce geri döndürülebilir neden düzeltilir; sonra sıvı kısıtlaması (UpToDate günde 800 mL altı önerir); yetmezse solüt yükü artırılır: tuz tableti 3 gram günde üç kez ya da üre günde 15–30 gram; idrar osmolalitesi plazmanınkinin iki katını aşıyorsa kıvrım diüretiği eklenir (furosemid 20 mg günde iki kez ya da torsemid 10–20 mg günde bir); bunlara direnç varsa hastanede düşük doz tolvaptan düşünülür. SGLT2 inhibitörleri kanıtı gelişen, bireysel bir seçenektir. Kısıtlamanın başarısız olacağını düşündüren bulgular: idrar osmolalitesi 500 ve üstü, idrar sodyum artı potasyumunun serum sodyumunu aşması, 24 saatlik idrarın 1500 mL altında olması ve günde 1 litre ya da daha az kısıtlamada 24–48 saatte sodyumun günde 2 mEq/L'den az artması. Kaynaklar: Acqua 2023, UpToDate (Sterns) 2026, Williams 2025.</desc>
+<!-- 14 sn, tek seferlik; son kare = statik şemanın tamamı. Kaynak: Acqua 2023 (Furst eşikleri) · UpToDate SIAD tedavisi 2026 (basamaklar, dozlar) · Williams 15. baskı Kutu 8.3 (başarısızlık belirteçleri). -->
+<style>
+.a{animation-duration:14s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.g0{animation-name:g0}@keyframes g0{0%{opacity:0}4%,100%{opacity:1}}
+.z1{animation-name:z1}@keyframes z1{0%,6%{opacity:0}10%,100%{opacity:1}}
+.z2{animation-name:z2}@keyframes z2{0%,11%{opacity:0}15%,100%{opacity:1}}
+.z3{animation-name:z3}@keyframes z3{0%,16%{opacity:0}20%,100%{opacity:1}}
+.ib{animation-name:ib}@keyframes ib{0%,20%{opacity:0;transform:translateX(0)}22%{opacity:1;transform:translateX(0)}28%{transform:translateX(120px)}34%{transform:translateX(270px)}38%{opacity:1;transform:translateX(270px)}41%,100%{opacity:0;transform:translateX(270px)}}
+.s1{animation-name:s1}@keyframes s1{0%,42%{opacity:0;transform:translateY(10px)}47%,100%{opacity:1;transform:none}}
+.s2{animation-name:s2}@keyframes s2{0%,49%{opacity:0;transform:translateY(10px)}54%,100%{opacity:1;transform:none}}
+.s3{animation-name:s3}@keyframes s3{0%,56%{opacity:0;transform:translateY(10px)}61%,100%{opacity:1;transform:none}}
+.s4{animation-name:s4}@keyframes s4{0%,63%{opacity:0;transform:translateY(10px)}68%,100%{opacity:1;transform:none}}
+.s5{animation-name:s5}@keyframes s5{0%,70%{opacity:0;transform:translateY(10px)}75%,100%{opacity:1;transform:none}}
+.s6{animation-name:s6}@keyframes s6{0%,77%{opacity:0}82%,100%{opacity:1}}
+.g9{animation-name:g9}@keyframes g9{0%,84%{opacity:0;transform:translateY(6px)}89%,100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.a{animation:none!important}}
+</style>
+<rect width="640" height="540" fill="#fff"/>
+<g class="a g0">
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kronik SIAD: önce Furst oranı, sonra basamaklar</text>
+<rect x="20" y="40" width="600" height="34" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="320" y="62" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">Furst oranı = (idrar Na + idrar K) ÷ serum Na</text>
+</g>
+<g class="a z1"><rect x="20" y="90" width="200" height="26" fill="#bbf7d0"/><text x="120" y="108" font-size="12" font-weight="800" fill="#166534" text-anchor="middle">&lt; 0,5</text>
+<text x="26" y="134" font-size="11" font-weight="700" fill="#166534">Su atılımı yeterli</text>
+<text x="26" y="150" font-size="11" fill="#166534">ılımlı kısıtlama:</text>
+<text x="26" y="166" font-size="11" fill="#166534">en çok 1 L/gün</text></g>
+<g class="a z2"><rect x="220" y="90" width="200" height="26" fill="#fde68a"/><text x="320" y="108" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">0,5 – 1</text>
+<text x="226" y="134" font-size="11" font-weight="700" fill="#92400e">Su atılımı düşük</text>
+<text x="226" y="150" font-size="11" fill="#92400e">işe yaraması için &lt;0,5 L/gün</text>
+<text x="226" y="166" font-size="11" fill="#92400e">gerekir → önerilmez</text></g>
+<g class="a z3"><rect x="420" y="90" width="200" height="26" fill="#fecaca"/><text x="520" y="108" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">&gt; 1</text>
+<text x="426" y="134" font-size="11" font-weight="700" fill="#991b1b">Elektrolitsiz su atılmıyor</text>
+<text x="426" y="150" font-size="11" fill="#991b1b">kısıtlama tek başına</text>
+<text x="426" y="166" font-size="11" fill="#991b1b">işe yaramaz</text></g>
+<g class="a ib"><path d="M120 86 L112 74 L128 74 Z" fill="#0f172a"/></g>
+<text x="20" y="196" font-size="10.5" fill="#64748b">Eşikler: Acqua 2023</text>
+<line x1="20" y1="208" x2="620" y2="208" stroke="#e2e8f0"/>
+<g class="a s1"><rect x="20" y="400" width="112" height="62" rx="8" fill="#f8fafc" stroke="#64748b"/>
+<text x="76" y="420" font-size="11.5" font-weight="800" fill="#0f172a" text-anchor="middle">1 · Nedeni düzelt</text>
+<text x="76" y="437" font-size="10.5" fill="#334155" text-anchor="middle">ilaç kes, enfeksiyon,</text>
+<text x="76" y="452" font-size="10.5" fill="#334155" text-anchor="middle">kortizol / tiroid</text></g>
+<g class="a s2"><rect x="140" y="350" width="112" height="112" rx="8" fill="#eff6ff" stroke="#3b82f6"/>
+<text x="196" y="370" font-size="11.5" font-weight="800" fill="#1e3a8a" text-anchor="middle">2 · Kısıtlama</text>
+<text x="196" y="388" font-size="10.5" fill="#1e3a8a" text-anchor="middle">&lt;800 mL/gün</text>
+<text x="196" y="403" font-size="10.5" fill="#1e3a8a" text-anchor="middle">(UpToDate)</text>
+<text x="196" y="421" font-size="10.5" fill="#1e3a8a" text-anchor="middle">tüm içecekler</text>
+<text x="196" y="436" font-size="10.5" fill="#1e3a8a" text-anchor="middle">sayılır; Na ve</text>
+<text x="196" y="451" font-size="10.5" fill="#1e3a8a" text-anchor="middle">protein kısılmaz</text></g>
+<g class="a s3"><rect x="260" y="300" width="112" height="162" rx="8" fill="#ecfdf5" stroke="#10b981"/>
+<text x="316" y="320" font-size="11.5" font-weight="800" fill="#064e3b" text-anchor="middle">3 · Solüt</text>
+<text x="316" y="340" font-size="10.5" font-weight="700" fill="#064e3b" text-anchor="middle">tuz tableti</text>
+<text x="316" y="355" font-size="10.5" fill="#064e3b" text-anchor="middle">3 g × 3 = 9 g/gün</text>
+<text x="316" y="375" font-size="10.5" font-weight="700" fill="#064e3b" text-anchor="middle">üre</text>
+<text x="316" y="390" font-size="10.5" fill="#064e3b" text-anchor="middle">15–30 g/gün</text>
+<text x="316" y="408" font-size="10.5" fill="#064e3b" text-anchor="middle">sirozda göreli</text>
+<text x="316" y="423" font-size="10.5" fill="#064e3b" text-anchor="middle">kontrendike</text>
+<text x="316" y="443" font-size="10.5" fill="#064e3b" text-anchor="middle">ya da protein ↑</text></g>
+<g class="a s4"><rect x="380" y="250" width="112" height="212" rx="8" fill="#fff7ed" stroke="#f97316"/>
+<text x="436" y="270" font-size="11.5" font-weight="800" fill="#7c2d12" text-anchor="middle">4 · Kıvrım</text>
+<text x="436" y="285" font-size="11.5" font-weight="800" fill="#7c2d12" text-anchor="middle">diüretiği</text>
+<text x="436" y="305" font-size="10.5" fill="#7c2d12" text-anchor="middle">idrar osm &gt;</text>
+<text x="436" y="320" font-size="10.5" fill="#7c2d12" text-anchor="middle">2 × plazma osm</text>
+<text x="436" y="340" font-size="10.5" fill="#7c2d12" text-anchor="middle">furosemid 20 mg</text>
+<text x="436" y="355" font-size="10.5" fill="#7c2d12" text-anchor="middle">günde 2 kez</text>
+<text x="436" y="373" font-size="10.5" fill="#7c2d12" text-anchor="middle">ya da torsemid</text>
+<text x="436" y="388" font-size="10.5" fill="#7c2d12" text-anchor="middle">10–20 mg/gün</text>
+<text x="436" y="408" font-size="10.5" fill="#7c2d12" text-anchor="middle">tuzla birlikte;</text>
+<text x="436" y="423" font-size="10.5" fill="#7c2d12" text-anchor="middle">potasyumu izle</text></g>
+<g class="a s5"><rect x="500" y="218" width="120" height="244" rx="8" fill="#f5f3ff" stroke="#8b5cf6"/>
+<text x="560" y="238" font-size="11.5" font-weight="800" fill="#4c1d95" text-anchor="middle">5 · Tolvaptan</text>
+<text x="560" y="258" font-size="10.5" fill="#4c1d95" text-anchor="middle">öncekilere dirençte</text>
+<text x="560" y="276" font-size="10.5" fill="#4c1d95" text-anchor="middle">HASTANEDE başla</text>
+<text x="560" y="294" font-size="10.5" fill="#4c1d95" text-anchor="middle">7,5 mg (Acqua)</text>
+<text x="560" y="312" font-size="10.5" fill="#4c1d95" text-anchor="middle">aktif düzeltmede</text>
+<text x="560" y="327" font-size="10.5" fill="#4c1d95" text-anchor="middle">sıvı kısıtlanmaz</text>
+<text x="560" y="345" font-size="10.5" fill="#4c1d95" text-anchor="middle">Na 6–8 saatte bir</text>
+<text x="560" y="363" font-size="10.5" fill="#4c1d95" text-anchor="middle">karaciğer</text>
+<text x="560" y="378" font-size="10.5" fill="#4c1d95" text-anchor="middle">hastalığında yok</text>
+<text x="560" y="396" font-size="10.5" fill="#4c1d95" text-anchor="middle">FDA: en çok 30 gün</text></g>
+<g class="a s6"><rect x="20" y="226" width="350" height="52" rx="8" fill="#fefce8" stroke="#eab308"/>
+<text x="32" y="246" font-size="11" font-weight="800" fill="#713f12">Kenarda · SGLT2 inhibitörü</text>
+<text x="32" y="264" font-size="10.5" fill="#713f12">empagliflozin 25 mg: kısa çalışmalar olumlu, bireysel karar</text></g>
+<g class="a g9"><rect x="20" y="476" width="600" height="56" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+<text x="32" y="495" font-size="11" font-weight="800" fill="#991b1b">Kısıtlamanın başarısız olacağını düşündürenler (Williams):</text>
+<text x="32" y="512" font-size="10.5" fill="#991b1b">idrar osm ≥500 · idrar Na+K &gt; serum Na · 24 saatlik idrar &lt;1500 mL ·</text>
+<text x="32" y="526" font-size="10.5" fill="#991b1b">≤1 L/gün kısıtlamada 24–48 saatte artış &lt;2 mEq/L/gün</text></g>
+</svg>

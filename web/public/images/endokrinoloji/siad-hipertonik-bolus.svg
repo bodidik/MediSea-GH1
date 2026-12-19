@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ağır belirtili SIAD'de %3 NaCl bolusu: hedef, sınır ve fren</title>
+<desc id="d">Şematik grafik, ilk 24 saatte serum sodyumundaki artışı gösterir; zaman ekseni orantısızdır, ilk 30 dakika genişletilmiştir. 100 mL %3 NaCl bolusu 10 dakikada verilir ve sodyumu erkekte yaklaşık 1,5, kadında 2 mEq/L artırır; belirti sürerse bolus 10 dakika arayla bir ya da iki kez tekrarlanır. Amaç ilk saatlerde 4–6 mEq/L'lik artıştır; belirti düzelince bolus kesilir. ODS riski taşıyan hastada 24 saatlik sınır 8 mEq/L, düşük riskli hastada 10–12 mEq/L'dir. Sodyum 2–3 saatte bir ölçülür, idrar çıkışı saatlik izlenir. Neden ortadan kalkıp su diürezi başlarsa (idrar 100 mL/saat üstü) sodyum sınırı aşacak hızda yükselebilir; bu durumda fren uygulanır: %5 dekstroz 2–3 mL/kg/saat ve/veya desmopressin 2–4 µg. Kaynaklar: UpToDate (Sterns) 2026, Acqua 2023, Wernicke 2024.</desc>
+<!-- 13 sn, tek seferlik; son kare = statik şemanın tamamı. Hareket azaltmada animasyon çalışmaz. Kaynak: UpToDate SIAD tedavisi (Sterns, 5 Oca 2026) · Acqua 2023 Tablo 6 ve aşırı düzeltme bölümü · Wernicke 2024. -->
+<style>
+.a{animation-duration:13s;animation-iteration-count:1;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.ciz{stroke-dasharray:1}
+.g0{animation-name:g0}@keyframes g0{0%{opacity:0}4%,100%{opacity:1}}
+.g1{animation-name:g1}@keyframes g1{0%,5%{opacity:0}9%,100%{opacity:1}}
+.b1{animation-name:b1}@keyframes b1{0%,10%{opacity:0;transform:translateY(-10px)}13%,100%{opacity:1;transform:none}}
+.c1{animation-name:c1}@keyframes c1{0%,13%{stroke-dashoffset:1}18%,100%{stroke-dashoffset:0}}
+.b2{animation-name:b2}@keyframes b2{0%,19%{opacity:0;transform:translateY(-10px)}22%,100%{opacity:1;transform:none}}
+.c2{animation-name:c2}@keyframes c2{0%,22%{stroke-dashoffset:1}27%,100%{stroke-dashoffset:0}}
+.b3{animation-name:b3}@keyframes b3{0%,28%{opacity:0;transform:translateY(-10px)}31%,100%{opacity:1;transform:none}}
+.c3{animation-name:c3}@keyframes c3{0%,31%{stroke-dashoffset:1}36%,100%{stroke-dashoffset:0}}
+.g2{animation-name:g2}@keyframes g2{0%,37%{opacity:0}41%,100%{opacity:1}}
+.c4{animation-name:c4}@keyframes c4{0%,41%{stroke-dashoffset:1}52%,100%{stroke-dashoffset:0}}
+.g3{animation-name:g3}@keyframes g3{0%,53%{opacity:0}57%,100%{opacity:1}}
+.c5{animation-name:c5}@keyframes c5{0%,56%{stroke-dashoffset:1}68%,100%{stroke-dashoffset:0}}
+.g4{animation-name:g4}@keyframes g4{0%,69%{opacity:0;transform:scale(.7)}73%{opacity:1;transform:scale(1.06)}75%,100%{opacity:1;transform:none}}
+.c6{animation-name:c6}@keyframes c6{0%,74%{stroke-dashoffset:1}82%,100%{stroke-dashoffset:0}}
+.g4b{animation-name:g4b}@keyframes g4b{0%,74%{opacity:0}75%,100%{opacity:1}}
+.g5{animation-name:g5}@keyframes g5{0%,83%{opacity:0;transform:translateY(6px)}88%,100%{opacity:1;transform:none}}
+.g4{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion: reduce){.a{animation:none!important}}
+</style>
+<defs>
+<marker id="okK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+<marker id="okM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker>
+</defs>
+<rect width="640" height="500" fill="#fff"/>
+<g class="a g0">
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Ağır belirtide %3 NaCl bolusu: hedef, sınır ve fren</text>
+<text x="20" y="47" font-size="11.5" fill="#475569">Serum sodyumundaki artış, ilk 24 saat · şematik; zaman ekseni orantısız</text>
+<line x1="70" y1="330" x2="612" y2="330" stroke="#334155" stroke-width="1.2"/>
+<line x1="70" y1="78" x2="70" y2="330" stroke="#334155" stroke-width="1.2"/>
+<g font-size="10.5" fill="#475569" text-anchor="end">
+<text x="64" y="334">0</text><text x="64" y="294">2</text><text x="64" y="254">4</text><text x="64" y="214">6</text><text x="64" y="174">8</text><text x="64" y="134">10</text><text x="64" y="94">12</text>
+</g>
+<text x="18" y="210" font-size="10.5" fill="#475569" transform="rotate(-90 18 210)" text-anchor="middle">Na artışı (mEq/L)</text>
+<g font-size="10.5" fill="#475569" text-anchor="middle">
+<text x="80" y="347">0</text><text x="130" y="347">10 dk</text><text x="180" y="347">20 dk</text><text x="230" y="347">30 dk</text><text x="350" y="347">6 sa</text><text x="470" y="347">12 sa</text><text x="600" y="347">24 sa</text>
+</g>
+<line x1="245" y1="326" x2="255" y2="334" stroke="#94a3b8"/><line x1="251" y1="326" x2="261" y2="334" stroke="#94a3b8"/>
+</g>
+<g class="a g1">
+<rect x="71" y="210" width="540" height="40" fill="#dcfce7"/>
+<text x="606" y="234" font-size="11" font-weight="700" fill="#166534" text-anchor="end">hedef 4–6 mEq/L</text>
+<line x1="71" y1="170" x2="611" y2="170" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="606" y="164" font-size="11" font-weight="700" fill="#b91c1c" text-anchor="end">sınır 8 · ODS riski olan hasta</text>
+<line x1="71" y1="120" x2="611" y2="120" stroke="#ea580c" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="606" y="114" font-size="11" font-weight="700" fill="#c2410c" text-anchor="end">sınır 10–12 · düşük risk</text>
+</g>
+<g class="a b1"><rect x="78" y="58" width="44" height="20" rx="6" fill="#1d4ed8"/><text x="100" y="72" font-size="10" font-weight="800" fill="#fff" text-anchor="middle">100 mL</text><line x1="100" y1="78" x2="100" y2="300" stroke="#93c5fd" stroke-dasharray="3 3"/></g>
+<g class="a b2"><rect x="128" y="58" width="44" height="20" rx="6" fill="#1d4ed8"/><text x="150" y="72" font-size="10" font-weight="800" fill="#fff" text-anchor="middle">100 mL</text><line x1="150" y1="78" x2="150" y2="260" stroke="#93c5fd" stroke-dasharray="3 3"/></g>
+<g class="a b3"><rect x="178" y="58" width="44" height="20" rx="6" fill="#1d4ed8"/><text x="200" y="72" font-size="10" font-weight="800" fill="#fff" text-anchor="middle">100 mL</text><line x1="200" y1="78" x2="200" y2="228" stroke="#93c5fd" stroke-dasharray="3 3"/></g>
+<path class="a c1 ciz" pathLength="1" d="M80 330 L95 330 C100 330 104 292 112 292 L125 292" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<path class="a c2 ciz" pathLength="1" d="M125 292 L145 292 C150 292 154 252 162 252 L175 252" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<path class="a c3 ciz" pathLength="1" d="M175 252 L195 252 C200 252 204 222 212 222 L262 222" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<g class="a g2">
+<rect x="236" y="262" width="168" height="44" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="246" y="280" font-size="11" font-weight="800" fill="#1e3a8a">Belirti düzeldi → bolus kes</text>
+<text x="246" y="297" font-size="11" fill="#1e3a8a">Na 2–3 saatte bir, idrar saatlik</text>
+</g>
+<path class="a c4 ciz" pathLength="1" d="M262 222 C330 220 420 214 600 210" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+<g class="a g3">
+<text x="420" y="78" font-size="11" font-weight="800" fill="#b91c1c">Neden ortadan kalktı → su diürezi</text>
+<text x="420" y="94" font-size="11" fill="#b91c1c">idrar &gt;100 mL/sa · idrar osm düşüyor</text>
+</g>
+<g class="a g3"><path class="a c5 ciz" pathLength="1" d="M330 220 C370 215 405 175 440 128" fill="none" stroke="#b91c1c" stroke-width="2.6" stroke-dasharray="1" marker-end="url(#okK)"/></g>
+<g class="a g4">
+<rect x="470" y="250" width="138" height="58" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="539" y="268" font-size="11.5" font-weight="800" fill="#991b1b" text-anchor="middle">FREN</text>
+<text x="539" y="284" font-size="10.5" fill="#991b1b" text-anchor="middle">%5 dekstroz 2–3 mL/kg/sa</text>
+<text x="539" y="299" font-size="10.5" fill="#991b1b" text-anchor="middle">± desmopressin 2–4 µg</text>
+</g>
+<g class="a g4b"><path class="a c6 ciz" pathLength="1" d="M446 132 C452 160 454 185 456 204" fill="none" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#okM)"/></g>
+<g class="a g5">
+<rect x="20" y="364" width="196" height="122" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="32" y="384" font-size="12" font-weight="800" fill="#1e3a8a">1 · Bolus</text>
+<text x="32" y="403" font-size="11" fill="#1e3a8a">100 mL %3 NaCl, 10 dk</text>
+<text x="32" y="420" font-size="11" fill="#1e3a8a">erkekte ≈1,5, kadında ≈2 mEq/L</text>
+<text x="32" y="437" font-size="11" fill="#1e3a8a">gerekirse 10 dk arayla</text>
+<text x="32" y="454" font-size="11" fill="#1e3a8a">1–2 kez daha (UpToDate)</text>
+<text x="32" y="474" font-size="10.5" fill="#475569">Acqua: 100–150 mL, 10–20 dk</text>
+<rect x="222" y="364" width="196" height="122" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+<text x="234" y="384" font-size="12" font-weight="800" fill="#166534">2 · Hedef</text>
+<text x="234" y="403" font-size="11" fill="#166534">ilk saatlerde 4–6 mEq/L</text>
+<text x="234" y="420" font-size="11" fill="#166534">nöbet gibi ağır belirtiyi</text>
+<text x="234" y="437" font-size="11" fill="#166534">geri döndürmeye yeter</text>
+<text x="234" y="454" font-size="11" fill="#166534">sonra yeni bolus yok,</text>
+<text x="234" y="474" font-size="11" fill="#166534">kronik tedaviye geçilir</text>
+<rect x="424" y="364" width="196" height="122" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+<text x="436" y="384" font-size="12" font-weight="800" fill="#991b1b">3 · Sınır</text>
+<text x="436" y="403" font-size="11" fill="#991b1b">riskte 24 saatte 8 mEq/L</text>
+<text x="436" y="420" font-size="11" fill="#991b1b">düşük riskte 10–12;</text>
+<text x="436" y="437" font-size="11" fill="#991b1b">48 saatte 18 (riskte 16, Acqua)</text>
+<text x="436" y="454" font-size="11" fill="#991b1b">sınıra yaklaşınca</text>
+<text x="436" y="474" font-size="11" fill="#991b1b">fren, gerekirse geri düşür</text>
+</g>
+</svg>

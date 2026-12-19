@@ -2031,18 +2031,23 @@
  "endokrinoloji/siadh-direncli-farmakoterapi": [
   {
    "brans": "endokrinoloji",
+   "slug": "siadh-tedavi-protokolleri",
+   "baslik": "SIADH Tedavi Protokolleri: Hipertonik Salin, Kronik Tedavi Basamakları ve İzlem"
+  },
+  {
+   "brans": "endokrinoloji",
    "slug": "sglt2-inhibitorleri-kardiyorenal-metabolik",
    "baslik": "SGLT2 İnhibitörleri (Gliflozinler): Kardiyorenal ve Metabolik Devrim"
   },
   {
    "brans": "nefroloji",
-   "slug": "diyaliz-tedavisi",
-   "baslik": "Diyaliz (Renal Replasman Tedavisi)"
+   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
+   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
   },
   {
    "brans": "nefroloji",
-   "slug": "mra-asi-hiperkalemi-sglt2-kombinasyonu",
-   "baslik": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu"
+   "slug": "diyaliz-tedavisi",
+   "baslik": "Diyaliz (Renal Replasman Tedavisi)"
   },
   {
    "brans": "nefroloji",
@@ -2079,15 +2084,10 @@
   {
    "brans": "endokrinoloji",
    "slug": "siadh-tedavi-protokolleri",
-   "baslik": "Modül 3: Akut ve Kronik Hiponatremi Yönetimi ve ODS Protokolü"
+   "baslik": "SIADH Tedavi Protokolleri: Hipertonik Salin, Kronik Tedavi Basamakları ve İzlem"
   }
  ],
  "endokrinoloji/siadh-ods-derin-analiz": [
-  {
-   "brans": "endokrinoloji",
-   "slug": "siadh-tedavi-protokolleri",
-   "baslik": "Modül 3: Akut ve Kronik Hiponatremi Yönetimi ve ODS Protokolü"
-  },
   {
    "brans": "nefroloji",
    "slug": "hiponatremi",
@@ -2102,6 +2102,11 @@
    "brans": "endokrinoloji",
    "slug": "hashimoto-ensefalopati-alfa-enolaz-otoantikor",
    "baslik": "Hashimoto Ensefalopatisinde Alfa-Enolaz Otoantikorları ve Klinik Önemi"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "siadh-sendromu",
+   "baslik": "Uygunsuz Antidiürez Sendromu (SIAD/SIADH): Kapsamlı Uzmanlık Rehberi"
   }
  ],
  "endokrinoloji/siadh-ods-ve-relowering": [
@@ -2109,11 +2114,6 @@
    "brans": "nefroloji",
    "slug": "hiponatremi",
    "baslik": "Hiponatremi: Patofizyolojik Mekanizmalar, Etiyolojik Sınıflandırma, Tanısal Yaklaşım ve Tedavi Protokolleri"
-  },
-  {
-   "brans": "endokrinoloji",
-   "slug": "siadh-tedavi-protokolleri",
-   "baslik": "Modül 3: Akut ve Kronik Hiponatremi Yönetimi ve ODS Protokolü"
   },
   {
    "brans": "endokrinoloji",
@@ -2165,6 +2165,11 @@
    "baslik": "Kopeptin Algoritması ve NDI Moleküler Tedavi Paradoksları"
   },
   {
+   "brans": "endokrinoloji",
+   "slug": "siadh-ods-derin-analiz",
+   "baslik": "Modül 5 (Genişletilmiş): ODS Patofizyolojisi ve Aktif Re-lowering Yönetimi"
+  },
+  {
    "brans": "nefroloji",
    "slug": "iga-nefropatisi-berger",
    "baslik": "IgA Nefropatisi (Berger Hastalığı)"
@@ -2205,13 +2210,13 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "siadh-ods-ve-relowering",
-   "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
+   "slug": "siadh-direncli-farmakoterapi",
+   "baslik": "Modül 4: Dirençli SIADH ve Modern Farmakoterapi Seçenekleri"
   },
   {
-   "brans": "endokrinoloji",
-   "slug": "siadh-ods-derin-analiz",
-   "baslik": "Modül 5 (Genişletilmiş): ODS Patofizyolojisi ve Aktif Re-lowering Yönetimi"
+   "brans": "nefroloji",
+   "slug": "diyaliz-tedavisi",
+   "baslik": "Diyaliz (Renal Replasman Tedavisi)"
   }
  ],
  "endokrinoloji/siddetli-cushing-sendromu-ileri-okuma": [
@@ -6873,6 +6878,11 @@
    "brans": "endokrinoloji",
    "slug": "siadh-direncli-farmakoterapi",
    "baslik": "Modül 4: Dirençli SIADH ve Modern Farmakoterapi Seçenekleri"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "siadh-tedavi-protokolleri",
+   "baslik": "SIADH Tedavi Protokolleri: Hipertonik Salin, Kronik Tedavi Basamakları ve İzlem"
   }
  ],
  "nefroloji/enac-epitelyal-sodyum-kanali": [
@@ -7132,11 +7142,6 @@
   },
   {
    "brans": "endokrinoloji",
-   "slug": "siadh-tedavi-protokolleri",
-   "baslik": "Modül 3: Akut ve Kronik Hiponatremi Yönetimi ve ODS Protokolü"
-  },
-  {
-   "brans": "endokrinoloji",
    "slug": "siadh-ods-ve-relowering",
    "baslik": "ODS ve Sodyumu Yeniden Düşürme (Re-lowering)"
   },
@@ -7144,6 +7149,11 @@
    "brans": "endokrinoloji",
    "slug": "siadh-sendromu",
    "baslik": "Uygunsuz Antidiürez Sendromu (SIAD/SIADH): Kapsamlı Uzmanlık Rehberi"
+  },
+  {
+   "brans": "endokrinoloji",
+   "slug": "siadh-tedavi-protokolleri",
+   "baslik": "SIADH Tedavi Protokolleri: Hipertonik Salin, Kronik Tedavi Basamakları ve İzlem"
   },
   {
    "brans": "endokrinoloji",
