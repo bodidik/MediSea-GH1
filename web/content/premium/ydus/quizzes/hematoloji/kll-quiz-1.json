@@ -15,14 +15,14 @@
         "E": "SLL tanısı için periferik kanda klonal B lenfosit bulunmaması (0 hücre) şarttır."
       },
       "dogru": "B",
-      "aciklama_kisa": "Hastalık yükü lenf nodu ağırlıklı + periferik klonal B lenfosit <5×10⁹/L = SLL terimi kullanılır. Bu hastada 3.2×10⁹/L (eşiğin altında) ve lenf nodu ağırlıklı tutulum olduğundan SLL doğru terimdir.",
-      "aciklama_detay": "KLL ve doku formu olan küçük lenfositik lenfoma (SLL), farklı klinik prezentasyonlara sahip aynı patolojik antite olarak kabul edilir. Hastalık yükü primer olarak kan ve kemik iliğinde ise KLL, asıl tutulum lenf nodlarında ise ve periferik kandaki klonal B lenfosit sayısı 5×10⁹/L'nin altında ise SLL terimi kullanılmaktadır. Bu hastada periferik kandaki klonal B lenfosit sayısı (3.2×10⁹/L) 5×10⁹/L eşiğinin altındadır VE hastalık yükü primer olarak lenf nodlarındadır (kemik iliği tutulumu minimal) — bu iki kriter birlikte SLL terminolojisini doğru kılar. Bu ayrım, aynı biyolojik hastalığın farklı klinik/anatomik prezentasyonlarını tanımlamak için kullanılır ve tedavi yaklaşımı büyük ölçüde benzer olsa da, evreleme ve bazı klinik çalışma dahil etme kriterlerinde bu terminoloji ayrımı önemlidir.",
+      "aciklama_kisa": "Hastalik yuku lenf nodu agirlikli + periferik klonal B lenfosit <5000/mikroL (5x10⁹/L) = SLL. Ayni sayi lenfadenopati/organomegali/sitopeni YOKKEN monoklonal B lenfositoz (MBL) demektir; bu hastada biyopsiyle dogrulanmis nod tutulumu oldugu icin tani SLL'dir.",
+      "aciklama_detay": "KLL ve doku formu olan kucuk lenfositik lenfoma (SLL), ayni patolojik antitenin farkli klinik prezentasyonlaridir. Kaynak, KLL tanisi icin periferik kandaki mutlak klonal B lenfosit esigini >5000/mikroL (5x10⁹/L) olarak verir; SLL'de ise lenfosit sayisi normal ya da yalnizca hafif yuksek olabilir ve TANIM GEREGI tani aninda klonal B hucre sayisi <5000/mikroL'dir.\n\nAyni esik ucuncu bir tabloyu da ayirir: klonal B lenfosit <5000/mikroL olup BASKA hicbir hastalik bulgusu (lenfadenopati, organomegali, sitopeni) yoksa tanim monoklonal B lenfositoz (MBL)'dur. Bu hastada 3.2x10⁹/L klonal B lenfosit vardir ama biyopsiyle dogrulanmis lenf nodu tutulumu da vardir — bu yuzden MBL degil SLL'dir.\n\nKaynak iki tablonun klinik yoluna da deginir: KLL kuskusu mutlak lenfositozu olan eriskinde dogar ve tam kan sayimi, periferik kan akim sitometrisi, yayma ve fizik muayene ile degerlendirilir; SLL kuskusu ise cogu kez boyunda agrisiz lenf nodu buyumesiyle dogar ve degerlendirme bir lenf nodunun eksizyonel ya da kalin igne biyopsisini icerir. SLL, KLL'nin Rai/Binet evrelemesiyle degil Lugano siniflamasiyla evrelenir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — KLL terimi için periferik kanda klonal B lenfosit sayısının ≥5×10⁹/L olması ve hastalık yükünün kan/kemik iliği ağırlıklı olması gerekir; bu hastada her iki kriter de KLL lehine değildir.",
+        "A": "YANLIS — Kaynak KLL icin periferik kandaki klonal B lenfosit esigini >5000/mikroL (5x10⁹/L) olarak verir; \"herhangi bir duzey\" yeterli degildir.",
         "B": "DOGRU — Lenf nodu ağırlıklı tutulum + periferik klonal B <5×10⁹/L = SLL.",
         "C": "YANLIS — KLL ve SLL aynı hastalığın farklı prezentasyonlarıdır; birbirinden bağımsız, eş zamanlı iki ayrı tanı olarak konulmaz, tek bir terim (bu vakada SLL) kullanılır.",
         "D": "YANLIS — Terminoloji seçimi keyfi değildir; periferik kan klonal B lenfosit sayısı (5×10⁹/L eşiği) ve hastalık yükünün anatomik dağılımına dayanan NET kriterlere bağlıdır.",
-        "E": "YANLIS — SLL tanısı, klonal B lenfositin TAMAMEN YOK olmasını gerektirmez; yalnızca 5×10⁹/L eşiğinin ALTINDA olması yeterlidir (bu vakadaki gibi düşük düzeyde saptanabilir)."
+        "E": "YANLIS — SLL tanisi klonal B lenfositin TAMAMEN yok olmasini gerektirmez; tanim geregi <5000/mikroL olmasi yeterlidir. Klonal B lenfosit bu esigin altinda olup lenfadenopati, organomegali ve sitopeni de yoksa tani SLL degil monoklonal B lenfositoz (MBL) olur."
       },
       "etiketler": [
         "KLL-SLL Ayrımı",
@@ -32,26 +32,31 @@
         "Tanı Kriterleri"
       ],
       "zorluk": "orta",
-      "kaynak": "Hallek et al. Blood 2018 (iwCLL Guidelines); Swerdlow et al. WHO Classification 2017"
+      "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+        "yontem": "KLL esigi (>5000/mikroL, 5x10⁹/L), SLL tanimi (tani aninda klonal B hucre <5000/mikroL), MBL tanimi (<5000/mikroL + lenfadenopati/organomegali/sitopeni YOK), KLL ve SLL'nin farkli degerlendirme yollari (akim sitometri vs eksizyonel/kalin igne biyopsisi) kaynagin kendi metninden dogrulandi; SLL'nin Lugano ile evrelendigi evreleme/prognoz konusundan alindi. Soru metnindeki 3.2x10⁹/L ve nod tutulumu bu tanimlarla karsilastirildi."
+      }
     },
     {
       "id": "s2",
       "metin": "İki KLL hastasının IGHV mutasyon analizi yapılıyor: Hasta A'da somatik hipermutasyon geçirmiş (mutated) IGHV, Hasta B'de ise mutasyona uğramamış (unmutated) IGHV saptanıyor.\n\nBu iki hastanın BCR sinyalizasyonu ve beklenen klinik seyri arasındaki fark nedir?",
       "secenekler": {
-        "A": "Mutated IGHV'ye sahip Hasta A'nın hücreleri post-germinal merkez B hücrelerine benzer, dar antijen özgüllüğüne (anerjik) sahiptir, BCR sinyalizasyonu daha ZAYIFTIR ve klinik seyir daha İNDOLENTTİR; unmutated IGHV'ye sahip Hasta B'nin hücreleri ise pre-germinal merkez B hücresi özellikleri taşır, polireaktiftir, BCR sinyalleri SÜREKLİ ve GÜÇLÜDÜR, bu da daha AGRESİF bir klinik seyre yol açar.",
+        "A": "Mutated IGHV'ye sahip Hasta A'nin hucreleri CD5+CD27+ post-germinal merkez B hucrelerine benzer, dar antijen ozgullugune (daha anerjik) sahiptir ve klinik olarak daha az agresiftir; unmutated IGHV'ye sahip Hasta B'nin hucreleri ise pre-germinal merkez (mutasyonsuz) matur CD5 pozitif B hucrelerine benzer, polireaktiftir, birden fazla epitopu baglayabildigi icin SUREKLI BCR sinyali olusur, klon daha hizli genisler ve klinik seyir daha agresiftir.",
         "B": "Mutated IGHV, unmutated IGHV'den daha agresif bir klinik seyirle ilişkilidir; BCR sinyalizasyonu mutated formda daha güçlüdür.",
         "C": "IGHV mutasyon durumu KLL'nin klinik seyri veya BCR sinyalizasyonu ile hiçbir ilişkisi olmayan, rastgele bir laboratuvar bulgusudur.",
         "D": "Her iki hasta grubu da (mutated ve unmutated) aynı BCR sinyal gücüne ve aynı klinik seyre sahiptir, IGHV durumu prognostik değer taşımaz.",
         "E": "Unmutated IGHV, post-germinal merkez B hücrelerinin özelliklerini taşırken, mutated IGHV pre-germinal merkez özellikleri gösterir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Mutated IGHV = post-germinal merkez, anerjik, zayıf BCR sinyali, İNDOLENT seyir. Unmutated IGHV = pre-germinal merkez, polireaktif, güçlü/sürekli BCR sinyali, AGRESİF seyir. Bu, KLL'nin en önemli prognostik biyobelirtecidir.",
-      "aciklama_detay": "KLL hücrelerinin İmmünoglobulin ağır zincir değişken bölgesinin (IGHV) mutasyon durumu, tümörün biyolojik davranışını ve klinik progresyonunu belirleyen en önemli faktörlerden biridir. Somatik hipermutasyon geçirmiş (mutated) IGHV'ye sahip KLL hücreleri, post-germinal merkez B hücrelerine benzer, dar antijen özgüllüğüne (anerjik) sahiptir, BCR sinyalizasyonu daha zayıftır ve klinik seyir daha indolenttir. Buna karşın mutasyona uğramamış (unmutated) IGHV içeren KLL hücreleri, pre-germinal merkez B hücrelerinin özelliklerini taşır, polireaktiftir, sürekli ve güçlü BCR sinyalleri üretir, bu da klonun daha hızlı büyümesine ve daha agresif bir klinik seyir göstermesine yol açar. Bu bilgi, klinik pratikte KLL hastalarının risk stratifikasyonunda ve tedavi kararlarında (örn. hangi hastaların erken/agresif tedaviye ihtiyaç duyabileceğini öngörmede) merkezi bir rol oynar — unmutated IGHV, genellikle daha kısa tedavisiz sağkalım ve daha hızlı progresyon ile ilişkilendirilir.",
+      "aciklama_kisa": "Kaynak esigi germline homolojiye baglar: unmutated IGHV = germline ile >=%98 homoloji, pre-germinal merkez benzeri, polireaktif, surekli BCR sinyali, daha agresif. Mutated IGHV = <%98 homoloji, CD5+CD27+ post-germinal merkez benzeri, dar antijen ozgullugu (daha anerjik), daha az agresif.",
+      "aciklama_detay": "Kaynak IGHV mutasyon durumunu germline homolojiyle tanimlar: germline ile >=%98 homoloji unmutated, <%98 homoloji mutated kabul edilir.\n\nUnmutated IGHV'li KLL/SLL hucrelerinin gen ifadesi pre-germinal merkez (mutasyonsuz) matur CD5 pozitif B hucrelerine benzer; hucreler polireaktiftir, birden cok epitopu baglayabildikleri icin SUREKLI BCR sinyali olusur, klonlar daha hizli genisler ve klinik seyir daha agresiftir. Kaynak ayrica bu klonlarin Bruton tirozin kinaz (BTK) sinyaline yuksek olcude bagimli oldugunu ve BTK inhibisyonunun bu grupta mutated IGHV'ye gore daha derin yanitlar saglayabildigini soyler.\n\nMutated IGHV'li hucrelerin ifadesi CD5+CD27+ post-germinal merkez B hucrelerine benzer; antijen ozgullugu dardir (daha anerjik) ve klinik olarak daha az agresiftir.\n\nBu bilgi akademik degildir: kaynak del(17p), TP53 mutasyonu ve IGHV mutasyon durumunun sinanmasini uygun tedavinin secimi icin KRITIK sayar — yani IGHV sonucu yalnizca prognozu degil, hangi rejimin onerilecegini de degistirir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Mutated=zayıf BCR/indolent; Unmutated=güçlü-sürekli BCR/agresif.",
+        "A": "DOGRU — Mutated = post-germinal merkez benzeri, dar antijen ozgullugu/anerjik, daha az agresif; unmutated = pre-germinal merkez benzeri, polireaktif, surekli BCR sinyali, daha agresif.",
         "B": "YANLIS — Yönler ters verilmiştir; mutated IGHV DAHA İNDOLENT, unmutated IGHV DAHA AGRESİFTİR.",
-        "C": "YANLIS — IGHV mutasyon durumu, KLL'nin EN ÖNEMLİ prognostik faktörlerinden biridir, rastgele değildir.",
-        "D": "YANLIS — İki grup arasında BCR sinyal gücü ve klinik seyir açısından BELİRGİN FARK vardır; IGHV durumu güçlü prognostik değer taşır.",
+        "C": "YANLIS — Kaynak IGHV mutasyon durumunu rastgele bir bulgu olarak degil, uygun tedavinin secimi icin KRITIK bir sinama olarak anar (del(17p) ve TP53 mutasyonu ile birlikte).",
+        "D": "YANLIS — Iki grup arasinda BCR sinyal karakteri (polireaktif/surekli vs dar/anerjik) ve klinik seyir acisindan belirgin fark vardir; dahasi unmutated klonlar BTK sinyaline daha bagimlidir ve BTK inhibisyonuna daha derin yanit verebilir.",
         "E": "YANLIS — Tanımlar ters verilmiştir: MUTATED IGHV post-germinal merkez, UNMUTATED IGHV pre-germinal merkez özellikleri taşır."
       },
       "etiketler": [
@@ -62,7 +67,12 @@
         "Germinal Merkez"
       ],
       "zorluk": "orta",
-      "kaynak": "Damle et al. Blood 1999; Hamblin et al. Blood 1999"
+      "kaynak": "Stilgenbauer S & Campo E, UpToDate — Pathobiology of chronic lymphocytic leukemia (konu son guncelleme 27 Haziran 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S & Campo E, UpToDate — Pathobiology of chronic lymphocytic leukemia (konu son guncelleme 27 Haziran 2025)",
+        "yontem": "Germline homoloji esigi (>=%98 unmutated, <%98 mutated), unmutated = pre-germinal merkez benzeri + polireaktif + surekli BCR sinyali + daha agresif + BTK bagimliligi, mutated = CD5+CD27+ post-germinal merkez benzeri + dar antijen ozgullugu (anerjik) + daha az agresif kaynagin kendi cumlelerinden dogrulandi. \"En onemli prognostik biyobelirtec\" ustunluk iddiasi kayitta bu sozlerle yok; yerine kaynagin kendi ifadesi (tedavi secimi icin kritik sinama) yazildi."
+      }
     },
     {
       "id": "s3",
@@ -75,14 +85,14 @@
         "E": "13q14 delesyonu KLL'de en nadir görülen sitogenetik anomalidir ve klinik önemi yoktur."
       },
       "dogru": "C",
-      "aciklama_kisa": "miR15/miR16 kaybı (13q14 del) → normalde bu mikroRNA'lar tarafından baskılanan BCL-2 geni AŞIRI EKSPRESE olur → anti-apoptotik BCL-2 artışı → hücreler apoptoza gidemez, birikir.",
-      "aciklama_detay": "KLL patogenezinde diğer kritik mekanizma, hatalı apoptozistir. Özellikle 13q14 delesyonunda kaybedilen miR15 ve miR16 gibi mikroRNA'ların kaybı sonucunda, anti-apoptotik bir protein olan BCL-2 geninin aşırı ekspresyonu gerçekleşir ve hücrelerin apoptoza gitmesi engellenir. Normal fizyolojik koşullarda miR15 ve miR16, BCL-2 mRNA'sını hedefleyerek onun translasyonunu baskılar (negatif regülasyon) — bu, hücre içi BCL-2 düzeyini kontrol altında tutan bir mekanizmadır. 13q14 delesyonu bu mikroRNA'ları kodlayan genomik bölgeyi ortadan kaldırdığında, BCL-2 üzerindeki bu baskılayıcı kontrol kaybolur ve BCL-2 seviyeleri anormal derecede yükselir. Yüksek BCL-2, mitokondriyal apoptoz yolağını (intrinsik yolak) inhibe ederek hücrelerin programlı hücre ölümünden kaçmasını sağlar — bu, KLL hücrelerinin karakteristik olarak uzun ömürlü olmasının ve zamanla birikmesinin temel moleküler mekanizmalarından biridir. Bu bilgi aynı zamanda klinik öneme sahiptir: BCL-2 inhibitörü venetoklaks, bu spesifik mekanizmayı hedef alan, KLL tedavisinde kullanılan önemli bir ajandır.",
+      "aciklama_kisa": "Del(13q14) kaynakta KLL/SLL'nin %50-60'inda saptanir ve silinen bolge miR15A ile miR16A mikroRNA'larini tasir. Bu mikroRNA'lar BCL2'nin ifadesini BASKILAR; kayiplari antiapoptotik BCL2 proteininin artmasina yol acar ve hucreler apoptozu tetiklemesi gereken stres sinyallerine uygun yanit veremez.",
+      "aciklama_detay": "Kaynak del(13q14)'u KLL/SLL'nin %50-60'inda saptanan, en sik sitogenetik degisiklik olarak verir. Silinen bolge miR15A ve miR16A mikroRNA'larini icerir; bu mikroRNA'lar apoptoz ve hucre dongusunde gorevli proteinlerin ifadesini duzenler.\n\nKaynagin kendi mekanizma cumlesi sudur: miR15A ve miR16A, antiapoptotik BCL2 proteinini kodlayan BCL2 (B cell leukemia/lymphoma 2) geninin ifadesini baskilar; bu mikroRNA'lar silindiginde BCL2 upregule olan genlerden biridir ve onlar olmadan hucreler, apoptozu tetiklemesi gereken stres sinyallerine uygun bicimde yanit vermez. Fare modellerinde bu mikroRNA'larin silinmesi KLL/SLL gelistirmektedir.\n\nMekanizmanin tedavi karsiligi da kaynaklardadir: BCL2 inhibitoru venetoklaks KLL tedavisinde kullanilan ajanlardandir.\n\nPrognoz tarafi ayri bir noktadir: tek genetik lezyon olarak del(13q14) tasiyan hastalarda, hedefe yonelik olmayan tedavi sonrasi 10 yillik yasam beklentisi KLL'si olmayan eslestirilmis orneklemdekine benzer bulunmustur — yani bu delesyon mekanizma olarak merkezi, prognoz olarak iyi taraftadir.",
       "secenekAciklamalari": {
         "A": "YANLIS — 13q14 delesyonu doğrudan APOPTOZ mekanizmasıyla (BCL-2 üzerinden) ilişkilidir, proliferasyon hızıyla değil.",
         "B": "YANLIS — Tam tersine, miR15/16 KAYBI BCL-2'yi AZALTMAZ, ARTIRIR (baskılayıcı etkilerinin kalkması nedeniyle).",
         "C": "DOGRU — miR15/16 kaybı → BCL-2 baskısı kalkar → BCL-2 aşırı ekspresyonu → apoptoz kaçışı.",
         "D": "YANLIS — miR15/16 normalde BCL-2'yi AZALTAN (baskılayan) mikroRNA'lardır, artıran değil; kayıpları BCL-2'yi YÜKSELTİR.",
-        "E": "YANLIS — 13q14 delesyonu KLL'de EN SIK görülen sitogenetik anomalilerden biridir ve önemli klinik/prognostik değer taşır."
+        "E": "YANLIS — Del(13q14) kaynakta KLL/SLL'nin %50-60'inda saptanir, yani en sik sitogenetik degisikliktir; klinik onemi de vardir (tek lezyon oldugunda prognoz iyi taraftadir)."
       },
       "etiketler": [
         "13q14 Delesyonu",
@@ -92,7 +102,12 @@
         "Venetoklaks Rasyoneli"
       ],
       "zorluk": "orta",
-      "kaynak": "Calin et al. PNAS 2002; Cimmino et al. PNAS 2005"
+      "kaynak": "Stilgenbauer S & Campo E, UpToDate — Pathobiology of chronic lymphocytic leukemia (konu son guncelleme 27 Haziran 2025) + Stilgenbauer S, UpToDate — Staging and prognosis of chronic lymphocytic leukemia (konu son guncelleme 20 Subat 2026; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S & Campo E, UpToDate — Pathobiology of chronic lymphocytic leukemia (konu son guncelleme 27 Haziran 2025) + Stilgenbauer S, UpToDate — Staging and prognosis of chronic lymphocytic leukemia (konu son guncelleme 20 Subat 2026; literatur taramasi Haziran 2026)",
+        "yontem": "Del(13q14) sikligi (%50-60), silinen bolgenin miR15A ve miR16A'yi tasidigi, bu mikroRNA'larin BCL2 ifadesini baskiladigi, kayiplarinda BCL2'nin upregule oldugu ve hucrelerin apoptozu tetiklemesi gereken stres sinyallerine yanit veremedigi, fare modeli bulgusu patobiyoloji konusunun kendi metninden dogrulandi; tek lezyon olarak del(13q14)'te 10 yillik yasam beklentisi karsilastirmasi evreleme/prognoz konusundan alindi."
+      }
     },
     {
       "id": "s4",
@@ -105,13 +120,13 @@
         "E": "Bu bulgu, hücrelerin mekanik strese karşı OLAĞANDIŞI DERECEDE DAYANIKLI olduğunu gösterir."
       },
       "dogru": "D",
-      "aciklama_kisa": "Bu hücreler 'smudge' (ezik) hücrelerdir; KLL hücrelerinin mekanik strese dayanıksız (kırılgan) yapısı nedeniyle yayma hazırlığı sırasında parçalanırlar — KLL için oldukça karakteristik bir bulgudur.",
-      "aciklama_detay": "Bu hücreler mekanik strese dayanıksız (kırılgan) olduklarından, kan yayması hazırlanırken parçalanan hücrelerin oluşturduğu 'smudge' (ezik/leke) hücrelerinin varlığı KLL için oldukça karakteristiktir. KLL hücrelerinin sitoplazmik ve nükleer yapısının (kaba, sıkı kromatin yapısı, dar sitoplazma) bu hücreleri yayma hazırlama sırasında uygulanan mekanik strese (cam üzerinde yayma işlemi) karşı özellikle savunmasız kılan bir kırılganlık göstermesi, smudge hücrelerin oluşumunun altında yatan hücresel özelliktir. Bu bulgu, deneyimli bir hematoloji/patoloji uzmanı tarafından periferik yayma incelemesinde tanınan, KLL tanısını destekleyen basit ama değerli bir morfolojik ipucudur — smudge hücrelerin bolluğu, bazı çalışmalarda hastalık aktivitesi/prognozla da ilişkilendirilmiştir (daha az smudge hücre oranı bazen daha agresif seyirle ilişkilendirilebilir, ancak bu KLL tanısının birincil kriteri değildir).",
+      "aciklama_kisa": "Bu hucreler 'smudge' hucrelerdir — kaynak bunlari 'basket hucreleri', 'Gumprecht golgeleri' ya da 'Gumprecht'in golge hucreleri' olarak da anar. Mekanik olarak parcalanmis lenfositlerdir ve KLL yaymasinda siklikla bulunurlar.",
+      "aciklama_detay": "Kaynagin kendi tanimi suduru: KLL periferik yaymasi siklikla \"smudge\" hucreleri icerir (ayrica \"basket hucreleri\", \"Gumprecht golgeleri\" ya da \"Gumprecht'in golge hucreleri\" denir); bunlar mekanik olarak parcalanmis (disrupted) lenfositlerdir.\n\nKaynaktaki ornek yayma gorselinin acikliamasi iki ayri morfolojik ipucunu birlikte verir: belirgin kromatin kumelenmesi gosteren KLL hucreleri ve iki smudge (basket) hucresi.\n\nSmudge hucreleri bu nedenle tanisal surecte, yaymayi okuyan hekimin tanidigi destekleyici bir bulgudur; tek basina tani koydurmaz. Kaynagin smudge hucrelerinin HEMEN YANINDA verdigi prognostik bulgu ise baska bir hucre tipine aittir: bir calismada prolenfosit oraninin >%10 olmasi daha agresif hastalikla iliskili bulunmustur. Smudge hucre ORANI ile klinik sonuc arasinda bir yon (daha az smudge = daha agresif gibi) bu kayitta YAZMAZ; kaynagin atif listesinde boyle bir calisma anilsa da metin bir yon bildirmedigi icin burada bir yon de iddia edilmemistir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Smudge hücreler ÖZELLİKLE KLL ile ilişkilendirilen, karakteristik bir bulgudur, akut lösemilere özgü değildir.",
         "B": "YANLIS — Bu bulgu laboratuvar hatası değildir; KLL'nin tanınmış, karakteristik bir morfolojik özelliğidir.",
-        "C": "YANLIS — Smudge hücreler prolenfositlerden FARKLI bir hücre tipidir (parçalanmış/ezilmiş KLL hücreleri); B-PLL tanısı prolenfosit ORANINA (>%55) dayanır, smudge hücre varlığına değil.",
-        "D": "DOGRU — Smudge hücreler, KLL hücrelerinin mekanik kırılganlığı nedeniyle oluşan, karakteristik bir bulgudur.",
+        "C": "YANLIS — Smudge hucreleri parcalanmis lenfositlerdir, prolenfosit degildir; B-PLL tanisi kaynakta dolasan hucrelerin >%55'inin prolenfosit olmasina dayanir (tipik olarak >%90), smudge hucre varligina degil.",
+        "D": "DOGRU — Smudge (basket / Gumprecht golgesi) hucreleri, mekanik olarak parcalanmis lenfositlerdir ve KLL yaymasinda siklikla gorulur.",
         "E": "YANLIS — Tam tersine, bu hücreler mekanik strese DAYANIKSIZ (kırılgan) olduklarından parçalanırlar, dayanıklı olduklarını göstermez."
       },
       "etiketler": [
@@ -122,26 +137,31 @@
         "Karakteristik Bulgu"
       ],
       "zorluk": "kolay",
-      "kaynak": "Nowakowski et al. Blood 2009; Hallek et al. Blood 2018"
+      "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+        "yontem": "Smudge hucrelerinin es adlari (basket cells, Gumprecht's shadows, shadow cells of Gumprecht) ve tanimi (\"mechanically disrupted\" lenfositler), yayma gorsel aciklamasindaki kromatin kumelenmesi + iki smudge hucresi, prolenfosit >%10'un daha agresif hastalikla iliskili oldugu kaynagin kendi metninden dogrulandi. Kunye duzeltildi: setteki \"Nowakowski et al. Blood 2009\" atfi kayitta YOK; kaynagin atif listesindeki calisma Nowakowski GS ve ark., Mayo Clin Proc 2007;82:449'dur ve metin smudge orani ile sonuc arasinda bir YON bildirmez — o nedenle o cumle cikarildi."
+      }
     },
     {
       "id": "s5",
       "metin": "KLL tanılı bir hastanın periferik kan yaymasında yapılan diferansiyel sayımda, tüm lenfoid hücrelerin %62'sinin belirgin nükleollü, iri ve geniş sitoplazmalı prolenfositlerden oluştuğu saptanıyor.\n\nBu bulgu tanısal olarak ne anlama gelir?",
       "secenekler": {
         "A": "Bu oran normal KLL sınırları içindedir, tanı değişmez.",
-        "B": "Prolenfositler periferik yaymada tipik olarak az sayıda (<%10) bulunur; bu oranın %55'in üzerinde olması (bu vakada %62) DIŞLAMA KRİTERİDİR ve B-hücreli prolenfositik lösemi (B-PLL) tanısına yönlendirir.",
+        "B": "Kaynakta prolenfositler cogu olguda lenfoid hucrelerin azinligini olusturur ama BAZI OLGULARDA %55'e kadar cikabilir; dolasan hucrelerin >%55'inin prolenfosit olmasi (bu vakada %62) KLL disinda bir antite olarak kabul edilir ve B-hucreli prolenfositik losemi (B-PLL) tanisina yonlendirir.",
         "C": "Prolenfosit oranının yüksekliği, hastalığın daha indolent bir seyre girdiğini gösterir.",
         "D": "Prolenfosit sayımı KLL tanı sürecinde hiçbir zaman değerlendirilmez, klinik önemi yoktur.",
         "E": "Bu oran, hastanın Richter transformasyonuna (diffüz büyük B hücreli lenfomaya dönüşüm) uğradığını kesin olarak gösterir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Prolenfositler normalde <%10 bulunur. Oran >%55 olduğunda (bu vakada %62) bu, KLL tanısını dışlayan bir kriterdir ve B-hücreli prolenfositik lösemi (B-PLL) düşünülmelidir.",
-      "aciklama_detay": "Belirgin nükleollü, daha iri ve geniş sitoplazmalı hücreler olan prolenfositler periferik yaymada her zaman az sayıda bulunur (tipik olarak <%10); bu oranın %55'in üzerinde olması dışlama kriteridir ve B-hücreli prolenfositik lösemi (B-PLL) tanısına yönlendirir. Bu vakada prolenfosit oranı %62 olarak saptanmıştır — bu, %55 eşiğinin belirgin şekilde üzerindedir ve tanıyı klasik KLL'den B-PLL'ye yönlendiren önemli bir morfolojik kriterdir. B-PLL, KLL'den farklı klinik seyir (genellikle daha agresif), farklı tedavi yaklaşımı ve farklı prognoza sahip ayrı bir lenfoproliferatif hastalık kategorisidir. Bu ayrım, morfolojik değerlendirmenin (basit bir diferansiyel sayım) KLL spektrumu içindeki alt tiplerin ayrımında ne kadar kritik olduğunu gösterir — %10-55 arası prolenfosit oranı olan vakalar ise 'KLL/PL' (prolenfositoid transformasyon) olarak ara bir kategori oluşturabilir.",
+      "aciklama_kisa": "Kaynak prolenfositleri cogu olguda azinlik, ama BAZI OLGULARDA lenfoid hucrelerin %55'ine kadar cikabilen hucreler olarak tanimlar. Esik %55'tir: >%55 prolenfosit KLL disinda bir antite sayilir (bu vakada %62) ve B-PLL'ye yonlendirir; B-PLL'de oran tipik olarak >%90'dir.",
+      "aciklama_detay": "Kaynak prolenfositleri belirgin, tek, merkezi yerlesimli nukleollu, oval ya da centikli cekirdekli, dantel gorunumlu kromatine sahip hucreler olarak tanimlar ve sikligi acikca yazar: bu hucreler lenfositlerin GENEL popülasyonunda cogu kez azinliktadir, ANCAK bazi olgularda lenfoid hucrelerin %55'ine kadar cikabilir. Yani \"%55'e kadar\" hala KLL olabilir; ayirici esik %55'in USTUdur.\n\nBu vakada oran %62'dir, yani esigin uzerindedir. B-PLL'de tanim geregi periferik kanda dolasan hucrelerin %55'inden fazlasi prolenfosittir ve daha tipik olarak bu oran %90'in uzerindedir. B-PLL ile KLL immunofenotipik olarak da ayrilir: B-PLL prolenfositleri 'parlak' (bright) yuzey membran immunoglobulini eksprese eder ve genellikle CD5 TASIMAZ; tipik KLL hucreleri ise 'dim' yuzey Ig ve CD5 tasir.\n\nPrognostik olarak ayri bir esik daha vardir: bir calismada prolenfosit oraninin >%10 olmasi daha agresif hastalikla iliskili bulunmustur — bu tani degistiren bir esik degil, seyri ongoren bir gostergedir.\n\nKaynak ici fark: Ayni kaynak, >%55 prolenfositli olgularin KLL disinda bir antite oldugunda iki siniflamanin anlastigini ama ADLANDIRMADA ayristigini yaziyor: Uluslararasi Konsensus Siniflamasi (ICC) bu olgulari B-hucreli prolenfositik losemi (B-PLL) olarak adlandiriyor; DSO (WHO) 5. baskisi ise bunlar icin \"belirgin nukleollu splenik B-hucreli lenfoma/losemi\" adli yeni bir kategori kurmus ve daha once B-PLL ya da tuylu hucreli losemi varyanti tanisi alacak olgulari bu basligin altinda toplamis. Kaynagin kendi gorusu ICC yonundedir (B-PLL ve tuylu hucreli losemi varyantinin ayri antiteler sayilmasi). Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — %62 prolenfosit oranı normal KLL sınırlarının (< %10, hatta %55 dışlama eşiğinin) ÇOK ÜZERİNDEDİR; tanı gözden geçirilmelidir.",
-        "B": "DOGRU — >%55 prolenfosit = dışlama kriteri, B-PLL'ye yönlendirir.",
+        "A": "YANLIS — %62 prolenfosit orani, kaynagin KLL icin verdigi ust sinirin (bazi olgularda %55'e kadar) uzerindedir; tani gozden gecirilmelidir.",
+        "B": "DOGRU — Dolasan hucrelerin >%55'inin prolenfosit olmasi KLL disinda bir antite sayilir ve B-PLL'ye yonlendirir.",
         "C": "YANLIS — Yüksek prolenfosit oranı tam tersine DAHA AGRESİF bir tabloyu (B-PLL) düşündürür, indolent seyri değil.",
-        "D": "YANLIS — Prolenfosit sayımı, KLL tanısının doğrulanması VE B-PLL gibi alternatif tanıların dışlanması için önemli bir morfolojik parametredir.",
+        "D": "YANLIS — Prolenfosit orani kaynakta hem ayirici tanida (>%55 esigi) hem de prognozda (>%10 daha agresif hastalikla iliskili) anlam tasir.",
         "E": "YANLIS — Prolenfosit oranı yüksekliği B-PLL'yi düşündürür; Richter transformasyonu farklı bir histolojik dönüşümdür (genellikle diffüz büyük B hücreli lenfoma morfolojisi ile karakterizedir) ve bu vakadaki bulgularla doğrudan eşleştirilmez."
       },
       "etiketler": [
@@ -152,7 +172,12 @@
         "Morfolojik Ayırıcı Tanı"
       ],
       "zorluk": "orta",
-      "kaynak": "Swerdlow et al. WHO Classification 2017; Hallek et al. Blood 2018"
+      "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+        "yontem": "Prolenfositlerin cogu olguda azinlik ama bazi olgularda lenfoid hucrelerin %55'ine kadar cikabildigi, B-PLL'de tanim geregi dolasan hucrelerin >%55'inin (tipik olarak >%90) prolenfosit oldugu, B-PLL'nin parlak yuzey Ig + genellikle CD5 negatif / KLL'nin dim yuzey Ig + CD5 pozitif oldugu, >%10 prolenfositin daha agresif hastalikla iliskili bulundugu ve ICC ile DSO 5. baskinin adlandirma ayrimi kaynagin kendi metninden dogrulandi. Setteki \"prolenfositler tipik olarak <%10 bulunur\" ifadesi kayitta YOK (kayit \"%55'e kadar cikabilir\" diyor) ve \"%10-55 arasi KLL/PL ara kategorisi\" iddiasi da kayitta YOK — ikisi de cikarildi."
+      }
     },
     {
       "id": "s6",
@@ -166,13 +191,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "Bu profil (CD19+CD20dim+CD23+CD5+CD200+, CD10-FMC7-SiklinD1-, kappa kısıtlılığı) tam olarak KLL'nin klasik immünofenotipik imzasıdır.",
-      "aciklama_detay": "KLL'nin spesifik immünofenotipinde, matür B hücre antijenleri olan CD19, CD20 ve CD23 pozitif izlenirken; bunlara aberran olarak bir pan-T hücre belirteci olan CD5 ko-ekspresyonu eşlik eder. Normal B hücrelerinden farklı olarak, CD20 ve yüzey immünoglobulinleri (sIg) 'dim' (zayıf) olarak eksprese edilir. Ayrıca CD43, CD200 ve LEF1 molekülleri genelde pozitif bulunurken; CD10, FMC7, ve Siklin D1 (Cyclin D1/CCND1) negatiftir. Bu vakadaki sonuçlar (CD19+, CD20-dim+, CD23+, CD5+, CD200+, CD10-, FMC7-, Siklin D1-) tam olarak bu klasik KLL immünofenotipik paternine uymaktadır. Ayrıca kappa hafif zincir kısıtlılığının gösterilmesi, akım sitometrisinde lenfositlerin klonal (reaktif değil, malign/neoplastik) olduğunu kanıtlayan zorunlu bir bulgudur — bu, tanının 'poliklonal reaktif lenfositoz' değil, gerçek bir klonal B hücreli lenfoproliferatif hastalık olduğunu doğrular.",
+      "aciklama_detay": "Kaynak KLL/SLL immunofenotipini uc ana bulgu kumesinde toplar: (1) B hucresiyle iliskili CD19, CD20 ve CD23 antijenlerinin ifadesi — CD20'nin boyanma siddeti genellikle dusuk/'dim'dir; (2) T hucrelerinde ve normal matur B hucrelerinin bir alt kumesinde bulunan CD5'in ifadesi; (3) monotipik yuzey membran immunoglobulininin DUSUK duzeyde ifadesi (cogu kez IgM ya da IgM+IgD, tek bir hafif zincirle).\n\nEk olarak kaynak sunlari verir: olgularin cogunda CD200 guclu ya da orta duzeyde eksprese edilir; HLA-DR pozitiftir; siklin D1 negatif, CD10 genellikle negatiftir; FMC7, CD22 ve CD79b de siklikla negatif ya da zayif eksprese edilir. Sitoplazmik immunoglobulin olgularin yaklasik %5'inde saptanir ve olgularin yaklasik %40'i hucrelerin >%30'unda CD38 eksprese eder.\n\nBu vakadaki sonuclar (CD19+, CD20-dim, CD23+, CD5+, CD200+, CD10-, FMC7-, siklin D1-) bu paternin tamamina uymaktadir. Kappa hafif zincir kisitliliginin gosterilmesi, lenfositlerin poliklonal/reaktif degil klonal oldugunu ortaya koyar.\n\nIki ayrinti karistirilmamalidir: LEF1 bir AKIM belirteci degil, doku kesitinde immunohistokimya ile bakilan bir transkripsiyon faktorudur; kaynak duyarliligini %92-96, ozgullugunu %70-93 verir ve mantle hucreli lenfoma dahil bazi kucuk B hucreli neoplazilerin de LEF1 pozitif olabilecegini, bu nedenle LEF1'in morfoloji, immunofenotip ve genetik ile BIRLIKTE yorumlanmasi gerektigini soyler. CD43 ise KLL ile splenik marjinal zon lenfomasinin ikisinde de gorulebilen, ama ifadesi KLL'de cok daha tipik olan bir belirtectir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — MCL'de CD23 ve CD200 tipik olarak NEGATİF, Siklin D1 POZİTİFTİR; bu vakadaki profil (CD23+, CD200+, Siklin D1-) MCL ile UYUMSUZDUR, KLL ile uyumludur.",
+        "A": "YANLIS — Kaynak MCL'yi CD23 negatif, CD200 ifadesi dim ya da negatif ve siklin D1 pozitif olarak verir; bu vakadaki profil (CD23+, CD200+, siklin D1-) MCL ile uyumsuzdur. Not: bazi KLL olgulari CD23 negatif olabilir ve MCL CD23 eksprese edebilir — boyle olgularda siklin D1 boyamasi ozellikle onem kazanir.",
         "B": "DOGRU — Tüm bulgular (CD19/20dim/23/5/200 pozitif, CD10/FMC7/SiklinD1 negatif, kappa kısıtlılığı) klasik KLL immünofenotipini tanımlar.",
         "C": "YANLIS — CD5 pozitifliği TEK BAŞINA reaktif lenfositozu göstermez; burada CD5, matür B hücre belirteçleriyle (CD19/20/23) BİRLİKTE aberran ko-ekspresyon olarak KLL'nin İMZASINI oluşturur; ayrıca klonalite (kappa kısıtlılığı) gösterilmiştir, bu maligniteyi destekler.",
         "D": "YANLIS — Siklin D1 negatifliği B-PLL tanısını GÖSTERMEZ; B-PLL ayrımı morfolojik prolenfosit oranına (>%55) dayanır, bu vakada böyle bir bilgi verilmemiştir; Siklin D1 negatifliği asıl olarak MCL'yi DIŞLAMAK için kullanılır.",
-        "E": "YANLIS — CD23 pozitifliği, KLL'yi MCL'den ayırt etmede ÖNEMLİ tanısal değere sahiptir (MCL'de CD23 negatiftir)."
+        "E": "YANLIS — CD23 pozitifligi KLL'yi MCL'den ayirmada tanisal deger tasir (kaynakta MCL CD23 negatiftir); kaynak ayrica CD23 negatif KLL ve CD23 eksprese eden MCL olgularinda siklin D1'in belirleyici oldugunu ekler."
       },
       "etiketler": [
         "İmmünofenotip",
@@ -182,27 +207,32 @@
         "Akım Sitometri"
       ],
       "zorluk": "orta",
-      "kaynak": "Rawstron et al. Cytometry B Clin Cytom 2018; Hallek et al. Blood 2018"
+      "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+        "yontem": "Uc ana immunofenotipik bulgu kumesi (CD19/CD20-dim/CD23, CD5, dusuk duzeyde monotipik yuzey Ig), CD200'un cogu olguda guclu/orta ifadesi, HLA-DR pozitifligi, siklin D1 ve CD10 negatifligi, FMC7/CD22/CD79b'nin siklikla negatif/zayif olusu, sitoplazmik Ig ~%5, CD38 >%30 hucrede ~%40 olgu, LEF1'in doku IHK'si olarak duyarlilik %92-96 / ozgulluk %70-93 ve MCL'de de pozitif olabilmesi, CD43'un KLL-SMZL ortakligi, MCL'nin CD23 negatif + CD200 dim/negatif + siklin D1 pozitif olusu kaynagin kendi metninden dogrulandi. Setteki \"CD43, CD200 ve LEF1 genelde pozitif\" ifadesi LEF1'i akim belirteci gibi gosterdigi icin kaynagin kendi tanimina gore duzeltildi."
+      }
     },
     {
       "id": "s7",
-      "metin": "CD5 pozitif, küçük B hücreli lenfoproliferatif bir hastalığın KLL mi yoksa Mantle Hücreli Lenfoma (MCL) mi olduğu ayırt edilmeye çalışılıyor. Ek immünohistokimyasal ve moleküler testler isteniyor.\n\nMCL'yi KLL'den kesin olarak ayırt eden patognomonik moleküler bulgu ve bunun altında yatan sitogenetik anomali nedir?",
+      "metin": "CD5 pozitif, kucuk B hucreli lenfoproliferatif bir hastaligin KLL mi yoksa Mantle Hucreli Lenfoma (MCL) mi oldugu ayirt edilmeye calisiliyor. Ek immunohistokimyasal ve molekuler testler isteniyor.\n\nMCL'yi KLL'den ayirmada kullanilan molekuler bulgular ve bunlarin dayandigi sitogenetik anomali icin hangisi dogrudur?",
       "secenekler": {
         "A": "MCL ve KLL ayrımında hiçbir moleküler/sitogenetik test kullanılamaz, yalnızca klinik bulgulara dayanılır.",
         "B": "Siklin D1 pozitifliği hem KLL hem MCL'de eşit sıklıkta görülür, ayırıcı tanı değeri yoktur.",
-        "C": "SOX11 pozitifliği KLL'nin patognomonik bulgusudur, MCL ile ilişkisi yoktur.",
+        "C": "SOX11 pozitifligi KLL'nin ayirt edici bulgusudur, MCL ile iliskisi yoktur.",
         "D": "t(11;14) translokasyonu KLL'nin karakteristik sitogenetik anomalisidir.",
-        "E": "MCL'de patognomonik t(11;14) translokasyonuna bağlı Siklin D1 ve SOX11 pozitifliği saptanır; bu translokasyon ve protein ekspresyonu KLL'de görülmez (KLL'de Siklin D1 negatiftir)."
+        "E": "MCL'de t(11;14) translokasyonuna bagli siklin D1 asiri ifadesi saptanir ve KLL'de siklin D1 negatiftir; SOX11 ise MCL'lerin buyuk cogunlugunda eksprese edilir ve ozellikle t(11;14) ile siklin D1'in IKISININ DE negatif oldugu MCL olgularini tanimaya yarar."
       },
       "dogru": "E",
-      "aciklama_kisa": "MCL'nin patognomonik bulgusu t(11;14) translokasyonuna bağlı Siklin D1 ve SOX11 pozitifliğidir. KLL'de bu translokasyon yoktur, Siklin D1 negatiftir — bu, iki hastalığı kesin olarak ayıran moleküler imzadır.",
-      "aciklama_detay": "Mantle hücreli lenfoma (MCL) kliniği ve morfolojisi ile KLL'yi en çok taklit edebilen hastalıktır. MCL ayırıcı tanısında, MCL hücrelerinin tipik olarak parlak (bright) CD20 ve sIg ekspresyonu sergilemesi, CD23 ve CD200 negatifliği ve patognomonik t(11;14) translokasyonuna bağlı Siklin D1 ve SOX11 pozitifliği test edilir. t(11;14)(q13;q32) translokasyonu, CCND1 (Siklin D1) genini immünoglobulin ağır zincir (IGH) genine yaklaştırarak Siklin D1'in aşırı ve uygunsuz ekspresyonuna yol açar — bu, hücre döngüsü kontrolünü bozan ve MCL'nin temel onkogenik olayı olan bir moleküler anomalidir. SOX11, MCL'de sıklıkla eşlik eden, ek bir immünohistokimyasal belirteçtir. KLL'de bu translokasyon VE Siklin D1 ekspresyonu YOKTUR (metinde açıkça 'Siklin D1 negatiftir' belirtilmiştir); bu nedenle Siklin D1/SOX11 pozitifliği, morfolojik ve diğer immünofenotipik benzerliklere rağmen MCL'yi KLL'den kesin olarak ayırt eden altın standart moleküler bulgudur.",
+      "aciklama_kisa": "Kaynakta MCL ayriminin dayanaklari: parlak (bright) CD20 ve yuzey Ig, CD23 ve CD200 negatifligi, t(11;14)'e bagli siklin D1 pozitifligi — KLL'de siklin D1 negatiftir. SOX11 t(11;14)'un sonucu DEGILDIR: MCL'lerin buyuk cogunlugunda eksprese edilir ve ozellikle t(11;14) ile siklin D1'in ikisinin de negatif oldugu MCL olgularini tanimaya yarar.",
+      "aciklama_detay": "Kaynak mantle hucreli lenfomayi (MCL), klinigi ve morfolojisiyle KLL'yi en cok taklit edebilen hastalik olarak anar ve ayrimda sunlari sinar: MCL hucrelerinin tipik olarak parlak (bright) CD20 ve yuzey immunoglobulini eksprese etmesi, CD23 ve CD200 negatifligi (CD200 dim ya da negatif) ve t(11;14) translokasyonuna bagli siklin D1 pozitifligi. KLL hucreleri ise siklin D1 negatif ve tipik olarak CD23 pozitiftir.\n\nIki ayrinti kaynakta acikca yaziyor ve iki yaygin yanlisi duzeltiyor:\n\n1) SOX11, t(11;14)'un bir sonucu DEGILDIR. Kaynak SOX11'i MCL'lerin buyuk cogunlugunun eksprese ettigi, ozellikle t(11;14) ile siklin D1'in IKISININ DE negatif oldugu MCL alt tipini tanimaya yarayan bir boyama olarak tanimlar — yani SOX11'in degeri tam da translokasyonun GORULMEDIGI olgularda ortaya cikar.\n\n2) Siklin D1 ayrimi mutlak degildir. Kaynak, KLL ile uyumlu immunofenotipe sahip NADIR olgularin siklin D1 gen yeniden duzenlenmesi ve/veya siklin D1 asiri ifadesi tasidigini ve bunlarin tipik KLL'den farkli, agresif bir klinik seyir izleme egiliminde oldugunu yazar. Ayrica bazi KLL olgulari CD23 negatif olabilir ve MCL CD23 eksprese edebilir; boyle olgularda siklin D1 boyamasi ozellikle onem kazanir.\n\nBu nedenle siklin D1/SOX11, MCL'yi KLL'den ayirmada en guclu molekuler dayanaktir; ama \"patognomonik\" kelimesinin tasidigi mutlaklik kaydin kendi ifadesiyle ortusmez.",
       "secenekAciklamalari": {
         "A": "YANLIS — Tam tersine, Siklin D1/SOX11 (moleküler) ve CD23/CD200 (immünofenotipik) testleri bu ayrımda YAYGIN VE ETKİN olarak kullanılır.",
-        "B": "YANLIS — Siklin D1 pozitifliği MCL'ye ÖZGÜDÜR, KLL'de NEGATİFTİR; bu, önemli bir ayırıcı tanı değeri taşır.",
-        "C": "YANLIS — SOX11 pozitifliği KLL'nin değil, MCL'nin (t(11;14) ile ilişkili) bir bulgusudur.",
-        "D": "YANLIS — t(11;14) translokasyonu KLL'nin değil, MCL'nin karakteristik ve patognomonik sitogenetik anomalisidir.",
-        "E": "DOGRU — t(11;14) → Siklin D1/SOX11 pozitifliği MCL'ye özgüdür, KLL'de yoktur."
+        "B": "YANLIS — Siklin D1 MCL'de pozitif, KLL'de negatiftir; iki hastalikta esit siklikta degildir. (Kaynak nadir bir istisna da anar: KLL immunofenotipli bazi olgular siklin D1 yeniden duzenlenmesi/asiri ifadesi tasir ve agresif seyreder.)",
+        "C": "YANLIS — SOX11 KLL'nin degil MCL'nin belirtecidir; kaynak SOX11'i MCL'lerin buyuk cogunlugunda eksprese edilen ve ozellikle t(11;14)/siklin D1 NEGATIF MCL olgularini tanimaya yarayan bir boyama olarak tanimlar.",
+        "D": "YANLIS — t(11;14) translokasyonu KLL'nin degil MCL'nin karakteristik sitogenetik anomalisidir; KLL'de siklin D1 negatiftir ve FISH ile t(11;14), KLL degerlendirmesinde tam da MCL'yi DISLAMAK icin bakilir.",
+        "E": "DOGRU — t(11;14)'e bagli siklin D1 asiri ifadesi MCL'dedir, KLL'de siklin D1 negatiftir; SOX11 ise MCL'lerin buyuk cogunlugunda pozitiftir ve t(11;14)/siklin D1 negatif MCL alt tipini tanimaya yarar."
       },
       "etiketler": [
         "Mantle Hücreli Lenfoma",
@@ -212,7 +242,12 @@
         "Ayırıcı Tanı"
       ],
       "zorluk": "orta",
-      "kaynak": "Swerdlow et al. WHO Classification 2017; Jares et al. J Clin Invest 2012"
+      "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+        "yontem": "MCL ayriminda parlak CD20/yuzey Ig, CD23 ve CD200 negatifligi, t(11;14)'e bagli siklin D1 pozitifligi; SOX11'in MCL'lerin buyuk cogunlugunda eksprese edildigi ve t(11;14) ile siklin D1'in ikisinin de negatif oldugu olgulari tanimaya yaradigi; KLL immunofenotipli nadir olgularin siklin D1 yeniden duzenlenmesi/asiri ifadesi tasidigi ve agresif seyrettigi kaynagin kendi metninden dogrulandi. Setteki \"t(11;14)'e bagli siklin D1 VE SOX11 pozitifligi\" ifadesi SOX11'i translokasyonun sonucu gibi gosterdigi icin duzeltildi; \"patognomonik\" mutlakligi nadir siklin D1 pozitif KLL olgulari nedeniyle yumusatildi."
+      }
     },
     {
       "id": "s8",
@@ -225,14 +260,14 @@
         "E": "Sinopulmoner enfeksiyon riski yalnızca KLL'nin ileri evrelerinde görülür, erken evrede hiçbir immün yetmezlik bulgusu olmaz."
       },
       "dogru": "A",
-      "aciklama_kisa": "KLL'de hem hücresel hem humoral immünite bozulur; hipogammaglobulinemi sinopulmoner enfeksiyon riskini artırır. Ayrıca immün disregülasyona bağlı AİHA, İTP, nadiren PRCA gibi paraneoplastik otoimmün komplikasyonlar sık görülür.",
-      "aciklama_detay": "KLL, hücresel ve humoral immün fonksiyonların bozulması ile karakterizedir. Hastalardaki kantitatif ve kalitatif immün yetmezliğe, özellikle hipogammaglobulinemiye bağlı olarak yaşamı tehdit edici sinopulmoner ve diğer enfeksiyon riskleri belirgin şekilde artmıştır. Bu hastada tarif edilen tekrarlayan sinopulmoner enfeksiyonlar ve düşük immünoglobulin düzeyleri, tam olarak bu mekanizmayla açıklanır — KLL hücreleri fonksiyonel olarak inkompetan oldukları için normal antikor üretim kapasitesini yerine getiremezler, bu da progresif hipogammaglobulinemiye yol açar. Ayrıca, immün disregülasyon sonucunda otoimmün hemolitik anemi (AİHA), immün trombositopeni (İTP) ve nadiren saf kırmızı hücre aplazisi (PRCA) gibi paraneoplastik otoimmün komplikasyonlar sıkça gelişir — bu, KLL'nin yalnızca immün YETERSİZLİK değil, aynı zamanda immün DİSREGÜLASYON (kontrolsüz/yanlış yönlendirilmiş immün yanıt) ile de karakterize olduğunu gösterir. Bu iki kategori (immün yetmezlik → enfeksiyon vs. immün disregülasyon → otoimmünite) KLL'nin immünolojik komplikasyon spektrumunun iki farklı ama birbiriyle ilişkili yüzünü oluşturur.",
+      "aciklama_kisa": "Kaynaklara gore KLL hastalarinin COGU, hastalik seyrinin bir noktasinda hipogammaglobulinemi gelistirir ya da zaten tasir; bu, tekrarlayan bakteriyel/sinopulmoner enfeksiyonlarin zeminidir. Ayri bir baslik immun disregulasyondur: otoimmun hemolitik anemi (AIHA), immun trombositopeni ve nadiren (yaklasik %0,5) saf kirmizi hucre aplazisi (PRCA).",
+      "aciklama_detay": "Bu tablonun iki ayri yuzu kaynaklarda ayri ayri tanimlanir.\n\n1) Immun yetmezlik — enfeksiyon. Kaynak, KLL hastalarinin COGUNUN hastalik seyrinin bir noktasinda hipogammaglobulinemi gelistirdigini ya da zaten tasidigini yazar. Hucresel bagisiklikta da bozukluklar tanimlanir. Enfeksiyon riskini artiran etkenler arasinda dusuk baslangic IgG duzeyi ve onceki tedavi sayisi sayilir (bir derlemede onceki rejim sayisi icin risk orani 1,8; %95 GA 1,2-8,0).\n\nProfilaktik intravenoz immunglobulin (IVIG) bu zeminde tartismalidir. Kaynak IVIG'i genel olarak tekrarlayan ciddi enfeksiyon gecirmis secilmis hastalara saklar ve rutin profilaktik kullanimin ne Avrupa Tibbi Onkoloji Dernegi ne de Uluslararasi KLL Calistayi kilavuzlarinca onerilmedigini belirtir. En buyuk calisma, bakteriyel enfeksiyon riski artmis 84 hastada IVIG (400 mg/kg) ile plaseboyu uc haftada bir, bir yil boyunca karsilastirmistir: kucuk/orta siddetli bakteriyel enfeksiyonlar anlamli olarak azalmis, ancak major enfeksiyon sikligi, mortalite ve bakteri disi enfeksiyonlar degismemistir.\n\n2) Immun disregulasyon — otoimmunite. Kaynaklar KLL/SLL'de otoimmun hemolitik anemi, otoimmun trombositopeni ve saf kirmizi hucre aplazisini (PRCA) tanimlar. PRCA icin kaynak nadir oldugunu ve hastalarin yaklasik %0,5'inde gorulduguna iliskin calismalari anar. AIHA'da Bruton tirozin kinaz inhibitorlerinin bu tabloyu kontrol altina almaya yardim ettigi bildirilmistir.\n\nBu iki yuz ayni hastada bir aradadir: biri antikor URETEMEMEden (enfeksiyon), digeri yanlis yone cevrilmis antikor uretiminden (sitopeni) dogar.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Hipogammaglobulinemi → enfeksiyon riski; immün disregülasyon → AİHA/İTP/PRCA gibi otoimmün komplikasyonlar.",
-        "B": "YANLIS — Hipogammaglobulinemi KLL'de İYİ TANIMLANMIŞ, SIK görülen bir bulgudur, immünoglobulin düzeyleri tipik olarak DÜŞÜKTÜR.",
+        "A": "DOGRU — Hastalarin cogunda gelisen hipogammaglobulinemi enfeksiyon riskini tasir; ayri bir baslik olarak immun disregulasyona bagli AIHA, immun trombositopeni ve nadiren PRCA gorulur.",
+        "B": "YANLIS — Kaynak, KLL hastalarinin COGUNUN hastalik seyrinin bir noktasinda hipogammaglobulinemi gelistirdigini ya da zaten tasidigini yazar.",
         "C": "YANLIS — KLL'de HEM hücresel HEM humoral immünite bozulur; yalnızca hücresel immünite ile sınırlı değildir.",
-        "D": "YANLIS — AİHA ve İTP, KLL'de SIKÇA görülen, iyi tanımlanmış paraneoplastik otoimmün komplikasyonlardır.",
-        "E": "YANLIS — İmmün yetmezlik bulguları KLL'nin erken evrelerinde de görülebilir, yalnızca ileri evreyle sınırlı değildir."
+        "D": "YANLIS — Otoimmun hemolitik anemi, otoimmun trombositopeni ve PRCA kaynaklarda KLL/SLL'nin tanimlanmis komplikasyonlaridir (PRCA nadir, yaklasik %0,5).",
+        "E": "YANLIS — Kaynak enfeksiyon riskini ileri evreyle SINIRLAMAZ: hipogammaglobulinemiyi hastalarin cogunun hastalik seyrinin bir noktasinda gelistirdigini soyler. (Ileri evre ve onceki tedaviler, enfeksiyon icin ayrica sayilan risk etkenleridir.)"
       },
       "etiketler": [
         "Hipogammaglobulinemi",
@@ -242,7 +277,12 @@
         "PRCA"
       ],
       "zorluk": "kolay",
-      "kaynak": "Hallek et al. Blood 2018; Forconi & Moss Blood 2015"
+      "kaynak": "Morrison VA, UpToDate — Prevention of infections in patients with chronic lymphocytic leukemia (konu son guncelleme 8 Eylul 2025) + Morrison VA, UpToDate — Risk of infections in patients with chronic lymphocytic leukemia (konu son guncelleme 8 Aralik 2025) + Stilgenbauer S, UpToDate — Overview of the complications of chronic lymphocytic leukemia (konu son guncelleme 13 Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Morrison VA, UpToDate — Prevention of infections in patients with chronic lymphocytic leukemia (konu son guncelleme 8 Eylul 2025) + Morrison VA, UpToDate — Risk of infections in patients with chronic lymphocytic leukemia (konu son guncelleme 8 Aralik 2025) + Stilgenbauer S, UpToDate — Overview of the complications of chronic lymphocytic leukemia (konu son guncelleme 13 Subat 2026)",
+        "yontem": "\"Hastalarin cogu hastalik seyrinin bir noktasinda hipogammaglobulinemi gelistirir ya da zaten tasir\", IVIG'in tartismali olusu ve tekrarlayan ciddi enfeksiyonu olan secilmis hastalara saklanmasi, ESMO/iwCLL'nin rutin profilaksi onermemesi, 84 hastalik randomize calismanin yuku (400 mg/kg, uc haftada bir, bir yil; kucuk/orta enfeksiyonlarda azalma, major enfeksiyon-mortalite-bakteri disi enfeksiyonda degisiklik yok) enfeksiyon onleme konusundan; dusuk baslangic IgG ve onceki rejim sayisi (RR 1,8; %95 GA 1,2-8,0) enfeksiyon riski konusundan; AIHA, otoimmun trombositopeni, PRCA (~%0,5, nadir) ve AIHA'da BTK inhibitorlerinin yardimci oldugu komplikasyonlar konusundan dogrulandi."
+      }
     },
     {
       "id": "s9",
@@ -251,17 +291,17 @@
         "A": "KLL hastalarında yalnızca hematolojik ikincil malignite (örn. AML) riski artar, solid tümör riski etkilenmez.",
         "B": "KLL hastalarında ikincil solid tümör riski genel popülasyondan daha düşüktür, bu bulgu tesadüfidir.",
         "C": "Melanom gelişimi KLL ile hiçbir şekilde ilişkilendirilmemiştir, tamamen bağımsız bir hastalıktır.",
-        "D": "İmmünsüpresyonun ve KLL biyolojisinin bir diğer neticesi olarak malign melanoma ve non-melanom cilt kanserleri başta olmak üzere ikincil solid tümör riskinde bariz bir artış vardır; bu hastadaki melanom gelişimi bu bilinen komplikasyon kategorisiyle uyumludur.",
+        "D": "KLL/SLL hastalarinda ikincil solid tumor riski artmistir: bir SEER kohortunda hastalarin %11'inde ikinci bir solid tumor gelismis, bu oran genel popülasyondan anlamli olarak yuksek bulunmus (olasilik orani 1,20; %95 GA 1,15-1,26) ve en yuksek fazlalik Kaposi sarkomu, malign melanom, larinks ve akciger kanserlerinde saptanmistir — bu hastadaki melanom bu bilinen komplikasyon kategorisiyle uyumludur.",
         "E": "Bu bulgu, hastanın KLL tanısının yanlış olduğunu ve aslında birincil bir cilt hastalığı olduğunu gösterir."
       },
       "dogru": "D",
-      "aciklama_kisa": "İmmünsüpresyon + KLL biyolojisi, malign melanom ve non-melanom cilt kanserleri başta olmak üzere ikincil solid tümör riskini belirgin artırır — bu, KLL hastalarında bilinen, izlem gerektiren bir komplikasyon kategorisidir.",
-      "aciklama_detay": "İmmünsüpresyonun ve KLL biyolojisinin bir diğer neticesi olarak malign melanoma ve non-melanom cilt kanserleri başta olmak üzere ikincil solid tümör riskinde bariz bir artış vardır. Bu ilişki, KLL'nin yarattığı kronik immün yetmezlik/disregülasyon durumunun yalnızca enfeksiyon ve otoimmünite riskini değil, aynı zamanda tümör immün sürveyansının (immune surveillance) bozulması yoluyla malignite riskini de artırdığını gösterir — normal şartlarda immün sistem, malign transformasyon geçiren hücreleri tanıyıp elimine eder, ancak KLL'deki immün disfonksiyon bu koruyucu mekanizmayı zayıflatır. Bu bilgi klinik pratikte önemlidir çünkü KLL hastalarının rutin takibinde cilt muayenesi ve dermatolojik tarama, diğer solid tümör tarama programlarına ek olarak değerlendirilmelidir — bu hastalarda ikincil malignite riski, hastalığın kendisi kadar önemli bir morbidite/mortalite kaynağı olabilir.",
+      "aciklama_kisa": "KLL/SLL'de ikincil solid tumor riski artmistir: SEER kohortunda %11'inde ikinci solid tumor, genel popülasyona gore olasilik orani 1,20 (%95 GA 1,15-1,26); en yuksek fazlalik Kaposi sarkomu, malign melanom, larinks ve akciger kanserlerinde. Riskin NE KADARININ hastaliga/immunsupresyona, ne kadarinin verilen tedavilere bagli oldugu kaynaga gore BILINMIYOR.",
+      "aciklama_detay": "Kaynak KLL/SLL hastalarinda hem hematolojik hem solid malignite riskinin arttigini yazar ve sayiyi verir: SEER programinda izlenen hastalarda (ortalama 5,2 yillik izlem) %11'inde ikinci bir solid tumor gelismis, bu oran genel popülasyondan anlamli olarak yuksek bulunmustur (olasilik orani 1,20; %95 GA 1,15-1,26). En yuksek fazlalik Kaposi sarkomu, malign melanom, larinks kanserleri ve akciger kanserlerinde saptanmistir. Buna karsin KLL/SLL hastalarinda EN SIK gorulen ikincil kanserler, KLL'si olmayan popülasyondakilerle aynidir: akciger, meme, kolon ve prostat.\n\nIki nokta kaynagin kendi sinirlarini koydugu yerlerdir ve bu soruda ozellikle onemlidir:\n\n1) MEKANIZMA KESIN DEGIL. Kaynak acikca \"bu artmis riskin ne kadarinin altta yatan hastaliga ve eslik eden kronik immunsupresyona, ne kadarinin verilen tedavilere bagli oldugu bilinmiyor\" der. Bozulmus tumor immun surveyansini tek ve kanitlanmis mekanizma gibi sunmak kaydin soylediginden fazlasidir.\n\n2) TARAMA ONERISI YOK. Kaynak, KLL/SLL hastalarinda kanser taramasina iliskin hicbir calisma bulunmadigini yazar ve bu hastalarin solid tumorler icin YASA VE CINSIYETE UYGUN tarama onlemlerinden gecmesini onerir — KLL'ye ozgu ek bir dermatolojik tarama programi bu kayitta onerilmez.\n\nSonucun agirligini gosteren ayri bir bulgu da vardir: meme, kolorektum, prostat, akciger, bobrek, pankreas ya da over kanseri olan 2,3 milyondan fazla hastanin analizinde, onceden KLL/SLL tanisi olan 4494 olgu (%0,19) yas, cinsiyet, irk ve evre icin duzeltme sonrasi daha kotu genel sagkalim gostermistir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Risk artışı yalnızca hematolojik değil, SOLİD TÜMÖRLERİ (özellikle cilt kanserleri) de kapsar.",
+        "A": "YANLIS — Risk artisi hematolojik maligniteyle sinirli degildir; kaynak SEER verisiyle solid tumor artisini sayiyla verir (%11; olasilik orani 1,20).",
         "B": "YANLIS — Tam tersine, KLL hastalarında ikincil solid tümör riski genel popülasyona göre ARTMIŞTIR, azalmamıştır.",
-        "C": "YANLIS — Melanom riski artışı, KLL'nin immünsüpresif etkisiyle AÇIKÇA ilişkilendirilmiş, tanımlanmış bir bulgudur.",
-        "D": "DOGRU — İkincil solid tümör riski (özellikle melanom/cilt kanseri) KLL'nin bilinen, immünsüpresyona bağlı bir komplikasyonudur.",
+        "C": "YANLIS — Melanom, kaynagin SEER verisinde en yuksek risk fazlaligi gosteren kanserler arasinda acikca sayilir (Kaposi sarkomu, malign melanom, larinks ve akciger kanserleri).",
+        "D": "DOGRU — Ikincil solid tumor riski artmistir ve en yuksek fazlalik gosteren kanserler arasinda malign melanom sayilir; bu hastadaki melanom bu kategoriyle uyumludur.",
         "E": "YANLIS — Bu bulgu KLL tanısını YANLIŞLAMAZ; ikincil malignite gelişimi, altta yatan KLL'nin bilinen bir komplikasyonu olarak KLL tanısıyla BİRLİKTE var olabilir."
       },
       "etiketler": [
@@ -272,7 +312,12 @@
         "Uzun Dönem Komplikasyon"
       ],
       "zorluk": "orta",
-      "kaynak": "Falchi et al. Cancer 2016; Hallek et al. Blood 2018"
+      "kaynak": "Stilgenbauer S, UpToDate — Overview of the complications of chronic lymphocytic leukemia (konu son guncelleme 13 Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, UpToDate — Overview of the complications of chronic lymphocytic leukemia (konu son guncelleme 13 Subat 2026)",
+        "yontem": "SEER kohortunda %11 ikinci solid tumor, olasilik orani 1,20 (%95 GA 1,15-1,26), ortalama 5,2 yillik izlem, en yuksek fazlalik gosteren kanserler (Kaposi sarkomu, malign melanom, larinks, akciger), en sik ikincil kanserlerin genel popülasyondakilerle ayni olusu (akciger, meme, kolon, prostat), 2,3 milyonluk analizde onceden KLL/SLL tanisi olan 4494 olgunun duzeltilmis daha kotu sagkalimi kaynagin kendi metninden dogrulandi. Setteki iki iddia kayitla CELISTIGI icin cikarildi: mekanizma olarak bozulmus tumor immun surveyansi (kayit riskin hastaliga/immunsupresyona mi tedavilere mi bagli oldugunun BILINMEDIGINI yaziyor) ve KLL'ye ozgu dermatolojik tarama onerisi (kayit KLL/SLL'de kanser taramasina iliskin HICBIR calisma olmadigini yazip yasa ve cinsiyete uygun taramayi oneriyor)."
+      }
     },
     {
       "id": "s10",
@@ -285,14 +330,14 @@
         "E": "Bone marrow (kemik iliği) biyopsisi rutin olarak tanı koymak için zorunlu olmasa da sitopenilerin (infiltrasyon vs. otoimmün) aydınlatılmasında kullanılır; infiltrasyon paterni nodüler, interstisyel veya -genellikle en kötü prognozla ilişkili olan- difüz patern şeklinde karşımıza çıkabilir. Bu hastadaki diffüz patern, prognostik açıdan diğer paternlere göre daha olumsuz kabul edilir."
       },
       "dogru": "E",
-      "aciklama_kisa": "Kemik iliği biyopsisi rutin tanı için zorunlu değildir ama sitopeni nedenini aydınlatır. İnfiltrasyon paterni nodüler/interstisyel/diffüz olabilir; DİFFÜZ patern genellikle EN KÖTÜ prognozla ilişkilidir.",
-      "aciklama_detay": "Bone marrow (kemik iliği) biyopsisi rutin olarak tanı koymak için zorunlu olmasa da sitopenilerin (infiltrasyon vs. otoimmün) aydınlatılmasında kullanılır; infiltrasyon paterni nodüler, interstisyel veya -genellikle en kötü prognozla ilişkili olan- difüz patern şeklinde karşımıza çıkabilir. Bu bilgi klinik olarak iki açıdan önemlidir: (1) Sitopeni ayırıcı tanısı — bir KLL hastasında anemi veya trombositopeni geliştiğinde, bunun nedeni kemik iliğinin tümör hücreleriyle yoğun infiltrasyonu (yer kaplayan, normal hematopoezi baskılayan süreç) mi, yoksa otoimmün bir mekanizma (AİHA, İTP gibi, kemik iliği infiltrasyonundan bağımsız) mı olduğunu ayırt etmek tedavi kararını doğrudan etkiler — infiltrasyona bağlı sitopenide KLL'nin kendisi tedavi edilirken, otoimmün sitopenide immünsüpresif/steroid tedavisi öncelikli olabilir. (2) Prognoz — infiltrasyon paterni (nodüler/interstisyel/diffüz), hastalığın kemik iliğindeki yayılım derecesini ve dolayısıyla tümör yükünü yansıtır; diffüz patern (kemik iliğinin yaygın ve yoğun tutulumu) genellikle en kötü prognozla ilişkilendirilir çünkü bu, daha ileri/agresif hastalık yükünü gösterir.",
+      "aciklama_kisa": "Kemik iligi biyopsisi rutin tani icin zorunlu degildir; kaynak bunu nedeni acik olmayan sitopenilerin degerlendirmesine saklar. Infiltrasyon paterni bagimsiz bir prognostik gostergedir: DIFFUZ patern ilerleyici seyirle, diffuz OLMAYAN (interstisyel ve nodular) patern daha indolent seyirle iliskilidir.",
+      "aciklama_detay": "Kaynak kemik iligi degerlendirmesini KLL tanisi icin genellikle GEREKLI GORMEZ; ancak aciklanamayan sitopenisi olan hastalarin degerlendirmesine dahil eder. Tani aninda biyopsi ve aspirasyon yapildiginda ilik genellikle normal ya da artmis sellulerite gosterir ve lenfositler cekirdekli hucrelerin >%30'unu olusturur. Tutulum paterni interstisyel, nodular ya da — yuksek hastalik yukunde — diffuz olabilir.\n\nPrognostik degeri evreleme/prognoz konusunda ayrica yazilidir: rutin olarak yapilmamakla birlikte, calismalar kemik iligi biyopsisindeki lenfosit infiltrasyon paterninin BAGIMSIZ bir prognostik gosterge oldugunu dusundurmektedir; DIFFUZ patern ilerleyici seyirle, diffuz OLMAYAN (interstisyel ve nodular) patern daha indolent seyirle iliskilidir. Bu hastadaki diffuz patern bu nedenle olumsuz taraftadir.\n\nKlinik kullanimi iki basliktadir: (1) sitopeni ayirici tanisi — anemi ya da trombositopeninin nedeni ilik infiltrasyonu mu yoksa otoimmun bir mekanizma mi (AIHA, immun trombositopeni) sorusu tedavi kararini dogrudan degistirir; (2) prognoz — patern, hastalik yukunun ilikteki yayginligini yansitir.",
       "secenekAciklamalari": {
         "A": "YANLIS — İnfiltrasyon paterni kavramı (nodüler/interstisyel/diffüz) KLL'de de AÇIKÇA tanımlanmış ve kullanılan bir histopatolojik değerlendirmedir.",
         "B": "YANLIS — İnfiltrasyon paterni AÇIKÇA prognostik değer taşır (özellikle diffüz patern kötü prognozla ilişkilidir), yalnızca akademik değildir.",
-        "C": "YANLIS — Yön tersine çevrilmiştir; DİFFÜZ patern (nodüler değil) genellikle EN KÖTÜ prognozla ilişkilidir.",
-        "D": "YANLIS — Kemik iliği biyopsisi KLL tanısı için ZORUNLU DEĞİLDİR; tanı periferik kan akım sitometrisi ile konulabilir, biyopsi sitopeni araştırması gibi özel durumlarda kullanılır.",
-        "E": "DOGRU — Biyopsi zorunlu değil ama sitopeni ayırıcı tanısında kullanılır; diffüz patern en kötü prognozla ilişkilidir."
+        "C": "YANLIS — Yon terstir: kaynakta DIFFUZ patern ilerleyici seyirle, nodular ve interstisyel (diffuz olmayan) patern daha indolent seyirle iliskilidir.",
+        "D": "YANLIS — Kaynak kemik iligi degerlendirmesini KLL tanisi icin genellikle gerekli gormez; tani periferik kan akim sitometrisiyle konulabilir ve biyopsi aciklanamayan sitopenisi olan hastalarin degerlendirmesine saklanir.",
+        "E": "DOGRU — Biyopsi rutin tani icin zorunlu degil ama sitopeni ayirici tanisinda kullanilir; diffuz patern ilerleyici seyirle, diffuz olmayan patern daha indolent seyirle iliskilidir."
       },
       "etiketler": [
         "Kemik İliği Biyopsisi",
@@ -302,7 +347,12 @@
         "Prognoz"
       ],
       "zorluk": "orta",
-      "kaynak": "Hallek et al. Blood 2018; Rozman et al. Blood 1984"
+      "kaynak": "Stilgenbauer S, UpToDate — Staging and prognosis of chronic lymphocytic leukemia (konu son guncelleme 20 Subat 2026; literatur taramasi Haziran 2026) + Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, UpToDate — Staging and prognosis of chronic lymphocytic leukemia (konu son guncelleme 20 Subat 2026; literatur taramasi Haziran 2026) + Stilgenbauer S, Aster JC, Barrientos JC, UpToDate — Clinical features and diagnosis of chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 15 Mayis 2026; literatur taramasi Haziran 2026)",
+        "yontem": "Infiltrasyon paterninin bagimsiz prognostik gosterge olusu ve yonu (diffuz = ilerleyici seyir; interstisyel/nodular = daha indolent), \"rutin olarak yapilmamakla birlikte\" kaydi evreleme/prognoz konusundan; kemik iligi degerlendirmesinin tani icin genellikle gerekli olmayip aciklanamayan sitopenide yapildigi, lenfositlerin cekirdekli hucrelerin >%30'unu olusturdugu ve paternin yuksek hastalik yukunde diffuz olabildigi klinik bulgular/tani konusundan dogrulandi."
+      }
     },
     {
       "id": "s11",
@@ -310,18 +360,18 @@
       "secenekler": {
         "A": "IGHV mutasyonsuz olduğu için hemen ibrutinib başlanması",
         "B": "Genç ve fit olduğu için FCR kemoimmünoterapisi başlanması",
-        "C": "Tedavisiz izlem: 3–6 ayda bir muayene ve tam kan sayımı",
+        "C": "Tedavisiz izlem (izle ve bekle): uc ayda bir tam kan sayimi ve klinik muayene; klinik olarak stabil seyirde muayene araligi uzatilabilir",
         "D": "Lenfosit sayısı 30.000/µL'yi aştığı için sabit süreli venetoklaks + obinutuzumab başlanması",
         "E": "Progresyonu geciktirmek için erken rituksimab monoterapisi"
       },
       "dogru": "C",
-      "aciklama_kisa": "Asemptomatik erken evre KLL'de iwCLL 2018 tedavi endikasyonu yoksa tedavi verilmez; lenfosit sayısı ve olumsuz prognostik belirteçler tek başına tedavi gerekçesi değildir.",
-      "aciklama_detay": "KLL'de tedavi kararı prognostik belirteçlere değil aktif hastalık ölçütlerine dayanır. iwCLL 2018'e göre tedavi endikasyonları: ilerleyici kemik iliği yetmezliği (Hb <10 g/dL ya da trombosit <100.000/µL), masif (kaburga kavsinin ≥6 cm altında) ya da ilerleyici splenomegali, masif (≥10 cm) ya da ilerleyici lenfadenopati, lenfosit sayısının 6 aydan kısa sürede ikiye katlanması (başlangıç ≥30.000/µL ise), steroide yetersiz yanıt veren otoimmün sitopeni, semptomatik ekstranodal tutulum ve konstitüsyonel semptomlar (6 ayda >%10 kilo kaybı, belirgin yorgunluk, >2 hafta enfeksiyonsuz ateş, >1 ay gece terlemesi).\n\nBu hastada hiçbiri yoktur: sayımlar normal, nodlar küçük, lenfosit sayısı 6 ayda 31.000'den 38.000'e çıkmış (katlanma süresi 6 aydan çok uzun). Lenfosit sayısının yüksekliği tek başına endikasyon değildir; lökostaz KLL'de çok nadirdir.\n\nMutasyonsuz IGHV, tedavi gerekeceği zamanın daha erken geleceğini öngörür ve ajan seçimini etkiler, ama tedaviyi başlatma nedeni değildir. Erken tedavi çalışmalarında (klorambusil dönemi, CLL12'de ibrutinib) olaysız sağkalım uzasa da genel sağkalım yararı gösterilmemiştir; toksisite ve direnç gelişimi ise gerçektir.",
+      "aciklama_kisa": "Erken evre asemptomatik KLL'de kaynak, RISK ETKENLERINDEN BAGIMSIZ olarak (del(17p), mutasyonsuz IGHV dahil) izlemi standart bakim sayar; izlem sirasinda uc ayda bir tam kan sayimi ve klinik muayene yapilir, stabil seyirde aralik uzatilabilir. Lenfositoz tek basina, asiri bile olsa, tedavi endikasyonu degildir.",
+      "aciklama_detay": "KLL'de tedavi karari prognostik belirteclere degil, Uluslararasi KLL Calistayi'nin (iwCLL) \"aktif hastalik\" olarak tanimladigi olculere dayanir. Kaynagin verdigi olcutler: (1) ilerleyici kemik iligi yetmezligi — anemi ve/veya trombositopeninin gelismesi ya da kotulesmesi; genel olarak Hb <10 g/dL ya da trombosit <100.000/mikroL tedavi endikasyonu sayilir, ancak kararin tedavi eden hekimin klinik degerlendirmesine dayanmasi gerekir ve bazi hastalarda <100.000/mikroL trombosit uzun sure stabil kalabilir; (2) masif (sol kaburga kavsinin >=6 cm altinda) ya da ilerleyici ya da semptomatik splenomegali; (3) masif (en uzun capi >=10 cm) ya da ilerleyici ya da semptomatik lenfadenopati; (4) ilerleyici lenfositoz — iki aylik surede >%50 artis YA DA lenfosit katlanma suresinin (LDT) <6 ay olmasi; (5) kortikosteroide yetersiz yanit veren otoimmun anemi ve/veya trombositopeni; (6) semptomatik ya da islevsel ekstranodal tutulum (deri, bobrek, akciger, omurga); (7) konstitüsyonel semptomlar — onceki alti ayda >=%10 istem disi kilo kaybi, belirgin yorgunluk (ECOG performans durumu >=2), baska enfeksiyon kaniti olmadan >=2 hafta suren >38,0 °C ates, enfeksiyon kaniti olmadan >=1 ay suren gece terlemesi.\n\nBu hastada hicbiri yoktur. Lenfosit sayisi alti ayda 31.000'den 38.000'e cikmistir; kaynak LDT'nin iki haftalik araliklarla iki-uc aylik gozlem doneminde dogrusal regresyonla hesaplandigini ve baslangic lenfosit sayisi <30.000/mikroL olan hastalarda LDT'yi belirlemek icin daha uzun gozlem gerekebilecegini belirtir. Kaynak ayni yerde kiyas da verir: erken evre, semptomsuz bir hastada beyaz kure sayisinin 10.000'den 20.000'e 12 aydan kisa surede cikmasi, 75.000'den 150.000'e hizli katlanmayla ayni agirligi tasimaz.\n\nKaynak iki seyi acikca disarida birakir: lenfositoz tek basina — asiri bile olsa — hasta semptomsuz ve kemik iligi islevi yeterliyse tedavi endikasyonu degildir; hipogammaglobulinemi ya da monoklonal/oligoklonal paraproteinemi de tek basina tedaviye baslama gerekcesi olusturmaz.\n\nIzlemin bicimi de kaynaktadir: erken evre asemptomatik KLL'de (Rai evre <3, Binet A ya da B) risk etkenlerinden BAGIMSIZ olarak (17p delesyonu, mutasyonsuz IGHV dahil) standart bakim izlemdir; izlem doneminde uc ayda bir kan sayimi ve klinik muayene yapilir, 12. ayin sonunda hastanin agresif hastaligi olup olmadigina dair net bir karar verilebilir ve klinik olarak stabil olanlarda muayene araligi uzatilabilir.\n\nMutasyonsuz IGHV prognostiktir ve ajan secimini etkiler ama tedaviyi baslatma nedeni degildir. Erken tedavi calismalarinda — erken evre asemptomatik hastalarda hemen kemoterapi veren randomize calismalar ve meta-analiz ile ibrutinib'i gozleme karsi sinayan cift kor, plasebo kontrollu CLL12 calismasinda — toksisite artmis, genel sagkalim ise benzer bulunmustur.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Mutasyonsuz IGHV prognostiktir, tedavi endikasyonu değildir; erken ibrutinib genel sağkalımı uzatmamıştır.",
+        "A": "YANLIS — Mutasyonsuz IGHV prognostiktir, tedavi endikasyonu degildir; kaynak erken evre asemptomatik hastada risk etkenlerinden BAGIMSIZ olarak izlemi standart bakim sayar ve CLL12'de ibrutinib ile toksisitenin arttigini, genel sagkalimin benzer kaldigini bildirir.",
         "B": "YANLIS — Endikasyon yoktur; ayrıca mutasyonsuz IGHV'de FCR'nin kalıcı yanıt yararı sınırlıdır.",
-        "C": "DOGRU — iwCLL 2018 aktif hastalık ölçütü olmayan asemptomatik hastada izlemi önerir.",
-        "D": "YANLIS — 30.000/µL eşiği yalnızca lenfosit katlanma süresini yorumlamak için kullanılır; tek başına endikasyon değildir.",
+        "C": "DOGRU — Aktif hastalik olcutu olmayan asemptomatik hastada kaynak izlemi onerir: uc ayda bir kan sayimi ve klinik muayene, stabil seyirde aralik uzatilabilir.",
+        "D": "YANLIS — Kaynakta 30.000/mikroL yalnizca lenfosit katlanma suresinin yorumuyla ilgilidir (baslangic sayisi bunun altindaysa LDT icin daha uzun gozlem gerekebilir); lenfositoz tek basina, asiri bile olsa, tedavi endikasyonu degildir.",
         "E": "YANLIS — Erken rituksimab monoterapisinin sağkalım yararı yoktur ve önerilmez."
       },
       "etiketler": [
@@ -332,7 +382,12 @@
         "Erken Evre KLL"
       ],
       "zorluk": "orta",
-      "kaynak": "Hallek et al. Blood 2018 (iwCLL); CLL12 çalışması (erken ibrutinib)"
+      "kaynak": "Stilgenbauer S, UpToDate — Overview of the treatment of chronic lymphocytic leukemia (konu son guncelleme 3 Haziran 2025; literatur taramasi Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, UpToDate — Overview of the treatment of chronic lymphocytic leukemia (konu son guncelleme 3 Haziran 2025; literatur taramasi Haziran 2026)",
+        "yontem": "iwCLL \"aktif hastalik\" olcutlerinin tamami (Hb <10 g/dL, trombosit <100.000/mikroL ve hekim degerlendirmesi notu; splenomegali >=6 cm; lenfadenopati >=10 cm; iki ayda >%50 artis ya da LDT <6 ay; kortikosteroide yetersiz yanitli otoimmun sitopeni; ekstranodal tutulum; konstitüsyonel semptomlar — >=%10/6 ay kilo kaybi, ECOG >=2 yorgunluk, >38,0 °C >=2 hafta ates, >=1 ay gece terlemesi), LDT'nin hesaplanisi ve <30.000/mikroL notu, lenfositoz ve hipogammaglobulineminin tek basina endikasyon OLMADIGI, izlem bicimi (uc ayda bir kan sayimi + muayene, 12. ayda karar, stabilde aralik uzar) ve CLL12 sonucu (artmis toksisite, benzer genel sagkalim) kaynagin kendi metninden dogrulandi. Setteki iki ifade duzeltildi: izlem araligi \"3-6 ay\" degil UC AY (stabilde uzatilabilir) ve CLL12 icin \"olaysiz sagkalim uzadi\" ifadesi kayitta YOK. \"Lokostaz KLL'de cok nadirdir\" cumlesi de kayitta yok, cikarildi."
+      }
     },
     {
       "id": "s12",
@@ -345,14 +400,14 @@
         "E": "Kovalent BTK inhibitörü (akalabrutinib ya da zanubrutinib) ile süreğen tedavi"
       },
       "dogru": "E",
-      "aciklama_kisa": "del(17p)/TP53 mutasyonlu KLL kemoimmünoterapiye dirençlidir; birinci basamakta hedefe yönelik tedavi, en güçlü veriyle süreğen BTK inhibitörü tercih edilir.",
-      "aciklama_detay": "Hastada tedavi endikasyonu vardır (Hb <10 g/dL, trombosit <100.000/µL, masif splenomegali, gece terlemesi). Tedavi seçiminden önce her basamakta TP53 durumu (FISH ile del(17p) ve TP53 mutasyon analizi) ile IGHV durumu belirlenir.\n\ndel(17p) ve/veya TP53 mutasyonu, DNA hasarına yanıtı bozduğu için alkilleyici ve pürin analoğu temelli kemoimmünoterapiye (FCR, BR, klorambusil kombinasyonları) yanıtı kısa kılar; bu hastalarda kemoimmünoterapi kullanılmaz. Hedefe yönelik ajanlar p53'ten bağımsız etki eder.\n\nBu grupta en sağlam veri süreğen BTK inhibitörüne aittir; ikinci kuşak kovalent BTK inhibitörleri (akalabrutinib, zanubrutinib) ibrutinibe göre daha az kardiyak toksisite ile tercih edilir (SEQUOIA'nın del(17p) kolu, ELEVATE-TN). Venetoklaks + obinutuzumab da kullanılabilir, ancak TP53 bozukluğunda sabit süreli tedavi sonrası progresyonsuz sağkalım daha kısadır.\n\nAllojenik nakil, hedefe yönelik ajanlara dirençli genç hastalarda sonraki basamak seçeneğidir; birinci basamak değildir.",
+      "aciklama_kisa": "Kaynak del(17p) ve/veya TP53 mutasyonlu KLL'de kemoimmunoterapiyi UYGUN GORMEZ ve hastalarin cogunda akalabrutinib ya da zanubrutinib ile SUREGEN tedavi onerir; sabit sureli ibrutinib+venetoklaks ve akalabrutinib+venetoklaks (obinutuzumablı ya da obinutuzumabsiz) tercih edilen alternatiflerdir.",
+      "aciklama_detay": "Hastada tedavi endikasyonu vardir (Hb <10 g/dL, trombosit <100.000/mikroL, masif splenomegali, gece terlemesi).\n\nKaynak tedavi secimi oncesinde tumor hucrelerinde FISH ile del17p, del11q, trizomi 12 ve del13q bakilmasini, MCL'yi dislamak icin t(11;14) FISH'i ve Sanger ya da yeni nesil dizileme ile TP53 mutasyonu ile IGHV mutasyon durumunun sinanmasini ister; del17p, TP53 mutasyonu ve IGHV durumunun sinanmasini uygun tedavinin secimi icin KRITIK sayar.\n\nDel(17p) ve/veya TP53 mutasyonu kaynakta \"cok yuksek risk\" basligidir: bu hastalar tedaviye yanit vermeme ya da erken nuks acisindan daha yuksek risk tasir. Hedefe yonelik ajanlar sonuclari kemoimmunoterapiye gore iyilestirmis olsa da, del(17p) ve TP53 mutasyonu bazi hedefe yonelik tedavilerde — en acik bicimde venetoklaks temelli tedavilerde — prognostik etkisini korur: venetoklaks + obinutuzumab alan del(17p)/TP53 mutasyonlu hastalarin sonuclari, TP53 degisikligi olmayanlara gore daha kotudur. Kaynak bu nedenle once klinik calismaya katilimi tesvik eder.\n\nCalisma disinda kaynagin yaklasimi sudur: del(17p) ya da TP53 mutasyonlu hastalarin COGUNDA akalabrutinib ya da zanubrutinib ile SUREGEN tedavi onerilir (tercih edilen secenekler). Tercih edilen alternatifler sabit sureli ibrutinib + venetoklaks ile sabit sureli akalabrutinib + venetoklaks (obinutuzumablı ya da obinutuzumabsiz); ek alternatif suregen ibrutinibtir — ikinci kusak ajanlar ilk ornek olan ibrutinibe toksisite nedeniyle tercih edilir. Bu grupta zanubrutinib verisi SEQUOIA calismasinin del(17p) tasiyan 111 hastanin ayri bir kolda zanubrutinib (160 mg gunde iki kez) aldigi tasarimindan; akalabrutinib verisi ELEVATE-TN'den (535 tedavi almamis yasli/kirilgan hasta) gelir.\n\nKemoimmunoterapi acik bicimde disaridadir: kaynak \"kemoimmunoterapi del(17p) ve/veya TP53 mutasyonlu KLL/SLL hastalari icin uygun degildir\" der ve mutasyonsuz IGHV'de de cok daha az etkili oldugunu ekler.\n\nAllojenik kok hucre nakli birinci basamak degildir: kaynak nakli, nuks/direncli hastalikta YANIT ELDE EDILDIKTEN sonra, uygun vericisi olan genc hastalarda — ozellikle del17p/TP53 mutasyonu gibi yuksek riskli ozellikler ya da BTK inhibitoruyle baslanan tedavide bes-alti yil icinde progresyon varsa — degerlendirilecek secenek olarak konumlandirir.",
       "secenekAciklamalari": {
         "A": "YANLIS — FCR'ye del(17p)/TP53 mutasyonlu hastalarda yanıt kısa sürelidir; bu grupta kullanılmaz.",
         "B": "YANLIS — Bendamustin + rituksimab da p53 yolağına bağımlı kemoimmünoterapidir; TP53 bozukluğunda etkinliği düşüktür.",
-        "C": "YANLIS — Klorambusil + obinutuzumab kemoterapiye dayandığı için TP53 bozukluğunda uygun değildir; ayrıca fit hastada tercih edilmez.",
-        "D": "YANLIS — Allojenik nakil hedefe yönelik tedavilere direnç gelişmiş hastalarda düşünülür; birinci basamakta yeri yoktur.",
-        "E": "DOGRU — TP53 bozukluğunda süreğen ikinci kuşak BTK inhibitörü en güçlü veriye sahip birinci basamak seçenektir."
+        "C": "YANLIS — Klorambusil + obinutuzumab kemoimmunoterapidir; kaynak kemoimmunoterapiyi del(17p) ve/veya TP53 mutasyonlu hastalarda uygun gormez.",
+        "D": "YANLIS — Kaynak allojenik nakli birinci basamakta degil, nuks/direncli hastalikta yanit elde edildikten sonra, uygun vericisi olan genc hastalarda (ozellikle del17p/TP53 ya da bes-alti yil icinde progresyon) degerlendirilecek secenek olarak konumlandirir.",
+        "E": "DOGRU — Kaynak del(17p) ya da TP53 mutasyonlu hastalarin cogunda akalabrutinib ya da zanubrutinib ile suregen tedaviyi onerir."
       },
       "etiketler": [
         "del(17p)",
@@ -362,7 +417,12 @@
         "Kemoimmünoterapi Direnci"
       ],
       "zorluk": "orta",
-      "kaynak": "Hallek et al. Blood 2018 (iwCLL); SEQUOIA (zanubrutinib); ELEVATE-TN (akalabrutinib)"
+      "kaynak": "Stilgenbauer S & Barrientos JC, UpToDate — Selection of initial therapy for symptomatic or advanced chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 23 Nisan 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S & Barrientos JC, UpToDate — Selection of initial therapy for symptomatic or advanced chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 23 Nisan 2026)",
+        "yontem": "Tedavi oncesi FISH + TP53/IGHV dizileme istemi ve bunun tedavi secimi icin kritik sayilmasi, del(17p)/TP53'un \"cok yuksek risk\" basligi, venetoklaks + obinutuzumab ile TP53 degisikliginde daha kotu sonuc, \"cogu hastada akalabrutinib ya da zanubrutinib ile suregen tedavi oneriyoruz\" ifadesi, tercih edilen alternatifler ve ek alternatif listesi, ikinci kusagin ibrutinibe toksisite nedeniyle tercihi, SEQUOIA'nin del(17p) kolu (111 hasta, zanubrutinib 160 mg gunde iki kez), ELEVATE-TN (535 hasta) ve \"kemoimmunoterapi del(17p) ve/veya TP53 mutasyonlu hastalar icin uygun degildir\" cumlesi kaynagin kendi metninden dogrulandi; allojenik naklin yanit sonrasi, secilmis genc hastalarda konumlandigi tedavi secimi ve nuks konularindan alindi."
+      }
     },
     {
       "id": "s13",
@@ -375,14 +435,14 @@
         "E": "10 cm üzeri lenf nodunda venetoklaks kontrendikedir; FCR'ye geçilmelidir."
       },
       "dogru": "D",
-      "aciklama_kisa": "Herhangi bir lenf nodunun ≥10 cm olması (ya da lenfosit ≥25.000/µL ile birlikte ≥5 cm nod) venetoklaksla yüksek TLS riskidir; ilk iki basamakta hastane yatışı ve yakın laboratuvar izlemi gerekir.",
-      "aciklama_detay": "Venetoklaks KLL hücrelerinde apoptozu saatler içinde başlattığı için ilk dozlarda TLS riski taşır. Risk, tümör yükü ile belirlenir:\n• Düşük: tüm nodlar <5 cm ve lenfosit <25.000/µL\n• Orta: herhangi bir nod 5 – <10 cm ya da lenfosit ≥25.000/µL\n• Yüksek: herhangi bir nod ≥10 cm ya da lenfosit ≥25.000/µL ile birlikte herhangi bir nod ≥5 cm\nBozulmuş böbrek işlevi (CrCl <80 mL/dk) riski ayrıca artırır.\n\nBu hastada 10.8 cm'lik nod ve CrCl 58 mL/dk vardır: yüksek risk. Yönetim: obinutuzumabın ilk kürü tümör yükünü azaltmak için venetoklakstan önce verilir; 5 haftalık doz basamaklandırması (20 → 50 → 100 → 200 → 400 mg) atlanmaz. Yüksek riskte 20 ve 50 mg dozlarında hastaneye yatırılır, oral ve IV hidrasyon sağlanır, allopurinol başlanır (ürik asit yüksekse rasburikaz düşünülür) ve TLS laboratuvarları doz öncesi ile 4., 8., 12. ve 24. saatlerde izlenir.\n\nBasamaklandırma TLS riskinin temel güvenlik önlemidir; rasburikaz onun yerini tutmaz. Büyük nod venetoklaks için kontrendikasyon değil, önlem düzeyini artıran bir risk faktörüdür.",
+      "aciklama_kisa": "Kaynakta yuksek TLS riski tanimi: herhangi bir lenf nodu >=10 cm YA DA herhangi bir lenf nodu >=5 cm ile birlikte mutlak lenfosit sayisi >=25x10⁹/L. Bu hastalar 20 mg ve 50 mg ilk dozlarinda hastaneye yatirilir; laboratuvar doz oncesi ile 4., 8., 12. ve 24. saatlerde izlenir, oral (1,5-2 L) ve intravenoz (saatte 150-200 mL) sivi verilir.",
+      "aciklama_detay": "Kaynak venetoklaksi 20 mg/gun ile baslatip bes hafta icinde kademeli olarak 400 mg/gun hedef doza cikarir ve bu basamaklandirma semasiyla hastalarin yaklasik %6'sinda tumor lizis sendromu (TLS) gelistigini bildirir. Anti-CD20 monoklonal antikor venetoklaksla ES ZAMANLI baslanmaz: obinutuzumab venetoklakstan ONCE, rituksimab venetoklakstan SONRA baslanir — bu hastada obinutuzumabin ilk kuru bu nedenle tamamlanmistir.\n\nRisk, tedaviye baslamadan once tahmin edilir:\n• Dusuk risk: tum lenf nodlari <5 cm VE mutlak lenfosit sayisi (ALC) <25x10⁹/L — ayaktan, oral hidrasyon (1,5-2 L), allopurinol, doz oncesi ile 6.-8. ve 24. saatlerde laboratuvar.\n• Orta risk: herhangi bir nod 5 cm ile <10 cm arasi YA DA ALC >=25x10⁹/L — komorbiditeye gore ayaktan ya da yatarak; kreatinin klerensi <80 mL/dk olanlarda yatis tercih edilir.\n• Yuksek risk: herhangi bir nod >=10 cm YA DA herhangi bir nod >=5 cm ile birlikte ALC >=25x10⁹/L — 20 mg ve 50 mg ilk dozlarinda hastaneye yatirilir; laboratuvar doz oncesi ile 4., 8., 12. ve 24. saatlerde izlenir; oral (1,5-2 L) ve tolere edildigi olcude intravenoz (saatte 150-200 mL) sivi verilir.\n\nBu hastada 10,8 cm'lik nod vardir: yuksek risk. Hipoürisemik ajan (TLS risk kategorisine gore allopurinol ya da rasburikaz) venetoklakstan IKI-UC GUN ONCE baslanir; kaynak hastalarin cogunun allopurinol aldigini, ancak baslangicta urik asit YUKSEKSE rasburikazin tercih edildigini yazar — bu hastada urik asit 7,9 mg/dL'dir. Tum hastalarda potasyum, urik asit, fosfor, kalsiyum ve kreatinin izlenir, agresif hidrasyon yapilir, elektrolit bozukluklari ve geri donusumlu bobrek yetmezligi ogeleri duzeltilir.\n\nKaynak riskin tumor kutlesi ve bobrek islev bozuklugu ile arttigini belirtir; venetoklaks agir bobrek islev bozuklugunda (kreatinin klerensi <30 mL/dk ve diyaliz hastalari) calisilmamistir. Ayrica TLS, tedaviye ara verildikten sonra venetoklaks yeniden baslanirken de olusabilir: basamaklandirma doneminde bir haftadan, basamaklandirma tamamlandiktan sonra iki haftadan uzun suren ara sonrasinda TLS riski yeniden degerlendirilmelidir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — ≥10 cm nod yüksek risk ölçütüdür; ayaktan yaklaşım uygun değildir.",
-        "B": "YANLIS — Basamaklandırmayı atlamak ölümcül TLS riskini belirgin artırır.",
-        "C": "YANLIS — Rasburikaz ürik asidi düşürür ama hiperkalemi ve hiperfosfatemiyi önlemez; basamaklandırmanın yerini tutmaz.",
-        "D": "DOGRU — Yüksek TLS riskinde ilk iki basamakta yatış, IV hidrasyon, ürik asit düşürücü tedavi ve sık laboratuvar izlemi gerekir.",
-        "E": "YANLIS — Büyük nod kontrendikasyon değildir; önlemleri artırır. Ayrıca bu hastada kemoimmünoterapiye geçişin gerekçesi yoktur."
+        "A": "YANLIS — Kaynakta >=10 cm nod yuksek risk olcutudur; ayaktan yaklasim (oral hidrasyon + allopurinol) dusuk risk grubunun yonetimidir.",
+        "B": "YANLIS — Kaynak venetoklaksi 20 mg/gun ile baslatip bes hafta icinde kademeli olarak 400 mg'a cikarir; dogrudan 400 mg ile baslamak bu semanin disindadir.",
+        "C": "YANLIS — Kaynakta rasburikaz basamaklandirmanin yerini tutan bir onlem degil, TLS risk kategorisine gore secilen hipoürisemik ajandir (baslangicta urik asit yuksekse tercih edilir) ve venetoklakstan iki-uc gun once baslanir; tum hastalarda ayrica potasyum, fosfor, kalsiyum ve kreatinin izlemi ile agresif hidrasyon gerekir.",
+        "D": "DOGRU — Yuksek TLS riskinde 20 ve 50 mg dozlarinda yatis, oral + intravenoz hidrasyon, risk kategorisine gore urik asit dusurucu tedavi ve doz oncesi ile 4., 8., 12. ve 24. saatlerde laboratuvar izlemi gerekir.",
+        "E": "YANLIS — Buyuk nod kaynakta kontrendikasyon degil, risk kategorisini yukselten bir etkendir; ayrica bu hastada kemoimmunoterapiye gecisin bir gerekcesi yoktur."
       },
       "etiketler": [
         "Venetoklaks",
@@ -392,7 +452,12 @@
         "Obinutuzumab"
       ],
       "zorluk": "zor",
-      "kaynak": "Venetoklaks ürün bilgisi (FDA etiketi); CLL14 (venetoklaks + obinutuzumab)"
+      "kaynak": "Stilgenbauer S, UpToDate — Treatment of relapsed or refractory chronic lymphocytic leukemia (konu son guncelleme 4 Mayis 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, UpToDate — Treatment of relapsed or refractory chronic lymphocytic leukemia (konu son guncelleme 4 Mayis 2026)",
+        "yontem": "Venetoklaksin 20 mg/gun ile baslayip bes haftada 400 mg'a cikan basamaklandirmasi, bu semayla yaklasik %6 TLS, obinutuzumabin once-rituksimabin sonra baslanmasi, dusuk/orta/yuksek risk tanimlari (nod <5 cm ve ALC <25x10⁹/L; nod 5-<10 cm ya da ALC >=25x10⁹/L; nod >=10 cm ya da nod >=5 cm + ALC >=25x10⁹/L), her grubun laboratuvar zamanlari (6.-8. ve 24. saat vs doz oncesi 4., 8., 12., 24. saat), yuksek riskte 20 ve 50 mg dozlarinda yatis, oral 1,5-2 L + IV 150-200 mL/saat, hipoürisemik ajanin iki-uc gun once baslanmasi, urik asit yuksekse rasburikaz tercihi, izlenecek laboratuvar kalemleri, orta riskte CrCl <80 mL/dk'da yatis tercihi, CrCl <30 ve diyalizde calisilmamis olmasi ve ara sonrasi risk yeniden degerlendirme kurali (1 hafta / 2 hafta) kaynagin kendi metninden dogrulandi."
+      }
     },
     {
       "id": "s14",
@@ -405,14 +470,14 @@
         "E": "Hastalık kontrolünü artırmak için ibrutinib dozunun 560 mg/güne çıkarılması"
       },
       "dogru": "B",
-      "aciklama_kisa": "İbrutinib ilişkili AF'de inme riski yüksekse antikoagülasyon (DOAC) gerekir; kanama riskini azaltmak için AF sıklığı daha düşük olan ikinci kuşak BTK inhibitörüne (akalabrutinib/zanubrutinib) geçilir.",
-      "aciklama_detay": "İbrutinib, kısmen BTK dışı kinazların (ör. CSK) inhibisyonu yoluyla atriyal fibrilasyon ve hipertansiyon riskini artırır; ayrıca trombosit GPVI sinyalini bozarak kanama eğilimi yaratır.\n\nCHA2DS2-VASc 4 olan hastada inme önlenmesi için oral antikoagülasyon gerekir. BTK inhibitörü + antikoagülan birlikteliği kanama riskini artırdığından iki ayar yapılır:\n• BTK inhibitörünün değiştirilmesi: ELEVATE-RR'de (akalabrutinib vs ibrutinib) ve ALPINE'da (zanubrutinib vs ibrutinib) ikinci kuşak ajanlarla AF belirgin daha az görülmüştür; hastalık yanıtı korunurken sınıf içi geçiş yapılır.\n• Antikoagülan seçimi: DOAC (ör. apiksaban) tercih edilir; ibrutinibin pivotal çalışmalarında varfarin kullanan hastalar dışlanmıştı ve ciddi kanamalar bildirilmiştir. CYP3A4 ve P-gp etkileşimleri gözden geçirilir.\n\nİkili antiplatelet tedavi AF'de inmeyi OAC kadar önlemez ve BTK inhibitörüyle birlikte kanamayı artırır. Kontrol altındaki KLL'de etkili tedaviyi kemoterapiye çevirmek gereksizdir. Doz artırımı hem gerekçesiz hem de toksisiteyi artırıcıdır.",
+      "aciklama_kisa": "Kaynak BTK inhibitorlerinin kanama riskini artirdigini ve bu riskin antikoagulan — OZELLIKLE varfarin — alanlarda daha da arttigini, dogrudan oral antikoagulanlarin (DOAC) ise BTK inhibitorleriyle birlikte basariyla kullanildigini yazar. Atriyal fibrilasyon ikinci kusak kovalent BTK inhibitorlerinde ibrutinibe gore belirgin daha azdir.",
+      "aciklama_detay": "Kaynaklar BTK inhibitorlerinin onemli toksisiteleri arasinda kanama, atriyal fibrilasyon ve hipertansiyonu sayar.\n\nAntikoagulasyon tarafinda kaynagin kendi cumlesi sudur: BTK inhibitorleri kanama riskini artirir ve bu risk antikoagulan alan hastalarda — ozellikle varfarinle — daha da artar; dogrudan oral antikoagulanlar (DOAC) BTK inhibitorleriyle birlikte basariyla kullanilmistir. Baska bir yerde ayni kaynak, BTK inhibitorlerinin antikoagulan alan hastalarda ozellikle varfarinle birlikte dikkatle kullanilmasi gerektigini yineler.\n\nAjan secimi tarafinda iki randomize karsilastirma vardir:\n• ELEVATE-RR: del(17p) ya da del(11)(q22.3) tasiyan 533 nuks KLL hastasi akalabrutinib ya da ibrutinibe randomize edilmis; 41 aylik ortanca izlemde progresyonsuz sagkalim benzer (ortanca 38 ay; HR 1,00; %95 GA 0,79-1,27) bulunmus, akalabrutinib kolunda atriyal fibrilasyon (%9'a karsi %16), hipertansiyon (%9'a karsi %23), kanama olaylari (%38'e karsi %51) ve artralji (%16'ya karsi %23) daha az gorulmustur.\n• ALPINE: 652 nuks/direncli KLL/SLL hastasi zanubrutinib (160 mg gunde iki kez) ya da ibrutinibe (420 mg gunde bir kez) randomize edilmis; 42,5 aylik ortanca izlemde zanubrutinib yanit oranini (%86'ya karsi %75) ve progresyonsuz sagkalimi (36. ayda %65'e karsi %54; HR 0,68) iyilestirmistir. Kaynak zanubrutinibin kardiyak toksisiteyi, ozellikle atriyal fibrilasyonu azalttigini yazar.\n\nKaynak ayrica onemli bir sinir koyar: atriyal fibrilasyon gelismesi BTK inhibitorunun kesilmesini HER ZAMAN gerektirmez; atriyal fibrilasyonu olan hastalar, baslangic hiz ve ritim kontrolu icin ilac etkilesimlerine ozellikle dikkat edilerek kardiyologla birlikte yonetilmelidir. Bu hastada hiz kontrolu bisoprolol ile zaten saglanmistir ve CHA2DS2-VASc 4 oldugu icin inme onlenmesi gundemdedir.\n\nKaynak ici fark: Ayni kaynak kumesi bu hasta profili icin iki ayri yol gosteriyor: (1) sinif ici gecis — atriyal fibrilasyonun belirgin daha az goruldugu ikinci kusak kovalent BTK inhibitorune (akalabrutinib ya da zanubrutinib) gecmek; (2) siniftan cikmak — kaynak sabit sureli venetoklaks + obinutuzumabin, atriyal fibrilasyon oykusu, ciddi kanama oykusu ya da antikoagulan/varfarin gibi es zamanli ilaclar nedeniyle BTK inhibitoru icin kotu aday olan hastalarda tercih edilebilecegini, kardiyovaskuler bozukluk ve yuksek kanama riskinde BTK inhibitorlerine yeglenebilecegini yaziyor. Hangi yolun secilecegi hastanin yanit durumu, tedavi hedefi ve kanama riskiyle birlikte tartilir. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Varfarin ibrutinib çalışmalarında dışlanmıştır ve ciddi kanama bildirimleri nedeniyle kaçınılır.",
-        "B": "DOGRU — AF daha az olan ikinci kuşak BTK inhibitörüne geçiş ve DOAC ile inme önlenmesi en dengeli yaklaşımdır.",
-        "C": "YANLIS — Stabil yanıtlı hastada etkin tedaviyi bırakmak gereksizdir; CHA2DS2-VASc 4'te antikoagülan da verilmelidir.",
-        "D": "YANLIS — İkili antiplatelet AF'de inmeyi OAC kadar önlemez ve BTK inhibitörüyle kanama riskini artırır.",
-        "E": "YANLIS — KLL'de ibrutinib dozu 420 mg/gündür; artırım gerekçesizdir ve kardiyak toksisiteyi artırabilir."
+        "A": "YANLIS — Kaynak BTK inhibitorlerinin kanama riskini artirdigini ve bu riskin antikoagulan alanlarda OZELLIKLE VARFARINLE daha da arttigini yazar; birlikte kullanimda dikkat edilmesi gereken ajan varfarindir.",
+        "B": "DOGRU — Atriyal fibrilasyonun daha az goruldugu ikinci kusak kovalent BTK inhibitorune gecis ve inme onlenmesi icin DOAC, kaynagin verileriyle (ELEVATE-RR, ALPINE; DOAC'larin BTK inhibitorleriyle basariyla kullanilmis olmasi) desteklenen dengeli yaklasimdir.",
+        "C": "YANLIS — Kaynak atriyal fibrilasyon gelismesinin BTK inhibitorunun kesilmesini her zaman gerektirmedigini, hastanin kardiyologla birlikte yonetilmesi gerektigini yazar; dahasi kemoimmunoterapi hedefe yonelik tedavilere gore tercih edilmez.",
+        "D": "YANLIS — Kaynak BTK inhibitoru alan hastada inme onlenmesi icin antikoagulan secenegi olarak DOAC'lari anar (BTK inhibitorleriyle basariyla kullanilmislardir); antiplatelet tedaviyi antikoagulanin yerine gecen bir secenek olarak sunmaz ve BTK inhibitorlerinin kanama riskini artirdigini belirtir.",
+        "E": "YANLIS — Kaynaklarda KLL'de ibrutinib dozu 420 mg gunde bir kezdir (ALPINE'in karsilastirma kolu); doz artirimi icin bir gerekce yoktur ve kardiyak toksisite zaten gundemdedir."
       },
       "etiketler": [
         "İbrutinib",
@@ -422,27 +487,32 @@
         "Kardiyotoksisite"
       ],
       "zorluk": "zor",
-      "kaynak": "Byrd et al. JCO 2021 (ELEVATE-RR); Brown et al. NEJM 2023 (ALPINE)"
+      "kaynak": "Stilgenbauer S, UpToDate — Treatment of relapsed or refractory chronic lymphocytic leukemia (konu son guncelleme 4 Mayis 2026) + Stilgenbauer S & Barrientos JC, UpToDate — Selection of initial therapy for symptomatic or advanced chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 23 Nisan 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Stilgenbauer S, UpToDate — Treatment of relapsed or refractory chronic lymphocytic leukemia (konu son guncelleme 4 Mayis 2026) + Stilgenbauer S & Barrientos JC, UpToDate — Selection of initial therapy for symptomatic or advanced chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 23 Nisan 2026)",
+        "yontem": "\"BTK inhibitorleri kanama riskini artirir, bu risk antikoagulan ozellikle varfarin alanlarda daha da artar; DOAC'lar BTK inhibitorleriyle birlikte basariyla kullanilmistir\" ve \"atriyal fibrilasyon gelismesi BTK inhibitorunun kesilmesini her zaman gerektirmez, hasta kardiyologla birlikte yonetilmelidir\" cumleleri nuks/direncli hastalik konusundan; ELEVATE-RR (533 hasta, PFS ortanca 38 ay HR 1,00, AF %9'a karsi %16, hipertansiyon %9'a karsi %23, kanama %38'e karsi %51, artralji %16'ya karsi %23) ve ALPINE (652 hasta, zanubrutinib 160 mg iki kez vs ibrutinib 420 mg bir kez, yanit %86'ya karsi %75, 36 ay PFS %65'e karsi %54 HR 0,68) sayilari ayni konudan; venetoklaks + obinutuzumabin atriyal fibrilasyon oykusu/antikoagulan kullanimi olan hastalarda tercih edilebildigi ilk basamak secimi konusundan dogrulandi. Setteki CSK inhibisyonu ve trombosit GPVI sinyali mekanizmalari ile \"ibrutinibin pivotal calismalarinda varfarin kullananlar dislanmisti\" ifadesi bu kayitlarin HICBIRINDE yok — ucu de cikarildi."
+      }
     },
     {
       "id": "s15",
       "metin": "69 yaşında erkek hasta, 6 yıldır KLL tanısıyla izleniyor; 2 yıl önce venetoklaks + obinutuzumab ile tedavi edilmiş. Son 4 haftadır sol aksillada hızla büyüyen kitle, 38.4°C'ye varan ateş, gece terlemesi ve 5 kg kilo kaybı tanımlıyor. Diğer lenf nodları stabil.\n\nTetkikler:\nSol aksiller kitle: 6 cm (4 hafta önce palpe edilmiyordu)\nLDH: 820 U/L (üst sınırın ~3 katı)\nKalsiyum: 11.2 mg/dL\nTam kan sayımı: lenfosit 12.000/µL, Hb 11.8 g/dL, trombosit 142.000/µL\n\nBu hastada en uygun sonraki adım hangisidir?",
       "secenekler": {
-        "A": "PET-BT ile en yüksek FDG tutulumu gösteren lezyonun eksizyonel ya da kalın iğne biyopsisi",
+        "A": "FDG PET-BT ile en yuksek tutulumu gosteren bolgenin biyopsisi — eksizyonel ya da insizyonel biyopsi guclu bicimde tercih edilir, mumkun degilse cok sayida kalin igne biyopsisi",
         "B": "Richter dönüşümü kabul edilip biyopsisiz R-CHOP başlanması",
         "C": "Periferik kanda akım sitometrinin tekrarlanıp dönüşümün kanda araştırılması",
         "D": "BTK inhibitörü ile ampirik tedaviye başlanıp yanıtın değerlendirilmesi",
         "E": "Aksiller kitleden ince iğne aspirasyon sitolojisi yapılması"
       },
       "dogru": "A",
-      "aciklama_kisa": "Hızla büyüyen asimetrik nod, B semptomları, yüksek LDH ve hiperkalsemi Richter dönüşümünü düşündürür; tanı PET-BT ile yönlendirilen, en yüksek SUVmax'lı lezyondan doku biyopsisiyle konur.",
-      "aciklama_detay": "Richter dönüşümü, KLL'nin agresif lenfomaya (çoğunlukla DLBCL, nadiren Hodgkin lenfoma) dönüşmesidir ve hastaların yaklaşık %2–10'unda görülür. Şüphe uyandıran bulgular: tek bölgede orantısız ve hızlı büyüyen nod, ateş-terleme-kilo kaybı, belirgin LDH artışı, hiperkalsemi ve ekstranodal tutulum.\n\nKLL nodları genellikle düşük FDG tutulumu gösterir. PET-BT'de yüksek SUVmax (sıklıkla >10) dönüşüm lehinedir ve en önemlisi biyopsi yerini belirler: örneklem hatasını azaltmak için en yüksek tutulum gösteren lezyondan eksizyonel ya da kalın iğne biyopsisi yapılır. Negatif öngörü değeri yüksektir; düşük SUVmax dönüşümü büyük olasılıkla dışlar.\n\nİnce iğne aspirasyonu doku mimarisini göstermez, DLBCL'yi KLL'nin proliferasyon merkezlerinden (hızlanmış KLL) güvenilir biçimde ayıramaz. Kandaki akım sitometri dokudaki dönüşümü göstermez. Biyopsisiz tedavi hem yanlış tanı riskini hem de klonal ilişki (KLL ile klonal ilişkili dönüşümün prognozu daha kötüdür) ve EBV durumu gibi prognostik bilgilerin kaybını taşır.",
+      "aciklama_kisa": "Tek bolgede hizla buyuyen nod, B semptomlari ve yuksek LDH Richter donusumunu dusundurur. Kaynak tanida biyopsi yerini belirlemek icin FDG PET-BT onerir ve en yuksek FDG tutulumu gosteren bolgenin biyopsi edilmesini ister; eksizyonel ya da insizyonel biyopsi guclu bicimde tercih edilir, mumkun degilse cok sayida kalin igne biyopsisi. Ince igne aspirasyonu Richter donusumu tanisinda KULLANILAMAZ.",
+      "aciklama_detay": "Richter donusumu (RT), KLL/SLL'nin diffuz buyuk B hucreli lenfomaya (DLBCL) ya da daha seyrek olarak Hodgkin lenfomaya veya baska bir klinik olarak agresif lenfoma alt tipine donusmesidir. Kaynak sikligi çesitli calismalarda %2-9 olarak tahmin edildigini, KLL/SLL tanisindan donusume kadar gecen ortanca surenin iki-bes yil araliginda oldugunu yazar. Klonlarin yaklasik %85'i altta yatan KLL/SLL ile klonal iliskilidir, %15'i yeni bir klonu temsil eder; prognoz, RT tedavi almamis KLL'de olustugunda ve klonal iliskili OLMADIGINDA daha iyidir — yani klonal iliski yalnizca akademik degil prognostik bir bilgidir (tarihsel olarak RT ortanca sagkalimi bes-sekiz aydir).\n\nTanida yol kaynakta acik: donusum olasi bolgenin — genellikle buyuyen lenfadenopatinin — biyopsisi tani icin GEREKLIDIR. Tum vucut FDG PET-BT tercih edilen biyopsi yerini belirlemek icin onerilir ve mumkunse en yuksek FDG tutulumu gosteren bolge biyopsi edilir. Artmis SUVmax RT'yi DUSUNDURUR ama histolojik dogrulama zorunludur: kaynak PET'in biyopsiyi yonlendirmek icin kullanilabilecegini, ancak biyopsi olmadan RT tanisi koymak icin tek basina yeterince guvenilir OLMADIGINI yazar. Buyuk bir meta-analizde SUVmax >5 esigi icin duyarlilik %86,8 (%95 GA 78,5-93,3), ozgulluk %48,1 (%95 GA 27-69,9) ve negatif ongoru degeri %90,5 (88,4-92,4); esik >10'a cikarildiginda ozgulluk %91,2'ye yukselmis, duyarlilik %57,4'e dusmustur. Kaynak PET'in hedefe yonelik ajan alan hastalarda daha da az duyarli ve ozgul gorundugunu ekler — BTK/PI3K inhibitoru sonrasi progresyon gosteren bir seride SUVmax >=10'un RT icin duyarliligi %71, ozgullugu %50'dir.\n\nBiyopsinin TURU de kaynakta siralidir: eksizyonel ya da insizyonel biyopsi guclu bicimde tercih edilir; bu mumkun degilse cok sayida kalin igne biyopsisiyle bazen yeterli ornek alinabilir. Ince igne aspirasyonu RT tanisinda kullanilamaz. Kemik iligi biyopsisi, DLBCL ile uyumlu buyuk hucre tabakalari gosteriyorsa tani koydurucu olabilir.\n\nKaynaklar arasi fark: Richter donusumunun sikligi iki kayitta farkli araliklarla veriliyor: donusume ayrilmis konu %2-9, komplikasyonlar konusu ise hastalarin %1-10'u diyor. Tercih sizin.\n\nSoru metnindeki laboratuvar bulgularindan biri icin bir not: kaynagin RT kuskusunu tanimlarken sayidigi olculer B semptomlari, yuksek laktat dehidrogenaz ve 5 cm'den buyuk lenf nodudur; hiperkalsemi bu kayitta RT olcutleri arasinda ANILMAZ.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Richter şüphesinde PET-BT yönlendirmeli, en yüksek SUVmax'lı lezyondan doku biyopsisi tanının standart yoludur.",
-        "B": "YANLIS — Tanı histolojik olarak doğrulanmadan agresif kemoimmünoterapi başlanmaz; klonal ilişki ve histolojik tip (DLBCL / Hodgkin) tedaviyi değiştirir.",
+        "A": "DOGRU — Kaynak biyopsi yerini belirlemek icin FDG PET-BT onerir, en yuksek tutulumlu bolgenin biyopsi edilmesini ister ve eksizyonel/insizyonel biyopsiyi guclu bicimde tercih eder (mumkun degilse cok sayida kalin igne biyopsisi).",
+        "B": "YANLIS — Kaynak tani icin biyopsiyi GEREKLI sayar ve artmis SUVmax'in tek basina RT tanisi koymak icin yeterince guvenilir olmadigini yazar; ayrica klonal iliski ve histolojik tip prognozu degistirir (klonal iliskili olmayan RT'de prognoz daha iyidir).",
         "C": "YANLIS — Dönüşüm dokuda olur; periferik kan akım sitometrisi KLL klonunu gösterir, dönüşümü göstermez.",
         "D": "YANLIS — Ampirik tedavi tanıyı geciktirir; Richter dönüşümü BTK inhibitörü monoterapisine kalıcı yanıt vermez.",
-        "E": "YANLIS — İnce iğne aspirasyonu doku mimarisini göstermez ve dönüşümü güvenilir biçimde ayıramaz."
+        "E": "YANLIS — Kaynagin kendi ifadesiyle ince igne aspirasyonu Richter donusumu tanisinda kullanilamaz."
       },
       "etiketler": [
         "Richter Dönüşümü",
@@ -452,7 +522,12 @@
         "DLBCL"
       ],
       "zorluk": "orta",
-      "kaynak": "Hallek et al. Blood 2018 (iwCLL); MediSea Kanonik İçerik — KLL (Richter transformasyonu)"
+      "kaynak": "Brown JR, UpToDate — Richter transformation in chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 4 Mayis 2026) + Stilgenbauer S, UpToDate — Overview of the complications of chronic lymphocytic leukemia (konu son guncelleme 13 Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-19",
+        "kaynak": "Brown JR, UpToDate — Richter transformation in chronic lymphocytic leukemia/small lymphocytic lymphoma (konu son guncelleme 4 Mayis 2026) + Stilgenbauer S, UpToDate — Overview of the complications of chronic lymphocytic leukemia (konu son guncelleme 13 Subat 2026)",
+        "yontem": "Richter donusumunun tanimi (DLBCL, daha seyrek Hodgkin lenfoma), sikligi (%2-9), tanidan donusume ortanca sure (iki-bes yil), klonal iliski oranlari (%85 iliskili, %15 yeni klon) ve prognozla iliskisi, tarihsel ortanca sagkalim (bes-sekiz ay), biyopsinin tani icin gerekliligi, FDG PET-BT'nin biyopsi yerini belirlemek icin onerilmesi, SUVmax >5 (duyarlilik %86,8; ozgulluk %48,1; NOD %90,5) ve >10 (ozgulluk %91,2; duyarlilik %57,4) olculeri, BTK/PI3K inhibitoru sonrasi seride SUVmax >=10 icin %71/%50, eksizyonel-insizyonel biyopsi tercihi ile kalin igne yedegi ve \"ince igne aspirasyonu RT tanisinda kullanilamaz\" cumlesi donusum konusunun kendi metninden dogrulandi; %1-10 araligi komplikasyonlar konusundan alinip fark notu yazildi. Hiperkalsemi bu kayitta RT olcutleri arasinda ANILMADIGI icin aciklama ona dayandirilmadi ve durum acikca yazildi. Setteki \"MediSea Kanonik Icerik\" kaynak kunyesi kaldirildi."
+      }
     }
   ]
 }
