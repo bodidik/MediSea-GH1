@@ -1549,3 +1549,11 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - TEMD iç çelişkisi: ICI hipofiziti Tablo 5.3’te ipilimumab %8–10, metinde CTLA-4 ort. %4,5 — ikisi de verildi. Glukagon GH eşiği bir yerde “μg/dl” basılmış; özetteki μg/L alındı. Karaca’nın “45,5/1 000 000” aktarımı özgün çalışmayla (100 000’de) çelişiyor; sayfada not.
 - Endocrine Society hipopitüitarizm kılavuzu ve İngiltere apopleksi kılavuzu klasörlerde yok → KAYNAK-EKSIK.md.
 - Taşma: tüm sayfalar ≥0 mm (en boş 30,8 mm); SVG 12 şema / 145 metin / 0 sorun; CR 0; diff yalnız ekleme.
+
+## Yeni yapı · Bölüm 2.1 (20 Ara 2026)
+
+- `yandal-kitap.html` s.58: Kısım 2 (Tiroid) kapağı; s.59–66: “Tiroid testleri ve yorumu”, 8 sayfa, 8 SVG şema (eksen, folikül hücresinde sentez, log-doğrusal TSH, test seçimi, TSH×serbest hormon matrisi, gebede TRAb zamanlaması, biyotin iki yön, tiroid dışı hastalık seyri).
+- Kaynak: TEMD Tiroid 2025 Bölüm 1, Devaraj ve Garnett (Handbook of Diagnostic Endocrinology Böl. 3), üç UpToDate konusu (Ross), James ve ark. 2023 (biyotin), Netter Endocrine System 3. baskı Böl. 2. Eski s.20–22 yalnız başlık rehberi.
+- Farklar: yaşa göre TSH (TEMD evet ↔ Devaraj gerekmez), biyotin bekleme (2 gün ↔ 48–72 saat), T4 bağlanma dağılımı (TBG %60–75 ↔ %75), erişkin TSH aralığı (0,35–4,5 ↔ ~0,5–4,5).
+- UpToDate metinlerindeki Kiril/Yunan benzer harfler aramadan önce Latin’e çevrildi (scratchpad norm.cjs).
+- Taşma: tüm sayfalar ≥0 mm (en boş 32,2 mm); SVG 8 şema / 93 metin / 0 sorun; CR 0; diff yalnız ekleme (443+).
