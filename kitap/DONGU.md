@@ -1583,3 +1583,11 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Eski kitaptan taşınmayan: “fetal tiroid 10–12. hafta” (kaynak 16–18. hafta diyor), sayfa 41’deki nodül/emzirme özetleri (nodül bu bölüme alınmadı).
 - Farklar (14 satır): TSH üst sınırı TEMD 2,5/3,0 ↔ ATA 4,0; 16. haftadan sonra ilaç (ATA öneri yok ↔ TEMD MMI); izlem aralıkları; 3. trimesterde ilaç kesme %20–30 ↔ %40; doğum sonrası tiroiditte LT4 kesme 12 ↔ 6–12 ay; emzirmede iyot 250 ↔ 290; depresyonda tarama.
 - Taşma: hepsi ≥0 mm (en boş s.101, 13,7 mm); SVG 9 şema / 102 metin / 0 sorun; CR 0.
+
+## Yeni yapı · Bölüm 3.1 (20 Ara 2026)
+
+- `yandal-kitap.html` s.108–121: Kısım 3 (Adrenal) kapağı + “Cushing sendromu”, 13 sayfa, 12 SVG şema: neden dağılımı, HPA aksı ve üç kaynak, cAMP-PKA yolu ve mutasyonlar, bulgu sıklığı, ölüm nedenleri, tanı akışı, ACTH ile kaynak bulma, cerrahinin hedefi, ikinci basamak, ilaçların etki yeri, ağır Cushing’de dört iş, gebelikte DST baskılanması.
+- Kaynak: TEMD Adrenal 2025 (Böl. 2.5.1, 3); TEMD Hipofiz 2022 (Böl. 1c); Williams Böl. 13 (Auchus, Flück Pandey); Tabarin-Corcuff Böl. 7; UpToDate (Nieman, 7 konu); SEEN 2025 ağır Cushing uzlaşısı.
+- Eski kitaptan kaynaksız bilgi taşınmadı; TEMD Adrenal’deki “%57 CTNNB1” sayısı tutarsız göründüğünden kullanılmadı (yalnız yol adı verildi).
+- Farklar (11 satır): ACTH bağımlı pay, CH insidansı, USP8 sıklığı, adrenal köken ACTH eşiği (<10 ↔ <5), yüksek doz DST, MR eşiği (>9 ↔ >6 mm), TSC kürü, nüks, radyoterapi, metirapon ve osilodrostat en yüksek dozu.
+- Taşma: hepsi ≥0 mm (en boş s.119, 29,8 mm); SVG 12 şema / 158 metin / 0 sorun; CR 0.
