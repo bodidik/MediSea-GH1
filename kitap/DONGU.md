@@ -1591,3 +1591,9 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Eski kitaptan kaynaksız bilgi taşınmadı; TEMD Adrenal’deki “%57 CTNNB1” sayısı tutarsız göründüğünden kullanılmadı (yalnız yol adı verildi).
 - Farklar (11 satır): ACTH bağımlı pay, CH insidansı, USP8 sıklığı, adrenal köken ACTH eşiği (<10 ↔ <5), yüksek doz DST, MR eşiği (>9 ↔ >6 mm), TSC kürü, nüks, radyoterapi, metirapon ve osilodrostat en yüksek dozu.
 - Taşma: hepsi ≥0 mm (en boş s.119, 29,8 mm); SVG 12 şema / 158 metin / 0 sorun; CR 0.
+
+## Yeni yapı · Bölüm 3.2 (21 Ara 2026)
+
+- `yandal-kitap.html` s.122–132: “Adrenal yetmezlik”, 11 sayfa, 10 SVG şema. Kaynak: TEMD Adrenal 2025 (Böl. 8, 9.4–9.5), Williams Böl. 13, UpToDate (Nieman, 7 konu), ClinicalKey klinik özeti (Herrera Chancay, Hamidi), ESE/ES 2024 GK’ye bağlı yetmezlik kılavuzu, Lundholm 2024 CCJM.
+- Farklar 10 satır. Taşma ≥0 mm; SVG 111 metin / 0 sorun; CR 0.
+- Kullanıcı isteğiyle (21 Ara) döngü bu bölümden sonra DURDURULDU. Bekleyen: 3.3, 4.1, 4.2, 6.1, 6.2, 7.1 ve içindekiler sayfası.

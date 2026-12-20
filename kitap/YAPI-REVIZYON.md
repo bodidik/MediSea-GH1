@@ -75,7 +75,7 @@ dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
 | 2.3 | Hipotiroidi, santral hipotiroidi, LT4+LT3, koma, Hashimoto ensefalopatisi, tiroiditler (15 sayfa, 14 şema) | pilot + s.23–32 | tamam (commit) |
 | 2.4 | Gebelik ve tiroid: fizyoloji, testler, hipotiroidi, Graves, fetüs-yenidoğan, doğum sonrası tiroidit, emzirme (10 sayfa, 9 şema) | K3 s.35–44 | tamam (commit) |
 | 3.1 | Kısım 3 kapağı + Cushing sendromu: sınıflama, patogenez, klinik, tanı, cerrahi, ikinci basamak, ilaçlar, ağır tablo, gebelik, hafif otonom kortizol (14 sayfa, 12 şema) | K4 s.45–52 | tamam (commit) |
-| 3.2 | Adrenal yetmezlik | K14 s.155–161 | bekliyor |
+| 3.2 | Adrenal yetmezlik: sınıflama, otoimmün adrenalit, öteki nedenler, klinik, kriz, tanı, etiyoloji, replasman, stres dozu, GK’ye bağlı yetmezlik (11 sayfa, 10 şema) | K14 s.155–161 | tamam (commit) |
 | 3.3 | Feokromositoma ve paraganglioma | K9 s.83–94 | bekliyor |
 | 4.1 | Paratiroid ve kalsiyum | K12 s.133–144 | bekliyor |
 | 4.2 | Osteoporoz (kadın, erkek, transplantasyon) | K6 + K10 | bekliyor |
