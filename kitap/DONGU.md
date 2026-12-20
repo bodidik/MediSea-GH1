@@ -1526,3 +1526,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Kaynak: Williams Böl. 7, TEMD Hipofiz 2022 Bölüm 1a, Endocrine Society 2011 kılavuzu (öneriler GRADE düzeyiyle, `.kd` etiketi), UpToDate “Causes of hyperprolactinemia” (Snyder, 12 Kas 2024). Fark tablosu 9 satır.
 - TEMD metnindeki “nüks %750” (cerrahi) okunamadığı için KULLANILMADI.
 - Taşma: tüm sayfalar ≥0 mm (en büyük iç boşluk 15,9 mm); SVG metin taşması 0 (15 şema, 279 metin); CR 0. 1.1 kısmı HEAD ile birebir (diff yalnız ekleme).
+
+## Yeni yapı · Bölüm 1.3 (20 Ara 2026)
+
+- `yandal-kitap.html` s.26–35: “Akromegali ve gigantizm”, 10 sayfa, 6 SVG şema (GH ekseni ve ilaç etki noktaları, granül deseni, bulgu haritası, tanı akışı, ölçüte göre remisyon, tedavi basamakları).
+- Kaynak: Williams Böl. 7, TEMD Hipofiz 2022 Bölüm 1b, UpToDate (Melmed, Katznelson) “Causes and clinical manifestations” (20 Mar 2026), “Treatment” ve “Diagnosis” (17 Kas 2025). Fark tablosu 15 satır.
+- Derecelendirilmiş akromegali kılavuzu klasörde yok → KAYNAK-EKSIK.md.
+- Taşma: tüm sayfalar ≥0 mm (o.tmp, 1280 px); SVG metin taşması 0 (21 şema, 384 metin); CR 0; diff yalnız ekleme.
