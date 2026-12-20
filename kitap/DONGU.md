@@ -1434,3 +1434,9 @@ Bilerek dokunulmadı: acil protokol karar sayfaları (fırtına, miksödem komas
 ## Tur 159–163
 
 Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50 · 82, 67, 100, 103, 33, 148 · 39, 72, 134, 41, 101, 59 · 47, 8, 58. Hepsi ölçüldü ve önizlemede görüldü; taşma yok. En boş sayfa 76 (22,2 mm): SGLT2 güvenliğinde adayların tümü 71–76 ve 150. sayfalarda vardı, tekrar eklenmedi. Kalanlar 21,5 mm ve altında. Açık: s. 39 yanıt 2 (haftada 1 gün) ile sayfa metni (2 gün) farklı.
+
+## Yandal turu 1 (20 Ara 2026)
+
+- Kısım 14 (s.155–161) eklendi ve boşluklar kaynaklı bloklarla dolduruldu: primer/santral karşılaştırma, bilateral kanama, gece hipoglisemisi, uyarı testi seçenekleri, izlem, KHİKY, sabah kortizolünü yanıltanlar.
+- Taşma yok; boşluk 20–52 mm (159 en boş). Sıradaki tur: 159 ve 157 kalan boşluk, sonra s.2.
+- Kaynak eksikleri KAYNAK-EKSIK.md.
