@@ -1450,3 +1450,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.4–6: kardiyak sayılar UpToDate "Cardiovascular effects of hyperthyroidism" ile doğrulandı (debi %250, KY %6 / %94 AF, TSH baskısında AF ~3 kat). Eklendi: KY hastalarının %47’sinde LV sistolik disfonksiyon; yüksek T3’te angina/MI 2,6 kat.
 - Yaşlıda "%40’ında nabız <100" Older Adults derlemesinde yok (orada: üçte biri apatetik; anoreksi %32 vs %4, AF %35 vs %2). Kaynak aranacak. Sıradaki: s.6.
+
+## Yandal turu 4 (20 Ara 2026)
+
+- s.6–7: MMI başlangıç kademeleri, remisyon %30–70, olumsuz etkenler (<30 yaş, sigara, postpartum) TEMD ile; TRAb %97/%99 UpToDate ile doğrulandı.
+- Düzeltildi: "TEMD ATİ’yi <1000’de keser" yanlış ifade; TEMD MNS <1000 ya da transaminaz >5 katsa ATİ BAŞLANMAMASINI söylüyor. Eklendi: TRAb hafif Graves’te negatif olabilir. Sıradaki: s.8.
