@@ -246,6 +246,9 @@ sup.k{font-size:.6em;line-height:0;vertical-align:super;color:#1f5f8b;font-weigh
 ol.kaynakca{margin:2mm 0 0 5mm;padding:0;font-size:8.6pt;line-height:1.45}
 ol.kaynakca li{margin-bottom:2.2mm}
 .fark td:first-child{font-weight:600;width:24%}
+.sekil-blok svg{width:100%;height:auto;display:block}
+.sekil-blok svg text{font-family:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif}
+.sekil-blok{margin-top:3mm}
 </style>
 
 <section data-s="1" class="sayfa sag tur-anlati">
@@ -279,6 +282,38 @@ ol.kaynakca li{margin-bottom:2.2mm}
       <p class="kaynak-not">Tablo: Williams, Kutu 11.1.<sup class="k">1</sup></p>
     </div>
   </div>
+  <div class="sekil-blok">
+    <div class="sekil-baslik">Eksenin hangi basamağı bozuk</div>
+    <svg viewBox="0 0 700 250" role="img" aria-label="Hipotalamus-hipofiz-tiroid-hedef hücre ekseni ve her basamaktaki hipotiroidi nedenleri">
+      <defs><marker id="o1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#177A5B"/></marker>
+      <marker id="g1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#4B525B"/></marker></defs>
+      <g font-size="12">
+        <rect x="50" y="8" width="200" height="38" rx="4" fill="#E6EEF9" stroke="#1F4E96"/><text x="150" y="32" text-anchor="middle" font-weight="700" fill="#1F4E96">Hipotalamus</text>
+        <rect x="50" y="76" width="200" height="38" rx="4" fill="#E6EEF9" stroke="#1F4E96"/><text x="150" y="100" text-anchor="middle" font-weight="700" fill="#1F4E96">Hipofiz (tirotrop)</text>
+        <rect x="50" y="144" width="200" height="38" rx="4" fill="#E4F2EC" stroke="#177A5B"/><text x="150" y="168" text-anchor="middle" font-weight="700" fill="#0E5A42">Tiroid (tirosit)</text>
+        <rect x="50" y="212" width="200" height="34" rx="4" fill="#FDF1DC" stroke="#D9820B"/><text x="150" y="234" text-anchor="middle" font-weight="700" fill="#7A4300">Hedef hücre</text>
+        <line x1="150" y1="46" x2="150" y2="74" stroke="#177A5B" stroke-width="2" marker-end="url(#o1)"/><text x="158" y="64" fill="#0E5A42">TRH</text>
+        <line x1="150" y1="114" x2="150" y2="142" stroke="#177A5B" stroke-width="2" marker-end="url(#o1)"/><text x="158" y="132" fill="#0E5A42">TSH</text>
+        <line x1="150" y1="182" x2="150" y2="210" stroke="#177A5B" stroke-width="2" marker-end="url(#o1)"/><text x="158" y="200" fill="#0E5A42">T4 ≫ T3</text>
+        <path d="M50,163 C22,163 22,95 48,95" fill="none" stroke="#4B525B" stroke-dasharray="4 3" marker-end="url(#g1)"/>
+        <path d="M50,163 C8,163 8,27 48,27" fill="none" stroke="#4B525B" stroke-dasharray="4 3" marker-end="url(#g1)"/>
+        <text x="4" y="150" font-size="10" fill="#4B525B" transform="rotate(-90 12 120)">geri bildirim (–)</text>
+        <g stroke="#B9C0C8"><line x1="250" y1="27" x2="285" y2="27"/><line x1="250" y1="95" x2="285" y2="95"/><line x1="250" y1="163" x2="285" y2="163"/><line x1="250" y1="229" x2="285" y2="229"/></g>
+        <rect x="285" y="10" width="410" height="34" rx="3" fill="#fff" stroke="#1F4E96"/>
+        <text x="295" y="25" font-weight="700" fill="#1F4E96">Santral · tersiyer</text><text x="295" y="39" font-size="11">Hipotalamus hastalığı</text>
+        <rect x="285" y="78" width="410" height="34" rx="3" fill="#fff" stroke="#1F4E96"/>
+        <text x="295" y="93" font-weight="700" fill="#1F4E96">Santral · sekonder</text><text x="295" y="107" font-size="11">Hipofiz hastalığı · IGSF1 · TSH yapı kusuru · beksaroten · dopamin, ağır hastalık</text>
+        <rect x="285" y="140" width="410" height="46" rx="3" fill="#fff" stroke="#177A5B" stroke-width="1.6"/>
+        <text x="295" y="155" font-weight="700" fill="#0E5A42">Primer · olguların ~%99’u</text>
+        <text x="295" y="169" font-size="11">Otoimmün yıkım · iyot eksikliği ya da fazlası · ilaç · ¹³¹I, cerrahi, ışın · infiltrasyon</text>
+        <text x="295" y="182" font-size="11">Doğuştan: PAX8, NKX2.1, FOXE1 · NIS, pendrin · TPO, DUOX · Tg · TSHR</text>
+        <rect x="285" y="212" width="130" height="34" rx="3" fill="#fff" stroke="#D9820B"/><text x="293" y="227" font-weight="700" fill="#7A4300">Dönüşüm</text><text x="293" y="241" font-size="11">SECISBP2</text>
+        <rect x="425" y="212" width="130" height="34" rx="3" fill="#fff" stroke="#D9820B"/><text x="433" y="227" font-weight="700" fill="#7A4300">Tüketim</text><text x="433" y="241" font-size="11">D3 (hemanjiyom)</text>
+        <rect x="565" y="212" width="130" height="34" rx="3" fill="#fff" stroke="#D9820B"/><text x="573" y="227" font-weight="700" fill="#7A4300">Direnç</text><text x="573" y="241" font-size="11">THRB · THRA</text>
+      </g>
+    </svg>
+    <div class="sekil-alt"><b>Şekil 2.3.1.</b> Hipotiroidi eksenin dört basamağının herhangi birinden doğar. Mavi: uyarı eksik (santral, TSH güvenilmez); yeşil: bez yetersiz; turuncu: hormon var, dokudaki etkisi yetersiz. Williams, Kutu 11.1.<sup class="k">1</sup></div>
+  </div>
   <div class="folyo"><span>Endokrinoloji · Tiroid</span><b>1</b></div>
 </section>
 
@@ -294,9 +329,9 @@ ol.kaynakca li{margin-bottom:2.2mm}
       <h2>Genetik</h2>
       <p>Monozigot ikizlerde uyum 0,55’tir, dizigotlarda bu yükseklik görülmez.<sup class="k">1</sup> Yatkınlık genleri üç aileye ayrılır: MHC sınıf II (HLA-DR), immün düzenleyici genler (CTLA-4, PTPN22, FOXP3; ayrıca NFE2L2 ve SELENOS) ve tiroide özgü genler (TSHR, TG, TPO). Varyantlar otoantijen sunumunu değiştirir, öz peptidin MHC’ye bağlanmasını ve T hücre uyarısını artırır; tiroide özgü varyantlar antijenin yapısını ve ifadesini değiştirerek folikül yıkımını hızlandırır.<sup class="k">3</sup> Paylaşılan yatkınlık, öteki otoimmün hastalıklarla birlikteliği açıklar: Turner sendromlu kadınların yarısında antikor, üçte birinde hipotiroidi vardır; Down sendromunda sıklık artar ve tablo bazen Graves’e döner.<sup class="k">1</sup></p>
       <h2>Çevre</h2>
-      <p>Fazla iyot, tiroglobulinin iyotlanmasını artırarak immünoreaktivitesini yükseltir ve reaktif oksijen ürünleriyle hücreyi hasarlar; bu, iyodun bezi doğrudan bloke ettiği Wolff-Chaikoff etkisinden ayrı tutulmalıdır. Selenyum eksikliği epidemiyolojik olarak tiroiditi ağırlaştırır, ama takviye denemeleri klinik yarar konusunda sonuçsuzdur. Sigara riski azaltır, bırakılınca risk geçici olarak artar; ılımlı alkol de koruyucudur. Hodgkin lenfomadan sağ kalanlarda hipotiroidinin göreli riski 17 kattır. Gebelikte tolerans geçici olarak düzelir, doğumdan sonra süreç alevlenir: postpartum tiroiditlerin %10–50’sinde sonraki on yılda kalıcı hipotiroidi gelişir.<sup class="k">1</sup></p>
+      <p>Fazla iyot, tiroglobulinin iyotlanmasını artırarak immünoreaktivitesini yükseltir ve reaktif oksijen ürünleriyle hücreyi hasarlar; bu, iyodun bezi doğrudan bloke ettiği Wolff-Chaikoff etkisinden ayrı tutulmalıdır. Selenyum eksikliği epidemiyolojik olarak tiroiditi ağırlaştırır, ama takviye denemeleri klinik yarar konusunda sonuçsuzdur. Hodgkin lenfomadan sağ kalanlarda hipotiroidinin göreli riski 17 kattır. Gebelikte tolerans geçici olarak düzelir, doğumdan sonra süreç alevlenir: postpartum tiroiditlerin %10–50’sinde sonraki on yılda kalıcı hipotiroidi gelişir.<sup class="k">1</sup></p>
       <h2>Tirosit nasıl ölür</h2>
-      <p>Hasarın asıl yürütücüsü T hücresidir. İnfiltratta tiroglobulin ve TPO’yu tanıyan, perforin taşıyan CD8⁺ sitotoksik T hücreleri boldur. Tirosit hem Fas’ı (CD95) hem Fas ligandını ifade eder ve kendini apoptoza sürükleyebilir. Th17 hücreleri artar; farklılaşmaları iyotla güçlenebilir. Sitokinler Hürthle hücresi oluşumunu ve işlev bozukluğunu başlatır.<sup class="k">1</sup> Antikorların rolü ikincildir: T hücre hasarı sıkı bağlantıları açınca antijene ulaşır, NK hücreleriyle antikora bağımlı hücresel sitotoksisite (ADCC) yapar, TPO antikoru kompleman bağlar. TPO ya da Tg antikoru yüksek annenin bebeğinde hastalık görülmemesi de bunu destekler.<sup class="k">1</sup></p>
+      <p>Hasarın asıl yürütücüsü T hücresidir. İnfiltratta tiroglobulin ve TPO’yu tanıyan, perforin taşıyan CD8⁺ sitotoksik T hücreleri boldur. Tirosit hem Fas’ı (CD95) hem Fas ligandını ifade eder ve kendini apoptoza sürükleyebilir. Th17 hücreleri artar; farklılaşmaları iyotla güçlenebilir. Sitokinler Hürthle hücresi oluşumunu ve işlev bozukluğunu başlatır.<sup class="k">1</sup> Antikorların rolü ikincildir: T hücre hasarı sıkı bağlantıları açınca antijene ulaşır, NK hücreleriyle antikora bağımlı hücresel sitotoksisite (ADCC) yapar, TPO antikoru kompleman bağlar.<sup class="k">1</sup></p>
     </div>
 
     <div class="kenar">
@@ -312,6 +347,30 @@ ol.kaynakca li{margin-bottom:2.2mm}
       <div class="kenar-baslik">Antikorun yönü değişebilir</div>
       <p class="kaynak-not">Otoimmün hipotiroidinin %20’ye dek bölümünde TSH reseptörünü uyarmayan, bloke eden antikor vardır. Nadiren antikor tipi değişir ve hipo- ile hipertiroidi birbirini izler.<sup class="k">1</sup></p>
     </div>
+  </div>
+  <div class="sekil-blok">
+    <div class="sekil-baslik">Yatkınlıktan folikül yıkımına</div>
+    <svg viewBox="0 0 700 190" role="img" aria-label="Hashimoto tiroiditinde tirosit yıkımının dört yolu">
+      <defs><marker id="o2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#B8185A"/></marker></defs>
+      <g font-size="11">
+        <rect x="5" y="4" width="225" height="36" rx="3" fill="#E6EEF9" stroke="#1F4E96"/><text x="13" y="18" font-weight="700" fill="#1F4E96">Genetik</text><text x="13" y="33">HLA-DR · CTLA-4 · PTPN22 · FOXP3 · TG, TPO</text>
+        <rect x="238" y="4" width="225" height="36" rx="3" fill="#E6EEF9" stroke="#1F4E96"/><text x="246" y="18" font-weight="700" fill="#1F4E96">Tetik</text><text x="246" y="33">Fazla iyot · IFN-α, İKİ · ışın · postpartum</text>
+        <rect x="471" y="4" width="224" height="36" rx="3" fill="#F3F4F6" stroke="#B9C0C8"/><text x="479" y="18" font-weight="700" fill="#4B525B">Risk azaltır</text><text x="479" y="33">Sigara (bırakınca ↑) · ılımlı alkol</text>
+        <path d="M117,40 L330,58 M350,40 L350,56 M583,40 L370,58" stroke="#4B525B" fill="none"/>
+        <rect x="200" y="56" width="300" height="22" rx="3" fill="#1A1D21"/><text x="350" y="71" text-anchor="middle" fill="#fff" font-weight="700">Tolerans kaybı → bez içi infiltrat</text>
+        <circle cx="350" cy="138" r="40" fill="#FDF1DC" stroke="#177A5B" stroke-width="13" stroke-dasharray="9 3"/>
+        <text x="350" y="135" text-anchor="middle" font-size="10" fill="#7A4300">kolloid</text><text x="350" y="148" text-anchor="middle" font-size="10" fill="#7A4300">Tg · TPO</text>
+        <rect x="5" y="90" width="250" height="40" rx="3" fill="#fff" stroke="#B8185A"/><text x="13" y="105" font-weight="700" fill="#B8185A">1 · CD8⁺ sitotoksik T</text><text x="13" y="121">Perforin; Tg ve TPO’yu tanır → sitoliz</text>
+        <rect x="5" y="142" width="250" height="44" rx="3" fill="#fff" stroke="#B8185A"/><text x="13" y="157" font-weight="700" fill="#B8185A">2 · Fas–FasL ve ölüm reseptörleri</text><text x="13" y="172">Tirosit ikisini birden ifade eder</text><text x="13" y="183">→ apoptoz</text>
+        <rect x="445" y="90" width="250" height="40" rx="3" fill="#fff" stroke="#B8185A"/><text x="453" y="105" font-weight="700" fill="#B8185A">3 · Th1 / Th17 sitokinleri</text><text x="453" y="121">Hürthle hücresi, işlev kaybı; iyot Th17 ↑</text>
+        <rect x="445" y="142" width="250" height="44" rx="3" fill="#fff" stroke="#B8185A"/><text x="453" y="157" font-weight="700" fill="#B8185A">4 · Antikor (ikincil)</text><text x="453" y="172">Anti-TPO, anti-Tg: NK ile ADCC;</text><text x="453" y="183">TPO antikoru kompleman bağlar</text>
+        <line x1="255" y1="110" x2="306" y2="124" stroke="#B8185A" stroke-width="1.6" marker-end="url(#o2)"/>
+        <line x1="255" y1="164" x2="306" y2="152" stroke="#B8185A" stroke-width="1.6" marker-end="url(#o2)"/>
+        <line x1="445" y1="110" x2="394" y2="124" stroke="#B8185A" stroke-width="1.6" marker-end="url(#o2)"/>
+        <line x1="445" y1="164" x2="394" y2="152" stroke="#B8185A" stroke-width="1.6" marker-end="url(#o2)"/>
+      </g>
+    </svg>
+    <div class="sekil-alt"><b>Şekil 2.3.2.</b> Yıkımın asıl yürütücüsü T hücresidir (1–3). Antikorlar ancak T hücre hasarı sıkı bağlantıları açtıktan sonra antijene ulaşır (4).<sup class="k">1</sup> Gen aileleri Wang 2026’dan.<sup class="k">3</sup></div>
   </div>
   <div class="folyo"><b>2</b><span>Endokrinoloji · Tiroid</span></div>
 </section>
@@ -353,6 +412,23 @@ ol.kaynakca li{margin-bottom:2.2mm}
       <p class="kaynak-not">Williams oranı başlangıç TSH’si ve antikora göre katmanlıyor. Tercih sizin.</p>
     </div>
   </div>
+  <div class="sekil-blok">
+    <div class="sekil-baslik">Yıkım ilerlerken testler hangi sırayla bozulur</div>
+    <svg viewBox="0 0 700 215" role="img" aria-label="Otoimmün tiroiditte TSH, T4 ve T3’ün evrelere göre şematik seyri">
+      <g font-size="11">
+        <rect x="60" y="78" width="620" height="50" fill="#E4F2EC"/><text x="672" y="122" text-anchor="end" font-size="10" fill="#0E5A42">referans aralığı</text>
+        <line x1="60" y1="190" x2="680" y2="190" stroke="#4B525B"/><line x1="60" y1="18" x2="60" y2="190" stroke="#4B525B"/>
+        <text x="370" y="208" text-anchor="middle" fill="#4B525B">zaman · folikül kaybı (şematik, ölçeksiz)</text>
+        <line x1="270" y1="18" x2="270" y2="190" stroke="#B9C0C8" stroke-dasharray="4 3"/><line x1="480" y1="18" x2="480" y2="190" stroke="#B9C0C8" stroke-dasharray="4 3"/>
+        <text x="165" y="14" text-anchor="middle" font-weight="700">Ötiroid · tanıda %75</text><text x="375" y="14" text-anchor="middle" font-weight="700">Subklinik</text><text x="580" y="14" text-anchor="middle" font-weight="700">Aşikâr</text>
+        <path d="M60,112 C180,110 240,100 270,80 S420,48 680,28" fill="none" stroke="#B8185A" stroke-width="2.6"/><text x="640" y="44" fill="#B8185A" font-weight="700">TSH</text>
+        <path d="M60,98 L440,102 C490,108 540,150 680,168" fill="none" stroke="#177A5B" stroke-width="2.6"/><text x="640" y="158" fill="#177A5B" font-weight="700">sT4</text>
+        <path d="M60,90 L570,94 C615,98 650,122 680,138" fill="none" stroke="#1F4E96" stroke-width="2.2" stroke-dasharray="7 4"/><text x="610" y="88" fill="#1F4E96" font-weight="700">T3</text>
+        <path d="M300,170 L452,170" stroke="#4B525B" marker-end="url(#g1)"/><text x="376" y="164" text-anchor="middle" font-size="10" fill="#4B525B">yılda %3–8 (Williams) · %3–5 (TEMD)</text>
+      </g>
+    </svg>
+    <div class="sekil-alt"><b>Şekil 2.3.3.</b> Önce TSH yükselir, sonra sT4 düşer; T3 sona dek normal kalır, çünkü yükselen TSH zayıflayan bezi en üst düzeyde uyarır. Yüksek antikor titresi ve referansın üst yarısındaki TSH ilerlemeyi öngörür.<sup class="k">1,2</sup></div>
+  </div>
   <div class="folyo"><span>Endokrinoloji · Tiroid</span><b>3</b></div>
 </section>
 
@@ -393,6 +469,25 @@ ol.kaynakca li{margin-bottom:2.2mm}
       <p class="kaynak-not">Williams, Kutu 11.2.<sup class="k">1</sup></p>
     </div>
   </div>
+  <div class="sekil-blok">
+    <div class="sekil-baslik">T3 nereden gelir: doğal durum ve LT4 monoterapisi</div>
+    <svg viewBox="0 0 700 135" role="img" aria-label="Endojen ötiroidizmde ve LT4 monoterapisinde T3 kaynakları">
+      <g font-size="11">
+        <text x="10" y="16" font-weight="700" fill="#0E5A42">Endojen ötiroidizm</text>
+        <rect x="10" y="24" width="272" height="26" fill="#177A5B"/><rect x="282" y="24" width="68" height="26" fill="#1F4E96"/>
+        <text x="20" y="41" fill="#fff" font-weight="700">~%80 · T4’ün 5′-deiyodinasyonu (D1, D2)</text><text x="288" y="41" fill="#fff" font-size="10">%20 bezden</text>
+        <text x="10" y="66" font-size="10" fill="#4B525B">Bezin doğrudan T3 salgısı ~6 µg/gün</text>
+        <text x="370" y="16" font-weight="700" fill="#7A4300">LT4 monoterapisi</text>
+        <rect x="370" y="24" width="320" height="26" fill="#D9820B"/><text x="380" y="41" fill="#fff" font-weight="700">%100 · tabletteki T4’ün periferik dönüşümü</text>
+        <text x="370" y="66" font-size="10" fill="#4B525B">Bezden T3 katkısı yok</text>
+        <rect x="10" y="80" width="680" height="50" rx="3" fill="#F3F4F6" stroke="#D5D9DE"/>
+        <text x="20" y="97">• Serum T3/T4 oranı %20 düşük; TSH’yi normalleştirmek için sT4 biraz yüksek gerekir.</text>
+        <text x="20" y="112">• T4, hipofizde hücre içi T3 üreterek TSH’yi plazma T3’ünden bağımsız baskılar.</text>
+        <text x="20" y="126">• Hayvanda periferik D2 ubikitinasyonla inaktive olur, hipotalamik D2 dirençlidir: TSH normal, dokuda T3 düşük kalabilir.</text>
+      </g>
+    </svg>
+    <div class="sekil-alt"><b>Şekil 2.3.4.</b> LT4 + LT3 tartışmasının fizyolojik temeli. Hayvan verisinin insana geçerliliği kanıtlanmamıştır: insanda D2 yolunun payı kemirgenden büyüktür.<sup class="k">1</sup></div>
+  </div>
   <div class="folyo"><b>4</b><span>Endokrinoloji · Tiroid</span></div>
 </section>
 
@@ -427,6 +522,25 @@ ol.kaynakca li{margin-bottom:2.2mm}
       <div class="kenar-baslik">Kuru tiroid özütü</div>
       <p class="kaynak-not">T3/T4 oranı insan tiroglobulinindeki 1:15’in üç katı. 1 grain (60 mg) ≈ 38 µg T4 + 9 µg T3 ≈ 88 µg LT4.<sup class="k">1</sup></p>
     </div>
+  </div>
+  <div class="sekil-blok">
+    <div class="sekil-baslik">Levotiroksin takvimi</div>
+    <svg viewBox="0 0 700 120" role="img" aria-label="Levotiroksin başlangıcı ve izlem takvimi">
+      <g font-size="11">
+        <line x1="30" y1="40" x2="685" y2="40" stroke="#177A5B" stroke-width="3"/>
+        <g fill="#177A5B"><circle cx="40" cy="40" r="7"/><circle cx="190" cy="40" r="7"/><circle cx="340" cy="40" r="7"/><circle cx="490" cy="40" r="7"/><circle cx="640" cy="40" r="7"/></g>
+        <g font-weight="700" text-anchor="middle" fill="#0E5A42"><text x="40" y="22">0</text><text x="190" y="22">6. hafta</text><text x="340" y="22">3. ay</text><text x="490" y="22">6. ay</text><text x="640" y="22">her yıl</text></g>
+        <g text-anchor="middle" font-size="10">
+          <text x="40" y="62">Başla ya da</text><text x="40" y="75">doz değiştir</text>
+          <text x="190" y="62">TSH: yarı ömür 7 gün,</text><text x="190" y="75">denge ~6 hafta</text>
+          <text x="340" y="62">sT4 normal, TSH hâlâ</text><text x="340" y="75">yüksekse sabır</text>
+          <text x="490" y="62">Dozu yeniden değerlendir:</text><text x="490" y="75">ötiroidizm klirensi artırır</text>
+          <text x="640" y="62">TSH; ayar ~12 µg</text><text x="640" y="75">adımla</text>
+        </g>
+        <rect x="30" y="88" width="655" height="26" rx="3" fill="#FDF1DC"/><text x="40" y="105" fill="#7A4300">Atlanan doz ertesi gün alınır (bir haftaya dek) · 7.–8. dekadda ihtiyaç %20–30 azalabilir · santralde TSH değil sT4 izlenir</text>
+      </g>
+    </svg>
+    <div class="sekil-alt"><b>Şekil 2.3.5.</b> Ölçüm zamanını belirleyen yarı ömürdür; denge kurulmadan yapılan doz ayarı hedefi kaçırır.<sup class="k">1</sup></div>
   </div>
   <div class="folyo"><span>Endokrinoloji · Tiroid</span><b>5</b></div>
 </section>
@@ -467,6 +581,23 @@ ol.kaynakca li{margin-bottom:2.2mm}
       </table>
       <p class="kaynak-not">T3 dozunda iki kaynak belirgin ayrışıyor. Tercih sizin. Türkiye’de 2024’ten beri miksödem koması endikasyonlu IV LT4 (500 µg) bulunuyor.<sup class="k">2</sup></p>
     </div>
+  </div>
+  <div class="sekil-blok">
+    <div class="sekil-baslik">Miksödem komasında bozukluk ve karşılığı</div>
+    <svg viewBox="0 0 700 185" role="img" aria-label="Miksödem komasında fizyolojik bozukluklar ve tedavi karşılıkları">
+      <g font-size="11">
+        <rect x="150" y="4" width="400" height="34" rx="3" fill="#1A1D21"/><text x="350" y="19" text-anchor="middle" fill="#fff" font-weight="700">Uzun süren ağır hipotiroidi + tetik</text><text x="350" y="32" text-anchor="middle" fill="#F6B8D0" font-size="10">soğuk · enfeksiyon · travma · SSS baskılayıcı · anestezi</text>
+        <g stroke="#4B525B"><line x1="350" y1="38" x2="72" y2="52"/><line x1="350" y1="38" x2="211" y2="52"/><line x1="350" y1="38" x2="350" y2="52"/><line x1="350" y1="38" x2="489" y2="52"/><line x1="350" y1="38" x2="628" y2="52"/></g>
+        <g fill="#FBE7EF" stroke="#B8185A"><rect x="5" y="52" width="134" height="40" rx="3"/><rect x="144" y="52" width="134" height="40" rx="3"/><rect x="283" y="52" width="134" height="40" rx="3"/><rect x="422" y="52" width="134" height="40" rx="3"/><rect x="561" y="52" width="134" height="40" rx="3"/></g>
+        <g text-anchor="middle" font-weight="700" fill="#B8185A"><text x="72" y="68">Hipotermi</text><text x="211" y="68">Hipoventilasyon</text><text x="350" y="68">Hiponatremi</text><text x="489" y="68">Bradikardi,</text><text x="628" y="68">Kortizol</text></g>
+        <g text-anchor="middle" font-size="10"><text x="72" y="83">23 °C’ye dek</text><text x="211" y="83">CO₂ narkozu</text><text x="350" y="83">dilüsyonel · yarısında</text><text x="489" y="83">hipotansiyon</text><text x="628" y="83">göreli yetmezlik riski</text></g>
+        <g stroke="#177A5B" marker-end="url(#o1)"><line x1="72" y1="92" x2="72" y2="108"/><line x1="211" y1="92" x2="211" y2="108"/><line x1="350" y1="92" x2="350" y2="108"/><line x1="489" y1="92" x2="489" y2="108"/><line x1="628" y1="92" x2="628" y2="108"/></g>
+        <g fill="#E4F2EC" stroke="#177A5B"><rect x="5" y="110" width="134" height="40" rx="3"/><rect x="144" y="110" width="134" height="40" rx="3"/><rect x="283" y="110" width="134" height="40" rx="3"/><rect x="422" y="110" width="134" height="40" rx="3"/><rect x="561" y="110" width="134" height="40" rx="3"/></g>
+        <g text-anchor="middle" font-size="10" fill="#0E5A42"><text x="72" y="126">Battaniye;</text><text x="72" y="140">dış ısıtma YOK</text><text x="211" y="126">Solunum desteği,</text><text x="211" y="140">kontrollü O₂</text><text x="350" y="126">Hipotonik sıvı YOK;</text><text x="350" y="140">gerekirse hipertonik</text><text x="489" y="126">İlaçlar IV</text><text x="489" y="140">(emilim öngörülemez)</text><text x="628" y="126">Hidrokortizon</text><text x="628" y="140">5–10 mg/saat</text></g>
+        <rect x="5" y="158" width="690" height="24" rx="3" fill="#1A1D21"/><text x="350" y="174" text-anchor="middle" fill="#fff">Kan alınır, tedavi sonuç beklenmeden başlar · eşlik eden enfeksiyon ateşsiz seyredebilir</text>
+      </g>
+    </svg>
+    <div class="sekil-alt"><b>Şekil 2.3.6.</b> Her bozukluğun tedavide bir karşılığı var; dış ısıtma ve hipotonik sıvı tabloyu ağırlaştırır.<sup class="k">1,2</sup></div>
   </div>
   <div class="folyo"><b>6</b><span>Endokrinoloji · Tiroid</span></div>
 </section>

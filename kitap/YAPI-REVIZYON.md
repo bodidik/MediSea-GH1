@@ -46,3 +46,37 @@ Hedef okur: endokrinoloji yandal asistanı (temel başvuru kitabı, kaynaklı).
 1. **Pilot:** Hipotiroidi bölümü (`endokrinoloji/yapi-pilot-hipotiroidi.html`) — kullanıcı onayı.
 2. Onaydan sonra kısım kısım taşıma; her bölüm taşınırken yandal turu doğrulaması aynı anda yapılır.
 3. Sayfa ve "s. N" göndermeleri betikle yeniden numaralanır; ana içindekiler yeniden üretilir.
+
+## Onay ve yürütme (20 Ara 2026)
+
+Kullanıcı pilotu gördü: "Güzel olmuş … şekilli şemalı anlatımlarla da desteklemek
+gerekli" → pilota 6 SVG şema eklendi (sayfa başına bir mekanizma şeması). Sonra:
+"Sonra devam et /loop... bana sorma, çünkü burada olmayacağım" → taşıma onaylı,
+döngü soru sormadan yürür.
+
+**Kural: her sayfa en az bir şema ya da tablo taşır; mekanizma anlatan sayfada SVG şema
+zorunlu.** Şema metni kaynaktan gelir, şekil altı yazısı kaynak numarası taşır.
+
+Yeni kitap dosyası: `endokrinoloji/yandal-kitap.html`. Eski `deneme-bolum.html`
+dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
+`node yeniden-numarala.cjs endokrinoloji/yandal-kitap.html` çalışır.
+
+| sıra | bölüm | eski sayfalar | durum |
+|---|---|---|---|
+| 1.1 | Hipofiz: fizyoloji, kitle yaklaşımı, hipopitüitarizm | K11 s.107–132 | bekliyor |
+| 1.2 | Prolaktinoma ve hiperprolaktinemi | K11 | bekliyor |
+| 1.3 | Akromegali | K11 | bekliyor |
+| 1.4 | Diabetes insipidus | K11 | bekliyor |
+| 2.1 | Tiroid testleri | s.20–22 | bekliyor |
+| 2.2 | Hipertiroidi, Graves, orbitopati, amiodaron, fırtına | s.2–18 | bekliyor |
+| 2.3 | Hipotiroidi | pilot + s.23–32 | pilot hazır; s.29–32 (LT4+LT3, koma, ensefalopati) eklenecek |
+| 2.4 | Gebelik ve tiroid | K3 s.35–44 | bekliyor |
+| 3.1 | Cushing sendromu | K4 s.45–52 | bekliyor |
+| 3.2 | Adrenal yetmezlik | K14 s.155–161 | bekliyor |
+| 3.3 | Feokromositoma ve paraganglioma | K9 s.83–94 | bekliyor |
+| 4.1 | Paratiroid ve kalsiyum | K12 s.133–144 | bekliyor |
+| 4.2 | Osteoporoz (kadın, erkek, transplantasyon) | K6 + K10 | bekliyor |
+| 6.1 | Diyabet: tanı, ilaçlar, akut komplikasyon, teknoloji | K7 + K8 + K13 | bekliyor |
+| 6.2 | Obezite | K8 + K13 | bekliyor |
+| 7.1 | MEN sendromları | K5 s.53–62 | bekliyor |
+| — | Tiroid nodülü/kanseri, primer aldosteronizm, gonad | yok | KAYNAK-EKSIK'e bak; Drive'da kaynak varsa yazılır |
