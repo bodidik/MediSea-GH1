@@ -1491,3 +1491,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.16–17 (tiroid fırtınası) TEMD ile doğrulandı: PTU ile T3 24 saatte %45 / MMI %10–15, mortalite %8–25, hidrokortizon 50–100 mg/6–8 sa, kolestiramin 4 g ×4, lityum 300 mg, Burch-Wartofsky.
 - Eklendi (s.17): propranolol dışı oral beta blokerler (atenolol 50–200, metoprolol 100–200, nadolol 40–80 mg/gün, TEMD Böl. 28). Sıradaki: s.18.
+
+## Yandal turu 12 (20 Ara 2026)
+
+- s.18 (kırk soru): s.7 ile aynı yanlış ("TEMD ATİ’yi <1000’de keser") düzeltildi → "<1000’de ATİ başlatmaz"; selenyum yanıtı TEMD’e göre "yeni başlamış hafif aktif, 2×100 µg, 6 ay" yapıldı.
+- s.19 (santral hipotiroidi) TEMD ile: TSH 5–10 olabilir (etkisiz immünoreaktif TSH), anti-TPO ve öteki hipofiz eksenleri ayırıcı — eklendi. Sıradaki: s.20.
