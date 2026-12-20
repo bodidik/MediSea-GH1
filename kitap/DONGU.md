@@ -1440,3 +1440,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Kısım 14 (s.155–161) eklendi ve boşluklar kaynaklı bloklarla dolduruldu: primer/santral karşılaştırma, bilateral kanama, gece hipoglisemisi, uyarı testi seçenekleri, izlem, KHİKY, sabah kortizolünü yanıltanlar.
 - Taşma yok; boşluk 20–52 mm (159 en boş). Sıradaki tur: 159 ve 157 kalan boşluk, sonra s.2.
 - Kaynak eksikleri KAYNAK-EKSIK.md.
+
+## Yandal turu 2 (20 Ara 2026)
+
+- s.2–3 TEMD Tiroid 2025 ile doğrulandı: beta bloker dozları (propranolol 40–120, atenolol 25–50), AİT tip 1/2 başlangıcı (3,5 ay / 30 ay), SAT T3:T4 <20 tutuyor. Eklendi: propranolol tiroid hormon direncinde önerilmez (TEMD).
+- TPP "Asya kökenli erkek" ve agranülositoz MNS <500 TEMD tiroid metninde bulunamadı; kaynağı aranacak. Sıradaki: s.4.
