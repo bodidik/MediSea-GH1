@@ -1460,3 +1460,9 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.8–9 TEMD ile: RAI sonrası gebelik 4–6 ay, gebelikte cerrahi 2. trimester, ATİ sonrası izlem aralıkları tutuyor. Eklendi: subtotal tiroidektomide nüks %8 (TEMD).
 - Not: TEMD Graves preop iyot dozu (Lugol 5–7, SSKI 1–2 damla, 10 gün) bu dosyada aynı ifadeyle bulunamadı; tiroid metni 7678. satırda fırtına dozu (SSKI 3–5, Lugol 4–8 damla) veriyor. Sayfa 8 dolu: RAI öncesi MMI 2–3 gün/PTU 7 gün kesme ve plazma değişimi (~4 seans, cerrahiyle 48 saat ara) eklenecek yer yok. Sıradaki: s.10.
+
+## Yandal turu 6 (20 Ara 2026)
+
+- s.10–11 TEMD ile doğrulandı: ATİ yan etkileri (döküntü 18–22. gün, agranülositoz <0,5×10⁹/L, %0,2–0,5, ilk 90 gün, G-CSF, 7–14 gün, mortalite %5), izlem aralıkları, iscalimab %47/%27, toksik adenom lobektomi verileri.
+- Önceki tur DÜZELTMESİ: preop Lugol 5–7 (8 mg I/damla) / SSKI 1–2 damla (50 mg I/damla), 10 gün TEMD 2622. satırda VAR; KAYNAK-EKSIK satırı silindi. Agranülositoz eşiği de TEMD’de var.
+- Eklendi: agranülositoz mortalitesi yaşlı, sepsis ve granülosit <0,1’de yüksek. Sıradaki: s.12.
