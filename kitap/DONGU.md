@@ -1466,3 +1466,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - s.10–11 TEMD ile doğrulandı: ATİ yan etkileri (döküntü 18–22. gün, agranülositoz <0,5×10⁹/L, %0,2–0,5, ilk 90 gün, G-CSF, 7–14 gün, mortalite %5), izlem aralıkları, iscalimab %47/%27, toksik adenom lobektomi verileri.
 - Önceki tur DÜZELTMESİ: preop Lugol 5–7 (8 mg I/damla) / SSKI 1–2 damla (50 mg I/damla), 10 gün TEMD 2622. satırda VAR; KAYNAK-EKSIK satırı silindi. Agranülositoz eşiği de TEMD’de var.
 - Eklendi: agranülositoz mortalitesi yaşlı, sepsis ve granülosit <0,1’de yüksek. Sıradaki: s.12.
+
+## Yandal turu 7 (20 Ara 2026)
+
+- s.12 (Graves orbitopatisi) TEMD ile doğrulandı: aktif faz 1–3 yıl, tekrar %5–10, sigara 7–8 kat, RAI sonrası ilerleme %15–37, IV MP 4,5 g protokolü, kür başına ≤8 g, IV %70–80 / oral %50–60, selenyum 2×100 µg 6 ay.
+- Eklendi: TEMD kanıt düzeyleri (4,5 g protokol yüksek, selenyum orta, tocilizumab düşük). Sıradaki: s.13 (AİT).
