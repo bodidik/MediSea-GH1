@@ -1471,3 +1471,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.12 (Graves orbitopatisi) TEMD ile doğrulandı: aktif faz 1–3 yıl, tekrar %5–10, sigara 7–8 kat, RAI sonrası ilerleme %15–37, IV MP 4,5 g protokolü, kür başına ≤8 g, IV %70–80 / oral %50–60, selenyum 2×100 µg 6 ay.
 - Eklendi: TEMD kanıt düzeyleri (4,5 g protokol yüksek, selenyum orta, tocilizumab düşük). Sıradaki: s.13 (AİT).
+
+## Yandal turu 8 (20 Ara 2026)
+
+- s.13 (AİT) UpToDate "Amiodarone and thyroid dysfunction" ile doğrulandı: MMI 30–40 mg, prednizon 30–40 (40–60), agranülositoz %1,35 (8/593), ayrılamayan olguda kombinasyon.
+- Eklendi: UpToDate öneri derecesi 2C; tip 2’de prednizona perklorat eklemek RKÇ’de yararsız. Sıradaki: s.14.
