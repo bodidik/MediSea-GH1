@@ -1506,3 +1506,9 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.23–25 (Hashimoto) TEMD ile: kadında 7–8 kat, %75 ötiroid, yılda %3–5 subklinikten aşikâra, %10 TRAb, atrofik HLA-DR3 / guatröjen DR5, Riedel’de kalın iğne ya da açık biyopsi — doğrulandı.
 - DÜZELTİLDİ (s.23, s.25): LT4 başlangıcı "yaşlı ya da KAH 12,5–25" değil; TEMD: KAH’sız >60 yaş 50 µg, KAH’ta 12,5–25 µg, 7–10 günde 12,5 µg artış. (s.23 -11,8 mm bilinen yalancı taşma, HEAD ile aynı.) Sıradaki: s.26.
+
+## Yapı revizyonu başladı (20 Ara 2026)
+
+- Kullanıcı izni: yapı tamamen değişebilir. Plan `YAPI-REVIZYON.md` (organ eksenine göre 7 kısım, 9 başlıklı bölüm şablonu, üst simge kaynak + bölüm kaynakçası).
+- Yandal döngüsü (tur 14’te, s.26’da) durduruldu; doğrulama artık bölüm taşınırken yapılıyor.
+- Pilot: `endokrinoloji/yapi-pilot-hipotiroidi.html`, 7 sayfa, kaynak: Williams Böl. 11 (Akamizu, Jonklaas), TEMD Tiroid 2025, Wang 2026. Yedi kaynaklar arası fark tablolaştırıldı. Onay bekliyor.
