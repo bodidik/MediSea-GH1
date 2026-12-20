@@ -1501,3 +1501,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.20–21 TEMD ile doğrulandı: TSH %99 NPD, makroTSH %0,6–1,6, heterofil antikor, trigliserid >700 / bilirubin >10, santral hipotiroidide TSH 5–10.
 - s.22 UpToDate (Subclinical hyperthyroidism) ile: derece 1 %65–75 (TEMD), AF meta-analizi 8711 kişi HR 1,68, 0,1–0,44’te 1,63, <0,1’de 2,54 doğrulandı. Eklendi: >60 yaşta 10 yılda kümülatif AF %28 / %16 / %11. Sıradaki: s.23.
+
+## Yandal turu 14 (20 Ara 2026)
+
+- s.23–25 (Hashimoto) TEMD ile: kadında 7–8 kat, %75 ötiroid, yılda %3–5 subklinikten aşikâra, %10 TRAb, atrofik HLA-DR3 / guatröjen DR5, Riedel’de kalın iğne ya da açık biyopsi — doğrulandı.
+- DÜZELTİLDİ (s.23, s.25): LT4 başlangıcı "yaşlı ya da KAH 12,5–25" değil; TEMD: KAH’sız >60 yaş 50 µg, KAH’ta 12,5–25 µg, 7–10 günde 12,5 µg artış. (s.23 -11,8 mm bilinen yalancı taşma, HEAD ile aynı.) Sıradaki: s.26.
