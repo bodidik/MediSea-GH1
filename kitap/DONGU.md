@@ -1445,3 +1445,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.2–3 TEMD Tiroid 2025 ile doğrulandı: beta bloker dozları (propranolol 40–120, atenolol 25–50), AİT tip 1/2 başlangıcı (3,5 ay / 30 ay), SAT T3:T4 <20 tutuyor. Eklendi: propranolol tiroid hormon direncinde önerilmez (TEMD).
 - TPP "Asya kökenli erkek" ve agranülositoz MNS <500 TEMD tiroid metninde bulunamadı; kaynağı aranacak. Sıradaki: s.4.
+
+## Yandal turu 3 (20 Ara 2026)
+
+- s.4–6: kardiyak sayılar UpToDate "Cardiovascular effects of hyperthyroidism" ile doğrulandı (debi %250, KY %6 / %94 AF, TSH baskısında AF ~3 kat). Eklendi: KY hastalarının %47’sinde LV sistolik disfonksiyon; yüksek T3’te angina/MI 2,6 kat.
+- Yaşlıda "%40’ında nabız <100" Older Adults derlemesinde yok (orada: üçte biri apatetik; anoreksi %32 vs %4, AF %35 vs %2). Kaynak aranacak. Sıradaki: s.6.

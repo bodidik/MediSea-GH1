@@ -8,3 +8,4 @@ Getirilecek kaynaklar burada birikir. Biçim: sayfa · konu · gereken kaynak. G
 | 160 | Kritik hastalıkta kortikosteroid yetmezliği, doz önerileri | Annane 2017 SCCM/ESICM CIRCI kılavuzu (Bölüm I) tam metni |
 | 156–157 | Otoimmün adrenalit genetiği (HLA, AIRE, OPS tipleri) | Williams Textbook of Endocrinology 15. baskı, adrenal korteks bölümü |
 | 3 | TPP epidemiyolojisi, agranülositoz MNS eşiği | TEMD tiroid metninde yok; UpToDate "Thyrotoxic periodic paralysis" ve "Thionamides: side effects" |
+| 4 | Yaşlıda "%40 nabız <100" | Older Adults derlemesinde yok; birincil kaynak (Trivalle 1996 ya da UpToDate "Overview of the clinical manifestations of hyperthyroidism") |
