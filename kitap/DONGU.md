@@ -1519,3 +1519,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Kaynak: Williams Böl. 7 (Melmed, Casanueva), TEMD Hipofiz 2022 (16. baskı), Christian HC Böl. 13 (anatomi). Fark tablosu 11 satır.
 - Kullanıcı yön verdi: daha ayrıntılı, daha uzun. İlk taslak 7 sayfaydı, 13’e çıktı; kural YAPI-REVIZYON’a yazıldı.
 - Hipopitüitarizm ayrı bölüm oldu (1.5). Taşma: tüm sayfalar ≥0 mm; SVG metin taşması 0 (182 metin ölçüldü); CR 0.
+
+## Yeni yapı · Bölüm 1.2 (20 Ara 2026)
+
+- `yandal-kitap.html` s.15–25: “Prolaktinoma ve hiperprolaktinemi”, 11 sayfa, 5 SVG şema (dört mekanizma, makroprolaktin/kanca, tanı akışı, direnç basamakları, gebelik takvimi).
+- Kaynak: Williams Böl. 7, TEMD Hipofiz 2022 Bölüm 1a, Endocrine Society 2011 kılavuzu (öneriler GRADE düzeyiyle, `.kd` etiketi), UpToDate “Causes of hyperprolactinemia” (Snyder, 12 Kas 2024). Fark tablosu 9 satır.
+- TEMD metnindeki “nüks %750” (cerrahi) okunamadığı için KULLANILMADI.
+- Taşma: tüm sayfalar ≥0 mm (en büyük iç boşluk 15,9 mm); SVG metin taşması 0 (15 şema, 279 metin); CR 0. 1.1 kısmı HEAD ile birebir (diff yalnız ekleme).

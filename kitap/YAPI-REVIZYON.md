@@ -66,7 +66,7 @@ dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
 | sıra | bölüm | eski sayfalar | durum |
 |---|---|---|---|
 | 1.1 | Hipofiz adenomu ve sellar kitle (kısım kapağı + 13 sayfa, 10 şema) | K11 s.107–111 | tamam (commit) |
-| 1.2 | Prolaktinoma ve hiperprolaktinemi | K11 | bekliyor |
+| 1.2 | Prolaktinoma ve hiperprolaktinemi (11 sayfa, 5 şema) | K11 | tamam (commit) |
 | 1.3 | Akromegali | K11 | bekliyor |
 | 1.4 | Diabetes insipidus | K11 | bekliyor |
 | 1.5 | Hipopitüitarizm, apopleksi, hipofizit, Sheehan | K11 s.121–128 | bekliyor |
