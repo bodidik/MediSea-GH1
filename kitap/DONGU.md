@@ -1496,3 +1496,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.18 (kırk soru): s.7 ile aynı yanlış ("TEMD ATİ’yi <1000’de keser") düzeltildi → "<1000’de ATİ başlatmaz"; selenyum yanıtı TEMD’e göre "yeni başlamış hafif aktif, 2×100 µg, 6 ay" yapıldı.
 - s.19 (santral hipotiroidi) TEMD ile: TSH 5–10 olabilir (etkisiz immünoreaktif TSH), anti-TPO ve öteki hipofiz eksenleri ayırıcı — eklendi. Sıradaki: s.20.
+
+## Yandal turu 13 (20 Ara 2026)
+
+- s.20–21 TEMD ile doğrulandı: TSH %99 NPD, makroTSH %0,6–1,6, heterofil antikor, trigliserid >700 / bilirubin >10, santral hipotiroidide TSH 5–10.
+- s.22 UpToDate (Subclinical hyperthyroidism) ile: derece 1 %65–75 (TEMD), AF meta-analizi 8711 kişi HR 1,68, 0,1–0,44’te 1,63, <0,1’de 2,54 doğrulandı. Eklendi: >60 yaşta 10 yılda kümülatif AF %28 / %16 / %11. Sıradaki: s.23.
