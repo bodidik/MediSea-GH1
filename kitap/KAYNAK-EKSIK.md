@@ -9,3 +9,4 @@ Getirilecek kaynaklar burada birikir. Biçim: sayfa · konu · gereken kaynak. G
 | 156–157 | Otoimmün adrenalit genetiği (HLA, AIRE, OPS tipleri) | Williams Textbook of Endocrinology 15. baskı, adrenal korteks bölümü |
 | 3 | TPP epidemiyolojisi, agranülositoz MNS eşiği | TEMD tiroid metninde yok; UpToDate "Thyrotoxic periodic paralysis" ve "Thionamides: side effects" |
 | 4 | Yaşlıda "%40 nabız <100" | Older Adults derlemesinde yok; birincil kaynak (Trivalle 1996 ya da UpToDate "Overview of the clinical manifestations of hyperthyroidism") |
+| 8 | Graves preop Lugol 5–7 / SSKI 1–2 damla, 10 gün | TEMD tiroid 2025 metninde bu ifade bulunamadı; ATA 2016 hipertiroidi kılavuzu tam metni |
