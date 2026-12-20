@@ -1541,3 +1541,11 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - TEMD’de tablet dozu “50–1200 mg/gün” basılmış (birim yanlışı) ve hipernatremi düzeltmesinde “yükseltilmelidir” yazıyor; ikisi de aktarılmadı, sayfada not var.
 - Derecelendirilmiş DI kılavuzu yok → KAYNAK-EKSIK.md.
 - Taşma: tüm sayfalar ≥0 mm; SVG metin taşması ve 1.4 şemalarında metin üst üste binmesi 0 (29 şema, 518 metin); CR 0; diff yalnız ekleme.
+
+## Yeni yapı · Bölüm 1.5 (20 Ara 2026)
+
+- `yandal-kitap.html` s.46–57: “Hipopitüitarizm, apopleksi, hipofizit, Sheehan”, 12 sayfa, 12 SVG şema (kayıp sırası, travma seyri, kraniyal ışın, kriz tetikleyicileri, sabah kortizolü iki eşik, GH eşikleri, yerine koyma sırası, apopleksi bulguları, apopleksi akışı, hipofizit sınıflaması, ICI sıklığı, Sheehan oluşumu).
+- Kaynak: TEMD Hipofiz 2022 Bölüm 5–7, üç UpToDate konusu (Snyder), Karaca ve Keleştimur 2025 (Pituitary), Seitz ve Ishii (apopleksi), Johannsson ve Ragnarsson Bölüm 5 (kitap adı PDF’te yok; künye bölüm/kısım/sayfa ile). Fark tablosu 15 satır.
+- TEMD iç çelişkisi: ICI hipofiziti Tablo 5.3’te ipilimumab %8–10, metinde CTLA-4 ort. %4,5 — ikisi de verildi. Glukagon GH eşiği bir yerde “μg/dl” basılmış; özetteki μg/L alındı. Karaca’nın “45,5/1 000 000” aktarımı özgün çalışmayla (100 000’de) çelişiyor; sayfada not.
+- Endocrine Society hipopitüitarizm kılavuzu ve İngiltere apopleksi kılavuzu klasörlerde yok → KAYNAK-EKSIK.md.
+- Taşma: tüm sayfalar ≥0 mm (en boş 30,8 mm); SVG 12 şema / 145 metin / 0 sorun; CR 0; diff yalnız ekleme.
