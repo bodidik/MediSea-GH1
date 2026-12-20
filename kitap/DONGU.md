@@ -1512,3 +1512,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Kullanıcı izni: yapı tamamen değişebilir. Plan `YAPI-REVIZYON.md` (organ eksenine göre 7 kısım, 9 başlıklı bölüm şablonu, üst simge kaynak + bölüm kaynakçası).
 - Yandal döngüsü (tur 14’te, s.26’da) durduruldu; doğrulama artık bölüm taşınırken yapılıyor.
 - Pilot: `endokrinoloji/yapi-pilot-hipotiroidi.html`, 7 sayfa, kaynak: Williams Böl. 11 (Akamizu, Jonklaas), TEMD Tiroid 2025, Wang 2026. Yedi kaynaklar arası fark tablolaştırıldı. Onay bekliyor.
+
+## Yeni yapı · Bölüm 1.1 (20 Ara 2026)
+
+- `yandal-kitap.html`: Kısım 1 kapağı + Bölüm 1.1 “Hipofiz adenomu ve sellar kitle”, 13 sayfa, 10 SVG şema (soy ağacı, GSP/USP8, bitemporal hemianopi, Knosp, insidentaloma akışı, sap etkisi, AVP üç evre, ışın serileri, kraniyofarenjiyom alt tipleri, ameliyat sonrası takvim).
+- Kaynak: Williams Böl. 7 (Melmed, Casanueva), TEMD Hipofiz 2022 (16. baskı), Christian HC Böl. 13 (anatomi). Fark tablosu 11 satır.
+- Kullanıcı yön verdi: daha ayrıntılı, daha uzun. İlk taslak 7 sayfaydı, 13’e çıktı; kural YAPI-REVIZYON’a yazıldı.
+- Hipopitüitarizm ayrı bölüm oldu (1.5). Taşma: tüm sayfalar ≥0 mm; SVG metin taşması 0 (182 metin ölçüldü); CR 0.

@@ -54,6 +54,8 @@ gerekli" → pilota 6 SVG şema eklendi (sayfa başına bir mekanizma şeması).
 "Sonra devam et /loop... bana sorma, çünkü burada olmayacağım" → taşıma onaylı,
 döngü soru sormadan yürür.
 
+**Kural (kullanıcı, 20 Ara): "Konuları daha detaylı verelim, biraz daha uzun ve değerli bilgiler sığdıralım."** Sayfada boşluk bırakma (o.tmp.cjs’de ~30 mm üstü boşluk = eklenecek kaynaklı bilgi); bölüm uzunluğunu konu belirler, sayfa sayısı değil. Ölçü: 1.1 kapak + 13 sayfa. Kaynaktaki sayısal seri verisi (hasta sayısı, oran, izlem süresi) metne girer.
+
 **Kural: her sayfa en az bir şema ya da tablo taşır; mekanizma anlatan sayfada SVG şema
 zorunlu.** Şema metni kaynaktan gelir, şekil altı yazısı kaynak numarası taşır.
 
@@ -63,10 +65,11 @@ dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
 
 | sıra | bölüm | eski sayfalar | durum |
 |---|---|---|---|
-| 1.1 | Hipofiz: fizyoloji, kitle yaklaşımı, hipopitüitarizm | K11 s.107–132 | bekliyor |
+| 1.1 | Hipofiz adenomu ve sellar kitle (kısım kapağı + 13 sayfa, 10 şema) | K11 s.107–111 | tamam (commit) |
 | 1.2 | Prolaktinoma ve hiperprolaktinemi | K11 | bekliyor |
 | 1.3 | Akromegali | K11 | bekliyor |
 | 1.4 | Diabetes insipidus | K11 | bekliyor |
+| 1.5 | Hipopitüitarizm, apopleksi, hipofizit, Sheehan | K11 s.121–128 | bekliyor |
 | 2.1 | Tiroid testleri | s.20–22 | bekliyor |
 | 2.2 | Hipertiroidi, Graves, orbitopati, amiodaron, fırtına | s.2–18 | bekliyor |
 | 2.3 | Hipotiroidi | pilot + s.23–32 | pilot hazır; s.29–32 (LT4+LT3, koma, ensefalopati) eklenecek |
