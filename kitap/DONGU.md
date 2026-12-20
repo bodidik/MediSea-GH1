@@ -1575,3 +1575,11 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Pilot şemalarında getBBox ölçümü üç çakışma buldu (Şekil 2.3.1, 2.3.2, 2.3.3); satır aralıkları açıldı.
 - Farklar: santral hipotiroidi sıklığı ve sT4 hedefi (UpToDate ↔ ATA), yaşlıda TSH üst sınırı (TEMD ↔ yaş/10), subakutta kalıcı hipotiroidi (<%10 ↔ %15) ve prednizon azaltma, ağrısızda LT4 kesme, İKİ’de tiroidit sıklığı (Mao ↔ TEMD).
 - Taşma: hepsi ≥0 mm (en boş s.90, 26 mm); SVG 14 şema / 186 metin / 0 sorun; CR 0; diff yalnız ekleme (881+).
+
+## Yeni yapı · Bölüm 2.4 (20 Ara 2026)
+
+- `yandal-kitap.html` s.98–107: “Gebelik ve tiroid”, 10 sayfa, 9 SVG şema: fizyoloji (hCG, TBG, iyot, fetüs), testler ve tarama, hipotiroidi sonuçları, LT4 kararı (ATA öneri 29 matrisi), LT4 alan kadında doz artışı, hCG aracılı tirotoksikoz ile Graves ayrımı, antitiroid ilaç ve teratojenite, fetüs-yenidoğan ve TRAb takvimi, doğum sonrası tiroidit ve emzirme.
+- Kaynak: TEMD 2025 Böl. 26–27; ATA 2017 (Alexander, 97 öneri okundu); UpToDate (Ross: genel bakış, gebelikte hipotiroidi; Burman: doğum sonrası tiroidit); Salmeen ve Patzek (Maternal-Fetal and Neonatal Endocrinology Böl. 4, 19); Nguyen-Mestman (Endocrine Emergencies Böl. 23); Andersen 2026; Lee-Pearce 2021.
+- Eski kitaptan taşınmayan: “fetal tiroid 10–12. hafta” (kaynak 16–18. hafta diyor), sayfa 41’deki nodül/emzirme özetleri (nodül bu bölüme alınmadı).
+- Farklar (14 satır): TSH üst sınırı TEMD 2,5/3,0 ↔ ATA 4,0; 16. haftadan sonra ilaç (ATA öneri yok ↔ TEMD MMI); izlem aralıkları; 3. trimesterde ilaç kesme %20–30 ↔ %40; doğum sonrası tiroiditte LT4 kesme 12 ↔ 6–12 ay; emzirmede iyot 250 ↔ 290; depresyonda tarama.
+- Taşma: hepsi ≥0 mm (en boş s.101, 13,7 mm); SVG 9 şema / 102 metin / 0 sorun; CR 0.
