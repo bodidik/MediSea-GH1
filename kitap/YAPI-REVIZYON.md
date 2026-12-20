@@ -71,7 +71,7 @@ dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
 | 1.4 | Diabetes insipidus (10 sayfa, 8 şema) | K11 | tamam (commit) |
 | 1.5 | Hipopitüitarizm, apopleksi, hipofizit, Sheehan (12 sayfa, 12 şema) | K11 s.121–128 | tamam (commit) |
 | 2.1 | Kısım 2 kapağı + tiroid testleri ve yorumu (8 sayfa, 8 şema) | s.20–22 | tamam (commit) |
-| 2.2 | Hipertiroidi, Graves, orbitopati, amiodaron, fırtına | s.2–18 | bekliyor |
+| 2.2 | Hipertiroidi, Graves, orbitopati, amiodaron, fırtına (16 sayfa, 16 şema) | s.2–18 | tamam (commit) |
 | 2.3 | Hipotiroidi | pilot + s.23–32 | pilot hazır; s.29–32 (LT4+LT3, koma, ensefalopati) eklenecek |
 | 2.4 | Gebelik ve tiroid | K3 s.35–44 | bekliyor |
 | 3.1 | Cushing sendromu | K4 s.45–52 | bekliyor |

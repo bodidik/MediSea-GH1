@@ -1557,3 +1557,12 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Farklar: yaşa göre TSH (TEMD evet ↔ Devaraj gerekmez), biyotin bekleme (2 gün ↔ 48–72 saat), T4 bağlanma dağılımı (TBG %60–75 ↔ %75), erişkin TSH aralığı (0,35–4,5 ↔ ~0,5–4,5).
 - UpToDate metinlerindeki Kiril/Yunan benzer harfler aramadan önce Latin’e çevrildi (scratchpad norm.cjs).
 - Taşma: tüm sayfalar ≥0 mm (en boş 32,2 mm); SVG 8 şema / 93 metin / 0 sorun; CR 0; diff yalnız ekleme (443+).
+
+## Yeni yapı · Bölüm 2.2 (20 Ara 2026)
+
+- `yandal-kitap.html` s.67–82: “Hipertiroidi ve tirotoksikoz”, 16 sayfa, 16 SVG şema (RAIU’ya göre nedenler, Graves patogenezi, adrenerjik/hormon bulguları, tanı akışı, TRAb seyrine göre remisyon, yan etki zamanı, ateş-boğaz ağrısı akışı, radyoiyot zaman çizelgesi, tiroidektomi çevresi, toksik adenomda RAI sonrası hipotiroidi, subklinik tedavi kararı, tip 1/2 AİT, EUGOGO şiddeti, orbitopati seyri, IGF-1R antikoru çalışmaları, fırtınada dört hedef).
+- Kaynak: TEMD Tiroid 2025 Böl. 9, 10, 11, 28; Williams 15. baskı Böl. 10 (Hollenberg ve ark.); ATA 2016 (Downloads); UpToDate: patogenez, tiyonamid, radyoiyot, amiodaron, göz hastalığı tedavi ve tanı, fırtına, hipertiroidi tanısı, subklinik hipertiroidi.
+- TEMD iç çelişkisi: fırtına dozları Böl. 9 (PTU 600–1500 mg/gün, MMI 80–120, iyot 30 dk sonra, SSKI 50 mg/damla, Lugol 8 mg) ile Böl. 28 (PTU 200–400 mg 6–8 saatte, MMI 20–25 mg 6 saatte, iyot 1 saat sonra, SSKI 37,5 mg, Lugol 6,25 mg) farklı — şekil Böl. 28’i izledi, ikisi de fark tablosunda.
+- Öteki farklar: remisyon oranı, fırtına ölüm oranı ve hidrokortizon dozu, emzirmeden sonra radyoiyot (6 ↔ 6–12 hafta), GO insidansı, orta-ağır GO’da ilk basamak (IV metilprednizolon ↔ IGF-1R antikoru ya da glukokortikoid). Gebelik ve tiroid 2.4’e bırakıldı.
+- İlk eklemede 50–100 mm boşluk vardı; Williams sınıflaması/klinik, UpToDate tanı ve subklinik konuları, ATA cerrahi önerileriyle dolduruldu, taşan beş sayfa kısaltıldı.
+- Taşma: tüm sayfalar ≥0 mm (en boş s.75, 31 mm); SVG 16 şema / 186 metin / 0 sorun; CR 0; diff yalnız ekleme (755+).
