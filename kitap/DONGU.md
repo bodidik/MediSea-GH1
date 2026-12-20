@@ -1566,3 +1566,12 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Öteki farklar: remisyon oranı, fırtına ölüm oranı ve hidrokortizon dozu, emzirmeden sonra radyoiyot (6 ↔ 6–12 hafta), GO insidansı, orta-ağır GO’da ilk basamak (IV metilprednizolon ↔ IGF-1R antikoru ya da glukokortikoid). Gebelik ve tiroid 2.4’e bırakıldı.
 - İlk eklemede 50–100 mm boşluk vardı; Williams sınıflaması/klinik, UpToDate tanı ve subklinik konuları, ATA cerrahi önerileriyle dolduruldu, taşan beş sayfa kısaltıldı.
 - Taşma: tüm sayfalar ≥0 mm (en boş s.75, 31 mm); SVG 16 şema / 186 metin / 0 sorun; CR 0; diff yalnız ekleme (755+).
+
+## Yeni yapı · Bölüm 2.3 (20 Ara 2026)
+
+- `yandal-kitap.html` s.83–97: “Hipotiroidi”, 15 sayfa, 14 SVG şema. Pilotun (yapi-pilot-hipotiroidi.html) altı sayfası alındı, sekiz yeni sayfa eklendi: organ bulguları, santral hipotiroidi, LT4+LT3, yaşlıda subklinik ve koma izlemi, Hashimoto ensefalopatisi, subakut tiroidit, ağrısız/Riedel/öteki tiroiditler, İKİ ve TKİ.
+- Kaynak: Williams Böl. 11 (Akamizu, Jonklaas); TEMD 2025 Böl. 7, 8, 22, 24, 29; Wang 2026; ATA 2014 (Jonklaas, Downloads); UpToDate: santral hipotiroidi, Hashimoto ensefalopatisi, subakut ve ağrısız tiroidit; Kalra 2025; Xu 2025; Tuesta-Nole 2026; Mao 2025; Harrison 22. baskı Böl. 395.
+- Eski kitaptan kaynağı klasörde olmayan bilgiler taşınmadı: miksödem psikozunda antipsikotik süresi ve IV/oral karşılaştırması, Asher 1949, alfa-enolaz oranları, tiroidektomi çalışması (Guldvog), ETA dozları (Kalra aktarımıyla verildi).
+- Pilot şemalarında getBBox ölçümü üç çakışma buldu (Şekil 2.3.1, 2.3.2, 2.3.3); satır aralıkları açıldı.
+- Farklar: santral hipotiroidi sıklığı ve sT4 hedefi (UpToDate ↔ ATA), yaşlıda TSH üst sınırı (TEMD ↔ yaş/10), subakutta kalıcı hipotiroidi (<%10 ↔ %15) ve prednizon azaltma, ağrısızda LT4 kesme, İKİ’de tiroidit sıklığı (Mao ↔ TEMD).
+- Taşma: hepsi ≥0 mm (en boş s.90, 26 mm); SVG 14 şema / 186 metin / 0 sorun; CR 0; diff yalnız ekleme (881+).
