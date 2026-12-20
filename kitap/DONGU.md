@@ -1481,3 +1481,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.14 TEMD ile doğrulandı: amiodaron %37 iyot, 200 mg’da 75 mg, AİT %6/%10, ort. 720. gün (225–1145), perklorat 4×250 mg, tip 2 prednizolon 30–40 mg 2–4 hf sonra 2–3 ayda azaltma.
 - Eklendi: kaynaklar arası fark (UpToDate tam doz 1–2 ay). Sıradaki: s.15.
+
+## Yandal turu 10 (20 Ara 2026)
+
+- s.15 TEMD ile doğrulandı: gebede iyot 250 µg/gün, hCG zirvesi 10–12. hf, düzelme 14–18. hf, gestasyonelde ATİ yok.
+- Eklendi: birkaç haftadan uzun ya da 1. trimester sonrası süren aşikâr tablo hCG aracılı sayılmaz (TEMD). s.15’teki "%40 sinüs taşikardisi yok" s.4 ile aynı kaynak boşluğu (KAYNAK-EKSIK). Sıradaki: s.16 (fırtına).
