@@ -1486,3 +1486,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.15 TEMD ile doğrulandı: gebede iyot 250 µg/gün, hCG zirvesi 10–12. hf, düzelme 14–18. hf, gestasyonelde ATİ yok.
 - Eklendi: birkaç haftadan uzun ya da 1. trimester sonrası süren aşikâr tablo hCG aracılı sayılmaz (TEMD). s.15’teki "%40 sinüs taşikardisi yok" s.4 ile aynı kaynak boşluğu (KAYNAK-EKSIK). Sıradaki: s.16 (fırtına).
+
+## Yandal turu 11 (20 Ara 2026)
+
+- s.16–17 (tiroid fırtınası) TEMD ile doğrulandı: PTU ile T3 24 saatte %45 / MMI %10–15, mortalite %8–25, hidrokortizon 50–100 mg/6–8 sa, kolestiramin 4 g ×4, lityum 300 mg, Burch-Wartofsky.
+- Eklendi (s.17): propranolol dışı oral beta blokerler (atenolol 50–200, metoprolol 100–200, nadolol 40–80 mg/gün, TEMD Böl. 28). Sıradaki: s.18.
