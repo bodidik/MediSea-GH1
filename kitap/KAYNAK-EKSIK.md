@@ -10,3 +10,4 @@ Getirilecek kaynaklar burada birikir. Biçim: sayfa · konu · gereken kaynak. G
 | 3 | TPP epidemiyolojisi (Asya kökenli erkek) | TEMD tiroid metninde yok; UpToDate "Thyrotoxic periodic paralysis" |
 | 4 | Yaşlıda "%40 nabız <100" | Older Adults derlemesinde yok; birincil kaynak (Trivalle 1996 ya da UpToDate "Overview of the clinical manifestations of hyperthyroidism") |
 | yandal 1.3 | Akromegali önerilerinde kanıt düzeyi | Katznelson 2014 Endocrine Society akromegali kılavuzu ya da Pituitary Society/Acromegaly Consensus tam metni (Drive ve İndirilenler’de yok) |
+| yandal 1.4 | Diabetes insipidus önerilerinde kanıt düzeyi; hastane içi güvenli bakım | Society for Endocrinology hastane içi AVP eksikliği (santral DI) rehberi ve Christ-Crain ve ark. 2019 Nat Rev Dis Primers “Diabetes insipidus” tam metni; AVP eksikliği/direnci adlandırma uzlaşı bildirgesi (Drive ve İndirilenler’de yok) |

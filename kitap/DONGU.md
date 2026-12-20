@@ -1533,3 +1533,11 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Kaynak: Williams Böl. 7, TEMD Hipofiz 2022 Bölüm 1b, UpToDate (Melmed, Katznelson) “Causes and clinical manifestations” (20 Mar 2026), “Treatment” ve “Diagnosis” (17 Kas 2025). Fark tablosu 15 satır.
 - Derecelendirilmiş akromegali kılavuzu klasörde yok → KAYNAK-EKSIK.md.
 - Taşma: tüm sayfalar ≥0 mm (o.tmp, 1280 px); SVG metin taşması 0 (21 şema, 384 metin); CR 0; diff yalnız ekleme.
+
+## Yeni yapı · Bölüm 1.4 (20 Ara 2026)
+
+- `yandal-kitap.html` s.36–45: “Diabetes insipidus (AVP eksikliği ve direnci)”, 10 sayfa, 8 SVG şema (AVP yolu ve üç kırılma noktası, 1571 hastalık ameliyat sonrası seri, trifazik yanıt, AVP direncinin hücre şeması, tanı algoritması, susuzluk testi örüntüleri, yönteme göre doğruluk, desmopressinde sodyum).
+- Kaynak: Williams Böl. 8 (Christ-Crain, Thompson, Verbalis), TEMD Hipofiz 2022 Bölüm 8, dört UpToDate konusu (Bichet, Verbalis). Fark tablosu 14 satır.
+- TEMD’de tablet dozu “50–1200 mg/gün” basılmış (birim yanlışı) ve hipernatremi düzeltmesinde “yükseltilmelidir” yazıyor; ikisi de aktarılmadı, sayfada not var.
+- Derecelendirilmiş DI kılavuzu yok → KAYNAK-EKSIK.md.
+- Taşma: tüm sayfalar ≥0 mm; SVG metin taşması ve 1.4 şemalarında metin üst üste binmesi 0 (29 şema, 518 metin); CR 0; diff yalnız ekleme.
