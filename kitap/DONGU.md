@@ -1476,3 +1476,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 
 - s.13 (AİT) UpToDate "Amiodarone and thyroid dysfunction" ile doğrulandı: MMI 30–40 mg, prednizon 30–40 (40–60), agranülositoz %1,35 (8/593), ayrılamayan olguda kombinasyon.
 - Eklendi: UpToDate öneri derecesi 2C; tip 2’de prednizona perklorat eklemek RKÇ’de yararsız. Sıradaki: s.14.
+
+## Yandal turu 9 (20 Ara 2026)
+
+- s.14 TEMD ile doğrulandı: amiodaron %37 iyot, 200 mg’da 75 mg, AİT %6/%10, ort. 720. gün (225–1145), perklorat 4×250 mg, tip 2 prednizolon 30–40 mg 2–4 hf sonra 2–3 ayda azaltma.
+- Eklendi: kaynaklar arası fark (UpToDate tam doz 1–2 ay). Sıradaki: s.15.
