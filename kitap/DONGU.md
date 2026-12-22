@@ -1597,3 +1597,11 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - `yandal-kitap.html` s.122–132: “Adrenal yetmezlik”, 11 sayfa, 10 SVG şema. Kaynak: TEMD Adrenal 2025 (Böl. 8, 9.4–9.5), Williams Böl. 13, UpToDate (Nieman, 7 konu), ClinicalKey klinik özeti (Herrera Chancay, Hamidi), ESE/ES 2024 GK’ye bağlı yetmezlik kılavuzu, Lundholm 2024 CCJM.
 - Farklar 10 satır. Taşma ≥0 mm; SVG 111 metin / 0 sorun; CR 0.
 - Kullanıcı isteğiyle (21 Ara) döngü bu bölümden sonra DURDURULDU. Bekleyen: 3.3, 4.1, 4.2, 6.1, 6.2, 7.1 ve içindekiler sayfası.
+
+## Yeni yapı · Bölüm 3.3 (22 Ara 2026)
+
+- Kullanıcı isteğiyle işe yeniden başlandı; döngü kurulu değil, bu turda yalnız 3.3 yazıldı.
+- `yandal-kitap.html` s.133–146: “Feokromositoma ve paraganglioma”, 14 sayfa, 13 SVG şema. Kaynak: TEMD Adrenal 2025 (Böl. 4, 11.4), Williams Böl. 14 (Young), UpToDate (Young; Kebebew, 3 konu), Nazari-Pacak, Akula, Goemann-Maia, Kaplan 2024 (SDHA), Wang 2023 (α blokaj metaanalizi), Dhanasekar 2022.
+- Metindeki her sayı, atıf verilen kaynağın metninde betikle arandı; bulunmayan yok. Bu arama bağlamı sınamaz, önemli iddialar ayrıca okundu.
+- Farklar 12 satır. Taşma ≥0 mm (en boş s.133, 27,8 mm); SVG 188 metin / 0 sorun; CR 0.
+- Bekleyen: 4.1, 4.2, 6.1, 6.2, 7.1 ve içindekiler sayfası.
