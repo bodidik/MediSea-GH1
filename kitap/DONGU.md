@@ -1619,3 +1619,11 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Metin, yan tablo, şema ve doz tablolarındaki sayılar atıf verilen kaynakta betikle arandı; bulunamayan üç atıf doğru kaynağa taşındı. TEMD ve Williams uzun olduğundan bu arama onlarda zayıftır.
 - Farklar 20 satır, eşik 6 satır, doz 12 satır. Taşma yok (en dar s.204, 0,5 mm); en boş sayfa kaynakça (s.208, 82 mm). SVG 330 metin / 0 sorun; CR 0.
 - Bekleyen: 6.1, 6.2, 7.1 ve içindekiler sayfası.
+
+## Yeni yapı · Bölüm 6.1 (22 Ara 2026)
+
+- `yandal-kitap.html` s.209–265: Kısım 6 kapağı ve “Diyabet”, 57 sayfa, 54 SVG şema. Kaynak: TEMD Diyabet 2026 (ana kaynak), Davidson 25. baskı Böl. 21, UpToDate (4 konu), KDIGO 2024, De 2025 (finerenon), Endokrin Aciller 2024, Colombijn 2026.
+- Sayılar atıf verilen kaynakta betikle arandı; TEMD çok uzun olduğundan arama onda zayıftır, doz ve eşikler ayrıca metinden okundu. Kaynakta karşılığı bulunmayan cümleler çıkarıldı.
+- Farklar 19 satır, eşik 6, acil doz 8. Taşma yok (en dar s.237, 0,7 mm); en boş sayfa kaynakça (s.265). SVG taşması 0; CR 0.
+- YENİ ÖLÇÜM: kenar sütunundaki üç-dört sütunlu tablolar sağa taşabiliyor (`o.tmp.cjs` yalnız düşey ölçer). 6.1’de 0. Eski bölümlerde 20 sayfada var (en çok s.95, 22,6 mm; 128, 93, 140, 117, 103, 135, 123…): DÜZELTİLMEDİ.
+- Bekleyen: 6.2, 7.1 ve içindekiler sayfası.
