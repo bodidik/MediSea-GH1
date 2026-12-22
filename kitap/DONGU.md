@@ -1627,3 +1627,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Farklar 19 satır, eşik 6, acil doz 8. Taşma yok (en dar s.237, 0,7 mm); en boş sayfa kaynakça (s.265). SVG taşması 0; CR 0.
 - YENİ ÖLÇÜM: kenar sütunundaki üç-dört sütunlu tablolar sağa taşabiliyor (`o.tmp.cjs` yalnız düşey ölçer). 6.1’de 0. Eski bölümlerde 23 sayfadaki kenar tabloları aynı gün düzeltildi (`table.tb.dar`: 7,2 pt, dar hücre; s.95 ve 128 iki sütuna çevrildi, s.15 heceleme). Bütün kitap: 354 tablo, yatay taşma 0. Yeni bölümde üç ve daha çok sütunlu kenar tablosuna `dar` ver, yatayı ayrıca ölç.
 - Bekleyen: 6.2, 7.1 ve içindekiler sayfası.
+
+## Yeni yapı · Bölüm 6.2 (22 Ara 2026)
+
+- `yandal-kitap.html` s.266–308: “Obezite”, 43 sayfa, 41 SVG şema. Kaynak: TEMD Obezite 2024 (ana kaynak), TEMD Diyabet 2026 Böl. 9, ESPEN/UEG 2023, Dulloo 2025, Sudduth 2022, Lomeli 2024, Forner-Cordero 2021, ACC/AHA dislipidemi 2026.
+- Sayılar atıf verilen kaynakta betikle arandı (642 metin, 136 tablo-şema parçası); açıkta kalanlar yalnız yuvarlama ve örnek hesap. TEMD uzun olduğundan arama onda zayıftır.
+- Farklar 14 satır, eşik 12, doz 7, ilk yıl akışı 5. Taşma yok (en dar s.289, 1,6 mm); en boş sayfa kaynakça (s.308, 34 mm). SVG 470 metin / 0 sorun; bütün kitapta yatay taşma 0; CR 0.
+- Bekleyen: 7.1 ve içindekiler sayfası.
