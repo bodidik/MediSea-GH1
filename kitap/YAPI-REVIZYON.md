@@ -78,7 +78,7 @@ dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
 | 3.2 | Adrenal yetmezlik: sınıflama, otoimmün adrenalit, öteki nedenler, klinik, kriz, tanı, etiyoloji, replasman, stres dozu, GK’ye bağlı yetmezlik (11 sayfa, 10 şema) | K14 s.155–161 | tamam (commit) |
 | 3.3 | Feokromositoma ve paraganglioma: sınıflama, katekolamin biyokimyası, moleküler kümeler, sendromlar, genetik izlem, klinik, biyokimya, görüntüleme, hazırlık, cerrahi ve kriz, metastatik hastalık, gebelik (14 sayfa, 13 şema) | K9 s.83–94 | tamam (commit) |
 | 4.1 | Kısım 4 kapağı + Paratiroid ve kalsiyum: fizyoloji, hiperkalsemi, PHPT (patogenez, kalıtsal, klinik, tanı, normokalsemik, ameliyat, lokalizasyon, cerrahi, ilaç), FHH/ADH, ağır hiperkalsemi, karsinom, SHPT, aç kemik, hipokalsemi, hipoparatiroidi, PHP, gebelik (25 sayfa, 22 şema) | K12 s.133–144 | tamam (commit) |
-| 4.2 | Osteoporoz (kadın, erkek, transplantasyon) | K6 + K10 | bekliyor |
+| 4.2 | Osteoporoz: tanım, patogenez, klinik, tanı, DXA, tarama, FRAX, ikincil nedenler, belirteçler, genel önlemler, ilaçlar (bisfosfonat, denosumab, PTH analogları, romosozumab, SERM, hormon), sıralı tedavi, izlem, vertebra ve kalça kırığı, erkek, glukokortikoid, premenopoz, KBH, organ nakli, aromataz inhibitörü (37 sayfa, 34 şema) | K6 + K10 | tamam (commit) |
 | 6.1 | Diyabet: tanı, ilaçlar, akut komplikasyon, teknoloji | K7 + K8 + K13 | bekliyor |
 | 6.2 | Obezite | K8 + K13 | bekliyor |
 | 7.1 | MEN sendromları | K5 s.53–62 | bekliyor |

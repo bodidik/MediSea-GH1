@@ -1612,3 +1612,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Metindeki her sayı atıf verilen kaynakta betikle arandı; bulunmayan yok. TEMD kitabı uzun olduğu için bu arama orada zayıftır; karşılığı bulunamayan cümleler çıkarıldı.
 - Farklar 14 satır, ayrıca 15 satırlık eşik ve doz tablosu. Taşma yok; en boş sayfa kaynakça (s.171, 60 mm). SVG metni kutudan taşmıyor; CR 0.
 - Bekleyen: 4.2, 6.1, 6.2, 7.1 ve içindekiler sayfası.
+
+## Yeni yapı · Bölüm 4.2 (22 Ara 2026)
+
+- `yandal-kitap.html` s.172–208: “Osteoporoz”, 37 sayfa, 34 SVG şema. Kaynak: TEMD Osteoporoz 2025 (Öz Gül, ed.), Williams 29. baskı (De Paula ve ark.), UpToDate (24 konu), Lopez 2025 (aromataz inhibitörü).
+- Metin, yan tablo, şema ve doz tablolarındaki sayılar atıf verilen kaynakta betikle arandı; bulunamayan üç atıf doğru kaynağa taşındı. TEMD ve Williams uzun olduğundan bu arama onlarda zayıftır.
+- Farklar 20 satır, eşik 6 satır, doz 12 satır. Taşma yok (en dar s.204, 0,5 mm); en boş sayfa kaynakça (s.208, 82 mm). SVG 330 metin / 0 sorun; CR 0.
+- Bekleyen: 6.1, 6.2, 7.1 ve içindekiler sayfası.
