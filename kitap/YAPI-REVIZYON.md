@@ -77,7 +77,7 @@ dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
 | 3.1 | Kısım 3 kapağı + Cushing sendromu: sınıflama, patogenez, klinik, tanı, cerrahi, ikinci basamak, ilaçlar, ağır tablo, gebelik, hafif otonom kortizol (14 sayfa, 12 şema) | K4 s.45–52 | tamam (commit) |
 | 3.2 | Adrenal yetmezlik: sınıflama, otoimmün adrenalit, öteki nedenler, klinik, kriz, tanı, etiyoloji, replasman, stres dozu, GK’ye bağlı yetmezlik (11 sayfa, 10 şema) | K14 s.155–161 | tamam (commit) |
 | 3.3 | Feokromositoma ve paraganglioma: sınıflama, katekolamin biyokimyası, moleküler kümeler, sendromlar, genetik izlem, klinik, biyokimya, görüntüleme, hazırlık, cerrahi ve kriz, metastatik hastalık, gebelik (14 sayfa, 13 şema) | K9 s.83–94 | tamam (commit) |
-| 4.1 | Paratiroid ve kalsiyum | K12 s.133–144 | bekliyor |
+| 4.1 | Kısım 4 kapağı + Paratiroid ve kalsiyum: fizyoloji, hiperkalsemi, PHPT (patogenez, kalıtsal, klinik, tanı, normokalsemik, ameliyat, lokalizasyon, cerrahi, ilaç), FHH/ADH, ağır hiperkalsemi, karsinom, SHPT, aç kemik, hipokalsemi, hipoparatiroidi, PHP, gebelik (25 sayfa, 22 şema) | K12 s.133–144 | tamam (commit) |
 | 4.2 | Osteoporoz (kadın, erkek, transplantasyon) | K6 + K10 | bekliyor |
 | 6.1 | Diyabet: tanı, ilaçlar, akut komplikasyon, teknoloji | K7 + K8 + K13 | bekliyor |
 | 6.2 | Obezite | K8 + K13 | bekliyor |

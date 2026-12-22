@@ -1605,3 +1605,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Metindeki her sayı, atıf verilen kaynağın metninde betikle arandı; bulunmayan yok. Bu arama bağlamı sınamaz, önemli iddialar ayrıca okundu.
 - Farklar 12 satır. Taşma ≥0 mm (en boş s.133, 27,8 mm); SVG 188 metin / 0 sorun; CR 0.
 - Bekleyen: 4.1, 4.2, 6.1, 6.2, 7.1 ve içindekiler sayfası.
+
+## Yeni yapı · Bölüm 4.1 (22 Ara 2026)
+
+- `yandal-kitap.html` s.147–171: Kısım 4 kapağı ve “Paratiroid ve kalsiyum”, 25 sayfa, 22 SVG şema. Kaynak: TEMD Paratiroid Hastalıkları 2023 (Çakır, ed.), UpToDate (13 konu), Cetani 2026, Balachandra 2024, Gheorghe 2024.
+- Metindeki her sayı atıf verilen kaynakta betikle arandı; bulunmayan yok. TEMD kitabı uzun olduğu için bu arama orada zayıftır; karşılığı bulunamayan cümleler çıkarıldı.
+- Farklar 14 satır, ayrıca 15 satırlık eşik ve doz tablosu. Taşma yok; en boş sayfa kaynakça (s.171, 60 mm). SVG metni kutudan taşmıyor; CR 0.
+- Bekleyen: 4.2, 6.1, 6.2, 7.1 ve içindekiler sayfası.
