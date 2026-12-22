@@ -1634,3 +1634,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Sayılar atıf verilen kaynakta betikle arandı (642 metin, 136 tablo-şema parçası); açıkta kalanlar yalnız yuvarlama ve örnek hesap. TEMD uzun olduğundan arama onda zayıftır.
 - Farklar 13 satır, eşik 12, doz 7, ilk yıl akışı 5. Taşma yok (en dar s.289, 1,6 mm); en boş sayfa kaynakça (s.308, 34 mm). SVG 470 metin / 0 sorun; bütün kitapta yatay taşma 0; CR 0.
 - Bekleyen: 7.1 ve içindekiler sayfası.
+
+## Yeni yapı · Bölüm 7.1 (22 Ara 2026)
+
+- `yandal-kitap.html` s.309–353: Kısım 7 kapağı ve “MEN sendromları”, 45 sayfa, 41 SVG şema. Kaynak: UpToDate (10 konu), 2025 MEN1 kılavuzu karşılaştırması (Papalou), English 2025 meta-analizi, Manoharan 2024, TEMD Tiroid 2025 Böl. 18, Endocrine Secrets Böl. 60 ve özgün derlemeler.
+- Sayılar atıf verilen kaynakta betikle arandı (yaklaşık 700 metin, 160 tablo-şema parçası); açıkta kalanlar yazıyla geçen oranlar ve künye sayıları. Sayı araması yorumu denetlemez; kaynakta karşılığı bulunmayan birkaç cümle elle çıkarıldı.
+- Farklar 15 satır, eşik 9, doz 9. Düşey ve yatay taşma yok; SVG yazısı kutusundan taşmıyor; CR 0.
+- Tablodaki bütün bölümler tamam. Bekleyen: içindekiler sayfası.
