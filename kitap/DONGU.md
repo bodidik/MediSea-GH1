@@ -1641,3 +1641,10 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Sayılar atıf verilen kaynakta betikle arandı (yaklaşık 700 metin, 160 tablo-şema parçası); açıkta kalanlar yazıyla geçen oranlar ve künye sayıları. Sayı araması yorumu denetlemez; kaynakta karşılığı bulunmayan birkaç cümle elle çıkarıldı.
 - Farklar 15 satır, eşik 9, doz 9. Düşey ve yatay taşma yok; SVG yazısı kutusundan taşmıyor; CR 0.
 - Tablodaki bütün bölümler tamam. Bekleyen: içindekiler sayfası.
+
+## Yeni yapı · İçindekiler (22 Ara 2026)
+
+- `yandal-kitap.html` s.1–2: içindekiler, acil durum dizini ve kaynaklar arası fark dizini. Bütün sayfalar 2 ilerledi (355 sayfa); yukarıdaki kayıtlardaki sayfa numaraları ESKİ, +2 ekle. İki sayfa eklendi ki sol-sağ düzeni değişmesin.
+- Numaralar elle yazılmaz: sayfa eklenince önce `node yeniden-numarala.cjs endokrinoloji/yandal-kitap.html`, sonra `node icindekiler-tazele.cjs endokrinoloji/yandal-kitap.html`. `--kontrol` bayat ya da kırık bağda 1 döner.
+- Ölçüm: 158 bağın 158’i doğru sayfaya gidiyor; öteki 353 sayfanın gövdesi değişmedi; taşma yok.
+- 1.2’de kaynaklar arası fark sayfası yok, dizinde de yok. Kısım 5 (gonad) yazılmadığı için numara 4’ten 6’ya geçiyor.
