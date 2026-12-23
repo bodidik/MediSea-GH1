@@ -2,7 +2,584 @@
   "title": "Hipopitüitarizm ve Sheehan Sendromu",
   "meta": {
     "kaynakca": "hipofiz",
-    "updatedAt": "13 Ara 2026",
+    "kaynaklar": [
+      {
+        "ad": "Agarwal P, Gomez R, Bhatia E, et al. Decreased bone mineral density in women with Sheehan's syndrome and improvement following oestrogen replacement and nutritional supplementation. J Bone Miner Metab 2019;37(1):171–178",
+        "yil": 2019,
+        "url": "https://doi.org/10.1007/s00774-018-0911-6",
+        "tur": "makale"
+      },
+      {
+        "ad": "Alexander EK, Pearce EN, Brent GA, et al. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27(3):315–389",
+        "yil": 2017,
+        "url": "https://doi.org/10.1089/thy.2016.0457",
+        "tur": "makale"
+      },
+      {
+        "ad": "Anand G, Beuschlein F. MANAGEMENT OF ENDOCRINE DISEASE: Fertility, pregnancy and lactation in women with adrenal insufficiency. Eur J Endocrinol 2018;178(2):R45–R53",
+        "yil": 2018,
+        "url": "https://doi.org/10.1530/EJE-17-0975",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ascoli P, Cavagnini F. Hypopituitarism. Pituitary 2006;9(4):335–342",
+        "yil": 2006,
+        "url": "https://doi.org/10.1007/s11102-006-0416-5",
+        "tur": "makale"
+      },
+      {
+        "ad": "Atmaca H, Tanriverdi F, Gokce C, et al. Posterior pituitary function in Sheehan's syndrome. Eur J Endocrinol 2007;156(5):563–567",
+        "yil": 2007,
+        "url": "https://doi.org/10.1530/EJE-06-0727",
+        "tur": "makale"
+      },
+      {
+        "ad": "Aulinas A, Stantonyonge N, García-Patterson A, et al. Hypopituitarism and pregnancy: clinical characteristics, management and pregnancy outcome. Pituitary 2022;25(2):275–284",
+        "yil": 2022,
+        "url": "https://doi.org/10.1007/s11102-021-01196-7",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bakiri F, Benmiloud M, Vallotton MB. Arginine-vasopressin in postpartum panhypopituitarism: urinary excretion and kidney response to osmolar load. J Clin Endocrinol Metab 1984;58(3):511–515",
+        "yil": 1984,
+        "url": "https://doi.org/10.1210/jcem-58-3-511",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bhat MA, Laway BA, Allaqaband FA, et al. Acute renal failure: A rare presentation of Sheehan's syndrome. Indian J Endocrinol Metab 2012;16(2):306–309",
+        "yil": 2012,
+        "url": "https://doi.org/10.4103/2230-8210.93777",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bhat MA, Laway BA, Shah ZA, et al. Insulin resistance, metabolic syndrome and chronic low grade inflammation in Sheehan's syndrome on standard replacement therapy: a case control study. Pituitary 2015;18(3):312–318",
+        "yil": 2015,
+        "url": "https://doi.org/10.1007/s11102-014-0575-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Biller BMK, Höybye C, Carroll P, et al. Pregnancy outcomes in women receiving growth hormone replacement therapy enrolled in the NordiNet® International Outcome Study (IOS) and the American Norditropin® Studies: Web-Enabled Research (ANSWER) Program. Pituitary 2021;24(4):611–621",
+        "yil": 2021,
+        "url": "https://doi.org/10.1007/s11102-021-01138-3",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bornstein SR, Allolio B, Arlt W, et al. Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2016;101(2):364–389",
+        "yil": 2016,
+        "url": "https://doi.org/10.1210/jc.2015-1710",
+        "tur": "makale"
+      },
+      {
+        "ad": "Briet C, Salenave S, Bonneville JF, et al. Pituitary Apoplexy. Endocr Rev 2015;36(6):622–645",
+        "yil": 2015,
+        "url": "https://doi.org/10.1210/er.2015-1042",
+        "tur": "makale"
+      },
+      {
+        "ad": "Cakir I, Tanriverdi F, Karaca Z, et al. Evaluation of coagulation and fibrinolytic parameters in adult onset GH deficiency and the effects of GH replacement therapy: a placebo controlled study. Growth Horm IGF Res 2012;22(1):17–21",
+        "yil": 2012,
+        "url": "https://doi.org/10.1016/j.ghir.2011.12.001",
+        "tur": "makale"
+      },
+      {
+        "ad": "Carmichael JD. Update on the diagnosis and management of hypophysitis. Curr Opin Endocrinol Diabetes Obes 2012;19(4):314–321",
+        "yil": 2012,
+        "url": "https://doi.org/10.1097/MED.0b013e32835430ed",
+        "tur": "makale"
+      },
+      {
+        "ad": "Chihaoui M, Yazidi M, Chaker F, et al. Bone Mineral Density in Sheehan's Syndrome; Prevalence of Low Bone Mass and Associated Factors. J Clin Densitom 2016;19(4):413–418",
+        "yil": 2016,
+        "url": "https://doi.org/10.1016/j.jocd.2016.02.002",
+        "tur": "makale"
+      },
+      {
+        "ad": "Das L, Sahoo J, Dahiya N, et al. Long-term hepatic and cardiac health in patients diagnosed with Sheehan's syndrome. Pituitary 2022;25(6):971–981",
+        "yil": 2022,
+        "url": "https://doi.org/10.1007/s11102-022-01282-4",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dash RJ, Gupta V, Suri S. Sheehan's syndrome: clinical profile, pituitary hormone responses and computed sellar tomography. Aust N Z J Med 1993;23(1):26–31",
+        "yil": 1993,
+        "url": "https://doi.org/10.1111/j.1445-5994.1993.tb00533.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "De Bellis A, Kelestimur F, Sinisi AA, et al. Anti-hypothalamus and anti-pituitary antibodies may contribute to perpetuate the hypopituitarism in patients with Sheehan's syndrome. Eur J Endocrinol 2008;158(2):147–152",
+        "yil": 2008,
+        "url": "https://doi.org/10.1530/EJE-07-0647",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dimke H, Flyvbjerg A, Frische S. Acute and chronic effects of growth hormone on renal regulation of electrolyte and water homeostasis. Growth Horm IGF Res 2007;17(5):353–368",
+        "yil": 2007,
+        "url": "https://doi.org/10.1016/j.ghir.2007.04.008",
+        "tur": "makale"
+      },
+      {
+        "ad": "Diri H, Karaca Z, Tanriverdi F, et al. Sheehan's syndrome: new insights into an old disease. Endocrine 2016;51(1):22–31",
+        "yil": 2016,
+        "url": "https://doi.org/10.1007/s12020-015-0726-3",
+        "tur": "makale"
+      },
+      {
+        "ad": "Diri H, Tanriverdi F, Karaca Z, et al. Extensive investigation of 114 patients with Sheehan's syndrome: a continuing disorder. Eur J Endocrinol 2014;171(3):311–318",
+        "yil": 2014,
+        "url": "https://doi.org/10.1530/EJE-14-0244",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dökmetaş HS, Kilicli F, Korkmaz S, et al. Characteristic features of 20 patients with Sheehan's syndrome. Gynecol Endocrinol 2006;22(5):279–283",
+        "yil": 2006,
+        "url": "https://doi.org/10.1080/09513590600630504",
+        "tur": "makale"
+      },
+      {
+        "ad": "Du GL, Liu ZH, Chen M, et al. Sheehan's syndrome in Xinjiang: Clinical characteristics and laboratory evaluation of 97 patients. Hormones (Athens) 2015;14(4):660–667",
+        "yil": 2015,
+        "url": "https://doi.org/10.14310/horm.2002.1624",
+        "tur": "makale"
+      },
+      {
+        "ad": "Fleseriu M, Hashim IA, Karavitaki N, et al. Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2016;101(11):3888–3921",
+        "yil": 2016,
+        "url": "https://doi.org/10.1210/jc.2016-2118",
+        "tur": "makale"
+      },
+      {
+        "ad": "Furnica RM, Gadisseux P, Fernandez C, et al. Early diagnosis of Sheehan's syndrome. Anaesth Crit Care Pain Med 2015;34(1):61–63",
+        "yil": 2015,
+        "url": "https://doi.org/10.1016/j.accpm.2014.07.001",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gao H, Xiang Q, Li J, et al. Clinical analysis of the serum muscle enzyme spectrum of patients with newly diagnosed Sheehan's syndrome. Medicine (Baltimore) 2022;101(39):e30834",
+        "yil": 2022,
+        "url": "https://doi.org/10.1097/MD.0000000000030834",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gei-Guardia O, Soto-Herrera E, Gei-Brealey A, et al. Sheehan syndrome in Costa Rica: clinical experience with 60 cases. Endocr Pract 2011;17(3):337–344",
+        "yil": 2011,
+        "url": "https://doi.org/10.4158/EP10145.OR",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ghosh J, Dharamdasani S, Parthan G, et al. Sheehan's Syndrome in a Patient With Factor XI Deficiency. Cureus 2024;16(6):e62328",
+        "yil": 2024,
+        "url": "https://doi.org/10.7759/cureus.62328",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gokalp D, Alpagat G, Tuzcu A, et al. Four decades without diagnosis: Sheehan's syndrome, a retrospective analysis. Gynecol Endocrinol 2016;32(11):904–907",
+        "yil": 2016,
+        "url": "https://doi.org/10.1080/09513590.2016.1190331",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gokalp D, Tuzcu A, Bahceci M, et al. Analysis of thrombophilic genetic mutations in patients with Sheehan's syndrome: is thrombophilia responsible for the pathogenesis of Sheehan's syndrome? Pituitary 2011;14(2):168–173",
+        "yil": 2011,
+        "url": "https://doi.org/10.1007/s11102-010-0276-x",
+        "tur": "makale"
+      },
+      {
+        "ad": "González-González JG, Borjas-Almaguer OD, Salcido-Montenegro A, et al. Sheehan's Syndrome Revisited: Underlying Autoimmunity or Hypoperfusion? Int J Endocrinol 2018;2018:8415860",
+        "yil": 2018,
+        "url": "https://doi.org/10.1155/2018/8415860",
+        "tur": "makale"
+      },
+      {
+        "ad": "Goswami R, Kochupillai N, Crock PA, et al. Pituitary autoimmunity in patients with Sheehan's syndrome. J Clin Endocrinol Metab 2002;87(9):4137–4141",
+        "yil": 2002,
+        "url": "https://doi.org/10.1210/jc.2001-020242",
+        "tur": "makale"
+      },
+      {
+        "ad": "Greenlee MM, Mitzelfelt JD, Duke BJ, et al. Prolactin stimulates sodium and chloride ion channels in A6 renal epithelial cells. Am J Physiol Renal Physiol 2015;308(7):F697–705",
+        "yil": 2015,
+        "url": "https://doi.org/10.1152/ajprenal.00270.2014",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gregory LC, Dattani MT. The Molecular Basis of Congenital Hypopituitarism and Related Disorders. J Clin Endocrinol Metab 2020;105(6)",
+        "yil": 2020,
+        "url": "https://doi.org/10.1210/clinem/dgz184",
+        "tur": "makale"
+      },
+      {
+        "ad": "Güven M, Bayram F, Güven K, et al. Evaluation of patients admitted with hypoglycaemia to a teaching hospital in Central Anatolia. Postgrad Med J 2000;76(893):150–152",
+        "yil": 2000,
+        "url": "https://doi.org/10.1136/pmj.76.893.150",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hall R, Manski-Nankervis J, Goni N, et al. Fertility outcomes in women with hypopituitarism. Clin Endocrinol (Oxf) 2006;65(1):71–74",
+        "yil": 2006,
+        "url": "https://doi.org/10.1111/j.1365-2265.2006.02550.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hansen TK, Møller J, Thomsen K, et al. Effects of growth hormone on renal tubular handling of sodium in healthy humans. Am J Physiol Endocrinol Metab 2001;281(6):E1326–1332",
+        "yil": 2001,
+        "url": "https://doi.org/10.1152/ajpendo.2001.281.6.E1326",
+        "tur": "makale"
+      },
+      {
+        "ad": "Higham CE, Johannsson G, Shalet SM. Hypopituitarism. Lancet 2016;388(10058):2403–2415",
+        "yil": 2016,
+        "url": "https://doi.org/10.1016/S0140-6736(16)30053-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Honegger J, Schlaffer S, Menzel C, et al. Diagnosis of Primary Hypophysitis in Germany. J Clin Endocrinol Metab 2015;100(10):3841–3849",
+        "yil": 2015,
+        "url": "https://doi.org/10.1210/jc.2015-2152",
+        "tur": "makale"
+      },
+      {
+        "ad": "Jasim S, Alahdab F, Ahmed AT, et al. Mortality in adults with hypopituitarism: a systematic review and meta-analysis. Endocrine 2017;56(1):33–42",
+        "yil": 2017,
+        "url": "https://doi.org/10.1007/s12020-016-1159-3",
+        "tur": "makale"
+      },
+      {
+        "ad": "Jialal I, Desai RK, Rajput MC. An assessment of posterior pituitary function in patients with Sheehan's syndrome. Clin Endocrinol (Oxf) 1987;27(1):91–95",
+        "yil": 1987,
+        "url": "https://doi.org/10.1111/j.1365-2265.1987.tb00843.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Johnson J, Goldner W, Abdallah D, et al. Hypophysitis and Secondary Adrenal Insufficiency From Immune Checkpoint Inhibitors: Diagnostic Challenges and Link With Survival. J Natl Compr Canc Netw 2023;21(3):281–287",
+        "yil": 2023,
+        "url": "https://doi.org/10.6004/jnccn.2022.7098",
+        "tur": "makale"
+      },
+      {
+        "ad": "Karaca Z, Laway BA, Dokmetas HS, et al. Sheehan syndrome. Nat Rev Dis Primers 2016;2:16092",
+        "yil": 2016,
+        "url": "https://doi.org/10.1038/nrdp.2016.92",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kelestimur F, Jonsson P, Molvalilar S, et al. Sheehan's syndrome: baseline characteristics and effect of 2 years of growth hormone replacement therapy in 91 patients in KIMS - Pfizer International Metabolic Database. Eur J Endocrinol 2005;152(4):581–587",
+        "yil": 2005,
+        "url": "https://doi.org/10.1530/eje.1.01881",
+        "tur": "makale"
+      },
+      {
+        "ad": "Keleştimur F. Sheehan's syndrome. Pituitary 2003;6(4):181–188",
+        "yil": 2003,
+        "url": "https://doi.org/10.1023/b:pitu.0000023425.20854.8e",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kristjansdottir HL, Bodvarsdottir SP, Sigurjonsdottir HA. Sheehan's syndrome in modern times: a nationwide retrospective study in Iceland. Eur J Endocrinol 2011;164(3):349–354",
+        "yil": 2011,
+        "url": "https://doi.org/10.1530/EJE-10-1004",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kurtulmus N, Yarman S. Hyponatremia as the presenting manifestation of Sheehan's syndrome in elderly patients. Aging Clin Exp Res 2006;18(6):536–539",
+        "yil": 2006,
+        "url": "https://doi.org/10.1007/BF03324855",
+        "tur": "makale"
+      },
+      {
+        "ad": "Laway B, Misgar R, Mir S, et al. Clinical, hormonal and radiological features of partial Sheehan's syndrome: an Indian experience. Arch Endocrinol Metab 2016;60(2):125–129",
+        "yil": 2016,
+        "url": "https://doi.org/10.1590/2359-3997000000137",
+        "tur": "makale"
+      },
+      {
+        "ad": "Laway BA, Rasool A, Baba MS, et al. High prevalence of coronary artery calcification and increased risk for coronary artery disease in patients with Sheehan syndrome-A case-control study. Clin Endocrinol (Oxf) 2023;98(3):375–382",
+        "yil": 2023,
+        "url": "https://doi.org/10.1111/cen.14871",
+        "tur": "makale"
+      },
+      {
+        "ad": "Leung KC, Johannsson G, Leong GM, et al. Estrogen regulation of growth hormone action. Endocr Rev 2004;25(5):693–721",
+        "yil": 2004,
+        "url": "https://doi.org/10.1210/er.2003-0035",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lim CH, Han JH, Jin J, et al. Electrolyte Imbalance in Patients with Sheehan's Syndrome. Endocrinol Metab (Seoul) 2015;30(4):502–508",
+        "yil": 2015,
+        "url": "https://doi.org/10.3803/EnM.2015.30.4.502",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lust K, McIntyre HD, Morton A. Sheehan's syndrome: acute presentation with hyponatraemia and headache. Aust N Z J Obstet Gynaecol 2001;41(3):348–351",
+        "yil": 2001,
+        "url": "https://doi.org/10.1111/j.1479-828x.2001.tb01247.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mandal S, Mukhopadhyay P, Banerjee M, et al. Clinical, Endocrine, Metabolic Profile, and Bone Health in Sheehan's Syndrome. Indian J Endocrinol Metab 2020;24(4):338–342",
+        "yil": 2020,
+        "url": "https://doi.org/10.4103/ijem.IJEM_345_20",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mandal S, Mukhopadhyay P, Ghosh S. DHEA on Sexual Function in Sheehan Syndrome: A Randomized Double-Blind Placebo-Controlled Crossover Trial. J Clin Endocrinol Metab 2022;107(8):e3395–e3402",
+        "yil": 2022,
+        "url": "https://doi.org/10.1210/clinem/dgac260",
+        "tur": "makale"
+      },
+      {
+        "ad": "Martin MM. Coexisting anterior pituitary and neurohypophyseal insufficiency. A syndrome with diagnostic implication. Arch Intern Med 1969;123(4):409–416",
+        "yil": 1969,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/4182323/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Martin-Grace J, Tomkins M, O'Reilly MW, et al. Iatrogenic adrenal insufficiency in adults. Nat Rev Endocrinol 2024;20(4):209–227",
+        "yil": 2024,
+        "url": "https://doi.org/10.1038/s41574-023-00929-x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Miller KK, Biller BM, Beauregard C, et al. Effects of testosterone replacement in androgen-deficient women with hypopituitarism: a randomized, double-blind, placebo-controlled study. J Clin Endocrinol Metab 2006;91(5):1683–1690",
+        "yil": 2006,
+        "url": "https://doi.org/10.1210/jc.2005-2596",
+        "tur": "makale"
+      },
+      {
+        "ad": "Molitch ME, Clemmons DR, Malozowski S, et al. Evaluation and treatment of adult growth hormone deficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96(6):1587–1609",
+        "yil": 2011,
+        "url": "https://doi.org/10.1210/jc.2011-0179",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mukherjee A, Murray RD, Columb B, et al. Acquired prolactin deficiency indicates severe hypopituitarism in patients with disease of the hypothalamic-pituitary axis. Clin Endocrinol (Oxf) 2003;59(6):743–748",
+        "yil": 2003,
+        "url": "https://doi.org/10.1046/j.1365-2265.2003.01916.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nilsson AG, Marelli C, Fitts D, et al. Prospective evaluation of long-term safety of dual-release hydrocortisone replacement administered once daily in patients with adrenal insufficiency. Eur J Endocrinol 2014;171(3):369–377",
+        "yil": 2014,
+        "url": "https://doi.org/10.1530/EJE-14-0327",
+        "tur": "makale"
+      },
+      {
+        "ad": "Oelkers W. Hyponatremia and inappropriate secretion of vasopressin (antidiuretic hormone) in patients with hypopituitarism. N Engl J Med 1989;321(8):492–496",
+        "yil": 1989,
+        "url": "https://doi.org/10.1056/NEJM198908243210802",
+        "tur": "makale"
+      },
+      {
+        "ad": "Oksnes M, Björnsdottir S, Isaksson M, et al. Continuous subcutaneous hydrocortisone infusion versus oral hydrocortisone replacement for treatment of addison's disease: a randomized clinical trial. J Clin Endocrinol Metab 2014;99(5):1665–1674",
+        "yil": 2014,
+        "url": "https://doi.org/10.1210/jc.2013-4253",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ozbey N, Inanc S, Aral F, et al. Clinical and laboratory evaluation of 40 patients with Sheehan's syndrome. Isr J Med Sci 1994;30(11):826–829",
+        "yil": 1994,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7982772/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Pappachan JM, Raskauskiene D, Kutty VR, et al. Excess mortality associated with hypopituitarism in adults: a meta-analysis of observational studies. J Clin Endocrinol Metab 2015;100(4):1405–1411",
+        "yil": 2015,
+        "url": "https://doi.org/10.1210/jc.2014-3787",
+        "tur": "makale"
+      },
+      {
+        "ad": "Pellegrini-Bouiller I, Bélicar P, Barlier A, et al. A new mutation of the gene encoding the transcription factor Pit-1 is responsible for combined pituitary hormone deficiency. J Clin Endocrinol Metab 1996;81(8):2790–2796",
+        "yil": 1996,
+        "url": "https://doi.org/10.1210/jcem.81.8.8768831",
+        "tur": "makale"
+      },
+      {
+        "ad": "Powe CE, Allen M, Puopolo KM, et al. Recombinant human prolactin for the treatment of lactation insufficiency. Clin Endocrinol (Oxf) 2010;73(5):645–653",
+        "yil": 2010,
+        "url": "https://doi.org/10.1111/j.1365-2265.2010.03850.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Powrie JK, Powell M, Ayers AB, et al. Lymphocytic adenohypophysitis: magnetic resonance imaging features of two new cases and a review of the literature. Clin Endocrinol (Oxf) 1995;42(3):315–322",
+        "yil": 1995,
+        "url": "https://doi.org/10.1111/j.1365-2265.1995.tb01881.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ramiandrasoa C, Castinetti F, Raingeard I, et al. Delayed diagnosis of Sheehan's syndrome in a developed country: a retrospective cohort study. Eur J Endocrinol 2013;169(4):431–438",
+        "yil": 2013,
+        "url": "https://doi.org/10.1530/EJE-13-0279",
+        "tur": "makale"
+      },
+      {
+        "ad": "Randeva HS, Schoebel J, Byrne J, et al. Classical pituitary apoplexy: clinical features, management and outcome. Clin Endocrinol (Oxf) 1999;51(2):181–188",
+        "yil": 1999,
+        "url": "https://doi.org/10.1046/j.1365-2265.1999.00754.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Regal M, Páramo C, Sierra SM, et al. Prevalence and incidence of hypopituitarism in an adult Caucasian population in northwestern Spain. Clin Endocrinol (Oxf) 2001;55(6):735–740",
+        "yil": 2001,
+        "url": "https://doi.org/10.1046/j.1365-2265.2001.01406.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Roberts DM. Sheehan's syndrome. Am Fam Physician 1988;37(1):223–227",
+        "yil": 1988,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3276103/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sert M, Tetiker T, Kirim S, et al. Clinical report of 28 patients with Sheehan's syndrome. Endocr J 2003;50(3):297–301",
+        "yil": 2003,
+        "url": "https://doi.org/10.1507/endocrj.50.297",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sheehan HL. Post-partum necrosis of the anterior pituitary. J Pathol Bacteriol 1937;45(1):189–214",
+        "yil": 1937,
+        "url": "https://doi.org/10.1002/path.1700450118",
+        "tur": "makale"
+      },
+      {
+        "ad": "Shinar S, Many A, Maslovitz S. Questioning the role of pituitary oxytocin in parturition: spontaneous onset of labor in women with panhypopituitarism: a case series. Eur J Obstet Gynecol Reprod Biol 2016;197:83–85",
+        "yil": 2016,
+        "url": "https://doi.org/10.1016/j.ejogrb.2015.11.028",
+        "tur": "makale"
+      },
+      {
+        "ad": "Singh H, Afroze M, Shafi N, et al. Prevalence of coronary calcium deposits in Sheehan's syndrome patients on long term replacement treatment. Pituitary 2022;25(1):92–99",
+        "yil": 2022,
+        "url": "https://doi.org/10.1007/s11102-021-01174-z",
+        "tur": "makale"
+      },
+      {
+        "ad": "Stachenfeld NS, Keefe DL. Estrogen effects on osmotic regulation of AVP and fluid balance. Am J Physiol Endocrinol Metab 2002;283(4):E711–721",
+        "yil": 2002,
+        "url": "https://doi.org/10.1152/ajpendo.00192.2002",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tanriverdi F, Dokmetas HS, Kebapcı N, et al. Etiology of hypopituitarism in tertiary care institutions in Turkish population: analysis of 773 patients from Pituitary Study Group database. Endocrine 2014;47(1):198–205",
+        "yil": 2014,
+        "url": "https://doi.org/10.1007/s12020-013-0127-4",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tanriverdi F, Eryol NK, Atmaca H, et al. The effects of 12 months of growth hormone replacement therapy on cardiac autonomic tone in adults with growth hormone deficiency. Clin Endocrinol (Oxf) 2005;62(6):706–712",
+        "yil": 2005,
+        "url": "https://doi.org/10.1111/j.1365-2265.2005.02283.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tanriverdi F, Unluhizarci K, Kula M, et al. Effects of 18-month of growth hormone (GH) replacement therapy in patients with Sheehan's syndrome. Growth Horm IGF Res 2005;15(3):231–237",
+        "yil": 2005,
+        "url": "https://doi.org/10.1016/j.ghir.2005.03.005",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tritos NA, Hamrahian AH, King D, et al. Predictors of the effects of 4 years of growth hormone replacement on bone mineral density in patients with adult-onset growth hormone deficiency - a KIMS database analysis. Clin Endocrinol (Oxf) 2013;79(2):178–184",
+        "yil": 2013,
+        "url": "https://doi.org/10.1111/cen.12132",
+        "tur": "makale"
+      },
+      {
+        "ad": "Uzun I, Karaca Z, Hacioğlu A, et al. The diagnosis and prevalence of hypoprolactinemia in patients with panhypopituitarism and the effects on depression and sexual functions. Pituitary 2024;27(3):277–286",
+        "yil": 2024,
+        "url": "https://doi.org/10.1007/s11102-024-01393-0",
+        "tur": "makale"
+      },
+      {
+        "ad": "Vila G, Akerblad AC, Mattsson AF, et al. Pregnancy outcomes in women with growth hormone deficiency. Fertil Steril 2015;104(5):1210–7.e1",
+        "yil": 2015,
+        "url": "https://doi.org/10.1016/j.fertnstert.2015.07.1132",
+        "tur": "makale"
+      },
+      {
+        "ad": "Vila G, Fleseriu M. Fertility and Pregnancy in Women With Hypopituitarism: A Systematic Literature Review. J Clin Endocrinol Metab 2020;105(3)",
+        "yil": 2020,
+        "url": "https://doi.org/10.1210/clinem/dgz112",
+        "tur": "makale"
+      },
+      {
+        "ad": "Weiner P, Ben-Israel J, Plavnick L. Sheehan's syndrome with diabetes insipidus. A case study. Isr J Med Sci 1979;15(5):431–433",
+        "yil": 1979,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/447511/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Woodcock T, Barker P, Daniel S, et al. Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency: Guidelines from the Association of Anaesthetists, the Royal College of Physicians and the Society for Endocrinology UK. Anaesthesia 2020;75(5):654–663",
+        "yil": 2020,
+        "url": "https://doi.org/10.1111/anae.14963",
+        "tur": "makale"
+      },
+      {
+        "ad": "Zargar AH, Masoodi SR, Laway BA, et al. Clinical spectrum of Sheehan's syndrome. Ann Saudi Med 1996;16(3):338–341",
+        "yil": 1996,
+        "url": "https://doi.org/10.5144/0256-4947.1996.338",
+        "tur": "makale"
+      },
+      {
+        "ad": "Zargar AH, Singh B, Laway BA, et al. Epidemiologic aspects of postpartum pituitary hypofunction (Sheehan's syndrome). Fertil Steril 2005;84(2):523–528",
+        "yil": 2005,
+        "url": "https://doi.org/10.1016/j.fertnstert.2005.02.022",
+        "tur": "makale"
+      },
+      {
+        "ad": "Türkiye Endokrinoloji ve Metabolizma Derneği Hipofiz Çalışma Grubu. Hipofiz Hastalıkları Tanı, Tedavi ve İzlem Kılavuzu. Ankara: TEMD; 2022. ISBN 978-605-66410-8-4",
+        "yil": 2022,
+        "tur": "kitap"
+      },
+      {
+        "ad": "Varlamov EV, Fleseriu M. Anterior Pituitary Failure. In: The Pituitary. Elsevier; 2022. p. 341-374",
+        "yil": 2022,
+        "url": "https://doi.org/10.1016/B978-0-323-99899-4.00019-6",
+        "tur": "kitap"
+      },
+      {
+        "ad": "Lubitz SE. Hypopituitarism. In: Endocrine Emergencies. Elsevier; 2022. p. 239-258",
+        "yil": 2022,
+        "url": "https://doi.org/10.1016/B978-0-323-76097-3.00020-X",
+        "tur": "kitap"
+      },
+      {
+        "ad": "Snyder PJ. Clinical manifestations of hypopituitarism. UpToDate; son güncelleme 8 May 2026",
+        "yil": 2026,
+        "url": "https://www.uptodate.com/contents/clinical-manifestations-of-hypopituitarism",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Snyder PJ. Causes of hypopituitarism. UpToDate; son güncelleme 8 May 2026",
+        "yil": 2026,
+        "url": "https://www.uptodate.com/contents/causes-of-hypopituitarism",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Snyder PJ. Diagnostic testing for hypopituitarism. UpToDate; son güncelleme 7 Tem 2025",
+        "yil": 2025,
+        "url": "https://www.uptodate.com/contents/diagnostic-testing-for-hypopituitarism",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Snyder PJ. Treatment of hypopituitarism. UpToDate; son güncelleme 16 Tem 2025",
+        "yil": 2025,
+        "url": "https://www.uptodate.com/contents/treatment-of-hypopituitarism",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Karaca Z, Kelestimur F. Sheehan syndrome: a current approach to a dormant disease. Pituitary 2025;28:20",
+        "yil": 2025,
+        "url": "https://doi.org/10.1007/s11102-024-01481-1",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mc Donald D, Tomkins M, O'Reilly MW, Sherlock M. Pituitary disorders in pregnancy. Clin Med 2025;25:100488",
+        "yil": 2025,
+        "url": "https://doi.org/10.1016/j.clinme.2025.100488",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "23 Ara 2026",
     "tags": [
       "Endokrinoloji",
       "Hipopitüitarizm",
@@ -17,35 +594,35 @@
   "sections": [
     {
       "heading": "🔬 Uzman Özeti",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizm, hipotalamus ya da hipofiz hastalığı nedeniyle bir veya daha fazla hipofiz hormonunun salgısının azalmasıdır; her hormon ayrı ayrı sınanmak zorundadır, çünkü hastadan hastaya eksiklik deseni değişir (UpToDate, Snyder). Bu sayfa durumu iki katmanda anlatır: önce tüm hipofiz yetmezliğinin ortak çerçevesi (neden, belirti, tanı, replasman), sonra bu çerçevenin kadınlarda en ağır ve en çok geciken örneği olan Sheehan sendromu.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan sendromu, doğum sırasında ya da hemen sonrasında gelişen ağır kanama ve hipotansiyon sonucu, gebelikte büyümüş olan hipofiz bezinin iskemik nekrozudur ve ağır hipopitüitarizme yol açar (Karaca-Kelestimur 2025). Gelişmiş ülkelerde nadirleşmiştir ama ortadan kalkmamıştır; Türkiye'de kadın hastalarda hipofiz yetmezliğinin en sık nedenlerinden biri olmayı sürdürür (TEMD 2022).</p><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Neden bu kadar geç tanınıyor?</h4><p class=\"text-[11px] text-sky-900 leading-relaxed\">Belirtiler yorgunluk, iştahsızlık ve halsizlik gibi özgül olmayan yakınmalardır; doğum sonrası süt gelmemesi ya da adetin dönmemesi kolayca başka nedene bağlanır. Sheehan sendromunda tanı gecikmesi derlemede 7-19 yıl olarak bildirilir ve gecikme, hastaların gerekli replasmanı almadan yıllarca yaşaması ve hastalık yükünün artması anlamına gelir (Karaca-Kelestimur 2025).</p></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Kardeş sayfa: <a href=\"/topics/endokrinoloji/hipofiz-yetmezligi-klinik-tablo\" class=\"text-sky-700 underline font-semibold\">Klinik tablo ve kayıp hiyerarşisi</a></li><li>Sheehan sendromuna ayrılmış alt sayfa: <a href=\"/topics/endokrinoloji/sheehan-sendromu-postpartum-felaket\" class=\"text-sky-700 underline font-semibold\">Sheehan sendromu</a></li><li>Neden ve mekanizma ayrıntısı: <a href=\"/topics/endokrinoloji/hipofiz-yetmezligi-etiyoloji-ve-patofizyoloji\" class=\"text-sky-700 underline font-semibold\">Etiyoloji ve patofizyoloji</a></li></ul>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizm, hipotalamus ya da hipofiz hastalığı nedeniyle bir veya daha fazla hipofiz hormonunun salgısının azalmasıdır; her hormon ayrı ayrı sınanmak zorundadır, çünkü hastadan hastaya eksiklik deseni değişir (UpToDate, Snyder). Bu sayfa durumu iki katmanda anlatır: önce tüm hipofiz yetmezliğinin ortak çerçevesi (neden, belirti, tanı, replasman), sonra bu çerçevenin kadınlarda en ağır ve en çok geciken örneği olan Sheehan sendromu.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan sendromu, doğum sırasında ya da hemen sonrasında gelişen ağır kanama ve hipotansiyon sonucu, gebelikte büyümüş olan hipofiz bezinin iskemik nekrozudur ve ağır hipopitüitarizme yol açar (Sheehan 1937; Karaca-Kelestimur 2025). Gelişmiş ülkelerde nadirleşmiştir ama ortadan kalkmamıştır; Türkiye'de kadın hastalarda hipofiz yetmezliğinin en sık nedenlerinden biri olmayı sürdürür (TEMD 2022).</p><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Neden bu kadar geç tanınıyor?</h4><p class=\"text-[11px] text-sky-900 leading-relaxed\">Belirtiler yorgunluk, iştahsızlık ve halsizlik gibi özgül olmayan yakınmalardır; doğum sonrası süt gelmemesi ya da adetin dönmemesi kolayca başka nedene bağlanır. Sheehan sendromunda tanı gecikmesi derlemede 7-19 yıl olarak bildirilir ve gecikme, hastaların gerekli replasmanı almadan yıllarca yaşaması ve hastalık yükünün artması anlamına gelir (Diri 2014; Ramiandrasoa 2013; Zargar 2005).</p></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Kardeş sayfa: <a href=\"/topics/endokrinoloji/hipofiz-yetmezligi-klinik-tablo\" class=\"text-sky-700 underline font-semibold\">Klinik tablo ve kayıp hiyerarşisi</a></li><li>Sheehan sendromuna ayrılmış alt sayfa: <a href=\"/topics/endokrinoloji/sheehan-sendromu-postpartum-felaket\" class=\"text-sky-700 underline font-semibold\">Sheehan sendromu</a></li><li>Neden ve mekanizma ayrıntısı: <a href=\"/topics/endokrinoloji/hipofiz-yetmezligi-etiyoloji-ve-patofizyoloji\" class=\"text-sky-700 underline font-semibold\">Etiyoloji ve patofizyoloji</a></li></ul>"
     },
     {
       "heading": "Epidemiyoloji: Ne Kadar Sık, Sheehan Payı Ne",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizm nadirdir: toplum temelli bir çalışmaya göre yıllık insidans 100.000'de 4,21, prevalans yaklaşık 100.000'de 45,5 olup kadın ve erkeği benzer oranda etkiler; nedenlerin %50-70'ini tümörler oluşturur (Varlamov-Fleseriu 2022). Bir ders kitabı bölümü aynı büyüklüğü milyonda yaklaşık 450 prevalans ve milyonda yaklaşık 40 yıllık yeni olgu olarak verir (Lubitz 2022). Aşağıdaki Fark tablosu, bir derlemenin bu rakamları milyonda yazdığını ve neden dikkatli okunması gerektiğini gösterir.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">UpToDate, nedenleri yaklaşık %50 tümör dışı ve %50 tümör kaynaklı olarak ayırır; hipofiz tümörleri ve tedavisi %43,6, hipofiz dışı tümörler %7,2'dir (UpToDate, Snyder). Edinsel hipopitüitarizmde en sık neden uzun süre adenomlar ve tedavisi sayılmış, kafa travması ile Sheehan sendromu nadir nedenler arasında sınıflanmıştır; ancak son yıllarda travmatik beyin hasarı da sık nedenler arasına alınmıştır (TEMD 2022).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan sendromunun payı coğrafyaya göre çok değişir. Derleme, tüm hipopitüitarizm nedenlerinin %6-8'ini Sheehan'ın oluşturduğunu ve bazı popülasyonlarda 19 yaşın üzerindeki doğum yapmış kadınların %3,1'ine kadar çıktığını bildirir (Karaca-Kelestimur 2025); Keşmir'de doğurganlık çağındaki kadınlarda sıklık %3,1'dir (Mc Donald ve ark. 2025). Yeterli obstetrik bakımı olan İzlanda'da 2009'da 100.000 kadında 5,1 prevalans bulunmuş, yani yetkin bakım insidansı belirgin biçimde düşürse de sıfırlamamıştır (Karaca-Kelestimur 2025). Kaynak kısıtlı ülkelerde ve ev doğumunun yaygın olduğu bölgelerde ciddi bir sağlık sorunu olarak kalır (Mc Donald ve ark. 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Türkiye verisi: 14 üniversite ve 5 eğitim araştırma hastanesinden 773 hastayı kapsayan kesitsel bir çalışmada hipopitüitarizmin en sık nedeni fonksiyonsuz hipofiz adenomları ve cerrahisi, ikinci sıradaki neden Sheehan sendromu bulunmuştur (TEMD 2022). Kılavuz bu nedenle kadın hastada obstetrik öykünün ve laktasyon durumunun dikkatle sorgulanmasını ister (TEMD 2022).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizmde ölüm oranı eksik eksenler yerine konsa bile yüksek kalır: bir metaanalizde ağırlıklı standardize mortalite oranı 1,5'tir (%95 GA 1,14-2,11); genç yaş, kadın cinsiyet, kraniyofarenjiyoma, kranyal radyasyon, kraniyotomi, diyabetes insipidus ve hipogonadizm daha yüksek riskle ilişkilidir (Varlamov-Fleseriu 2022). Sheehan sendromuna özgü bir ölüm oranı çalışması yoktur; derleme, hipopitüitarizmde artan mortalitenin kardiyovasküler hastalık, inme ve malignite kaynaklı olduğunu belirtir (Karaca-Kelestimur 2025).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizm nadirdir: toplum temelli bir çalışmaya göre yıllık insidans 100.000'de 4,21, prevalans yaklaşık 100.000'de 45,5 olup kadın ve erkeği benzer oranda etkiler; nedenlerin %50-70'ini tümörler oluşturur (Regal 2001; Tanriverdi 2014). Bir ders kitabı bölümü aynı büyüklüğü milyonda yaklaşık 450 prevalans ve milyonda yaklaşık 40 yıllık yeni olgu olarak verir (Fleseriu 2016; Ascoli 2006). Aşağıdaki Fark tablosu, bir derlemenin bu rakamları milyonda yazdığını ve neden dikkatli okunması gerektiğini gösterir.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">UpToDate, nedenleri yaklaşık %50 tümör dışı ve %50 tümör kaynaklı olarak ayırır; hipofiz tümörleri ve tedavisi %43,6, hipofiz dışı tümörler %7,2'dir (Tanriverdi 2014). Edinsel hipopitüitarizmde en sık neden uzun süre adenomlar ve tedavisi sayılmış, kafa travması ile Sheehan sendromu nadir nedenler arasında sınıflanmıştır; ancak son yıllarda travmatik beyin hasarı da sık nedenler arasına alınmıştır (TEMD 2022).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan sendromunun payı coğrafyaya göre çok değişir. Derleme, tüm hipopitüitarizm nedenlerinin %6-8'ini Sheehan'ın oluşturduğunu ve bazı popülasyonlarda 19 yaşın üzerindeki doğum yapmış kadınların %3,1'ine kadar çıktığını bildirir (Regal 2001; Zargar 2005); Keşmir'de doğurganlık çağındaki kadınlarda sıklık %3,1'dir (Zargar 2005). Yeterli obstetrik bakımı olan İzlanda'da 2009'da 100.000 kadında 5,1 prevalans bulunmuş, yani yetkin bakım insidansı belirgin biçimde düşürse de sıfırlamamıştır (Kristjansdottir 2011). Kaynak kısıtlı ülkelerde ve ev doğumunun yaygın olduğu bölgelerde ciddi bir sağlık sorunu olarak kalır (Mc Donald ve ark. 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Türkiye verisi: 14 üniversite ve 5 eğitim araştırma hastanesinden 773 hastayı kapsayan kesitsel bir çalışmada hipopitüitarizmin en sık nedeni fonksiyonsuz hipofiz adenomları ve cerrahisi, ikinci sıradaki neden Sheehan sendromu bulunmuştur (TEMD 2022). Kılavuz bu nedenle kadın hastada obstetrik öykünün ve laktasyon durumunun dikkatle sorgulanmasını ister (TEMD 2022).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizmde ölüm oranı eksik eksenler yerine konsa bile yüksek kalır: bir metaanalizde ağırlıklı standardize mortalite oranı 1,5'tir (%95 GA 1,14-2,11); genç yaş, kadın cinsiyet, kraniyofarenjiyoma, kranyal radyasyon, kraniyotomi, diyabetes insipidus ve hipogonadizm daha yüksek riskle ilişkilidir (Jasim 2017). Sheehan sendromuna özgü bir ölüm oranı çalışması yoktur; derleme, hipopitüitarizmde artan mortalitenin kardiyovasküler hastalık, inme ve malignite kaynaklı olduğunu belirtir (Jasim 2017; Pappachan 2015; Karaca-Kelestimur 2025).</p>"
     },
     {
       "heading": "Etiyoloji ve Patofizyoloji: Hipofiz Neden Susar",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipofiz yetmezliğine yol açan başlıca gruplar tümörler ve tedavileri (cerrahi, radyoterapi), kafa travması, vasküler olaylar (Sheehan sendromu, apopleksi, subaraknoid kanama), infiltratif ve inflamatuar hastalıklar (sarkoidoz, hemokromatozis, histiyositoz, hipofizit), enfeksiyonlar, ilaçlar ve genetik/gelişimsel nedenlerdir (TEMD 2022). UpToDate'te immün kontrol noktası inhibitörü alan 839 hastanın 16'sında (%1,9) hipofizit tanısı konmuştur (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Genetik grupta PROP-1, POU1F1, TPIT, HESX1, LHX3 ve LHX4 gibi hipofiz farklılaşmasını yöneten transkripsiyon faktörlerindeki mutasyonlar yer alır (UpToDate, Snyder). PROP-1 mutasyonlarında ilk eksikliğin yaşı, eksikliklerin ortaya çıkış sırası ve şiddeti hastadan hastaya değişir; GH eksikliği ise hemen her zaman bebeklik ya da çocuklukta başlar (UpToDate, Snyder). POU1F1 (PIT-1) mutasyonlarında GH ve prolaktin (bazen TSH) eksiktir, ACTH, FSH ve LH korunur (UpToDate, Snyder).</p><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Sheehan sendromunun mekanizması</h4><p class=\"text-[11px] text-rose-900 leading-relaxed\">Hipofiz, gebeliğin 3. trimesterinde belirgin büyür ve doğum sonrası ilk günlerde en yüksek hacmine ulaşır; bu, kan akımı gereksinimini artırır, küçük bir akım değişikliği bile iskemiye yeter. Östrojenin uyardığı laktotrop hiperplazisi büyümenin nedenidir. Küçük sella turcica, vazospazm, tromboz ve pıhtılaşma bozuklukları iskemiyi kolaylaştırır; hipovolemiyle bozulan dolaşıma hipotansiyonun yol açtığı arteriyel vazospazm eklenir (Karaca-Kelestimur 2025).</p></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Derlemenin sıraladığı kolaylaştırıcılar: sella hacminin Sheehan'lı kadınlarda sağlıklı kadınlardan küçük bulunması; gebelik ve doğumda gelişebilen yaygın damar içi pıhtılaşma (DIC); faktör V, protrombin, metilentetrahidrofolat redüktaz ve plazminojen aktivatör inhibitörü-1 gen mutasyonları ile protein S eksikliği gibi trombofili bulguları; tersine, faktör XI eksikliğinin aşırı doğum sonrası kanamaya ve Sheehan'a yol açtığı bildirimi (Karaca-Kelestimur 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Büyük kanama zorunlu değildir: belirgin bir kanama öyküsü olmadan ya da hipovolemik şokun hızla düzeltilmesine rağmen de Sheehan gelişebilir; hasta olayı tam hatırlayamıyorsa kan ya da sıvı transfüzyonu öyküsü kanamanın yerine geçen bir göstergedir (Karaca-Kelestimur 2025). UpToDate da belirgin kanama olmadan doğum sonrası hemen enfarkt gelişebileceğini yazar (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Nekrozdan sonra otoimmünite neden ya da sonuç olarak devreye girebilir ve yıllar içinde yetmezliği kötüleştirebilir; sekestre antijenler ve antihipotalamus/antihipofiz antikorları bu yönde tartışılır (Karaca-Kelestimur 2025). Bu görüşün sınırı da vardır: doğum sonrası kanama geçiren 20 kadının 6 ay izleminde %25'inde hipopitüitarizm gelişmiş, hiçbirinde hipofiz antikoru saptanmamış ve tablo klasik Sheehan'dan çok daha sınırlı kalmıştır (Karaca-Kelestimur 2025). Antihipofiz antikorlarının tanısal değeri zayıf duyarlılık ve özgüllük nedeniyle belirsizdir; Sheehan'lı hastalarda da, adenomlu hastalarda ve sağlıklılarda da bulunabilir (Varlamov-Fleseriu 2022). Sonunda nekrotik doku fibröz yara dokusuyla yer değiştirir ve görüntülemede boş sella izlenir (Karaca-Kelestimur 2025).</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/sheehan-iskemi-zinciri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/sheehan-iskemi-zinciri.svg\" width=\"640\" height=\"440\" loading=\"lazy\" alt=\"Gebelikte östrojenle büyüyen hipofiz, doğumda ağır kanama ve hipotansiyonla iskemik nekroza uğrar; küçük sella, DIC ve trombofili kolaylaştırır. Yıllar içinde otoimmünite tartışmalı katkı yapar, sonunda fibrozis ve boş sella gelişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Sheehan sendromunun mekanizması: büyümüş hipofizden boş sellaya (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipofiz yetmezliğine yol açan başlıca gruplar tümörler ve tedavileri (cerrahi, radyoterapi), kafa travması, vasküler olaylar (Sheehan sendromu, apopleksi, subaraknoid kanama), infiltratif ve inflamatuar hastalıklar (sarkoidoz, hemokromatozis, histiyositoz, hipofizit), enfeksiyonlar, ilaçlar ve genetik/gelişimsel nedenlerdir (TEMD 2022). UpToDate'te immün kontrol noktası inhibitörü alan 839 hastanın 16'sında (%1,9) hipofizit tanısı konmuştur (Johnson 2023).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Genetik grupta PROP-1, POU1F1, TPIT, HESX1, LHX3 ve LHX4 gibi hipofiz farklılaşmasını yöneten transkripsiyon faktörlerindeki mutasyonlar yer alır (Gregory 2020). PROP-1 mutasyonlarında ilk eksikliğin yaşı, eksikliklerin ortaya çıkış sırası ve şiddeti hastadan hastaya değişir; GH eksikliği ise hemen her zaman bebeklik ya da çocuklukta başlar (UpToDate, Snyder). POU1F1 (PIT-1) mutasyonlarında GH ve prolaktin (bazen TSH) eksiktir, ACTH, FSH ve LH korunur (Pellegrini-Bouiller 1996).</p><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Sheehan sendromunun mekanizması</h4><p class=\"text-[11px] text-rose-900 leading-relaxed\">Hipofiz, gebeliğin 3. trimesterinde belirgin büyür ve doğum sonrası ilk günlerde en yüksek hacmine ulaşır; bu, kan akımı gereksinimini artırır, küçük bir akım değişikliği bile iskemiye yeter. Östrojenin uyardığı laktotrop hiperplazisi büyümenin nedenidir. Küçük sella turcica, vazospazm, tromboz ve pıhtılaşma bozuklukları iskemiyi kolaylaştırır; hipovolemiyle bozulan dolaşıma hipotansiyonun yol açtığı arteriyel vazospazm eklenir (Karaca 2016; Karaca-Kelestimur 2025).</p></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Derlemenin sıraladığı kolaylaştırıcılar: sella hacminin Sheehan'lı kadınlarda sağlıklı kadınlardan küçük bulunması; gebelik ve doğumda gelişebilen yaygın damar içi pıhtılaşma (DIC); faktör V, protrombin, metilentetrahidrofolat redüktaz ve plazminojen aktivatör inhibitörü-1 gen mutasyonları ile protein S eksikliği gibi trombofili bulguları; tersine, faktör XI eksikliğinin aşırı doğum sonrası kanamaya ve Sheehan'a yol açtığı bildirimi (Cakir 2012; Gokalp 2011; Ghosh 2024).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Büyük kanama zorunlu değildir: belirgin bir kanama öyküsü olmadan ya da hipovolemik şokun hızla düzeltilmesine rağmen de Sheehan gelişebilir; hasta olayı tam hatırlayamıyorsa kan ya da sıvı transfüzyonu öyküsü kanamanın yerine geçen bir göstergedir (Lust 2001; Roberts 1988; Karaca-Kelestimur 2025). UpToDate da belirgin kanama olmadan doğum sonrası hemen enfarkt gelişebileceğini yazar (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Nekrozdan sonra otoimmünite neden ya da sonuç olarak devreye girebilir ve yıllar içinde yetmezliği kötüleştirebilir; sekestre antijenler ve antihipotalamus/antihipofiz antikorları bu yönde tartışılır (De Bellis 2008; Goswami 2002; Karaca-Kelestimur 2025). Bu görüşün sınırı da vardır: doğum sonrası kanama geçiren 20 kadının 6 ay izleminde %25'inde hipopitüitarizm gelişmiş, hiçbirinde hipofiz antikoru saptanmamış ve tablo klasik Sheehan'dan çok daha sınırlı kalmıştır (González-González 2018). Antihipofiz antikorlarının tanısal değeri zayıf duyarlılık ve özgüllük nedeniyle belirsizdir; Sheehan'lı hastalarda da, adenomlu hastalarda ve sağlıklılarda da bulunabilir (Carmichael 2012; Varlamov-Fleseriu 2022). Sonunda nekrotik doku fibröz yara dokusuyla yer değiştirir ve görüntülemede boş sella izlenir (Karaca-Kelestimur 2025).</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/sheehan-iskemi-zinciri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/sheehan-iskemi-zinciri.svg\" width=\"640\" height=\"440\" loading=\"lazy\" alt=\"Gebelikte östrojenle büyüyen hipofiz, doğumda ağır kanama ve hipotansiyonla iskemik nekroza uğrar; küçük sella, DIC ve trombofili kolaylaştırır. Yıllar içinde otoimmünite tartışmalı katkı yapar, sonunda fibrozis ve boş sella gelişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Sheehan sendromunun mekanizması: büyümüş hipofizden boş sellaya (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Klinik Tablo: Genel Çerçeve ve Sheehan Sendromunun Yüzü",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Genel ilke: ön hipofiz hasarı ani ya da yavaş, hafif ya da ağır olabilir ve bir, birkaç ya da tüm hormonları etkileyebilir; tabloyu başlangıç hızı, eksikliğin şiddeti, eksik hormon sayısı ve kitle etkisinin varlığı belirler (UpToDate, Snyder). Genel kural olarak gonadotropin ve GH salgısı ACTH ve TSH'ye göre daha sık etkilenir; ama pek çok istisna olur ve bir hormonun durumundan başkasının durumu çıkarılamaz (UpToDate, Snyder). Sıra bu nedenle yasa değil eğilimdir; ayrıntısı klinik tablo kardeş sayfasındadır.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kortikotropin eksikliği (santral adrenal yetmezlik) neredeyse tümüyle kortizol eksikliğinin tablosudur; en ağır biçimde periferik damar tonusu kaybı nedeniyle vasküler kollapsla ölüme yol açar. Birincil adrenal yetmezlikten iki farkı vardır: aldosteron eksikliği olmadığı için tuz kaybı, volüm kontraksiyonu ve hiperkalemi yoktur, ACTH yükselmediği için hiperpigmentasyon yoktur; hiponatremi ise her ikisinde de görülür ve nedeni aldosteron değil kortizol eksikliğine bağlı uygunsuz ADH salgısıdır (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Gonadotropin eksikliğinde premenopozal kadında düzensiz adet ya da amenore, anovulatuvar infertilite, sıcak basması ve zamanla vajinal atrofi görülür; başlangıçta fizik bulgu yoktur, birkaç yıl sonra östrojen verilmezse meme dokusu azalır ve kemik mineral yoğunluğu düşer. Prolaktin eksikliğinin bilinen tek klinik sonucu doğum sonrası laktasyon yapamamadır (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan sendromunda tablo hasarın yaygınlığına göre değişir. Ağır olguda doğum sonrası ilk gün ve haftalarda halsizlik, iştahsızlık, kilo kaybı ve süt gelmemesi görülür; daha hafif olguda laktasyon başarısızlığı, adetin dönmemesi ve cinsel kıllarda dökülme ön plandadır; hafif olguda eksiklikler yıllarca fark edilmeyebilir (UpToDate, Snyder). 114 hastalık seride kadınların %53'ü özgül olmayan belirtilerle, %31'i adrenal yetmezliği düşündüren belirtilerle, %10'u hipogonadizm belirtileriyle başvurmuş; ortalama tanı gecikmesi 19,7 yıl, tanı anında hastaların %55'i panhipopitüitarizmde, %45'i kısmi hipopitüitarizmde bulunmuştur (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Akut başvuruda baş ağrısı, bilinç kaybı, laktasyon başarısızlığı ve akut adrenal yetmezlik belirtileri (hipotansiyon, hipoglisemi, bulantı, kusma, hiponatremi) görülür; doğum sonrası baş ağrısı, hipotansiyon ve hipoglisemi hipofiz yetmezliği şüphesini uyandırmalıdır (Karaca-Kelestimur 2025). En ağır uçta doğum sonrası hipotansiyon, şok ve bilinç değişikliğiyle gelen panhipopitüitarizm hayatı tehdit eder ve yoğun bakım gerektirir (Mc Donald ve ark. 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kronik fenotip: koltuk altı ve pubik kıllarda seyrelme, meme dokusunda atrofi, ağız ve göz çevresinde ince kırışıklık, kuru ve hipopigmente cilt; kabızlık, soğuk intoleransı, solukluk, halsizlik, kilo kaybı, hipotansiyon ve hipoglisemi eşlik edebilir (Karaca-Kelestimur 2025). Tetikleyici bir stres altında adrenal kriz, dolaşım çöküşü, miksödem koması ve ölüm gelişebilir (Karaca-Kelestimur 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Sheehan sendromunda bildirilen sıklıklar\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bulgu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bildirilen sıklık</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH eksikliği</td><td class=\"border border-slate-200 p-2 align-top\">%56-100</td><td class=\"border border-slate-200 p-2 align-top\">Seriler arası fark, tanıya kadar geçen süre ve kullanılan testlerden kaynaklanır (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">TSH eksikliği</td><td class=\"border border-slate-200 p-2 align-top\">%73-100</td><td class=\"border border-slate-200 p-2 align-top\">Aynı gerekçe (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">GH, prolaktin, gonadotropin</td><td class=\"border border-slate-200 p-2 align-top\">En sık etkilenenler</td><td class=\"border border-slate-200 p-2 align-top\">Korunmuş olabilirler; GH ve prolaktin eksikliği diğer hipopitüitarizm türlerinden daha sık ve ağırdır (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hiponatremi</td><td class=\"border border-slate-200 p-2 align-top\">%21-59</td><td class=\"border border-slate-200 p-2 align-top\">Acilde hiponatremi ayırıcı tanısında akla gelmelidir (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Amenore</td><td class=\"border border-slate-200 p-2 align-top\">Serilerin çoğunda yaklaşık %82-88</td><td class=\"border border-slate-200 p-2 align-top\">Tablo 2'deki bildirimlerden okundu; bir seride %55 (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Anemi</td><td class=\"border border-slate-200 p-2 align-top\">Serilerde %32-74</td><td class=\"border border-slate-200 p-2 align-top\">Tablo 2'deki bildirimlerden okundu (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Elektrolit bozuklukları (78 hastalık seri)</td><td class=\"border border-slate-200 p-2 align-top\">Na %59 · K %27 · Ca %36 · Mg %47 · fosfat %23</td><td class=\"border border-slate-200 p-2 align-top\">Medyan sodyum 119 mEq/L (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Arginin vazopressin eksikliği (DI)</td><td class=\"border border-slate-200 p-2 align-top\">Seyrek; belirgin DI nadir, subklinik eksiklik sık</td><td class=\"border border-slate-200 p-2 align-top\">Susama eşiği yükselebilir (Karaca-Kelestimur 2025; UpToDate, Snyder)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Elektrolit bozukluklarının mekanizması tam açıklanmış değildir: kortizol ve tiroid yetersizliği hiponatreminin bilinen nedenleridir, GH, prolaktin ve östrojen eksikliğinin de katkısı olabilir; derleme bu konuda daha fazla araştırma gerektiğini belirtir (Karaca-Kelestimur 2025). Hipoglisemi komadaki Sheehan'lı hastalarda sık bir laboratuvar bulgusudur; kortizol, GH ve tiroid eksikliği katkıda bulunur ve uygun replasmanla kolayca düzelir (Karaca-Kelestimur 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Zihinsel tablo: ilk başvuruda bilinç bulanıklığından komaya uzanan bilişsel değişiklik %8-22 oranında görülür ve çoğunlukla hipoglisemi, hiponatremi ve adrenal ya da tiroid yetersizliğiyle açıklanır; glukokortikoid ve levotiroksinle belirgin düzelir. Bir çalışmada Sheehan'lı hastaların %7'sinde tanı anında ya da tedavi sırasında ruhsal bozukluk saptanmış, tanı gecikmesi daha uzun olanlarda bu daha sık bulunmuş ve hiponatreminin hızlı düzeltilmesi ile ilişkilendirilmiştir (Karaca-Kelestimur 2025).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Genel ilke: ön hipofiz hasarı ani ya da yavaş, hafif ya da ağır olabilir ve bir, birkaç ya da tüm hormonları etkileyebilir; tabloyu başlangıç hızı, eksikliğin şiddeti, eksik hormon sayısı ve kitle etkisinin varlığı belirler (UpToDate, Snyder). Genel kural olarak gonadotropin ve GH salgısı ACTH ve TSH'ye göre daha sık etkilenir; ama pek çok istisna olur ve bir hormonun durumundan başkasının durumu çıkarılamaz (UpToDate, Snyder). Sıra bu nedenle yasa değil eğilimdir; ayrıntısı klinik tablo kardeş sayfasındadır.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kortikotropin eksikliği (santral adrenal yetmezlik) neredeyse tümüyle kortizol eksikliğinin tablosudur; en ağır biçimde periferik damar tonusu kaybı nedeniyle vasküler kollapsla ölüme yol açar. Birincil adrenal yetmezlikten iki farkı vardır: aldosteron eksikliği olmadığı için tuz kaybı, volüm kontraksiyonu ve hiperkalemi yoktur, ACTH yükselmediği için hiperpigmentasyon yoktur; hiponatremi ise her ikisinde de görülür ve nedeni aldosteron değil kortizol eksikliğine bağlı uygunsuz ADH salgısıdır (Oelkers 1989; UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Gonadotropin eksikliğinde premenopozal kadında düzensiz adet ya da amenore, anovulatuvar infertilite, sıcak basması ve zamanla vajinal atrofi görülür; başlangıçta fizik bulgu yoktur, birkaç yıl sonra östrojen verilmezse meme dokusu azalır ve kemik mineral yoğunluğu düşer. Prolaktin eksikliğinin bilinen tek klinik sonucu doğum sonrası laktasyon yapamamadır (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan sendromunda tablo hasarın yaygınlığına göre değişir. Ağır olguda doğum sonrası ilk gün ve haftalarda halsizlik, iştahsızlık, kilo kaybı ve süt gelmemesi görülür; daha hafif olguda laktasyon başarısızlığı, adetin dönmemesi ve cinsel kıllarda dökülme ön plandadır; hafif olguda eksiklikler yıllarca fark edilmeyebilir (Keleştimur 2003; Dökmetaş 2006; Sert 2003). 114 hastalık seride kadınların %53'ü özgül olmayan belirtilerle, %31'i adrenal yetmezliği düşündüren belirtilerle, %10'u hipogonadizm belirtileriyle başvurmuş; ortalama tanı gecikmesi 19,7 yıl, tanı anında hastaların %55'i panhipopitüitarizmde, %45'i kısmi hipopitüitarizmde bulunmuştur (Diri 2014).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Akut başvuruda baş ağrısı, bilinç kaybı, laktasyon başarısızlığı ve akut adrenal yetmezlik belirtileri (hipotansiyon, hipoglisemi, bulantı, kusma, hiponatremi) görülür; doğum sonrası baş ağrısı, hipotansiyon ve hipoglisemi hipofiz yetmezliği şüphesini uyandırmalıdır (Lust 2001; Gei-Guardia 2011; Furnica 2015). En ağır uçta doğum sonrası hipotansiyon, şok ve bilinç değişikliğiyle gelen panhipopitüitarizm hayatı tehdit eder ve yoğun bakım gerektirir (Mc Donald ve ark. 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kronik fenotip: koltuk altı ve pubik kıllarda seyrelme, meme dokusunda atrofi, ağız ve göz çevresinde ince kırışıklık, kuru ve hipopigmente cilt; kabızlık, soğuk intoleransı, solukluk, halsizlik, kilo kaybı, hipotansiyon ve hipoglisemi eşlik edebilir (Karaca 2016). Tetikleyici bir stres altında adrenal kriz, dolaşım çöküşü, miksödem koması ve ölüm gelişebilir (Diri 2014; Gokalp 2016; Lim 2015; Dash 1993).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Sheehan sendromunda bildirilen sıklıklar\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bulgu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bildirilen sıklık</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH eksikliği</td><td class=\"border border-slate-200 p-2 align-top\">%56-100</td><td class=\"border border-slate-200 p-2 align-top\">Seriler arası fark, tanıya kadar geçen süre ve kullanılan testlerden kaynaklanır (Diri 2014; Dökmetaş 2006; Gokalp 2016; Kelestimur 2005; Lim 2015; Ozbey 1994; Sert 2003)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">TSH eksikliği</td><td class=\"border border-slate-200 p-2 align-top\">%73-100</td><td class=\"border border-slate-200 p-2 align-top\">Aynı gerekçe (Diri 2014; Dökmetaş 2006; Gokalp 2016; Kelestimur 2005; Lim 2015; Ozbey 1994; Sert 2003)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">GH, prolaktin, gonadotropin</td><td class=\"border border-slate-200 p-2 align-top\">En sık etkilenenler</td><td class=\"border border-slate-200 p-2 align-top\">Korunmuş olabilirler; GH ve prolaktin eksikliği diğer hipopitüitarizm türlerinden daha sık ve ağırdır (Diri 2014; Du 2015; Lim 2015; Ozbey 1994; Laway 2016; Uzun 2024)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hiponatremi</td><td class=\"border border-slate-200 p-2 align-top\">%21-59</td><td class=\"border border-slate-200 p-2 align-top\">Acilde hiponatremi ayırıcı tanısında akla gelmelidir (Gei-Guardia 2011; Lim 2015; Kurtulmus 2006; Zargar 1996)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Amenore</td><td class=\"border border-slate-200 p-2 align-top\">Serilerin çoğunda yaklaşık %82-88</td><td class=\"border border-slate-200 p-2 align-top\">Tablo 2'deki bildirimlerden okundu; bir seride %55 (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Anemi</td><td class=\"border border-slate-200 p-2 align-top\">Serilerde %32-74</td><td class=\"border border-slate-200 p-2 align-top\">Tablo 2'deki bildirimlerden okundu (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Elektrolit bozuklukları (78 hastalık seri)</td><td class=\"border border-slate-200 p-2 align-top\">Na %59 · K %27 · Ca %36 · Mg %47 · fosfat %23</td><td class=\"border border-slate-200 p-2 align-top\">Medyan sodyum 119 mEq/L (Lim 2015)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Arginin vazopressin eksikliği (DI)</td><td class=\"border border-slate-200 p-2 align-top\">Seyrek; belirgin DI nadir, subklinik eksiklik sık</td><td class=\"border border-slate-200 p-2 align-top\">Susama eşiği yükselebilir (Diri 2014; Weiner 1979; Atmaca 2007; Bakiri 1984; Jialal 1987)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Elektrolit bozukluklarının mekanizması tam açıklanmış değildir: kortizol ve tiroid yetersizliği hiponatreminin bilinen nedenleridir, GH, prolaktin ve östrojen eksikliğinin de katkısı olabilir; derleme bu konuda daha fazla araştırma gerektiğini belirtir (Dimke 2007; Hansen 2001; Greenlee 2015; Stachenfeld 2002; Karaca-Kelestimur 2025). Hipoglisemi komadaki Sheehan'lı hastalarda sık bir laboratuvar bulgusudur; kortizol, GH ve tiroid eksikliği katkıda bulunur ve uygun replasmanla kolayca düzelir (Ozbey 1994; Güven 2000).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Zihinsel tablo: ilk başvuruda bilinç bulanıklığından komaya uzanan bilişsel değişiklik %8-22 oranında görülür ve çoğunlukla hipoglisemi, hiponatremi ve adrenal ya da tiroid yetersizliğiyle açıklanır; glukokortikoid ve levotiroksinle belirgin düzelir. Bir çalışmada Sheehan'lı hastaların %7'sinde tanı anında ya da tedavi sırasında ruhsal bozukluk saptanmış, tanı gecikmesi daha uzun olanlarda bu daha sık bulunmuş ve hiponatreminin hızlı düzeltilmesi ile ilişkilendirilmiştir (Karaca-Kelestimur 2025).</p>"
     },
     {
       "heading": "Tanı: Ne Zaman Şüphelenmeli, Hangi Test, Hangi Eşik",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tanının dayanağı öyküdür: hipotalamik ya da hipofizer kitle, hipofiz cerrahisi ya da radyoterapi, bilinç kaybı ya da yatış gerektiren kafa travması, menenjit-ensefalit, doğumda aşırı kanama ya da laktasyon olmaması öyküsü olan her hasta riskli kabul edilir ve bazal hormonlarla, gerekirse dinamik testlerle değerlendirilir; kesin tanı hipofiz hormon eksikliğinin gösterilmesiyle konur (TEMD 2022). UpToDate, ≥1 cm'lik sellar kitlesi ya da herhangi bir boyutta yaygın hipofiz büyümesi olan her hastada hormon salgısının sınanmasını ister (UpToDate, Snyder). Gebelikle ilişkili kanama geçirmiş kadınların taranması gerektiği ders kitabında da yazılıdır (Lubitz 2022).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan'a özgü ölçütler (Kelestimur'un 2003 ölçütlerinin 2016'da değiştirilmiş biçimi): kronik dönemde zorunlu ölçütler hipofiz MR'ında kısmi ya da tam boş sella görünümü ve doğum sonrası kanama öyküsüdür; güçlü düşündüren ölçütler doğumda ya da sonrasında transfüzyon ya da sıvı gerektirebilecek ağır hipotansiyon ya da şok, doğum sonrası agalaktia ve doğumdan sonra düzenli adetin başlamamasıdır (Karaca-Kelestimur 2025). Derleme, doğum sonrası düşük prolaktini Sheehan'ın göstergesi olarak ve prolaktin ölçümünü ileri incelemeye karar vermenin ilk adımı olarak önerir (Karaca-Kelestimur 2025); UpToDate ise kanama sonrası erken dönemde prolaktin ölçmenin emzirme yeteneğini öngörmedeki değerinin çalışılmadığını söyler (UpToDate, Snyder). Fark tablosunda yer alır.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Zamanlama kuralı: doğum sonrası olağan dışı ağır kanamadan sonra hipopitüitarizm şüphesi varsa değerlendirme yapılır; kanama ağırsa ve özellikle hipotansiyon eşlik ediyorsa hasta hemen adrenal yetmezlik açısından değerlendirilip tedavi edilir, diğer hormonal eksiklikler dört ila altı hafta sonra değerlendirilebilir (UpToDate, Snyder).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Eksen eksen tanı ölçütleri\" tabindex=\"0\"><table class=\"w-full min-w-[820px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eksen</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Temel yaklaşım</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eşik ve not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kortikotropin (ACTH)</td><td class=\"border border-slate-200 p-2 align-top\">Sabah (6-9 / 8-9) bazal kortizol; belirsizse ACTH rezervi testi</td><td class=\"border border-slate-200 p-2 align-top\">TEMD 2022: ≥15 µg/dL normal, <3 µg/dL büyük olasılıkla adrenal yetmezlik (özgüllük %99,7), 3-15 arası stimülasyon testi. UpToDate: ≤3 µg/dL (ikinci ölçümle doğrulanmış) güçlü kanıt, ≥18 µg/dL normal, arası ACTH rezervi testi (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH rezervi testleri</td><td class=\"border border-slate-200 p-2 align-top\">Standart doz (250 µg) kosintropin; düşük doz (1 µg); glukagon; insülin tolerans testi</td><td class=\"border border-slate-200 p-2 align-top\">Standart testte zirve kortizol ≥18 µg/dL normaldir; yeni gelişen ACTH eksikliğinde (ilk ~4 hafta) adrenal henüz atrofik olmadığından yanlışlıkla normal çıkabilir. Glukagon testinde zirve kortizol için 9-10 µg/dL ve üzeri önerilir (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tirotropin (TSH)</td><td class=\"border border-slate-200 p-2 align-top\">Serbest T4 (ya da total T4) ölçümü</td><td class=\"border border-slate-200 p-2 align-top\">TSH tek başına tanıda kullanılamaz; sT4 düşükken TSH düşük, uyumsuz biçimde normal ya da hafif yüksek ise santral hipotiroidi (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Gonadotropinler</td><td class=\"border border-slate-200 p-2 align-top\">Kadında östradiol + FSH; erkekte sabah testosteron</td><td class=\"border border-slate-200 p-2 align-top\">Adeti düzenli kadında test gerekmez; düşük östradiolle düşük ya da uyumsuz normal gonadotropin hipogonadotropik hipogonadizm; postmenopozal kadında yüksek olması gereken gonadotropinin düşük bulunması da yetersizliği düşündürür (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Büyüme hormonu (GH)</td><td class=\"border border-slate-200 p-2 align-top\">IGF-1 + dinamik test</td><td class=\"border border-slate-200 p-2 align-top\">Bazal GH ve normal IGF-1 tanıyı dışlamaz; GH dışında ≥3 hipofiz hormon eksikliği olan hastada IGF-1 ≤95 ng/mL ise GH eksikliği olasılığı %95'in üzerindedir (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Prolaktin</td><td class=\"border border-slate-200 p-2 align-top\">Rutin test yok; doğum sonrası düşük prolaktin ipucudur</td><td class=\"border border-slate-200 p-2 align-top\">Düşük ve normal değerleri ayırmak zordur, prolaktin rezervi için standart test yoktur (UpToDate, Snyder)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Dinamik test sınırı: Sheehan derlemesi, düşük doz ACTH testinin belirsiz olgularda kullanılabileceğini ama akut Sheehan'da tanıyı kaçırabileceğini söyler (Karaca-Kelestimur 2025). UpToDate'te de kosintropin testi hipofiz cerrahisi, apopleksi ya da sap travması gibi yeni ACTH eksikliği gelişen durumlarda güvenilir olmayabilir (UpToDate, Snyder). TEMD, CRH ve metirapon testlerini sınırlılıkları ve son kılavuzlarda yer almamaları nedeniyle önermez; UpToDate ise metirapon testini yeni ACTH eksikliği gelişen hastalarda özellikle yararlı sayar (TEMD 2022; UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Görüntüleme: hipotalamus ve hipofizin gadolinyumlu ve gadolinyumsuz MR'ı seçilecek görüntüleme yöntemidir (Lubitz 2022). Sheehan'da geç dönemde fibröz skarın nekrotik dokunun yerini almasıyla boş sella görünümü izlenir (Karaca-Kelestimur 2025). UpToDate, normal boyutlu sella içinde küçülmüş hipofizin bazen MR'da boş sella olarak okunduğunu da belirtir (UpToDate, Snyder).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tanının dayanağı öyküdür: hipotalamik ya da hipofizer kitle, hipofiz cerrahisi ya da radyoterapi, bilinç kaybı ya da yatış gerektiren kafa travması, menenjit-ensefalit, doğumda aşırı kanama ya da laktasyon olmaması öyküsü olan her hasta riskli kabul edilir ve bazal hormonlarla, gerekirse dinamik testlerle değerlendirilir; kesin tanı hipofiz hormon eksikliğinin gösterilmesiyle konur (TEMD 2022). UpToDate, ≥1 cm'lik sellar kitlesi ya da herhangi bir boyutta yaygın hipofiz büyümesi olan her hastada hormon salgısının sınanmasını ister (UpToDate, Snyder). Gebelikle ilişkili kanama geçirmiş kadınların taranması gerektiği ders kitabında da yazılıdır (Lubitz 2022).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan'a özgü ölçütler (Kelestimur'un 2003 ölçütlerinin 2016'da değiştirilmiş biçimi): kronik dönemde zorunlu ölçütler hipofiz MR'ında kısmi ya da tam boş sella görünümü ve doğum sonrası kanama öyküsüdür; güçlü düşündüren ölçütler doğumda ya da sonrasında transfüzyon ya da sıvı gerektirebilecek ağır hipotansiyon ya da şok, doğum sonrası agalaktia ve doğumdan sonra düzenli adetin başlamamasıdır (Diri 2016; Keleştimur 2003). Derleme, doğum sonrası düşük prolaktini Sheehan'ın göstergesi olarak ve prolaktin ölçümünü ileri incelemeye karar vermenin ilk adımı olarak önerir (Karaca-Kelestimur 2025); UpToDate ise kanama sonrası erken dönemde prolaktin ölçmenin emzirme yeteneğini öngörmedeki değerinin çalışılmadığını söyler (UpToDate, Snyder). Fark tablosunda yer alır.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Zamanlama kuralı: doğum sonrası olağan dışı ağır kanamadan sonra hipopitüitarizm şüphesi varsa değerlendirme yapılır; kanama ağırsa ve özellikle hipotansiyon eşlik ediyorsa hasta hemen adrenal yetmezlik açısından değerlendirilip tedavi edilir, diğer hormonal eksiklikler dört ila altı hafta sonra değerlendirilebilir (UpToDate, Snyder).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Eksen eksen tanı ölçütleri\" tabindex=\"0\"><table class=\"w-full min-w-[820px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eksen</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Temel yaklaşım</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eşik ve not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kortikotropin (ACTH)</td><td class=\"border border-slate-200 p-2 align-top\">Sabah (6-9 / 8-9) bazal kortizol; belirsizse ACTH rezervi testi</td><td class=\"border border-slate-200 p-2 align-top\">TEMD 2022: ≥15 µg/dL normal, <3 µg/dL büyük olasılıkla adrenal yetmezlik (özgüllük %99,7), 3-15 arası stimülasyon testi. UpToDate: ≤3 µg/dL (ikinci ölçümle doğrulanmış) güçlü kanıt, ≥18 µg/dL normal, arası ACTH rezervi testi (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH rezervi testleri</td><td class=\"border border-slate-200 p-2 align-top\">Standart doz (250 µg) kosintropin; düşük doz (1 µg); glukagon; insülin tolerans testi</td><td class=\"border border-slate-200 p-2 align-top\">Standart testte zirve kortizol ≥18 µg/dL normaldir; yeni gelişen ACTH eksikliğinde (ilk ~4 hafta) adrenal henüz atrofik olmadığından yanlışlıkla normal çıkabilir. Glukagon testinde zirve kortizol için 9-10 µg/dL ve üzeri önerilir (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tirotropin (TSH)</td><td class=\"border border-slate-200 p-2 align-top\">Serbest T4 (ya da total T4) ölçümü</td><td class=\"border border-slate-200 p-2 align-top\">TSH tek başına tanıda kullanılamaz; sT4 düşükken TSH düşük, uyumsuz biçimde normal ya da hafif yüksek ise santral hipotiroidi (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Gonadotropinler</td><td class=\"border border-slate-200 p-2 align-top\">Kadında östradiol + FSH; erkekte sabah testosteron</td><td class=\"border border-slate-200 p-2 align-top\">Adeti düzenli kadında test gerekmez; düşük östradiolle düşük ya da uyumsuz normal gonadotropin hipogonadotropik hipogonadizm; postmenopozal kadında yüksek olması gereken gonadotropinin düşük bulunması da yetersizliği düşündürür (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Büyüme hormonu (GH)</td><td class=\"border border-slate-200 p-2 align-top\">IGF-1 + dinamik test</td><td class=\"border border-slate-200 p-2 align-top\">Bazal GH ve normal IGF-1 tanıyı dışlamaz; GH dışında ≥3 hipofiz hormon eksikliği olan hastada IGF-1 ≤95 ng/mL ise GH eksikliği olasılığı %95'in üzerindedir (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Prolaktin</td><td class=\"border border-slate-200 p-2 align-top\">Rutin test yok; doğum sonrası düşük prolaktin ipucudur</td><td class=\"border border-slate-200 p-2 align-top\">Düşük ve normal değerleri ayırmak zordur, prolaktin rezervi için standart test yoktur (UpToDate, Snyder)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Dinamik test sınırı: Sheehan derlemesi, düşük doz ACTH testinin belirsiz olgularda kullanılabileceğini ama akut Sheehan'da tanıyı kaçırabileceğini söyler (Karaca-Kelestimur 2025). UpToDate'te de kosintropin testi hipofiz cerrahisi, apopleksi ya da sap travması gibi yeni ACTH eksikliği gelişen durumlarda güvenilir olmayabilir (UpToDate, Snyder). TEMD, CRH ve metirapon testlerini sınırlılıkları ve son kılavuzlarda yer almamaları nedeniyle önermez; UpToDate ise metirapon testini yeni ACTH eksikliği gelişen hastalarda özellikle yararlı sayar (TEMD 2022; UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Görüntüleme: hipotalamus ve hipofizin gadolinyumlu ve gadolinyumsuz MR'ı seçilecek görüntüleme yöntemidir (Ascoli 2006). Sheehan'da geç dönemde fibröz skarın nekrotik dokunun yerini almasıyla boş sella görünümü izlenir (Karaca-Kelestimur 2025). UpToDate, normal boyutlu sella içinde küçülmüş hipofizin bazen MR'da boş sella olarak okunduğunu da belirtir (UpToDate, Snyder).</p>"
     },
     {
       "heading": "Ayırıcı Tanı: Doğum Sonrası ve Hipofiz Kitlesinde Neleri Düşünmeli",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Doğum sonrası hipofiz yetmezliğinde üç tablo gebelik ve postpartum döneme özgü eğilim gösterir: lenfositik hipofizit, Sheehan sendromu ve hipofiz apopleksisi; hızlı tanıma ölümcül komplikasyonları önlemek için esastır (Mc Donald ve ark. 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ayırıcı tanı\" tabindex=\"0\"><table class=\"w-full min-w-[820px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tablo</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Öne çıkan özellik</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sheehan'dan ayıran</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Lenfositik hipofizit</td><td class=\"border border-slate-200 p-2 align-top\">Çoğu kez gebeliğin sonu ya da postpartum dönemde; kitlenin boyutuyla orantısız şiddette baş ağrısı; ACTH ve TSH hücrelerinde tercihli işlev kaybı birçok çalışmada bildirilmiştir, ancak daha yeni bir çalışmada en sık hipogonadizm bulunmuştur (UpToDate, Snyder)</td><td class=\"border border-slate-200 p-2 align-top\">Hipofiz büyür ve ardından yıkım gelir; MR'da kontrastla homojen boyanan hipofiz kitlesi ya da sap kalınlaşması görülebilir (Lubitz 2022). Ön ve arka hipofiz yetmezliği birlikteyse inflamatuar ya da infiltratif süreç düşünülür; lenfositik hipofizit, immünoterapi ilişkili hipofizit ve inflamatuar süreçlerde en erken ve ilk bulgu ACTH eksikliğidir (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipofiz apopleksisi</td><td class=\"border border-slate-200 p-2 align-top\">Çoğunlukla önceden var olan adenomda ani kanama ya da enfarkt; şiddetli baş ağrısı, retroorbital ağrı, görme bozukluğu, kranyal sinir felci (Mc Donald ve ark. 2025)</td><td class=\"border border-slate-200 p-2 align-top\">35 olguluk seride baş ağrısı %97, görme alanı kaybı %71, görme keskinliği azalması %66; MR'da kanamayı BT'den daha sık gösterir (UpToDate, Snyder)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipofiz adenomu</td><td class=\"border border-slate-200 p-2 align-top\">Kitle etkisi, görme bozukluğu; ilk giden hormon GH, en son genellikle ACTH (TEMD 2022)</td><td class=\"border border-slate-200 p-2 align-top\">Öykü ve MR'da kitle; Sheehan'da kronik dönemde boş sella</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer sellar kitleler</td><td class=\"border border-slate-200 p-2 align-top\">Kraniyofarenjiyoma, Rathke yarığı kisti, menenjiyom, germinom, dermoid kist, lenfoma (TEMD 2022)</td><td class=\"border border-slate-200 p-2 align-top\">Kitle varlığı; postpartum kadında Sheehan akılda tutulmalıdır (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hiponatremiyle gelen hasta</td><td class=\"border border-slate-200 p-2 align-top\">Acil serviste hiponatremi ayırıcı tanısı (Karaca-Kelestimur 2025)</td><td class=\"border border-slate-200 p-2 align-top\">Öykü: doğum, laktasyon, adet; kortizol ve tiroid ölçümü</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Antihipofiz antikorları ayırıcı tanıda kullanılamaz: duyarlılık ve özgüllükleri düşüktür (Varlamov-Fleseriu 2022). TEMD de birkaç hipofiz otoantijen adayı tanımlanmasına karşın hiçbirinin tanısal yararının kanıtlanamadığını belirtir (TEMD 2022).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Doğum sonrası hipofiz yetmezliğinde üç tablo gebelik ve postpartum döneme özgü eğilim gösterir: lenfositik hipofizit, Sheehan sendromu ve hipofiz apopleksisi; hızlı tanıma ölümcül komplikasyonları önlemek için esastır (Mc Donald ve ark. 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ayırıcı tanı\" tabindex=\"0\"><table class=\"w-full min-w-[820px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tablo</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Öne çıkan özellik</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sheehan'dan ayıran</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Lenfositik hipofizit</td><td class=\"border border-slate-200 p-2 align-top\">Çoğu kez gebeliğin sonu ya da postpartum dönemde; kitlenin boyutuyla orantısız şiddette baş ağrısı; ACTH ve TSH hücrelerinde tercihli işlev kaybı birçok çalışmada bildirilmiştir, ancak daha yeni bir çalışmada en sık hipogonadizm bulunmuştur (Powrie 1995; Honegger 2015)</td><td class=\"border border-slate-200 p-2 align-top\">Hipofiz büyür ve ardından yıkım gelir; MR'da kontrastla homojen boyanan hipofiz kitlesi ya da sap kalınlaşması görülebilir (Lubitz 2022). Ön ve arka hipofiz yetmezliği birlikteyse inflamatuar ya da infiltratif süreç düşünülür; lenfositik hipofizit, immünoterapi ilişkili hipofizit ve inflamatuar süreçlerde en erken ve ilk bulgu ACTH eksikliğidir (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipofiz apopleksisi</td><td class=\"border border-slate-200 p-2 align-top\">Çoğunlukla önceden var olan adenomda ani kanama ya da enfarkt; şiddetli baş ağrısı, retroorbital ağrı, görme bozukluğu, kranyal sinir felci (Briet 2015)</td><td class=\"border border-slate-200 p-2 align-top\">35 olguluk seride baş ağrısı %97, görme alanı kaybı %71, görme keskinliği azalması %66; MR'da kanamayı BT'den daha sık gösterir (Randeva 1999)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipofiz adenomu</td><td class=\"border border-slate-200 p-2 align-top\">Kitle etkisi, görme bozukluğu; ilk giden hormon GH, en son genellikle ACTH (TEMD 2022)</td><td class=\"border border-slate-200 p-2 align-top\">Öykü ve MR'da kitle; Sheehan'da kronik dönemde boş sella</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer sellar kitleler</td><td class=\"border border-slate-200 p-2 align-top\">Kraniyofarenjiyoma, Rathke yarığı kisti, menenjiyom, germinom, dermoid kist, lenfoma (TEMD 2022)</td><td class=\"border border-slate-200 p-2 align-top\">Kitle varlığı; postpartum kadında Sheehan akılda tutulmalıdır (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hiponatremiyle gelen hasta</td><td class=\"border border-slate-200 p-2 align-top\">Acil serviste hiponatremi ayırıcı tanısı (Karaca-Kelestimur 2025)</td><td class=\"border border-slate-200 p-2 align-top\">Öykü: doğum, laktasyon, adet; kortizol ve tiroid ölçümü</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Antihipofiz antikorları ayırıcı tanıda kullanılamaz: duyarlılık ve özgüllükleri düşüktür (Carmichael 2012; Varlamov-Fleseriu 2022). TEMD de birkaç hipofiz otoantijen adayı tanımlanmasına karşın hiçbirinin tanısal yararının kanıtlanamadığını belirtir (TEMD 2022).</p>"
     },
     {
       "heading": "Tedavi: Eksen Eksen Replasman",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tedavi, saptanan her hormon eksikliğinin tedavisinin toplamıdır; kortikotropin, tirotropin ve gonadotropin eksikliklerinin tedavisi hedef bez yetmezliklerinin tedavisine birçok yönden benzer, bazı yönlerden ayrılır; GH eksikliğinin tedavisi hipopitüitarizme özgüdür (UpToDate, Snyder). Replasman fizyolojik hormon salgısını taklit edecek biçimde verilir ve her hasta hastalığı ve tedavisi konusunda eğitilmelidir (TEMD 2022).</p><div class=\"bg-red-50 border border-red-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-red-900 text-[11px] uppercase mb-2\">Hayati kural: önce kortizol</h4><p class=\"text-[11px] text-red-900 leading-relaxed\">Hem ACTH hem TSH eksikliği olan hastada önce glukokortikoid replasmanı yapılmalıdır. Adrenal işlev (ACTH rezervi dahil) değerlendirilip normal bulunmadan ya da eksikse tedavi edilmeden tiroksin verilmemelidir: tek başına hipotiroidi tedavisi, az miktarda üretilen kortizolun klirensini artırarak kortizol eksikliğini ağırlaştırabilir ve adrenal krizi tetikleyebilir (UpToDate, Snyder; TEMD 2022; Karaca-Kelestimur 2025).</p></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Akut adrenal yetmezlikle başvuran Sheehan'lı hastada kortizol ölçümü için kan örneği alındıktan hemen sonra glukokortikoid başlanmalıdır (Karaca-Kelestimur 2025). Ağır olguda sıvı resüsitasyonu, yüksek doz intravenöz hidrokortizon ve yoğun bakım izlemi gerekir (Mc Donald ve ark. 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Replasman özeti\" tabindex=\"0\"><table class=\"w-full min-w-[860px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eksik hormon</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Replasman ve doz</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ayar, uyarı</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH</td><td class=\"border border-slate-200 p-2 align-top\">Hidrokortizon: UpToDate 15-25 mg/gün, TEMD 15-20 mg/gün (2-3 dozda; sabah en büyük doz)</td><td class=\"border border-slate-200 p-2 align-top\">Doz ayarı için güvenilir belirteç yoktur; plazma ACTH'si, serum, tükürük ve idrar kortizolü kullanılamaz, klinik değerlendirme esastır. Mineralokortikoid gerekmez. Stres, hastalık ve cerrahide doz artırılır; kimlik/kolye taşınır (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">TSH</td><td class=\"border border-slate-200 p-2 align-top\">Levotiroksin; UpToDate 1,6 µg/kg ile başlanır, TEMD ortalama 1,6 µg/kg (genellikle 75-150 µg/gün)</td><td class=\"border border-slate-200 p-2 align-top\">Doz TSH ile değil serbest T4 ile ayarlanır (referans aralığın üst yarısı, UpToDate'te orta noktanın biraz üstü). Yaşlıda ve koroner hastada düşük dozla başlanıp yavaş artırılır (UpToDate, Snyder; TEMD 2022; Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FSH/LH (kadın)</td><td class=\"border border-slate-200 p-2 align-top\">Premenopozal kadında östrojen + (uterus varsa) progestin. UpToDate transdermal östradiol önerir, progestin ayın 1-12. günleri</td><td class=\"border border-slate-200 p-2 align-top\">Karaca-Kelestimur: DVT, PE, ağır siroz, aktif viral hepatit, kontrolsüz ağır hipertansiyon dışında verilir; ortalama menopoz yaşına kadar sürdürülebilir; oral östrojen IGF-1'i düşürür (UpToDate, Snyder; Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FSH/LH (erkek)</td><td class=\"border border-slate-200 p-2 align-top\">Testosteron (TEMD: 250 mg i.m. 3-4 haftada bir ya da 50-100 mg/gün jel)</td><td class=\"border border-slate-200 p-2 align-top\">Yeterlilik testosteronla izlenir, LH ile değil; fertilite isteğinde gonadotropin (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">GH</td><td class=\"border border-slate-200 p-2 align-top\">TEMD: 0,3-0,6 mg/gün s.c.; 30-60 yaşta 0,2-0,3 mg ile başlanıp IGF-1'e göre 0,1-0,2 mg artırılır</td><td class=\"border border-slate-200 p-2 align-top\">Ayrıntı ve tartışma aşağıda; Fark tablosunda (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Prolaktin</td><td class=\"border border-slate-200 p-2 align-top\">Tedavi yoktur</td><td class=\"border border-slate-200 p-2 align-top\">Rekombinant insan prolaktini yalnız deneysel; 5 kadında 28 günde süt miktarı 3,4'ten 66,1 mL/güne çıkmıştır (UpToDate, Snyder)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Arka hipofiz (DI)</td><td class=\"border border-slate-200 p-2 align-top\">Desmopressin</td><td class=\"border border-slate-200 p-2 align-top\">Glukokortikoid replasmanı subklinik DI'yı açığa çıkarabilir; poliüri çıkarsa izlem gerekir (UpToDate, Snyder; Lubitz 2022)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hidrokortizon dozunda Sheehan'a özgü bir dikkat: derlemenin yazarları Sheehan'da minimal replasman dozlarında bile glukokortikoid fazlalığının diğer hipopitüitarizm türlerinden çok daha sık olduğunu yazar, ancak bu görüş yazarların kişisel deneyimidir (Karaca-Kelestimur 2025). GH replasmanı glukokortikoid gereksinimini artırabilir, levotiroksin gereksinimini artırabilir ya da hafif sekonder hipotiroidiyi açığa çıkarabilir (Karaca-Kelestimur 2025). Günlük çift salınımlı hidrokortizon ya da sürekli hidrokortizon infüzyon pompası kilo, kan basıncı, glisemi ve yaşam kalitesi açısından daha iyi sonuç vermiş görünür ama yaygın olarak bulunmaz (Karaca-Kelestimur 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Androjen ve DHEA: kadınlarda androjen replasmanı konusunda veri yetersizdir; 51 hipopitüitarizmli kadında 150-300 µg/gün transdermal testosteron bir yıl boyunca kalça ve radius KMY'sini artırmış, omurgayı artırmamış, üçte birinde akne yapmıştır; UpToDate yine de kadında testosteron replasmanını önermez (UpToDate, Snyder). Plasebo kontrollü çapraz bir çalışmada DHEA replasmanı DHEAS normalleştiğinde cinsel işlevi düzeltmiştir (Karaca-Kelestimur 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">GH replasmanı Sheehan'da özel bir önem taşır, çünkü GH eksikliği çoğu hastada ağırdır; GH diğer replasmanlardan sonra yapılabilir, dozu klinik yanıta ve IGF-1 düzeylerine göre ayarlanır ve dislipidemiyi, vücut kompozisyonunu, kemik mineral yoğunluğunu, bilişi ve yaşam kalitesini iyileştirebilir (Karaca-Kelestimur 2025). TEMD, ağır GH eksikliği sıkı kriterlerle gösterilmiş, fayda görecek genç erişkin ya da orta yaş hastalarda GH önerir; tedavi sonuçlarını görmek için en az 6 ay gerekir ve 1 yıllık tedaviden sonra klinik fayda ve parametrelerde düzelme yoksa kesilmesi önerilir; GH'nin mortaliteye etkisi prospektif çalışmalarla gösterilememiştir (TEMD 2022).</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/sheehan-kortizol-once.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/sheehan-kortizol-once.svg\" width=\"640\" height=\"340\" loading=\"lazy\" alt=\"ACTH ve TSH eksikliğinde önce tiroksin verilirse kortizol klirensi artar ve adrenal kriz tetiklenebilir; doğru sıra önce glukokortikoid, sonra tiroksindir. Santral adrenal yetmezlikte tuz kaybı, hiperkalemi ve hiperpigmentasyon yoktur, hiponatremi uygunsuz ADH salgısındandır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Neden önce kortizol, sonra tiroksin (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tedavi, saptanan her hormon eksikliğinin tedavisinin toplamıdır; kortikotropin, tirotropin ve gonadotropin eksikliklerinin tedavisi hedef bez yetmezliklerinin tedavisine birçok yönden benzer, bazı yönlerden ayrılır; GH eksikliğinin tedavisi hipopitüitarizme özgüdür (UpToDate, Snyder). Replasman fizyolojik hormon salgısını taklit edecek biçimde verilir ve her hasta hastalığı ve tedavisi konusunda eğitilmelidir (TEMD 2022).</p><div class=\"bg-red-50 border border-red-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-red-900 text-[11px] uppercase mb-2\">Hayati kural: önce kortizol</h4><p class=\"text-[11px] text-red-900 leading-relaxed\">Hem ACTH hem TSH eksikliği olan hastada önce glukokortikoid replasmanı yapılmalıdır. Adrenal işlev (ACTH rezervi dahil) değerlendirilip normal bulunmadan ya da eksikse tedavi edilmeden tiroksin verilmemelidir: tek başına hipotiroidi tedavisi, az miktarda üretilen kortizolun klirensini artırarak kortizol eksikliğini ağırlaştırabilir ve adrenal krizi tetikleyebilir (UpToDate, Snyder; TEMD 2022; Karaca-Kelestimur 2025).</p></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Akut adrenal yetmezlikle başvuran Sheehan'lı hastada kortizol ölçümü için kan örneği alındıktan hemen sonra glukokortikoid başlanmalıdır (Karaca-Kelestimur 2025). Ağır olguda sıvı resüsitasyonu, yüksek doz intravenöz hidrokortizon ve yoğun bakım izlemi gerekir (Mc Donald ve ark. 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Replasman özeti\" tabindex=\"0\"><table class=\"w-full min-w-[860px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eksik hormon</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Replasman ve doz</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ayar, uyarı</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH</td><td class=\"border border-slate-200 p-2 align-top\">Hidrokortizon: UpToDate 15-25 mg/gün, TEMD 15-20 mg/gün (2-3 dozda; sabah en büyük doz)</td><td class=\"border border-slate-200 p-2 align-top\">Doz ayarı için güvenilir belirteç yoktur; plazma ACTH'si, serum, tükürük ve idrar kortizolü kullanılamaz, klinik değerlendirme esastır. Mineralokortikoid gerekmez. Stres, hastalık ve cerrahide doz artırılır; kimlik/kolye taşınır (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">TSH</td><td class=\"border border-slate-200 p-2 align-top\">Levotiroksin; UpToDate 1,6 µg/kg ile başlanır, TEMD ortalama 1,6 µg/kg (genellikle 75-150 µg/gün)</td><td class=\"border border-slate-200 p-2 align-top\">Doz TSH ile değil serbest T4 ile ayarlanır (referans aralığın üst yarısı, UpToDate'te orta noktanın biraz üstü). Yaşlıda ve koroner hastada düşük dozla başlanıp yavaş artırılır (UpToDate, Snyder; TEMD 2022; Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FSH/LH (kadın)</td><td class=\"border border-slate-200 p-2 align-top\">Premenopozal kadında östrojen + (uterus varsa) progestin. UpToDate transdermal östradiol önerir, progestin ayın 1-12. günleri</td><td class=\"border border-slate-200 p-2 align-top\">Karaca-Kelestimur: DVT, PE, ağır siroz, aktif viral hepatit, kontrolsüz ağır hipertansiyon dışında verilir; ortalama menopoz yaşına kadar sürdürülebilir; oral östrojen IGF-1'i düşürür (Higham 2016; Leung 2004; UpToDate, Snyder; Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FSH/LH (erkek)</td><td class=\"border border-slate-200 p-2 align-top\">Testosteron (TEMD: 250 mg i.m. 3-4 haftada bir ya da 50-100 mg/gün jel)</td><td class=\"border border-slate-200 p-2 align-top\">Yeterlilik testosteronla izlenir, LH ile değil; fertilite isteğinde gonadotropin (UpToDate, Snyder; TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">GH</td><td class=\"border border-slate-200 p-2 align-top\">TEMD: 0,3-0,6 mg/gün s.c.; 30-60 yaşta 0,2-0,3 mg ile başlanıp IGF-1'e göre 0,1-0,2 mg artırılır</td><td class=\"border border-slate-200 p-2 align-top\">Ayrıntı ve tartışma aşağıda; Fark tablosunda (TEMD 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Prolaktin</td><td class=\"border border-slate-200 p-2 align-top\">Tedavi yoktur</td><td class=\"border border-slate-200 p-2 align-top\">Rekombinant insan prolaktini yalnız deneysel; 5 kadında 28 günde süt miktarı 3,4'ten 66,1 mL/güne çıkmıştır (Powe 2010)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Arka hipofiz (DI)</td><td class=\"border border-slate-200 p-2 align-top\">Desmopressin</td><td class=\"border border-slate-200 p-2 align-top\">Glukokortikoid replasmanı subklinik DI'yı açığa çıkarabilir; poliüri çıkarsa izlem gerekir (Martin 1969; Fleseriu 2016; UpToDate, Snyder)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hidrokortizon dozunda Sheehan'a özgü bir dikkat: derlemenin yazarları Sheehan'da minimal replasman dozlarında bile glukokortikoid fazlalığının diğer hipopitüitarizm türlerinden çok daha sık olduğunu yazar, ancak bu görüş yazarların kişisel deneyimidir (Karaca-Kelestimur 2025). GH replasmanı glukokortikoid gereksinimini artırabilir, levotiroksin gereksinimini artırabilir ya da hafif sekonder hipotiroidiyi açığa çıkarabilir (Karaca-Kelestimur 2025). Günlük çift salınımlı hidrokortizon ya da sürekli hidrokortizon infüzyon pompası kilo, kan basıncı, glisemi ve yaşam kalitesi açısından daha iyi sonuç vermiş görünür ama yaygın olarak bulunmaz (Fleseriu 2016; Nilsson 2014; Oksnes 2014).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Androjen ve DHEA: kadınlarda androjen replasmanı konusunda veri yetersizdir; 51 hipopitüitarizmli kadında 150-300 µg/gün transdermal testosteron bir yıl boyunca kalça ve radius KMY'sini artırmış, omurgayı artırmamış, üçte birinde akne yapmıştır; UpToDate yine de kadında testosteron replasmanını önermez (Miller 2006; UpToDate, Snyder). Plasebo kontrollü çapraz bir çalışmada DHEA replasmanı DHEAS normalleştiğinde cinsel işlevi düzeltmiştir (Mandal 2022).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">GH replasmanı Sheehan'da özel bir önem taşır, çünkü GH eksikliği çoğu hastada ağırdır; GH diğer replasmanlardan sonra yapılabilir, dozu klinik yanıta ve IGF-1 düzeylerine göre ayarlanır ve dislipidemiyi, vücut kompozisyonunu, kemik mineral yoğunluğunu, bilişi ve yaşam kalitesini iyileştirebilir (Kelestimur 2005; Tanriverdi 2005, Growth Horm IGF Res; Tritos 2013; Molitch 2011; Karaca-Kelestimur 2025). TEMD, ağır GH eksikliği sıkı kriterlerle gösterilmiş, fayda görecek genç erişkin ya da orta yaş hastalarda GH önerir; tedavi sonuçlarını görmek için en az 6 ay gerekir ve 1 yıllık tedaviden sonra klinik fayda ve parametrelerde düzelme yoksa kesilmesi önerilir; GH'nin mortaliteye etkisi prospektif çalışmalarla gösterilememiştir (TEMD 2022).</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/sheehan-kortizol-once.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/sheehan-kortizol-once.svg\" width=\"640\" height=\"340\" loading=\"lazy\" alt=\"ACTH ve TSH eksikliğinde önce tiroksin verilirse kortizol klirensi artar ve adrenal kriz tetiklenebilir; doğru sıra önce glukokortikoid, sonra tiroksindir. Santral adrenal yetmezlikte tuz kaybı, hiperkalemi ve hiperpigmentasyon yoktur, hiponatremi uygunsuz ADH salgısındandır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Neden önce kortizol, sonra tiroksin (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Prognoz ve Uzun Dönem Sonlanımlar: Replasmana Rağmen Süren Yük",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Derlemenin sonuç cümlesi: uygun replasmana rağmen kardiyovasküler ve metabolik bozukluklar, kemik kaybı, azalmış yaşam kalitesi ve bilişsel işlev bozukluğu görülebilir; bunun nedenleri gecikmiş tanı, fizyolojiyi taklit edemeyen replasman, çoğu hastada verilmeyen GH tedavisi ve ihmal edilen hipoprolaktinemi ile eksik adrenal androjenlerdir (Karaca-Kelestimur 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Uzun dönem sonlanımlar\" tabindex=\"0\"><table class=\"w-full min-w-[860px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Alan</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bulgular</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak notu</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Vücut kompozisyonu ve metabolik</td><td class=\"border border-slate-200 p-2 align-top\">Artmış BMI ve özellikle karın bölgesinde artmış yağ kütlesi, glukokortikoid ve levotiroksin ile düzelmez; metabolik sendrom %50, glukoz metabolizması bozukluğu %25; lipid bozuklukları (yüksek total ve LDL kolesterol, trigliserit, düşük HDL)</td><td class=\"border border-slate-200 p-2 align-top\">Tek bir çalışmaya dayanır (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Karaciğer</td><td class=\"border border-slate-200 p-2 align-top\">29 hastada ağır steatoz (CAP >280) yarıdan fazlada, kontrollerde %30; yordayıcılar artmış BMI ve GH eksikliği</td><td class=\"border border-slate-200 p-2 align-top\">Küçük örneklem (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kardiyovasküler</td><td class=\"border border-slate-200 p-2 align-top\">hs-CRP, ICAM-1 ve VCAM-1 kontrollerden yüksek; koroner arter kalsifikasyon skoru >10 oranı %32 (19 hasta) ve %27 (60 hasta); sol ventrikül global longitudinal strain ve diyastolik işlev bozulmuş; kardiyak otonom disfonksiyon</td><td class=\"border border-slate-200 p-2 align-top\">Küçük, kesitsel çalışmalar (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kemik</td><td class=\"border border-slate-200 p-2 align-top\">Düşük kemik kütlesi (Z ≤ -2) %47, osteoporoz %48, estrojen, kalsiyum ve D vitamini ile düzelmiş; 60 hastada osteopeni %41,7, osteoporoz %35; hastalık ve tedavisiz geçen süre ile günlük hidrokortizon ve levotiroksin dozu KMY'yi etkiler</td><td class=\"border border-slate-200 p-2 align-top\">Farklı çalışmalar (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kas</td><td class=\"border border-slate-200 p-2 align-top\">AST, LDH, CK yükselmesi tanıda sık; nadiren rabdomiyoliz; glukokortikoid ve levotiroksinle düzelir</td><td class=\"border border-slate-200 p-2 align-top\">Küçük çalışmalar (Karaca-Kelestimur 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Zihin ve yaşam kalitesi</td><td class=\"border border-slate-200 p-2 align-top\">Replasmana rağmen olumsuz duygudurum; prolaktin eksikliği daha yüksek depresyon skorlarıyla ve azalmış cinsel işlevle (erkekte) ilişkili; Sheehan'da yaşam kalitesi fonksiyonsuz hipofiz adenomundan düşük</td><td class=\"border border-slate-200 p-2 align-top\">Prolaktin verisinde GH etkisi dışlanamaz (Karaca-Kelestimur 2025)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Prognostik işaret: prolaktin eksikliği genellikle diğer hipofiz eksiklikleriyle birliktedir ve hipopitüitarizmin düzelmesi açısından kötü prognostik işaret olabilir (Varlamov-Fleseriu 2022). Bu tabloda derlemenin kendi sınırı da vardır: Sheehan sendromunun genel popülasyonla karşılaştırıldığı bir mortalite çalışması yoktur (Karaca-Kelestimur 2025).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Derlemenin sonuç cümlesi: uygun replasmana rağmen kardiyovasküler ve metabolik bozukluklar, kemik kaybı, azalmış yaşam kalitesi ve bilişsel işlev bozukluğu görülebilir; bunun nedenleri gecikmiş tanı, fizyolojiyi taklit edemeyen replasman, çoğu hastada verilmeyen GH tedavisi ve ihmal edilen hipoprolaktinemi ile eksik adrenal androjenlerdir (Karaca-Kelestimur 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Uzun dönem sonlanımlar\" tabindex=\"0\"><table class=\"w-full min-w-[860px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Alan</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bulgular</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak notu</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Vücut kompozisyonu ve metabolik</td><td class=\"border border-slate-200 p-2 align-top\">Artmış BMI ve özellikle karın bölgesinde artmış yağ kütlesi, glukokortikoid ve levotiroksin ile düzelmez; metabolik sendrom %50, glukoz metabolizması bozukluğu %25; lipid bozuklukları (yüksek total ve LDL kolesterol, trigliserit, düşük HDL)</td><td class=\"border border-slate-200 p-2 align-top\">Tek bir çalışmaya dayanır (Bhat 2015)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Karaciğer</td><td class=\"border border-slate-200 p-2 align-top\">29 hastada ağır steatoz (CAP >280) yarıdan fazlada, kontrollerde %30; yordayıcılar artmış BMI ve GH eksikliği</td><td class=\"border border-slate-200 p-2 align-top\">Küçük örneklem (Das 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kardiyovasküler</td><td class=\"border border-slate-200 p-2 align-top\">hs-CRP, ICAM-1 ve VCAM-1 kontrollerden yüksek; koroner arter kalsifikasyon skoru >10 oranı %32 (19 hasta) ve %27 (60 hasta); sol ventrikül global longitudinal strain ve diyastolik işlev bozulmuş; kardiyak otonom disfonksiyon</td><td class=\"border border-slate-200 p-2 align-top\">Küçük, kesitsel çalışmalar (Das 2022; Laway 2023; Singh 2022; Bhat 2015; Tanriverdi 2005, Clin Endocrinol)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kemik</td><td class=\"border border-slate-200 p-2 align-top\">Düşük kemik kütlesi (Z ≤ -2) %47, osteoporoz %48, estrojen, kalsiyum ve D vitamini ile düzelmiş; 60 hastada osteopeni %41,7, osteoporoz %35; hastalık ve tedavisiz geçen süre ile günlük hidrokortizon ve levotiroksin dozu KMY'yi etkiler</td><td class=\"border border-slate-200 p-2 align-top\">Farklı çalışmalar (Chihaoui 2016; Agarwal 2019; Mandal 2020)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kas</td><td class=\"border border-slate-200 p-2 align-top\">AST, LDH, CK yükselmesi tanıda sık; nadiren rabdomiyoliz; glukokortikoid ve levotiroksinle düzelir</td><td class=\"border border-slate-200 p-2 align-top\">Küçük çalışmalar (Gao 2022)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Zihin ve yaşam kalitesi</td><td class=\"border border-slate-200 p-2 align-top\">Replasmana rağmen olumsuz duygudurum; prolaktin eksikliği daha yüksek depresyon skorlarıyla ve azalmış cinsel işlevle (erkekte) ilişkili; Sheehan'da yaşam kalitesi fonksiyonsuz hipofiz adenomundan düşük</td><td class=\"border border-slate-200 p-2 align-top\">Prolaktin verisinde GH etkisi dışlanamaz (Karaca-Kelestimur 2025)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Prognostik işaret: prolaktin eksikliği genellikle diğer hipofiz eksiklikleriyle birliktedir ve hipopitüitarizmin düzelmesi açısından kötü prognostik işaret olabilir (Mukherjee 2003; Varlamov-Fleseriu 2022). Bu tabloda derlemenin kendi sınırı da vardır: Sheehan sendromunun genel popülasyonla karşılaştırıldığı bir mortalite çalışması yoktur (Karaca-Kelestimur 2025).</p>"
     },
     {
       "heading": "İzlem: Ne Sıklıkla, Neye Bakılır",
@@ -53,15 +630,15 @@
     },
     {
       "heading": "Gebelik ve Özel Durumlar",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizmli kadınların çoğunda tanı gebelikten önce konur; yardımcı üreme teknolojileriyle gebelik oranları %80'in üzerine çıkmıştır. Yine de düşük oranı yüksek, canlı doğum oranı düşüktür; doğum indüksiyonu %66 ve sezaryen %50 bildirilmiştir ve doğum sonrası kanama riski oksitosin eksikliğiyle ilişkili olabilir (Mc Donald ve ark. 2025). Gonadotropin eksikliğinde ovülasyon indüksiyonu hCG ve FSH/insan menopozal gonadotropini ile yapılır; gebelik oluştuktan sonra gonadotropin tedavisinin yeri yoktur (Mc Donald ve ark. 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Gebelikte replasman\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eksen</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Gebelikte yönetim</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH</td><td class=\"border border-slate-200 p-2 align-top\">Tercih edilen glukokortikoid hidrokortizondur; 3. trimesterde doz %20-40 artırılabilir; doğumda 100 mg i.m./i.v., ardından 50 mg i.v. 6 saatte bir ya da 24 saatte 200 mg infüzyon; doğumdan sonra 48 saat doz ikiye katlanır</td><td class=\"border border-slate-200 p-2 align-top\">Emzirmede hidrokortizonun süte geçişi ihmal edilebilir (<%0,5) (Mc Donald ve ark. 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">TSH</td><td class=\"border border-slate-200 p-2 align-top\">Gebelik doğrulanınca levotiroksin dozu ampirik %30 artırılır; hedef trimestere özgü referansın üst yarısında serbest T4; 1. ve 2. trimesterde 4-6 haftada bir izlenir</td><td class=\"border border-slate-200 p-2 align-top\">Doğumdan sonra gebelik öncesi doza dönülür (Mc Donald ve ark. 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">GH</td><td class=\"border border-slate-200 p-2 align-top\">Endocrine Society gebelik doğrulanınca GH'nin kesilmesini önerir; bazı merkezler lisans dışı olarak ilk trimesterde sürdürür</td><td class=\"border border-slate-200 p-2 align-top\">200'den fazla gebelik ve 54 gebelikte güvenlik gözlemleri; prospektif veri gerekir (Mc Donald ve ark. 2025)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Yaşlılarda hipopitüitarizm ayrı bir tuzaktır: halsizlik ve enerji kaybı yaşlanmaya yüklenir, kadınlarda gonadal işlev bozukluğu bulguları tanıya yardım etmez; hiponatremi yaşlıda daha sık olduğundan hipopitüitarizm açısından uyarıcı olmalıdır (TEMD 2022). Boş sella ve Sheehan sendromu yaşlıdaki nedenler arasında sayılmıştır (TEMD 2022). İnsülin tolerans testi yaşlıda ve kardiyovasküler ya da serebrovasküler hastalığı ve nöbeti olanlarda hipoglisemi riski nedeniyle önerilmez ya da kontrendikedir (UpToDate, Snyder; TEMD 2022).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipopitüitarizmli kadınların çoğunda tanı gebelikten önce konur; yardımcı üreme teknolojileriyle gebelik oranları %80'in üzerine çıkmıştır. Yine de düşük oranı yüksek, canlı doğum oranı düşüktür; doğum indüksiyonu %66 ve sezaryen %50 bildirilmiştir ve doğum sonrası kanama riski oksitosin eksikliğiyle ilişkili olabilir (Hall 2006; Aulinas 2022; Shinar 2016). Gonadotropin eksikliğinde ovülasyon indüksiyonu hCG ve FSH/insan menopozal gonadotropini ile yapılır; gebelik oluştuktan sonra gonadotropin tedavisinin yeri yoktur (Vila 2020).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Gebelikte replasman\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Eksen</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Gebelikte yönetim</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ACTH</td><td class=\"border border-slate-200 p-2 align-top\">Tercih edilen glukokortikoid hidrokortizondur; 3. trimesterde doz %20-40 artırılabilir; doğumda 100 mg i.m./i.v., ardından 50 mg i.v. 6 saatte bir ya da 24 saatte 200 mg infüzyon; doğumdan sonra 48 saat doz ikiye katlanır</td><td class=\"border border-slate-200 p-2 align-top\">Emzirmede hidrokortizonun süte geçişi ihmal edilebilir (<%0,5) (Woodcock 2020; Anand 2018)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">TSH</td><td class=\"border border-slate-200 p-2 align-top\">Gebelik doğrulanınca levotiroksin dozu ampirik %30 artırılır; hedef trimestere özgü referansın üst yarısında serbest T4; 1. ve 2. trimesterde 4-6 haftada bir izlenir</td><td class=\"border border-slate-200 p-2 align-top\">Doğumdan sonra gebelik öncesi doza dönülür (Alexander 2017)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">GH</td><td class=\"border border-slate-200 p-2 align-top\">Endocrine Society gebelik doğrulanınca GH'nin kesilmesini önerir; bazı merkezler lisans dışı olarak ilk trimesterde sürdürür</td><td class=\"border border-slate-200 p-2 align-top\">200'den fazla gebelik ve 54 gebelikte güvenlik gözlemleri; prospektif veri gerekir (Fleseriu 2016; Vila 2020; Vila 2015; Biller 2021)</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Yaşlılarda hipopitüitarizm ayrı bir tuzaktır: halsizlik ve enerji kaybı yaşlanmaya yüklenir, kadınlarda gonadal işlev bozukluğu bulguları tanıya yardım etmez; hiponatremi yaşlıda daha sık olduğundan hipopitüitarizm açısından uyarıcı olmalıdır (TEMD 2022). Boş sella ve Sheehan sendromu yaşlıdaki nedenler arasında sayılmıştır (TEMD 2022). İnsülin tolerans testi yaşlıda ve kardiyovasküler ya da serebrovasküler hastalığı ve nöbeti olanlarda hipoglisemi riski nedeniyle önerilmez ya da kontrendikedir (UpToDate, Snyder; TEMD 2022).</p>"
     },
     {
       "heading": "Akut Komplikasyonlar ve Acil Yönetim",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Santral adrenal yetmezlik adrenal kriz ile sonuçlanabilir; krize yol açan durumlar bilinen santral adrenal yetmezlikte akut stres, hipofiz enfarktı ya da apopleksisi, Cushing sendromunun cerrahi kürü sonrası dönem ve dışarıdan glukokortikoidin ani kesilmesidir (Lubitz 2022). Tedavi: agresif hidrasyon ve stres dozunda glukokortikoid; şüpheli kriz durumunda hemen parenteral 50-100 mg hidrokortizon, ardından günde 200 mg (Lubitz 2022). Bir başka kaynak 100 mg'dan sonra 24 saatte 200 mg infüzyon ya da 6 saatte bir 50 mg i.v. önerir ve hastanın yüksek bakım biriminde izlenmesini ister (Mc Donald ve ark. 2025).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bilinen santral adrenal yetmezliği olan hastada kriz önleme eğitimdir: hastalık bilgisi, stres durumunda doz ayarı, uyarı kartı ya da kolye ve acil kullanım için enjekte edilebilir glukokortikoid (Lubitz 2022; TEMD 2022). Glukokortikoid başlandıktan sonra poliüri çıkarsa, kortizolün düzeltmesiyle açığa çıkan DI akla gelmelidir (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan'a özgü akut tablolar: hipoglisemik koma, hiponatremi ve elektrolit bozuklukları, miksödem koması ve nadiren rabdomiyolize bağlı böbrek yetmezliği; kronik hipokortizoleminin akut böbrek yetmezliğinin başlıca nedeni olduğu bir olgu glukokortikoid replasmanıyla düzelmiştir (Karaca-Kelestimur 2025).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Santral adrenal yetmezlik adrenal kriz ile sonuçlanabilir; krize yol açan durumlar bilinen santral adrenal yetmezlikte akut stres, hipofiz enfarktı ya da apopleksisi, Cushing sendromunun cerrahi kürü sonrası dönem ve dışarıdan glukokortikoidin ani kesilmesidir (Lubitz 2022). Tedavi: agresif hidrasyon ve stres dozunda glukokortikoid; şüpheli kriz durumunda hemen parenteral 50-100 mg hidrokortizon, ardından günde 200 mg (Fleseriu 2016). Bir başka kaynak 100 mg'dan sonra 24 saatte 200 mg infüzyon ya da 6 saatte bir 50 mg i.v. önerir ve hastanın yüksek bakım biriminde izlenmesini ister (Martin-Grace 2024).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bilinen santral adrenal yetmezliği olan hastada kriz önleme eğitimdir: hastalık bilgisi, stres durumunda doz ayarı, uyarı kartı ya da kolye ve acil kullanım için enjekte edilebilir glukokortikoid (Bornstein 2016; TEMD 2022). Glukokortikoid başlandıktan sonra poliüri çıkarsa, kortizolün düzeltmesiyle açığa çıkan DI akla gelmelidir (UpToDate, Snyder).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Sheehan'a özgü akut tablolar: hipoglisemik koma, hiponatremi ve elektrolit bozuklukları, miksödem koması ve nadiren rabdomiyolize bağlı böbrek yetmezliği; kronik hipokortizoleminin akut böbrek yetmezliğinin başlıca nedeni olduğu bir olgu glukokortikoid replasmanıyla düzelmiştir (Gao 2022; Bhat 2012).</p>"
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Bu sayfanın eski sürümü hormon kaybını GH, FSH/LH, TSH, ACTH sırasında ve 'genellikle sabittir' kesinliğiyle veriyordu. UpToDate yalnız eğilim bildirir ve bir hormondan başkasının çıkarılamayacağını açıkça yazar; TEMD etiyolojiye göre sıranın tersine dönebileceğini söyler (UpToDate, Snyder; TEMD 2022). Sıra bu yüzden sayfadan çıkarıldı, ayrıntı klinik tablo kardeş sayfasındadır.</li><li>Eski sürümde ilaç sırasını anlatan bir kutu ve insülin tolerans testine 'altın standart' denmesi vardı; ilki kaynaklarla doğrulandı (önce kortizol), ikincisi kaynaklar arasında ayrışıyor ve Fark tablosunda ele alındı (UpToDate, Snyder; TEMD 2022).</li><li>Karaca ve Kelestimur'un derlemesi Sheehan'ın en kapsamlı güncel kaynağıdır ama bazı iddiaları yazarların kişisel deneyimine dayanır (glukokortikoid fazlalığının Sheehan'da daha sık olması, geç hipoglisemide GH etkisi); bu tür cümleler sayfada bu etiketle yazıldı (Karaca-Kelestimur 2025).</li><li>Karaca-Kelestimur derlemesinin epidemiyoloji paragrafında prevalans ve insidans milyonda yazılıdır; diğer iki kaynak yüz binde verir. Sayfa iki kaynağın uzlaştığı ölçeği kullanır ve farkı işaretler (Karaca-Kelestimur 2025; Varlamov-Fleseriu 2022; Lubitz 2022).</li><li>UpToDate 'Causes of hypopituitarism' konusunun elimizdeki baskısı 13 Mart 2026 tarihlidir; kaynakçadaki satır 8 Mayıs 2026 yazar. Okunan sürüm baskıdır (UpToDate, Snyder).</li></ul>"
+      "html": "<ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Bu sayfanın eski sürümü hormon kaybını GH, FSH/LH, TSH, ACTH sırasında ve 'genellikle sabittir' kesinliğiyle veriyordu. UpToDate yalnız eğilim bildirir ve bir hormondan başkasının çıkarılamayacağını açıkça yazar; TEMD etiyolojiye göre sıranın tersine dönebileceğini söyler (UpToDate, Snyder; TEMD 2022). Sıra bu yüzden sayfadan çıkarıldı, ayrıntı klinik tablo kardeş sayfasındadır.</li><li>Eski sürümde ilaç sırasını anlatan bir kutu ve insülin tolerans testine 'altın standart' denmesi vardı; ilki kaynaklarla doğrulandı (önce kortizol), ikincisi kaynaklar arasında ayrışıyor ve Fark tablosunda ele alındı (UpToDate, Snyder; TEMD 2022).</li><li>Karaca ve Kelestimur'un derlemesi Sheehan'ın en kapsamlı güncel kaynağıdır ama bazı iddiaları yazarların kişisel deneyimine dayanır (glukokortikoid fazlalığının Sheehan'da daha sık olması, geç hipoglisemide GH etkisi); bu tür cümleler sayfada bu etiketle yazıldı (Karaca-Kelestimur 2025).</li><li>Karaca-Kelestimur derlemesinin epidemiyoloji paragrafında prevalans ve insidans milyonda yazılıdır; diğer iki kaynak yüz binde verir. Sayfa iki kaynağın uzlaştığı ölçeği kullanır ve farkı işaretler (Karaca-Kelestimur 2025; Varlamov-Fleseriu 2022; Lubitz 2022).</li><li>UpToDate 'Causes of hypopituitarism' konusunun elimizdeki baskısı 13 Mart 2026 tarihlidir; kaynakçadaki satır 8 Mayıs 2026 yazar. Okunan sürüm baskıdır (UpToDate, Snyder).</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı ya da kılavuzu gösterir. TEMD, UpToDate, Varlamov-Fleseriu, Lubitz, Karaca-Kelestimur ve Mc Donald adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir.</li></ul>"
     },
     {
       "heading": "Kaynaklar Arası Fark",

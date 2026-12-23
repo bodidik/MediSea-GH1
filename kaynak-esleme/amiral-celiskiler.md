@@ -67,3 +67,25 @@ Doz ya da eşik çelişkisi bulunmadı. Özgün yayının özetine göre dikkat 
 | Tip II P450 ve sitokrom b5 | Onoda 1982 testis mikrozomlarında çalıştı | Metin değiştirilmedi |
 
 PDF'i bulunamayanlar: Ganong Bölüm 19 (27. baskı) ve Lundholm 2024 (Cleve Clin J Med 91:553).
+
+## Hipofiz yetmezliği ve Sheehan (dört sayfa)
+
+Sayfa metni değiştirilmedi. Karşılaştırma özgün yayının özetiyle yapıldı.
+
+| sayfa | sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
+|---|---|---|---|
+| Klinik tablo, Sheehan | Prolaktin eksikliğinin bilinen tek bulgusu emzirememe | Paragliola 2026 eksikliğin daha yaygın sistemik etkileri olabileceğini yazıyor | UpToDate; Paragliola eklenmedi |
+| Sheehan | Keşmir'de sıklık %3,1, "doğurganlık çağındaki kadınlarda" | Zargar 2005: 20 yaş ve üzerindeki **doğum yapmış** kadınlar | Zargar 2005 |
+| Sheehan | Koroner kalsiyum skoru >10 oranı %27 (**60** hasta) | Laway 2023: %26,9, **63** hasta | Laway 2023 |
+| Hormon replasmanı | Yardımcı üremeyle gebelik oranı %80'in üzerinde | Vila 2020 (11 yayın): %47-100. Hall 2006: kadınların yalnız %42'si canlı doğuma ulaştı. %80 rakamı Mc Donald 2025 derlemesinin, Overton 2002 ve Correa 2017'ye dayanıyor | dördü birlikte |
+| Hormon replasmanı | Günde 30 mg hidrokortizonla osteoporoz, daha düşük dozda ilişki yok | Jódar 2003: hastaların %56'sında osteoporoz ölçütü var, daha çok prednizon alanlarda; hızlanmış kemik kaybı yok. "Daha düşük doz" kısmı özette geçmiyor | Jódar 2003; Varlamov-Fleseriu |
+| Hormon replasmanı | Deri altı hidrokortizon pompası | Oksnes 2014 ve Nella 2016 yaşam kalitesinde düzelme, Gagliardi 2014 fark olmadığını bildiriyor | üçü birlikte |
+| Tanısal değerlendirme | IGF-1 ≤95 ng/mL (TEMD) | Hartman 2002: <84 µg/L (Esoterix ölçümü) | Hartman 2002; TEMD |
+
+### İstenecek tam metinler
+
+1. Fleseriu 2016, J Clin Endocrinol Metab (hidrokortizon, stres dozu, serbest T4 ve kortizol eşikleri; dört sayfada en çok bu kılavuza dayanılıyor)
+2. Molitch 2011 (GH kontrendikasyonları, östrojen yolunda %30-50 doz değişimi)
+3. Woodcock 2020 (doğumda hidrokortizon dozu)
+4. Bhasin 2018 (testosteron izlemi)
+5. Alexander 2017 (gebelikte L-T4 artışı)
