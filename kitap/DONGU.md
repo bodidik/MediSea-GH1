@@ -1660,3 +1660,8 @@ Kullanıcı kararı "Esasa göre düzelt": 7 yer esas makalenin özetine göre d
 
 Kullanıcı 1.1 örneğini onayladı ("Uygun, devam et"); aynı düzen 1.2'ye uygulandı. 4 maddelik liste 99 esas çalışma + 3 atıfsız kaynağa döndü, kaynakça 3 sayfa. 12 yer esas makaleye göre düzeltildi (liste: `kaynak-esleme/1.2.md`). Öne çıkanlar: bromokriptinle normal PRL %59 (önce %52), Biller çalışmasının dozu 0,5–3 mg (önce 0,25 mg), MR önerisinin düzeyi 1/⊕○○○, gebelikte sürdürülen kabergolinde düşük %38. Uzayan paragraflardaki sayılar kenar tablosuna alındı.
 Tuzak: Williams'ın bazı atıf numaraları kaymış (MR sinyali cümlesinde temozolomid makalesi). Künyenin başlığı cümleyle yan yana okunmadan alınmaz.
+
+## 23 Ara 2026 · Bölüm 1.3 esas kaynak düzeni
+
+5 maddelik liste 175 esas çalışma + 5 atıfsız kaynağa döndü, kaynakça 6 sayfa (s.44–49). 17 yer esas makaleye göre düzeltildi (liste: `kaynak-esleme/1.3.md`). Öne çıkanlar: 2024 uzlaşısının OGTT eşikleri (BKİ <25'te 0,4, ≥25'te 0,2 μg/L) eklendi; kanserde 1,5 Danimarka kohortu değil meta-analiz (kohort 1,1); GHRH antagonisti 50 değil 8 hastada; pegvisomant 10/15/20 mg ile %54/81/89.
+Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütün kitapta beyaz yapıldı.

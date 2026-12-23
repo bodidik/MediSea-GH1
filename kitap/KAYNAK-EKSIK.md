@@ -9,7 +9,7 @@ Getirilecek kaynaklar burada birikir. Biçim: sayfa · konu · gereken kaynak. G
 | 156–157 | Otoimmün adrenalit genetiği (HLA, AIRE, OPS tipleri) | Williams Textbook of Endocrinology 15. baskı, adrenal korteks bölümü |
 | 3 | TPP epidemiyolojisi (Asya kökenli erkek) | TEMD tiroid metninde yok; UpToDate "Thyrotoxic periodic paralysis" |
 | 4 | Yaşlıda "%40 nabız <100" | Older Adults derlemesinde yok; birincil kaynak (Trivalle 1996 ya da UpToDate "Overview of the clinical manifestations of hyperthyroidism") |
-| yandal 1.3 | Akromegali önerilerinde kanıt düzeyi | Katznelson 2014 Endocrine Society akromegali kılavuzu ya da Pituitary Society/Acromegaly Consensus tam metni (Drive ve İndirilenler’de yok) |
+| yandal 1.3 | Akromegali önerilerinde kanıt düzeyi | Katznelson 2014 Endocrine Society akromegali kılavuzu (doi:10.1210/jc.2014-2700) tam metni. 2024 uzlaşısı ve 2021 Pituitary Society güncellemesi açık tam metinden okundu |
 | yandal 1.4 | Diabetes insipidus önerilerinde kanıt düzeyi; hastane içi güvenli bakım | Society for Endocrinology hastane içi AVP eksikliği (santral DI) rehberi ve Christ-Crain ve ark. 2019 Nat Rev Dis Primers “Diabetes insipidus” tam metni; AVP eksikliği/direnci adlandırma uzlaşı bildirgesi (Drive ve İndirilenler’de yok) |
 | yandal 1.5 | Hipopitüitarizm yerine koyma önerilerinde kanıt düzeyi; apoplekside cerrahi/izlem kararı | Fleseriu ve ark. 2016 Endocrine Society “Hormonal replacement in hypopituitarism in adults” kılavuzu; İngiltere (Society for Endocrinology) hipofiz apopleksisi kılavuzu (Rajasekaran 2011) tam metni; Johannsson ve Ragnarsson bölümünün kitap adı |
 | yandal 2.1 | Tiroid testlerinde uluslararası öneri (yöntem kuşağı, yaşa göre TSH, uyumsuz sonuç akışı) | ATA/ETA tiroid fonksiyon testi önerileri ya da Williams “Thyroid physiology and diagnostic evaluation” bölümü; UpToDate “Laboratory assessment of thyroid function” |
@@ -61,3 +61,14 @@ Atıfsız yerler: Williams 46, TEMD 54, UpToDate (Snyder) 4. Yer listesi: `kayna
 | Giese S ve ark. 2021; Ikeda H ve ark. 2013 | invaziv makroprolaktinomada remisyon ~%25; özetlerde yok |
 | Donadio F ve ark. Eur J Clin Invest 2007;37:552–557 | makroprolaktinemide galaktore %20, oligo/amenore %45 |
 | Ono M ve ark. J Clin Endocrinol Metab 2008 | kabergolinde 11 mg/hafta üst dozu |
+
+### Bölüm 1.3 · esas çalışması bulunamayan bilgi ve tam metni gereken makaleler
+
+Atıfsız yerler: Williams 32, TEMD 50, UpToDate 24. Yer listesi: `kaynak-esleme/1.3.md`, son beş satır. TEMD'nin doz ve eşikleri (tedavi hedefi 1,2–1,3 kat, pegvisomant tümör büyümesi %6,8, optik yola >5 mm, gebelikten 2 ay önce ilaç kesme) için kılavuz çalışma göstermiyor.
+
+| makale | hangi değer için |
+|---|---|
+| Fleseriu M. Pituitary 2011;14(2):184–193. doi:10.1007/s11102-010-0282-z | oktreotid LAR ayda 40–60 mg; özette yok |
+| Gillis JC ve ark. Drugs 1997;53(4):681–699 | LAR'ın 28. günde doruk, 49 gün baskılama; özet ~4 hafta diyor |
+| Katznelson L ve ark. J Clin Endocrinol Metab 2014;99(11):3933–3951 | kolonoskopi aralığı, ilaç izlem aralıkları, kanıt düzeyleri |
+| Pascual, Colao (Endocr Rev 2004), Molitch 1992 | klinik bulgu sıklıkları (%98 akral büyüme, %70 terleme); özetlerde yok |
