@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" width="640" height="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hipofizitte sap basısı ve bez atrofisinin prolaktin üzerindeki zıt etkileri</title>
+<desc id="d">Üç evre yan yana çizilidir. Normalde hipotalamustan gelen dopamin hipofiz sapından geçerek laktotrop hücreyi frenler. Akut ve subakut hipofizitte büyüyen bez sapa bası yapar, dopamin laktotropa ulaşamaz ve prolaktin yükselir; galaktore ve amenore görülebilir. Kronik dönemde bezde fibrozis ve atrofi gelişir; laktotrop hücre kaybıyla prolaktin düşebilir ve doğum sonrası süt verilemez. Bu nedenle tek bir prolaktin değeri yön göstermez.</desc>
+<rect width="640" height="386" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Hipofizitte prolaktin neden önce yükselir, sonra düşebilir?</text>
+<rect x="20" y="44" width="186" height="236" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="113" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#064e3b">Normal</text>
+<rect x="55" y="76" width="116" height="26" rx="6" fill="#fff" stroke="#64748b"/>
+<text x="113" y="93" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">hipotalamus</text>
+<ellipse cx="113" cy="196" rx="34" ry="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M113 104 L113 166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#i)"/>
+<text x="121" y="136" font-size="11.5" fill="#064e3b">dopamin</text>
+<text x="113" y="200" font-size="11" font-weight="800" text-anchor="middle" fill="#4c1d95">laktotrop</text>
+<text x="113" y="246" font-size="11.5" text-anchor="middle" fill="#064e3b">fren yerinde</text>
+<text x="113" y="267" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">PRL normal</text>
+<rect x="227" y="44" width="186" height="236" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="320" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#78350f">Akut / subakut</text>
+<rect x="262" y="76" width="116" height="26" rx="6" fill="#fff" stroke="#64748b"/>
+<text x="320" y="93" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">hipotalamus</text>
+<ellipse cx="320" cy="196" rx="52" ry="34" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M320 104 L320 128" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<rect x="290" y="134" width="60" height="8" rx="3" fill="#dc2626"/>
+<text x="354" y="142" font-size="11.5" font-weight="800" fill="#7f1d1d">bası</text>
+<text x="320" y="200" font-size="11" font-weight="800" text-anchor="middle" fill="#4c1d95">laktotrop</text>
+<text x="320" y="246" font-size="11.5" text-anchor="middle" fill="#78350f">dopamin freni ulaşmaz</text>
+<text x="320" y="267" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">PRL ↑</text>
+<rect x="434" y="44" width="186" height="236" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="527" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Kronik</text>
+<rect x="469" y="76" width="116" height="26" rx="6" fill="#fff" stroke="#64748b"/>
+<text x="527" y="93" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">hipotalamus</text>
+<ellipse cx="527" cy="196" rx="22" ry="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M527 104 L527 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#i)"/>
+<text x="535" y="136" font-size="11.5" fill="#1e293b">dopamin</text>
+<text x="527" y="200" font-size="11" font-weight="800" text-anchor="middle" fill="#4c1d95"></text>
+<text x="555" y="200" font-size="11" font-weight="800" fill="#4c1d95">laktotrop</text>
+<text x="527" y="246" font-size="11.5" text-anchor="middle" fill="#1e293b">fibrozis, atrofi</text>
+<text x="527" y="267" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">PRL ↓ olabilir</text>
+<path d="M207 162 L225 162" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M414 162 L432 162" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="296" width="290" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="316" font-size="11.5" fill="#78350f">PRL ↑ → galaktore, amenore</text>
+<rect x="330" y="296" width="290" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="342" y="316" font-size="11.5" fill="#1e293b">PRL ↓ → doğum sonrası süt verememe</text>
+<rect x="20" y="342" width="600" height="30" rx="8" fill="#4c1d95"/><text x="320" y="361" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">tek bir prolaktin değeri yön göstermez</text>
+</svg>
