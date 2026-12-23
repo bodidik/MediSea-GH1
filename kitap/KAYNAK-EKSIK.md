@@ -27,9 +27,24 @@ Getirilecek kaynaklar burada birikir. Biçim: sayfa · konu · gereken kaynak. G
 
 ## Esas kaynak kuralı (23 Ara 2026) · Bölüm 1.1'de esas çalışması bulunamayan bilgi
 
-Kural: kaynakçada PDF değil, PDF'in atıf verdiği esas çalışma durur. Aşağıdakiler esas çalışmaya bağlanamadı, PDF'in kendi adıyla duruyor. Yerlerin tam listesi: `kaynak-esleme/1.1.md`, 128–130. satırlar.
+Kural: kaynakçada PDF değil, PDF'in atıf verdiği esas çalışma durur. Aşağıdakiler esas çalışmaya bağlanamadı, PDF'in kendi adıyla duruyor. Yerlerin tam listesi: `kaynak-esleme/1.1.md`, 131–133. satırlar.
 
 - **Williams Bölüm 7 (68 yer):** kitap bu cümlelere atıf koymamış. Çoğu tanım, anatomi, cerrahi endikasyon ve komplikasyon bilgisi. Sayı içerenler öncelikli: otopside %20, binde birden az klinik belirginlik, kraniyofarenjiyomun kafa içi tümörlerdeki %3 ve çocukluktaki %10 payı, flep sonrası BOS sızıntısı %1,4.
-- **TEMD Hipofiz Kılavuzu 2022 (46 yer):** bölüm sonunda kaynak listesi var, metinde numara yok; hangi cümlenin hangi çalışmadan geldiği görünmüyor. Kılavuzun kendi önerileri için kılavuz esas kaynaktır. Sayılar (eksiklik oranları, %10 ve %24 büyüme, %87 görme sorunu, %15–25 nüks) için esas çalışma gerekir. Aday: Fernandez-Balsells 2011 meta-analizi (TEMD listesinde var, PDF'i yok).
+- **TEMD Hipofiz Kılavuzu 2022 (46 yer):** bölüm sonunda kaynak listesi var, metinde numara yok (yalnız bazı şekil ve tablo başlıklarında var); hangi cümlenin hangi çalışmadan geldiği görünmüyor. Kılavuzun kendi önerileri için kılavuz esas kaynaktır. Sayılar (eksiklik oranları, %10 ve %24 büyüme, %87 görme sorunu, %15–25 nüks) için esas çalışma gerekir. Aday: Fernandez-Balsells 2011 meta-analizi (TEMD listesinde var, PDF'i yok).
 - **Christian, Anatomy and Physiology (2 yer):** bez ağırlığı ve kan akımı cümleleri atıfsız.
 - **Şekil ve tablo altındaki "Williams, Şekil 7.x", "TEMD, Tablo 3.3" notları:** uyarlanan eserin adı olduğu için duruyor. Kaldırılıp kaldırılmayacağı kullanıcı kararı.
+
+### Bölüm 1.1 · kritik doz ve eşik için tam metni gereken makaleler
+
+Kullanıcı kararı (23 Ara 2026): kritik doz ve eşiklerde esas makaleye de bakılır. Aşağıdakilerin tam metni kapalı, klasörlerde de yok. Durum tablosu: `kaynak-esleme/1.1.md`.
+
+| makale | hangi değer için |
+|---|---|
+| Hamblin R ve ark. Lancet Diabetes Endocrinol 2022;10(8):581–588. doi:10.1016/S2213-8587(22)00160-7 | ikinci beyin tümörü: özet %4, Williams %5 |
+| Castinetti F ve ark. J Clin Endocrinol Metab 2009;94(9):3400–3407. doi:10.1210/jc.2008-2772 | ışın sonrası hipopitüitarizm: özet %23, Williams %80 |
+| Raverot G ve ark. Eur J Endocrinol 2018;178(1):G1–G24. doi:10.1530/EJE-17-0796 | agresif tümör tanımı, Ki-67 >%3 |
+| Kasuki L, Raverot G. Rev Endocr Metab Disord 2020;21(2):203–208. doi:10.1007/s11154-019-09531-x | 6 ayda >%20 ve ≥2 mm büyüme |
+| Paschou SA ve ark. Maturitas 2016;92:143–149. doi:10.1016/j.maturitas.2016.08.006 | insidentaloma >4 mm eşiği ve MR aralıkları |
+| Zirkzee EJ ve ark. J Clin Endocrinol Metab 2004;89(9):4320–4324. doi:10.1210/jc.2003-032141 | ameliyat sonrası MR'ın 1 yıldan sonra yararlı olması |
+| Katznelson L ve ark. J Clin Endocrinol Metab 2014;99(11):3933–3951 (aday) | OGTT'de GH 0,4 µg/L |
+| Fleseriu M ve ark. J Clin Endocrinol Metab 2016;101(11):3888–3921 (aday) | ameliyat sonrası kortizol testinin zamanı |
