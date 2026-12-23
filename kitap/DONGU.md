@@ -1677,3 +1677,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 23 Ara 2026 · Bölüm 2.1 esas kaynak düzeni
 
 7 maddelik liste 33 esas çalışma + 7 atıfsız kaynağa döndü, kaynakça 2 sayfa (s.87–88). Eksik diye yazılan ATA test raporu (2023) açık erişimde bulundu ve tam metinden okundu. 11 düzeltme/ekleme `kaynak-esleme/2.1.md` içinde.
+
+## 23 Ara 2026 · Bölüm 2.2 esas kaynak düzeni
+
+12 maddelik liste 148 esas çalışma + 12 atıfsız kaynağa döndü, kaynakça 5 sayfa (s.105–109). TEMD metinde numara vermediği için sayıların esas çalışması ATA 2016 listesinden bulundu. 20 düzeltme/ekleme `kaynak-esleme/2.2.md` içinde; en önemlileri iki şekildeki yanlış oranlar (TRAb seyri, teprotumumab).
