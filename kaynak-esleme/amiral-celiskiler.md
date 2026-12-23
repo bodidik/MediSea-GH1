@@ -54,3 +54,16 @@ Pilot sonrası sayfalar. Metindeki hiçbir doz, eşik ya da oran değiştirilmed
 | Kemoterapi 18 hastanın 17'sinde hiponatremiyi düzeltti | Sørensen'in gösterdiği yayın (no 133) taranmış PDF'te okunamadı. List 1986'da oran %80 | Sørensen 1995 (değişmedi) |
 
 NCCN 2025 ve PDQ 2024 künyeleri Elsevier PoC'nin kaynakçasından alındı; bu iki belge açılmadı. Dingemans 2021 ve Ellison 2007'nin PubMed'de özeti yok.
+
+## Adrenal fizyoloji ve steroidogenez
+
+Doz ya da eşik çelişkisi bulunmadı. Özgün yayının özetine göre dikkat gerektiren yerler:
+
+| sayfadaki bilgi | özgün yayın | durum |
+|---|---|---|
+| AKAP1 kaybında StAR proteini %50'nin üzerinde azalır | Dyson 2008 bunu fare Leydig hücrelerinde (MA-10) gösterdi, adrenal hücrede değil. Oran özette yok | Metin değiştirilmedi |
+| StAR'da serin 195 fosforilasyonu | Arakane 1997 deneyi COS-1 hücrelerinde yaptı | Metin değiştirilmedi |
+| MC2R ve MRAP'ın her biri ailevi glukokortikoid eksikliğinin yaklaşık %25'i | Metherell 2005 özeti MC2R için %25 diyor; Clark 2009 ikisinin toplamını yaklaşık yarı veriyor | Uyumlu, Williams atfı da duruyor |
+| Tip II P450 ve sitokrom b5 | Onoda 1982 testis mikrozomlarında çalıştı | Metin değiştirilmedi |
+
+PDF'i bulunamayanlar: Ganong Bölüm 19 (27. baskı) ve Lundholm 2024 (Cleve Clin J Med 91:553).
