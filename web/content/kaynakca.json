@@ -1,7 +1,7 @@
 {
   "hipofiz": {
     "baslik": "Hipofiz",
-    "aciklama": "Hipofiz genel konuları ve hipofiz yetmezliği sayfaları bir kaynak defterinden hazırlandı. Burada defterin doğrulanabilen kaynakları listeleniyor: makaleler yayın kaydıyla (Crossref, PubMed), kitaplar yayımcı sayfasıyla, UpToDate konuları başlık ve yazarıyla — UpToDate konusundaki tarih son güncellemedir. Liste konu ailesinin kaynakçasıdır; her künye her sayfanın dayanağı değildir.",
+    "aciklama": "Hipofiz genel konuları ve hipofiz yetmezliği sayfaları bir kaynak defterinden hazırlandı. Burada defterin doğrulanabilen kaynakları listeleniyor: makaleler yayın kaydıyla (Crossref, PubMed), kitaplar yayımcı sayfasıyla, UpToDate konuları başlık ve yazarıyla — UpToDate konusundaki tarih son güncellemedir; ClinicalKey özeti, eldeki kopyanın başlığı ve güncelleme tarihiyle verildi. Liste konu ailesinin kaynakçasıdır; her künye her sayfanın dayanağı değildir.",
     "kaynaklar": [
       {
         "ad": "Paragliola RM, Locantore P, Corsello SM, Salvatori R. Treating Hypopituitarism in the Over 65s: Review of Clinical Studies. Clin Interv Aging 2023;18:423-439",
@@ -145,6 +145,11 @@
         "yil": 2025,
         "url": "https://www.uptodate.com/contents/diagnostic-testing-for-hypopituitarism",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Growth Hormone Deficiency in Adults. ClinicalKey Clinical Overview (Elsevier Point of Care); son güncelleme 19 Oca 2024",
+        "yil": 2024,
+        "url": "https://www.clinicalkey.com/#!/content/clinical_overview/67-s2.0-6250d94d-3364-4317-9ffb-a4d2910ce20f"
       }
     ]
   },
