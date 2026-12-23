@@ -36,3 +36,21 @@ Pilot sonrası sayfalar. Metindeki hiçbir doz, eşik ya da oran değiştirilmed
 5. Burst 2017 ve Verbalis 2011 (tolvaptanla aşırı düzeltme oranları)
 6. Arieff 1986, NEJM (yedi olgunun düzeltme hızı)
 7. Sterns 2018, CJASN; Adrogué 2022, JAMA (risk etkenleri ve sınırlar)
+
+## SCLC ve paraneoplastik SIADH
+
+### Sayfada düzeltilmesi gereken yer (kullanıcı onayı bekliyor)
+
+| yer | sayfadaki bilgi | özgün yayın | durum |
+|---|---|---|---|
+| Sıvı kısıtlaması satırı | Yanıtsızlık öngörücüsü: idrar osmolalitesi **<500** | Cuesta 2017 özeti: idrar osmolalitesi **>500** mOsm/kg. Bu sitenin tedavi sayfası da 500 ve üstü diyor | Metin değiştirilmedi |
+
+### Özgün yayın sayfadaki bilgiyle çelişiyor
+
+| sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
+|---|---|---|
+| Yüksek ANP aldosteronu baskılar | Chute 2006 destekliyor (3 hasta). Johnson 1997 (Am J Respir Crit Care Med) ANP'nin renin ve aldosteronu baskılamadığını yazıyor | Chute 2006; UpToDate |
+| Düşük sodyum (SIADH) SCLC'de kötü prognoz etkeni | List 1986: 350 hastada SIADH sağkalımı bağımsız olarak etkilemedi. Lokich 1982: ektopik hormon sendromlarında sağkalım daha kötü. Sayfa bu ayrılığı Prognoz bölümünde anlatıyor | Dingemans 2021; Elsevier PoC |
+| Kemoterapi 18 hastanın 17'sinde hiponatremiyi düzeltti | Sørensen'in gösterdiği yayın (no 133) taranmış PDF'te okunamadı. List 1986'da oran %80 | Sørensen 1995 (değişmedi) |
+
+NCCN 2025 ve PDQ 2024 künyeleri Elsevier PoC'nin kaynakçasından alındı; bu iki belge açılmadı. Dingemans 2021 ve Ellison 2007'nin PubMed'de özeti yok.
