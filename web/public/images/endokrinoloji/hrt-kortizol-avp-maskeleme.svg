@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" width="640" height="372" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kortizol eksikliğinin kısmi vazopressin eksikliğini maskelemesi</title>
+<desc id="d">Solda kortizol eksikken: kan basıncı ve böbrek kan akımı düşüktür, vazopressin salgısı görece yüksektir ve idrar miktarı azdır; kısmi diabetes insipidus gizli kalır. Sağda glukokortikoid verildikten sonra: kan basıncı ve böbrek kan akımı artar, vazopressin salgısı azalır, eksik olan vazopressin rezervi yetmez ve poliüri ortaya çıkar. Glukokortikoid başlanınca poliüri izlenir. Ters yönde, diabetes insipidus açıklanamayan biçimde düzelirse adrenal yetmezlik aranır.</desc>
+<rect width="640" height="372" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Glukokortikoid başlanınca gizli diabetes insipidus neden ortaya çıkar?</text>
+<rect x="20" y="44" width="270" height="222" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#1e293b">Kortizol eksikken</text>
+<rect x="34" y="74" width="242" height="30" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="155" y="94" font-size="11.5" text-anchor="middle" fill="#1e293b">kan basıncı, böbrek kan akımı ↓</text>
+<rect x="34" y="112" width="242" height="30" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="155" y="132" font-size="11.5" text-anchor="middle" fill="#1e293b">vazopressin salgısı görece ↑</text>
+<path d="M155 142 L155 160" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="124" y="206" width="62" height="12" fill="#fcd34d"/>
+<path d="M123 166 L123 218 L187 218 L187 166" fill="none" stroke="#64748b" stroke-width="2"/>
+<text x="197" y="200" font-size="11.5" fill="#1e293b">idrar az</text>
+<text x="155" y="248" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">DI gizli kalır</text>
+<rect x="350" y="44" width="270" height="222" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="362" y="64" font-size="12.5" font-weight="800" fill="#1e3a8a">Glukokortikoid verilince</text>
+<rect x="364" y="74" width="242" height="30" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="485" y="94" font-size="11.5" text-anchor="middle" fill="#1e293b">kan basıncı, böbrek kan akımı ↑</text>
+<rect x="364" y="112" width="242" height="30" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="485" y="132" font-size="11.5" text-anchor="middle" fill="#1e293b">vazopressin salgısı ↓</text>
+<path d="M485 142 L485 160" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="454" y="174" width="62" height="44" fill="#fcd34d"/>
+<path d="M453 166 L453 218 L517 218 L517 166" fill="none" stroke="#64748b" stroke-width="2"/>
+<text x="527" y="200" font-size="11.5" fill="#1e3a8a">idrar çok</text>
+<text x="485" y="248" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">poliüri: DI ortaya çıkar</text>
+<path d="M292 155 L348 155" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="282" width="290" height="76" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="302" font-size="12.5" font-weight="800" fill="#064e3b">Pratikte</text><text x="32" y="321" font-size="11.5" fill="#064e3b">glukokortikoid başlanınca hasta</text><text x="32" y="339" font-size="11.5" fill="#064e3b">poliüri açısından izlenir</text>
+<rect x="330" y="282" width="290" height="76" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="302" font-size="12.5" font-weight="800" fill="#78350f">Ters ipucu</text><text x="342" y="321" font-size="11.5" fill="#78350f">DI açıklanamayan biçimde düzelirse</text><text x="342" y="339" font-size="11.5" fill="#78350f">adrenal yetmezlik aranır</text>
+</svg>

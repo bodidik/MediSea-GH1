@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Oral ve transdermal östrojenin karaciğer üzerindeki farklı etkisi</title>
+<desc id="d">Solda oral yol: östrojen bağırsaktan portal dolaşımla önce karaciğere ulaşır. Karaciğerde bağlayıcı globulinler, trigliserit ve pıhtılaşma faktörleri artar, IGF-1 yapımı azalır. Kortizol bağlayan globulin arttığı için total kortizol yüksek ölçülür; tiroksin bağlayan globulin arttığı için levotiroksin ihtiyacı artar; IGF-1 azaldığı için GH dozu yükselir. Sağda transdermal yol: östradiol deriden doğrudan sistemik dolaşıma girer, ilk geçiş etkisi olmaz, IGF-1 yapımı azalmaz, tromboemboli ve kardiyovasküler olay riski daha düşüktür. Oraldan transdermale geçişte GH dozu genellikle yüzde 30-50 azaltılır.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Oral östrojen önce karaciğerden geçer; transdermal geçmez</text>
+<rect x="20" y="44" width="390" height="288" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#78350f">Oral östrojen</text>
+<rect x="424" y="44" width="196" height="288" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="436" y="64" font-size="12.5" font-weight="800" fill="#064e3b">Transdermal</text>
+<rect x="36" y="74" width="160" height="30" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="116" y="94" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">bağırsak</text>
+<path d="M196 89 L232 89" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="234" y="74" width="160" height="30" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="314" y="94" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">karaciğer (ilk geçiş)</text>
+<path d="M314 104 L220 126" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="36" y="128" width="358" height="46" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="48" y="148" font-size="11.5" fill="#1e293b">trigliserit ↑ · pıhtılaşma faktörleri ↑</text><text x="48" y="166" font-size="11.5" font-weight="800" fill="#1e293b">→ tromboemboli riski</text>
+<rect x="36" y="180" width="358" height="46" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="48" y="200" font-size="11.5" fill="#1e293b">kortizol bağlayan globulin ↑</text><text x="48" y="218" font-size="11.5" font-weight="800" fill="#1e293b">→ total kortizol yüksek ölçülür</text>
+<rect x="36" y="232" width="358" height="46" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="48" y="252" font-size="11.5" fill="#1e293b">tiroksin bağlayan globulin ↑</text><text x="48" y="270" font-size="11.5" font-weight="800" fill="#1e293b">→ L-T4 ihtiyacı artar</text>
+<rect x="36" y="284" width="358" height="42" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="48" y="304" font-size="11.5" font-weight="800" fill="#1e293b">IGF-1 yapımı ↓ → GH ihtiyacı artar</text>
+<rect x="440" y="74" width="164" height="30" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="522" y="94" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">deri</text>
+<path d="M522 104 L522 126" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="440" y="128" width="164" height="46" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="522" y="148" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">sistemik dolaşım</text><text x="522" y="166" font-size="11.5" text-anchor="middle" fill="#1e293b">ilk geçiş yok</text>
+<text x="436" y="204" font-size="11.5" fill="#064e3b">IGF-1 yapımı azalmaz</text>
+<text x="436" y="224" font-size="11.5" fill="#064e3b">tromboemboli ve</text>
+<text x="436" y="242" font-size="11.5" fill="#064e3b">kardiyovasküler risk ↓</text>
+<text x="436" y="270" font-size="11.5" font-weight="800" fill="#064e3b">hipopitüitarizmde</text>
+<text x="436" y="288" font-size="11.5" font-weight="800" fill="#064e3b">tercih edilen yol</text>
+<rect x="20" y="346" width="600" height="60" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="366" font-size="12.5" font-weight="800" fill="#1e293b">Yol değişirse öbür dozlar da değişir</text><text x="32" y="385" font-size="11.5" fill="#1e293b">oraldan transdermale geçişte GH dozu genellikle %30–50 azaltılır</text>
+</svg>
