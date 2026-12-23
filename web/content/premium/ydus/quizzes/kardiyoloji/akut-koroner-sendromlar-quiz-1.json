@@ -32,7 +32,12 @@
         "2025 AKS Kılavuzu"
       ],
       "zorluk": "orta",
-      "kaynak": "2025 ACC/AHA/Multisociety Akut Koroner Sendromlar Kılavuzu"
+      "kaynak": "2025 ACC/AHA/ACEP/NAEMSP/SCAI AKS Kilavuzu (J Am Coll Cardiol 2025;85:2135) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2025 ACC/AHA/ACEP/NAEMSP/SCAI AKS Kilavuzu (J Am Coll Cardiol 2025;85:2135) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+        "yontem": "Kayitla BIREBIR: ACC/AHA 2025 COR 1 / LOE A — azami tolere edilen statin altinda LDL-K >=70 mg/dL (>=1.8 mmol/L) ise statin disi lipid dusurucu eklenmesi ONERILIR; 55-69 mg/dL araligi COR 2a. Ajan listesi (ezetimib, PCSK9 monoklonal antikor, bempedoik asit, inklisiran) kayitla ortustu. Soru metni, siklar ve aciklamalar kayda gore degistirilmeden birakildi."
+      }
     },
     {
       "id": "s2",
@@ -46,7 +51,7 @@
       },
       "dogru": "A",
       "aciklama_kisa": "OAC endikasyonu olan AKS-PCI hastasında sıra şudur: kısa üçlü tedavi (aspirin en geç 1-30 günde kesilir) → 12. aya kadar DOAC + klopidogrel → 12. aydan sonra tek başına DOAC. Antikoagülan HİÇBİR aşamada kesilmez.",
-      "aciklama_detay": "AKS geçiren ve PCI uygulanan atriyal fibrilasyonlu hastalarda rejim seçimi, iskemik stent trombozu/inme riski ile tedaviye bağlı majör kanama riski arasındaki hassas dengeye dayanır. (1) Aspirinin erken kesilmesi: uzun süreli OAC endikasyonu olan AKS hastalarında periprosedürel dönemde üçlü tedavi başlansa dahi aspirin en geç 1 ila 4 hafta (1-30 gün) içinde kesilmelidir; AUGUSTUS analizleri 30 günden sonra devam ettirilen aspirinin ek iskemik yarar sağlamaksızın majör kanama riskini anlamlı artırdığını göstermiştir. (2) P2Y12 seçimi: DOAC ile kombine edilecek ana ajan klopidogrel 75 mg/gün'dür; prasugrel ve tikagrelor OAC ile birlikte fatal ve intrakraniyal kanama riskini kabul edilemez düzeyde yükselttiği için rutin olarak önerilmez. (3) 12. aydan sonra: yeni iskemik olay yoksa antiplatelet kesilir ve hasta yalnızca tam doz DOAC ile izlenir; AFIRE çalışması 1. yıldan sonra tek başına OAC kullanımının iskemik olayları artırmadan kanama riskini belirgin azalttığını göstermiştir.",
+      "aciklama_detay": "AKS geçiren ve PCI uygulanan atriyal fibrilasyonlu hastalarda rejim seçimi, iskemik stent trombozu/inme riski ile tedaviye bağlı majör kanama riski arasındaki hassas dengeye dayanır. (1) Aspirinin erken kesilmesi: uzun süreli OAC endikasyonu olan AKS hastalarında periprosedürel dönemde üçlü tedavi başlansa dahi aspirin en geç 1 ila 4 hafta (1-30 gün) içinde kesilmelidir; AUGUSTUS analizleri 30 günden sonra devam ettirilen aspirinin ek iskemik yarar sağlamaksızın majör kanama riskini anlamlı artırdığını göstermiştir. (2) P2Y12 seçimi: DOAC ile kombine edilecek ana ajan klopidogrel 75 mg/gün'dür; prasugrel ve tikagrelor OAC ile birlikte fatal ve intrakraniyal kanama riskini kabul edilemez düzeyde yükselttiği için rutin olarak önerilmez. (3) 12. aydan sonra: yeni iskemik olay yoksa antiplatelet kesilir ve hasta yalnızca tam doz DOAC ile izlenir; AFIRE çalışması 1. yıldan sonra tek başına OAC kullanımının iskemik olayları artırmadan kanama riskini belirgin azalttığını göstermiştir.\n\n**Kaynaklar arasi fark:** Uclu tedavinin suresinde iki kilavuz ayrisiyor. ACC/AHA 2025, “PCI sonrasi 1-4 hafta icinde aspirinin kesilmesi ve P2Y12 inhibitoruyle (tercihen klopidogrel) devam edilmesi onerilir” der. ESC 2023 (Sekil 12) ise varsayilan olarak uclu tedaviyi 1 HAFTAYA kadar tutar (Sinif I) ve yalnizca secilmis yuksek iskemik riskli hastada 1 aya uzatilmasini Sinif IIa olarak birakir. Her iki kayit da sonrasinda 12 aya kadar NOAK + tek antiplatelet, 12 aydan sonra NOAK monoterapisi diyor. Tercih sizin.",
       "secenekAciklamalari": {
         "A": "DOGRU — Aspirin 1-30 gün içinde kesilir, 12. aya kadar apiksaban + klopidogrel sürdürülür, 12. aydan sonra apiksaban monoterapisine geçilir.",
         "B": "YANLIS — CHA₂DS₂-VASc ≥2 olan hastada oral antikoagülanı kesip yalnızca DAPT (aspirin + prasugrel) vermek kardiyoembolik inmeye karşı yetersiz koruma sağlar. OAC endikasyonu olan hastalarda antikoagülasyon kesilmez.",
@@ -63,7 +68,12 @@
         "AUGUSTUS"
       ],
       "zorluk": "zor",
-      "kaynak": "2025 ACC/AHA/Multisociety AKS Kılavuzu · AUGUSTUS · AFIRE"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · 2025 ACC/AHA/ACEP/NAEMSP/SCAI AKS Kilavuzu (J Am Coll Cardiol 2025;85:2135) · UpToDate, Acute coronary syndrome: Oral anticoagulation in medically treated patients (son guncelleme 4 Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · 2025 ACC/AHA/ACEP/NAEMSP/SCAI AKS Kilavuzu (J Am Coll Cardiol 2025;85:2135) · UpToDate, Acute coronary syndrome: Oral anticoagulation in medically treated patients (son guncelleme 4 Subat 2026)",
+        "yontem": "Iki kilavuzda da dogrulandi: ACC/AHA 2025 — aspirin PCI sonrasi 1-4 hafta icinde kesilir, P2Y12 inhibitoruyle (tercihen klopidogrel) devam edilir; klopidogrelin tercih sebebi prasugrel/tikagrelor calismalarinin OAK alan hastalari DISLAMIS olmasi. ESC 2023 Sekil 12 — uclu tedavi 1 haftaya kadar (Sinif I), ardindan 12 aya kadar NOAK + tek antiplatelet (Sinif I), 12 aydan sonra cogu hastada NOAK monoterapisi (Sinif I). Iki kayit arasindaki uclu tedavi suresi farki metne dokunulmadan “Kaynaklar arasi fark” notu olarak eklendi."
+      }
     },
     {
       "id": "s3",
@@ -71,18 +81,18 @@
       "secenekler": {
         "A": "Senaryo I'de (hemodinamik olarak stabil STEMI), non-culprit lezyonlara PCI yapılması kontrendikedir; yalnızca sorumlu damara (RCA) PCI yapılmalı, non-culprit damarlar medikal izlenmelidir.",
         "B": "Senaryo II'de (kardiyojenik şok tablosunda), iskemik miyokard kütlesini korumak amacıyla ilk seansta akut olarak tüm tıkanıklıklara (RCA, LAD ve LCx) tam multivessel PCI uygulanmalıdır.",
-        "C": "Senaryo I'de uygun non-culprit damarlara PCI uygulanması önerilir; işlem primer PCI esnasında veya indeks yatış süresince (19 gün içinde) gerçekleştirilebilir. Senaryo II'de (kardiyojenik şok) ise yalnızca sorumlu damara (IRA/RCA) PCI uygulanmalıdır.",
+        "C": "Senaryo I'de uygun non-culprit damarlara PCI uygulanması önerilir; işlem primer PCI esnasında ya da indeks olaydan sonraki 45 gün içinde aşamalı (staged) olarak gerçekleştirilebilir. Senaryo II'de (kardiyojenik şok) ise yalnızca sorumlu damara (IRA/RCA) PCI uygulanmalıdır.",
         "D": "STEMI hastalarında non-culprit damar darlıklarının ciddiyetini ve reperfüzyon ihtiyacını belirlemek için primer PCI esnasında rutin FFR (kesirli akım rezervi) gibi invaziv fizyolojik değerlendirmelerin yapılması güçlü şekilde önerilmektedir.",
         "E": "NSTE-AKS hastalarında kompleks olmayan çoklu damar hastalığı saptandığında, non-culprit lezyonların aynı seansta PCI ile açılması kesinlikle kontrendikedir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Hemodinamik olarak stabil STEMI + çok damar hastalığında TAM revaskülarizasyon önerilir (aynı seansta ya da ≤19 gün); kardiyojenik şokta ise akut fazda YALNIZCA sorumlu damara (IRA-only) PCI yapılır (CULPRIT-SHOCK).",
-      "aciklama_detay": "AKS geçiren hastaların yaklaşık %40-50'sinde infarkttan sorumlu lezyonun (IRA) yanı sıra diğer koroner damarlarda da anlamlı darlıklar saptanır. Yönetim hemodinamik duruma göre temelden farklılaşır. (1) Hemodinamik olarak stabil STEMI + çok damar hastalığı: uygun non-culprit damarlara da PCI uygulanarak tam revaskülarizasyon sağlanması güçlü şekilde önerilir; işlem primer PCI ile aynı seansta veya indeks yatış süresince ya da taburculuk sonrası ilk günlerde (19 gün içinde) aşamalı (staged) yapılabilir. (2) Kardiyojenik şok: akut fazda yalnızca infarkttan sorumlu damara PCI uygulanması güçlü öneridir. Gerekçe CULPRIT-SHOCK çalışmasıdır: şokta acil dönemde non-IRA lezyonlara müdahale kontrast yükünü, işlem süresini, akut böbrek hasarı riskini ve iyatrojenik komplikasyonları artırır; 30 günlük mortalite ve renal replasman tedavisi ihtiyacı yükselir.\n\n**Kaynaklar arası fark:** Bu sorudaki '19 gün' süresi sorunun dayandığı 2025 AKS kılavuz ilkelerinden alınmıştır. 2023 ESC AKS kılavuzu ise aşamalı (staged) tam revaskülarizasyonun indeks olaydan sonraki 45 gün içinde tamamlanmasını önerir; COMPLETE çalışmasında da aşamalı işlem 45 güne kadar yapılmıştır. Tercih sizin.",
+      "aciklama_kisa": "Hemodinamik olarak stabil STEMI + çok damar hastalığında TAM revaskülarizasyon önerilir (aynı seansta ya da indeks olaydan sonraki 45 gün içinde); kardiyojenik şokta ise akut fazda YALNIZCA sorumlu damara (IRA-only) PCI yapılır.",
+      "aciklama_detay": "AKS geçiren hastaların önemli bir bölümünde infarkttan sorumlu lezyonun (IRA) yanı sıra diğer koroner damarlarda da anlamlı darlıklar saptanır. Yönetim hemodinamik duruma göre temelden farklılaşır.\n\n**(1) Hemodinamik olarak stabil STEMI + çok damar hastalığı.** ESC 2023, sorumlu damara PCI uygulanan ve en az bir non-IRA damarda anjiyografik olarak anlamlı darlığı olan hastada tam revaskülarizasyonu “ya indeks PCI işlemi sırasında ya da 45 gün içinde” **Sinif I, Kanıt Düzeyi A** olarak önerir; non-IRA lezyon seçimi anjiyografik ciddiyete göre yapılır. ACC/AHA 2025 aynı öneriyi **COR 1 / LOE A** ile verir (“başarılı IRA PCI'ından sonra anlamlı darlık gösteren non-IRA damarlara PCI, ölüm ya da MI riskini azaltmak ve anjina ilişkili yaşam kalitesini iyileştirmek için önerilir”) ve işlemin tek seansta ya da aşamalı yapılabileceğini, **tek seansa doğru bir miktar tercih** bulunduğunu belirtir. Dayanak COMPLETE çalışmasıdır: STEMI ve çok damar hastalığı olan **4041 hasta**, non-IRA'ya aşamalı PCI (**MI sonrası 45 güne kadar**) ya da yalnızca sorumlu damar kolu; **3 yıllık medyan izlemde** multivessel PCI kardiyovasküler ölüm ya da MI'ı ve kardiyovasküler ölüm/MI/iskemi güdümlü revaskülarizasyon bileşiğini azalttı; yarar tüm alt gruplarda tutarlıydı ve anjina ilişkili yaşam kalitesi de anlamlı olarak iyileşti. Daha erken PRAMI çalışması (465 hasta) birincil bileşik sonlanımdaki anlamlı azalma nedeniyle erken durdurulmuştu.\n\n**(2) Kardiyojenik şok.** ACC/AHA 2025: “AKS ve kardiyojenik şokta sorumlu damarın acil revaskülarizasyonu endikedir; ancak PCI sırasında non-IRA damarlara RUTİN PCI önerilmez.” Aynı kayıt, primer PCI anında non-IRA'ya rutin PCI'ı **COR 3: Harm / LOE B-R** ile işaretler: “ölüm ya da böbrek yetmezliği riski daha yüksek olduğu için yapılmamalıdır.” ESC 2023 ise şokta non-IRA'ya **aşamalı** PCI'ı Sinif IIa olarak bırakır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Stabil STEMI hastalarında non-culprit lezyonları medikal tedaviye bırakmak eskide kalmış bir yaklaşımdır. Başta COMPLETE olmak üzere güncel kanıtlar, non-culprit PCI yapılan grupta tekrarlayan MI ve iskemiye bağlı yeniden revaskülarizasyon oranlarının belirgin azaldığını göstermiştir.",
+        "A": "YANLIS — Stabil STEMI hastalarında non-culprit lezyonları medikal tedaviye bırakmak eskide kalmış bir yaklaşımdır. COMPLETE çalışmasında (4041 hasta) aşamalı ya da aynı seansta tam revaskülarizasyon, kardiyovasküler ölüm ya da MI'ı ve iskemi güdümlü yeniden revaskülarizasyonu içeren bileşiği azalttı; her iki kayıt da bunu en yüksek öneri düzeyiyle verir.",
         "B": "YANLIS — Kardiyojenik şokta tüm damarları acil açmaya çalışmak (immediate multivessel PCI) mortaliteyi ve akut böbrek yetmezliğini artırdığı için önerilmez; yalnızca IRA'ya PCI yapılır.",
-        "C": "DOGRU — Stabil STEMI'de tam revaskülarizasyon (aynı seansta veya ≤19 gün aşamalı), kardiyojenik şokta ise IRA-only PCI güçlü önerilerdir.",
-        "D": "YANLIS — Akut STEMI fazındaki sistemik mikrovasküler disfonksiyon, nörohumoral aktivasyon ve vasküler tonus değişiklikleri nedeniyle non-culprit lezyonların RUTİN invaziv fizyolojik değerlendirmesi (FFR/iFR) önerilmez; darlık derecesi anjiyografik ölçütlere göre değerlendirilir.",
+        "C": "DOGRU — Stabil STEMI'de tam revaskülarizasyon (aynı seansta ya da indeks olaydan sonraki 45 gün içinde aşamalı), kardiyojenik şokta ise akut fazda IRA-only PCI her iki kilavuzda da en yüksek öneri düzeyindedir.",
+        "D": "YANLIS — Rutin invaziv fizyolojik değerlendirme önerilmez. ACC/AHA 2025'in aktardığı meta-analiz, tam revaskülarizasyonun yararının yaklaşımın FFR ile mi yoksa yalnızca anjiyografiyle mi yönlendirildiğine göre **farklılaşmadığını** gösterdi; ESC 2023 de non-IRA'nın indeks işlem sırasında fonksiyonel invaziv değerlendirmesini NSTE-AKS'de yalnızca **Sinif IIb** (“düşünülebilir”) olarak bırakır. Non-IRA lezyon seçimi anjiyografik ciddiyete göre yapılır.",
         "E": "YANLIS — NSTE-AKS hastalarında kompleks olmayan çok damar hastalığı varlığında non-culprit lezyonların aynı seansta PCI ile açılması düşünülebilir (zayıf öneri); kontrendike değildir."
       },
       "etiketler": [
@@ -93,7 +103,12 @@
         "Kardiyojenik Şok"
       ],
       "zorluk": "zor",
-      "kaynak": "2025 AKS kılavuz ilkeleri · COMPLETE · CULPRIT-SHOCK"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · 2025 ACC/AHA/ACEP/NAEMSP/SCAI AKS Kilavuzu (J Am Coll Cardiol 2025;85:2135) · UpToDate, Acute coronary syndromes: Approach to nonculprit lesions (erisim 11 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · 2025 ACC/AHA/ACEP/NAEMSP/SCAI AKS Kilavuzu (J Am Coll Cardiol 2025;85:2135) · UpToDate, Acute coronary syndromes: Approach to nonculprit lesions (erisim 11 Eylul 2026)",
+        "yontem": "KAYITLA CELISEN SAYI DUZELTILDI: Sikta ve aciklamalarda aşamali tam revaskularizasyon icin “indeks yatis suresince (19 gun icinde)” yaziyordu. ESC 2023 Sekil 14 ve oneri tablosu “either during the index PCI procedure or within 45 days” (Sinif I-A) diyor; ACC/AHA 2025 de COMPLETE calismasini “staged PCI of the non-infarct-related artery (performed up to 45 days post MI)” diye aktariyor. ’19 days / within 19 / median of 19’ aramasi a57, a60 ve a8'de SIFIR eslesme verdi. Ayrica detayda “19 gun 2025 kilavuzundan, ESC 45 gun diyor” diyen bir “Kaynaklar arasi fark” notu vardi; bu not DAYANAKSIZDI (her iki kilavuz da 45 gun diyor) ve silindi. @D'nin gerekcesi kayittaki gercek gerekceyle degistirildi (FFR ile anjiyografi gudumlü yaklasim arasinda yarar farki gosterilmedi; ESC'de non-IRA fonksiyonel degerlendirme Sinif IIb). Dogrulanamayan “%40-50” cok damar orani cikarildi. COMPLETE (4041 hasta, 3 yil medyan izlem) ve PRAMI (465 hasta) sayilari ile kardiyojenik sokta COR 3: Harm / LOE B-R kayittan eklendi."
+      }
     },
     {
       "id": "s4",
@@ -123,27 +138,32 @@
         "RE-DEEM"
       ],
       "zorluk": "zor",
-      "kaynak": "ATLAS ACS 2-TIMI 51 · APPRAISE-2 · RE-DEEM"
+      "kaynak": "UpToDate, Acute coronary syndrome: Oral anticoagulation in medically treated patients (son guncelleme 4 Subat 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "UpToDate, Acute coronary syndrome: Oral anticoagulation in medically treated patients (son guncelleme 4 Subat 2026)",
+        "yontem": "Kayitla BIREBIR dogrulandi. ATLAS 2 ACS-TIMI 51: 15.526 hasta; rivaroksaban 2x2,5 mg ile KV olum %2,7'ye %4,1 ve tum nedenli olum %2,9'a %4,5 (anlamli); sagkalim yarari 5 mg dozda GORULMEDI; iki doz da stent trombozunu ~%31 azaltti; TIMI major kanama %2,1'e %0,6 (HR 3,96), intrakraniyal kanama %0,6'ya %0,2. APPRAISE-2: 7392 hasta, apiksaban 2x5 mg, major kanamadaki anlamli artis nedeniyle ERKEN DURDURULDU, birincil sonlanim %7,5'e %7,9 (benzer). RE-DEEM faz II (1861 hasta) doza bagli kanama artisi gosterdi ve kayit “Dabigatran AKS ortaminda etkinlik acisindan DEGERLENDIRILMEMISTIR” diyor; kayit ayrica “OAK'lar arasinda yalnizca rivaroksaban, stentsiz izlenen AKS hastalarinda DAPT'a eklendiginde tekrarlayan iskemik olaylari ve mortaliteyi azaltmistir” diyor. Soru metni ve siklar kayda gore degistirilmedi."
+      }
     },
     {
       "id": "s5",
       "metin": "52 yaşında kadın hasta; bilinen koroner arter hastalığı, diyabet veya sigara öyküsü **bulunmaksızın** acil servise 2 saattir devam eden istirahatte tipik retrosternal göğüs ağrısı ile başvuruyor. EKG'de prekordiyal derivasyonlarda hafif T dalga inversiyonları izleniyor; hs-cTnI düzeyi cinsiyete özgü 99. persentil URL'nin üzerinde saptanarak **NSTEMI** tanısı konuluyor. Acil koroner anjiyografide epikardiyal koroner arterlerde **%50'nin üzerinde tıkayıcı lezyon saptanmıyor.** Aynı klinikte iki hasta daha değerlendiriliyor — **Grup A:** 12 yıl önce CABG geçirmiş, kararsız angina ile başvuran erkek hasta. **Grup B:** PCI ve stent sonrası 24. saatte batıcı nitelikte, lokalize, EKG değişikliği veya troponin yüksekliği eşlik etmeyen göğüs ağrısı tanımlayan hasta. Evrensel MI tanımı ve AKS terminoloji/sınıflandırma ilkeleri doğrultusunda, bu hastalar ve klinik durumlar ile ilgili aşağıdaki ifadelerden hangisi DOĞRUDUR?",
       "secenekler": {
         "A": "Yüksek hassasiyetli troponin (hs-cTn) kullanımı sonrasında, klinik ve EKG olarak iskemisi olan ancak serum biyobelirteç yüksekliği saptanmayan kararsız angina vakalarının oranı belirgin şekilde artmış; NSTEMI tanısı ise azalmıştır.",
-        "B": "NSTE-AKS vakalarında anjiyografik olarak obstrüktif koroner arter hastalığı saptanmaması (≥%50 darlık olmaması) vakaların yaklaşık %9-14'ünde görülür; bağımsız öngördürücüler genç yaş, kadın cinsiyeti, geçirilmiş MI veya diyabetin olmaması ve EKG'de ST depresyonunun bulunmamasıdır.",
+        "B": "NSTE-AKS vakalarında anjiyografik olarak obstrüktif koroner arter hastalığı saptanmaması (≥%50 darlık olmaması) vakaların yaklaşık %9-14'ünde görülür; bağımsız öngördürücüler genç yaş, kadın cinsiyeti ve başvuru olayının MI olmaması, önceden angina öyküsü, diyabet ve EKG'de ST depresyonunun bulunmamasıdır.",
         "C": "10 yıldan daha eski safen ven grefti (SVG) bulunan post-CABG hastalarında gelişen akut kararsız anjinal semptomların sorumlusu %90'ın üzerinde yerleşik (native) koroner arterlerdeki yeni rüptürlerdir; safen ven greftlerinin sorumluluğu son derece nadirdir.",
         "D": "PCI sonrasında ilk 48 saatte stente bağlı aşırı gerilmeye (overexpansion) sekonder gelişen non-iskemik göğüs ağrısı, sıklıkla belirgin ST segment yükselmeleri ve troponin değerinde 5 katın üzerinde artış ile karakterizedir.",
         "E": "Evrensel MI tanımına göre akut miyokard enfarktüsü tanısı konulabilmesi için serum troponin değerlerinin tek başına yüksek saptanması yeterlidir; iskemik semptom, EKG değişikliği veya görüntüleme bulgusu aranmaz."
       },
       "dogru": "B",
-      "aciklama_kisa": "NSTE-AKS'lilerin %9-14'ünde anjiyografide obstrüktif lezyon yoktur; öngördürücüler genç yaş, kadın cinsiyet, DM ve geçirilmiş MI olmaması, ST depresyonu bulunmamasıdır. Mekanizma: vazospazm, hızla lizise uğrayan trombüs, mikrovasküler disfonksiyon (MINOCA), mikroembolizm, miyokardit.",
-      "aciklama_detay": "AKS klinikte her zaman obstrüktif aterosklerotik plak rüptürü ile seyretmez. (1) Büyük klinik çalışmalarda (PURSUIT, TACTICS-TIMI 18, CRUSADE) NSTE-AKS tanısı alan hastaların %9 ila %14'ünde anjiyografide normal koroner arterler veya %50-60'ın altında obstrüktif olmayan lezyonlar saptanır. (2) Bağımsız öngördürücüler: genç yaş, kadın cinsiyeti (TACTICS-TIMI 18'de kadınlarda %17, erkeklerde %9), başvuruda veya geçmişte MI öyküsünün olmaması, diyabet bulunmaması, önceden angina öyküsünün olmaması, sigara içilmemesi ve EKG'de ST depresyonunun olmaması. (3) Olası mekanizmalar: koroner vazospazm, hızlı lizise uğrayan geçici trombüsler, mikrovasküler disfonksiyon (INOCA/MINOCA), koroner mikroembolizasyon veya subklinik miyokardit.",
+      "aciklama_kisa": "NSTE-AKS'lilerin %9-14'ünde anjiyografide obstrüktif lezyon yoktur; öngördürücüler genç yaş, kadın cinsiyet ve başvuru olayının MI olmaması, geçirilmiş angina, diyabet ve ST depresyonunun bulunmamasıdır. Mekanizma: hızla lizise uğrayan trombüs, vazospazm, makro- ve mikroembolizm, koagülopati, vaskülit, küçük damar hastalığı, mikrovasküler disfonksiyon ve miyokardit.",
+      "aciklama_detay": "AKS klinikte her zaman obstrüktif aterosklerotik plak rüptürü ile seyretmez.\n\n**(1) Sıklık.** Farklı klinik çalışmalarda ve CRUSADE kayıt sisteminde NSTE-AKS hastalarının **%9 ila %14'ünde** koroner anjiyografide ya normal damarlar ya da ≥%50-60 darlık gösteren hiçbir damar bulunmaz. PURSUIT çalışmasında anjiyografi yapılan **5767 NSTE-AKS hastasının** %6'sında hafif (>0 ila ≤%50) hastalık, %6'sında hiç hastalık yoktu.\n\n**(2) Bağımsız öngördürücüler** (PURSUIT): genç yaş; kadın cinsiyeti — TACTICS-TIMI 18'de kadınlarda hafif ya da hiç koroner hastalık %17, erkeklerde %9; ve **başvuru olayının MI olmaması, önceden angina öyküsü, diyabet ya da ST segment depresyonunun bulunmaması.** CRUSADE kayıt sisteminde aynı öngördürücülere ek olarak **halen ya da yakın zamanda sigara içmemek** de saptandı.\n\n**(3) Olası mekanizmalar** (kaydın kendi listesi): hızlı pıhtı lizisiyle seyreden koroner tromboz, vazospazm, makro- ve mikroembolizm, koagülopati, vaskülit, küçük damar hastalığı, koroner mikrovasküler disfonksiyon ve miyokardit.\n\n**(4) Prognoz.** Anlamlı koroner hastalığı olmayan NSTE-AKS hastalarının sonlanımı, sorumlu bir koroner lezyonu olanlara göre daha iyidir.",
       "secenekAciklamalari": {
         "A": "YANLIS — hs-cTn testlerinin kullanıma girmesiyle eskiden kararsız angina tanısı alan hastaların hemen tamamında mikroskobik miyonekroz saptanmış ve bu hastalar NSTEMI olarak yeniden sınıflandırılmıştır. Yani kararsız angina NADİRLEŞMİŞ, NSTEMI oranı ARTMIŞTIR.",
-        "B": "DOGRU — Obstrüktif olmayan koroner hastalığı NSTE-AKS'nin %9-14'ünde görülür; vakadaki hasta (genç, kadın, DM ve sigara yok, ST depresyonu yok) tam bu öngördürücü profile uyar.",
-        "C": "YANLIS — Tam tersi: safen ven grefti yaşı ≥10 yıl olan hastalarda akut iskemik semptomların sorumlusu %92 oranında greftin kendisindeki rüptür/trombüstür; yerleşik (native) koroner arterlerin sorumluluğu yalnızca %8'dir.",
+        "B": "DOGRU — Obstrüktif olmayan koroner hastalığı NSTE-AKS'nin %9-14'ünde görülür; vakadaki hasta (genç, kadın, başvuru öncesi MI ya da angina öyküsü yok, DM ve sigara yok, ST depresyonu yok) tam bu öngördürücü profile uyar.",
+        "C": "YANLIS — Tam tersi: kayıt, “safen ven grefti ne kadar eskiyse, kararsiz anginanin greft içindeki sorumlu bir lezyondan kaynaklanma olasılığı o kadar yüksektir” der; greftler yerleşik damarlara kıyasla daha sık tam tıkanıklık ya da trombüs gösterir ve bu komplikasyonlar medikal tedaviye daha dirençlidir. Safen ven grefti hastalığı nedeniyle PCI yapılan hastalarda gelişen restenoz, hastaların **%25'e varan** bölümünde kararsiz angina olarak ortaya çıkar.",
         "D": "YANLIS — Stent overexpansion'a bağlı ağrı NON-iskemiktir; sıklıkla lokalize/plöritik niteliktedir, EKG değişikliği ve troponin yüksekliği eşlik etmez. İşlem sonrası 48 saat içinde troponinin 5 katın üzerine çıkması ve EKG değişikliğinin eşlik etmesi periprosedürel MI (Tip 4a) göstergesidir.",
-        "E": "YANLIS — Tek başına troponin yüksekliği MI değil MİYOKARD HASARINI gösterir. MI tanısı için akut hs-cTn yükselme/düşme dinamiğine ek olarak en az bir iskemi kanıtı (iskemik semptom, yeni EKG değişikliği, patolojik Q dalgası, yeni RWMA/canlı doku kaybı veya intrakoroner trombüs) şarttır."
+        "E": "YANLIS — Tek başına troponin yüksekliği MI değil MİYOKARD HASARINI gösterir. Beşinci Evrensel Tanım'ın birincil MI ölçütleri (Kutu 3), kardiyak troponin ile saptanan akut miyokard hasarına **bir ya da daha fazla klinik ya da elektrokardiyografik bulgunun eşlik etmesini** şart koşar: akut miyokard iskemisiyle uyumlu semptomlar, EKG'de yeni ya da yeni olduğu varsayılan iskemik değişiklikler, ya da patolojik Q dalgası gelişimi. Tanı, görüntülemedeki ek bulgularla doğrulanır: aterotromboz, spontan koroner arter disseksiyonu, vazospazm ya da embolizmden oluşan akut koroner patolojinin gösterilmesi, ya da iskemik etiyolojiyle uyumlu yeni bölgesel duvar hareket bozukluğu / canlı miyokard kaybı."
       },
       "etiketler": [
         "MINOCA",
@@ -153,7 +173,12 @@
         "Tip 4a MI"
       ],
       "zorluk": "zor",
-      "kaynak": "Evrensel MI tanımı · PURSUIT · TACTICS-TIMI 18 · CRUSADE"
+      "kaynak": "UpToDate, Acute coronary syndrome: Terminology and classification (erisim 11 Eylul 2026) · Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "UpToDate, Acute coronary syndrome: Terminology and classification (erisim 11 Eylul 2026) · Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101)",
+        "yontem": "Kayitla hizalandi. (1) Ongorducu listesi DUZELTILDI: kayit “Absence of enrollment MI, prior angina, diabetes, or ST-segment depression” diyor; sikta “gecirilmis MI” yaziyordu — kayittaki olcut BASVURU OLAYININ MI olmamasidir ve listede eksik olan “onceden angina oykusu” eklendi. (2) @C'deki “%92 greft / yalnizca %8 native” sayilari KAYITTA YOK; kayit yalnizca “greft ne kadar eskiyse sorumlu lezyonun greft icinde olma olasiligi o kadar yuksek” ve “greftler daha sik tam tikaniklik/trombus gosterir” diyor; sayilar cikarilip kaydin kendi ifadesi ve %25'e varan restenoz-kararsiz angina sayisi konuldu. (3) PURSUIT'in kendi sayilari (5767 hasta, %6 hafif + %6 hastaliksiz) ve CRUSADE'in sigara olcutu eklendi. (4) @E, Besinci Evrensel Tanim Kutu 3'un birebir olcutleriyle yeniden yazildi."
+      }
     },
     {
       "id": "s6",
@@ -166,8 +191,8 @@
         "E": "Tipik öykü nedeniyle troponinden bağımsız olarak 24 saat içinde invaziv koroner anjiyografi yapılmalıdır."
       },
       "dogru": "B",
-      "aciklama_kisa": "0/1-saat algoritmasında 0. saat değeri 'çok düşük' ve göğüs ağrısı başlangıcı 3 saatten eski ise MI tek ölçümle dışlanır; 1. saat ölçümü erken başvuranlar ve ara değerler içindir.",
-      "aciklama_detay": "hs-cTn tabanlı 0/1-saat algoritmasının üç kolu vardır: dışlama, gözlem ve dahil etme. Dışlama iki yoldan yapılır: (1) 0. saat değeri 'çok düşük' eşiğin altındaysa ve göğüs ağrısı başlangıcının üzerinden 3 saatten fazla geçmişse tek ölçüm yeterlidir; (2) 0. saat değeri 'düşük' ve 1. saatteki mutlak değişim küçükse MI dışlanır. Dahil etme 0. saatte yüksek değer ya da 1. saatte belirgin artışla olur; arada kalan gözlem kolunda 3. saat ölçümü ve ekokardiyografi önerilir. Eşikler teste özgüdür; kullanılan platformun eşikleri uygulanmalıdır. Çok erken başvuran hastada (ağrı <3 saat) troponin henüz yükselmemiş olabileceğinden tek ölçümle dışlama yapılmaz. Dışlama 'kardiyak değil' anlamına gelmez; yalnızca MI dışlanmıştır ve klinik olasılığa göre koroner BT anjiyografi ya da fonksiyonel test ayaktan planlanabilir. Algoritma ST yükselmesi olmayan, hemodinamik olarak stabil hastalar içindir.",
+      "aciklama_kisa": "ESC 0/1-saat algoritmasında 0. saat değeri ‘çok düşük’ ise hasta dışlama (rule-out) yolağına atanır; bu ölçüt **yalnızca göğüs ağrısı başlangıcı 0. saat ölçümünden >3 saat önce ise geçerlidir.** Kayıt yine de 0. ve 1. saat örneklerinin başka ayrıntıdan bağımsız olarak alınmasını öneriyor.",
+      "aciklama_detay": "hs-cTn tabanlı 0/1-saat algoritmasının üç kolu vardır: dışlama, gözlem ve dahil etme. Dışlama iki yoldan yapılır: (1) 0. saat değeri 'çok düşük' eşiğin altındaysa ve göğüs ağrısı başlangıcının üzerinden 3 saatten fazla geçmişse tek ölçüm yeterlidir; (2) 0. saat değeri 'düşük' ve 1. saatteki mutlak değişim küçükse MI dışlanır. Dahil etme 0. saatte yüksek değer ya da 1. saatte belirgin artışla olur; arada kalan gözlem kolunda 3. saat ölçümü ve ekokardiyografi önerilir. Eşikler teste özgüdür; kullanılan platformun eşikleri uygulanmalıdır. Çok erken başvuran hastada (ağrı <3 saat) troponin henüz yükselmemiş olabileceğinden tek ölçümle dışlama yapılmaz. Dışlama 'kardiyak değil' anlamına gelmez; yalnızca MI dışlanmıştır ve klinik olasılığa göre koroner BT anjiyografi ya da fonksiyonel test ayaktan planlanabilir. Algoritma ST yükselmesi olmayan, hemodinamik olarak stabil hastalar içindir.\n\n**Kaydın kendi ölçütü.** ESC 2023'ün Sekil 6'si hastaları üç yolağa ayırır: 0. saat değeri **çok düşük** olan ya da 0. saat değeri düşük olup 1./2. saatte değişim göstermeyen hastalar **dışlama**, 0. saat değeri yüksek olan ya da 1./2. saatte değişim gösteren hastalar **dahil etme**, hiçbirini karşılamayanlar ise **gözlem** yolağına girer; gözlem yolağındakilerde 3. saatte hs-cTn ± ekokardiyografi bakılır. Sekil 6'nın **a dipnotu** “çok düşük” ölçütünü sınırlar: “Yalnızca göğüs ağrısı başlangıcı 0. saat hs-cTn ölçümünden >3 saat önce ise uygulanabilir.” Eşikler teste özgüdür.\n\n**Pratik uyarı (aynı kayıt).** ESC, algoritmanın güvenliğini ve uygulanabilirliğini en üst düzeye çıkarmak için **0. ve 1. saat kan örneklerinin, diğer klinik ayrıntılardan ve bekleyen sonuçlardan bağımsız olarak alınmasını** önerir; bunun süreci belirgin olarak kolaylaştırdığını ve hasta güvenliğini artırdığını belirtir. Kayıt, göğüs ağrısı başlangıcı >3 saat olan ve 0. saat değeri çok düşük çıkan hastaların oranını **~%10-15** olarak verir; bu grupta 1. saat ölçümü gereksiz kalmaktadır.",
       "secenekAciklamalari": {
         "A": "YANLIS — Ağrı başlangıcı 3 saatten eski ve 0. saat değeri 'çok düşük' eşiğin altındayken tek ölçümle dışlama algoritmanın parçasıdır; bu hastada 1. saat ölçümü zorunlu değildir.",
         "B": "DOGRU — Çok düşük 0. saat değeri ile 3 saatten uzun semptom süresi birlikte dışlama ölçütünü karşılar.",
@@ -182,7 +207,12 @@
         "ESC 2023"
       ],
       "zorluk": "orta",
-      "kaynak": "ESC 2023 AKS Kılavuzu · Dördüncü Evrensel MI Tanımı (2018)"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101)",
+        "yontem": "ESC 2023 Sekil 6 ve a dipnotuyla BIREBIR dogrulandi: cok dusuk 0. saat degeri rule-out yolagina atar, dipnot “Only applicable if the chest pain onset was >3 h prior to the 0 h hs-cTn measurement” diyor — vakada agri ~5 saat once basladi ve 0. saat 4 ng/L, laboratuvarin cok-dusuk esigi olan 5 ng/L'nin altinda. Kaydin kendi pratik uyarisi (0 ve 1. saat orneklerinin diger ayrintilardan BAGIMSIZ alinmasi, ~%10-15'lik grup) aciklamaya eklendi. Kaynak alani DUZELTILDI: “Dorduncu Evrensel MI Tanimi (2018)” yaziyordu; kullanicinin klasorundeki kayit Besinci Evrensel Tanim (2026) ve soru zaten ESC 0/1-saat algoritmasina dayaniyor, kunye okunan kayitlara cevrildi."
+      }
     },
     {
       "id": "s7",
@@ -196,7 +226,7 @@
       },
       "dogru": "D",
       "aciklama_kisa": "de Winter paterni (prekordiyal yukarı eğimli ST depresyonu + uzun simetrik T) akut proksimal LAD tıkanıklığını gösterir; ST yükselmesi olmasa da STEMI eşdeğeridir ve acil primer PCI gerektirir.",
-      "aciklama_detay": "Klasik ST yükselmesi ölçütlerini karşılamayan ama akut koroner tıkanıklığı düşündüren EKG paternleri (dal bloğu ya da pace ritmi zemininde iskemi, izole posterior MI, de Winter paterni) süren iskemik semptomla birlikteyse STEMI gibi yönetilir. de Winter paterninde V1–V6'da J noktasından yukarı eğimli 1–3 mm ST depresyonu ve uzun, simetrik T dalgaları vardır; olguların çoğunda aVR'de hafif ST yükselmesi eşlik eder. Altta yatan lezyon çoğunlukla proksimal LAD'nin tam tıkanmasıdır ve patern klasik ST yükselmesine dönüşmeden saatlerce sabit kalabilir; bu yüzden troponin dinamiğini beklemek miyokard kaybettirir. PCI merkezindeki hastada reperfüzyon yöntemi primer PCI'dır; fibrinoliz yalnızca zamanında PCI yapılamayacaksa düşünülür. Hiperkalemi ile karışabilen sivri T dalgalarından ayırt ettiren, iskemik klinik ile yukarı eğimli ST depresyonunun birlikteliğidir.",
+      "aciklama_detay": "Klasik ST yükselmesi ölçütlerini karşılamayan ama akut koroner tıkanıklığı düşündüren EKG paternleri (dal bloğu ya da pace ritmi zemininde iskemi, izole posterior MI, de Winter paterni) süren iskemik semptomla birlikteyse STEMI gibi yönetilir. de Winter paterninde V1–V6'da J noktasından yukarı eğimli 1–3 mm ST depresyonu ve uzun, simetrik T dalgaları vardır; olguların çoğunda aVR'de hafif ST yükselmesi eşlik eder. Altta yatan lezyon çoğunlukla proksimal LAD'nin tam tıkanmasıdır ve patern klasik ST yükselmesine dönüşmeden saatlerce sabit kalabilir; bu yüzden troponin dinamiğini beklemek miyokard kaybettirir. PCI merkezindeki hastada reperfüzyon yöntemi primer PCI'dır; fibrinoliz yalnızca zamanında PCI yapılamayacaksa düşünülür. Hiperkalemi ile karışabilen sivri T dalgalarından ayırt ettiren, iskemik klinik ile yukarı eğimli ST depresyonunun birlikteliğidir.\n\n**Kaydın kendi tanımı.** Beşinci Evrensel Miyokart Enfarktüsü Tanımı (2026), ST yükselmesi dışında **akut koroner oklüzyonu düşündüren** EKG paternlerini ayrıca sayar: V1-V2'de belirgin ST depresyonu ya da başka derivasyonlarda resiprok değişikliklerin eşlik ettiği hiperakut T dalgaları; **de Winter paterni — V2-V5'te yukarı eğimli ST depresyonu ile birlikte uzun, simetrik T dalgaları** (de Winter RJ ve ark., N Engl J Med 2008;359:2071); ağrısız aralıklarda V2-V3'te bifazik ya da derin negatif T dalgalarıyla giden Wellens sendromu; Aslanger paterni; ve ‘Güney Afrika bayrağı’ işareti. Aynı kaydın EKG tablosu de Winter T dalgalarını “prekordiyal derivasyonlarda yukarı eğimli ST depresyonuyla birlikte uzun, belirgin, simetrik T dalgaları” olarak tanımlar. ESC 2023 ise ST yükselmesi dışında **süregelen koroner arter oklüzyonunu düşündüren bulgular varsa acil reperfüzyon için hızlı triyajın endike olduğunu** söyler.\n\n**Ölçüm notu:** de Winter paterni ESC 2023 AKS kilavuzunun oklüzyon düşündüren bulgular listesinde **adıyla geçmiyor**; bu paterni adıyla ve ölçütüyle veren kayıt Beşinci Evrensel Tanım'dır.",
       "secenekAciklamalari": {
         "A": "YANLIS — Troponin dinamiğini beklemek tam tıkalı LAD'de reperfüzyonu geciktirir; de Winter bulgusu tedavi kararı için yeterlidir.",
         "B": "YANLIS — Tablo NSTE-AKS gibi görünse de altta tam tıkanıklık vardır; iskemi rehberli strateji ciddi miyokard kaybına yol açar.",
@@ -212,7 +242,12 @@
         "Proksimal LAD"
       ],
       "zorluk": "orta",
-      "kaynak": "ESC 2023 AKS Kılavuzu · Konu anlatımı (MediSea premium)"
+      "kaynak": "Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+        "yontem": "Besinci Evrensel Tanim (2026) ile BIREBIR dogrulandi: “de Winter pattern (upsloping ST-segment depression with tall, symmetric T waves in V2-V5)”, akut koroner okluzyonu dusunduren patern olarak ve de Winter RJ, NEJM 2008;359:2071 atfiyla listeleniyor; ayni kaydin EKG tablosu paterni ayrica tanimliyor. ESC 2023 ise okluzyon dusunduren bulgu varsa acil reperfuzyon icin hizli triyaj diyor. OLCUM NOTU: de Winter, ESC 2023'un okluzyon-dusunduren bulgular listesinde adiyla GECMIYOR (o liste V1-V3 ST depresyonu, V7-V9/V3R-V4R ST yukselmesi, >=6 derivasyonda ST depresyonu + aVR/V1 ST yukselmesi ve dal bloklarini sayiyor) — bu yuzden kaynak alanindaki tek atif yetersizdi ve kunye okunan kayitlara cevrildi; ayrica site oz-gondermesi (“Konu anlatimi (MediSea premium)”) silindi."
+      }
     },
     {
       "id": "s8",
@@ -241,7 +276,12 @@
         "ESC 2023"
       ],
       "zorluk": "zor",
-      "kaynak": "ESC 2023 AKS Kılavuzu"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+        "yontem": "Kayitla BIREBIR: ESC 2023 — “NSTE-AKS'de bir yatan hasta invaziv stratejisi onerilir; cok yuksek riskli ozellik varsa ACIL invaziv strateji onerilir; yuksek riskli ozellik varsa ERKEN (yani 24 saat icinde) invaziv strateji DUSUNULMELIDIR.” Yuksek risk olcutleri kaydin kendi listesinde: ESC hs-cTn algoritmalariyla dogrulanmis NSTEMI tanisi, dinamik ST/T degisiklikleri, gecici ST yukselmesi, GRACE risk skoru >140. Vakadaki hastada GRACE 128 esigi asmiyor ama NSTEMI tanisinin kendisi tek basina yuksek risk olcutudur. Kayit “erken invaziv strateji = tanidan sonraki <24 saat icinde koroner anjiyografi” tanimini da veriyor; eski “24-72 saat” kategorisi oneri tablolarinda YOK. Soru metni ve siklar degistirilmedi."
+      }
     },
     {
       "id": "s9",
@@ -271,7 +311,12 @@
         "NSTE-AKS"
       ],
       "zorluk": "zor",
-      "kaynak": "ESC 2023 AKS Kılavuzu · ISAR-REACT 5 · ACCOAST"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · UpToDate, Acute non-ST-elevation acute coronary syndromes: Initial antiplatelet therapy (erisim 11 Eylul 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · UpToDate, Acute non-ST-elevation acute coronary syndromes: Initial antiplatelet therapy (erisim 11 Eylul 2026)",
+        "yontem": "Kayitla BIREBIR: ESC 2023 — “NSTE-AKS calisma tanisi olan, erken invaziv strateji (yani <24 saat) planlanan ve koroner anatomisi bilinmeyen hastalarda P2Y12 reseptor inhibitoruyle RUTIN on yukleme ONERILMEZ”; invaziv anjiyografide beklenen gecikme (>24 saat) varsa on yukleme kanama riskine gore dusunulebilir; on yukleme almadan PCI'a giden tum AKS hastalarinda PCI aninda yukleme dozu onerilir. STEMI'de primer PCI stratejisinde on yukleme Sinif IIb-B. Prasugrel tercihi de dogrulandi: “Prasugrel should be considered in preference to ticagrelor for ACS patients who proceed to PCI” (Sinif IIa-B), dayanagi ISAR-REACT 5 (invaziv degerlendirme planlanan AKS hastalarinda prasugrel ile tikagrelorun en buyuk karsilastirmasi, hastalarin >%80'i PCI gecirdi). Prasugrel dozu da kayittan: 60 mg yukleme, 10 mg/gun idame, >=75 yas ya da <60 kg icin 5 mg/gun. Soru degistirilmedi."
+      }
     },
     {
       "id": "s10",
@@ -300,7 +345,12 @@
         "STEMI"
       ],
       "zorluk": "orta",
-      "kaynak": "ESC 2023 AKS Kılavuzu"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+        "yontem": "Kayitla BIREBIR: ESC 2023 — “Fibrinoliz uygulanan hastalarda, fibrinoliz BASARISIZ ise (yani fibrinolitik uygulanmasindan sonraki 60-90 dakika icinde ST segment gerilemesi <%50) ya da hemodinamik veya elektriksel instabilite, kotulesen iskemi veya persistan gogus agrisi varsa kurtarici PCI endikedir.” Vakadaki hastada 75. dakikada gerileme %30 ve agri suruyor — iki olcut birden karsilaniyor. Kayit ayrica tanimlari veriyor: kurtarici PCI = basarisiz fibrinolitik tedavide mumkun olan en kisa surede yapilan acil PCI; basarili fibrinolizde rutin erken PCI stratejisi = litik bolustan sonra 2-24 saat icinde anjiyografi. Soru degistirilmedi."
+      }
     },
     {
       "id": "s11",
@@ -313,12 +363,12 @@
         "E": "Aspirin başlamadan tam doz apiksaban + klopidogrel ikili yol tedavisi"
       },
       "dogru": "A",
-      "aciklama_kisa": "ARC-HBR ölçütlerini karşılayan hastada (yakın dönemde transfüzyon gerektiren kanama, Hb <11 g/dL, eGFR <30, yaş ≥75) DAPT 1 ayda kesilip tek antiplatelet ajanla devam edilmesi düşünülebilir; PPI eklenir.",
-      "aciklama_detay": "ESC 2023 AKS Kılavuzu'nda varsayılan DAPT süresi 12 aydır; kanama riski yüksek hastada süre kısaltılır. Yüksek kanama riski (HBR) ARC-HBR ölçütleri ya da PRECISE-DAPT skoru ile belirlenir. Bu hastada birden fazla majör ölçüt vardır: son 6 ayda hastaneye yatış/transfüzyon gerektiren spontan kanama, Hb <11 g/dL ve eGFR <30 mL/dk; ≥75 yaş da minör ölçüttür. HBR'de 1 aylık DAPT sonrasında aspirin ya da P2Y12 inhibitörü monoterapisi düşünülebilir (IIb); MASTER DAPT'ta bu yaklaşım iskemik olayları artırmadan kanamayı azalttı. Yüksek iskemik riski olmayan ve 3–6 ay olaysız geçen hastada da tek antiplatelet (tercihen P2Y12 inhibitörü) monoterapisine geçiş düşünülmelidir (IIa). DAPT alan ve GİS kanama riski yüksek hastada PPI önerilir. Güçlü P2Y12 inhibitörleri ve uzatılmış yoğun antitrombotik rejimler bu hastada kanama/iskemi dengesini bozar.",
+      "aciklama_kisa": "Yüksek kanama riskli (HBR) hastada 1 aylık DAPT sonrasında aspirin ya da P2Y12 inhibitörü monoterapisine geçilmesi düşünülebilir (Sınıf IIb); DAPT alan ve gastrointestinal kanama riski yüksek hastada PPI önerilir (Sınıf I).",
+      "aciklama_detay": "ESC 2023 AKS Kilavuzu'nda varsayılan DAPT süresi 12 aydır; kanama riski yüksek hastada süre kısaltılır.\n\n**Yüksek kanama riski (HBR) nasıl tanımlanır.** Kayıt, kanama riskini artıran etkenlerin **Academic Research Consortium on High Bleeding Risk (ARC-HBR)** tarafından ayrıntılandırıldığını ve **bir majör ya da iki minör ARC-HBR risk etkeninin varlığının** HBR anlamına geldiğini söyler; birden fazla majör etkenin varlığı kanama riskinde ilerleyici bir artışla ilişkilidir. Ayrıca **PRECISE-DAPT skoru ≥25** olan hastalar da yüksek kanama riskli kabul edilir. Kayıt, majör ve minör ölçütlerin ayrıntılı listesini kendi ek verisine (Supplementary data online, Bölüm 8.2.2.3) bırakır; bu nedenle buradaki değerlendirme listeye değil kaydın **bir majör ya da iki minör** çerçevesine dayanır. Vakadaki hastanın profili (hastaneye yatış ve transfüzyon gerektiren yakın dönem spontan kanama, anemi, ciddi böbrek yetmezliği, ileri yaş) bu çerçeveyi karşılar.\n\n**Yönetim.** HBR'de **1 aylık DAPT sonrasında aspirin ya da P2Y12 reseptör inhibitörü monoterapisi düşünülebilir (Sınıf IIb, Kanıt Düzeyi B)**; MASTER DAPT'ta bu yaklaşım iskemik olayları artırmadan kanamayı azalttı. Yüksek iskemik riski olmayan ve 3-6 ay olaysız geçen hastada da tek antiplatelet (tercihen P2Y12 inhibitörü) monoterapisine geçiş düşünülmelidir (Sınıf IIa, A). **DAPT ile birlikte PPI, gastrointestinal kanama riski yüksek hastalarda önerilir (Sınıf I, Kanıt Düzeyi A).** Kayıt ayrıca klopidogrelin, prasugrel ya da tikagrelorun kontrendike/erişilemez olduğu durumlarda **ya da başka bakımdan HBR sayılan bazı hastalarda (örn. ≥1 majör veya ≥2 minör ARC-HBR ölçütü)** kullanılması gerektiğini, ileri yaşlı hastalarda (örn. ≥70 yaş) da düşünülebileceğini söyler. AKS olayından sonraki ilk 30 günde antiplatelet tedavinin de-eskalasyonu **önerilmez (Sınıf III, B)**.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Birden çok majör HBR ölçütü olan hastada 1 aylık DAPT sonrası tek antiplatelet ajan ve PPI koruması en uygun dengedir.",
+        "A": "DOGRU — Yüksek kanama riskli hastada 1 aylık DAPT sonrası tek antiplatelet ajana geçmek (Sınıf IIb) ve DAPT boyunca PPI koruması (Sınıf I) kayıttaki dengeyi karşılar.",
         "B": "YANLIS — Uzatılmış tikagrelor (PEGASUS-TIMI 54) kanama riski düşük, iskemik riski yüksek hastalar içindir; yakın zamanda transfüzyon gerektiren kanaması olan hastada uygun değildir.",
-        "C": "YANLIS — Prasugrel ≥75 yaşta genellikle önerilmez (kullanılacaksa 5 mg); HBR'de 12 ay güçlü DAPT majör kanamayı artırır.",
+        "C": "YANLIS — Kayıt prasugrel için ≥75 yaş ya da <60 kg olan hastalarda idame dozunu 10 mg yerine **5 mg/gün** olarak verir; ayrıca yüksek kanama riskli hastada 12 ay boyunca güçlü P2Y12 inhibitörü temelli DAPT, kısaltılmış rejimlerin önüne geçmez.",
         "D": "YANLIS — Çok düşük doz rivaroksabanla ikili yol stratejisi yüksek iskemik ve DÜŞÜK kanama riskli hastada düşünülür; HBR'de uygun değildir.",
         "E": "YANLIS — Hastanın oral antikoagülan endikasyonu yoktur; tam doz DOAC eklemek yarar sağlamadan kanamayı artırır."
       },
@@ -330,7 +380,12 @@
         "PPI"
       ],
       "zorluk": "zor",
-      "kaynak": "ESC 2023 AKS Kılavuzu · MASTER DAPT"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+        "yontem": "KAYITTA BULUNMAYAN LISTE CIKARILDI: Kisa aciklama ve detay, ARC-HBR olcutlerini tek tek sayiyordu (“yakin donemde transfuzyon gerektiren kanama, Hb <11 g/dL, eGFR <30, yas >=75”; detayda ayrica “son 6 ayda” ve “>=75 yas minor olcuttur”). ESC 2023 PDF'i bu listeyi TASIMIYOR: kayit “Factors associated with an elevated bleeding risk have been detailed by the ARC-HBR. The presence of one major or two minor ARC-HBR risk factors indicates high bleeding risk” diyor ve olcut listesini kendi ek verisine (Supplementary data online, Bolum 8.2.2.3) biraktigini acikca yaziyor. Majör/minör dagilimi kayittan dogrulanamadigi icin liste cikarildi ve kaydin kendi cercevesi yazildi; ek veri kullanicidan istenmek uzere nota yazildi. Kayittan DOGRULANAN ve eklenen/korunan oneriler: HBR'de 1 ay DAPT sonrasi aspirin ya da P2Y12 monoterapisi Sinif IIb-B; PPI + DAPT Sinif I-A; 3-6 ay olaysiz ve yuksek iskemik riski olmayan hastada tek antiplatelet Sinif IIa-A; ilk 30 gunde de-eskalasyon Sinif III-B; PRECISE-DAPT >=25 de HBR sayilir; prasugrel >=75 yas ya da <60 kg icin 5 mg/gun."
+      }
     },
     {
       "id": "s12",
@@ -343,13 +398,13 @@
         "E": "Damar içindeki pıhtıyı eritmek için intrakoroner alteplaz vermek"
       },
       "dogru": "D",
-      "aciklama_kisa": "Postpartum genç kadında aterosklerozsuz, uzun, düzgün difüz daralma Saw Tip 2 SCAD'dir. Stabil, iskemisi geçmiş ve TIMI 3 akımlı hastada konservatif izlem esastır; beta-bloker nüksü azaltır ve FMD taraması yapılır.",
-      "aciklama_detay": "Spontan koroner arter disseksiyonu, genç kadınlarda ve gebelikle ilişkili MI'da en sık nedenlerdendir. En sık anjiyografik görünüm Saw Tip 2'dir: intimal flep olmadan uzun (>20–30 mm), düzgün, difüz daralma; Tip 2B'de darlık damarın distal ucuna kadar uzanır. Tanı kuşkuluysa (özellikle aterosklerozu taklit eden Tip 3) intrakoroner görüntüleme düşünülür; ancak kılavuz tel ve görüntüleme kateteri disseksiyonu ilerletebilir. Lezyonların büyük çoğunluğu haftalar-aylar içinde kendiliğinden iyileşir. ESC 2023'e göre PCI yalnızca süren iskemi, geniş risk altındaki miyokard ve azalmış antegrad akım birlikteyse düşünülür; SCAD'de PCI'ın başarısızlık ve iyatrojenik disseksiyon oranı yüksektir. Beta-blokerler nüks riskini azaltır. Fibromüsküler displazi SCAD'li hastaların yarısından fazlasında bulunur ve beyin-pelvis arası BT ya da MR anjiyografi ile taranır. Ateroskleroz olmadığı için statinin rutin yeri yoktur; uzun süreli yoğun antitrombotik tedavi intramural hematomu büyütebilir.",
+      "aciklama_kisa": "Postpartum genç kadında aterosklerozsuz, uzun, düzgün kenarlı difüz daralma spontan koroner arter disseksiyonunu (SCAD) gösterir. Kayıtlar, yüksek riskli özellik yoksa **başlangıçta konservatif yaklaşımı** önerir; beta-blokerler nüks riskinin azalmasıyla ilişkilidir ve ekstrakoroner arterler fibromüsküler displazi yönünden görüntülenir.",
+      "aciklama_detay": "Spontan koroner arter disseksiyonu (SCAD), genç/orta yaşlı kadınlardaki AKS vakalarının önemli bir bölümünü oluşturur ve fizyopatolojisi Tip 1 MI'dan farklıdır; bu nedenle doğru tanının konması büyük önem taşır.\n\n**Revaskülarizasyon kararı.** AHA 2026 bilimsel bildirisi: “Güncel kilavuzlar ve bilimsel bildiriler, **süregelen iskemi** (tipik olarak dinamik EKG değişiklikleri ya da persistan troponin yüksekliği ile), **sol ana koroner disseksiyonu** ya da **elektriksel veya hemodinamik instabilite** gibi yüksek riskli özellikler yoksa SCAD yönetiminde başlangıçta konservatif bir yaklaşım önerir.” Gerekçe kaydın kendi sözleriyle iki başlıktır: **SCAD genellikle kendiliğinden iyileşir** ve revaskülarizasyon **yüksek başarısızlık oranları ve artmış komplikasyon riskiyle** ilişkilidir. Revaskülarizasyon gerekiyorsa **PCI tercih edilir.** ESC 2023 de aynı kapıyı dar tutar: “Spontan koroner arter disseksiyonu olan hastalarda PCI, yalnızca süregelen miyokard iskemisi semptom ve bulguları, risk altında geniş miyokard alanı ve azalmış antegrad akımı olan hastalar için önerilir” (**Sınıf I, Kanıt Düzeyi C**). SCAD kuşkulu olup anjiyografik görüntüler sonuçsuzsa intrakoroner görüntüleme tanıyı doğrulamaya yardım edebilir; ancak karar verilirken **yanlışlıkla yalancı lümenin tellenmesi, disseksiyonun ilerlemesi ve intramural hematomun hidrolik genişlemesi riski** ile merkezin deneyimi göz önüne alınmalıdır.\n\n**Medikal tedavi.** ESC 2023: kanit bekleyen prospektif çalışmalar tamamlanana kadar **SCAD hastaları diğer AKS hastalarıyla aynı farmakolojik tedaviyi almalıdır.** AHA 2026 iki noktayı özelleştirir: (a) **beta-blokerler gözlemsel çalışmalarda tekrarlayan SCAD riskinin azalmasıyla ilişkili bulunmuştur ve SCAD'e özgü çalışmalar tamamlanana kadar her hastada düşünülmelidir**; (b) aspirinin **daha güçlü P2Y12 inhibitörleriyle (tikagrelor, prasugrel) birlikte kullanımından muhtemelen kaçınılmalıdır.**\n\n**Ekstrakoroner tarama.** AHA 2026, SCAD'in **fibromüsküler displazi ve diğer arteriyopatilerle ilişkisi** nedeniyle ekstrakoroner vasküler anormallikleri değerlendirmek üzere **baştan pelvise (head-to-pelvis) BT ya da MR anjiyografi** önerir (MR anjiyografi düşük çözünürlüğü nedeniyle daha az tercih edilir) ve bunun izlemi yönlendirmek için **ideal olarak ilk yatış sırasında** tamamlanmasını ister. Aynı kayıt, **gebe** hastalarda taramanın doğum sonrasına ertelendiğini belirtir (gadolinyum gebelikte genellikle kontrendike, BT anjiyografi fetal radyasyon riski taşır); vakadaki hasta doğumdan 3 hafta sonra başvurduğu için tarama uygulanabilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Stabil, akımı korunmuş SCAD'de stentleme gereksizdir; tel ve balon hematomu ilerletebilir, hematom rezorbe olunca stent malapozisyonda kalabilir.",
-        "B": "YANLIS — CABG, sol ana koroner tutulumu ya da PCI'ın başarısız olduğu süren iskemi gibi seçilmiş durumlar içindir; stabil hastada endikasyon yoktur.",
-        "C": "YANLIS — Aterosklerotik AKS protokolü SCAD'e uymaz: statinin rutin yeri yoktur, yoğun antitrombotik tedavi hematomu büyütebilir ve lezyon çoğunlukla kendiliğinden iyileştiğinden elektif PCI planlanmaz.",
-        "D": "DOGRU — Stabil SCAD'de konservatif izlem, beta-bloker ve FMD taraması önerilen yaklaşımdır.",
+        "A": "YANLIS — Stabil, akımı korunmuş SCAD'de stentleme önerilmez: kayıtlar revaskülarizasyonun yüksek başarısızlık oranı ve artmış komplikasyon riskiyle ilişkili olduğunu, telin yalancı lümene girmesinin disseksiyonu ilerletebileceğini ve intramural hematomu hidrolik olarak genişletebileceğini söyler.",
+        "B": "YANLIS — Kayıt, revaskülarizasyon gerektiğinde **PCI'ın tercih edildiğini** söyler; stabil, akımı korunmuş ve iskemisi geçmiş hastada ise zaten revaskülarizasyon endikasyonu yoktur.",
+        "C": "YANLIS — Lezyon çoğunlukla kendiliğinden iyileştiği için elektif PCI planlanmaz; ayrıca kayıt aspirinin güçlü P2Y12 inhibitörleriyle (tikagrelor, prasugrel) birlikte kullanımından muhtemelen kaçınılması gerektiğini belirtir. Vakada ateroskleroz bulgusu da yoktur.",
+        "D": "DOGRU — Yüksek riskli özelliği olmayan SCAD'de başlangıçta konservatif yaklaşım, her hastada düşünülmesi önerilen beta-bloker ve baştan pelvise BT/MR anjiyografi ile fibromüsküler displazi taraması kayıtlardaki yaklaşımdır.",
         "E": "YANLIS — Lezyon trombüs değil intramural hematomdur; fibrinolitik hematomu büyütüp disseksiyonu ilerletebilir."
       },
       "etiketler": [
@@ -360,7 +415,12 @@
         "Beta-bloker"
       ],
       "zorluk": "orta",
-      "kaynak": "ESC 2023 AKS Kılavuzu · Konu anlatımı (MediSea premium)"
+      "kaynak": "AHA Bilimsel Bildirisi, Premenopozal Kadinlarda Akut Koroner Sendromlar (Circulation 2026;153:e89) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "AHA Bilimsel Bildirisi, Premenopozal Kadinlarda Akut Koroner Sendromlar (Circulation 2026;153:e89) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+        "yontem": "KAYITTA BULUNMAYAN IDDIALAR CIKARILDI: (1) “Saw Tip 2” / “Tip 2B” / “Tip 3” angiografik siniflamasi kullanicinin 60 AKS kaydinin HICBIRINDE gecmiyor (‘type 2 SCAD’, ‘SCAD type’, ‘Saw ... classification’ aramalari tum cikarilmis metinlerde sifir eslesme) — kisa aciklamadaki “Saw Tip 2 SCAD'dir” ve detaydaki tip tanimlari silindi, yerine kaydin kendi tanimlayici ifadesi kondu. (2) “Fibromuskuler displazi SCAD'li hastalarin yarisindan fazlasinda bulunur” — kayitta yuzde YOK; AHA 2026 yalnizca “fibromuskuler displazi ve diger arteriyopatilerle iliski” diyor, oran cikarildi. (3) “Lezyonlarin buyuk cogunlugu haftalar-aylar icinde kendiliginden iyilesir” — kayit sure VERMIYOR, yalnizca “SCAD usually heals spontaneously” diyor; sure cikarildi. KAYITTAN EKLENENLER: yuksek riskli ozellikler listesi (suregelen iskemi, sol ana disseksiyonu, elektriksel/hemodinamik instabilite), “revaskularizasyon gerekirse PCI tercih edilir”, ESC Sinif I-C PCI olcutu, “SCAD hastalari diger AKS hastalariyla ayni farmakolojik tedaviyi alir”, beta-blokerin “her hastada dusunulmelidir” cercevesi, aspirin + guclü P2Y12 kombinasyonundan kacinma, bastan pelvise BT/MR anjiyografi ve gebede taramanin dogum sonrasina ertelenmesi. Kaynak alanindaki site oz-gondermesi silindi."
+      }
     },
     {
       "id": "s13",
@@ -373,14 +433,14 @@
         "E": "PCI sırasında antikoagülan olarak apiksaban, sonrasında warfarin tercih edilmelidir"
       },
       "dogru": "B",
-      "aciklama_kisa": "Gebelikte STEMI'de ilk seçenek primer PCI'dır; anjiyografinin fetal dozu hasar eşiğinin çok altındadır. UFH, düşük doz aspirin ve klopidogrel tercih edilir; ACE inhibitörü, atenolol, DOAC ve warfarinden kaçınılır.",
-      "aciklama_detay": "Gebelikte AKS nadirdir; en sık neden SCAD'dir (özellikle üçüncü trimester ve postpartum), ardından ateroskleroz ve tromboemboli gelir. STEMI'de tanı ve tedavinin temeli primer PCI'dır; tanısal koroner anjiyografide fetal doz çok düşüktür ve radyal erişim, abdominal kalkan, kısa floroskopi süresiyle daha da azaltılır. Fibrinoliz plasental ayrılma ve maternal kanama riski nedeniyle ancak PCI yapılamıyorsa son seçenektir. İlaçlarda: düşük doz aspirin güvenlidir; P2Y12 inhibitörleri arasında en çok veri klopidogrel içindir; UFH ve LMWH plasentayı geçmez. ACE inhibitörü/ARB/MRA fetotoksiktir; atenolol fetal büyüme kısıtlılığına yol açtığından beta-1 selektif metoprolol tercih edilir. Doğum, obstetrik zorunluluk yoksa MI sonrası en az 2–3 hafta ertelenir ve çoğunlukla vajinal yol (erken epidural analjezi ile) seçilir; sezaryen obstetrik ya da ağır hemodinamik endikasyonla yapılır.",
+      "aciklama_kisa": "Gebelikte STEMI'de koroner anjiyografi, başka türlü gerekmedikçe yalnızca gerekli olduğunda (ST yükselmeli MI ya da yaşamı tehdit eden AKS) yapılır; radyasyon dozu en aza indirilir ve kalkan kullanılır. Fibrinolitik tedavi **göreli kontrendikedir.** İlaçlarda UFH, düşük doz aspirin ve klopidogrel tercih edilir; ACE inhibitörü/ARB kontrendike, atenolol fetal büyüme kısıtlılığı nedeniyle kullanılmaz.",
+      "aciklama_detay": "**Etiyoloji.** Gebelik döneminde MI nedenleri genel popülasyondan farklıdır. Yüzden fazla gebe hastayı anjiyografi ya da otopsi bulgularıyla inceleyen iki çalışma, aterosklerozu genel popülasyondan **daha seyrek** doğrudan neden olarak bulmuş ve **koroner arter disseksiyonunun göreli olarak yüksek sıklığını** saptamıştır; bir çalışmada akut MI'ların **%15'i** koroner arter disseksiyonuna bağlıydı (hastaların hepsine anjiyografi yapılmadığı notuyla). Gebelikle ilişkili SCAD'in 120 vakalık bir serisinde **%72 LAD, %36 sol ana koroner, %40 çok damar** tutulumu vardı; maternal komplikasyonlar arasında kardiyojenik şok %24, mekanik destek gereksinimi %28 ve acil koroner bypass gereksinimi %27,5 bildirildi.\n\n**Girişim.** AHA 2026 bilimsel bildirisi: “Gebe hastalarda invaziv anjiyografi **tercih edilir**, çünkü gözlemsel veriler invaziv yönetilen gebe kadınlarda konservatif yönetilenlere kıyasla daha düşük risk gösteriyor”; aynı kayıt yaklaşımın klinik tanı konusunda daha fazla kesinlik sağladığını da ekler ve girişimsel kardiyoloğun yer aldığı çok disiplinli bir ekibi şart koşar; aydınlatılmış onamda radyasyon riskleri görüşülmelidir. UpToDate kaydı, stent uygulanacak hastalardaki yaklaşımını şöyle verir: koroner anjiyografi **yalnızca gerekli olduğunda** (yani ST yükselmeli MI ya da yaşamı tehdit eden akut koroner sendrom) ve **radyasyon dozunu en aza indirme ve kalkan kullanma** çabalarıyla yapılır; aynı kayıtta **fibrinolitik tedavi göreli olarak kontrendikedir** ve yüksek riskli hastalarda (ST yükselmeli MI) girişim önerilir. İyonizan radyasyon gerektiren işlemler gerekli olduğunda dozu azaltmak için çeşitli teknikler kullanılabilir.\n\n**İlaçlar** (UpToDate kaydının kendi ayrımı). Stent sonrası: **en az bir ay aspirin + klopidogrel**; tekrarlayan iskemi riski yüksek ve kanama riski makul hastada klopidogrel **üç aya kadar** uzatılabilir; aspirin süresiz sürdürülür. **Heparin ikili antiplatelet tedavinin yerini TUTMAZ**, çünkü stent trombozunu önlediği gösterilmemiştir; ancak heparin plasentayı geçmez ve fetusu doğrudan etkilemez. P2Y12 reseptör blokerlerinin gebelikteki güvenliliği **kanıtlanmamıştır**; yine de gebelikte antiplatelet tedaviyi inceleyen sistematik bir derleme, değişen sürelerde klopidogrele maruz kalan anne ve yenidoğanlarda kabul edilebilir sınırın üzerinde bir risk düşündürmemiştir. Planlı doğumdan **yedi gün önce klopidogrelin kesilmesi** önerilir. Beta-blokerler gebelikte genel olarak güvenlidir ve akut MI geçiren gebede **beta-1 selektif metoprolol** tercih edilir; **atenolol fetal büyüme kısıtlılığı ile ilişkili olduğu için gebelikte kullanılmaz.** Kontrendike ya da kaçınılması gerekenler: **ACE inhibitörleri ve anjiyotensin II reseptör blokerleri gebelikte kontrendikedir**; MI sonrası koroner vazokonstrüksiyona yol açabilen metilergonovin ve prostaglandin gibi ilaçlardan kaçınılmalıdır; statinler önerilmez ancak seçilmiş yüksek riskli hastalarda uygun olabilir.\n\n**Doğum.** Obstetrik zorunluluk yoksa akut MI'dan sonra doğumun **iki ila üç haftaya kadar** ertelenmesi bazı kadınlarda en iyi bakım olabilir. Doğum sırasında kayıt şu önlemleri sayar: **epidural anestezi**, ek oksijen, sol lateral pozisyon, hipertansiyon ve taşikardinin tedavisi. **Stabil olmayan** vakalarda ikinci evrenin forseps ya da vakumla desteklenmesi ya da sezaryen düşünülebilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Anjiyografinin fetal dozu hasar eşiğinin çok altındadır; fibrinoliz gebelikte kanama ve plasental ayrılma riski nedeniyle yalnızca PCI imkânı yoksa düşünülür.",
+        "A": "YANLIS — Kayıt gebelikte **fibrinolitik tedaviyi göreli kontrendike** sayar ve yüksek riskli hastalarda (ST yükselmeli MI) girişimi önerir; AHA 2026 de gebe hastalarda invaziv anjiyografinin tercih edildiğini, çünkü gözlemsel verilerin invaziv yönetilenlerde daha düşük risk gösterdiğini belirtir. Anjiyografiden kaçınılmaz; radyasyon dozu azaltılır ve kalkan kullanılır.",
         "B": "DOGRU — Primer PCI, radyasyon koruma önlemleri ve gebelikte en güvenli antitrombotik seçimler (UFH, düşük doz aspirin, klopidogrel) doğru yaklaşımdır.",
-        "C": "YANLIS — ACE inhibitörleri gebelikte fetotoksiktir, atenolol fetal büyüme kısıtlılığı yapar ve prasugrel için gebelik verisi sınırlıdır.",
+        "C": "YANLIS — ACE inhibitörleri gebelikte kontrendikedir; atenolol fetal büyüme kısıtlılığı ile ilişkili olduğundan kullanılmaz (beta-1 selektif metoprolol tercih edilir) ve P2Y12 reseptör blokerleri arasında gebelikte en çok veri klopidogrel içindir; prasugrelin güvenliliği kanıtlanmamıştır.",
         "D": "YANLIS — Stabil anne ve fetüste acil sezaryen maternal riski artırır ve reperfüzyonu geciktirir; doğum MI sonrası mümkünse 2–3 hafta ertelenir.",
-        "E": "YANLIS — DOAC'lar plasentayı geçer ve gebelikte kullanılmaz; warfarin teratojeniktir. Kateter laboratuvarında UFH tercih edilir."
+        "E": "YANLIS — Kayıt, stent uygulanan gebe hastada antitrombotik temelini **aspirin + klopidogrel ikili antiplatelet tedavi** olarak verir ve kateter laboratuvarında kullanılan antikoagülanın heparin olduğunu, heparinin plasentayı geçmediğini belirtir; ayrıca **heparinin ikili antiplatelet tedavinin yerini tutmadığını** vurgular. Apiksabanın bu ortamda bir yeri yoktur; kayıt gebelikte oral antikoagülan seçimini hiç ele almaz."
       },
       "etiketler": [
         "Gebelikte AKS",
@@ -389,7 +449,12 @@
         "İlaç Güvenliği"
       ],
       "zorluk": "orta",
-      "kaynak": "ESC 2023 AKS Kılavuzu · Konu anlatımı (MediSea premium)"
+      "kaynak": "UpToDate, Acute myocardial infarction and pregnancy (erisim 11 Eylul 2026) · AHA Bilimsel Bildirisi, Premenopozal Kadinlarda Akut Koroner Sendromlar (Circulation 2026;153:e89)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "UpToDate, Acute myocardial infarction and pregnancy (erisim 11 Eylul 2026) · AHA Bilimsel Bildirisi, Premenopozal Kadinlarda Akut Koroner Sendromlar (Circulation 2026;153:e89)",
+        "yontem": "KAYITTA BULUNMAYAN IDDIALAR CIKARILDI: (1) “Anjiyografinin fetal dozu hasar esiginin cok altindadir” / “fetal doz cok dusuktur” — iki kayitta da SAYI ya da esik YOK (mGy/rad aramasi sifir); kayit yalnizca “radyasyon dozunu en aza indirme ve kalkan kullanma” ve “iyonizan radyasyon gerektiginde dozu azaltacak teknikler” diyor, iddia kaydin kendi ifadesiyle degistirildi. (2) @E'deki “DOAC'lar plasentayi gecer” ve “warfarin teratojeniktir” — kayitta GECMIYOR (warfarin/DOAC/K vitamini antagonisti aramasi sifir); yerine kaydin kendi gerekcesi kondu (kateter laboratuvarinda heparin, plasentayi gecmez, ama ikili antiplatelet tedavinin yerini TUTMAZ). (3) Detaydaki “MRA fetotoksiktir” — mineralokortikoid reseptor antagonisti kayitta gecmiyor, cikarildi. (4) “En sik neden SCAD'dir” — kayit bu kadar kesin degil; “ateroskleroz genel populasyondan daha seyrek dogrudan neden” ve “koroner arter disseksiyonunun goreli olarak yuksek sikligi”, bir calismada “akut MI'larin %15'i” seklinde verilmis, kaydin kendi ifadesine cekildi. (5) “Cogunlukla vajinal yol (erken epidural analjezi ile)” — kayit yol tercihi bildirmiyor; dogum sirasinda sayilan onlemler (epidural anestezi, ek oksijen, sol lateral pozisyon, hipertansiyon/tasikardi tedavisi) ve “stabil olmayan vakalarda forseps/vakum ya da sezaryen dusunulebilir” yazildi. KAYITTAN EKLENEN SAYILAR: >=1 ay aspirin+klopidogrel (3 aya kadar uzatilabilir), klopidogrel planli dogumdan 7 gun once kesilir, dogum MI sonrasi 2-3 haftaya kadar ertelenebilir, gebelikle iliskili SCAD serisi (120 vaka; LAD %72, sol ana %36, cok damar %40; sok %24, mekanik destek %28, acil CABG %27,5). Kaynak alanindaki site oz-gondermesi silindi."
+      }
     },
     {
       "id": "s14",
@@ -402,14 +467,14 @@
         "E": "Posteromedial papiller kas yırtılması; köprü destekle acil cerrahi"
       },
       "dogru": "E",
-      "aciklama_kisa": "İnferior MI sonrası ilk günlerde ani akciğer ödemi, şok, yumuşak/kısa üfürüm ve ekoda flail yaprakçık = posteromedial papiller kas yırtılması. Tek kaynaklı (PDA) kanlanma nedeniyle posteromedial kas yırtılır; tedavi acil cerrahidir.",
-      "aciklama_detay": "Posteromedial papiller kas çoğunlukla yalnızca PDA'dan beslenir; anterolateral kas ise LAD ve LCx'ten çift kanlanır. Bu nedenle papiller kas yırtılması en sık inferior/inferoposterior MI'de, özellikle geç başvuran ya da reperfüze edilmemiş hastalarda görülür. Akut şiddetli mitral yetersizliğinde sol atriyum ile ventrikül arasındaki basınç hızla eşitlendiği için üfürüm yumuşak, kısa ya da hiç duyulmayabilir; üfürümün sessizliği yırtılmayı dışlamaz. Tanı ekokardiyografiyle konur. ESC 2023 AKS Kılavuzu mekanik komplikasyonlarda acil cerrahiyi önerir; bu sürede vazodilatör ve diüretikle ard yük azaltılır, gerekirse IABP ya da diğer mekanik dolaşım destekleriyle köprüleme yapılır. VSD'de tril ve sol-sağ şant, serbest duvar yırtılmasında ise tamponad ve elektromekanik ayrışma beklenir.",
+      "aciklama_kisa": "İnferior MI sonrası ilk günlerde ani akciğer ödemi, şok, **yumuşak ve trilsiz** üfürüm ve ekoda flail yapraıkçık = posteromedial papiller kas yırtılması. Kayıt, posteromedial kasın **tekil kanlanması** nedeniyle anterolateral kastan daha sık yırtıldığını söyler; mekanik komplikasyonlarda **cerrahi, tercih edilen tedavi** kabul edilir.",
+      "aciklama_detay": "**Anatomik gerekçe (kaydın kendi cümlesi).** “İnferior duvar infarktüsü, **tekil kan desteği nedeniyle** anterolateral kasın yırtılmasından daha sık görülen posteromedial papiller kas yırtılmasına yol açabilir; anterolateral kas yırtılması ise anterolateral MI'ın bir sonucudur.” Aynı kayıt, ventriküler septum rüptüründen farklı olarak papiller kas yırtılmasının vakaların yaklaşık **yarısında göreceli olarak küçük bir infarktüsle** birlikte olduğunu ve bu hastaların koroner hastalık yaygınlığının da sınırlı olabileceğini ekler. Papiller kasın tamamen kopması hızla ölümcül olabilen ani masif mitral yetersizliği yaratır; daha sık görülen biçim kasın uç ya da baş kısmının yırtılmasıdır ve **hemen ölümcül değildir.**\n\n**Ayırıcı tanı — kaydın karşılaştırma tablosu (Tablo 35.10).** Sıklık: ventriküler septum rüptürü reperfüzyon tedavisi yokken %0,2-3, fibrinolitik tedaviyle %0,2-0,3, kardiyojenik şokta %3,9; serbest duvar yırtılması yaklaşık %0,3-1 (fibrinolitik tedavi riski azaltmaz, primer PCI azaltır görünür); **papiller kas yırtılması yaklaşık %0,1-1** (posteromedial, anterolateralden daha sık). Zaman seyri üçünde de bimodaldir: ilk 24 saat ve 3-5. günler, aralık 1-14 gün. Fizik bulgu: septum rüptüründe **sert holosistolik üfürüm ve tril**; serbest duvar yırtılmasında juguler venoz distansiyon (%29), pulsus paradoksus (%47), elektromekanik ayrışma; **papiller kas yırtılmasında bazı vakalarda yumuşak bir üfürüm, TRİL YOK**, değişken sağ ventrikül yükleme bulguları, ağır akciğer ödemi ve kardiyojenik şok. Ekokardiyografi: papiller kas yırtılmasında hiperkontraktil sol ventrikül, kopmuş papiller kas ya da korda tendinea, flail yapraıkçık ve renkli Doppler'de ağır mitral yetersizliği. Sağ kalp kateterizasyonu: septum rüptüründe sağ atriyumdan sağ ventriküle oksijen satürasyonu **artışı** ve büyük v dalgaları; papiller kas yırtılmasında ise **satürasyon artışı YOK**, büyük v dalgaları ve çok yüksek pulmoner kapiller kama basıncı vardır.\n\n**Yönetim.** ESC 2023: mekanik komplikasyonlar MI'ı izleyen ilk günlerde, en sık STEMI ile başvuran hastalarda ortaya çıkar ve primer PCI çağında sıklığı belirgin olarak azalmıştır; yaklaşık 9 milyon AKS hastasını kapsayan geniş bir epidemiyolojik çalışmada genel sıklık STEMI'de **%0,27**, NSTEMI'de **%0,06** ve hastane içi mortalite sırasıyla **%42,4** ve **%18** bulundu. Ani hipotansiyon, göğüs ağrısının tekrarlaması, akut mitral yetersizliği ya da ventriküler septal defekt düşündüren yeni üfürümler, akciğer konjesyonu ya da juguler ven distansiyonu mekanik komplikasyon kuşkusu uyandırmalı; kuşku varsa **hemen ekokardiyografik değerlendirme endikedir** (acil TTE, Sınıf I-C). Kayıt, **“cerrahi şu anda AKS ve mekanik komplikasyonu olan hastalar için tercih edilen tedavi kabul edilmektedir”** der. Mekanik komplikasyonlarda geçici mekanik dolaşım desteğinin ameliyat öncesi klinik/hemodinamik durumu iyileştirmek ya da profilaktik amaçla kullanımı **yönetimde yeni bir eğilimdir; ancak kayıt bu yaklaşımın klinik yarar sağlayıp sağlamadığını belirlemek için daha fazla veri ve kanıt gerektirdiğini açıkça yazar.**",
       "secenekAciklamalari": {
-        "A": "YANLIS — Anterolateral kas LAD ve LCx'ten çift kanlandığı için daha nadir yırtılır; ayrıca yırtılmada medikal tedavi yalnızca köprüdür, cerrahisiz mortalite çok yüksektir.",
-        "B": "YANLIS — Ekoda septal defekt yoktur ve tril duyulmaz; şoktaki mekanik komplikasyonda beklemek de önerilmez.",
+        "A": "YANLIS — Kayıt, posteromedial kasın tekil kan desteği nedeniyle anterolateral kastan **daha sık** yırtıldığını ve anterolateral kas yırtılmasının anterolateral MI'ın sonucu olduğunu söyler; vakadaki infarktüs inferoposteriordur. Ayrıca mekanik komplikasyonlarda tercih edilen tedavi cerrahidir, medikal tedavi tek başına yeterli değildir.",
+        "B": "YANLIS — Ekoda septal defekt ve sol-sağ şant yoktur; kaydın karşılaştırma tablosunda ventriküler septum rüptürü sert holosistolik üfürüm, tril ve sağ atriyumdan sağ ventriküle oksijen satürasyonu artışı ile gider. Şoktaki mekanik komplikasyonda beklemek de önerilmez.",
         "C": "YANLIS — Perikardiyal efüzyon yoktur; serbest duvar yırtılması tamponad ve elektromekanik ayrışma ile gelir.",
         "D": "YANLIS — Flail yaprakçık yapısal bir yırtılmayı gösterir; fonksiyonel mitral yetersizliği ani şoka ve flail harekete yol açmaz.",
-        "E": "DOGRU — İnferoposterior MI, flail yaprakçık ve akut şiddetli mitral yetersizliği posteromedial papiller kas yırtılmasını gösterir; köprü destekle acil cerrahi gerekir."
+        "E": "DOGRU — İnferoposterior MI, flail yapraıkçık, ağır eksantrik mitral yetersizliği ve trilsiz yumuşak üfürüm kaydın posteromedial papiller kas yırtılması tablosuna birebir uyar; mekanik komplikasyonlarda tercih edilen tedavi cerrahidir."
       },
       "etiketler": [
         "Mekanik Komplikasyon",
@@ -418,7 +483,12 @@
         "Kardiyojenik Şok"
       ],
       "zorluk": "kolay",
-      "kaynak": "ESC 2023 AKS Kılavuzu"
+      "kaynak": "Bolum 35 — ST-Elevation Myocardial Infarction: Management, Tablo 35.10 (Elsevier, 2026 telif) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "Bolum 35 — ST-Elevation Myocardial Infarction: Management, Tablo 35.10 (Elsevier, 2026 telif) · 2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720)",
+        "yontem": "Anatomik gerekce ve ayirici tani KAYITLA BIREBIR dogrulandi: Bolum 35, “Rupture of a Papillary Muscle” — “Inferior wall infarction can lead to rupture of the posteromedial papillary muscle, which because of its singular blood supply, occurs more frequently than rupture of the anterolateral muscle”; ayni bolum papiller kas rupturunun vakalarin yaklasik yarisinda gorece kucuk infarktusle birlikte oldugunu soyluyor. Tablo 35.10'dan sayilar eklendi (siklik %0,1-1; VSR %0,2-3 / %0,2-0,3 / sokta %3,9; serbest duvar %0,3-1; her ucunde bimodal 24 saat ve 3-5. gun, aralik 1-14 gun; VSR'de sert holosistolik ufurum + tril ve RA-RV saturasyon artisi, papiller kas rupturunde yumusak ufurum, TRIL YOK ve saturasyon artisi YOK, cok yuksek PCWP). ESC 2023'ten: mekanik komplikasyon sikligi STEMI %0,27 / NSTEMI %0,06, hastane ici mortalite %42,4 / %18; “Surgery is currently regarded as the treatment of choice”; acil TTE Sinif I-C. OLCUM NOTU: “posteromedial” sozcugu ESC 2023 ve ACC/AHA 2025 kayitlarinin HICBIRINDE gecmiyor — bu yuzden kaynak alani okunan gercek kayda (Bolum 35) cevrildi. Ayrica kayittaki MCS cercevesi duzeltildi: gecici mekanik dolasim destegi “yeni bir egilim” olarak aktariliyor ve kayit yarar icin daha fazla kanit gerektigini acikca yaziyor; onceki metin bunu kesinlesmis bir kopruleme gibi sunuyordu. “Basincin hizla esitlenmesi” mekanizma cumlesi kayitta olmadigi icin kaydin kendi bulgu ifadesine cevrildi."
+      }
     },
     {
       "id": "s15",
@@ -447,7 +517,12 @@
         "Stres Testi Kontrendikasyonu"
       ],
       "zorluk": "kolay",
-      "kaynak": "ESC 2023 AKS Kılavuzu · Konu anlatımı (MediSea premium)"
+      "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101)",
+      "dogrulama": {
+        "tarih": "2026-12-23",
+        "kaynak": "2023 ESC AKS Kilavuzu (Eur Heart J 2023;44:3720) · Besinci Evrensel Miyokart Enfarktusu Tanimi, 2026 (Eur Heart J, doi:10.1093/eurheartj/ehag101)",
+        "yontem": "Iki kayitta da dogrulandi. ESC 2023: NSTE-AKS'de EKG anormallikleri arasinda “ST depresyonu ve T dalga degisiklikleri (ozellikle bifazik T dalgalari ya da belirgin negatif T dalgalari [Wellens isareti, PROKSIMAL SOL ON INEN ARTERIN ciddi darligi ile iliskili])” sayiliyor. Besinci Evrensel Tanim (2026) ayrica “Wellens syndrome (biphasic or deeply inverted T waves in V2-V3 during pain-free intervals)” patern tanimini ve EKG tablosunda “Wellens sendromu: V2 ve V3 derivasyonlarinda bifazik ya da derin negatif T dalgalari” satirini veriyor; atif de Zwaan C, Bar FW, Wellens HJ, Am Heart J 1982;103:730. Soru metni ve siklar degistirilmedi; kaynak alanindaki site oz-gondermesi silindi."
+      }
     }
   ]
 }
