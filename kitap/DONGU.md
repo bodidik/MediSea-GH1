@@ -1648,3 +1648,8 @@ Yirmi yedi sayfa dolduruldu: 22, 40, 55, 89, 152, 154 · 49, 56, 64, 109, 88, 50
 - Numaralar elle yazılmaz: sayfa eklenince önce `node yeniden-numarala.cjs endokrinoloji/yandal-kitap.html`, sonra `node icindekiler-tazele.cjs endokrinoloji/yandal-kitap.html`. `--kontrol` bayat ya da kırık bağda 1 döner.
 - Ölçüm: 158 bağın 158’i doğru sayfaya gidiyor; öteki 353 sayfanın gövdesi değişmedi; taşma yok.
 - 1.2’de kaynaklar arası fark sayfası yok, dizinde de yok. Kısım 5 (gonad) yazılmadığı için numara 4’ten 6’ya geçiyor.
+
+## 23 Ara 2026 · Esas kaynak kuralı, örnek bölüm 1.1
+
+Kullanıcı kuralı: kaynakça ve numaralar PDF'lere değil, PDF'lerin gösterdiği esas kaynaklara göre. 1.1'de 3 maddelik liste 127 esas çalışma + 3 atıfsız kaynağa döndü; numaralar cümle ya da iddia düzeyine indi (225 işaretin 121'i esas çalışmaya gidiyor). Kaynakça 4 sayfa (s.17–20), sonraki bütün sayfalar 4 kaydı; kitap 359 sayfa. Künyeler PubMed'den, biri Crossref'ten. Her numara PDF cümlesiyle yan yana okundu. Esas makalelerin tam metni okunmadı. Eşleme: `kaynak-esleme/1.1.md`. Öteki bölümler kullanıcı onayını bekliyor.
+Tuzak: Crossref isteği 9 sn sürüyor; PubMed `ecitmatch` toplu ve hızlı. Dergi adı "Clin Endocrinol (Oxf)" tam yazılmalı.
