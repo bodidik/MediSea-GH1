@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" width="640" height="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Birincil ve santral hipotiroidide TSH geri bildirimi</title>
+<desc id="d">İki eksen yan yana çizilidir. Birincil hipotiroidide tiroid yetersizdir; serbest T4 düşer, sağlam hipofiz bunu algılar ve TSH yükselir, bu nedenle TSH tanı koydurur. Santral hipotiroidide hipofiz ya da hipotalamus hasarlıdır; serbest T4 düşer ama hipofiz TSH yanıtını artıramaz. TSH düşük, uygunsuz normal ya da hafif yüksek bulunabilir ve tanımlamada kullanılamaz. Tanıyı düşük serbest T4 koydurur. T3 çoğu kez normal aralıkta olduğundan yararlı değildir. Levotiroksin, adrenal işlev değerlendirilip gerekiyorsa tedavi edilmeden verilmez.</desc>
+<rect width="640" height="386" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Santral hipotiroidide TSH neden yol göstermez?</text>
+<rect x="20" y="44" width="290" height="244" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#1e293b">Birincil hipotiroidi</text>
+<rect x="50" y="76" width="150" height="30" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="125" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">hipofiz: sağlam</text>
+<rect x="50" y="158" width="150" height="30" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="125" y="178" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">tiroid: hasarlı</text>
+<path d="M125 106 L125 156" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="133" y="136" font-size="12" font-weight="800" fill="#1e293b">TSH ↑</text>
+<path d="M125 188 L125 210" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="125" y="228" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">serbest T4 ↓</text>
+<path d="M180 224 L288 224 L288 91 L204 91" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="165" y="258" font-size="11.5" text-anchor="middle" fill="#1e293b">düşük T4 hipofizi uyarır</text>
+<text x="165" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">TSH yol gösterir</text>
+<rect x="330" y="44" width="290" height="244" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="64" font-size="12.5" font-weight="800" fill="#7f1d1d">Santral hipotiroidi</text>
+<rect x="360" y="76" width="150" height="30" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="435" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">hipofiz: hasarlı</text>
+<rect x="360" y="158" width="150" height="30" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="435" y="178" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">tiroid: sağlam</text>
+<path d="M435 106 L435 156" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<text x="443" y="136" font-size="11" font-weight="800" fill="#7f1d1d">TSH ↓ / normal / hafif ↑</text>
+<path d="M435 188 L435 210" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="435" y="228" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">serbest T4 ↓</text>
+<path d="M490 224 L598 224 L598 91 L514 91" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<text x="475" y="258" font-size="11.5" text-anchor="middle" fill="#7f1d1d">düşük T4 sinyaline yanıt veremez</text>
+<text x="475" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">TSH yanıltır</text>
+<rect x="20" y="302" width="290" height="72" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="322" font-size="12.5" font-weight="800" fill="#064e3b">Tanıyı koyduran</text><text x="32" y="341" font-size="11.5" fill="#064e3b">düşük serbest T4 + yükselmemiş ya da</text><text x="32" y="359" font-size="11.5" fill="#064e3b">yalnız hafif yüksek TSH</text>
+<rect x="330" y="302" width="290" height="72" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="322" font-size="12.5" font-weight="800" fill="#78350f">Dikkat</text><text x="342" y="341" font-size="11.5" fill="#78350f">T3 çoğu kez normaldir, yararı yok</text><text x="342" y="359" font-size="11.5" fill="#78350f">levotiroksinden önce adrenal işlev</text>
+</svg>
