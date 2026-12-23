@@ -1669,3 +1669,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 23 Ara 2026 · Bölüm 1.4 esas kaynak düzeni
 
 6 maddelik liste 103 esas çalışma + 6 atıfsız kaynağa döndü, kaynakça 3 sayfa (s.60–62). 10 yer esas makaleye göre düzeltildi ya da tamamlandı (liste: `kaynak-esleme/1.4.md`). Öne çıkanlar: arginin testi doğrudan karşılaştırmada %74,4, salin %95,6; desmopressinin seçiciliği özgün çalışmada 4000; belirtili akut hipernatremide ilk saat 5 mmol/L; hastane ve çocuk dozları s.59'da tablo oldu.
+
+## 23 Ara 2026 · Bölüm 1.5 esas kaynak düzeni
+
+7 maddelik liste 76 esas çalışma + 7 atıfsız kaynağa döndü, kaynakça 3 sayfa (s.75–77). Kitabın kendi hatası bulundu: İspanya taramasının nedenleri diye verilen oranlar Türkiye çalışmasınındı. 9 düzeltme `kaynak-esleme/1.5.md` içinde.
