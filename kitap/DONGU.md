@@ -1655,3 +1655,8 @@ Kullanıcı kuralı: kaynakça ve numaralar PDF'lere değil, PDF'lerin gösterdi
 Tuzak: Crossref isteği 9 sn sürüyor; PubMed `ecitmatch` toplu ve hızlı. Dergi adı "Clin Endocrinol (Oxf)" tam yazılmalı.
 Ek (aynı gün): kritik doz ve eşikler esas makalede kontrol edildi (`kaynak-esleme/1.1.md`, son bölüm). Esas makaleyle 7 fark bulundu, kitaptaki sayılar değiştirilmedi, kullanıcı kararı bekliyor. Nieman 2008, Ziu 2016 ve Paschou 2016 eklendi: 130 esas + 3 atıfsız kaynak. PMC tam metni tarayıcıda okunuyor; academic.oup.com bot denetimi koyuyor, geçilmedi.
 Kullanıcı kararı "Esasa göre düzelt": 7 yer esas makalenin özetine göre düzeltildi (s.5, s.7, s.12). Knosp 1993 ve Micko 2015 eklendi: 132 esas + 3 atıfsız kaynak. Castinetti için %80 silinmedi, Williams'a bağlandı.
+
+## 23 Ara 2026 · Bölüm 1.2 esas kaynak düzeni
+
+Kullanıcı 1.1 örneğini onayladı ("Uygun, devam et"); aynı düzen 1.2'ye uygulandı. 4 maddelik liste 99 esas çalışma + 3 atıfsız kaynağa döndü, kaynakça 3 sayfa. 12 yer esas makaleye göre düzeltildi (liste: `kaynak-esleme/1.2.md`). Öne çıkanlar: bromokriptinle normal PRL %59 (önce %52), Biller çalışmasının dozu 0,5–3 mg (önce 0,25 mg), MR önerisinin düzeyi 1/⊕○○○, gebelikte sürdürülen kabergolinde düşük %38. Uzayan paragraflardaki sayılar kenar tablosuna alındı.
+Tuzak: Williams'ın bazı atıf numaraları kaymış (MR sinyali cümlesinde temozolomid makalesi). Künyenin başlığı cümleyle yan yana okunmadan alınmaz.

@@ -48,3 +48,16 @@ Kullanıcı kararı (23 Ara 2026): kritik doz ve eşiklerde esas makaleye de bak
 | Zirkzee EJ ve ark. J Clin Endocrinol Metab 2004;89(9):4320–4324. doi:10.1210/jc.2003-032141 | ameliyat sonrası MR'ın 1 yıldan sonra yararlı olması |
 | Katznelson L ve ark. J Clin Endocrinol Metab 2014;99(11):3933–3951 (aday) | OGTT'de GH 0,4 µg/L |
 | Fleseriu M ve ark. J Clin Endocrinol Metab 2016;101(11):3888–3921 (aday) | ameliyat sonrası kortizol testinin zamanı |
+
+### Bölüm 1.2 · esas çalışması bulunamayan bilgi ve tam metni gereken makaleler
+
+Atıfsız yerler: Williams 46, TEMD 54, UpToDate (Snyder) 4. Yer listesi: `kaynak-esleme/1.2.md`, son üç satır. TEMD'nin doz ve eşikleri (kinagolid 0,075–0,9 mg/gün, direnç tanımındaki 15 mg · 3 mg · 300 µg, eko için >3 mg/hafta ve 5 yıl, temozolomid 150–200 mg/m²) için kılavuz çalışma göstermiyor.
+
+| makale | hangi değer için |
+|---|---|
+| Molitch ME. Eur J Endocrinol 2015;172(5):R205–R213. doi:10.1530/EJE-14-0848 | gebelikte agonist: PubMed özeti "artırır" diyor, Williams ve UpToDate "artırmaz" diye aktarıyor |
+| Lebbe M ve ark. Clin Endocrinol (Oxf) 2010 | gebelikte büyüme %65 ve %40; özette yok |
+| Tampourlou M ve ark. Eur J Endocrinol 2016 | 31 seride 1224 mikroprolaktinomada %71; özet %71–100 der |
+| Giese S ve ark. 2021; Ikeda H ve ark. 2013 | invaziv makroprolaktinomada remisyon ~%25; özetlerde yok |
+| Donadio F ve ark. Eur J Clin Invest 2007;37:552–557 | makroprolaktinemide galaktore %20, oligo/amenore %45 |
+| Ono M ve ark. J Clin Endocrinol Metab 2008 | kabergolinde 11 mg/hafta üst dozu |
