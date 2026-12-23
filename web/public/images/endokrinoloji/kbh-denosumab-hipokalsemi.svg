@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İleri böbrek hastalığında denosumab sonrası hipokalseminin mekanizması</title>
+<desc id="d">Serum kalsiyumunun iki kaynağı çizilidir: kemik rezorpsiyonu ve bağırsaktan emilim. Denosumab RANKL ye bağlanır, osteoklast oluşumunu ve etkinliğini baskılar, kemikten kana kalsiyum çıkışı azalır. İleri böbrek hastalığında 1,25(OH)₂D yapımı düşük olduğundan bağırsaktan kalsiyum emilimi de azdır ve açığı kapatamaz. Sonuç hipokalsemidir; en düşük nokta uygulamadan yaklaşık 10 gün sonradır. 65 yaş ve üzeri diyaliz hastası kadınlarda 12 haftada ağır hipokalsemi denosumabla yüzde 41,1, oral bisfosfonatla yüzde 2 bulundu. Denosumab böbrekten atılmaz; doz ayarı gerekmemesi güvenli olduğu anlamına gelmez. Önce hipokalsemi düzeltilir ve D vitamini yeterliliği sağlanır.</desc>
+<rect width="640" height="430" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Denosumab ileri böbrek hastalığında neden ağır hipokalsemi yapar?</text>
+<rect x="20" y="44" width="290" height="82" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#4c1d95">Kemik kapısı</text><text x="32" y="83" font-size="11.5" fill="#4c1d95">denosumab ⊣ RANKL → osteoklast ↓</text><text x="32" y="101" font-size="11.5" font-weight="800" fill="#4c1d95">→ kemikten kana Ca çıkışı ↓</text>
+<rect x="330" y="44" width="290" height="82" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="64" font-size="12.5" font-weight="800" fill="#78350f">Bağırsak kapısı</text><text x="342" y="83" font-size="11.5" fill="#78350f">ileri KBH: 1,25(OH)₂D ↓ → Ca emilimi ↓</text><text x="342" y="101" font-size="11.5" font-weight="800" fill="#78350f">→ açığı kapatamaz</text>
+<path d="M165 126 L250 156" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 126 L390 156" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="130" y="158" width="380" height="64" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/><text x="320" y="178" font-size="12.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Serum kalsiyumu düşer</text><text x="320" y="197" font-size="11.5" text-anchor="middle" fill="#7f1d1d">en düşük nokta: uygulamadan yaklaşık 10 gün sonra</text>
+<text x="20" y="250" font-size="12" font-weight="800" fill="#1e293b">Ağır hipokalsemi, 12 hafta (≥65 yaş, diyalizdeki kadınlar)</text>
+<text x="20" y="277" font-size="11.5" fill="#1e293b">denosumab</text>
+<rect x="140" y="264" width="370" height="18" rx="3" fill="#dc2626"/>
+<text x="520" y="278" font-size="12" font-weight="800" fill="#1e293b">%41,1</text>
+<text x="20" y="303" font-size="11.5" fill="#1e293b">oral bisfosfonat</text>
+<rect x="140" y="290" width="18" height="18" rx="3" fill="#64748b"/>
+<text x="168" y="304" font-size="12" font-weight="800" fill="#1e293b">%2</text>
+<rect x="20" y="324" width="290" height="92" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="344" font-size="12.5" font-weight="800" fill="#1e293b">Yanıltıcı rahatlık</text><text x="32" y="363" font-size="11.5" fill="#1e293b">böbrekten atılmaz → doz ayarı gerekmez</text><text x="32" y="381" font-size="11.5" fill="#1e293b">ama bu, güvenli demek değildir</text><text x="32" y="399" font-size="11.5" fill="#1e293b">(FDA: kutulu uyarı)</text>
+<rect x="330" y="324" width="290" height="92" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="344" font-size="12.5" font-weight="800" fill="#064e3b">Önce kapıyı aç</text><text x="342" y="363" font-size="11.5" fill="#064e3b">hipokalsemiyi düzelt</text><text x="342" y="381" font-size="11.5" fill="#064e3b">D vitamini yeterliliğini sağla</text><text x="342" y="399" font-size="11.5" fill="#064e3b">kalsiyumu sık izle</text>
+</svg>
