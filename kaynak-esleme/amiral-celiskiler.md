@@ -89,3 +89,24 @@ Sayfa metni değiştirilmedi. Karşılaştırma özgün yayının özetiyle yap�
 3. Woodcock 2020 (doğumda hidrokortizon dozu)
 4. Bhasin 2018 (testosteron izlemi)
 5. Alexander 2017 (gebelikte L-T4 artışı)
+
+## KBH: kemik ve fosfat (üç sayfa)
+
+Sayfa metni değiştirilmedi. Karşılaştırma özgün yayının özetiyle yapıldı.
+
+| sayfa | sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
+|---|---|---|---|
+| KBH-osteoporoz | Diyalizde denosumab: kalp krizi daha sık, kardiyovasküler ve toplam ölüm farksız | Masuda 2025: büyük kardiyovasküler olay riski oranı **1,36** (%95 GA 0,99-1,87). Bu sonuç sayfada yok, UpToDate de yazmıyor | Masuda 2025 |
+| KBH-osteoporoz | Sklerostin yüksekliği adinamik kemiğe eşlik eder | Cejka 2012: diyalizde sklerostin yüksek, ama kemik yoğunluğuyla **pozitif** ilişkili; yazarlar bunu beklenmedik buluyor | Cejka 2012 ve 2011; UpToDate |
+| Bisfosfonat | Kalsitriol alanların %80'inde adinamik kemik gelişti | Baker 1989 özeti bu oranı vermiyor, hiperparatiroidi bulgularında düzelme bildiriyor; döngünün fazla baskılanabileceği yalnız uyarı olarak geçiyor | Goodman 1994; Kuizon 1998; Baker 1989 |
+| Hiperfosfatemi | Ortalama fosfat ancak GFR 20 mL/dk'nın altında yükselir | Levin 2007: fosfor eGFR **40**'ın altına inene kadar normal. UpToDate da 25-40 aralığını veriyor | Portales-Castillo; Levin eklenmedi |
+| Hiperfosfatemi | Bütün bağlayıcılar fosfatı düşürmede eşdeğer | Luo 2023 ağ meta-analizi: düşüş 0,85 ile 1,61 mg/dL arasında, en güçlüsü magnezyum karbonat (kanıt kesinliği orta-çok düşük) | UpToDate; Luo eklenmedi |
+| Hiperfosfatemi | Fosfat seansın ilk ~2 saatinde hızla düşer | DeSoi 1993 (6 hasta): düşüş ilk **1 saatte**; 4. saatte diyaliz öncesiyle fark yok | DeSoi 1993; Raju-Saxena |
+| Hiperfosfatemi | Bağlayıcılar diyaliz dışı KBH'de FGF-23'ü etkilemez | Chue 2013: ilacını düzenli kullanan alt grupta sevelamer FGF-23'ü düşürdü | Chue 2013 ve dört çalışma; Marando |
+
+### İstenecek tam metinler
+
+1. K/DOQI 2003 (kalsiyum üst sınırları: bağlayıcıdan 1500 mg, toplam 2000 mg/gün)
+2. Baker 1989 (kalsitriol ile adinamik kemik oranı)
+3. Masuda 2025 (kardiyovasküler sonuçların ayrıntısı)
+4. Miller 2013 (zoledronat ve böbrek güvenliği)
