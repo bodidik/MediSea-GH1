@@ -1665,3 +1665,7 @@ Tuzak: Williams'ın bazı atıf numaraları kaymış (MR sinyali cümlesinde tem
 
 5 maddelik liste 175 esas çalışma + 5 atıfsız kaynağa döndü, kaynakça 6 sayfa (s.44–49). 17 yer esas makaleye göre düzeltildi (liste: `kaynak-esleme/1.3.md`). Öne çıkanlar: 2024 uzlaşısının OGTT eşikleri (BKİ <25'te 0,4, ≥25'te 0,2 μg/L) eklendi; kanserde 1,5 Danimarka kohortu değil meta-analiz (kohort 1,1); GHRH antagonisti 50 değil 8 hastada; pegvisomant 10/15/20 mg ile %54/81/89.
 Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütün kitapta beyaz yapıldı.
+
+## 23 Ara 2026 · Bölüm 1.4 esas kaynak düzeni
+
+6 maddelik liste 103 esas çalışma + 6 atıfsız kaynağa döndü, kaynakça 3 sayfa (s.60–62). 10 yer esas makaleye göre düzeltildi ya da tamamlandı (liste: `kaynak-esleme/1.4.md`). Öne çıkanlar: arginin testi doğrudan karşılaştırmada %74,4, salin %95,6; desmopressinin seçiciliği özgün çalışmada 4000; belirtili akut hipernatremide ilk saat 5 mmol/L; hastane ve çocuk dozları s.59'da tablo oldu.
