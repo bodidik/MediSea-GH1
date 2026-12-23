@@ -1,7 +1,7 @@
 {
   "title": "Uygunsuz Antidiürez Sendromu (SIAD/SIADH): Kapsamlı Uzmanlık Rehberi",
   "meta": {
-    "updatedAt": "13 Ara 2026",
+    "updatedAt": "23 Ara 2026",
     "tags": [
       "Endokrinoloji",
       "SIADH",
@@ -16,6 +16,402 @@
     "order": 12,
     "nisan": "amiral",
     "kaynaklar": [
+      {
+        "ad": "Adrogué HJ, Madias NE. Hyponatremia. N Engl J Med 2000;342(21):1581–1589",
+        "yil": 2000,
+        "url": "https://doi.org/10.1056/NEJM200005253422107",
+        "tur": "makale"
+      },
+      {
+        "ad": "Aratani S, Hara M, Nagahama M, et al. A low initial serum sodium level is associated with an increased risk of overcorrection in patients with chronic profound hyponatremia: a retrospective cohort analysis. BMC Nephrol 2017;18(1):316",
+        "yil": 2017,
+        "url": "https://doi.org/10.1186/s12882-017-0732-1",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ayus JC, Arieff A, Moritz ML. Hyponatremia in marathon runners. N Engl J Med 2005;353(4):427–428",
+        "yil": 2005,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16050061/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ayus JC, Wheeler JM, Arieff AI. Postoperative hyponatremic encephalopathy in menstruant women. Ann Intern Med 1992;117(11):891–897",
+        "yil": 1992,
+        "url": "https://doi.org/10.7326/0003-4819-117-11-891",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bartter FC, Schwartz WB. The syndrome of inappropriate secretion of antidiuretic hormone. Am J Med 1967;42(5):790–806",
+        "yil": 1967,
+        "url": "https://doi.org/10.1016/0002-9343(67)90096-4",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bassi V, Fattoruso O. The Role of Fractional Excretion of Uric Acid in the Differential Diagnosis of Hypotonic Hyponatraemia in Patients with Diuretic Therapy. Cureus 2020;12(4):e7762",
+        "yil": 2020,
+        "url": "https://doi.org/10.7759/cureus.7762",
+        "tur": "makale"
+      },
+      {
+        "ad": "Beck LH. Hypouricemia in the syndrome of inappropriate secretion of antidiuretic hormone. N Engl J Med 1979;301(10):528–530",
+        "yil": 1979,
+        "url": "https://doi.org/10.1056/NEJM197909063011005",
+        "tur": "makale"
+      },
+      {
+        "ad": "Berghmans T, Paesmans M, Body JJ. A prospective study on hyponatraemia in medical cancer patients: epidemiology, aetiology and differential diagnosis. Support Care Cancer 2000;8(3):192–197",
+        "yil": 2000,
+        "url": "https://doi.org/10.1007/s005200050284",
+        "tur": "makale"
+      },
+      {
+        "ad": "Borne RT, Krantz MJ. Lixivaptan for hyponatremia: the numbers game. JAMA 2012;308(22):2345–2346",
+        "yil": 2012,
+        "url": "https://doi.org/10.1001/jama.2012.54515",
+        "tur": "makale"
+      },
+      {
+        "ad": "Chung HM, Kluge R, Schrier RW, et al. Clinical assessment of extracellular fluid volume in hyponatremia. Am J Med 1987;83(5):905–908",
+        "yil": 1987,
+        "url": "https://doi.org/10.1016/0002-9343(87)90649-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Cooke CR, Turin MD, Walker WG. The syndrome of inappropriate antidiuretic hormone secretion (SIADH): pathophysiologic mechanisms in solute and volume regulation. Medicine (Baltimore) 1979;58(3):240–251",
+        "yil": 1979,
+        "url": "https://doi.org/10.1097/00005792-197905000-00004",
+        "tur": "makale"
+      },
+      {
+        "ad": "Decaux G, Namias B, Gulbis B, et al. Evidence in hyponatremia related to inappropriate secretion of ADH that V1 receptor stimulation contributes to the increase in renal uric acid clearance. J Am Soc Nephrol 1996;7(5):805–810",
+        "yil": 1996,
+        "url": "https://doi.org/10.1681/ASN.V75805",
+        "tur": "makale"
+      },
+      {
+        "ad": "Decaux G, Waterlot Y, Genette F, et al. Inappropriate secretion of antidiuretic hormone treated with frusemide. Br Med J (Clin Res Ed) 1982;285(6335):89–90",
+        "yil": 1982,
+        "url": "https://doi.org/10.1136/bmj.285.6335.89",
+        "tur": "makale"
+      },
+      {
+        "ad": "Feldman BJ, Rosenthal SM, Vargas GA, et al. Nephrogenic syndrome of inappropriate antidiuresis. N Engl J Med 2005;352(18):1884–1890",
+        "yil": 2005,
+        "url": "https://doi.org/10.1056/NEJMoa042743",
+        "tur": "makale"
+      },
+      {
+        "ad": "Fenske WK, Christ-Crain M, Hörning A, et al. A copeptin-based classification of the osmoregulatory defects in the syndrome of inappropriate antidiuresis. J Am Soc Nephrol 2014;25(10):2376–2383",
+        "yil": 2014,
+        "url": "https://doi.org/10.1681/ASN.2013080895",
+        "tur": "makale"
+      },
+      {
+        "ad": "Forrest JN Jr, Cox M, Hong C, et al. Superiority of demeclocycline over lithium in the treatment of chronic syndrome of inappropriate secretion of antidiuretic hormone. N Engl J Med 1978;298(4):173–177",
+        "yil": 1978,
+        "url": "https://doi.org/10.1056/NEJM197801262980401",
+        "tur": "makale"
+      },
+      {
+        "ad": "Furst H, Hallows KR, Post J, et al. The urine/plasma electrolyte ratio: a predictive guide to water restriction. Am J Med Sci 2000;319(4):240–244",
+        "yil": 2000,
+        "url": "https://doi.org/10.1097/00000441-200004000-00007",
+        "tur": "makale"
+      },
+      {
+        "ad": "Greenberg A, Verbalis JG, Amin AN, et al. Current treatment practice and outcomes. Report of the hyponatremia registry. Kidney Int 2015;88(1):167–177",
+        "yil": 2015,
+        "url": "https://doi.org/10.1038/ki.2015.4",
+        "tur": "makale"
+      },
+      {
+        "ad": "Greenberg A, Verbalis JG. Vasopressin receptor antagonists. Kidney Int 2006;69(12):2124–2130",
+        "yil": 2006,
+        "url": "https://doi.org/10.1038/sj.ki.5000432",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hawkins RC. Age and gender as risk factors for hyponatremia and hypernatremia. Clin Chim Acta 2003;337(1-2):169–172",
+        "yil": 2003,
+        "url": "https://doi.org/10.1016/j.cccn.2003.08.001",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hew-Butler T, Ayus JC, Kipps C, et al. Statement of the Second International Exercise-Associated Hyponatremia Consensus Development Conference, New Zealand, 2007. Clin J Sport Med 2008;18(2):111–121",
+        "yil": 2008,
+        "url": "https://doi.org/10.1097/JSM.0b013e318168ff31",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hill AR, Uribarri J, Mann J, et al. Altered water metabolism in tuberculosis: role of vasopressin. Am J Med 1990;88(4):357–364",
+        "yil": 1990,
+        "url": "https://doi.org/10.1016/0002-9343(90)90489-z",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hillier TA, Abbott RD, Barrett EJ. Hyponatremia: evaluating the correction factor for hyperglycemia. Am J Med 1999;106(4):399–403",
+        "yil": 1999,
+        "url": "https://doi.org/10.1016/s0002-9343(99)00055-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hirshberg B, Ben-Yehuda A. The syndrome of inappropriate antidiuretic hormone secretion in the elderly. Am J Med 1997;103(4):270–273",
+        "yil": 1997,
+        "url": "https://doi.org/10.1016/s0002-9343(97)00250-7",
+        "tur": "makale"
+      },
+      {
+        "ad": "Holland-Bill L, Christiansen CF, Heide-Jørgensen U, et al. Hyponatremia and mortality risk: a Danish cohort study of 279 508 acutely hospitalized patients. Eur J Endocrinol 2015;173(1):71–81",
+        "yil": 2015,
+        "url": "https://doi.org/10.1530/EJE-15-0111",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hoorn EJ, Rivadeneira F, van Meurs JB, et al. Mild hyponatremia as a risk factor for fractures: the Rotterdam Study. J Bone Miner Res 2011;26(8):1822–1828",
+        "yil": 2011,
+        "url": "https://doi.org/10.1002/jbmr.380",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hoorn EJ, Zietse R. Diagnosis and Treatment of Hyponatremia: Compilation of the Guidelines. J Am Soc Nephrol 2017;28(5):1340–1349",
+        "yil": 2017,
+        "url": "https://doi.org/10.1681/ASN.2016101139",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kamel KS, Ethier JH, Richardson RM, et al. Urine electrolytes and osmolality: when and how to use them. Am J Nephrol 1990;10(2):89–102",
+        "yil": 1990,
+        "url": "https://doi.org/10.1159/000168062",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kamoi K. Syndrome of inappropriate antidiuresis without involving inappropriate secretion of vasopressin in an elderly woman: effect of intravenous administration of the nonpeptide vasopressin V2 receptor antagonist OPC-31260. Nephron 1997;76(1):111–115",
+        "yil": 1997,
+        "url": "https://doi.org/10.1159/000190149",
+        "tur": "makale"
+      },
+      {
+        "ad": "Leaf A, Bartter FC, Santos RF, et al. Evidence in man that urinary electrolyte loss induced by pitressin is a function of water retention. J Clin Invest 1953;32(9):868–878",
+        "yil": 1953,
+        "url": "https://doi.org/10.1172/JCI102805",
+        "tur": "makale"
+      },
+      {
+        "ad": "List AF, Hainsworth JD, Davis BW, et al. The syndrome of inappropriate secretion of antidiuretic hormone (SIADH) in small-cell lung cancer. J Clin Oncol 1986;4(8):1191–1198",
+        "yil": 1986,
+        "url": "https://doi.org/10.1200/JCO.1986.4.8.1191",
+        "tur": "makale"
+      },
+      {
+        "ad": "Maurer LH, O'Donnell JF, Kennedy S, et al. Human neurophysins in carcinoma of the lung: relation to histology, disease stage, response rate, survival, and syndrome of inappropriate antidiuretic hormone secretion. Cancer Treat Rep 1983;67(11):971–976",
+        "yil": 1983,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6315232/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nervo A, D'Angelo V, Rosso D, et al. Urea in cancer patients with chronic SIAD-induced hyponatremia: Old drug, new evidence. Clin Endocrinol (Oxf) 2019;90(6):842–848",
+        "yil": 2019,
+        "url": "https://doi.org/10.1111/cen.13966",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nigro N, Winzeler B, Suter-Widmer I, et al. Evaluation of copeptin and commonly used laboratory parameters for the differential diagnosis of profound hyponatraemia in hospitalized patients: 'The Co-MED Study'. Clin Endocrinol (Oxf) 2017;86(3):456–462",
+        "yil": 2017,
+        "url": "https://doi.org/10.1111/cen.13243",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ochiai H, Uenishi E. Early Relowering of Serum Sodium Concentration Overcomes Disturbances in Consciousness during Hyponatremia Overcorrection and Prevents Osmotic Demyelination Syndrome. Intern Med 2018;57(16):2353–2357",
+        "yil": 2018,
+        "url": "https://doi.org/10.2169/internalmedicine.0299-17",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ramos E, Barrio E, de Miguel P, et al. Initiation of tolvaptan therapy for mild/moderate chronic SIADH-induced hyponatremia in a day-ward (kongre özeti). Endocrine Abstracts 2018;56:P754",
+        "yil": 2018,
+        "url": "https://doi.org/10.1530/endoabs.56.p754",
+        "tur": "makale"
+      },
+      {
+        "ad": "Refardt J, Imber C, Nobbenhuis R, et al. Treatment Effect of the SGLT2 Inhibitor Empagliflozin on Chronic Syndrome of Inappropriate Antidiuresis: Results of a Randomized, Double-Blind, Placebo-Controlled, Crossover Trial. J Am Soc Nephrol 2023;34(2):322–332",
+        "yil": 2023,
+        "url": "https://doi.org/10.1681/ASN.2022050623",
+        "tur": "makale"
+      },
+      {
+        "ad": "Refardt J, Imber C, Sailer CO, et al. A Randomized Trial of Empagliflozin to Increase Plasma Sodium Levels in Patients with the Syndrome of Inappropriate Antidiuresis. J Am Soc Nephrol 2020;31(3):615–624",
+        "yil": 2020,
+        "url": "https://doi.org/10.1681/ASN.2019090944",
+        "tur": "makale"
+      },
+      {
+        "ad": "Renneboog B, Musch W, Vandemergel X, et al. Mild chronic hyponatremia is associated with falls, unsteadiness, and attention deficits. Am J Med 2006;119(1):71.e1–8",
+        "yil": 2006,
+        "url": "https://doi.org/10.1016/j.amjmed.2005.09.026",
+        "tur": "makale"
+      },
+      {
+        "ad": "Robertson GL. Regulation of arginine vasopressin in the syndrome of inappropriate antidiuresis. Am J Med 2006;119(7 Suppl 1):S36–42",
+        "yil": 2006,
+        "url": "https://doi.org/10.1016/j.amjmed.2006.05.006",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rondon-Berrios H, Sterns RH. Hypertonic Saline for Hyponatremia: Meeting Goals and Avoiding Harm. Am J Kidney Dis 2022;79(6):890–896",
+        "yil": 2022,
+        "url": "https://doi.org/10.1053/j.ajkd.2021.07.020",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rose BD, Post TW. Clinical Physiology of Acid-Base and Electrolyte Disorders. 5. baskı. McGraw-Hill; 2001",
+        "yil": 2001,
+        "url": "https://openlibrary.org/isbn/0071346821",
+        "tur": "kitap"
+      },
+      {
+        "ad": "Rose BD. New approach to disturbances in the plasma sodium concentration. Am J Med 1986;81(6):1033–1040",
+        "yil": 1986,
+        "url": "https://doi.org/10.1016/0002-9343(86)90401-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Runkle I, Villabona C, Navarro A, et al. Treatment of hyponatremia induced by the syndrome of inappropriate antidiuretic hormone secretion: a multidisciplinary Spanish algorithm. Nefrologia 2014;34(4):439–450",
+        "yil": 2014,
+        "url": "https://doi.org/10.3265/Nefrologia.pre2014.Apr.12220",
+        "tur": "makale"
+      },
+      {
+        "ad": "Savelberg ABMC, Hoorn EJ, Refardt JC. Management of Chronic Hyponatremia in the Outpatient Setting. Am J Kidney Dis 2026;87(1):87–92",
+        "yil": 2026,
+        "url": "https://doi.org/10.1053/j.ajkd.2025.06.024",
+        "tur": "makale"
+      },
+      {
+        "ad": "Schrier RW, Gross P, Gheorghiade M, et al. Tolvaptan, a selective oral vasopressin V2-receptor antagonist, for hyponatremia. N Engl J Med 2006;355(20):2099–2112",
+        "yil": 2006,
+        "url": "https://doi.org/10.1056/NEJMoa065181",
+        "tur": "makale"
+      },
+      {
+        "ad": "Schwartz WB, Bennett W, Curelop S, et al. A syndrome of renal sodium loss and hyponatremia probably resulting from inappropriate secretion of antidiuretic hormone. Am J Med 1957;23(4):529–542",
+        "yil": 1957,
+        "url": "https://doi.org/10.1016/0002-9343(57)90224-3",
+        "tur": "makale"
+      },
+      {
+        "ad": "Siegel AJ, Verbalis JG, Clement S, et al. Hyponatremia in marathon runners due to inappropriate arginine vasopressin secretion. Am J Med 2007;120(5):461.e11–7",
+        "yil": 2007,
+        "url": "https://doi.org/10.1016/j.amjmed.2006.10.027",
+        "tur": "makale"
+      },
+      {
+        "ad": "Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170(3):G1–47",
+        "yil": 2014,
+        "url": "https://doi.org/10.1530/EJE-13-1020",
+        "tur": "makale"
+      },
+      {
+        "ad": "Steele A, Gowrishankar M, Abrahamson S, et al. Postoperative hyponatremia despite near-isotonic saline infusion: a phenomenon of desalination. Ann Intern Med 1997;126(1):20–25",
+        "yil": 1997,
+        "url": "https://doi.org/10.7326/0003-4819-126-1-199701010-00003",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sterns RH, Rondon-Berrios H, Adrogué HJ, et al. Treatment Guidelines for Hyponatremia: Stay the Course. Clin J Am Soc Nephrol 2024;19(1):129–135",
+        "yil": 2024,
+        "url": "https://doi.org/10.2215/CJN.0000000000000244",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sterns RH, Silver SM, Hix JK. Urea for hyponatremia? Kidney Int 2015;87(2):268–270",
+        "yil": 2015,
+        "url": "https://doi.org/10.1038/ki.2014.320",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sterns RH, Silver SM. Cerebral salt wasting versus SIADH: what difference? J Am Soc Nephrol 2008;19(2):194–196",
+        "yil": 2008,
+        "url": "https://doi.org/10.1681/ASN.2007101118",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sterns RH. Disorders of plasma sodium: causes, consequences, and correction. N Engl J Med 2015;372(1):55–65",
+        "yil": 2015,
+        "url": "https://doi.org/10.1056/NEJMra1404489",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tang WW, Kaptein EM, Feinstein EI, et al. Hyponatremia in hospitalized patients with the acquired immunodeficiency syndrome (AIDS) and the AIDS-related complex. Am J Med 1993;94(2):169–174",
+        "yil": 1993,
+        "url": "https://doi.org/10.1016/0002-9343(93)90179-s",
+        "tur": "makale"
+      },
+      {
+        "ad": "Turchin A, Seifter JL, Seely EW. Clinical problem-solving. Mind the gap. N Engl J Med 2003;349(15):1465–1469",
+        "yil": 2003,
+        "url": "https://doi.org/10.1056/NEJMcps031078",
+        "tur": "makale"
+      },
+      {
+        "ad": "Vandergheynst F, Brachet C, Heinrichs C, et al. Long-term treatment of hyponatremic patients with nephrogenic syndrome of inappropriate antidiuresis: personal experience and review of published case reports. Nephron Clin Pract 2012;120(3):c168–172",
+        "yil": 2012,
+        "url": "https://doi.org/10.1159/000338539",
+        "tur": "makale"
+      },
+      {
+        "ad": "Verbalis JG, Barsony J, Sugimura Y, et al. Hyponatremia-induced osteoporosis. J Bone Miner Res 2010;25(3):554–563",
+        "yil": 2010,
+        "url": "https://doi.org/10.1359/jbmr.090827",
+        "tur": "makale"
+      },
+      {
+        "ad": "Verbalis JG, Goldsmith SR, Greenberg A, et al. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations. Am J Med 2013;126(10 Suppl 1):S1–42",
+        "yil": 2013,
+        "url": "https://doi.org/10.1016/j.amjmed.2013.07.006",
+        "tur": "makale"
+      },
+      {
+        "ad": "Verbalis JG, Greenberg A, Burst V, et al. Diagnosing and Treating the Syndrome of Inappropriate Antidiuretic Hormone Secretion. Am J Med 2016;129(5):537.e9–537.e23",
+        "yil": 2016,
+        "url": "https://doi.org/10.1016/j.amjmed.2015.11.005",
+        "tur": "makale"
+      },
+      {
+        "ad": "Verbalis JG, Grossman A, Höybye C, et al. Review and analysis of differing regulatory indications and expert panel guidelines for the treatment of hyponatremia. Curr Med Res Opin 2014;30(7):1201–1207",
+        "yil": 2014,
+        "url": "https://doi.org/10.1185/03007995.2014.920314",
+        "tur": "makale"
+      },
+      {
+        "ad": "Verbalis JG. Pathogenesis of hyponatremia in an experimental model of the syndrome of inappropriate antidiuresis. Am J Physiol 1994;267(6 Pt 2):R1617–1625",
+        "yil": 1994,
+        "url": "https://doi.org/10.1152/ajpregu.1994.267.6.R1617",
+        "tur": "makale"
+      },
+      {
+        "ad": "Waikar SS, Mount DB, Curhan GC. Mortality after hospitalization with mild, moderate, and severe hyponatremia. Am J Med 2009;122(9):857–865",
+        "yil": 2009,
+        "url": "https://doi.org/10.1016/j.amjmed.2009.01.027",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wilkinson TJ, Begg EJ, Winter AC, et al. Incidence and risk factors for hyponatraemia following treatment with fluoxetine or paroxetine in elderly people. Br J Clin Pharmacol 1999;47(2):211–217",
+        "yil": 1999,
+        "url": "https://doi.org/10.1046/j.1365-2125.1999.00872.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Woo CH, Rao VA, Sheridan W, et al. Performance characteristics of a sliding-scale hypertonic saline infusion protocol for the treatment of acute neurologic hyponatremia. Neurocrit Care 2009;11(2):228–234",
+        "yil": 2009,
+        "url": "https://doi.org/10.1007/s12028-009-9238-4",
+        "tur": "makale"
+      },
+      {
+        "ad": "Zerbe R, Stropes L, Robertson G. Vasopressin function in the syndrome of inappropriate antidiuresis. Annu Rev Med 1980;31:315–327",
+        "yil": 1980,
+        "url": "https://doi.org/10.1146/annurev.me.31.020180.001531",
+        "tur": "makale"
+      },
       {
         "ad": "Barajas Galindo DE, Ruiz-Sánchez JG, Fernández Martínez A, et al. Consensus document on the management of hyponatraemia of the Acqua Group of the Spanish Society of Endocrinology and Nutrition. Endocrinol Diabetes Nutr 2023;70:7–26",
         "yil": 2023,
@@ -57,51 +453,51 @@
   "sections": [
     {
       "heading": "🔬 Uzman Özeti",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD, renal yetmezlik, adrenal yetmezlik ya da tanınmış bir ozmotik veya ozmotik olmayan uyarı yokken AVP'nin baskılanamamasıdır ve övolemik hiponatreminin en sık nedenidir (Wernicke ve ark. 2024). Başlangıçta Schwartz ve Bartter'in tanımladığı 'uygunsuz ADH salgısı' (SIADH) adı, AVP olmadan toplayıcı kanalın su geçirgenliğini artıran ilaç ve genetik etkenler bulununca SIAD'e dönüştü (Wernicke ve ark. 2024).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD bir dışlama tanısıdır ve sık yanlış konur; acil serviste tanıyı hemen koymak çoğu kez mümkün değildir, ama orada toplanan veriler sonradan sınıflamaya yarar (Wernicke ve ark. 2024). Kronik SIAD'e bağlı hiponatremi yalnız biyokimyasal bir bulgu değildir; yürüme bozukluğu, düşme, bilişsel bozulma, osteoporoz ve artmış ölümle ilişkilidir (Kamran ve Mohammad 2026).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Hiponatremi serum sodyumunun 135 mmol/L altına düşmesidir; yatan hastaların %19'unu, ayaktan izlenenlerin %7'sini etkiler (Acqua 2023).</li><li>Tanının çekirdeği: etkin plazma osmolalitesi 275 altı, idrar osmolalitesi 100 üstü, klinik övolemi, yüksek idrar sodyumu ve öbür nedenlerin dışlanması (Williams 2025).</li><li>Ağır belirtide tedavi %3 salin bolusudur; kronik SIAD'de temel tedavi sıvı kısıtlaması, gerekirse tuz, kıvrım diüretiği, üre ya da vaptandır (UpToDate, Sterns tedavi).</li><li>Kronik hiponatremi riskli hastada 24 saatte 8 mEq/L'den hızlı düzeltilmez; aşırı düzeltme ozmotik demiyelinizasyon sendromu (ODS) yapar (UpToDate, Sterns tedavi).</li></ul>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD, renal yetmezlik, adrenal yetmezlik ya da tanınmış bir ozmotik veya ozmotik olmayan uyarı yokken AVP'nin baskılanamamasıdır ve övolemik hiponatreminin en sık nedenidir (Wernicke ve ark. 2024). Başlangıçta Schwartz ve Bartter'in tanımladığı 'uygunsuz ADH salgısı' (SIADH) adı, AVP olmadan toplayıcı kanalın su geçirgenliğini artıran ilaç ve genetik etkenler bulununca SIAD'e dönüştü (Schwartz 1957; Wernicke ve ark. 2024).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD bir dışlama tanısıdır ve sık yanlış konur; acil serviste tanıyı hemen koymak çoğu kez mümkün değildir, ama orada toplanan veriler sonradan sınıflamaya yarar (Greenberg 2015; Wernicke ve ark. 2024). Kronik SIAD'e bağlı hiponatremi yalnız biyokimyasal bir bulgu değildir; yürüme bozukluğu, düşme, bilişsel bozulma, osteoporoz ve artmış ölümle ilişkilidir (Renneboog 2006; Verbalis 2010; Waikar 2009).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Hiponatremi serum sodyumunun 135 mmol/L altına düşmesidir; yatan hastaların %19'unu, ayaktan izlenenlerin %7'sini etkiler (Waikar 2009; Hawkins 2003; Acqua 2023).</li><li>Tanının çekirdeği: etkin plazma osmolalitesi 275 altı, idrar osmolalitesi 100 üstü, klinik övolemi, yüksek idrar sodyumu ve öbür nedenlerin dışlanması (Bartter 1967; Williams 2025).</li><li>Ağır belirtide tedavi %3 salin bolusudur; kronik SIAD'de temel tedavi sıvı kısıtlaması, gerekirse tuz, kıvrım diüretiği, üre ya da vaptandır (UpToDate, Sterns tedavi).</li><li>Kronik hiponatremi riskli hastada 24 saatte 8 mEq/L'den hızlı düzeltilmez; aşırı düzeltme ozmotik demiyelinizasyon sendromu (ODS) yapar (Verbalis 2013; Sterns 2024).</li></ul>"
     },
     {
       "heading": "1. Patogenez: Su Tutulumu ve İkincil Solüt Kaybı",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD'de serum sodyumundaki düşüşün neredeyse tamamı su tutulumu ile ikincil solüt (sodyum ve potasyum) kaybının toplamından gelir (UpToDate, Sterns tedavi). Önce AVP'ye bağlı su tutulumu hiponatremiyi başlatır; ardından hacim artışı natriüretik mekanizmaları uyarır ve sodyum ile su kaybıyla övolemiye yakın bir dengeye dönülür (UpToDate, Sterns tedavi).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Kronik SIAD'de sodyum kaybı su tutulumundan daha belirgindir (UpToDate, Sterns tedavi).</li><li>Aldosteron ve natriüretik peptid düzenlemesi bozulmadığı için hasta, kusma, ishal ya da diüretik gibi ikinci bir tuz kaybı olmadıkça övolemiktir (UpToDate, Sterns tedavi).</li><li>Potasyum da sodyum kadar ozmotik etkindir; hücrelerin hacim düzenleme yanıtıyla kaybedilen potasyum hiponatremiye katkı yapar (UpToDate, Sterns tedavi).</li><li>Natriürez AVP'nin kendisinden değil, su tutulumunun yarattığı hacim genişlemesinden kaynaklanır (Williams 2025).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Diyet proteini düşük olan SIAD hastası az sıvıyla bile hiponatremiye girer ve sıvı kısıtlamasına zor yanıt verir; her 10 g protein yaklaşık 50 mOsm üre sağlar (UpToDate, Sterns tedavi). Batı tipi diyette sodyum ve potasyum tuzları 400-600, protein 300-500 mOsm solüt verir (UpToDate, Sterns tedavi).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD'de AVP'yi 1 pg/mL altına baskılayamayan hasta standart solüt yükünde günde 2-4 L'den fazla idrar çıkaramaz; ozmotik susama da baskılanmadığından alım bunu aşınca dilüsyonel hiponatremi gelişir (Williams 2025).</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-patogenez-zinciri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-patogenez-zinciri.svg\" width=\"640\" height=\"430\" loading=\"lazy\" alt=\"Akış şeması. Baskılanamayan AVP V2 üzerinden su tutar ve sodyum düşer; hacim genişlemesi natriürezi uyarır, sodyum ve potasyum kaybıyla övolemiye yakın denge kurulur. Alt kutu: su atılımı solüt yüküne bağlıdır, düşük proteinli diyet hiponatremiyi kolaylaştırır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. SIAD'de hiponatreminin iki adımı: su tutulumu ve ikincil sodyum-potasyum kaybı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD'de serum sodyumundaki düşüşün neredeyse tamamı su tutulumu ile ikincil solüt (sodyum ve potasyum) kaybının toplamından gelir (Cooke 1979; Verbalis 1994). Önce AVP'ye bağlı su tutulumu hiponatremiyi başlatır; ardından hacim artışı natriüretik mekanizmaları uyarır ve sodyum ile su kaybıyla övolemiye yakın bir dengeye dönülür (Verbalis 1994; Adrogué 2000).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Kronik SIAD'de sodyum kaybı su tutulumundan daha belirgindir (Verbalis 1994).</li><li>Aldosteron ve natriüretik peptid düzenlemesi bozulmadığı için hasta, kusma, ishal ya da diüretik gibi ikinci bir tuz kaybı olmadıkça övolemiktir (UpToDate, Sterns tedavi).</li><li>Potasyum da sodyum kadar ozmotik etkindir; hücrelerin hacim düzenleme yanıtıyla kaybedilen potasyum hiponatremiye katkı yapar (Verbalis 1994).</li><li>Natriürez AVP'nin kendisinden değil, su tutulumunun yarattığı hacim genişlemesinden kaynaklanır (Leaf 1953).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Diyet proteini düşük olan SIAD hastası az sıvıyla bile hiponatremiye girer ve sıvı kısıtlamasına zor yanıt verir; her 10 g protein yaklaşık 50 mOsm üre sağlar (UpToDate, Sterns tedavi). Batı tipi diyette sodyum ve potasyum tuzları 400-600, protein 300-500 mOsm solüt verir (UpToDate, Sterns tedavi).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">SIAD'de AVP'yi 1 pg/mL altına baskılayamayan hasta standart solüt yükünde günde 2-4 L'den fazla idrar çıkaramaz; ozmotik susama da baskılanmadığından alım bunu aşınca dilüsyonel hiponatremi gelişir (Williams 2025).</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-patogenez-zinciri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-patogenez-zinciri.svg\" width=\"640\" height=\"430\" loading=\"lazy\" alt=\"Akış şeması. Baskılanamayan AVP V2 üzerinden su tutar ve sodyum düşer; hacim genişlemesi natriürezi uyarır, sodyum ve potasyum kaybıyla övolemiye yakın denge kurulur. Alt kutu: su atılımı solüt yüküne bağlıdır, düşük proteinli diyet hiponatremiyi kolaylaştırır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. SIAD'de hiponatreminin iki adımı: su tutulumu ve ikincil sodyum-potasyum kaybı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Tanı Ölçütleri (Schwartz-Bartter)",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Williams SIAD tanısını hâlâ özgün Schwartz-Bartter ölçütlerine dayandırır ve AVP'yi ikincil yollarla uyaran durumların açıkça dışlanmasını ister; aksi halde tanım klinik değerini yitirir (Williams 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"SIAD tanı ölçütleri\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ölçüt</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Williams 2025</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Acqua 2023</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipoozmolalite</td><td class=\"border border-slate-200 p-2 align-top\">Etkin plazma osmolalitesi 275 mOsm/kg altı</td><td class=\"border border-slate-200 p-2 align-top\">Etkin plazma osmolalitesi 275 mOsm/kg altı</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İdrar</td><td class=\"border border-slate-200 p-2 align-top\">En düşük dilüsyonda değil: idrar osmolalitesi 100 üstü; plazmadan yüksek olması gerekmez</td><td class=\"border border-slate-200 p-2 align-top\">Böbrek işlevi korunmuşken idrar osmolalitesi 100 üstü</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hacim</td><td class=\"border border-slate-200 p-2 align-top\">Klinik övolemi: ortostaz, taşikardi, kuru mukoza ya da ödem, asit yok</td><td class=\"border border-slate-200 p-2 align-top\">Övolemik durum</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İdrar sodyumu</td><td class=\"border border-slate-200 p-2 align-top\">Normal tuz ve su alımında yüksek; düşük olması tanıyı dışlamaz</td><td class=\"border border-slate-200 p-2 align-top\">Yeterli tuz ve su alımında 30 mmol/L üstü</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Dışlama</td><td class=\"border border-slate-200 p-2 align-top\">Hipotiroidi, hipokortizolizm, diüretik</td><td class=\"border border-slate-200 p-2 align-top\">Diüretik, hipokortizolizm, hipotiroidi, bulantı-kusma ve ağrı gibi fizyolojik uyarılar</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Destekleyici bulgu: hiponatremik SIAD hastasında ürik asit genellikle 4 mg/dL altındadır, çünkü hacim genişlemesi ve V1 etkisi ürik asit klirensini artırır (Williams 2025).</li><li>Su yükleme testi ancak hafif hipoozmolalitede yardımcıdır; plazma osmolalitesi zaten 275 altındaysa yeni bilgi vermez (Williams 2025).</li><li>SIAD hastalarının %10-20'sinde AVP ya da kopeptin ölçülebilir düzeyde yüksek değildir; hipovolemide de yükseldiklerinden tanıda genellikle yardımcı olmazlar (Williams 2025).</li><li>Acil serviste doğrudan AVP ölçümü teorik olarak yararlı olabilir ama pratikte sınırlıdır (Wernicke ve ark. 2024).</li></ul>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Williams SIAD tanısını hâlâ özgün Schwartz-Bartter ölçütlerine dayandırır ve AVP'yi ikincil yollarla uyaran durumların açıkça dışlanmasını ister; aksi halde tanım klinik değerini yitirir (Bartter 1967; Williams 2025).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"SIAD tanı ölçütleri\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ölçüt</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Williams 2025</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Acqua 2023</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipoozmolalite</td><td class=\"border border-slate-200 p-2 align-top\">Etkin plazma osmolalitesi 275 mOsm/kg altı</td><td class=\"border border-slate-200 p-2 align-top\">Etkin plazma osmolalitesi 275 mOsm/kg altı</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İdrar</td><td class=\"border border-slate-200 p-2 align-top\">En düşük dilüsyonda değil: idrar osmolalitesi 100 üstü; plazmadan yüksek olması gerekmez</td><td class=\"border border-slate-200 p-2 align-top\">Böbrek işlevi korunmuşken idrar osmolalitesi 100 üstü</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hacim</td><td class=\"border border-slate-200 p-2 align-top\">Klinik övolemi: ortostaz, taşikardi, kuru mukoza ya da ödem, asit yok</td><td class=\"border border-slate-200 p-2 align-top\">Övolemik durum</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İdrar sodyumu</td><td class=\"border border-slate-200 p-2 align-top\">Normal tuz ve su alımında yüksek; düşük olması tanıyı dışlamaz</td><td class=\"border border-slate-200 p-2 align-top\">Yeterli tuz ve su alımında 30 mmol/L üstü</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Dışlama</td><td class=\"border border-slate-200 p-2 align-top\">Hipotiroidi, hipokortizolizm, diüretik</td><td class=\"border border-slate-200 p-2 align-top\">Diüretik, hipokortizolizm, hipotiroidi, bulantı-kusma ve ağrı gibi fizyolojik uyarılar</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Destekleyici bulgu: hiponatremik SIAD hastasında ürik asit genellikle 4 mg/dL altındadır, çünkü hacim genişlemesi ve V1 etkisi ürik asit klirensini artırır (Beck 1979; Decaux 1996).</li><li>Su yükleme testi ancak hafif hipoozmolalitede yardımcıdır; plazma osmolalitesi zaten 275 altındaysa yeni bilgi vermez (Williams 2025).</li><li>SIAD hastalarının %10-20'sinde AVP ya da kopeptin ölçülebilir düzeyde yüksek değildir; hipovolemide de yükseldiklerinden tanıda genellikle yardımcı olmazlar (Zerbe 1980; Nigro 2017).</li><li>Acil serviste doğrudan AVP ölçümü teorik olarak yararlı olabilir ama pratikte sınırlıdır (Wernicke ve ark. 2024).</li></ul>"
     },
     {
       "heading": "3. Tanısal Yaklaşım ve Ayırıcı Tanı",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Acqua uzlaşısı hiponatremi tanısını her değerlendirmede tekrarlanan dört adıma indirir: gerçek sodyumu doğrula, ağırlığı evrele, hacmi sınıfla, yatkınlaştırıcı ve ağırlaştırıcı etkenleri bul (Acqua 2023).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Hiperglisemide Acqua glukozun 100 mg/dL üstündeki her 100 mg/dL'si için sodyuma 1,6 mmol/L ekler; glukoz 400 üstündeyse ekleme 100 mg/dL başına 4 mmol/L olur (Acqua 2023).</li><li>UpToDate (Sterns) daha basit bir oran önerir: glukozun her 100 mg/dL artışında sodyum yaklaşık 2 mEq/L düşer (UpToDate, Sterns tanı).</li><li>Lipemik serum, ağır tıkanma sarılığı ya da plazma hücre diskrazisinde psödohiponatremi olabilir; doğrudan iyon seçici elektrot (kan gazı cihazı) bu yanılgıya düşmez ve plazma osmolalitesi normaldir (UpToDate, Sterns tanı).</li><li>Mannitol, gliserol, damar içi immünglobülin ya da yoğun yıkama sıvısı kullanılan cerrahide izotonik veya hipertonik hiponatremi olabilir; plazma osmolalitesini ölçmek yardımcıdır (UpToDate, Sterns tanı).</li><li>Ağır böbrek yetmezliği ve tiyazid kullanımı hipotonik hiponatreminin önemli nedenleridir ve ayrı dallarda değerlendirilir (UpToDate, Sterns tanı).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ödemsiz ve övolemik görünen hipotonik hiponatremili hastaların çoğu SIAD'dir; ama gerçek hacim kaybı, primer polidipsi, malnütrisyon, glukokortikoid eksikliği ve ağır hipotiroidi de bu tabloyu verebilir (UpToDate, Sterns tanı). Bu yüzden idrar sodyumu ve osmolalitesiyle birlikte kortizol ve TSH ölçülür (UpToDate, Sterns tanı).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Ödemsiz 58 hastalık çalışmada ortalama idrar sodyumu hipovolemide 18, SIAD'de 72 mEq/L idi; klinik hacim değerlendirmesi ise hastaların yalnız %48'ini doğru sınıfladı (UpToDate, Sterns tanı).</li><li>UpToDate hacim durumunu ayırmak için FENa kullanmaz; normal GFR'de SIAD hastasında da FENa genellikle %1 altındadır (UpToDate, Sterns tanı).</li><li>Acqua'ya göre ADH'ye bağlı hiponatremide idrar osmolalitesi genellikle plazmadan yüksektir; ADH'den bağımsızsa beklenen değer 100 altıdır, 100 ile plazma arasında çift etken düşünülür (Acqua 2023).</li><li>Düşük idrar sodyumu (25 altı) ile düşük idrar osmolalitesi (100 altı) birlikteyse primer polidipsi, bira potomanisi ya da 'çay ve tost' beslenmesi düşünülür (UpToDate, Sterns tanı).</li><li>Diüretik alan ve idrar sodyumu 30 mmol/L üstündeki hastada diüretik her zaman katkı yapan etken sayılmalı ve hemen kesilmelidir (Wernicke ve ark. 2024).</li></ul><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Tiyazid mi, SIAD mı?</h4><p class=\"text-[11px] text-amber-900 leading-relaxed\">Tiyazide bağlı hiponatremi de övolemi, düşük ürik asit ve düşük üre ile SIAD'i taklit eder; ürik asit fraksiyonel atılımı daha büyük çalışmada iki grubu ayırmadı (%16,1'e karşı %14,6) (UpToDate, Sterns tanı). Kesin ayrım ancak ilaç kesilince sodyumun düzelmesiyle yapılır ve tam düzelme bir hafta ya da daha uzun sürebilir (UpToDate, Sterns tanı).</p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Acqua uzlaşısı hiponatremi tanısını her değerlendirmede tekrarlanan dört adıma indirir: gerçek sodyumu doğrula, ağırlığı evrele, hacmi sınıfla, yatkınlaştırıcı ve ağırlaştırıcı etkenleri bul (Acqua 2023).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Hiperglisemide Acqua glukozun 100 mg/dL üstündeki her 100 mg/dL'si için sodyuma 1,6 mmol/L ekler; glukoz 400 üstündeyse ekleme 100 mg/dL başına 4 mmol/L olur (Hillier 1999; Acqua 2023).</li><li>UpToDate (Sterns) daha basit bir oran önerir: glukozun her 100 mg/dL artışında sodyum yaklaşık 2 mEq/L düşer (UpToDate, Sterns tanı).</li><li>Lipemik serum, ağır tıkanma sarılığı ya da plazma hücre diskrazisinde psödohiponatremi olabilir; doğrudan iyon seçici elektrot (kan gazı cihazı) bu yanılgıya düşmez ve plazma osmolalitesi normaldir (Turchin 2003; UpToDate, Sterns tanı).</li><li>Mannitol, gliserol, damar içi immünglobülin ya da yoğun yıkama sıvısı kullanılan cerrahide izotonik veya hipertonik hiponatremi olabilir; plazma osmolalitesini ölçmek yardımcıdır (UpToDate, Sterns tanı).</li><li>Ağır böbrek yetmezliği ve tiyazid kullanımı hipotonik hiponatreminin önemli nedenleridir ve ayrı dallarda değerlendirilir (UpToDate, Sterns tanı).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ödemsiz ve övolemik görünen hipotonik hiponatremili hastaların çoğu SIAD'dir; ama gerçek hacim kaybı, primer polidipsi, malnütrisyon, glukokortikoid eksikliği ve ağır hipotiroidi de bu tabloyu verebilir (UpToDate, Sterns tanı). Bu yüzden idrar sodyumu ve osmolalitesiyle birlikte kortizol ve TSH ölçülür (UpToDate, Sterns tanı).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Ödemsiz 58 hastalık çalışmada ortalama idrar sodyumu hipovolemide 18, SIAD'de 72 mEq/L idi; klinik hacim değerlendirmesi ise hastaların yalnız %48'ini doğru sınıfladı (Chung 1987).</li><li>UpToDate hacim durumunu ayırmak için FENa kullanmaz; normal GFR'de SIAD hastasında da FENa genellikle %1 altındadır (UpToDate, Sterns tanı).</li><li>Acqua'ya göre ADH'ye bağlı hiponatremide idrar osmolalitesi genellikle plazmadan yüksektir; ADH'den bağımsızsa beklenen değer 100 altıdır, 100 ile plazma arasında çift etken düşünülür (Kamel 1990; Acqua 2023).</li><li>Düşük idrar sodyumu (25 altı) ile düşük idrar osmolalitesi (100 altı) birlikteyse primer polidipsi, bira potomanisi ya da 'çay ve tost' beslenmesi düşünülür (UpToDate, Sterns tanı).</li><li>Diüretik alan ve idrar sodyumu 30 mmol/L üstündeki hastada diüretik her zaman katkı yapan etken sayılmalı ve hemen kesilmelidir (Spasovski 2014).</li></ul><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Tiyazid mi, SIAD mı?</h4><p class=\"text-[11px] text-amber-900 leading-relaxed\">Tiyazide bağlı hiponatremi de övolemi, düşük ürik asit ve düşük üre ile SIAD'i taklit eder; ürik asit fraksiyonel atılımı daha büyük çalışmada iki grubu ayırmadı (%16,1'e karşı %14,6) (Bassi 2020). Kesin ayrım ancak ilaç kesilince sodyumun düzelmesiyle yapılır ve tam düzelme bir hafta ya da daha uzun sürebilir (UpToDate, Sterns tanı).</p></div>"
     },
     {
       "heading": "4. AVP Salgı Tipleri, Reset Ozmostat ve Gebelik",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipertonik salin infüzyonu sırasında ölçülen AVP, SIAD'de dört salgı tipi tanımladı; kopeptin aynı tipleri ve beşinci bir alt tipi gösterdi (Williams 2025).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Birinci tip rastgele AVP hipersekresyonu, ikinci tip baskılanamayan bazal salgı ama yukarıdaki değişikliklere normal yanıttır (Williams 2025).</li><li>Üçüncü tip yeniden ayarlanmış ozmostattır: AVP anormal derecede düşük bir eşikte salgılanır, göreli değişikliklere yanıtı normaldir (Williams 2025).</li><li>Dördüncü tipte klasik SIAD bulgularına karşın AVP düşük ya da ölçülemezdir; böbreğin düşük AVP'ye artmış duyarlılığı düşünülür (Williams 2025).</li><li>Beşinci kopeptin alt tipinde osmolalite arttıkça kopeptin doğrusal olarak azalır ('barostat reset') (Williams 2025).</li><li>Salgı tipleri ile SIAD'in nedenleri arasında bir ilişki bulunmamıştır (Williams 2025).</li><li>AVP ölçülemeyen çocuklarda V2 reseptörünü aktive eden mutasyon bulundu; bu tablo nefrojenik uygunsuz antidiürez sendromu adını alır ve geç yaşta da görülebilir (Williams 2025).</li></ul><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Yeniden ayarlanmış ozmostat</h4><p class=\"text-[11px] text-sky-900 leading-relaxed\">Sodyum alım ve su alımındaki değişikliklere karşın günlerce sabit kalan hafif hiponatremide (genellikle 125-135 mEq/L) düşünülür; 10-15 mL/kg su yükünün dört saatte %80'den fazlası atılırsa tanı desteklenir (UpToDate, Sterns tedavi). Eşik hem AVP hem susama için aşağı kaydığından sodyumu yükseltmek susamayı artırır, çoğu kez gereksiz ve etkisizdir; tedavi altta yatan hastalığa, örneğin tüberküloza yöneltilir (UpToDate, Sterns tedavi). Normal gebelikte de ozmostat yeniden ayarlanır ve sodyum yaklaşık 5 mEq/L düşer; tedavi gerekmez (UpToDate, Sterns tedavi).</p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hipertonik salin infüzyonu sırasında ölçülen AVP, SIAD'de dört salgı tipi tanımladı; kopeptin aynı tipleri ve beşinci bir alt tipi gösterdi (Zerbe 1980; Fenske 2014).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Birinci tip rastgele AVP hipersekresyonu, ikinci tip baskılanamayan bazal salgı ama yukarıdaki değişikliklere normal yanıttır (Zerbe 1980).</li><li>Üçüncü tip yeniden ayarlanmış ozmostattır: AVP anormal derecede düşük bir eşikte salgılanır, göreli değişikliklere yanıtı normaldir (Zerbe 1980).</li><li>Dördüncü tipte klasik SIAD bulgularına karşın AVP düşük ya da ölçülemezdir; böbreğin düşük AVP'ye artmış duyarlılığı düşünülür (Zerbe 1980; Kamoi 1997).</li><li>Beşinci kopeptin alt tipinde osmolalite arttıkça kopeptin doğrusal olarak azalır ('barostat reset') (Fenske 2014).</li><li>Salgı tipleri ile SIAD'in nedenleri arasında bir ilişki bulunmamıştır (Zerbe 1980).</li><li>AVP ölçülemeyen çocuklarda V2 reseptörünü aktive eden mutasyon bulundu; bu tablo nefrojenik uygunsuz antidiürez sendromu adını alır ve geç yaşta da görülebilir (Feldman 2005; Vandergheynst 2012).</li></ul><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Yeniden ayarlanmış ozmostat</h4><p class=\"text-[11px] text-sky-900 leading-relaxed\">Sodyum alım ve su alımındaki değişikliklere karşın günlerce sabit kalan hafif hiponatremide (genellikle 125-135 mEq/L) düşünülür; 10-15 mL/kg su yükünün dört saatte %80'den fazlası atılırsa tanı desteklenir (Rose 2001). Eşik hem AVP hem susama için aşağı kaydığından sodyumu yükseltmek susamayı artırır, çoğu kez gereksiz ve etkisizdir; tedavi altta yatan hastalığa, örneğin tüberküloza yöneltilir (Robertson 2006; Hill 1990; UpToDate, Sterns tedavi). Normal gebelikte de ozmostat yeniden ayarlanır ve sodyum yaklaşık 5 mEq/L düşer; tedavi gerekmez (UpToDate, Sterns tedavi).</p></div>"
     },
     {
       "heading": "5. Nedenler ve Sıklık",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"SIAD nedenleri\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Grup</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Örnekler</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tümörler</td><td class=\"border border-slate-200 p-2 align-top\">Bronkojenik (neredeyse hep küçük hücreli) karsinom, mezotelyoma, timoma; duodenum, pankreas, üreter-prostat, uterus, nazofarenks kanseri, lösemi (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Merkezi sinir sistemi</td><td class=\"border border-slate-200 p-2 align-top\">Tümör, apse, subdural hematom, ensefalit, menenjit, SLE, akut intermitan porfiri, Guillain-Barré, subaraknoid kanama, kafa travması, transsfenoidal cerrahi, hidrosefali (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İlaçlar</td><td class=\"border border-slate-200 p-2 align-top\">Nikotin, fenotiyazin, trisiklik; desmopressin, oksitosin, prostaglandin sentez inhibitörleri; ACE inhibitörü, karbamazepin, okskarbazepin, klorpropamid, klozapin, siklofosfamid, MDMA, omeprazol, SSRI, vinkristin (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Akciğer</td><td class=\"border border-slate-200 p-2 align-top\">Tüberküloz, pnömoni, aspergilloz, ampiyem, akut solunum yetmezliği, KOAH, pozitif basınçlı ventilasyon (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer</td><td class=\"border border-slate-200 p-2 align-top\">AIDS, uzun süreli zorlu egzersiz, yaşlılık, idiyopatik (Williams 2025)</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Küçük hücreli akciğer kanserinde hiponatremi %11'e, yaygın hastalıkta %33'e varır; açıklanamayan SIAD'li her erişkinde akciğer tümörü ayrıntılı araştırılmalıdır (Williams 2025).</li><li>Kanser hastanesi serisinde tüm malignitelerde hiponatremi %3,7 idi ve bunun yaklaşık üçte biri SIAD'e bağlıydı (Williams 2025).</li><li>SSRI'ya bağlı hiponatremi neredeyse yalnız yaşlıda bildirilir; küçük serilerde %22-28, büyük serilerde yaklaşık 200'de 1 (Williams 2025).</li><li>Akciğer hastalığına bağlı SIAD'de akciğer bulgusu belirgindir ve uygunsuz antidiürez çoğu kez solunum yetmezliği dönemiyle sınırlıdır (Williams 2025).</li><li>HIV'li hiponatremik hastaların %12-68'i SIAD ölçütlerini karşılar (Williams 2025).</li><li>Ardışık 50 yaşlı SIAD hastasının %60'ında ayrıntılı incelemeye karşın neden bulunamadı; olağan değerlendirme bir şey düşündürmüyorsa kapsamlı tetkik gerekmeyebilir (Williams 2025).</li><li>Hipofiz cerrahisinden sonraki SIAD tipik olarak 7-10. günde ortaya çıkar ve çoğunlukla geçicidir; yatan hastada günlük sodyum izlemi yararlıdır (Wernicke ve ark. 2024).</li><li>Bulantı hem AVP salgısını uyarır hem hiponatreminin sonucudur; bu yüzden antiemetik tedavi hiponatremi tedavisinin parçasıdır (Wernicke ve ark. 2024).</li></ul><div class=\"bg-violet-50 border border-violet-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-violet-900 text-[11px] uppercase mb-2\">Serebral tuz kaybı mı, SIAD mı?</h4><p class=\"text-[11px] text-violet-900 leading-relaxed\">Subaraknoid kanamadaki hiponatremi çoğunlukla SIAD'dir ve sık sık yanlışlıkla serebral tuz kaybı diye adlandırılır; serebral tuz kaybını yalnız düşük olmayan idrar sodyumuna karşın açık hacim kaybı bulguları düşündürür (UpToDate, Sterns tedavi). Subaraknoid kanamada sıvı kısıtlaması vazospazmı kolaylaştırabileceğinden %3 salin tercih edilir; önerilen başlangıç 20 mL/saat, sodyum altı saatte bir (UpToDate, Sterns tedavi).</p></div>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"SIAD nedenleri\" tabindex=\"0\"><table class=\"w-full min-w-[760px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Grup</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Örnekler</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tümörler</td><td class=\"border border-slate-200 p-2 align-top\">Bronkojenik (neredeyse hep küçük hücreli) karsinom, mezotelyoma, timoma; duodenum, pankreas, üreter-prostat, uterus, nazofarenks kanseri, lösemi (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Merkezi sinir sistemi</td><td class=\"border border-slate-200 p-2 align-top\">Tümör, apse, subdural hematom, ensefalit, menenjit, SLE, akut intermitan porfiri, Guillain-Barré, subaraknoid kanama, kafa travması, transsfenoidal cerrahi, hidrosefali (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İlaçlar</td><td class=\"border border-slate-200 p-2 align-top\">Nikotin, fenotiyazin, trisiklik; desmopressin, oksitosin, prostaglandin sentez inhibitörleri; ACE inhibitörü, karbamazepin, okskarbazepin, klorpropamid, klozapin, siklofosfamid, MDMA, omeprazol, SSRI, vinkristin (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Akciğer</td><td class=\"border border-slate-200 p-2 align-top\">Tüberküloz, pnömoni, aspergilloz, ampiyem, akut solunum yetmezliği, KOAH, pozitif basınçlı ventilasyon (Williams 2025)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer</td><td class=\"border border-slate-200 p-2 align-top\">AIDS, uzun süreli zorlu egzersiz, yaşlılık, idiyopatik (Williams 2025)</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Küçük hücreli akciğer kanserinde hiponatremi %11'e, yaygın hastalıkta %33'e varır; açıklanamayan SIAD'li her erişkinde akciğer tümörü ayrıntılı araştırılmalıdır (List 1986; Maurer 1983; Williams 2025).</li><li>Kanser hastanesi serisinde tüm malignitelerde hiponatremi %3,7 idi ve bunun yaklaşık üçte biri SIAD'e bağlıydı (Berghmans 2000).</li><li>SSRI'ya bağlı hiponatremi neredeyse yalnız yaşlıda bildirilir; küçük serilerde %22-28, büyük serilerde yaklaşık 200'de 1 (Wilkinson 1999).</li><li>Akciğer hastalığına bağlı SIAD'de akciğer bulgusu belirgindir ve uygunsuz antidiürez çoğu kez solunum yetmezliği dönemiyle sınırlıdır (Williams 2025).</li><li>HIV'li hiponatremik hastaların %12-68'i SIAD ölçütlerini karşılar (Tang 1993).</li><li>Ardışık 50 yaşlı SIAD hastasının %60'ında ayrıntılı incelemeye karşın neden bulunamadı; olağan değerlendirme bir şey düşündürmüyorsa kapsamlı tetkik gerekmeyebilir (Hirshberg 1997).</li><li>Hipofiz cerrahisinden sonraki SIAD tipik olarak 7-10. günde ortaya çıkar ve çoğunlukla geçicidir; yatan hastada günlük sodyum izlemi yararlıdır (Wernicke ve ark. 2024).</li><li>Bulantı hem AVP salgısını uyarır hem hiponatreminin sonucudur; bu yüzden antiemetik tedavi hiponatremi tedavisinin parçasıdır (Robertson 2006).</li></ul><div class=\"bg-violet-50 border border-violet-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-violet-900 text-[11px] uppercase mb-2\">Serebral tuz kaybı mı, SIAD mı?</h4><p class=\"text-[11px] text-violet-900 leading-relaxed\">Subaraknoid kanamadaki hiponatremi çoğunlukla SIAD'dir ve sık sık yanlışlıkla serebral tuz kaybı diye adlandırılır; serebral tuz kaybını yalnız düşük olmayan idrar sodyumuna karşın açık hacim kaybı bulguları düşündürür (Sterns 2008). Subaraknoid kanamada sıvı kısıtlaması vazospazmı kolaylaştırabileceğinden %3 salin tercih edilir; önerilen başlangıç 20 mL/saat, sodyum altı saatte bir (Woo 2009; UpToDate, Sterns tedavi).</p></div>"
     },
     {
       "heading": "6. Klinik Tablo, Ağırlık ve Risk",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Akut hiponatremi (48 saatten kısa) derin beyin ödemi ve fıtıklaşmayla yüksek ölüm taşır; kronik hiponatremi daha hafif seyreder ama yürüme dengesizliği, düşme, kırık, uzamış yatış ve ölümle ilişkilidir (Acqua 2023).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kronik hiponatremide beyin hücreleri önce elektrolitleri, 24-48 saatte de organik ozmolitleri dışarı atarak uyum sağlar; bu nedenle belirtiler hafif ve özgül değildir ama aşırı düzeltmeye duyarlılık artar (Wernicke ve ark. 2024).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Hiponatremi ağırlığı\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ağırlık</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Belirtiler (Acqua Tablo 3, İspanya kılavuzu)</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hafif</td><td class=\"border border-slate-200 p-2 align-top\">Baş ağrısı, dikkat eksikliği, bellek ve yürüme bozukluğu, düşünce yavaşlığı (Acqua 2023)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Orta</td><td class=\"border border-slate-200 p-2 align-top\">Bulantı, kusma, oryantasyon bozukluğu, uyuklama, konfüzyon (Acqua 2023)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ağır</td><td class=\"border border-slate-200 p-2 align-top\">Stupor, koma, nöbet, solunum sıkıntısı (Acqua 2023)</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Sodyuma göre klasik sınıflama: hafif 130,1-134,9, orta 120,1-130, ağır 120 ve altı mmol/L (Acqua 2023).</li><li>Yeni derlemeler ağır hiponatremi eşiğini 125 mmol/L'ye çekmeyi önerir; 125 altında aşırı düzeltme de daha sıktır (Acqua 2023).</li><li>48 saatte 10 mmol/L'den fazla düşüş ağır hiponatremi sayılmalıdır (Acqua 2023).</li><li>Hipoksi, doğurganlık çağındaki kadın, çocuk ve kafa içi tümör kalıcı nörolojik hasar riskini artırır ve daha atak tedavi gerektirir (Acqua 2023).</li><li>Sodyumu 120-129 mEq/L arasındaki 'belirtisiz' hastalarda bile zihinsel testlerde düşüş, yaşlıda dengesizlik ve düşme görülür (UpToDate, Sterns tedavi).</li></ul>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Akut hiponatremi (48 saatten kısa) derin beyin ödemi ve fıtıklaşmayla yüksek ölüm taşır; kronik hiponatremi daha hafif seyreder ama yürüme dengesizliği, düşme, kırık, uzamış yatış ve ölümle ilişkilidir (Renneboog 2006; Hoorn 2011; Holland-Bill 2015; Acqua 2023).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kronik hiponatremide beyin hücreleri önce elektrolitleri, 24-48 saatte de organik ozmolitleri dışarı atarak uyum sağlar; bu nedenle belirtiler hafif ve özgül değildir ama aşırı düzeltmeye duyarlılık artar (Wernicke ve ark. 2024).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Hiponatremi ağırlığı\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ağırlık</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Belirtiler (Acqua Tablo 3, İspanya kılavuzu)</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hafif</td><td class=\"border border-slate-200 p-2 align-top\">Baş ağrısı, dikkat eksikliği, bellek ve yürüme bozukluğu, düşünce yavaşlığı (Runkle 2014)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Orta</td><td class=\"border border-slate-200 p-2 align-top\">Bulantı, kusma, oryantasyon bozukluğu, uyuklama, konfüzyon (Runkle 2014)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ağır</td><td class=\"border border-slate-200 p-2 align-top\">Stupor, koma, nöbet, solunum sıkıntısı (Runkle 2014)</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Sodyuma göre klasik sınıflama: hafif 130,1-134,9, orta 120,1-130, ağır 120 ve altı mmol/L (Acqua 2023).</li><li>Yeni derlemeler ağır hiponatremi eşiğini 125 mmol/L'ye çekmeyi önerir; 125 altında aşırı düzeltme de daha sıktır (Hoorn 2017; Aratani 2017).</li><li>48 saatte 10 mmol/L'den fazla düşüş ağır hiponatremi sayılmalıdır (Acqua 2023).</li><li>Hipoksi, doğurganlık çağındaki kadın, çocuk ve kafa içi tümör kalıcı nörolojik hasar riskini artırır ve daha atak tedavi gerektirir (Acqua 2023).</li><li>Sodyumu 120-129 mEq/L arasındaki 'belirtisiz' hastalarda bile zihinsel testlerde düşüş, yaşlıda dengesizlik ve düşme görülür (Renneboog 2006; Schrier 2006).</li></ul>"
     },
     {
       "heading": "7. Ağır Belirtili Hiponatremi: Tedavi ve İzlem",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Nöbet, iletişim kuramama ya da koma gibi ağır belirtiler en çok sodyumun 48 saatten kısa sürede 120 mEq/L altına indiği hastada görülür; bu olguların çoğu postoperatif SIAD'li premenopozal kadına hipotonik sıvı verilmesine bağlıdır (UpToDate, Sterns tedavi).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Ağır belirtide ya da kafa içi hastalığı olan belirtili hastada %3 salin önerilir (Derece 1C); 100 mL damar içi bolus erkekte sodyumu yaklaşık 1,5, kadında 2 mEq/L artırır (UpToDate, Sterns tedavi).</li><li>Belirtiler sürer ya da kötüleşirse 100 mL bolus 10 dakika arayla bir ya da iki kez daha verilir; 4-6 mEq/L'lik hızlı artış nöbeti geri döndürebilir (UpToDate, Sterns tedavi).</li><li>Acqua 10-20 dakikada verilen 100-150 mL bolusları istenen yanıta kadar tekrarlamayı önerir (Acqua 2023).</li><li>Belirtiler düzelince sodyum 2-3 saatte bir ölçülür; özellikle kendi kendini sınırlayan SIAD'de aşırı düzeltme riski vardır (UpToDate, Sterns tedavi).</li><li>İdrar osmolalitesi 500 üstündeyse verilen sodyum idrarla atıldıkça serum sodyumu başlangıca doğru geri iner; furosemid 20 mg günde iki kez idrar osmolalitesini düşürür (UpToDate, Sterns tedavi).</li><li>%3 salinin sodyum içeriği 513 mEq/L'dir ve periferik damardan güvenle verilebilir (UpToDate, Sterns tedavi).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">UpToDate'in hesap örneğinde 500 mL %3 salin (257 mEq sodyum) 30 L toplam vücut suyu olan 60 kg'lık kadında sodyumu 120'den önce yaklaşık 6,5 mEq/L, 42 L suyu olan 70 kg'lık erkekte 4,6 mEq/L yükseltir (UpToDate, Sterns tedavi). İdrar katyonu 308 mEq/L ise bu sodyum yaklaşık 830 mL idrarla atılır; net 330 mL su kaybı kalır ve kalıcı artış kadında yalnız 1,3, erkekte 1 mEq/L olur (UpToDate, Sterns tedavi). İdrar katyonu 154 mEq/L olsaydı aynı sodyum 1688 mL idrarla atılır ve kalıcı artış kadında 5 mEq/L'ye çıkar (UpToDate, Sterns tedavi).</p><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">İzotonik salin SIAD'de neden işe yaramaz?</h4><p class=\"text-[11px] text-rose-900 leading-relaxed\">Sodyumu yükseltmek için verilen sıvının elektrolit yoğunluğu plazmanınkini değil idrarınkini aşmalıdır (UpToDate, Sterns tedavi). İdrar Na+K toplamı 308 mEq/L olan hastaya verilen 1 L izotonik salinin tüm sodyumu 500 mL idrarla atılır, yarım litre su tutulur ve sodyum sonunda daha da düşer (UpToDate, Sterns tedavi). Jinekolojik cerrahi sonrası izotonik salin ya da Ringer laktat alan 22 kadının 21'inde sodyum ortalama 4,2 mEq/L düştü (UpToDate, Sterns tedavi).</p></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-izotonik-salin-paradoksu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-izotonik-salin-paradoksu.svg\" width=\"640\" height=\"360\" loading=\"lazy\" alt=\"İdrar Na+K 308 mEq/L olan hastada 1 L izotonik salinin 154 mEq sodyumu 0,5 L idrarla atılır, 0,5 L saf su kalır ve sodyum düşer. Çubuklar izotonik salin 154, idrar 308 ve yüzde 3 salin 513 mEq/L yoğunluğunu karşılaştırır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. İzotonik salin paradoksu: verilen sıvı idrardan yoğun değilse sodyum düşer (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Nöbet, iletişim kuramama ya da koma gibi ağır belirtiler en çok sodyumun 48 saatten kısa sürede 120 mEq/L altına indiği hastada görülür; bu olguların çoğu postoperatif SIAD'li premenopozal kadına hipotonik sıvı verilmesine bağlıdır (Ayus 1992).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Ağır belirtide ya da kafa içi hastalığı olan belirtili hastada %3 salin önerilir (Derece 1C); 100 mL damar içi bolus erkekte sodyumu yaklaşık 1,5, kadında 2 mEq/L artırır (Ayus 2005; Hew-Butler 2008; UpToDate, Sterns tedavi).</li><li>Belirtiler sürer ya da kötüleşirse 100 mL bolus 10 dakika arayla bir ya da iki kez daha verilir; 4-6 mEq/L'lik hızlı artış nöbeti geri döndürebilir (Adrogué 2000; Siegel 2007; UpToDate, Sterns tedavi).</li><li>Acqua 10-20 dakikada verilen 100-150 mL bolusları istenen yanıta kadar tekrarlamayı önerir (Acqua 2023).</li><li>Belirtiler düzelince sodyum 2-3 saatte bir ölçülür; özellikle kendi kendini sınırlayan SIAD'de aşırı düzeltme riski vardır (UpToDate, Sterns tedavi).</li><li>İdrar osmolalitesi 500 üstündeyse verilen sodyum idrarla atıldıkça serum sodyumu başlangıca doğru geri iner; furosemid 20 mg günde iki kez idrar osmolalitesini düşürür (Decaux 1982; UpToDate, Sterns tedavi).</li><li>%3 salinin sodyum içeriği 513 mEq/L'dir ve periferik damardan güvenle verilebilir (Rondon-Berrios 2022).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">UpToDate'in hesap örneğinde 500 mL %3 salin (257 mEq sodyum) 30 L toplam vücut suyu olan 60 kg'lık kadında sodyumu 120'den önce yaklaşık 6,5 mEq/L, 42 L suyu olan 70 kg'lık erkekte 4,6 mEq/L yükseltir (UpToDate, Sterns tedavi). İdrar katyonu 308 mEq/L ise bu sodyum yaklaşık 830 mL idrarla atılır; net 330 mL su kaybı kalır ve kalıcı artış kadında yalnız 1,3, erkekte 1 mEq/L olur (UpToDate, Sterns tedavi). İdrar katyonu 154 mEq/L olsaydı aynı sodyum 1688 mL idrarla atılır ve kalıcı artış kadında 5 mEq/L'ye çıkar (UpToDate, Sterns tedavi).</p><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">İzotonik salin SIAD'de neden işe yaramaz?</h4><p class=\"text-[11px] text-rose-900 leading-relaxed\">Sodyumu yükseltmek için verilen sıvının elektrolit yoğunluğu plazmanınkini değil idrarınkini aşmalıdır (Rose 1986). İdrar Na+K toplamı 308 mEq/L olan hastaya verilen 1 L izotonik salinin tüm sodyumu 500 mL idrarla atılır, yarım litre su tutulur ve sodyum sonunda daha da düşer (UpToDate, Sterns tedavi). Jinekolojik cerrahi sonrası izotonik salin ya da Ringer laktat alan 22 kadının 21'inde sodyum ortalama 4,2 mEq/L düştü (Steele 1997).</p></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-izotonik-salin-paradoksu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-izotonik-salin-paradoksu.svg\" width=\"640\" height=\"360\" loading=\"lazy\" alt=\"İdrar Na+K 308 mEq/L olan hastada 1 L izotonik salinin 154 mEq sodyumu 0,5 L idrarla atılır, 0,5 L saf su kalır ve sodyum düşer. Çubuklar izotonik salin 154, idrar 308 ve yüzde 3 salin 513 mEq/L yoğunluğunu karşılaştırır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. İzotonik salin paradoksu: verilen sıvı idrardan yoğun değilse sodyum düşer (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "8. Tedavi: Kronik ve Belirtisiz SIAD",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Altta yatan hastalığın tedavisi esastır; adrenal yetmezlik, hipotiroidi, menenjit, pnömoni, tüberküloz ve ilaca bağlı SIAD etkili tedavi edilebilen nedenlerdir (UpToDate, Sterns tedavi). UpToDate SIAD'de hedef sodyumu en az 130 mEq/L olarak önerir (Derece 2C) (UpToDate, Sterns tedavi).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Sıvı kısıtlaması çoğu SIAD hastasında temel tedavidir; hedef alım günde 800 mL altıdır ve uzun süre uyum zordur (UpToDate, Sterns tedavi).</li><li>1524 hastalık uluslararası kayıtta en sık tedavi sıvı kısıtlamasıydı (%48) ve ilk 24 saatte ortanca 2 mEq/L artış sağladı (UpToDate, Sterns tedavi).</li><li>İdrar Na+K toplamı serum sodyumuna eşit ya da büyükse sıvı kısıtlaması tek başına sodyumu artırmaz (UpToDate, Sterns tedavi).</li><li>Hafif hiponatremisi olan SIAD hastaları ve orta düzeyde ama belirtisiz hiponatremisi olanlar ayaktan izlenebilir (UpToDate, Sterns tedavi).</li><li>Bulantı, kusma ve halsizlikle gelen 84 yaşındaki tiyazid kullanan kadında sodyum 111, potasyum 2,8 mmol/L bulundu; tiyazide bağlı hiponatremi SIAD benzeri bir tablo verir (Wernicke ve ark. 2024).</li><li>Sıvı kısıtlaması uyumsuz hastada, malnütrisyonda, günde 1 L ve üstü zorunlu parenteral sıvıda ve sıcak-kuru havada kontrendikedir (Acqua 2023).</li><li>Tuz tabletleri sıvı kısıtlamasına eklenir: 9 g tuz idrar katyonu 308 iken sodyumu yaklaşık 2, 154 iken yaklaşık 4 mEq/L artırır (UpToDate, Sterns tedavi).</li><li>İdrar osmolalitesi plazmanın iki katını (genellikle 500) aşıyorsa kıvrım diüretiği eklenir: furosemid 20 mg günde iki kez ya da torsemid 10-20 mg günde bir; potasyum izlenir (UpToDate, Sterns tedavi).</li></ul><div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Furst oranı (Acqua 2023)</h4><p class=\"text-[11px] text-emerald-900 leading-relaxed\">(İdrar Na + idrar K) / plazma Na oranı 1'den büyükse serbest su atılımı yoktur ve sıvı kısıtlaması önerilmez; 0,5-1 arasında gereken kısıtlama 0,5 L/gün altına indiğinden önerilmez; 0,5 altında 1 L/gün'e kadar kısıtlama uygulanabilir (Acqua 2023).</p></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kamran ve Mohammad'a göre sıvı kısıtlaması özellikle idrar osmolalitesi yüksek hastada yetersiz kalır ve sürekli susama nedeniyle kronik SIADH'de uyum kötüdür (Kamran ve Mohammad 2026).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Altta yatan hastalığın tedavisi esastır; adrenal yetmezlik, hipotiroidi, menenjit, pnömoni, tüberküloz ve ilaca bağlı SIAD etkili tedavi edilebilen nedenlerdir (UpToDate, Sterns tedavi). UpToDate SIAD'de hedef sodyumu en az 130 mEq/L olarak önerir (Derece 2C) (UpToDate, Sterns tedavi).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Sıvı kısıtlaması çoğu SIAD hastasında temel tedavidir; hedef alım günde 800 mL altıdır ve uzun süre uyum zordur (Adrogué 2000; UpToDate, Sterns tedavi).</li><li>1524 hastalık uluslararası kayıtta en sık tedavi sıvı kısıtlamasıydı (%48) ve ilk 24 saatte ortanca 2 mEq/L artış sağladı (Verbalis 2016).</li><li>İdrar Na+K toplamı serum sodyumuna eşit ya da büyükse sıvı kısıtlaması tek başına sodyumu artırmaz (Furst 2000).</li><li>Hafif hiponatremisi olan SIAD hastaları ve orta düzeyde ama belirtisiz hiponatremisi olanlar ayaktan izlenebilir (Savelberg 2026).</li><li>Bulantı, kusma ve halsizlikle gelen 84 yaşındaki tiyazid kullanan kadında sodyum 111, potasyum 2,8 mmol/L bulundu; tiyazide bağlı hiponatremi SIAD benzeri bir tablo verir (Wernicke ve ark. 2024).</li><li>Sıvı kısıtlaması uyumsuz hastada, malnütrisyonda, günde 1 L ve üstü zorunlu parenteral sıvıda ve sıcak-kuru havada kontrendikedir (Acqua 2023).</li><li>Tuz tabletleri sıvı kısıtlamasına eklenir: 9 g tuz idrar katyonu 308 iken sodyumu yaklaşık 2, 154 iken yaklaşık 4 mEq/L artırır (UpToDate, Sterns tedavi).</li><li>İdrar osmolalitesi plazmanın iki katını (genellikle 500) aşıyorsa kıvrım diüretiği eklenir: furosemid 20 mg günde iki kez ya da torsemid 10-20 mg günde bir; potasyum izlenir (Decaux 1982; UpToDate, Sterns tedavi).</li></ul><div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-3\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Furst oranı (Acqua 2023)</h4><p class=\"text-[11px] text-emerald-900 leading-relaxed\">(İdrar Na + idrar K) / plazma Na oranı 1'den büyükse serbest su atılımı yoktur ve sıvı kısıtlaması önerilmez; 0,5-1 arasında gereken kısıtlama 0,5 L/gün altına indiğinden önerilmez; 0,5 altında 1 L/gün'e kadar kısıtlama uygulanabilir (Furst 2000; Acqua 2023).</p></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kamran ve Mohammad'a göre sıvı kısıtlaması özellikle idrar osmolalitesi yüksek hastada yetersiz kalır ve sürekli susama nedeniyle kronik SIADH'de uyum kötüdür (Kamran ve Mohammad 2026).</p>"
     },
     {
       "heading": "9. Vaptanlar, Üre, SGLT2 İnhibitörleri",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">V2 reseptör antagonistleri sodyum ve potasyum atılımını değiştirmeden seçici su diürezi (akuarez) yapar; tolvaptan oral ve V2 seçicidir, konivaptan damar içi verilir ve V2 ile V1a'yı birlikte bloke eder (UpToDate, Sterns tedavi).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>SALT-1 ve SALT-2'de (448 hasta, 190'ı SIAD) tolvaptan sodyumu 4. günde 134-135'e, 30. günde 136'ya çıkardı; plasebo 130-131'de kaldı (UpToDate, Sterns tedavi).</li><li>Plaseboya göre ortalama artış küçüktür (1-5 mEq/L) ve uzun dönem sonuç yararı gösterilmemiştir (UpToDate, Sterns tedavi).</li><li>Sodyumu 127 olan tolvaptan hastalarının %12'sinde, 121 altında olanların %22'sinde 24 saatte 12 mEq/L'yi aşan düzeltme oldu (UpToDate, Sterns tedavi).</li><li>FDA uyarısı: tolvaptan 30 günden uzun verilmez ve karaciğer hastalığında (siroz dahil) hiç kullanılmaz (UpToDate, Sterns tedavi).</li><li>UpToDate tolvaptanı yalnız sodyumu başka yollarla 120 üstünde tutulamayan nadir hastaya ayırır ve başlamanın hastanede yapılmasını ister (UpToDate, Sterns tedavi).</li><li>Acqua tolvaptanı övolemik hafif-orta hiponatremide en çok kanıtı olan ilaç sayar; protokolü 7,5 mg ile başlar ve 48 saatte %66,7 normal sodyum, %0 aşırı düzeltme bildirir (Acqua 2023).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Üre solüt atılımını artırarak su atılımını artırır; 30 g ürenin idrar osmolalitesi 500 iken atılması 1 L su kaybı ve 60 kg kadında yaklaşık 4 mEq/L sodyum artışı demektir (UpToDate, Sterns tedavi). Avrupa kılavuzları kronik SIAD'de üreyi önerip vaptanları önermez; bu öneri tartışmalıdır ve plasebo kontrollü çalışma yoktur (UpToDate, Sterns tedavi).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Kanserli 36 SIAD hastasında sıvı kısıtlaması olmadan günde 15-30 g üre 24 saatte sodyumu 5 mEq/L artırdı; 33 hasta 60 günde normale döndü (UpToDate, Sterns tedavi).</li><li>Demeklosiklin 300-600 mg günde iki kez lityumdan daha öngörülebilir etkilidir ama nefrotoksiktir; etkisi birkaç gün ile bir hafta sonra başlar (UpToDate, Sterns tedavi).</li><li>SGLT2 inhibitörleri glukozüriyle ozmotik diürez yapar, elektrolitsiz su klirensini artırır ve vazopressin sinyaline doğrudan dokunmaz (Kamran ve Mohammad 2026).</li><li>Kamran ve Mohammad SGLT2 inhibitörlerini sıvı kısıtlamasının tolere edilmediği seçilmiş hastada umut verici sayar ama daha büyük ve uzun çalışmalar ister (Kamran ve Mohammad 2026).</li><li>Acqua SGLT2 inhibitörünü kalp yetmezliğine bağlı hipervolemik hiponatremide son çare sayar ve ağır hiponatremide hiçbir koşulda önermez (Acqua 2023).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-tedavi-etki-yerleri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-tedavi-etki-yerleri.svg\" width=\"640\" height=\"420\" loading=\"lazy\" alt=\"İdrar hacmi atılan solütün idrar osmolalitesine bölümüdür. Vaptanlar ve kıvrım diüretiği idrarı seyreltir; üre, tuz tabletleri ve SGLT2 inhibitörü atılan solütü artırır. Sıvı kısıtlamasının yararı Furst oranına göre: 0,5 altı uygulanabilir, 0,5-1 önerilmez, 1 üstü serbest su atılımı yok.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 3. Kronik SIAD tedavileri hangi kaldıraçla çalışır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">V2 reseptör antagonistleri sodyum ve potasyum atılımını değiştirmeden seçici su diürezi (akuarez) yapar; tolvaptan oral ve V2 seçicidir, konivaptan damar içi verilir ve V2 ile V1a'yı birlikte bloke eder (Greenberg 2006; Verbalis 2013).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>SALT-1 ve SALT-2'de (448 hasta, 190'ı SIAD) tolvaptan sodyumu 4. günde 134-135'e, 30. günde 136'ya çıkardı; plasebo 130-131'de kaldı (Schrier 2006).</li><li>Plaseboya göre ortalama artış küçüktür (1-5 mEq/L) ve uzun dönem sonuç yararı gösterilmemiştir (Schrier 2006; Borne 2012).</li><li>Sodyumu 127 olan tolvaptan hastalarının %12'sinde, 121 altında olanların %22'sinde 24 saatte 12 mEq/L'yi aşan düzeltme oldu (UpToDate, Sterns tedavi).</li><li>FDA uyarısı: tolvaptan 30 günden uzun verilmez ve karaciğer hastalığında (siroz dahil) hiç kullanılmaz (UpToDate, Sterns tedavi).</li><li>UpToDate tolvaptanı yalnız sodyumu başka yollarla 120 üstünde tutulamayan nadir hastaya ayırır ve başlamanın hastanede yapılmasını ister (UpToDate, Sterns tedavi).</li><li>Acqua tolvaptanı övolemik hafif-orta hiponatremide en çok kanıtı olan ilaç sayar; protokolü 7,5 mg ile başlar ve 48 saatte %66,7 normal sodyum, %0 aşırı düzeltme bildirir (Ramos 2018).</li></ul><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Üre solüt atılımını artırarak su atılımını artırır; 30 g ürenin idrar osmolalitesi 500 iken atılması 1 L su kaybı ve 60 kg kadında yaklaşık 4 mEq/L sodyum artışı demektir (Sterns 2015, Kidney Int). Avrupa kılavuzları kronik SIAD'de üreyi önerip vaptanları önermez; bu öneri tartışmalıdır ve plasebo kontrollü çalışma yoktur (Spasovski 2014; Verbalis 2014).</p><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Kanserli 36 SIAD hastasında sıvı kısıtlaması olmadan günde 15-30 g üre 24 saatte sodyumu 5 mEq/L artırdı; 33 hasta 60 günde normale döndü (Nervo 2019).</li><li>Demeklosiklin 300-600 mg günde iki kez lityumdan daha öngörülebilir etkilidir ama nefrotoksiktir; etkisi birkaç gün ile bir hafta sonra başlar (Forrest 1978; UpToDate, Sterns tedavi).</li><li>SGLT2 inhibitörleri glukozüriyle ozmotik diürez yapar, elektrolitsiz su klirensini artırır ve vazopressin sinyaline doğrudan dokunmaz (Refardt 2020; Refardt 2023; Kamran ve Mohammad 2026).</li><li>Kamran ve Mohammad SGLT2 inhibitörlerini sıvı kısıtlamasının tolere edilmediği seçilmiş hastada umut verici sayar ama daha büyük ve uzun çalışmalar ister (Kamran ve Mohammad 2026).</li><li>Acqua SGLT2 inhibitörünü kalp yetmezliğine bağlı hipervolemik hiponatremide son çare sayar ve ağır hiponatremide hiçbir koşulda önermez (Acqua 2023).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-tedavi-etki-yerleri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-tedavi-etki-yerleri.svg\" width=\"640\" height=\"420\" loading=\"lazy\" alt=\"İdrar hacmi atılan solütün idrar osmolalitesine bölümüdür. Vaptanlar ve kıvrım diüretiği idrarı seyreltir; üre, tuz tabletleri ve SGLT2 inhibitörü atılan solütü artırır. Sıvı kısıtlamasının yararı Furst oranına göre: 0,5 altı uygulanabilir, 0,5-1 önerilmez, 1 üstü serbest su atılımı yok.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 3. Kronik SIAD tedavileri hangi kaldıraçla çalışır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "10. Düzeltme Hızı ve ODS Komplikasyonu",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">ODS riski taşıyan hastada kronik hiponatremi, sodyum 125'i geçene kadar 24 saatte 8 mEq/L'den az düzeltilir; düşük riskte sınır 24 saatte 10-12, 48 saatte 18 mEq/L'dir (UpToDate, Sterns tedavi).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Acqua düzeltme sınırları\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Grup</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">İlk 6 saat hedef</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">24 saat sınırı</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">48 saat sınırı</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ODS risk etkeni yok</td><td class=\"border border-slate-200 p-2 align-top\">4-6 mmol/L</td><td class=\"border border-slate-200 p-2 align-top\">10 mmol/L altı</td><td class=\"border border-slate-200 p-2 align-top\">18 mmol/L altı (Acqua 2023)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ODS risk etkeni var</td><td class=\"border border-slate-200 p-2 align-top\">4-6 mmol/L</td><td class=\"border border-slate-200 p-2 align-top\">8 mmol/L altı</td><td class=\"border border-slate-200 p-2 align-top\">16 mmol/L altı (Acqua 2023)</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Acqua'nın ODS risk etkenleri: karaciğer hastalığı, alkolizm, malnütrisyon, hipokalemi ve düşük sodyum; algoritma şeklinde 105 altı, düzeltme tablosunda 120 ve altı (Acqua 2023).</li><li>Kronik hiponatremili hasta, uyum mekanizmaları yüzünden aşırı düzeltmenin zararına akut hastadan daha duyarlıdır (Wernicke ve ark. 2024).</li><li>İstemeden aşırı düzeltilen hastada sodyumu 12-24 saat içinde sınırın altına indirmek ODS'yi önleyebilir (Wernicke ve ark. 2024).</li><li>Acqua'da sınır aşılırsa desmopressin 1-3 µg deri altı ya da damar içi 8-12 saatte bir ve %5 dekstroz 3-4 mL/kg/saat 4 saat verilir (Acqua 2023).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-beyin-uyumu-ods.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-beyin-uyumu-ods.svg\" width=\"640\" height=\"380\" loading=\"lazy\" alt=\"Normal beyin hücresi, akut hiponatremide su girip şişen hücre ve kronik hiponatremide önce elektrolit sonra organik ozmolit atarak hacmini koruyan hücre. Alt kutu: uyumlu hücrede hızlı düzeltme ozmotik demiyelinizasyona yol açar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 4. Beynin hiponatremiye uyumu ve aşırı düzeltmenin bedeli (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">ODS riski taşıyan hastada kronik hiponatremi, sodyum 125'i geçene kadar 24 saatte 8 mEq/L'den az düzeltilir; düşük riskte sınır 24 saatte 10-12, 48 saatte 18 mEq/L'dir (Verbalis 2013; Rondon-Berrios 2022; Sterns 2024).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Acqua düzeltme sınırları\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Grup</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">İlk 6 saat hedef</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">24 saat sınırı</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">48 saat sınırı</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ODS risk etkeni yok</td><td class=\"border border-slate-200 p-2 align-top\">4-6 mmol/L</td><td class=\"border border-slate-200 p-2 align-top\">10 mmol/L altı</td><td class=\"border border-slate-200 p-2 align-top\">18 mmol/L altı (Acqua 2023)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">ODS risk etkeni var</td><td class=\"border border-slate-200 p-2 align-top\">4-6 mmol/L</td><td class=\"border border-slate-200 p-2 align-top\">8 mmol/L altı</td><td class=\"border border-slate-200 p-2 align-top\">16 mmol/L altı (Acqua 2023)</td></tr></tbody></table></div><ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Acqua'nın ODS risk etkenleri: karaciğer hastalığı, alkolizm, malnütrisyon, hipokalemi ve düşük sodyum; algoritma şeklinde 105 altı, düzeltme tablosunda 120 ve altı (Acqua 2023).</li><li>Kronik hiponatremili hasta, uyum mekanizmaları yüzünden aşırı düzeltmenin zararına akut hastadan daha duyarlıdır (Wernicke ve ark. 2024).</li><li>İstemeden aşırı düzeltilen hastada sodyumu 12-24 saat içinde sınırın altına indirmek ODS'yi önleyebilir (Sterns 2015, NEJM; Ochiai 2018).</li><li>Acqua'da sınır aşılırsa desmopressin 1-3 µg deri altı ya da damar içi 8-12 saatte bir ve %5 dekstroz 3-4 mL/kg/saat 4 saat verilir (Acqua 2023).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-beyin-uyumu-ods.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-beyin-uyumu-ods.svg\" width=\"640\" height=\"380\" loading=\"lazy\" alt=\"Normal beyin hücresi, akut hiponatremide su girip şişen hücre ve kronik hiponatremide önce elektrolit sonra organik ozmolit atarak hacmini koruyan hücre. Alt kutu: uyumlu hücrede hızlı düzeltme ozmotik demiyelinizasyona yol açar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 4. Beynin hiponatremiye uyumu ve aşırı düzeltmenin bedeli (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "⚠️ Okurken Dikkat",
-      "html": "<ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Sodyumda mEq/L ile mmol/L eşdeğerdir.</li><li>Diabetes insipidus ve ayrıntılı protokoller: AVP bozuklukları sayfası.</li><li>Eski sürümün Warren, Krisanapan, Conn's künyeleri kullanılmadı.</li></ul>"
+      "html": "<ul class=\"text-[11px] text-slate-700 space-y-1.5 list-disc pl-4 mb-3\"><li>Sodyumda mEq/L ile mmol/L eşdeğerdir.</li><li>Diabetes insipidus ve ayrıntılı protokoller: AVP bozuklukları sayfası.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı ya da kılavuzu gösterir. UpToDate, Williams, Acqua, Wernicke ve Kamran adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir.</li></ul>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
@@ -109,11 +505,11 @@
     },
     {
       "heading": "Çalışma Tablosu",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Çalışma tablosu\" tabindex=\"0\"><table class=\"w-full min-w-[720px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Konu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sayı</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tanı</td><td class=\"border border-slate-200 p-2 align-top\">Plazma osm 275 altı, idrar osm 100 üstü, idrar Na 30 üstü</td><td class=\"border border-slate-200 p-2 align-top\">Williams, Acqua</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Destek</td><td class=\"border border-slate-200 p-2 align-top\">Ürik asit 4 mg/dL altı</td><td class=\"border border-slate-200 p-2 align-top\">Williams</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İdrar Na</td><td class=\"border border-slate-200 p-2 align-top\">Hipovolemi ortalama 18, SIAD 72 mEq/L</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate tanı</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Reset ozmostat</td><td class=\"border border-slate-200 p-2 align-top\">Na 125-135 sabit; su yükünün %80'i 4 saatte atılır</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate tedavi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ağır belirti</td><td class=\"border border-slate-200 p-2 align-top\">%3 salin 100 mL bolus, en çok iki kez tekrar</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate tedavi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Sıvı kısıtlaması</td><td class=\"border border-slate-200 p-2 align-top\">800 mL altı; Furst 1 üstüyse işe yaramaz</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate, Acqua</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kıvrım diüretiği</td><td class=\"border border-slate-200 p-2 align-top\">İdrar osm plazmanın iki katı üstü</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate tedavi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tolvaptan</td><td class=\"border border-slate-200 p-2 align-top\">7,5 mg başla (Acqua); en çok 30 gün (FDA)</td><td class=\"border border-slate-200 p-2 align-top\">Acqua, UpToDate</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Üre</td><td class=\"border border-slate-200 p-2 align-top\">15-30 g/gün</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate tedavi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Düzeltme sınırı</td><td class=\"border border-slate-200 p-2 align-top\">Yüksek riskte 24 saatte 8 altı</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate, Acqua</td></tr></tbody></table></div>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Çalışma tablosu\" tabindex=\"0\"><table class=\"w-full min-w-[720px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Konu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sayı</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tanı</td><td class=\"border border-slate-200 p-2 align-top\">Plazma osm 275 altı, idrar osm 100 üstü, idrar Na 30 üstü</td><td class=\"border border-slate-200 p-2 align-top\">Bartter 1967, Acqua</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Destek</td><td class=\"border border-slate-200 p-2 align-top\">Ürik asit 4 mg/dL altı</td><td class=\"border border-slate-200 p-2 align-top\">Beck 1979</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İdrar Na</td><td class=\"border border-slate-200 p-2 align-top\">Hipovolemi ortalama 18, SIAD 72 mEq/L</td><td class=\"border border-slate-200 p-2 align-top\">Chung 1987</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Reset ozmostat</td><td class=\"border border-slate-200 p-2 align-top\">Na 125-135 sabit; su yükünün %80'i 4 saatte atılır</td><td class=\"border border-slate-200 p-2 align-top\">Rose 2001</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ağır belirti</td><td class=\"border border-slate-200 p-2 align-top\">%3 salin 100 mL bolus, en çok iki kez tekrar</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate tedavi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Sıvı kısıtlaması</td><td class=\"border border-slate-200 p-2 align-top\">800 mL altı; Furst 1 üstüyse işe yaramaz</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate, Furst 2000</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kıvrım diüretiği</td><td class=\"border border-slate-200 p-2 align-top\">İdrar osm plazmanın iki katı üstü</td><td class=\"border border-slate-200 p-2 align-top\">UpToDate tedavi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Tolvaptan</td><td class=\"border border-slate-200 p-2 align-top\">7,5 mg başla (Acqua); en çok 30 gün (FDA)</td><td class=\"border border-slate-200 p-2 align-top\">Acqua, UpToDate</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Üre</td><td class=\"border border-slate-200 p-2 align-top\">15-30 g/gün</td><td class=\"border border-slate-200 p-2 align-top\">Nervo 2019</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Düzeltme sınırı</td><td class=\"border border-slate-200 p-2 align-top\">Yüksek riskte 24 saatte 8 altı</td><td class=\"border border-slate-200 p-2 align-top\">Verbalis 2013, Acqua</td></tr></tbody></table></div>"
     },
     {
       "heading": "🎯 Pratikte Akılda Kalacaklar",
-      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Klinikte</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>SIAD demeden önce kortizol ve TSH bak, tiyazidi kes (UpToDate, Sterns tanı).</li><li>Açıklanamayan SIAD'li erişkinde akciğer tümörünü ayrıntılı ara (Williams 2025).</li><li>İzotonik salin SIAD'de sodyumu düşürebilir; ağır belirtide %3 salin bolusu kullan (UpToDate, Sterns tedavi).</li><li>İdrar Na+K serum sodyumunu aşıyorsa sıvı kısıtlamasıyla vakit kaybetme (UpToDate, Sterns tedavi).</li><li>Bulantıyı tedavi et; bulantı tek başına AVP salgısını sürdürür (Wernicke ve ark. 2024).</li><li>Riskli hastada 24 saatte 8 mEq/L sınırını aşma (UpToDate, Sterns tedavi).</li></ul></div>"
+      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Klinikte</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>SIAD demeden önce kortizol ve TSH bak, tiyazidi kes (UpToDate, Sterns tanı).</li><li>Açıklanamayan SIAD'li erişkinde akciğer tümörünü ayrıntılı ara (Williams 2025).</li><li>İzotonik salin SIAD'de sodyumu düşürebilir; ağır belirtide %3 salin bolusu kullan (Steele 1997; Rondon-Berrios 2022).</li><li>İdrar Na+K serum sodyumunu aşıyorsa sıvı kısıtlamasıyla vakit kaybetme (Furst 2000).</li><li>Bulantıyı tedavi et; bulantı tek başına AVP salgısını sürdürür (Robertson 2006).</li><li>Riskli hastada 24 saatte 8 mEq/L sınırını aşma (Verbalis 2013; Sterns 2024).</li></ul></div>"
     },
     {
       "heading": "İleri Okuma",
