@@ -110,3 +110,9 @@ Sayfa metni değiştirilmedi. Karşılaştırma özgün yayının özetiyle yap�
 2. Baker 1989 (kalsitriol ile adinamik kemik oranı)
 3. Masuda 2025 (kardiyovasküler sonuçların ayrıntısı)
 4. Miller 2013 (zoledronat ve böbrek güvenliği)
+
+## Diüretikler (23 Ara 2026)
+
+**Ürik asit ve kalp yetersizliği (diüretikler).** Sayfa, ESC 2021'i izleyerek ürik asitteki her 1 mg/dL artışın kalp yetersizliği *yatışı* riskini %28 artırdığını yazıyor. ESC'nin atıf verdiği Huang 2014 özetinde %28, kalp yetersizliği hastalarındaki *bileşik sonlanımın* oranıdır ve güven aralığı 1'i kesiyor (HR 1,28; 0,97–1,70). Aynı özette %4 ölüm oranı doğrulanıyor (HR 1,04; 1,02–1,06). Metin değiştirilmedi.
+
+**Geri çekilmiş kaynak.** HFA 2019'un tavan etkisi cümlesinde andığı Faris 2012 Cochrane derlemesi 2016'da geri çekilmiş (PubMed kaydı); kaynak listesine alınmadı, cümle Ellison 2017 ile duruyor.
