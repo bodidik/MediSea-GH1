@@ -39,11 +39,11 @@ Pilot sonrası sayfalar. Metindeki hiçbir doz, eşik ya da oran değiştirilmed
 
 ## SCLC ve paraneoplastik SIADH
 
-### Sayfada düzeltilmesi gereken yer (kullanıcı onayı bekliyor)
+### Düzeltilen yer (kullanıcı onayladı, 23 Ara 2026)
 
 | yer | sayfadaki bilgi | özgün yayın | durum |
 |---|---|---|---|
-| Sıvı kısıtlaması satırı | Yanıtsızlık öngörücüsü: idrar osmolalitesi **<500** | Cuesta 2017 özeti: idrar osmolalitesi **>500** mOsm/kg. Bu sitenin tedavi sayfası da 500 ve üstü diyor | Metin değiştirilmedi |
+| Sıvı kısıtlaması satırı | Yanıtsızlık öngörücüsü: idrar osmolalitesi **<500** | Cuesta 2017 özeti: idrar osmolalitesi **>500** mOsm/kg. Bu sitenin tedavi sayfası da 500 ve üstü diyor. Hatanın kaynağı Acqua 2023: metninde "<500" basılı | **>500** olarak düzeltildi |
 
 ### Özgün yayın sayfadaki bilgiyle çelişiyor
 
