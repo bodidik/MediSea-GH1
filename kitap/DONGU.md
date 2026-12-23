@@ -1673,3 +1673,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 23 Ara 2026 · Bölüm 1.5 esas kaynak düzeni
 
 7 maddelik liste 76 esas çalışma + 7 atıfsız kaynağa döndü, kaynakça 3 sayfa (s.75–77). Kitabın kendi hatası bulundu: İspanya taramasının nedenleri diye verilen oranlar Türkiye çalışmasınındı. 9 düzeltme `kaynak-esleme/1.5.md` içinde.
+
+## 23 Ara 2026 · Bölüm 2.1 esas kaynak düzeni
+
+7 maddelik liste 33 esas çalışma + 7 atıfsız kaynağa döndü, kaynakça 2 sayfa (s.87–88). Eksik diye yazılan ATA test raporu (2023) açık erişimde bulundu ve tam metinden okundu. 11 düzeltme/ekleme `kaynak-esleme/2.1.md` içinde.
