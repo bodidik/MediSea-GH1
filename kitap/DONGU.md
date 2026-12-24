@@ -1709,3 +1709,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 4.2 esas kaynak düzeni
 
 27 maddelik liste 237 esas çalışma + 27 atıfsız kaynağa döndü, kaynakça s.265–272. FREEDOM nonvertebral oranı, Neer izlem süresi, DATA birleşik tedavi, testosteron ve androjen kesilmesi oranları, bisfosfonatla kemik nüksü, kalça kırığı ölüm yaşı özgün yayına göre düzeltildi; 8 karşılaştırma satırı eklendi. Ayrıntı `kaynak-esleme/4.2.md` içinde.
+
+## 24 Ara 2026 · Bölüm 6.1 esas kaynak düzeni
+
+10 maddelik liste 219 esas çalışma + 9 atıfsız kaynağa döndü, kaynakça s.330–336. Da Qing, NAVIGATOR, DCCT/UKPDS, Look AHEAD, CANVAS, ELIXA, NICE-SUGAR, statin, laktik asidoz ve HHD ozmolalite hızı özgün yayına göre düzeltildi; 16 karşılaştırma satırı eklendi; 9 tablo hücresindeki kayıp “<” geri geldi. Ayrıntı `kaynak-esleme/6.1.md` içinde.
