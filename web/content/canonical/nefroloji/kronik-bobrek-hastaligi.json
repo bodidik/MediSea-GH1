@@ -2,7 +2,7 @@
   "title": "Kronik Böbrek Hastalığı (KBH)",
   "meta": {
     "nisan": "binbasi",
-    "updatedAt": "29 Kas 2026",
+    "updatedAt": "24 Ara 2026",
     "tags": [
       "Nefroloji",
       "KBH",
@@ -19,6 +19,72 @@
     "parent": null,
     "order": 2,
     "kaynaklar": [
+      {
+        "ad": ". Clinical and cost-effectiveness of oral sodium bicarbonate therapy for older patients with chronic kidney disease and low-grade acidosis (BiCARB): a pragmatic randomised, double-blind, placebo-controlled trial. BMC Med 2020;18(1):91",
+        "yil": 2020,
+        "url": "https://doi.org/10.1186/s12916-020-01542-9",
+        "tur": "makale"
+      },
+      {
+        "ad": "Badve SV, Bilal A, Lee MMY, et al. Effects of GLP-1 receptor agonists on kidney and cardiovascular disease outcomes: a meta-analysis of randomised controlled trials. Lancet Diabetes Endocrinol 2025;13(1):15–28",
+        "yil": 2025,
+        "url": "https://doi.org/10.1016/S2213-8587(24)00271-7",
+        "tur": "makale"
+      },
+      {
+        "ad": "Baigent C, Landray MJ, Reith C, et al. The effects of lowering LDL cholesterol with simvastatin plus ezetimibe in patients with chronic kidney disease (Study of Heart and Renal Protection): a randomised placebo-controlled trial. Lancet 2011;377(9784):2181–2192",
+        "yil": 2011,
+        "url": "https://doi.org/10.1016/S0140-6736(11)60739-3",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bakris GL, Agarwal R, Anker SD, et al. Effect of Finerenone on Chronic Kidney Disease Outcomes in Type 2 Diabetes. N Engl J Med 2020;383(23):2219–2229",
+        "yil": 2020,
+        "url": "https://doi.org/10.1056/NEJMoa2025845",
+        "tur": "makale"
+      },
+      {
+        "ad": "Bhandari S, Mehta S, Khwaja A, et al. Renin-Angiotensin System Inhibition in Advanced Chronic Kidney Disease. N Engl J Med 2022;387(22):2021–2032",
+        "yil": 2022,
+        "url": "https://doi.org/10.1056/NEJMoa2210639",
+        "tur": "makale"
+      },
+      {
+        "ad": "Heerspink HJL, Stefánsson BV, Correa-Rotter R, et al. Dapagliflozin in Patients with Chronic Kidney Disease. N Engl J Med 2020;383(15):1436–1446",
+        "yil": 2020,
+        "url": "https://doi.org/10.1056/NEJMoa2024816",
+        "tur": "makale"
+      },
+      {
+        "ad": "Herrington WG, Staplin N, Wanner C, et al. Empagliflozin in Patients with Chronic Kidney Disease. N Engl J Med 2023;388(2):117–127",
+        "yil": 2023,
+        "url": "https://doi.org/10.1056/NEJMoa2204233",
+        "tur": "makale"
+      },
+      {
+        "ad": "Perkovic V, Jardine MJ, Neal B, et al. Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy. N Engl J Med 2019;380(24):2295–2306",
+        "yil": 2019,
+        "url": "https://doi.org/10.1056/NEJMoa1811744",
+        "tur": "makale"
+      },
+      {
+        "ad": "Perkovic V, Tuttle KR, Rossing P, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes. N Engl J Med 2024;391(2):109–121",
+        "yil": 2024,
+        "url": "https://doi.org/10.1056/NEJMoa2403347",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tangri N, Grams ME, Levey AS, et al. Multinational Assessment of Accuracy of Equations for Predicting Risk of Kidney Failure: A Meta-analysis. JAMA 2016;315(2):164–174",
+        "yil": 2016,
+        "url": "https://doi.org/10.1001/jama.2015.18202",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tangri N, Stevens LA, Griffith J, et al. A predictive model for progression of chronic kidney disease to kidney failure. JAMA 2011;305(15):1553–1559",
+        "yil": 2011,
+        "url": "https://doi.org/10.1001/jama.2011.451",
+        "tur": "makale"
+      },
       {
         "ad": "Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group; Stevens PE, Ahmed SB, Carrero JJ, ve ark. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117–S314",
         "yil": 2024,
@@ -145,11 +211,11 @@
     },
     {
       "heading": "Çalışma Tablosu: Kanıtın Ağırlığı",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Kanıtın ağırlığı\" tabindex=\"0\"><table class=\"w-full min-w-[780px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Çalışma</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Topluluk</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ana bulgu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ne değiştirdi</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CREDENCE (UpToDate)</td><td class=\"border border-slate-200 p-2 align-top\">4401 T2D, eGFR 30–89, UACR &gt;300</td><td class=\"border border-slate-200 p-2 align-top\">SDBH %5,3 vs %7,5</td><td class=\"border border-slate-200 p-2 align-top\">Diyabetik KBH'de SGLT2i</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">DAPA-CKD (UpToDate)</td><td class=\"border border-slate-200 p-2 align-top\">4304 kişi, eGFR 25–75, ~2/3 T2D</td><td class=\"border border-slate-200 p-2 align-top\">Tüm nedenli ölüm %4,7 vs %6,8; diyabetsizde benzer etki</td><td class=\"border border-slate-200 p-2 align-top\">Diyabetsiz KBH'ye genişleme</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">EMPA-KIDNEY (UpToDate)</td><td class=\"border border-slate-200 p-2 align-top\">6609 kişi, eGFR 20–44 ya da 45–89 + UACR &gt;200</td><td class=\"border border-slate-200 p-2 align-top\">SDBH %3,3 vs %4,8</td><td class=\"border border-slate-200 p-2 align-top\">Albüminürisiz düşük eGFR'de de</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">FIDELIO-DKD (KDIGO 2024)</td><td class=\"border border-slate-200 p-2 align-top\">5734 T2D, maksimum RASi</td><td class=\"border border-slate-200 p-2 align-top\">eGFR'de ≥%40 düşüş %16,9 vs %20,3</td><td class=\"border border-slate-200 p-2 align-top\">Finerenon önerisi (2A)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FLOW (KDIGO 2024)</td><td class=\"border border-slate-200 p-2 align-top\">3533 T2D, eGFR 25–75</td><td class=\"border border-slate-200 p-2 align-top\">Tüm nedenli ölüm %12,8 vs %15,8</td><td class=\"border border-slate-200 p-2 align-top\">GLP-1 RA böbrek kanıtı</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">STOP-ACEi (KDIGO 2024)</td><td class=\"border border-slate-200 p-2 align-top\">411 kişi, ortalama eGFR 13</td><td class=\"border border-slate-200 p-2 align-top\">Kesmenin yararı yok</td><td class=\"border border-slate-200 p-2 align-top\">G4–G5'te RASi sürer</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">SHARP (UpToDate)</td><td class=\"border border-slate-200 p-2 align-top\">9270 KBH, 6247 diyalizsiz</td><td class=\"border border-slate-200 p-2 align-top\">Bileşik olay %11,3 vs %13,4</td><td class=\"border border-slate-200 p-2 align-top\">Statin/ezetimib</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">SGLT2i G4 meta-analizi (Duni 2026)</td><td class=\"border border-slate-200 p-2 align-top\">2262 diyabetli G4</td><td class=\"border border-slate-200 p-2 align-top\">İlerleme HR 0,66</td><td class=\"border border-slate-200 p-2 align-top\">eGFR &lt;20'de sürdürme</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Finerenon meta-analizi (Rivera-Martinez 2025)</td><td class=\"border border-slate-200 p-2 align-top\">KBH + kalp yetersizliği</td><td class=\"border border-slate-200 p-2 align-top\">Ölüm RR 0,86; hiperkalemi RR 2,31</td><td class=\"border border-slate-200 p-2 align-top\">Kalp-böbrek kesişiminde yarar, K⁺ izlemi</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">KFRE (KDIGO 2024)</td><td class=\"border border-slate-200 p-2 align-top\">8391 geliştirme, 721.357 doğrulama</td><td class=\"border border-slate-200 p-2 align-top\">28/30 kohortta C &gt;0,80</td><td class=\"border border-slate-200 p-2 align-top\">Risk temelli sevk (1A)</td></tr></tbody></table></div>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Kanıtın ağırlığı\" tabindex=\"0\"><table class=\"w-full min-w-[780px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Çalışma</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Topluluk</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ana bulgu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ne değiştirdi</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CREDENCE (Perkovic 2019)</td><td class=\"border border-slate-200 p-2 align-top\">4401 T2D, eGFR 30–89, UACR &gt;300</td><td class=\"border border-slate-200 p-2 align-top\">SDBH %5,3 vs %7,5</td><td class=\"border border-slate-200 p-2 align-top\">Diyabetik KBH'de SGLT2i</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">DAPA-CKD (Heerspink 2020)</td><td class=\"border border-slate-200 p-2 align-top\">4304 kişi, eGFR 25–75, ~2/3 T2D</td><td class=\"border border-slate-200 p-2 align-top\">Tüm nedenli ölüm %4,7 vs %6,8; diyabetsizde benzer etki</td><td class=\"border border-slate-200 p-2 align-top\">Diyabetsiz KBH'ye genişleme</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">EMPA-KIDNEY (Herrington 2023)</td><td class=\"border border-slate-200 p-2 align-top\">6609 kişi, eGFR 20–44 ya da 45–89 + UACR &gt;200</td><td class=\"border border-slate-200 p-2 align-top\">SDBH %3,3 vs %4,8</td><td class=\"border border-slate-200 p-2 align-top\">Albüminürisiz düşük eGFR'de de</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">FIDELIO-DKD (Bakris 2020)</td><td class=\"border border-slate-200 p-2 align-top\">5734 T2D, maksimum RASi</td><td class=\"border border-slate-200 p-2 align-top\">eGFR'de ≥%40 düşüş %16,9 vs %20,3</td><td class=\"border border-slate-200 p-2 align-top\">Finerenon önerisi (2A)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">FLOW (Perkovic 2024)</td><td class=\"border border-slate-200 p-2 align-top\">3533 T2D, eGFR 25–75</td><td class=\"border border-slate-200 p-2 align-top\">Tüm nedenli ölüm %12,8 vs %15,8</td><td class=\"border border-slate-200 p-2 align-top\">GLP-1 RA böbrek kanıtı</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">STOP-ACEi (Bhandari 2022)</td><td class=\"border border-slate-200 p-2 align-top\">411 kişi, ortalama eGFR 13</td><td class=\"border border-slate-200 p-2 align-top\">Kesmenin yararı yok</td><td class=\"border border-slate-200 p-2 align-top\">G4–G5'te RASi sürer</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">SHARP (Baigent 2011)</td><td class=\"border border-slate-200 p-2 align-top\">9270 KBH, 6247 diyalizsiz</td><td class=\"border border-slate-200 p-2 align-top\">Bileşik olay %11,3 vs %13,4</td><td class=\"border border-slate-200 p-2 align-top\">Statin/ezetimib</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">SGLT2i G4 meta-analizi (Duni 2026)</td><td class=\"border border-slate-200 p-2 align-top\">2262 diyabetli G4</td><td class=\"border border-slate-200 p-2 align-top\">İlerleme HR 0,66</td><td class=\"border border-slate-200 p-2 align-top\">eGFR &lt;20'de sürdürme</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Finerenon meta-analizi (Rivera-Martinez 2025)</td><td class=\"border border-slate-200 p-2 align-top\">KBH + kalp yetersizliği</td><td class=\"border border-slate-200 p-2 align-top\">Ölüm RR 0,86; hiperkalemi RR 2,31</td><td class=\"border border-slate-200 p-2 align-top\">Kalp-böbrek kesişiminde yarar, K⁺ izlemi</td></tr><tr class=\"bg-slate-50\"><td class=\"border border-slate-200 p-2 align-top font-bold\">KFRE (Tangri 2011; Tangri 2016)</td><td class=\"border border-slate-200 p-2 align-top\">8391 geliştirme, 721.357 doğrulama</td><td class=\"border border-slate-200 p-2 align-top\">28/30 kohortta C &gt;0,80</td><td class=\"border border-slate-200 p-2 align-top\">Risk temelli sevk (1A)</td></tr></tbody></table></div>"
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Bu turda ölçülenler</h4><ul class=\"text-[12px] text-amber-900 space-y-2 list-disc list-inside ml-1\"><li><strong>Eski sayfada kaynakla çelişen bir sayı bulunmadı.</strong> Eklenen kaynaklardaki farklı eşikler (KB hedefi, sevk, RASi izlemi, bikarbonat) yanlış değil, kaynaklar arası farktır; \"Kılavuzlar Arası Fark\" tablosunda.</li><li><strong>Anemi sıklığındaki Hb eşiği</strong> (erkekte &lt;12, kadında &lt;11 g/dL) CKD-PC kohortunun tanımıdır ve KDIGO 2024 metninde böyle yazar; WHO tanımıyla karıştırılmamalı.</li><li><strong>\"Bikarbonat &lt;18\"</strong> bir tedavi hedefi değil, KDIGO 2024'nün klinik sonucu olabilecek asidoz için verdiği örnektir; Davidson 2027 ve UpToDate daha yüksek hedef koyar.</li><li><strong>Finerenon ölüm verisi iki ayrı soruyu yanıtlar:</strong> FIDELIO-DKD'de tüm nedenli ölümdeki azalma anlamlı değildi; KBH ve kalp yetersizliğini birleştiren meta-analizde anlamlıydı. İkisi çelişmez, topluluk farklı.</li><li><strong>Diyaliz hastasında SGLT2i</strong> için randomize sonlanım verisi yoktur; olumlu sonuçlar geriye dönük kohortlardandır.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Bu turda ölçülenler</h4><ul class=\"text-[12px] text-amber-900 space-y-2 list-disc list-inside ml-1\"><li><strong>Eski sayfada kaynakla çelişen bir sayı bulunmadı.</strong> Eklenen kaynaklardaki farklı eşikler (KB hedefi, sevk, RASi izlemi, bikarbonat) yanlış değil, kaynaklar arası farktır; \"Kılavuzlar Arası Fark\" tablosunda.</li><li><strong>Anemi sıklığındaki Hb eşiği</strong> (erkekte &lt;12, kadında &lt;11 g/dL) CKD-PC kohortunun tanımıdır ve KDIGO 2024 metninde böyle yazar; WHO tanımıyla karıştırılmamalı.</li><li><strong>\"Bikarbonat &lt;18\"</strong> bir tedavi hedefi değil, KDIGO 2024'nün klinik sonucu olabilecek asidoz için verdiği örnektir; Davidson 2027 ve UpToDate daha yüksek hedef koyar.</li><li><strong>Finerenon ölüm verisi iki ayrı soruyu yanıtlar:</strong> FIDELIO-DKD'de tüm nedenli ölümdeki azalma anlamlı değildi; KBH ve kalp yetersizliğini birleştiren meta-analizde anlamlıydı. İkisi çelişmez, topluluk farklı.</li><li><strong>Diyaliz hastasında SGLT2i</strong> için randomize sonlanım verisi yoktur; olumlu sonuçlar geriye dönük kohortlardandır.</li><li>Çalışma tablosunda parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir; metinde yalnız adıyla geçen BiCARB çalışması ve GLP-1 meta-analizi de kaynak listesindedir (sırasıyla BiCARB Study Group 2020 ve Badve 2025). KDIGO 2024, Davidson ve UpToDate adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kılavuzlar Arası Fark",

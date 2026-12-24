@@ -2,8 +2,112 @@
   "title": "Vitamin K Antagonistleri ve DOAC'ların Karşılaştırması ve Geçiş Protokolleri",
   "meta": {
     "kaynakca": "antikoagulasyon",
+    "kaynaklar": [
+      {
+        "ad": "Bytzer P, Connolly SJ, Yang S, et al. Analysis of upper gastrointestinal adverse events among patients given dabigatran in the RE-LY trial. Clin Gastroenterol Hepatol 2013;11(3):246–52.e1–5",
+        "yil": 2013,
+        "url": "https://doi.org/10.1016/j.cgh.2012.10.021",
+        "tur": "makale"
+      },
+      {
+        "ad": "Connolly SJ, Ezekowitz MD, Yusuf S, et al. Dabigatran versus warfarin in patients with atrial fibrillation. N Engl J Med 2009;361(12):1139–1151",
+        "yil": 2009,
+        "url": "https://doi.org/10.1056/NEJMoa0905561",
+        "tur": "makale"
+      },
+      {
+        "ad": "Eikelboom JW, Connolly SJ, Brueckmann M, et al. Dabigatran versus warfarin in patients with mechanical heart valves. N Engl J Med 2013;369(13):1206–1214",
+        "yil": 2013,
+        "url": "https://doi.org/10.1056/NEJMoa1300615",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lip GYH, Keshishian AV, Zhang Y, et al. Oral Anticoagulants for Nonvalvular Atrial Fibrillation in Patients With High Risk of Gastrointestinal Bleeding. JAMA Netw Open 2021;4(8):e2120064",
+        "yil": 2021,
+        "url": "https://doi.org/10.1001/jamanetworkopen.2021.20064",
+        "tur": "makale"
+      },
+      {
+        "ad": "Martin KA, Beyer-Westendorf J, Davidson BL, et al. Use of direct oral anticoagulants in patients with obesity for treatment and prevention of venous thromboembolism: Updated communication from the ISTH SSC Subcommittee on Control of Anticoagulation. J Thromb Haemost 2021;19(8):1874–1882",
+        "yil": 2021,
+        "url": "https://doi.org/10.1111/jth.15358",
+        "tur": "makale"
+      },
+      {
+        "ad": "Pengo V, Denas G, Zoppellaro G, et al. Rivaroxaban vs warfarin in high-risk patients with antiphospholipid syndrome. Blood 2018;132(13):1365–1371",
+        "yil": 2018,
+        "url": "https://doi.org/10.1182/blood-2018-04-848333",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ruff CT, Giugliano RP, Braunwald E, et al. Comparison of the efficacy and safety of new oral anticoagulants with warfarin in patients with atrial fibrillation: a meta-analysis of randomised trials. Lancet 2014;383(9921):955–962",
+        "yil": 2014,
+        "url": "https://doi.org/10.1016/S0140-6736(13)62343-0",
+        "tur": "makale"
+      },
+      {
+        "ad": "Witt DM, Nieuwlaat R, Clark NP, et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: optimal management of anticoagulation therapy. Blood Adv 2018;2(22):3257–3291",
+        "yil": 2018,
+        "url": "https://doi.org/10.1182/bloodadvances.2018024893",
+        "tur": "makale"
+      },
+      {
+        "ad": "Yasuda S, Kaikita K, Akao M, et al. Antithrombotic Therapy for Atrial Fibrillation with Stable Coronary Disease. N Engl J Med 2019;381(12):1103–1113",
+        "yil": 2019,
+        "url": "https://doi.org/10.1056/NEJMoa1904143",
+        "tur": "makale"
+      },
+      {
+        "ad": "Manning WJ, Singer DE, Lip GYH. Atrial fibrillation in adults: Selection of candidates for long-term anticoagulation. UpToDate; son güncelleme 25 Eyl 2026",
+        "yil": 2026,
+        "url": "https://www.uptodate.com/contents/atrial-fibrillation-in-adults-selection-of-candidates-for-long-term-anticoagulation",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Manning WJ, Singer DE, Lip GYH. Atrial fibrillation in adults: Use of oral anticoagulants. UpToDate; son güncelleme 15 Eyl 2026",
+        "yil": 2026,
+        "url": "https://www.uptodate.com/contents/atrial-fibrillation-in-adults-use-of-oral-anticoagulants",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Leung LLK. Direct oral anticoagulants (DOACs) and parenteral direct-acting anticoagulants: Dosing and adverse effects. UpToDate; son güncelleme 27 Tem 2026",
+        "yil": 2026,
+        "url": "https://www.uptodate.com/contents/direct-oral-anticoagulants-doacs-and-parenteral-direct-acting-anticoagulants-dosing-and-adverse-effects",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Douketis JD, Lip GYH. Perioperative management of patients receiving anticoagulants. UpToDate; son güncelleme 23 Mar 2026",
+        "yil": 2026,
+        "url": "https://www.uptodate.com/contents/perioperative-management-of-patients-receiving-anticoagulants",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Lip GYH, Stevens SM. Venous thromboembolism: Initiation of anticoagulation. UpToDate; son güncelleme 26 Ağu 2026",
+        "yil": 2026,
+        "url": "https://www.uptodate.com/contents/venous-thromboembolism-initiation-of-anticoagulation",
+        "tur": "uptodate"
+      },
+      {
+        "ad": "Coyle M, Lynch A, Higgins M, ve ark. Risk of Intracranial Hemorrhage Associated With Direct Oral Anticoagulation vs Antiplatelet Therapy: A Systematic Review and Meta-Analysis. JAMA Netw Open 2024;7(12):e2449017",
+        "yil": 2024,
+        "url": "https://doi.org/10.1001/jamanetworkopen.2024.49017",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hoffman R, Benz EJ, Silberstein LE, Salama ME, ed. Hematology: Basic Principles and Practice. 8. baskı. Elsevier; 2022",
+        "yil": 2022,
+        "url": "https://shop.elsevier.com/books/hematology/hoffman/978-0-323-73388-5",
+        "tur": "kitap"
+      },
+      {
+        "ad": "Wiggins BS, Cibotti-Sun M, Moore MM. 2023 Atrial Fibrillation Guideline-at-a-Glance. J Am Coll Cardiol 2024;83(1)",
+        "yil": 2024,
+        "url": "https://doi.org/10.1016/j.jacc.2023.10.021",
+        "tur": "makale"
+      }
+    ],
     "nisan": "binbasi",
-    "updatedAt": "10 Kas 2026",
+    "updatedAt": "24 Ara 2026",
     "tags": [
       "Hematoloji",
       "Antikoagülasyon",
@@ -81,7 +185,7 @@
     },
     {
       "heading": "Okurken Dikkat: Rakamların Arkası",
-      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>DOAC'lar birbirleriyle randomize karşılaştırılmadı;</strong> \"en güvenli DOAC\" yargıları gözlemsel veriye dayanır.</li><li><strong>Hemorajik inmedeki yarılanma bağıl bir azalmadır;</strong> mutlak fark binde birkaç düzeyindedir.</li><li><strong>Meta-analizdeki olay oranları çalışma süresinin toplamıdır</strong> (medyan izlem 1,8–2,8 yıl), yıllık oran değildir.</li><li><strong>Önceki sürümdeki şu ifadeler kaynakla doğrulanamadığı için çıkarıldı ya da değiştirildi:</strong> \"Sınıf 1A\" öneri sınıfı; dabigatranda \"tartarik asit çekirdeği\" ve \"%10 dispepsi\" (kaynak %12–33 diyor); \"TTR &lt;%70 olan hasta mutlaka geçirilmeli\" (UpToDate bunu öneri olarak verir); LMWH'den dabigatrana 6–12, edoksabana 12–24 saat pencereleri; \"12 ayı doldurmuş stabil KAH\"ta DOAC monoterapisinin \"standart\" olduğu.</li><li><strong>Rivaroksaban eşiği:</strong> bu sayfanın kaynağı (UpToDate, ABD prospektüsü) tek eşik verir: INR &lt;3. Önceki sürümdeki AF/VTE ayrımı (≤3,0 ve ≤2,5) Avrupa ürün bilgisinden geliyor olabilir; elimizdeki kaynaklarda doğrulanmadı.</li><li><strong>Obezitede veri sınırlıdır;</strong> ISTH önerisi VTE için yazılmıştır, AF'ye genellemek ekstrapolasyondur.</li></ul>"
+      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>DOAC'lar birbirleriyle randomize karşılaştırılmadı;</strong> \"en güvenli DOAC\" yargıları gözlemsel veriye dayanır.</li><li><strong>Hemorajik inmedeki yarılanma bağıl bir azalmadır;</strong> mutlak fark binde birkaç düzeyindedir.</li><li><strong>Meta-analizdeki olay oranları çalışma süresinin toplamıdır</strong> (medyan izlem 1,8–2,8 yıl), yıllık oran değildir.</li><li><strong>Önceki sürümdeki şu ifadeler kaynakla doğrulanamadığı için çıkarıldı ya da değiştirildi:</strong> \"Sınıf 1A\" öneri sınıfı; dabigatranda \"tartarik asit çekirdeği\" ve \"%10 dispepsi\" (kaynak %12–33 diyor); \"TTR &lt;%70 olan hasta mutlaka geçirilmeli\" (UpToDate bunu öneri olarak verir); LMWH'den dabigatrana 6–12, edoksabana 12–24 saat pencereleri; \"12 ayı doldurmuş stabil KAH\"ta DOAC monoterapisinin \"standart\" olduğu.</li><li><strong>Rivaroksaban eşiği:</strong> bu sayfanın kaynağı (UpToDate, ABD prospektüsü) tek eşik verir: INR &lt;3. Önceki sürümdeki AF/VTE ayrımı (≤3,0 ve ≤2,5) Avrupa ürün bilgisinden geliyor olabilir; elimizdeki kaynaklarda doğrulanmadı.</li><li><strong>Obezitede veri sınırlıdır;</strong> ISTH önerisi VTE için yazılmıştır, AF'ye genellemek ekstrapolasyondur.</li><li>Metinde adı geçen çalışmaların özgün yayınları kaynak listesindedir: Ruff 2014 (dört çalışmanın meta-analizi), RE-LY (Connolly 2009; mide-bağırsak yakınmaları Bytzer 2013), RE-ALIGN (Eikelboom 2013), TRAPS (Pengo 2018), AFIRE (Yasuda 2019), ARISTOPHANES alt grubu (Lip 2021), ISTH obezite rehberi (Martin 2021) ve ASH kılavuzu (Witt 2018). Özetleriyle karşılaştırıldılar. UpToDate adı, onun kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir.</li></ul>"
     },
     {
       "heading": "Kılavuzlar Arası Fark",

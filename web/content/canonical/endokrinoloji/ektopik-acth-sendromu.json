@@ -1,7 +1,7 @@
 {
   "title": "Ektopik ACTH Sendromu: Etiyopatogenez, Hücresel Tanı Kriterleri ve Tedavi Algoritmaları",
   "meta": {
-    "updatedAt": "13 Ara 2026",
+    "updatedAt": "24 Ara 2026",
     "tags": [
       "Endokrinoloji",
       "Onkoloji",
@@ -13,6 +13,264 @@
     "order": 4,
     "nisan": "binbasi",
     "kaynaklar": [
+      {
+        "ad": "Aron DC, Raff H, Findling JW. Effectiveness versus efficacy: the limited value in clinical practice of high dose dexamethasone suppression testing in the differential diagnosis of adrenocorticotropin-dependent Cushing's syndrome. J Clin Endocrinol Metab 1997;82(6):1780–1785",
+        "yil": 1997,
+        "url": "https://doi.org/10.1210/jcem.82.6.3991",
+        "tur": "makale"
+      },
+      {
+        "ad": "Castinetti F, Morange I, Dufour H, et al. Desmopressin test during petrosal sinus sampling: a valuable tool to discriminate pituitary or ectopic ACTH-dependent Cushing's syndrome. Eur J Endocrinol 2007;157(3):271–277",
+        "yil": 2007,
+        "url": "https://doi.org/10.1530/EJE-07-0215",
+        "tur": "makale"
+      },
+      {
+        "ad": "Daniel E, Aylwin S, Mustafa O, et al. Effectiveness of Metyrapone in Treating Cushing's Syndrome: A Retrospective Multicenter Study in 195 Patients. J Clin Endocrinol Metab 2015;100(11):4146–4154",
+        "yil": 2015,
+        "url": "https://doi.org/10.1210/jc.2015-2616",
+        "tur": "makale"
+      },
+      {
+        "ad": "de Bruin C, Hofland LJ, Nieman LK, et al. Mifepristone effects on tumor somatostatin receptor expression in two patients with Cushing's syndrome due to ectopic adrenocorticotropin secretion. J Clin Endocrinol Metab 2012;97(2):455–462",
+        "yil": 2012,
+        "url": "https://doi.org/10.1210/jc.2011-1264",
+        "tur": "makale"
+      },
+      {
+        "ad": "de Herder WW, Krenning EP, Malchoff CD, et al. Somatostatin receptor scintigraphy: its value in tumor localization in patients with Cushing's syndrome caused by ectopic corticotropin or corticotropin-releasing hormone secretion. Am J Med 1994;96(4):305–312",
+        "yil": 1994,
+        "url": "https://doi.org/10.1016/0002-9343(94)90059-0",
+        "tur": "makale"
+      },
+      {
+        "ad": "de Keyzer Y, Bertagna X, Luton JP, et al. Variable modes of proopiomelanocortin gene transcription in human tumors. Mol Endocrinol 1989;3(1):215–223",
+        "yil": 1989,
+        "url": "https://doi.org/10.1210/mend-3-1-215",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dichek HL, Nieman LK, Oldfield EH, et al. A comparison of the standard high dose dexamethasone suppression test and the overnight 8-mg dexamethasone suppression test for the differential diagnosis of adrenocorticotropin-dependent Cushing's syndrome. J Clin Endocrinol Metab 1994;78(2):418–422",
+        "yil": 1994,
+        "url": "https://doi.org/10.1210/jcem.78.2.8106630",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dickstein G, DeBold CR, Gaitan D, et al. Plasma corticotropin and cortisol responses to ovine corticotropin-releasing hormone (CRH), arginine vasopressin (AVP), CRH plus AVP, and CRH plus metyrapone in patients with Cushing's disease. J Clin Endocrinol Metab 1996;81(8):2934–2941",
+        "yil": 1996,
+        "url": "https://doi.org/10.1210/jcem.81.8.8768855",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dormoy A, Haissaguerre M, Vitellius G, et al. Efficacy and Safety of Osilodrostat in Paraneoplastic Cushing Syndrome: A Real-World Multicenter Study in France. J Clin Endocrinol Metab 2023;108(6):1475–1487",
+        "yil": 2023,
+        "url": "https://doi.org/10.1210/clinem/dgac691",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ejaz S, Vassilopoulou-Sellin R, Busaidy NL, et al. Cushing syndrome secondary to ectopic adrenocorticotropic hormone secretion: the University of Texas MD Anderson Cancer Center Experience. Cancer 2011;117(19):4381–4389",
+        "yil": 2011,
+        "url": "https://doi.org/10.1002/cncr.26029",
+        "tur": "makale"
+      },
+      {
+        "ad": "Elenius H, McGlotten R, Hoang CD, et al. Prospective Evaluation of 68Ga-DOTATATE and 18F-DOPA PET Scans in Detecting Tumors Causing Ectopic ACTH Syndrome. J Clin Endocrinol Metab 2025;110(11):e3794–e3802",
+        "yil": 2025,
+        "url": "https://doi.org/10.1210/clinem/dgaf114",
+        "tur": "makale"
+      },
+      {
+        "ad": "Findling JW, Kehoe ME, Raff H. Identification of patients with Cushing's disease with negative pituitary adrenocorticotropin gradients during inferior petrosal sinus sampling: prolactin as an index of pituitary venous effluent. J Clin Endocrinol Metab 2004;89(12):6005–6009",
+        "yil": 2004,
+        "url": "https://doi.org/10.1210/jc.2004-1378",
+        "tur": "makale"
+      },
+      {
+        "ad": "Fleseriu M, Varlamov EV, Hinojosa-Amaya JM, et al. An individualized approach to the management of Cushing disease. Nat Rev Endocrinol 2023;19(10):581–599",
+        "yil": 2023,
+        "url": "https://doi.org/10.1038/s41574-023-00868-7",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gadelha M, Gatto F, Wildemberg LE, et al. Cushing's syndrome. Lancet 2023;402(10418):2237–2252",
+        "yil": 2023,
+        "url": "https://doi.org/10.1016/S0140-6736(23)01961-X",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hall WA, Luciano MG, Doppman JL, et al. Pituitary magnetic resonance imaging in normal human volunteers: occult adenomas in the general population. Ann Intern Med 1994;120(10):817–820",
+        "yil": 1994,
+        "url": "https://doi.org/10.7326/0003-4819-120-10-199405150-00001",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hanson JA, Sohaib SA, Newell-Price J, et al. Computed tomography appearance of the thymus and anterior mediastinum in active Cushing's syndrome. J Clin Endocrinol Metab 1999;84(2):602–605",
+        "yil": 1999,
+        "url": "https://doi.org/10.1210/jcem.84.2.5501",
+        "tur": "makale"
+      },
+      {
+        "ad": "Heaney A, Loughrey G, McCance D, et al. Is whole-lung CT scanning still necessary in all cases of ACTH-dependent Cushing's syndrome in the era of petrosal sinus sampling? QJM 1999;92(6):335–340",
+        "yil": 1999,
+        "url": "https://doi.org/10.1093/qjmed/92.6.335",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hermus AR, Pieters GF, Pesman GJ, et al. The corticotropin-releasing-hormone test versus the high-dose dexamethasone test in the differential diagnosis of Cushing's syndrome. Lancet 1986;2(8506):540–544",
+        "yil": 1986,
+        "url": "https://doi.org/10.1016/s0140-6736(86)90113-3",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ilias I, Torpy DJ, Pacak K, et al. Cushing's syndrome due to ectopic corticotropin secretion: twenty years' experience at the National Institutes of Health. J Clin Endocrinol Metab 2005;90(8):4955–4962",
+        "yil": 2005,
+        "url": "https://doi.org/10.1210/jc.2004-2527",
+        "tur": "makale"
+      },
+      {
+        "ad": "Isidori AM, Kaltsas GA, Pozza C, et al. The ectopic adrenocorticotropin syndrome: clinical features, diagnosis, management, and long-term follow-up. J Clin Endocrinol Metab 2006;91(2):371–377",
+        "yil": 2006,
+        "url": "https://doi.org/10.1210/jc.2005-1542",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kaltsas GA, Giannulis MG, Newell-Price JD, et al. A critical analysis of the value of simultaneous inferior petrosal sinus sampling in Cushing's disease and the occult ectopic adrenocorticotropin syndrome. J Clin Endocrinol Metab 1999;84(2):487–492",
+        "yil": 1999,
+        "url": "https://doi.org/10.1210/jcem.84.2.5437",
+        "tur": "makale"
+      },
+      {
+        "ad": "Katznelson L. Bilateral adrenalectomy for Cushing's disease. Pituitary 2015;18(2):269–273",
+        "yil": 2015,
+        "url": "https://doi.org/10.1007/s11102-014-0633-2",
+        "tur": "makale"
+      },
+      {
+        "ad": "Liddle GW. Tests of pituitary-adrenal suppressibility in the diagnosis of Cushing's syndrome. J Clin Endocrinol Metab 1960;20:1539–1560",
+        "yil": 1960,
+        "url": "https://doi.org/10.1210/jcem-20-12-1539",
+        "tur": "makale"
+      },
+      {
+        "ad": "Limper AH, Carpenter PC, Scheithauer B, et al. The Cushing syndrome induced by bronchial carcinoid tumors. Ann Intern Med 1992;117(3):209–214",
+        "yil": 1992,
+        "url": "https://doi.org/10.7326/0003-4819-117-3-209",
+        "tur": "makale"
+      },
+      {
+        "ad": "Malchoff CD, Orth DN, Abboud C, et al. Ectopic ACTH syndrome caused by a bronchial carcinoid tumor responsive to dexamethasone, metyrapone, and corticotropin-releasing factor. Am J Med 1988;84(4):760–764",
+        "yil": 1988,
+        "url": "https://doi.org/10.1016/0002-9343(88)90116-7",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mulligan GB, Faiman C, Gupta M, et al. Prolactin measurement during inferior petrosal sinus sampling improves the localization of pituitary adenomas in Cushing's disease. Clin Endocrinol (Oxf) 2012;77(2):268–274",
+        "yil": 2012,
+        "url": "https://doi.org/10.1111/j.1365-2265.2012.04339.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Newell-Price J, King P, Clark AJ. The CpG island promoter of the human proopiomelanocortin gene is methylated in nonexpressing normal tissue and tumors and represses expression. Mol Endocrinol 2001;15(2):338–348",
+        "yil": 2001,
+        "url": "https://doi.org/10.1210/mend.15.2.0599",
+        "tur": "makale"
+      },
+      {
+        "ad": "Newell-Price J, Trainer P, Besser M, et al. The diagnosis and differential diagnosis of Cushing's syndrome and pseudo-Cushing's states. Endocr Rev 1998;19(5):647–672",
+        "yil": 1998,
+        "url": "https://doi.org/10.1210/edrv.19.5.0346",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nieman LK, Chrousos GP, Oldfield EH, et al. The ovine corticotropin-releasing hormone stimulation test and the dexamethasone suppression test in the differential diagnosis of Cushing's syndrome. Ann Intern Med 1986;105(6):862–867",
+        "yil": 1986,
+        "url": "https://doi.org/10.7326/0003-4819-105-6-862",
+        "tur": "makale"
+      },
+      {
+        "ad": "Oldfield EH, Doppman JL, Nieman LK, et al. Petrosal sinus sampling with and without corticotropin-releasing hormone for the differential diagnosis of Cushing's syndrome. N Engl J Med 1991;325(13):897–905",
+        "yil": 1991,
+        "url": "https://doi.org/10.1056/NEJM199109263251301",
+        "tur": "makale"
+      },
+      {
+        "ad": "Oliver RL, Davis JR, White A. Characterisation of ACTH related peptides in ectopic Cushing's syndrome. Pituitary 2003;6(3):119–126",
+        "yil": 2003,
+        "url": "https://doi.org/10.1023/b:pitu.0000011172.26649.df",
+        "tur": "makale"
+      },
+      {
+        "ad": "Pacak K, Ilias I, Chen CC, et al. The role of [(18)F]fluorodeoxyglucose positron emission tomography and [(111)In]-diethylenetriaminepentaacetate-D-Phe-pentetreotide scintigraphy in the localization of ectopic adrenocorticotropin-secreting tumors causing Cushing's syndrome. J Clin Endocrinol Metab 2004;89(5):2214–2221",
+        "yil": 2004,
+        "url": "https://doi.org/10.1210/jc.2003-031812",
+        "tur": "makale"
+      },
+      {
+        "ad": "Picon A, Bertagna X, de Keyzer Y. Analysis of the human proopiomelanocortin gene promoter in a small cell lung carcinoma cell line reveals an unusual role for E2F transcription factors. Oncogene 1999;18(16):2627–2633",
+        "yil": 1999,
+        "url": "https://doi.org/10.1038/sj.onc.1202635",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ragnarsson O, Juhlin CC, Torpy DJ, et al. A clinical perspective on ectopic Cushing's syndrome. Trends Endocrinol Metab 2024;35(4):347–360",
+        "yil": 2024,
+        "url": "https://doi.org/10.1016/j.tem.2023.12.003",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sarlis NJ, Chanock SJ, Nieman LK. Cortisolemic indices predict severe infections in Cushing syndrome due to ectopic production of adrenocorticotropin. J Clin Endocrinol Metab 2000;85(1):42–47",
+        "yil": 2000,
+        "url": "https://doi.org/10.1210/jcem.85.1.6294",
+        "tur": "makale"
+      },
+      {
+        "ad": "Stewart PM, Gibson S, Crosby SR, et al. ACTH precursors characterize the ectopic ACTH syndrome. Clin Endocrinol (Oxf) 1994;40(2):199–204",
+        "yil": 1994,
+        "url": "https://doi.org/10.1111/j.1365-2265.1994.tb02468.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Strott CA, Nugent CA, Tyler FH. Cushing's syndrome caused by bronchial adenomas. Am J Med 1968;44(1):97–104",
+        "yil": 1968,
+        "url": "https://doi.org/10.1016/0002-9343(68)90240-4",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tabarin A, Bertherat J, Decoudier B, ve ark. Safety and Effectiveness of Osilodrostat in Patients with Non-Pituitary Cushing’s Syndrome: Results from the Retrospective Observational LINC 7 Study (kongre özeti SAT-671). Journal of the Endocrine Society 2024;8(Suppl 1).",
+        "yil": 2024,
+        "url": "https://doi.org/10.1210/jendso/bvae163.2303",
+        "tur": "makale"
+      },
+      {
+        "ad": "Toivanen S, Leijon H, Arola A, et al. Characteristics and outcomes of the Finnish ectopic ACTH syndrome cohort. Endocrine 2021;74(2):387–395",
+        "yil": 2021,
+        "url": "https://doi.org/10.1007/s12020-021-02768-0",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tsagarakis S, Vassiliadi D, Kaskarelis IS, et al. The application of the combined corticotropin-releasing hormone plus desmopressin stimulation during petrosal sinus sampling is both sensitive and specific in differentiating patients with Cushing's disease from patients with the occult ectopic adrenocorticotropin syndrome. J Clin Endocrinol Metab 2007;92(6):2080–2086",
+        "yil": 2007,
+        "url": "https://doi.org/10.1210/jc.2006-2691",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wannachalee T, Turcu AF, Bancos I, et al. The Clinical Impact of [(68) Ga]-DOTATATE PET/CT for the Diagnosis and Management of Ectopic Adrenocorticotropic Hormone - Secreting Tumours. Clin Endocrinol (Oxf) 2019;91(2):288–294",
+        "yil": 2019,
+        "url": "https://doi.org/10.1111/cen.14008",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wind JJ, Lonser RR, Nieman LK, et al. The lateralization accuracy of inferior petrosal sinus sampling in 501 patients with Cushing's disease. J Clin Endocrinol Metab 2013;98(6):2285–2293",
+        "yil": 2013,
+        "url": "https://doi.org/10.1210/jc.2012-3943",
+        "tur": "makale"
+      },
+      {
+        "ad": "Yaneva M, Mosnier-Pudar H, Dugué MA, et al. Midnight salivary cortisol for the initial diagnosis of Cushing's syndrome of various causes. J Clin Endocrinol Metab 2004;89(7):3345–3351",
+        "yil": 2004,
+        "url": "https://doi.org/10.1210/jc.2003-031790",
+        "tur": "makale"
+      },
       {
         "ad": "The Adrenal Cortex. Williams Textbook of Endocrinology, 15. baskı, Bölüm 13. Elsevier",
         "yil": 2025,
@@ -53,31 +311,31 @@
   "sections": [
     {
       "heading": "1. Tanım, Sıklık ve Tümörler",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ektopik ACTH sendromu, hipofiz dışı bir tümörün ACTH salgılamasıyla oluşan Cushing sendromudur; olguların %15'e kadarını oluşturur [Williams]. UpToDate sıklığı %10–15 verir [UpToDate Nieman]. Cushing sendromunun genel kliniği <a href=\"/topics/endokrinoloji/cushing-sendromu-patofizyoloji-klinik\" class=\"text-sky-700 underline\">Cushing Sendromu</a>, hayatı tehdit eden tablo <a href=\"/topics/endokrinoloji/siddetli-cushing-sendromu-ileri-okuma\" class=\"text-sky-700 underline\">Şiddetli Cushing Sendromu</a> sayfasındadır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>İki klinik grup:</strong> (1) küçük hücreli bronş karsinomu ve hızlı çoğalan nöroendokrin karsinom (ör. pankreas) gibi çok malign tümörler — tablo sıklıkla kilo kaybı, güçsüzlük ve pigmentasyonla seyreder, ACTH ve kortizol çok yüksek olabilir; (2) timus ve bronş nöroendokrin tümörleri (karsinoid) gibi yavaş seyirli tümörler [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Yavaş seyirli tümörler olguların yaklaşık %20'sini açıklar; belirti ve bulgular başvurudan genellikle 18 ay önce vardır. Cushing tanısı konunca asıl ayırıcı tanı güçlüğü Cushing hastalığı ile bu yavaş seyirli ektopik nedenler arasındadır [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Akciğer kanserli hastaların %0,5'inde ektopik ACTH vardır; küçük hücreli kanserde POMC transkriptleri sık bulunsa da tümörlerin yalnız %0,5–1'i sendroma yol açar [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Cushing hastalığı ve adrenal adenom kadınlarda dört kat sıktır; ektopik ACTH sıklığı bronş karsinomuyla paralel gider [Williams].</li></ul></div><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ektopik ACTH ile ilişkili tümörler (Williams Tablo 13.7)\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tümör</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Yaklaşık sıklık</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Akciğer nöroendokrin tümörleri</td><td class=\"border border-slate-200 p-2 align-top\">%20–40</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Küçük hücreli akciğer karsinomu</td><td class=\"border border-slate-200 p-2 align-top\">%5–20</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Gizli (bulunamayan) nöroendokrin tümörler</td><td class=\"border border-slate-200 p-2 align-top\">%10–20</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Pankreas / bağırsak nöroendokrin tümörleri</td><td class=\"border border-slate-200 p-2 align-top\">%10–15</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Timus nöroendokrin tümörleri</td><td class=\"border border-slate-200 p-2 align-top\">%5–10</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer nöroendokrin tümörler</td><td class=\"border border-slate-200 p-2 align-top\">%5–10</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Medüller tiroid karsinomu</td><td class=\"border border-slate-200 p-2 align-top\">%5–10</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Feokromositoma ve ilişkili tümörler</td><td class=\"border border-slate-200 p-2 align-top\">%5</td></tr></tbody></table></div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Ağır Cushing olgularında ise neden neredeyse her zaman ektopik ACTH'dir; çoğu göğüs içi, yarısından fazlası küçük hücreli akciğer kanseri [SEEN 2025]. İki tablo farklı toplulukları anlatır: tüm ektopik olgularda yavaş seyirli akciğer nöroendokrin tümörleri öndedir, en ağır olgularda küçük hücreli kanser.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ektopik ACTH sendromu, hipofiz dışı bir tümörün ACTH salgılamasıyla oluşan Cushing sendromudur; olguların %15'e kadarını oluşturur [Williams]. UpToDate sıklığı %10–15 verir [UpToDate Nieman]. Cushing sendromunun genel kliniği <a href=\"/topics/endokrinoloji/cushing-sendromu-patofizyoloji-klinik\" class=\"text-sky-700 underline\">Cushing Sendromu</a>, hayatı tehdit eden tablo <a href=\"/topics/endokrinoloji/siddetli-cushing-sendromu-ileri-okuma\" class=\"text-sky-700 underline\">Şiddetli Cushing Sendromu</a> sayfasındadır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>İki klinik grup:</strong> (1) küçük hücreli bronş karsinomu ve hızlı çoğalan nöroendokrin karsinom (ör. pankreas) gibi çok malign tümörler — tablo sıklıkla kilo kaybı, güçsüzlük ve pigmentasyonla seyreder, ACTH ve kortizol çok yüksek olabilir; (2) timus ve bronş nöroendokrin tümörleri (karsinoid) gibi yavaş seyirli tümörler [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Yavaş seyirli tümörler olguların yaklaşık %20'sini açıklar; belirti ve bulgular başvurudan genellikle 18 ay önce vardır. Cushing tanısı konunca asıl ayırıcı tanı güçlüğü Cushing hastalığı ile bu yavaş seyirli ektopik nedenler arasındadır [Isidori 2006; Limper 1992; Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Akciğer kanserli hastaların %0,5'inde ektopik ACTH vardır; küçük hücreli kanserde POMC transkriptleri sık bulunsa da tümörlerin yalnız %0,5–1'i sendroma yol açar [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Cushing hastalığı ve adrenal adenom kadınlarda dört kat sıktır; ektopik ACTH sıklığı bronş karsinomuyla paralel gider [Williams].</li></ul></div><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ektopik ACTH ile ilişkili tümörler (Williams Tablo 13.7)\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tümör</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Yaklaşık sıklık</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Akciğer nöroendokrin tümörleri</td><td class=\"border border-slate-200 p-2 align-top\">%20–40</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Küçük hücreli akciğer karsinomu</td><td class=\"border border-slate-200 p-2 align-top\">%5–20</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Gizli (bulunamayan) nöroendokrin tümörler</td><td class=\"border border-slate-200 p-2 align-top\">%10–20</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Pankreas / bağırsak nöroendokrin tümörleri</td><td class=\"border border-slate-200 p-2 align-top\">%10–15</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Timus nöroendokrin tümörleri</td><td class=\"border border-slate-200 p-2 align-top\">%5–10</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer nöroendokrin tümörler</td><td class=\"border border-slate-200 p-2 align-top\">%5–10</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Medüller tiroid karsinomu</td><td class=\"border border-slate-200 p-2 align-top\">%5–10</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Feokromositoma ve ilişkili tümörler</td><td class=\"border border-slate-200 p-2 align-top\">%5</td></tr></tbody></table></div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Ağır Cushing olgularında ise neden neredeyse her zaman ektopik ACTH'dir; çoğu göğüs içi, yarısından fazlası küçük hücreli akciğer kanseri [Dormoy 2023; Ragnarsson 2024; SEEN 2025]. İki tablo farklı toplulukları anlatır: tüm ektopik olgularda yavaş seyirli akciğer nöroendokrin tümörleri öndedir, en ağır olgularda küçük hücreli kanser.</li></ul></div>"
     },
     {
       "heading": "2. Mekanizma",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Ektopik tümörlerde POMC geni farklı promotorlardan okunup normal hipofizdekinden (tipik 1450 nt) uzun transkriptler oluşabilir; bu, glukokortikoid geri bildirimine direnci kısmen açıklayabilir. Dokuya özgü transkripsiyon faktörleri ve POMC promotorunun metillenmemesi de öne sürülür [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• POMC'nin yıkımı dokuya özgüdür; dolaşımda ACTH öncülleri (pro-ACTH) artabilir ve ACTH ölçümlerinde çapraz tepkime verebilir. Öncül ölçümü rutin değildir ve ektopik kaynağı gösterdiği kanıtlanmamıştır [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Ektopik ACTH yapımı normal glukokortikoid geri bildirimine yanıt vermez (glukokortikoid reseptörü ya da sinyal kusuru) — ama bu direnç mutlak değildir; ayırıcı tanının zor olmasının bir nedeni budur [Williams]. Akciğer nöroendokrin tümörlerinin bir kısmı yüksek doz deksametazonla baskılanabilir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Hipokalemik alkaloz:</strong> böbrekte kortizolü kortizona çeviren 11β-HSD2 kortizolü mineralokortikoid reseptöründen korur; ektopik sendromda kortizol yapımı çok yüksek olduğu için bu koruma aşılır ve mineralokortikoid fazlalığı tablosu oluşur. İdrarda kortizol/kortizon metabolit oranının artmasıyla gösterilebilir [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Ektopik CRH:</strong> çok nadirdir; genellikle bronş karsinoidi, medüller tiroid ya da prostat karsinomu CRH'yi tek başına ya da ACTH ile birlikte salgılar. Hipofizde adenom değil kortikotrop hiperplazisi görülür; hastaların %50'si yüksek doz deksametazona dirençlidir. Bazı ektopik ACTH hastalarında görülen deksametazonla baskılanmayı açıklayabilir [Williams].</li></ul></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/ektopik-acth-mekanizma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/ektopik-acth-mekanizma.svg\" width=\"640\" height=\"420\" loading=\"lazy\" alt=\"Tümörde POMC farklı promotordan okunur, ACTH çok yükselir ve glukokortikoid geri bildirimine çoğunlukla yanıt vermez. Çok yüksek kortizol böbrekte 11β-HSD2 kalkanını aşar ve mineralokortikoid reseptörünü uyarır; hipokalemik alkaloz ektopikte yüzde 95'ten fazla, Cushing hastalığında yüzde 10'dan azdır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Geri bildirimi duymayan tümör, aşılan böbrek kalkanı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Ektopik tümörlerde POMC geni farklı promotorlardan okunup normal hipofizdekinden (tipik 1450 nt) uzun transkriptler oluşabilir; bu, glukokortikoid geri bildirimine direnci kısmen açıklayabilir. Dokuya özgü transkripsiyon faktörleri ve POMC promotorunun metillenmemesi de öne sürülür [de Keyzer 1989; Picon 1999; Newell-Price 2001].</li><li class=\"bg-slate-50 p-2 rounded\">• POMC'nin yıkımı dokuya özgüdür; dolaşımda ACTH öncülleri (pro-ACTH) artabilir ve ACTH ölçümlerinde çapraz tepkime verebilir. Öncül ölçümü rutin değildir ve ektopik kaynağı gösterdiği kanıtlanmamıştır [Stewart 1994; Oliver 2003; Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• Ektopik ACTH yapımı normal glukokortikoid geri bildirimine yanıt vermez (glukokortikoid reseptörü ya da sinyal kusuru) — ama bu direnç mutlak değildir; ayırıcı tanının zor olmasının bir nedeni budur [Williams]. Akciğer nöroendokrin tümörlerinin bir kısmı yüksek doz deksametazonla baskılanabilir [Strott 1968; Malchoff 1988].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Hipokalemik alkaloz:</strong> böbrekte kortizolü kortizona çeviren 11β-HSD2 kortizolü mineralokortikoid reseptöründen korur; ektopik sendromda kortizol yapımı çok yüksek olduğu için bu koruma aşılır ve mineralokortikoid fazlalığı tablosu oluşur. İdrarda kortizol/kortizon metabolit oranının artmasıyla gösterilebilir [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Ektopik CRH:</strong> çok nadirdir; genellikle bronş karsinoidi, medüller tiroid ya da prostat karsinomu CRH'yi tek başına ya da ACTH ile birlikte salgılar. Hipofizde adenom değil kortikotrop hiperplazisi görülür; hastaların %50'si yüksek doz deksametazona dirençlidir. Bazı ektopik ACTH hastalarında görülen deksametazonla baskılanmayı açıklayabilir [Williams].</li></ul></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/ektopik-acth-mekanizma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/ektopik-acth-mekanizma.svg\" width=\"640\" height=\"420\" loading=\"lazy\" alt=\"Tümörde POMC farklı promotordan okunur, ACTH çok yükselir ve glukokortikoid geri bildirimine çoğunlukla yanıt vermez. Çok yüksek kortizol böbrekte 11β-HSD2 kalkanını aşar ve mineralokortikoid reseptörünü uyarır; hipokalemik alkaloz ektopikte yüzde 95'ten fazla, Cushing hastalığında yüzde 10'dan azdır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Geri bildirimi duymayan tümör, aşılan böbrek kalkanı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "3. Klinik İpuçları",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Cushing hastalığı ile karşılaştırma\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bulgu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ektopik ACTH</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Cushing hastalığı</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipokalemik alkaloz</td><td class=\"border border-slate-200 p-2 align-top\">&gt;%95</td><td class=\"border border-slate-200 p-2 align-top\">&lt;%10 (başka yerde %10–15)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Deri pigmentasyonu</td><td class=\"border border-slate-200 p-2 align-top\">Sık</td><td class=\"border border-slate-200 p-2 align-top\">Nadir</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Cinsiyet</td><td class=\"border border-slate-200 p-2 align-top\">Kadın üstünlüğü yok denecek kadar az</td><td class=\"border border-slate-200 p-2 align-top\">Kadınlarda 4 kat sık</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Başlangıç</td><td class=\"border border-slate-200 p-2 align-top\">Malign tümörde hızlı, kilo kaybı ve güçsüzlük</td><td class=\"border border-slate-200 p-2 align-top\">Daha yavaş</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tablo: Williams. Çok yüksek UFC ve ACTH, hipokalemi ve hızlı başlangıç ektopik ACTH tanısını destekler [UpToDate Nieman]. Ektopik serilerde enfeksiyon %23–55 [Barbot 2024]; profilaksi <a href=\"/topics/endokrinoloji/siddetli-cushing-sendromu-ileri-okuma\" class=\"text-sky-700 underline\">Şiddetli Cushing</a> sayfasında.</p>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Cushing hastalığı ile karşılaştırma\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bulgu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Ektopik ACTH</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Cushing hastalığı</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Hipokalemik alkaloz</td><td class=\"border border-slate-200 p-2 align-top\">&gt;%95</td><td class=\"border border-slate-200 p-2 align-top\">&lt;%10 (başka yerde %10–15)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Deri pigmentasyonu</td><td class=\"border border-slate-200 p-2 align-top\">Sık</td><td class=\"border border-slate-200 p-2 align-top\">Nadir</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Cinsiyet</td><td class=\"border border-slate-200 p-2 align-top\">Kadın üstünlüğü yok denecek kadar az</td><td class=\"border border-slate-200 p-2 align-top\">Kadınlarda 4 kat sık</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Başlangıç</td><td class=\"border border-slate-200 p-2 align-top\">Malign tümörde hızlı, kilo kaybı ve güçsüzlük</td><td class=\"border border-slate-200 p-2 align-top\">Daha yavaş</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tablo: Williams. Çok yüksek UFC ve ACTH, hipokalemi ve hızlı başlangıç ektopik ACTH tanısını destekler [UpToDate Nieman]. Ektopik serilerde enfeksiyon %23–55 [Sarlis 2000; Ilias 2005; Ejaz 2011; Toivanen 2021]; profilaksi <a href=\"/topics/endokrinoloji/siddetli-cushing-sendromu-ileri-okuma\" class=\"text-sky-700 underline\">Şiddetli Cushing</a> sayfasında.</p>"
     },
     {
       "heading": "4. Tanı: ACTH Bağımlılığı",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Hiperkortizolizm kanıtlandıktan sonra plazma ACTH bakılır: &gt;20 pg/mL (4,4 pmol/L) ACTH bağımlı; &lt;10 pg/mL (2,2 pmol/L) ACTH bağımsız; 10–20 pg/mL arası daha az kesin — 4–6 hafta haftalık yüksek UFC ya da gece tükürük kortizolünden sonra yinelenir, ara değerde kalırsa CRH ya da desmopressin testi yardımcıdır [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• Ektopik sendromda ACTH genellikle yüksektir (&gt;20 pmol/L, &gt;90 pg/mL) ama Cushing hastalığında olguların %30'unda değerler örtüşür; ACTH düzeyi iki nedeni ayırmaz [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• ACTH bağımlı hastada hipofiz MR'ı çekilir. Sağlıklı kişilerin yaklaşık %10'unda &lt;6 mm hipofiz lezyonu vardır; bu yüzden eşik 6 mm'dir. Bir merkezde MR, ektopik ACTH hastalarının %18'ine kadarında yanlışlıkla tümör düşündürdü [UpToDate Nieman].</li></ul></div>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Hiperkortizolizm kanıtlandıktan sonra plazma ACTH bakılır: &gt;20 pg/mL (4,4 pmol/L) ACTH bağımlı; &lt;10 pg/mL (2,2 pmol/L) ACTH bağımsız; 10–20 pg/mL arası daha az kesin — 4–6 hafta haftalık yüksek UFC ya da gece tükürük kortizolünden sonra yinelenir, ara değerde kalırsa CRH ya da desmopressin testi yardımcıdır [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• Ektopik sendromda ACTH genellikle yüksektir (&gt;20 pmol/L, &gt;90 pg/mL) ama Cushing hastalığında olguların %30'unda değerler örtüşür; ACTH düzeyi iki nedeni ayırmaz [Yaneva 2004; Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• ACTH bağımlı hastada hipofiz MR'ı çekilir. Sağlıklı kişilerin yaklaşık %10'unda &lt;6 mm hipofiz lezyonu vardır; bu yüzden eşik 6 mm'dir. Bir merkezde MR, ektopik ACTH hastalarının %18'ine kadarında yanlışlıkla tümör düşündürdü [Hall 1994; Ilias 2005; UpToDate Nieman].</li></ul></div>"
     },
     {
       "heading": "5. Tanı: Hipofiz mi, Ektopik mi?",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ayırıcı testler\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Test</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Nasıl</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Yorum</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yüksek doz deksametazon (8 mg)</td><td class=\"border border-slate-200 p-2 align-top\">Gece 23–24'te 8 mg, sabah serum kortizolü; ya da 48 saatlik test [UpToDate Nieman]</td><td class=\"border border-slate-200 p-2 align-top\">Cushing hastalığında kortizol düşer (&gt;%50); Cushing hastalarının %50'ye kadarı baskılanmayabilir, özgüllük %100 değil [UpToDate Nieman]. Kadında ön test olasılığı %90 iken duyarlılık %80 [Williams]</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CRH testi</td><td class=\"border border-slate-200 p-2 align-top\">1 µg/kg ya da 100 µg IV; 1–2 saat 15 dakikada bir ACTH ve kortizol [Williams]</td><td class=\"border border-slate-200 p-2 align-top\">Cushing hastalığında ACTH &gt;%50, kortizol &gt;%20 artar; ACTH %100 ya da kortizol %50 artışı ektopiği fiilen dışlar; duyarlılık ve özgüllük ~%90; Cushing hastalarının %10'a kadarı yanıt vermez [Williams]. CRH şu anda bulunamıyor [UpToDate Nieman]</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Desmopressin testi</td><td class=\"border border-slate-200 p-2 align-top\">CRH yerine</td><td class=\"border border-slate-200 p-2 align-top\">Çoğu Cushing hastalığında CRH'ye benzer yanıt [UpToDate Nieman]; bazı ektopik hastalarda da yanıt görüldü [Williams]</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İnferior petrozal sinüs örneklemesi (IPSS)</td><td class=\"border border-slate-200 p-2 align-top\">İki sinüs + periferik ven; CRH (1 µg/kg, en çok 100 µg) ya da desmopressin 10 µg IV öncesi ve sonrası [UpToDate Nieman]</td><td class=\"border border-slate-200 p-2 align-top\">Hipofiz: bazal oran ≥2 ya da uyarı sonrası ≥3 [UpToDate Nieman]; ektopikte oran hemen her zaman &lt;1,4 [Williams]</td></tr></tbody></table></div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>IPSS başarısı:</strong> 14 çalışmada Cushing hastalığında duyarlılık %95 (759/800), ektopikte özgüllük %93 (115/124) [UpToDate Nieman]. CRH sonrası oran &gt;3 için duyarlılık %95, özgüllük yaklaşık %100 [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Ne zaman IPSS:</strong> MR belirsizse (&lt;6 mm) ya da invaziv olmayan testler uyumsuzsa. MR'da &gt;6 mm tümör ve testler Cushing hastalığıyla uyumluysa gerekmez; MR normal ama iki test de pozitifse Cushing hastalığı neredeyse kesindir [UpToDate Nieman]. Hiçbir invaziv olmayan testin tanısal doğruluğu yüksek değildir; birçok hasta IPSS'ye gider [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Tuzaklar:</strong> kateter juguler bulbusta değil sinüste olmalı; işlem sonunda venografi yapılır. Gradyan yoksa ve venografi normalse örneklerde prolaktine göre düzeltme yanlış negatifliği azaltır [Williams; UpToDate Nieman]. Uyarılmış zirve petrozal ACTH &lt;400 pg/mL düşük değer sonucu yeniden düşündürür [UpToDate Nieman]. Normal kortikotropların baskılandığından emin olmak için IPSS'den önce 4–6 hafta haftalık UFC ya da gece tükürük kortizolü yinelenir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Deneyim:</strong> iki sinüs, işlemi sık yapan ellerde %98'e kadar başarıyla kateterize edilir; deneyim yoksa invaziv olmayan yaklaşım ya da deneyimli merkeze sevk [UpToDate Nieman]. Tromboz riski nedeniyle UpToDate yazarı işlem öncesi heparin önerir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• IPSS pozitifse akciğer ya da karın görüntülemesi gerekmez [UpToDate Nieman].</li></ul></div>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ayırıcı testler\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Test</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Nasıl</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Yorum</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yüksek doz deksametazon (8 mg)</td><td class=\"border border-slate-200 p-2 align-top\">Gece 23–24'te 8 mg, sabah serum kortizolü; ya da 48 saatlik test [Liddle 1960; Dichek 1994; UpToDate Nieman]</td><td class=\"border border-slate-200 p-2 align-top\">Cushing hastalığında kortizol düşer (&gt;%50); Cushing hastalarının %50'ye kadarı baskılanmayabilir, özgüllük %100 değil [Aron 1997; UpToDate Nieman]. Kadında ön test olasılığı %90 iken duyarlılık %80 [Williams]</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CRH testi</td><td class=\"border border-slate-200 p-2 align-top\">1 µg/kg ya da 100 µg IV; 1–2 saat 15 dakikada bir ACTH ve kortizol [Williams]</td><td class=\"border border-slate-200 p-2 align-top\">Cushing hastalığında ACTH &gt;%50, kortizol &gt;%20 artar; ACTH %100 ya da kortizol %50 artışı ektopiği fiilen dışlar; duyarlılık ve özgüllük ~%90; Cushing hastalarının %10'a kadarı yanıt vermez [Williams]. CRH şu anda bulunamıyor [UpToDate Nieman]</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Desmopressin testi</td><td class=\"border border-slate-200 p-2 align-top\">CRH yerine</td><td class=\"border border-slate-200 p-2 align-top\">Çoğu Cushing hastalığında CRH'ye benzer yanıt [Dickstein 1996]; bazı ektopik hastalarda da yanıt görüldü [Williams]</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İnferior petrozal sinüs örneklemesi (IPSS)</td><td class=\"border border-slate-200 p-2 align-top\">İki sinüs + periferik ven; CRH (1 µg/kg, en çok 100 µg) ya da desmopressin 10 µg IV öncesi ve sonrası [Castinetti 2007; Tsagarakis 2007; UpToDate Nieman]</td><td class=\"border border-slate-200 p-2 align-top\">Hipofiz: bazal oran ≥2 ya da uyarı sonrası ≥3 [Oldfield 1991]; ektopikte oran hemen her zaman &lt;1,4 [Williams]</td></tr></tbody></table></div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>IPSS başarısı:</strong> 14 çalışmada Cushing hastalığında duyarlılık %95 (759/800), ektopikte özgüllük %93 (115/124) [UpToDate Nieman]. CRH sonrası oran &gt;3 için duyarlılık %95, özgüllük yaklaşık %100 [Kaltsas 1999].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Ne zaman IPSS:</strong> MR belirsizse (&lt;6 mm) ya da invaziv olmayan testler uyumsuzsa. MR'da &gt;6 mm tümör ve testler Cushing hastalığıyla uyumluysa gerekmez; MR normal ama iki test de pozitifse Cushing hastalığı neredeyse kesindir [Nieman 1986; Hermus 1986; UpToDate Nieman]. Hiçbir invaziv olmayan testin tanısal doğruluğu yüksek değildir; birçok hasta IPSS'ye gider [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Tuzaklar:</strong> kateter juguler bulbusta değil sinüste olmalı; işlem sonunda venografi yapılır. Gradyan yoksa ve venografi normalse örneklerde prolaktine göre düzeltme yanlış negatifliği azaltır [Findling 2004; Mulligan 2012; Williams; UpToDate Nieman]. Uyarılmış zirve petrozal ACTH &lt;400 pg/mL düşük değer sonucu yeniden düşündürür [Wind 2013]. Normal kortikotropların baskılandığından emin olmak için IPSS'den önce 4–6 hafta haftalık UFC ya da gece tükürük kortizolü yinelenir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Deneyim:</strong> iki sinüs, işlemi sık yapan ellerde %98'e kadar başarıyla kateterize edilir; deneyim yoksa invaziv olmayan yaklaşım ya da deneyimli merkeze sevk [Kaltsas 1999]. Tromboz riski nedeniyle UpToDate yazarı işlem öncesi heparin önerir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• IPSS pozitifse akciğer ya da karın görüntülemesi gerekmez [Heaney 1999; UpToDate Nieman].</li></ul></div>"
     },
     {
       "heading": "6. Tümörü Bulmak",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Önce göğüs:</strong> ACTH salgılayan tümörlerin çoğu göğüstedir; ince kesitli (1–2 mm) toraks BT ile başlanır. Küçük akciğer nöroendokrin tümörleri BT ya da MR'da damarlarla karışabilir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• Gizli olguda toraks, karın ve pelvisin 0,1–0,5 cm aralıklı yüksek çözünürlüklü BT/MR'ı gerekebilir [Williams]. Karın görüntülemesi gizli bağırsak tümörünü nadiren bulur ama pankreas nöroendokrin tümörü, feokromositoma ya da karaciğer metastazını gösterebilir; boyun ve pelvis çoğu kez işlevsel görüntüleme bir hedef gösterdikten sonra çekilir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• Cushing hastalarının yaklaşık üçte birinde MR'da küçük timus kitlesi görülür; genellikle (özellikle 40 yaş altında) normal timus dokusudur [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Somatostatin reseptörü görüntüleme:</strong> <sup>68</sup>Ga-DOTATATE PET/BT birkaç milimetrelik tümörü gösterebilir ve hipofiz hastalığı dışlanmış ACTH bağımlı hastada düşünülmelidir; ama kesitsel görüntülemede görülmeyen bir lezyonu bulması nadirdir [Williams]. Bir çalışmada ilk değerlendirmede şüpheli tümörü 17 hastanın 11'inde (%65) gösterdi [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• 24 hastalık ileriye dönük çalışmada <sup>18</sup>F-DOPA PET/BT duyarlılığı %88, <sup>68</sup>Ga-DOTATATE %79; ikisi BT ve MR'ın değerini artırdı. FDG PET rutin önerilmez [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Tekrar tarama:</strong> hiperkortizolizm tümördeki sst2 reseptörünü azaltabilir; kortizolü düşüren ya da etkisini engelleyen tedaviden aylar sonra yinelenen tarama başta negatif olan kaynağı gösterebilir [Williams].</li></ul></div>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Önce göğüs:</strong> ACTH salgılayan tümörlerin çoğu göğüstedir; ince kesitli (1–2 mm) toraks BT ile başlanır. Küçük akciğer nöroendokrin tümörleri BT ya da MR'da damarlarla karışabilir [Newell-Price 1998; UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• Gizli olguda toraks, karın ve pelvisin 0,1–0,5 cm aralıklı yüksek çözünürlüklü BT/MR'ı gerekebilir [Williams]. Karın görüntülemesi gizli bağırsak tümörünü nadiren bulur ama pankreas nöroendokrin tümörü, feokromositoma ya da karaciğer metastazını gösterebilir; boyun ve pelvis çoğu kez işlevsel görüntüleme bir hedef gösterdikten sonra çekilir [UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• Cushing hastalarının yaklaşık üçte birinde MR'da küçük timus kitlesi görülür; genellikle (özellikle 40 yaş altında) normal timus dokusudur [Hanson 1999].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Somatostatin reseptörü görüntüleme:</strong> <sup>68</sup>Ga-DOTATATE PET/BT birkaç milimetrelik tümörü gösterebilir ve hipofiz hastalığı dışlanmış ACTH bağımlı hastada düşünülmelidir; ama kesitsel görüntülemede görülmeyen bir lezyonu bulması nadirdir [de Herder 1994; Williams]. Bir çalışmada ilk değerlendirmede şüpheli tümörü 17 hastanın 11'inde (%65) gösterdi [Wannachalee 2019].</li><li class=\"bg-slate-50 p-2 rounded\">• 24 hastalık ileriye dönük çalışmada <sup>18</sup>F-DOPA PET/BT duyarlılığı %88, <sup>68</sup>Ga-DOTATATE %79; ikisi BT ve MR'ın değerini artırdı. FDG PET rutin önerilmez [Elenius 2025; Pacak 2004; UpToDate Nieman].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Tekrar tarama:</strong> hiperkortizolizm tümördeki sst2 reseptörünü azaltabilir; kortizolü düşüren ya da etkisini engelleyen tedaviden aylar sonra yinelenen tarama başta negatif olan kaynağı gösterebilir [de Bruin 2012].</li></ul></div>"
     },
     {
       "heading": "7. Tedavi",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Neden:</strong> tedavi nedene bağlıdır. Tümör bulunur ve yayılmamışsa çıkarılması iyileştirir (ör. bronş ya da timus nöroendokrin tümörü). Küçük hücreli kanserle ilişkili sendromda prognoz kötüdür; tümörün tedavisi de en azından başta düzelme sağlar [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Kortizol düşürücü ilaç:</strong> kortizol fazlası, hipokalemik alkaloz ve diyabet ilaçla düzeltilebilir [Williams]. Ağır tabloda osilodrostat, etomidat, metirapon ve ketokonazol tek başına ya da birlikte kullanılır; ayrıntı ve dozlar <a href=\"/topics/endokrinoloji/siddetli-cushing-sendromu-ileri-okuma\" class=\"text-sky-700 underline\">Şiddetli Cushing</a> sayfasında [SEEN 2025].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Osilodrostat kanıtı:</strong> ektopik ve adrenal kaynaklı 103 hastalık geriye dönük LINC 7'de (53 ektopik) medyan doz 5 mg/gün (1–60); 12. haftada %44,2, son değerlendirmede %56,9 hastada UFC normaldi. En sık yan etkiler adrenal yetmezlik (%28,2) ve hipokalemi (%17,5) [Fleseriu 2025]. Ağır ektopik ACTH'li 33 hastanın Fransız serisinde UFC %82'de normalleşti [SEEN 2025].</li><li class=\"bg-slate-50 p-2 rounded\">• Metirapon dozları adrenal adenomda düşük, ektopik ACTH'de yüksek tutulur (250 mg günde iki kez ile 1,5 g 6 saatte bir arası) [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Bilateral adrenalektomi:</strong> kaynak bulunamazsa gerekebilir; hasta bazen yıllarca izlenir, birincil tümör sonradan ortaya çıkar [Williams]. Metastatik ya da cerrahisi başarısız ektopik sendromda ve hayatı tehdit eden hiperkortizolizmde endikedir [SEEN 2025].</li></ul></div>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Neden:</strong> tedavi nedene bağlıdır. Tümör bulunur ve yayılmamışsa çıkarılması iyileştirir (ör. bronş ya da timus nöroendokrin tümörü). Küçük hücreli kanserle ilişkili sendromda prognoz kötüdür; tümörün tedavisi de en azından başta düzelme sağlar [Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Kortizol düşürücü ilaç:</strong> kortizol fazlası, hipokalemik alkaloz ve diyabet ilaçla düzeltilebilir [Williams]. Ağır tabloda osilodrostat, etomidat, metirapon ve ketokonazol tek başına ya da birlikte kullanılır; ayrıntı ve dozlar <a href=\"/topics/endokrinoloji/siddetli-cushing-sendromu-ileri-okuma\" class=\"text-sky-700 underline\">Şiddetli Cushing</a> sayfasında [SEEN 2025].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Osilodrostat kanıtı:</strong> ektopik ve adrenal kaynaklı 103 hastalık geriye dönük LINC 7'de (53 ektopik) medyan doz 5 mg/gün (1–60); 12. haftada %44,2, son değerlendirmede %56,9 hastada UFC normaldi. En sık yan etkiler adrenal yetmezlik (%28,2) ve hipokalemi (%17,5) [Tabarin 2024]. Ağır ektopik ACTH'li 33 hastanın Fransız serisinde UFC %82'de normalleşti [Dormoy 2023].</li><li class=\"bg-slate-50 p-2 rounded\">• Metirapon dozları adrenal adenomda düşük, ektopik ACTH'de yüksek tutulur (250 mg günde iki kez ile 1,5 g 6 saatte bir arası) [Daniel 2015; Williams].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Bilateral adrenalektomi:</strong> kaynak bulunamazsa gerekebilir; hasta bazen yıllarca izlenir, birincil tümör sonradan ortaya çıkar [Williams]. Metastatik ya da cerrahisi başarısız ektopik sendromda ve hayatı tehdit eden hiperkortizolizmde endikedir [Gadelha 2023; Fleseriu 2023; Katznelson 2015].</li></ul></div>"
     },
     {
       "heading": "Çalışma Tablosu",
@@ -85,7 +343,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li><strong>“Ektopik ACTH'de %70–90 hipokalemi”:</strong> kaynakta &gt;%95; Cushing hastalığında &lt;%10. Düzeltildi.</li><li><strong>“Hiperpigmentasyon hastalık için absolut karakteristik”:</strong> kaynak “sık” der; çok malign grupta öne çıkar. Kesinlik azaltıldı.</li><li><strong>“Ektopik tümörler HDDST'de asla baskılanmaz”, “CRH veya vazopressin reseptörü barındırmaz”:</strong> direnç mutlak değil; bazı akciğer nöroendokrin tümörleri baskılanır, CRH'de yanlış pozitif ve desmopressinle gradyan bildirildi. Düzeltildi.</li><li><strong>“EAS ACTH bağımlı grupta %80–85”:</strong> cümle karışıktı; ektopik ACTH tüm Cushing'in %10–15'i (%15'e kadar). Düzeltildi.</li><li><strong>“MSH eş zamanlı ve orantılı salınır”, “MC1R'yi aralıksız uyarır”, “kortizol kan-beyin bariyerini geçerek CRH'yi baskılar”:</strong> bu ayrıntılar kaynaklarımızda yok; çıkarıldı. Kaynakta olan POMC transkript ve öncül bilgisi yazıldı.</li><li><strong>“IPSS altın standart” ve yarım kalmış eşik cümleleri:</strong> eşikler (≥2 / ≥3 / &lt;1,4), doğruluk ve tuzaklar kaynaklardan tamamlandı.</li><li><strong>“Osilodrostat veya etomidat absolut endikedir, idamede ketokonazol veya metirapon”:</strong> kaynaklar ilaçları tek başına ya da birlikte, duruma göre önerir; ayrıntı Şiddetli Cushing sayfasına bağlandı.</li><li><strong>Sınav kalıbı ifadeler (“soru spotu”, “en popüler soru kökü”):</strong> çıkarıldı.</li><li><strong>Eklenenler:</strong> tümör sıklık tablosu, iki klinik grup, ektopik CRH, ACTH eşikleri, test tablosu, IPSS doğruluğu ve tuzakları, görüntüleme sırası ve PET verileri, osilodrostat LINC 7 sonuçları.</li></ul></div>"
+      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li><strong>“Ektopik ACTH'de %70–90 hipokalemi”:</strong> kaynakta &gt;%95; Cushing hastalığında &lt;%10. Düzeltildi.</li><li><strong>“Hiperpigmentasyon hastalık için absolut karakteristik”:</strong> kaynak “sık” der; çok malign grupta öne çıkar. Kesinlik azaltıldı.</li><li><strong>“Ektopik tümörler HDDST'de asla baskılanmaz”, “CRH veya vazopressin reseptörü barındırmaz”:</strong> direnç mutlak değil; bazı akciğer nöroendokrin tümörleri baskılanır, CRH'de yanlış pozitif ve desmopressinle gradyan bildirildi. Düzeltildi.</li><li><strong>“EAS ACTH bağımlı grupta %80–85”:</strong> cümle karışıktı; ektopik ACTH tüm Cushing'in %10–15'i (%15'e kadar). Düzeltildi.</li><li><strong>“MSH eş zamanlı ve orantılı salınır”, “MC1R'yi aralıksız uyarır”, “kortizol kan-beyin bariyerini geçerek CRH'yi baskılar”:</strong> bu ayrıntılar kaynaklarımızda yok; çıkarıldı. Kaynakta olan POMC transkript ve öncül bilgisi yazıldı.</li><li><strong>“IPSS altın standart” ve yarım kalmış eşik cümleleri:</strong> eşikler (≥2 / ≥3 / &lt;1,4), doğruluk ve tuzaklar kaynaklardan tamamlandı.</li><li><strong>“Osilodrostat veya etomidat absolut endikedir, idamede ketokonazol veya metirapon”:</strong> kaynaklar ilaçları tek başına ya da birlikte, duruma göre önerir; ayrıntı Şiddetli Cushing sayfasına bağlandı.</li><li><strong>Sınav kalıbı ifadeler (“soru spotu”, “en popüler soru kökü”):</strong> çıkarıldı.</li><li><strong>Eklenenler:</strong> tümör sıklık tablosu, iki klinik grup, ektopik CRH, ACTH eşikleri, test tablosu, IPSS doğruluğu ve tuzakları, görüntüleme sırası ve PET verileri, osilodrostat LINC 7 sonuçları.</li><li>Köşeli parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. Williams, UpToDate Nieman ve SEEN 2025 adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
