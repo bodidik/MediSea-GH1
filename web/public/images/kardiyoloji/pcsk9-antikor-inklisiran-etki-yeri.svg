@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 424" width="640" height="424" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">PCSK9 antikorları ile inklisiranın etki yerleri</title>
+<desc id="d">Karaciğer hücresinde PCSK9 mRNA’sından PCSK9 proteini yapılır ve kana salgılanır; kanda LDL reseptörüne bağlanır. İnklisiran GalNAc bağıyla hepatositteki asialoglikoprotein reseptörüne bağlanıp hücreye girer ve RNA girişimiyle PCSK9 mRNA’sının yıkımını yönlendirir; protein yapımı azalır. Alirokumab ve evolokumab ise dolaşımdaki PCSK9’a bağlanır ve reseptöre ulaşmasını engeller. İki yolda da serbest PCSK9 azalır, LDL reseptörü yüzeyde kalır. Antikorlarla LDL-C yüzde 45-64, inklisiranla yüzde 48-52 düşer; sonlanım kanıtı antikorlarda vardır, inklisiranda çalışmalar sürmektedir.</desc>
+<rect width="640" height="424" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Antikor kanda yakalar, inklisiran karaciğerde yapımı durdurur</text>
+<rect x="20" y="52" width="370" height="240" rx="14" fill="#faf5ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="34" y="74" font-size="13" font-weight="800" fill="#4c1d95">Karaciğer hücresi</text>
+<rect x="404" y="52" width="216" height="240" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="418" y="74" font-size="13" font-weight="800" fill="#7f1d1d">Kan</text>
+<rect x="120" y="92" width="130" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="185" y="112" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">PCSK9 mRNA’sı</text>
+<path d="M250 108 L284 132" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="262" y="134" width="114" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="319" y="154" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">PCSK9 proteini</text>
+<path d="M376 150 L436 150" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="450" cy="150" r="12" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="450" y="180" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">PCSK9</text>
+<rect x="60" y="208" width="250" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="72" y="228" font-size="12.5" font-weight="800" fill="#064e3b">inklisiran (siRNA)</text><text x="72" y="247" font-size="11.5" fill="#064e3b">GalNAc → asialoglikoprotein reseptörü</text><text x="72" y="265" font-size="11.5" fill="#064e3b">ile hücreye girer, mRNA’yı yıktırır</text>
+<path d="M185 208 L185 127" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M500 128 L516 150 L500 172 M516 150 L542 150" fill="none" stroke="#059669" stroke-width="6" stroke-linecap="round"/>
+<path d="M494 150 L470 150" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="418" y="226" font-size="11.5" font-weight="800" fill="#064e3b">alirokumab, evolokumab</text>
+<text x="418" y="244" font-size="11.5" fill="#064e3b">dolaşımdaki PCSK9’a</text>
+<text x="418" y="260" font-size="11.5" fill="#064e3b">bağlanan antikorlar</text>
+<path d="M205 292 L205 312" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M512 292 L512 312" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="314" width="600" height="30" rx="8" fill="#1e3a8a"/><text x="320" y="333" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">serbest PCSK9 ↓ → LDL reseptörü yüzeyde kalır → LDL-C ↓</text>
+<rect x="20" y="356" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="376" font-size="12.5" font-weight="800" fill="#064e3b">İnklisiran: LDL-C −%48–52</text><text x="32" y="395" font-size="11.5" fill="#064e3b">sonlanım çalışmaları sürüyor</text>
+<rect x="330" y="356" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="376" font-size="12.5" font-weight="800" fill="#064e3b">Antikorlar: LDL-C −%45–64</text><text x="342" y="395" font-size="11.5" fill="#064e3b">çok yüksek riskte olay azalması gösterildi</text>
+</svg>

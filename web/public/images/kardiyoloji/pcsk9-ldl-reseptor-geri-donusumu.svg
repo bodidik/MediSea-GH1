@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">PCSK9’un LDL reseptörünün geri dönüşümünü engellemesi</title>
+<desc id="d">İki karaciğer hücresi yan yana çizilidir. Solda PCSK9 yoktur ya da bağlanmıştır: LDL reseptörü LDL’yi alıp hücreye girer, LDL ayrılır ve reseptör yüzeye geri dönerek yeniden LDL temizler. Sağda PCSK9 reseptöre bağlıdır: reseptör yüzeye dönmek yerine lizozoma yönlendirilir ve yıkılır; yüzeydeki reseptör sayısı azalır, kandaki LDL artar. Bu bağlanma katalitik etkinlik gerektirmez. Genel nüfustaki olağan plazma PCSK9 düzeyi, LDL bağlayabilecek reseptör sayısını yaklaşık yarıya indirir.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">PCSK9 bağlanınca LDL reseptörü yüzeye dönemez</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">PCSK9 bağlı değil</text>
+<text x="20" y="84" font-size="11.5" font-weight="800" fill="#7f1d1d">kan</text>
+<rect x="20" y="128" width="290" height="206" rx="14" fill="#f4fdf9" stroke="#059669" stroke-width="2"/>
+<text x="34" y="322" font-size="11.5" font-weight="800" fill="#064e3b">karaciğer hücresi</text>
+<path d="M83 112 L90 122 L97 112 M90 122 L90 136" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<circle cx="90" cy="104" r="10" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<path d="M143 112 L150 122 L157 112 M150 122 L150 136" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<path d="M203 112 L210 122 L217 112 M210 122 L210 136" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<path d="M263 112 L270 122 L277 112 M270 122 L270 136" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<circle cx="210" cy="104" r="10" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<path d="M90 142 L90 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="90" cy="212" r="34" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="90" y="264" font-size="11" text-anchor="middle" fill="#1e293b">endozom</text>
+<path d="M77 198 L84 208 L91 198 M84 208 L84 222" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<circle cx="104" cy="226" r="8" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<path d="M126 212 C220 212 210 190 210 146" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="170" y="244" font-size="11.5" fill="#064e3b">reseptör yüzeye döner,</text>
+<text x="170" y="260" font-size="11.5" fill="#064e3b">yeniden kullanılır</text>
+<text x="165" y="298" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">yüzeyde reseptör çok</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">PCSK9 bağlı</text>
+<text x="330" y="84" font-size="11.5" font-weight="800" fill="#7f1d1d">kan</text>
+<rect x="330" y="128" width="290" height="206" rx="14" fill="#fff7f7" stroke="#dc2626" stroke-width="2"/>
+<text x="344" y="322" font-size="11.5" font-weight="800" fill="#7f1d1d">karaciğer hücresi</text>
+<path d="M393 112 L400 122 L407 112 M400 122 L400 136" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="104" r="10" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="418" cy="122" r="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="432" y="112" font-size="11" font-weight="800" fill="#7f1d1d">PCSK9</text>
+<path d="M400 142 L400 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="400" cy="212" r="34" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="400" y="264" font-size="11" text-anchor="middle" fill="#1e293b">endozom</text>
+<path d="M387 198 L394 208 L401 198 M394 208 L394 222" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<circle cx="414" cy="226" r="8" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="406" cy="200" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<path d="M436 212 L500 212" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="542" cy="212" r="38" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text x="542" y="208" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">lizozom</text>
+<text x="542" y="224" font-size="11.5" text-anchor="middle" fill="#7f1d1d">yıkım</text>
+<text x="475" y="298" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">yüzeyde reseptör ↓</text>
+<circle cx="30" cy="354" r="8" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="44" y="358" font-size="11" fill="#1e293b">LDL</text>
+<path d="M83 342 L90 352 L97 342 M90 352 L90 366" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<text x="104" y="358" font-size="11" fill="#1e293b">LDL reseptörü</text>
+<circle cx="200" cy="354" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="212" y="358" font-size="11" fill="#1e293b">PCSK9</text>
+<rect x="20" y="374" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="394" font-size="11.5" fill="#1e293b">Olağan plazma PCSK9 düzeyi bile LDL bağlayabilecek reseptör sayısını yaklaşık yarıya indirir.</text><text x="32" y="412" font-size="11.5" fill="#1e293b">PCSK9 azaltılınca daha çok reseptör yüzeye döner ve LDL kandan temizlenir.</text>
+</svg>
