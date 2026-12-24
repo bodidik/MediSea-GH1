@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 428" width="640" height="428" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">LDL düşürücü ilaçların bağırsak, karaciğer ve kandaki etki yerleri</title>
+<desc id="d">Üç bölme çizilidir. Bağırsakta ezetimib kolesterol emilimini, safra asidi bağlayıcılar safra asidi geri emilimini engeller. Karaciğer hücresinde bempedoik asit ATP-sitrat liyazı, statin HMG-KoA redüktazı inhibe eder ve kolesterol yapımı azalır; inklisiran PCSK9 sentezini susturur. Kanda alirokumab ve evolokumab PCSK9’u bağlayıp LDL reseptörünü korur. Hepsinin ortak sonucu karaciğer yüzeyinde daha çok LDL reseptörü ve kandan daha çok LDL temizlenmesidir. Tek başına ya da çalışmalardaki LDL düşüşleri: ezetimib ortalama yüzde 18, safra asidi bağlayıcı 10-27, statin 18-55, bempedoik asit 18-30, inklisiran 48-52, PCSK9 antikorları 45-64.</desc>
+<rect width="640" height="428" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">LDL düşürücü ilaçlar nerede etki eder?</text>
+<rect x="20" y="44" width="180" height="276" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#78350f">Bağırsak</text>
+<rect x="216" y="44" width="228" height="276" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="228" y="64" font-size="12.5" font-weight="800" fill="#4c1d95">Karaciğer hücresi</text>
+<rect x="460" y="44" width="160" height="276" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="472" y="64" font-size="12.5" font-weight="800" fill="#7f1d1d">Kan</text>
+<rect x="30" y="76" width="160" height="68" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="42" y="96" font-size="12.5" font-weight="800" fill="#1e293b">ezetimib −%18</text><text x="42" y="115" font-size="11.5" fill="#1e293b">kolesterol emilimini</text><text x="42" y="133" font-size="11.5" fill="#1e293b">keser</text>
+<rect x="30" y="156" width="160" height="86" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="42" y="176" font-size="12.5" font-weight="800" fill="#1e293b">safra asidi</text><text x="42" y="195" font-size="11.5" font-weight="800" fill="#1e293b">bağlayıcılar −%10–27</text><text x="42" y="213" font-size="11.5" fill="#1e293b">safra asidi geri</text><text x="42" y="231" font-size="11.5" fill="#1e293b">emilimini keser</text>
+<text x="228" y="88" font-size="11.5" fill="#4c1d95">sitrat → asetil-KoA</text>
+<path d="M372 84 L346 84" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="376" y="88" font-size="11" font-weight="800" fill="#7f1d1d">bempedoik</text>
+<path d="M290 94 L290 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="228" y="128" font-size="11.5" fill="#4c1d95">HMG-KoA → kolesterol ↓</text>
+<path d="M392 124 L372 124" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="398" y="128" font-size="11" font-weight="800" fill="#7f1d1d">statin</text>
+<text x="228" y="150" font-size="11" fill="#4c1d95">bempedoik −%18–30 · statin −%18–55</text>
+<text x="228" y="186" font-size="11.5" fill="#4c1d95">PCSK9 mRNA → PCSK9</text>
+<path d="M280 206 L280 192" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="228" y="220" font-size="11.5" font-weight="800" fill="#7f1d1d">inklisiran −%48–52</text>
+<path d="M356 182 L482 182" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="496" cy="182" r="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="512" y="186" font-size="11.5" font-weight="800" fill="#7f1d1d">PCSK9</text>
+<path d="M496 216 L496 196" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="470" y="232" font-size="11.5" font-weight="800" fill="#7f1d1d">PCSK9 antikorları</text>
+<text x="470" y="250" font-size="11.5" font-weight="800" fill="#7f1d1d">−%45–64</text>
+<path d="M243 258 L250 268 L257 258 M250 268 L250 282" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<path d="M293 258 L300 268 L307 258 M300 268 L300 282" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<path d="M343 258 L350 268 L357 258 M350 268 L350 282" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<path d="M393 258 L400 268 L407 258 M400 268 L400 282" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<text x="228" y="306" font-size="11.5" font-weight="800" fill="#1e3a8a">hücre yüzeyinde LDL reseptörü ↑</text>
+<circle cx="482" cy="284" r="8" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="508" cy="296" r="8" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="536" cy="282" r="8" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="556" y="292" font-size="11.5" font-weight="800" fill="#7f1d1d">LDL ↓</text>
+<path d="M320 320 L320 340" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="342" width="600" height="30" rx="8" fill="#1e3a8a"/><text x="320" y="361" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">ortak sonuç: LDL reseptörü ↑ → LDL kandan temizlenir</text>
+<rect x="20" y="384" width="600" height="31" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="404" font-size="11.5" fill="#1e293b">Yüzdeler LDL düşüşüdür (ACC/AHA 2026; bempedoik asit için Williams). Ezetimib için ortalama verildi.</text>
+</svg>
