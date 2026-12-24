@@ -1701,3 +1701,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 3.3 esas kaynak düzeni
 
 11 maddelik liste 84 esas çalışma + 11 atıfsız kaynağa döndü, kaynakça s.192–194. Otopsi oranı, SDHA penetransı, 131I-MIBG ve CVD yanıtları özgün yayına göre düzeltildi; olasılık puanına eksik olan terleme eklendi. Doz basamaklarının özgün kaynağı bulunamadı. Ayrıntı `kaynak-esleme/3.3.md` içinde.
+
+## 24 Ara 2026 · Bölüm 4.1 esas kaynak düzeni
+
+17 maddelik liste 255 esas çalışma + 17 atıfsız kaynağa döndü, kaynakça s.220–228. Paratiroid krizinde kemik ve taş oranları yer değiştirmişti, düzeltildi; Rochester insidansı, FHH’de sinakalset, ADH1’de kalsifikasyon, tiyazid dozu ve 12–24. saat PTH sınırı özgün yayına göre düzeltildi. Eşik ve doz tablosu ayrı sayfaya alındı. Ayrıntı `kaynak-esleme/4.1.md` içinde.
