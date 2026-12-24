@@ -155,6 +155,11 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | Akut miyeloid lösemi | RATIFY: midostaurin hastalıksız ve genel sağkalımı iyileştirdi | Stone 2017: *olaysız* ve genel sağkalım | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Akut miyeloid lösemi | VIALE-A: medyan sağkalım 14,7'den 20,5 aya çıktı (Goldman-Cecil aktarımı) | DiNardo 2020: 14,7 ve 9,6 ay (HR 0,66); 20,5 ay medyan izlem süresi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Akut miyeloid lösemi | AZA-AML-001: azasitidin sağkalımı 6,5'ten 10,4 aya çıkardı, tek başına HMA yarar sağlar | Dombret 2015: 10,4 ve 6,5 ay, HR 0,85, p=0,10; fark anlamlı değil | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Erişkin Still hastalığı | Yedi ölçüt setinin karşılaştırmasında Yamaguchi en duyarlı (UpToDate) | Altı set karşılaştırıldı; Yamaguchi %93,5 (Masson 1996, PMID 8832990) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Refrakter çölyak hastalığı | Kladribin: 17 hastanın 6'sında klinik ve histolojik düzelme (UpToDate) | 6'sında klinik (%35,8), 10'unda histolojik düzelme (%58,8) (Al-Toma 2006, PMID 16979946) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Kısa bağırsak sendromu | Teduglutidle 134 hastanın 15'i (%11) PN'den ayrıldı; kolonlu olanlar öndeydi (UpToDate) | 134 hastanın 16'sı ayrıldı; kolonlu ve kolonsuz arasında anlamlı fark yok (Iyer 2017, PMID 27875291) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Kısa bağırsak sendromu | 84 hastada asemptomatik taş %44 (UpToDate) | Kolonlu %44, kolonsuz %43 (Nightingale 1992, PMID 1452074) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Kısa bağırsak sendromu | İki yıldan sonra PN'den ayrılma <%6 (UpToDate, Messing 1999) | Amiot 2013 (268 hasta): ayrılanların %26,5'i iki yıldan sonra; iki veri yan yana yazıldı (PMID 22992308) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özetin çözmediği, değiştirilmeyen bilgiler
 
@@ -180,3 +185,33 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Metadon ve metadona geçiş tablosu (<60, 60–199, ≥200 mg): UpToDate'in dayandığı uzman paneli McPherson 2019; doz basamakları özette yok, tam metin istenecek.
 - Toplum kökenli pnömoni: diyabette pnömoni RR 1,73, ölüm OR 1,67 ve yatış %30–50 (Xie 2026). Xie'nin gösterdiği özetler bu sayıları vermiyor: Silverii 2024'te yok, López-de-Andrés 2017 hastane ölümünü daha düşük buluyor (OR 0,92), Kornum yatış RR 1,26. Atıf Xie 2026 olarak kaldı.
 - Sarkoidoz ayırıcı tanı: EBUS ya da EUS ile %80–90 tanı verimi UpToDate'in özeti; gösterdiği yayınlar ATS 2020 ve Crombag 2022. Atıf UpToDate olarak kaldı.
+- Refrakter çölyak: kladribin dozu sayfada 0,15 mg/kg/gün (ESsCD 2025 önerisi), Al-Toma 2006 özetinde 0,1 mg/kg/gün. Kılavuzun kendi önerisi olduğu için değiştirilmedi; **kullanıcı kararı bekliyor**.
+- Refrakter çölyak: RCD-II 5 yıllık sağkalım %44–58; %58 Al-Toma 2007'de var. ESsCD'nin öteki atfı (Malamut 2013) EATL serisi, RCD-II sağkalımı vermiyor; kullanılmadı.
+- Kısa bağırsak: UpToDate mide hipersekresyonu için Williams 1985'e (PMID 4029719) atıf yapıyor, özet asit artışı olmadığını söylüyor. Atıf alınmadı, cümle UpToDate'te kaldı; **kullanıcı kararı bekliyor**.
+- Kısa bağırsak: loperamid ile kodeinin sinerjik olduğu cümlesinin atfı King 1982 (PMID 7044361) iki ilacı birbiriyle karşılaştırıyor, birlikte vermiyor. Atıf alınmadı.
+- Kısa bağırsak: sağkalım 5 yılda >%70. Messing 1999 %75 (kullanıldı); UpToDate'in gösterdiği Scolapio 1999 %60 ve Messing 1995 %62 diyor, bu ikisi bütün ev PN hastaları. Kullanılmadı.
+- Kısa bağırsak: Woolf 1987 (PMID 3792183) dengedeki hastada yağ kısıtlamanın ve sıvıyı yemekten ayırmanın gerekmediğini bildiriyor; ESPEN 2023 uç jejunostomide sıvıyı ayırır. Dray 2007'de taş için tek etken ağızdan alımın yokluğu. İkisi sayfaya eklenmedi.
+- Kısa bağırsak: büyüme hormonu ± glutamin RKÇ'si (41 hasta) ve glutamin çapraz çalışmasına UpToDate metinde numara vermiyor; satırlarda UpToDate kaldı. ESPEN 2023 tam metni klasörlerde yok, ESPEN cümleleri olduğu gibi duruyor.
+- Erişkin Still: Fautrel 2002'nin PubMed özeti yok; %81/%99 değerleri kitaptan (Rheumatology Secrets).
+
+### Dönüştürülmeyen sayfalar ve nedeni
+
+- Mutsuz hipotiroidi (kombine tedavi) ve ötiroid hasta sendromu: atıflar zaten özgün yayınlara veriliyordu.
+- Sarkoidoz hiperkalsemi: dokuz özgün kaynak zaten listede. UpToDate yalnız kaynaklar arası farkı anlatan cümlelerde geçiyor.
+- Tirzepatid genel profil: sayfanın dayandığı derlemelerin (Sinha, Hamza, Taktaz, Andraos, Caruso, Wen, Jalleh, Hidalgo, Beccuti, Yang) PDF'i klasörlerde yok; hangi cümlenin hangi özgün yayına dayandığı görülemedi.
+
+### PubMed kaydı bulunmayan özgün kaynaklar
+
+- Irvine ve Barnes 1972; Osamura 2017; Baloch ve LiVolsi (kitap bölümü); O'Dell 1972 ve Reddy 2001 (fitat); İsviçre ve Fransa pnömoni kılavuzları (yalnız ağ sayfası).
+- Suresh 2021 (J Endocr Soc 5 ek 1:A97, doi 10.1210/jendso/bvab048.195): yalnız kongre özeti. DHEAS <25 ve >100 eşikleri buna dayanıyor.
+- Heerspink'in diyalize başlama yayını (Duni 2026, 62. kaynak): kayıt bulunamadı.
+- SGLT2 sayfasında EMPEROR-Reduced satırı Duni 2026 olarak kaldı; özgün yayınlar Anker 2021 (PMID 33175585) ve Zannad 2021.
+
+### İstenecek tam metinler
+
+- Endokrinoloji: Struja 2017, Javorsky 2021, Little 2020, Li 2021 (adrenal kriz), Tampourlou 2017, Suresh 2021, Zala 2020.
+- Nefroloji: Huang 2025, Knight 2003, Lew 2017, Joannidis 2009, Hoste 2006, Heerspink 2021, Perrin 2024, Avesani 2023, KDIGO 2012 ABH kılavuzu.
+- Lipid: Cohen 2012 (USAGE), Hansen 2005, Taylor 2017.
+- Palyatif: McPherson 2019 (metadon), Davis 2024 (fentanil ve kaşeksi).
+- Gastroenteroloji ve romatoloji: ESPEN 2023 kronik intestinal yetmezlik kılavuzu, Al-Toma 2006 (kladribin dozu), Fautrel 2002.
+- Tirzepatid: yukarıda adı geçen derlemeler.
