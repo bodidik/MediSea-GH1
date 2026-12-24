@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" width="640" height="372" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Linezolidin ribozom üzerinden toksin yapımını baskılaması</title>
+<desc id="d">Bakteri hücresinde toksin geninden mRNA, ribozomda toksin proteini yapılır ve dışarı salınır. Linezolid ribozomda protein yapımını engeller; Panton-Valentine lökosidin, alfa-hemolizin ve toksik şok sendromu toksini-1 yapımı baskılanır. UpToDate bu sınıfın toksin üreten suşlara karşı daha etkili olabileceğini söyler. Mandell, A grubu streptokok kaynaklı nekrotizan enfeksiyon ve toksik şokta klindamisine direnç varsa linezolidin ek ilaç olarak önerildiğini, klinik deneyimin sınırlı olduğunu yazar.</desc>
+<rect width="640" height="372" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Linezolid bakterinin protein yapımını, dolayısıyla toksin yapımını azaltır</text>
+<rect x="20" y="48" width="400" height="170" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="34" y="70" font-size="13" font-weight="800" fill="#14532d">Bakteri</text>
+<rect x="34" y="108" width="84" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="76" y="128" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">mRNA</text>
+<path d="M118 124 L154 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="200" cy="112" rx="42" ry="22" fill="#a5b4fc" stroke="#4338ca" stroke-width="2"/><ellipse cx="200" cy="138" rx="32" ry="14" fill="#c7d2fe" stroke="#4338ca" stroke-width="2"/>
+<text x="200" y="116" font-size="11.5" font-weight="800" text-anchor="middle" fill="#312e81">ribozom</text>
+<path d="M244 124 L288 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="290" y="108" width="118" height="31" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="349" y="128" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">toksin proteini ↓</text>
+<path d="M200 186 L200 158" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="140" y="186" width="120" height="26" rx="8" fill="#7f1d1d"/><text x="200" y="203" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">linezolid</text>
+<path d="M408 124 L446 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="448" y="62" width="172" height="122" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="460" y="82" font-size="12.5" font-weight="800" fill="#7f1d1d">Salınan toksin ↓</text><text x="460" y="101" font-size="11.5" fill="#7f1d1d">Panton-Valentine</text><text x="460" y="119" font-size="11.5" fill="#7f1d1d">lökosidin</text><text x="460" y="137" font-size="11.5" fill="#7f1d1d">alfa-hemolizin</text><text x="460" y="155" font-size="11.5" fill="#7f1d1d">toksik şok sendromu</text><text x="460" y="173" font-size="11.5" fill="#7f1d1d">toksini-1</text>
+<rect x="20" y="236" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="256" font-size="12.5" font-weight="800" fill="#1e3a8a">UpToDate</text><text x="32" y="275" font-size="11.5" fill="#1e3a8a">toksin üreten suşlara karşı daha etkili</text><text x="32" y="293" font-size="11.5" fill="#1e3a8a">olabilir</text>
+<rect x="330" y="236" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="256" font-size="12.5" font-weight="800" fill="#1e3a8a">Mandell</text><text x="342" y="275" font-size="11.5" fill="#1e3a8a">A grubu streptokokta klindamisin</text><text x="342" y="293" font-size="11.5" fill="#1e3a8a">direnci varsa ek ilaç olarak</text>
+<rect x="20" y="318" width="600" height="31" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="338" font-size="11.5" fill="#1e293b">Klinik deneyim sınırlıdır.</text>
+</svg>

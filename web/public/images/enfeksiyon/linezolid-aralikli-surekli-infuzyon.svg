@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 414" width="640" height="414" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Aralıklı ve sürekli linezolid infüzyonunda kan düzeyinin zamanla değişimi</title>
+<desc id="d">Nitel, ölçeksiz bir düzey-zaman grafiği. Kesikli çizgi etkenin MİK değerini gösterir. Aralıklı infüzyonda düzey her dozdan sonra yükselir, sonra düşer ve dip düzey duyarlılık sınırının altına inebilir. Sürekli infüzyonda düzey daha tutarlıdır ve serbest ilaç MİK üstünde daha uzun kalır; EAA/MİK 80-120 hedefine daha sık ulaşılır. Bu, farmakokinetik bir farktır; sürekli infüzyonun klinik sonucu iyileştirdiğini gösteren randomize çalışma yoktur.</desc>
+<rect width="640" height="414" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aralıklı ve sürekli infüzyonda linezolid düzeyi</text>
+<rect x="80" y="60" width="520" height="202" fill="#f8fafc"/>
+<path d="M80 60 L80 262 L604 262" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="20" y="76" font-size="11.5" fill="#1e293b">kan</text>
+<text x="20" y="92" font-size="11.5" fill="#1e293b">düzeyi</text>
+<text text-anchor="end" x="600" y="282" font-size="11.5" fill="#1e293b">zaman</text>
+<path d="M80 212 L600 212" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="38" y="216" font-size="11.5" font-weight="800" fill="#1e293b">MİK</text>
+<path d="M80 262 L98 92 C120 170 150 222 210 238 L228 92 C250 170 280 222 340 238 L358 92 C380 170 410 222 470 238 L488 92 C510 170 540 222 600 238" fill="none" stroke="#dc2626" stroke-width="3"/>
+<path d="M80 262 C96 170 112 150 150 148 L600 148" fill="none" stroke="#059669" stroke-width="4"/>
+<path d="M80 284 L80 266" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<path d="M210 284 L210 266" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<path d="M340 284 L340 266" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<path d="M470 284 L470 266" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<text x="92" y="284" font-size="11" fill="#7f1d1d">aralıklı doz</text>
+<path d="M150 47 L178 47" stroke="#dc2626" stroke-width="3"/>
+<text x="184" y="51" font-size="11.5" fill="#1e293b">aralıklı infüzyon</text>
+<path d="M330 47 L358 47" stroke="#059669" stroke-width="4"/>
+<text x="364" y="51" font-size="11.5" fill="#1e293b">sürekli infüzyon (nitel, ölçeksiz)</text>
+<rect x="20" y="298" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="318" font-size="12.5" font-weight="800" fill="#7f1d1d">Aralıklı</text><text x="32" y="337" font-size="11.5" fill="#7f1d1d">dip düzey değişken, sınırın altına inebilir</text>
+<rect x="330" y="298" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="318" font-size="12.5" font-weight="800" fill="#064e3b">Sürekli</text><text x="342" y="337" font-size="11.5" fill="#064e3b">EAA/MİK 80–120 hedefine daha sık ulaşır</text>
+<rect x="20" y="362" width="600" height="31" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="382" font-size="11.5" font-weight="800" fill="#1e293b">Yalnız farmakokinetik fark: klinik sonucu iyileştirdiğini gösteren randomize çalışma yok.</text>
+</svg>
