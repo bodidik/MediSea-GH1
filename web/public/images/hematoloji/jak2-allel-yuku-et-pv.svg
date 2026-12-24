@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">JAK2 V617F allel yükünün hücre düzeyindeki anlamı ve ET ile PV farkı</title>
+<desc id="d">Her hücrede iki JAK2 alleli çizilidir. Solda ET: hücrelerin azı heterozigot mutanttır, çoğu normaldir; klon çoğu zaman küçüktür ve zamanla sabit kalır; allel yükü klonal hematopoezi olanlarda ortalama yüzde 26, poliklonal olanlarda yüzde 16’dır. Bir hücre heterozigotsa allellerinin yarısı mutanttır, bu yüzden bütün hücreler heterozigot olsa allel yükü yüzde 50’yi geçmez. Sağda PV: homozigot hücreler vardır ve allel yükü yüzde 50’yi aşar; bu PV hastalarının yüzde 70’inde görülür, ET’de daha seyrektir. Yıllar içinde yüzde 50’nin çok altından üstüne çıkan yük ET’nin PV’ye evrileceğinin işareti olabilir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">JAK2 V617F allel yükü: ET’de küçük klon, PV’de homozigotluk</text>
+<rect x="20" y="44" width="290" height="166" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="165" y="66" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Esansiyel trombositoz</text>
+<circle cx="58" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="49" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="61" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="101" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="92" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="104" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="144" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="135" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="147" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="187" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="178" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="190" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="230" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="221" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="233" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="273" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="264" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="276" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="58" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="49" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="61" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="101" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="92" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="104" y="142" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="144" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="135" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="147" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="187" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="178" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="190" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="230" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="221" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="233" y="142" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="273" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="264" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="276" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<rect x="330" y="44" width="290" height="166" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="475" y="66" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Polisitemia vera (tipik)</text>
+<circle cx="368" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="359" y="92" width="6" height="20" rx="3" fill="#dc2626"/><rect x="371" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="411" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="402" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="414" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="454" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="445" y="92" width="6" height="20" rx="3" fill="#dc2626"/><rect x="457" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="497" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="488" y="92" width="6" height="20" rx="3" fill="#dc2626"/><rect x="500" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="540" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="531" y="92" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="543" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="583" cy="102" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="574" y="92" width="6" height="20" rx="3" fill="#dc2626"/><rect x="586" y="92" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="368" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="359" y="142" width="6" height="20" rx="3" fill="#dc2626"/><rect x="371" y="142" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="411" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="402" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="414" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/>
+<circle cx="454" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="445" y="142" width="6" height="20" rx="3" fill="#dc2626"/><rect x="457" y="142" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="497" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="488" y="142" width="6" height="20" rx="3" fill="#dc2626"/><rect x="500" y="142" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="540" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="531" y="142" width="6" height="20" rx="3" fill="#cbd5e1"/><rect x="543" y="142" width="6" height="20" rx="3" fill="#dc2626"/>
+<circle cx="583" cy="152" r="19" fill="#fff" stroke="#64748b" stroke-width="2"/><rect x="574" y="142" width="6" height="20" rx="3" fill="#dc2626"/><rect x="586" y="142" width="6" height="20" rx="3" fill="#dc2626"/>
+<text x="165" y="200" font-size="11.5" text-anchor="middle" fill="#1e3a8a">çoğu hücre normal, mutantlar heterozigot</text>
+<text x="475" y="200" font-size="11.5" text-anchor="middle" fill="#7f1d1d">homozigot hücreler var</text>
+<rect x="20" y="222" width="8" height="18" rx="3" fill="#cbd5e1"/>
+<text x="34" y="236" font-size="11" fill="#1e293b">normal allel</text>
+<rect x="130" y="222" width="8" height="18" rx="3" fill="#dc2626"/>
+<text x="144" y="236" font-size="11" fill="#1e293b">JAK2 V617F alleli</text>
+<text text-anchor="end" x="620" y="236" font-size="11" fill="#1e293b">heterozigot hücrede allellerin yarısı mutanttır → en çok %50</text>
+<rect x="20" y="252" width="290" height="86" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="272" font-size="12.5" font-weight="800" fill="#1e3a8a">Allel yükü düşük</text><text x="32" y="291" font-size="11.5" fill="#1e3a8a">klonal hematopoezde ortalama %26</text><text x="32" y="309" font-size="11.5" fill="#1e3a8a">poliklonalde %16</text><text x="32" y="327" font-size="11.5" fill="#1e3a8a">klon çoğu zaman sabit kalır</text>
+<rect x="330" y="252" width="290" height="86" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="272" font-size="12.5" font-weight="800" fill="#7f1d1d">Allel yükü &gt;%50</text><text x="342" y="291" font-size="11.5" fill="#7f1d1d">PV hastalarının %70’inde</text><text x="342" y="309" font-size="11.5" fill="#7f1d1d">ET’de daha seyrek</text>
+<path d="M310 295 L328 295" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<rect x="20" y="352" width="600" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="372" font-size="12.5" font-weight="800" fill="#78350f">İzlem</text><text x="32" y="391" font-size="11.5" fill="#78350f">Yıllar içinde %50’nin çok altından üstüne çıkan yük, ET’nin PV’ye evrileceğinin işareti olabilir.</text>
+</svg>
