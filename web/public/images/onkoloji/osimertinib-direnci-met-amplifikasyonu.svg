@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 404" width="640" height="404" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">MET amplifikasyonu ile osimertinib direnci ve tedavi yaklaşımı</title>
+<desc id="d">Solda osimertinibe duyarlı hücre: EGFR osimertinible kapalıdır, çoğalma sinyali iletilmez. Sağda dirençli hücre: EGFR hâlâ kapalıdır ama hücre yüzeyinde çoğalmış MET reseptörleri sinyali başka yoldan sürdürür. İlerleyen odaktan yeniden biyopsi önerilir; MET amplifikasyonu bulunursa osimertinibe MET inhibitörü eklenmesi önerilir. Yeni bir sürücü bulunursa ona göre tedavi edilir.</desc>
+<rect width="640" height="404" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Osimertinib direnci: MET amplifikasyonu yan yol açar</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Duyarlı hücre</text>
+<rect x="20" y="112" width="290" height="146" rx="14" fill="#f8fafc" stroke="#059669" stroke-width="2"/>
+<rect x="82" y="92" width="18" height="50" rx="6" fill="#4f46e5"/>
+<text x="91" y="158" font-size="11.5" font-weight="800" text-anchor="middle" fill="#312e81">EGFR</text>
+<path d="M91 82 L91 88" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="91" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">osimertinib</text>
+<path d="M91 166 L145 214" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<path d="M107 180 L127 200 M127 180 L107 200" stroke="#dc2626" stroke-width="4"/>
+<text x="165" y="236" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">çoğalma sinyali kesilir</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Dirençli hücre</text>
+<rect x="330" y="112" width="290" height="146" rx="14" fill="#f8fafc" stroke="#dc2626" stroke-width="2"/>
+<rect x="392" y="92" width="18" height="50" rx="6" fill="#4f46e5"/>
+<text x="401" y="158" font-size="11.5" font-weight="800" text-anchor="middle" fill="#312e81">EGFR</text>
+<path d="M401 82 L401 88" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="401" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">osimertinib</text>
+<rect x="492" y="92" width="16" height="50" rx="6" fill="#ea580c"/>
+<rect x="522" y="92" width="16" height="50" rx="6" fill="#ea580c"/>
+<rect x="552" y="92" width="16" height="50" rx="6" fill="#ea580c"/>
+<rect x="582" y="92" width="16" height="50" rx="6" fill="#ea580c"/>
+<text x="545" y="158" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7c2d12">MET amplifikasyonu</text>
+<path d="M545 166 L495 214" fill="none" stroke="#ea580c" stroke-width="2" marker-end="url(#o)"/>
+<path d="M401 166 L455 214" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<path d="M417 180 L437 200 M437 180 L417 200" stroke="#dc2626" stroke-width="4"/>
+<text x="475" y="236" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">çoğalma sürer</text>
+<rect x="20" y="276" width="186" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="296" font-size="12.5" font-weight="800" fill="#1e293b">1. Yeniden biyopsi</text><text x="32" y="315" font-size="11.5" fill="#1e293b">ilerleyen odaktan</text><text x="32" y="333" font-size="11.5" fill="#1e293b">alınması önerilir</text>
+<path d="M206 310 L225 310" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="227" y="276" width="186" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="239" y="296" font-size="12.5" font-weight="800" fill="#78350f">2. Yeni bulgu ara</text><text x="239" y="315" font-size="11.5" fill="#78350f">MET amplifikasyonu</text><text x="239" y="333" font-size="11.5" fill="#78350f">ya da yeni sürücü</text>
+<path d="M413 310 L432 310" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="434" y="276" width="186" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="446" y="296" font-size="12.5" font-weight="800" fill="#064e3b">3. Ekle</text><text x="446" y="315" font-size="11.5" fill="#064e3b">osimertinib</text><text x="446" y="333" font-size="11.5" fill="#064e3b">+ MET inhibitörü</text>
+<rect x="20" y="358" width="600" height="31" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="378" font-size="11.5" fill="#1e293b">Yeni bir sürücü bulunursa tedavi ona göre seçilir. MET amplifikasyonu bildirilen mekanizmalardan biridir.</text>
+</svg>
