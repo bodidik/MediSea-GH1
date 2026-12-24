@@ -1681,3 +1681,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 23 Ara 2026 · Bölüm 2.2 esas kaynak düzeni
 
 12 maddelik liste 148 esas çalışma + 12 atıfsız kaynağa döndü, kaynakça 5 sayfa (s.105–109). TEMD metinde numara vermediği için sayıların esas çalışması ATA 2016 listesinden bulundu. 20 düzeltme/ekleme `kaynak-esleme/2.2.md` içinde; en önemlileri iki şekildeki yanlış oranlar (TRAb seyri, teprotumumab).
+
+## 24 Ara 2026 · Bölüm 2.3 esas kaynak düzeni
+
+13 maddelik liste 186 esas çalışma + 11 atıfsız kaynağa döndü, kaynakça 6 sayfa (s.125–130). Tuesta 2026 derlemesi kitaptan çıkarıldı: dayandığı sekiz çalışmadan üçünün DOI'si kayıtlı değil, ikisininki başka konudaki yayına gidiyor. Yerine özgün randomize çalışmalar kondu (TRUST, IEMO80+, Feller 2018). 14 düzeltme ve yeni karşılaştırma satırları `kaynak-esleme/2.3.md` içinde.
