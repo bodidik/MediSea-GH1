@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Gece kolesterol sentezi ile kısa ve uzun yarı ömürlü statin düzeyleri</title>
+<desc id="d">Akşamdan ertesi akşama uzanan nitel bir zaman ekseni vardır. Kolesterol sentezi gece artar. Kısa yarı ömürlü statin, örneğin yarı ömrü 2-3 saat olan simvastatin, akşam alınırsa yüksek düzeyi gece sentez artışına denk gelir; sabah alınırsa gece gelmeden düzeyi düşmüş olur. Uzun yarı ömürlü atorvastatin, rosuvastatin ve pitavastatinde düzey gün boyu sürdüğü için saat fark etmez. Simvastatinin akşam alınması sabaha göre daha çok LDL düşürmüştür; bunun klinik sonlanımı etkileyip etkilemediği bilinmemektedir. Eğriler nitel çizilmiştir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Gece artan kolesterol sentezi ve statinin yarı ömrü</text>
+<rect x="140" y="60" width="456" height="112" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="216" y="60" width="171" height="112" fill="#e0e7ff"/>
+<path d="M140 156 C216 152 235 90 301.5 90 C368 90 387 152 463 156 L596 156 L596 172 L140 172 Z" fill="#c7d2fe"/>
+<text x="20" y="100" font-size="12.5" font-weight="800" fill="#1e293b">Kısa yarı ömür</text>
+<text x="20" y="120" font-size="11.5" fill="#1e293b">simvastatin 2–3 sa</text>
+<path d="M159 170 C178 70 197 70 235 100 C292 148 349 166 425 170" fill="none" stroke="#059669" stroke-width="3"/>
+<path d="M406 170 C425 70 444 70 482 100 C520 144 558 160 596 166" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<rect x="140" y="212" width="456" height="112" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="216" y="212" width="171" height="112" fill="#e0e7ff"/>
+<path d="M140 308 C216 304 235 242 301.5 242 C368 242 387 304 463 308 L596 308 L596 324 L140 324 Z" fill="#c7d2fe"/>
+<text x="20" y="252" font-size="12.5" font-weight="800" fill="#1e293b">Uzun yarı ömür</text>
+<text x="20" y="272" font-size="11.5" fill="#1e293b">rosuvastatin 19 sa</text>
+<path d="M159 302 C178 226 216 230 292 244 C406 262 520 274 596 280" fill="none" stroke="#059669" stroke-width="3"/>
+<text x="302" y="54" font-size="11" font-weight="800" text-anchor="middle" fill="#3730a3">gece: kolesterol sentezi artar</text>
+<text x="140" y="340" font-size="11" fill="#1e293b">akşam</text>
+<text x="301.5" y="340" font-size="11" text-anchor="middle" fill="#1e293b">gece yarısı–sabaha karşı</text>
+<text x="415.5" y="340" font-size="11" fill="#1e293b">sabah</text>
+<text text-anchor="end" x="596" y="340" font-size="11" fill="#1e293b">akşam</text>
+<path d="M20 192 L44 192" stroke="#059669" stroke-width="3"/>
+<text x="50" y="196" font-size="11" fill="#1e293b">akşam alınan</text>
+<path d="M140 192 L164 192" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="170" y="196" font-size="11" fill="#1e293b">sabah alınan</text>
+<rect x="262" y="185" width="20" height="13" fill="#c7d2fe"/>
+<text x="288" y="196" font-size="11" fill="#1e293b">kolesterol sentezi (nitel, ölçeksiz)</text>
+<rect x="20" y="354" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="374" font-size="11.5" fill="#1e293b">Simvastatin akşam alınınca sabaha göre daha çok LDL düşürdü; atorvastatinde saat farkı bulunmadı.</text><text x="32" y="392" font-size="11.5" fill="#1e293b">Zamanlamanın klinik sonlanımı etkileyip etkilemediği bilinmiyor.</text>
+</svg>
