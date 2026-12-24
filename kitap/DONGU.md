@@ -1685,3 +1685,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 2.3 esas kaynak düzeni
 
 13 maddelik liste 186 esas çalışma + 11 atıfsız kaynağa döndü, kaynakça 6 sayfa (s.125–130). Tuesta 2026 derlemesi kitaptan çıkarıldı: dayandığı sekiz çalışmadan üçünün DOI'si kayıtlı değil, ikisininki başka konudaki yayına gidiyor. Yerine özgün randomize çalışmalar kondu (TRUST, IEMO80+, Feller 2018). 14 düzeltme ve yeni karşılaştırma satırları `kaynak-esleme/2.3.md` içinde.
+
+## 24 Ara 2026 · Bölüm 2.4 esas kaynak düzeni
+
+10 maddelik liste 108 esas çalışma + 9 atıfsız kaynağa döndü, kaynakça 4 sayfa (s.141–144). Casey 2017 ve CATS (Lazarus 2012) tam metinden, ötekiler özetten kontrol edildi. 10 düzeltme ve 10 yeni karşılaştırma satırı `kaynak-esleme/2.4.md` içinde; en önemlisi gebelikte LT4 artışının nedene göre oranları (Loh 2009) ve Çinli gebelerde TSH aralığı (Li 2014).
