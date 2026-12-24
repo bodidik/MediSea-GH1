@@ -1713,3 +1713,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 6.1 esas kaynak düzeni
 
 10 maddelik liste 219 esas çalışma + 9 atıfsız kaynağa döndü, kaynakça s.330–336. Da Qing, NAVIGATOR, DCCT/UKPDS, Look AHEAD, CANVAS, ELIXA, NICE-SUGAR, statin, laktik asidoz ve HHD ozmolalite hızı özgün yayına göre düzeltildi; 16 karşılaştırma satırı eklendi; 9 tablo hücresindeki kayıp “<” geri geldi. Ayrıntı `kaynak-esleme/6.1.md` içinde.
+
+## 24 Ara 2026 · Bölüm 6.2 esas kaynak düzeni
+
+8 maddelik liste 299 esas çalışma + 8 atıfsız kaynağa döndü, kaynakça s.380–388. SURMOUNT-3 ve 4, STEP plasebo oranları, OASIS 1, setmelanotid (LEPR ve Bardet-Biedl), kagrilintid, naltrekson/bupropion, Look AHEAD, SOS infarktüs/inme, bant ve tüp midede diyabet gerilemesi ile tutumlu gen cümlesi özgün yayına göre düzeltildi; 13 karşılaştırma satırı eklendi (s.379). Ayrıntı `kaynak-esleme/6.2.md` içinde.
