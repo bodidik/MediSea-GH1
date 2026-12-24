@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 434" width="640" height="434" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Aldosteronun genomik ve genomik olmayan yolları ile ilaçların etki yeri</title>
+<desc id="d">Aldosterondan iki yol çıkar. Genomik yol: aldosteron hücre içindeki mineralokortikoid reseptörüne bağlanır ve çekirdekte gen ifadesini değiştirir. Genomik olmayan yol: olası aracıları GPER/GPR30 ve MR ile birlikte çöken EGFR’dir; hücre içi kalsiyum artışı, damar direncinin değişmesi, reaktif oksijen türleri ve inflamasyonla hızlı etki eder. MR antagonisti reseptör yolunu keser, ama yükselen aldosteronun öteki yolu artırabileceği öne sürülür. Aldosteron sentaz inhibitörü hormonu azalttığı için iki yolu birlikte azaltabileceği varsayılır; bu klinik sonlanımla gösterilmemiştir.</desc>
+<rect width="640" height="434" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aldosteronun iki yolu ve ilaçların kestiği yer (hipotez)</text>
+<rect x="230" y="48" width="180" height="31" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="320" y="68" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">aldosteron</text>
+<path d="M450 63 L416 63" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="456" y="60" font-size="11.5" font-weight="800" fill="#7f1d1d">aldosteron sentaz</text>
+<text x="456" y="76" font-size="11.5" font-weight="800" fill="#7f1d1d">inhibitörü</text>
+<path d="M280 79 L190 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M360 79 L450 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="118" width="600" height="196" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<path d="M320 124 L320 308" stroke="#94a3b8" stroke-dasharray="4 4"/>
+<text x="34" y="140" font-size="12.5" font-weight="800" fill="#1e3a8a">Genomik yol</text>
+<text text-anchor="end" x="606" y="140" font-size="12.5" font-weight="800" fill="#7c2d12">Genomik olmayan yol (hızlı)</text>
+<rect x="130" y="156" width="110" height="31" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="185" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">MR</text>
+<path d="M96 171 L126 171" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="30" y="175" font-size="11.5" font-weight="800" fill="#7f1d1d">finerenon</text>
+<path d="M185 187 L185 214" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="185" cy="252" rx="100" ry="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="185" y="248" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">çekirdek</text>
+<text x="185" y="264" font-size="11.5" text-anchor="middle" fill="#1e3a8a">gen ifadesi değişir</text>
+<rect x="350" y="156" width="250" height="31" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="475" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">olası: GPER/GPR30, EGFR</text>
+<path d="M475 187 L475 212" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="350" y="214" width="250" height="86" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="475" y="234" font-size="11.5" text-anchor="middle" fill="#1e293b">hücre içi kalsiyum ↑</text><text x="475" y="252" font-size="11.5" text-anchor="middle" fill="#1e293b">reaktif oksijen türleri ↑</text><text x="475" y="270" font-size="11.5" text-anchor="middle" fill="#1e293b">damar direnci değişir</text><text x="475" y="288" font-size="11.5" text-anchor="middle" fill="#1e293b">inflamasyon ↑</text>
+<rect x="20" y="330" width="290" height="86" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="350" font-size="12.5" font-weight="800" fill="#1e3a8a">MR antagonisti</text><text x="32" y="369" font-size="11.5" fill="#1e3a8a">reseptörü keser, aldosteron yükselir</text><text x="32" y="387" font-size="11.5" fill="#1e3a8a">yükselen hormonun öteki yolu</text><text x="32" y="405" font-size="11.5" fill="#1e3a8a">artırabileceği öne sürülür</text>
+<rect x="330" y="330" width="290" height="86" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="350" font-size="12.5" font-weight="800" fill="#064e3b">Aldosteron sentaz inhibitörü</text><text x="342" y="369" font-size="11.5" fill="#064e3b">hormon ↓ → iki yol birlikte</text><text x="342" y="387" font-size="11.5" fill="#064e3b">azalabilir: hipotez</text><text x="342" y="405" font-size="11.5" fill="#064e3b">klinik sonlanımla gösterilmedi</text>
+</svg>
