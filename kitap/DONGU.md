@@ -1705,3 +1705,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 4.1 esas kaynak düzeni
 
 17 maddelik liste 255 esas çalışma + 17 atıfsız kaynağa döndü, kaynakça s.220–228. Paratiroid krizinde kemik ve taş oranları yer değiştirmişti, düzeltildi; Rochester insidansı, FHH’de sinakalset, ADH1’de kalsifikasyon, tiyazid dozu ve 12–24. saat PTH sınırı özgün yayına göre düzeltildi. Eşik ve doz tablosu ayrı sayfaya alındı. Ayrıntı `kaynak-esleme/4.1.md` içinde.
+
+## 24 Ara 2026 · Bölüm 4.2 esas kaynak düzeni
+
+27 maddelik liste 237 esas çalışma + 27 atıfsız kaynağa döndü, kaynakça s.265–272. FREEDOM nonvertebral oranı, Neer izlem süresi, DATA birleşik tedavi, testosteron ve androjen kesilmesi oranları, bisfosfonatla kemik nüksü, kalça kırığı ölüm yaşı özgün yayına göre düzeltildi; 8 karşılaştırma satırı eklendi. Ayrıntı `kaynak-esleme/4.2.md` içinde.
