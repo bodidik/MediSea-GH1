@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hiperkortizolizmde venöz tromboza yol açan dört mekanizma</title>
+<desc id="d">Ortada bir ven ve içinde pıhtı çizilidir. Hiperkortizolizm dört yönden tromboza yatkınlık yapar: endotel işlev bozukluğu; von Willebrand faktörü ve faktör VIII gibi prokoagülan faktörlerin artışı; bozulmuş fibrinoliz; venöz staz. von Willebrand faktörü, faktör VIII ve faktör IX remisyondan sonra da yüksek kalabilir ve kısa süreli ilaç tedavisi idrar kortizolü normalleşse bile yatkınlığı tümüyle düzeltmez. Bu nedenle profilaksi tanıda başlar ve kontrendikasyon yoksa biyokimyasal remisyondan sonra üç ay sürdürülür.</desc>
+<rect width="640" height="360" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Hiperkortizolizm pıhtılaşmayı dört yönden kolaylaştırır</text>
+<rect x="20" y="44" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#7f1d1d">1. Endotel</text><text x="32" y="83" font-size="11.5" fill="#7f1d1d">işlev bozukluğu</text>
+<rect x="330" y="44" width="290" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="64" font-size="12.5" font-weight="800" fill="#78350f">2. Prokoagülan faktörler ↑</text><text x="342" y="83" font-size="11.5" fill="#78350f">von Willebrand faktörü, faktör VIII</text>
+<path d="M165 94 L240 130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 94 L400 130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="60" y="132" width="520" height="66" fill="#dbeafe"/>
+<path d="M60 132 L580 132 M60 198 L580 198" stroke="#2563eb" stroke-width="5"/>
+<path d="M225 194 C230 150 285 142 320 144 C365 146 405 154 415 194 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="320" y="176" font-size="13" font-weight="800" text-anchor="middle" fill="#fff">pıhtı</text>
+<text x="76" y="170" font-size="11.5" font-weight="800" fill="#1e3a8a">ven</text>
+<path d="M110 166 L200 166" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#o)"/>
+<path d="M165 234 L240 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 234 L400 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="236" width="290" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="256" font-size="12.5" font-weight="800" fill="#4c1d95">3. Fibrinoliz ↓</text><text x="32" y="275" font-size="11.5" fill="#4c1d95">oluşan pıhtı yeterince eritilemez</text>
+<rect x="330" y="236" width="290" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="256" font-size="12.5" font-weight="800" fill="#1e3a8a">4. Venöz staz</text><text x="342" y="275" font-size="11.5" fill="#1e3a8a">kan akımı yavaşlar</text>
+<rect x="20" y="298" width="600" height="49" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="318" font-size="11.5" font-weight="800" fill="#064e3b">vWF, faktör VIII ve IX remisyondan sonra da yüksek kalabilir</text><text x="32" y="336" font-size="11.5" fill="#064e3b">→ profilaksi tanıda başlar, kontrendikasyon yoksa remisyondan sonra üç ay sürer</text>
+</svg>
