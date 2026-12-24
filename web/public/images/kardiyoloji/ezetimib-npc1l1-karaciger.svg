@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 418" width="640" height="418" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ezetimibin NPC1L1 üzerinden etkisi ve LDL reseptörünün artışı</title>
+<desc id="d">Solda ince bağırsak: besinle ve safrayla gelen steroller bağırsak hücresine NPC1L1 taşıyıcısıyla girer; ezetimib NPC1L1’i bloke eder ve emilim azalır. Ortada karaciğer: bağırsaktan gelen sterol azalınca hepatositteki sterol düzeyi düşer ve hücre yüzeyinde LDL reseptörü artar. Sağda kan: artan reseptör LDL’yi dolaşımdan çeker ve LDL-C düşer. Ezetimib glukuronidasyona uğrar ve yoğun enterohepatik dolaşıma girer; safrayla bağırsağa geri döner. LDL-C tek başına ortalama yüzde 18, statine eklenince yaklaşık yüzde 25 düşer.</desc>
+<rect width="640" height="418" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Ezetimib bağırsakta kapıyı kapatır, karaciğer LDL’yi kandan çeker</text>
+<text x="20" y="60" font-size="11.5" font-weight="800" fill="#1e293b">bağırsak lümeni</text>
+<text x="196" y="60" font-size="11.5" font-weight="800" fill="#78350f">bağırsak hücresi</text>
+<text x="376" y="60" font-size="11.5" font-weight="800" fill="#4c1d95">karaciğer hücresi</text>
+<text x="560" y="60" font-size="11.5" font-weight="800" fill="#7f1d1d">kan</text>
+<rect x="180" y="72" width="140" height="200" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<rect x="360" y="72" width="160" height="200" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<rect x="548" y="72" width="72" height="200" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<circle cx="60" cy="104" r="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="88" cy="96" r="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="74" cy="124" r="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="20" y="148" font-size="11.5" fill="#1e293b">besin sterolü</text>
+<circle cx="54" cy="212" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="82" cy="204" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="104" cy="216" r="7" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="20" y="240" font-size="11.5" fill="#1e293b">safra sterolü</text>
+<rect x="166" y="158" width="30" height="36" rx="6" fill="#2563eb"/>
+<text x="204" y="180" font-size="11.5" font-weight="800" fill="#1e3a8a">NPC1L1</text>
+<path d="M104 130 L160 164" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M118 206 L160 188" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M150 298 L176 200" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="60" y="300" width="140" height="28" rx="8" fill="#7f1d1d"/><text x="130" y="318" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">ezetimib</text>
+<path d="M262 176 L374 176" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<text x="204" y="226" font-size="11.5" font-weight="800" fill="#78350f">emilim ↓</text>
+<text x="376" y="164" font-size="11.5" fill="#4c1d95">gelen sterol ↓</text>
+<text x="376" y="196" font-size="11.5" font-weight="800" fill="#4c1d95">hücre sterolü ↓</text>
+<path d="M426 204 L426 226" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="376" y="244" font-size="11.5" font-weight="800" fill="#1e3a8a">LDL reseptörü ↑</text>
+<path d="M520 100 L532 100 L540 93 M532 100 L540 107" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M520 136 L532 136 L540 129 M532 136 L540 143" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M520 172 L532 172 L540 165 M532 172 L540 179" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M520 208 L532 208 L540 201 M532 208 L540 215" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="566" cy="100" r="9" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="592" cy="136" r="9" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="566" cy="172" r="9" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="590" cy="210" r="9" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="584" y="250" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">LDL ↓</text>
+<rect x="220" y="290" width="400" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="232" y="310" font-size="12.5" font-weight="800" fill="#1e293b">Enterohepatik dolaşım</text><text x="232" y="329" font-size="11.5" fill="#1e293b">glukuronid hâlinde safraya, oradan yine bağırsağa döner</text><text x="232" y="347" font-size="11.5" fill="#1e293b">emilimi besinden etkilenmez</text>
+<rect x="20" y="374" width="600" height="31" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="394" font-size="11.5" font-weight="800" fill="#064e3b">LDL-C düşüşü: tek başına ortalama %18, statine eklenince yaklaşık %25 ek (ACC/AHA 2026)</text>
+</svg>
