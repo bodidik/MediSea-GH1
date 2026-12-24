@@ -15,13 +15,13 @@
         "E": "M694V yalnızca ekson 2'de yer alan tartışmalı bir varyanttır (VUS) ve tek başına hastalık yapmaz."
       },
       "dogru": "B",
-      "aciklama_kisa": "M694V ekson 10 (B30.2/SPRY domain) mutasyonudur; pirinin fosforilasyonunu ve 14-3-3 bağlanmasını bozarak gain-of-function inflamozom aktivasyonuna yol açar. En sık ve en ağır fenotiple ilişkili mutasyondur.",
-      "aciklama_detay": "MEFV geninin ekson 10'unda yer alan M694V, M680I, M694I ve V726A mutasyonları, kaspaz-1 ile etkileşimi sağlayan pirinin C-terminalindeki B30.2/SPRY domainini etkiler. Fizyolojik koşullarda aktif RhoA, PKN1/PKN2 kinazlarını uyararak pirini Ser208/Ser242'den fosforile eder; fosforile pirin inhibitör 14-3-3 proteinlerine bağlanarak inaktif tutulur. Ekson 10 mutasyonları bu fosforilasyon kapasitesini ve 14-3-3 bağlanma afinitesini bozar; inhibisyondan kurtulan pirin ASC ve pro-kaspaz-1 ile oligomerize olarak kalıcı olarak aktif pirin inflamozomunu oluşturur — bu bir gain-of-function (fonksiyon kazanımı) mekanizmasıdır. M694V özellikle homozigot durumda en ağır klinik fenotip, kolşisin direnci ve amiloidoz riskiyle ilişkilidir.",
+      "aciklama_kisa": "M694V ekson 10 (B30.2/SPRY domain) mutasyonudur; pirinin PKN ve 14-3-3 ile etkileşimini bozarak fonksiyon kazanımı yoluyla inflamozom aktivasyonuna yol açar. En sık ve en penetran varyanttır; homozigotluğu amiloidoz riskini artırır.",
+      "aciklama_detay": "MEFV geninin ekson 10'unda yer alan M694V, M680I, M694I ve V726A mutasyonları, kaspaz-1 aktivasyonundan sorumlu olan B30.2/SPRY domainini etkiler; kayda göre bu dört varyant FMF hastalarının yaklaşık %75'ini oluşturur. Fizyolojik koşullarda RhoA GTPaz, serin-treonin kinazlar PKN1 ve PKN2'yi etkinleştirir; bu kinazlar pirini bağlayıp fosforile eder ve fosforile pirin inhibitör 14-3-3 proteinlerine bağlanarak inaktif durumda tutulur, böylece pirin inflamozomunun kurulması engellenir. FMF'te MEFV mutasyonları pirinin mikrotübüller, PKN ve 14-3-3 proteinleriyle etkileşimini bozar ve proinflamatuvar pirin inflamozomunun kurulmasını kolaylaştırır — kayıt bunu bir fonksiyon kazanımı (gain-of-function) mekanizması olarak tanımlar. Kurulan inflamozom kaspaz-1'i etkinleştirir, pro-IL-1β ve pro-IL-18 olgun biçimlerine işlenir ve hücreler piroptozis denen inflamatuvar ölüme gider. Mikrotübül etkileşiminin bozulması kolşisinin etki noktasını da açıklar. M694V kayda göre en sık ve en penetran varyanttır; homozigotluğu amiloidoz riskini artırır ve bazı çalışmalarda daha erken başlangıç, daha sık atak, artrit ve erizipel benzeri eritemle ilişkilendirilmiştir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Tam tersi: M694V fosforilasyon kapasitesini ve 14-3-3 bağlanmasını AZALTIR, artırmaz.",
         "B": "DOGRU — Ekson 10 mutasyonu → fosforilasyon/14-3-3 bağlanma bozukluğu → gain-of-function inflamozom aktivasyonu.",
-        "C": "YANLIS — M694V RhoA'yı aktive etmez; asıl sorun pirinin kendisindeki fosforilasyon bozukluğudur.",
-        "D": "YANLIS — M694V kaspaz-1'i inhibe etmez, aksine inflamozom aracılığıyla kaspaz-1 aktivasyonuna yol açar; ağır fenotiple ilişkilidir, hafif değil.",
+        "C": "YANLIS — M694V RhoA'yı aktive etmez; kayda göre sorun pirinin PKN ve 14-3-3 ile etkileşiminin bozulmasıdır.",
+        "D": "YANLIS — M694V kaspaz-1'i inhibe etmez; kurulan pirin inflamozomu kaspaz-1'i etkinleştirir ve kayıtta bu varyant en penetran olarak geçer, hafif fenotiple değil.",
         "E": "YANLIS — Ekson 2'deki tartışmalı varyant E148Q'dur, M694V değil; M694V ekson 10'da yer alan majör patojenik mutasyondur."
       },
       "etiketler": [
@@ -32,7 +32,12 @@
         "Gain-of-Function"
       ],
       "zorluk": "orta",
-      "kaynak": "Van Gijn et al. Ann Rheum Dis 2018; Booty et al. Arthritis Rheum 2009"
+      "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Monogenic autoinflammatory diseases. Bölüm 174, s. 1519-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Monogenic autoinflammatory diseases. Bölüm 174, s. 1519-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+        "yontem": "Mekanizma iki kayıttan doğrulandı: RhoA GTPaz PKN1/PKN2'yi etkinleştirir, bu kinazlar pirini fosforile eder, fosforile pirin inhibitör 14-3-3 proteinlerine bağlanıp inaktif kalır; FMF'te mutasyonlar pirinin mikrotübüller, PKN ve 14-3-3 ile etkileşimini bozar. Kayıttan eklendi: ekson 10'un dört sık varyantı hastaların ~%75'ini oluşturur, mikrotübül etkileşimi kolşisinin etki noktasını açıklar, M694V homozigotluğu amiloidoz riskini artırır. 'Fosforilasyon kapasitesi' ifadesi kaydın kendi sözleriyle (PKN ve 14-3-3 etkileşimi) değiştirildi; kolşisin direnci iddiası bu sorudan çıkarıldı, çünkü kayıt bu bağı kurmuyor."
+      }
     },
     {
       "id": "s2",
@@ -45,14 +50,14 @@
         "E": "E148Q, pirin proteininin translasyonunu tamamen durdurarak null alel oluşturur."
       },
       "dogru": "C",
-      "aciklama_kisa": "E148Q (ekson 2) tartışmalı bir VUS'tur; tek başına genellikle hafif/asemptomatiktir ama M694V gibi ağır mutasyonla in cis (kompleks allel) birlikteliğinde penetransı ve şiddeti artırır.",
-      "aciklama_detay": "E148Q, MEFV geninin ekson 2'sinde yer alan ve klinik önemi tartışmalı olan bir varyanttır (variant of uncertain significance, VUS). Tek başına genellikle hafif klinik tablo veya asemptomatik taşıyıcılıkla ilişkilidir. Ancak E148Q'nun, M694V gibi ekson 10'da yer alan ağır bir patojenik mutasyonla aynı allelde (in cis, kompleks allel) bulunması durumunda, hastalığın penetransını ve klinik şiddetini artırdığı gösterilmiştir. Bu, genetik danışmanlıkta önemli bir ayrımdır: E148Q'nun trans konumda (farklı allelde) mi yoksa cis konumda (aynı allelde, kompleks allel) mi olduğu klinik yorumlamayı değiştirir.",
+      "aciklama_kisa": "E148Q (ekson 2) tek başına FMF yapmaya yetmeyen bir varyanttır; kayda göre klinik FMF'ten çok genel inflamasyon düzeyini etkiler. Ekson 10 mutasyonuyla aynı allelde (in cis, kompleks allel) bulunduğunda o mutasyonun penetransını artırabilir.",
+      "aciklama_detay": "E148Q, MEFV geninin ekson 2'sinde yer alan bir varyanttır. Kayda göre bazı Asya popülasyonlarında oldukça sıktır ve klinik FMF'e yol açmaktan çok genel inflamasyon düzeyini etkilemesi beklenir; tek başına FMF yapmaya yetmeyen polimorfizmler arasında sayılır. Kayıt iki ayrı birlikteliği ayırır: E148Q, ekson 10 mutasyonuyla bileşik heterozigot olarak (farklı allellerde) bulunabileceği gibi, aynı allelde (in cis) bir kompleks allel olarak da görülebilir; in cis bulunduğunda ekson 10 mutasyonunun penetransını artırabilir. Bu nedenle genetik danışmanlıkta E148Q'nun cis mi trans mı olduğu klinik yorumu değiştirir. Dominant kalıtım kayıtta yalnızca belirli ağır değişiklikler için tanımlanmıştır: 694. kodondaki delesyon, M694I-E148Q kompleks alleli ve 577. rezidüdeki mutasyonlar, dominant geçtiğinde bile hastalık yapacak kadar ağırdır. V726A-E148Q kompleks alleli ile M694I ve M680I de daha ağır fenotiple ilişkilendirilmiştir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Ağır fenotipten esas sorumlu olan ekson 10 mutasyonlarıdır (M694V vb.), E148Q tek başına değil.",
+        "A": "YANLIS — Kayda göre E148Q tek başına FMF yapmaya yetmeyen bir varyanttır; ağır fenotipten sorumlu olan ekson 10 mutasyonlarıdır.",
         "B": "YANLIS — E148Q ekson 2'de yer alır, B30.2/SPRY domainini kodlayan ekson 10'da değil.",
         "C": "DOGRU — E148Q VUS'tur; M694V ile in cis kompleks allel halinde penetrans/şiddeti artırır.",
-        "D": "YANLIS — E148Q'nun kendisi otozomal dominant kalıtımı kanıtlamaz; dominant kalıtım M692del, H478Y, T577N gibi spesifik mutasyonlarda gösterilmiştir.",
-        "E": "YANLIS — E148Q null alel oluşturmaz; tartışmalı, düşük penetranslı bir missense varyanttır."
+        "D": "YANLIS — E148Q'nun kendisi dominant kalıtımı kanıtlamaz; kayıtta dominant geçtiğinde bile hastalık yapacak kadar ağır bulunan değişiklikler 694. kodondaki delesyon, M694I-E148Q kompleks alleli ve 577. rezidüdeki mutasyonlardır.",
+        "E": "YANLIS — E148Q null alel oluşturmaz; kayıtta tek başına yetersiz kalan, düşük penetranslı bir missense değişikliktir."
       },
       "etiketler": [
         "E148Q",
@@ -62,7 +67,12 @@
         "Penetrans"
       ],
       "zorluk": "zor",
-      "kaynak": "Booty et al. Arthritis Rheum 2009; Ben-Chetrit & Touitou Arthritis Rheum 2009"
+      "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Monogenic autoinflammatory diseases. Bölüm 174, s. 1519-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Monogenic autoinflammatory diseases. Bölüm 174, s. 1519-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+        "yontem": "İki kayıt da E148Q'yu ekson 2'de, tek başına FMF yapmaya yetmeyen bir varyant olarak veriyor ve ekson 10 mutasyonuyla in cis kompleks allel oluşturup penetransı artırabileceğini söylüyor — sorunun çekirdek iddiası doğrulandı. DÜZELTME: şıkkın dominant kalıtım listesi kayıtla çelişiyordu. Kayıt 694. kodonda delesyon, M694I-E148Q kompleks alleli ve 577. rezidüdeki mutasyonları sayıyor; metindeki 692. kodon yanlıştı ve H478Y hiçbir kayıtta dominant olarak geçmiyor (yalnızca varyant tablosunda yer alıyor), bu yüzden çıkarıldı. Kayıttan eklendi: V726A-E148Q, M694I ve M680I de daha ağır fenotiple ilişkili."
+      }
     },
     {
       "id": "s3",
@@ -75,12 +85,12 @@
         "E": "Tek mutasyon varlığı, hastalığın mutlaka X'e bağlı resesif geçtiğini gösterir."
       },
       "dogru": "D",
-      "aciklama_kisa": "FMF hastalarının ~%30'unda yalnızca tek patojenik mutasyon saptanır — bu, klasik otozomal resesif kuralının istisnasıdır ve tanıyı dışlamaz; tanı klinik kriterlerle (Tel-Hashomer vb.) desteklenmelidir.",
-      "aciklama_detay": "FMF klasik olarak otozomal resesif geçişli bir hastalıktır; ancak hastaların yaklaşık %30'unda yalnızca tek bir patojenik mutasyon (heterozigotluk) saptanabilmektedir. Bunun olası açıklamaları arasında henüz tanımlanmamış ikinci bir mutasyonun varlığı, düşük penetranslı ikinci varyantların standart panellerde saptanamaması veya bazı mutasyonların (M692del, H478Y, T577N gibi) gerçek otozomal dominant kalıtım göstermesi sayılabilir. Bu nedenle genetik test tek başına tanı koydurucu veya dışlayıcı değildir; FMF tanısı temel olarak klinik bir tanıdır (Tel-Hashomer, Yalçınkaya-Özen veya Eurofever/PRINTO kriterleri) ve genetik test bu klinik değerlendirmeyi destekleyici bir araçtır.",
+      "aciklama_kisa": "Kayıtlara göre klinik FMF hastalarının yalnızca ~%70'inde iki mutasyon trans konumda gösterilebilir; yaklaşık %30'unda tek mutasyon saptanır ve bu tanıyı dışlamaz. Tanı klinik ölçütlerle konur; tek mutasyonlu olguda kolşisin denemesi tanıyı desteklemeye yardımcı olabilir.",
+      "aciklama_detay": "FMF klasik olarak otozomal resesif geçişlidir; ancak kayıtlara göre klinik olarak tipik FMF hastalarının yalnızca ~%70'inde iki mutasyon trans konumda gösterilebilir, yani yaklaşık %30'unda tek bir mutasyon saptanır. Kayıt bunu, FMF mutasyonlarının inflamozom aktivasyonu açısından fonksiyon kazanımı niteliğinde olmasıyla ve bir doz etkisiyle açıklar. Uzun süre bu durumun rutin dizileme yöntemlerinin gözden kaçırdığı ikinci varyantlardan kaynaklandığı düşünülmüştü; ancak bir kayıt bu varsayımın sınanıp doğrulanamadığını aktarıyor: 46 heterozigot FMF hastasında yeni tekniklerle gen içi hiçbir mutasyon tanımlanamadı, tamamlayıcı DNA dizilemesiyle ek mutasyon ya da anormal metilasyon paterni de bulunamadı. Bazı değişiklikler ise dominant geçtiğinde bile hastalık yapacak kadar ağırdır. Bu nedenle genetik test tek başına tanı koydurucu ya da dışlayıcı değildir; tanı klinik ölçütlerle (Tel-Hashomer, Yalçınkaya-Özen ya da Eurofever/PRINTO) konur. Tek mutasyon saptanan olgularda kayıt klinik muhakemeyi öne çıkarır ve kolşisin ya da bir IL-1 inhibitörüyle tedavi denemesinin tanıyı desteklemeye yardımcı olabileceğini söyler. Kaynaklar arası fark: bu oran iki kayıtta ~%30, bir başka kayıtta ~%25 veriliyor. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Tek mutasyon saptanması tanıyı dışlamaz; FMF olgularının önemli bir kısmında bu durum beklenir.",
+        "A": "YANLIS — Tek mutasyon saptanması tanıyı dışlamaz; kayıtlara göre klinik FMF olgularının yaklaşık %30'unda beklenen bir bulgudur.",
         "B": "YANLIS — Bazı heterozigot taşıyıcılar (özellikle M694V gibi güçlü mutasyonlarda) semptomatik olabilir; tam penetrans garantisi yoktur ama semptom görülebilir.",
-        "C": "YANLIS — Bu, tanınmış bir genetik fenomendir, laboratuvar hatası değildir.",
+        "C": "YANLIS — Bu, kayıtlarda tanımlanmış ve ek dizileme çalışmalarıyla araştırılmış bir genetik durumdur, laboratuvar hatası değildir.",
         "D": "DOGRU — %30'da tek mutasyon saptanır; bu istisna klinik tanıyı geçersiz kılmaz.",
         "E": "YANLIS — FMF X'e bağlı değildir; otozomal resesif (bazı istisnai mutasyonlarda dominant) geçişlidir."
       },
@@ -92,7 +102,12 @@
         "Tel-Hashomer"
       ],
       "zorluk": "orta",
-      "kaynak": "Shinar et al. Ann Rheum Dis 2012; Ben-Chetrit & Touitou Arthritis Rheum 2009"
+      "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813",
+        "yontem": "Oran iki kayıttan doğrulandı: biri 'klinik olarak tipik FMF hastalarının yalnızca ~%70'inde iki mutasyon in trans', öteki 'FMF klinik bulgusu olan hastaların yaklaşık %30'unda yalnızca bir mutasyon gösterilebilir' diyor. Üçüncü kayıt aynı oranı ~%25 verdiği için 'Kaynaklar arası fark … Tercih sizin' notu eklendi. DÜZELTME: açıklama 'henüz tanımlanmamış ikinci bir mutasyon'u olası sebep olarak sunuyordu; kayıt bu varsayımın sınandığını ve 46 heterozigot hastada gen içi mutasyon da anormal metilasyon da bulunamadığını aktarıyor — kaydın bu olumsuz sonucu metne yazıldı. Kayıttan eklendi: doz etkisi ve tek mutasyonlu olguda kolşisin/IL-1 denemesinin tanıyı desteklemesi."
+      }
     },
     {
       "id": "s4",
@@ -105,14 +120,14 @@
         "E": "Yoğun nötrofil infiltrasyonu sonucu oluşan Nötrofil Ekstraselüler Tuzakları (NET'ler), aktif IL-1β'yı yakalayıp hapsederek inflamasyonu sınırlar."
       },
       "dogru": "E",
-      "aciklama_kisa": "FMF ataklarının kendiliğinden sonlanması, yoğun nötrofil infiltrasyonuyla oluşan NET'lerin aktif IL-1β'yı fiziksel olarak yakalayıp hapsetmesiyle açıklanır — bu, inflamasyonu sınırlayan bir doğal 'fren' mekanizmasıdır.",
-      "aciklama_detay": "FMF ataklarının karakteristik özelliklerinden biri, tedavi olmaksızın 1-3 gün içinde kendiliğinden sonlanmalarıdır. Bu kendiliğinden çözülmenin altında yatan mekanizma, atak sırasında dokuya yoğun şekilde infiltre olan nötrofillerin oluşturduğu Nötrofil Ekstraselüler Tuzaklarıdır (NET'ler). NET'ler, DNA, histon ve granül proteinlerinden oluşan ağ yapılarıdır; bu yapılar aktif (olgun) IL-1β'yı fiziksel olarak yakalayıp hapsederek dolaşımdaki/dokudaki etkin IL-1β miktarını azaltır ve böylece pozitif geribildirim döngüsünü kırarak inflamasyonu sınırlar. Bu, FMF'in kendine özgü 'kendi kendini sınırlayan' atak paternini açıklayan yakın zamanda tanımlanmış bir mekanizmadır.",
+      "aciklama_kisa": "Kayda göre atak sırasında oluşan NET'ler yakalanmış IL-1β taşır ve negatif geribildirimle IL-1β üretiminin sürmesini kısıtlar; kayıt bunun atakların kendi kendini sınırlayan niteliğini açıklayabileceğini söyler, epizodik doğanın tam olarak anlaşılmadığını da ekler.",
+      "aciklama_detay": "FMF atakları kayda göre 1-3 gün içinde kendiliğinden sonlanır. Kayıt, hastalığın epizodik doğasının henüz tam olarak anlaşılmadığını açıkça belirtir; önerilen mekanizma şudur: atak sırasında nötrofil ekstraselüler tuzakları (NET'ler) oluşur — bunlar nötrofil proteinleriyle 'süslenmiş' kromatin filamentleridir ve yakalanmış IL-1β taşırlar. Kayıt, bu yapıların negatif geribildirimle IL-1β'nın daha fazla üretilmesini kısıtladığını ve bunun FMF ataklarının kendi kendini sınırlayan niteliğini açıklayabileceğini söyler. Mekanizmanın dayanağı, kaydın atıf verdiği ve bu soruda künye olarak kullanılan çalışmadır. Atağın altında yatan inflamatuvar zincir ise bellidir: pirin inflamozomu kaspaz-1'i etkinleştirir, pro-IL-1β ve pro-IL-18 olgun biçimlerine işlenir ve hücreler piroptozise gider; IL-1β kendi yolağındaki genlerin ifadesini artırarak pozitif geribildirim kurar.",
       "secenekAciklamalari": {
         "A": "YANLIS — Kaspaz-1 aktivitesinin genetik olarak zaman sınırlı olduğuna dair bir mekanizma tanımlanmamıştır.",
         "B": "YANLIS — Ekson 10 mutasyonlarında pirin RhoA/fosforilasyon kontrolünden zaten kısmen bağımsızlaşmıştır; RhoA'nın atak sırasında inflamozomu baskıladığına dair mekanizma tanımlanmamıştır.",
         "C": "YANLIS — Atak sırasında pirin zaten aktive olmuş inflamozom kurmuştur; 14-3-3'ün ani yeniden fosforilasyonla anlık inaktivasyonu tanımlanmamıştır.",
         "D": "YANLIS — GSDMD aktivasyonu piroptozisin bir parçasıdır ve atak sırasında gerçekleşir, bloke olmaz.",
-        "E": "DOGRU — NET'ler aktif IL-1β'yı hapsederek inflamasyonu sınırlar; atağın kendiliğinden sonlanmasının mekanizması budur."
+        "E": "DOGRU — Kayda göre NET'ler yakalanmış IL-1β taşır ve negatif geribildirimle daha fazla IL-1β üretilmesini kısıtlar; atağın kendiliğinden sonlanması için önerilen mekanizma budur."
       },
       "etiketler": [
         "NET",
@@ -122,7 +137,12 @@
         "Piroptozis"
       ],
       "zorluk": "zor",
-      "kaynak": "Apostolidou et al. Ann Rheum Dis 2016; Manukyan & Aminov Front Microbiol 2016"
+      "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+        "yontem": "Kayıt mekanizmayı birebir veriyor: atak sırasında nötrofil proteinleriyle süslenmiş ve yakalanmış IL-1β taşıyan NET'ler oluşur, bunlar negatif geribildirimle IL-1β'nın daha fazla üretilmesini kısıtlar ve bu, FMF ataklarının kendi kendini sınırlayan niteliğini açıklayabilir. Kaydın atıf verdiği çalışma, bu sorunun künyesindeki yayınla aynı — künye doğrulandı. DÜZELTME: metin mekanizmayı kesin ve 'yakın zamanda tanımlanmış' diye sunuyordu; kaydın 'açıklayabilir' tonu ve epizodik doğanın henüz tam anlaşılmadığı yolundaki kendi uyarısı metne eklendi. Şıkların dördü mekanizma olarak kayıtta hiç geçmediği için çeldirici niteliğini koruyor."
+      }
     },
     {
       "id": "s5",
@@ -135,12 +155,12 @@
         "E": "Fenotip 2 yalnızca pediyatrik hastalarda görülür, bu yaş grubunda geçerli değildir."
       },
       "dogru": "A",
-      "aciklama_kisa": "Fenotip 2: atak öyküsü olmaksızın AA amiloidozuna sekonder proteinüri/nefrotik sendrom ile ilk başvuru. Bu hasta tam olarak bu tanıma uyar — sessiz subklinik inflamasyon amiloidoza ilerlemiştir.",
-      "aciklama_detay": "FMF'in doğal seyri üç temel fenotipe ayrılır: Fenotip 1 (klasik tekrarlayan febril serozit atakları), Fenotip 2 (tipik atak öyküsü OLMAKSIZIN böbrek amiloidozuna sekonder asemptomatik proteinüri veya nefrotik sendrom ile ilk başvuru), ve Fenotip 3 (çift patojenik mutasyon taşımasına rağmen ömür boyu klinik olarak tamamen asemptomatik kalan 'sessiz' olgular). Bu vakada hasta hiçbir zaman tipik ateş/serozit atağı geçirmemiş, ancak subklinik kronik inflamasyon (muhtemelen atak eşiğinin altında, fark edilmeyen düzeyde) yıllar içinde SAA birikimine ve AA amiloidozuna yol açmıştır — bu klasik Fenotip 2 sunumudur. M694V homozigotluğu zaten amiloidoz için majör bir risk faktörüdür, bu da tabloyu destekler.",
+      "aciklama_kisa": "Fenotip 2: klasik belirtiler yokken ilk başvurunun AA amiloidozuyla olması. Kayda göre hastaların %2'sinden azını oluşturur ve tanısı başka kronik inflamasyon nedenlerinin dışlanmasını gerektirir. Bu hasta tanıma birebir uyuyor.",
+      "aciklama_detay": "Kayıtlar FMF'in doğal seyrini geleneksel olarak iki fenotiple tanımlar: tip 1, tekrarlayan kısa ateş ve inflamasyon atakları; tip 2 ise klasik belirtiler yokken ilk başvurunun AA amiloidozuyla olması. Kayda göre fenotip 2 farklı kohortlarda hastaların %2'sinden azını oluşturur ve tanısı genetik analiz ile kronik inflamasyonun başka nedenlerinin dışlanmasını gerektirir. Kayıtlar bunlara iki fenotip daha ekler: tip 3, iki MEFV mutasyonu taşıdığı hâlde FMF ya da amiloidoz belirtisi hiç göstermeyen 'sessiz' tip; ve heterozigotlarda görülen, hastalığın hafif ya da eksik biçimiyle seyreden ek bir tip. Bu vakada hasta hiç tipik ateş/serozit atağı tarif etmiyor, ancak AA amiloidozu gelişmiş — kayıttaki fenotip 2 tanımına birebir uyan tablo budur. M694V homozigotluğu kayda göre amiloidoz riskini artırır ve bu da tabloyu destekler. Kayıt ayrıca FMF hastalarının %80-90'ının 20 yaşından önce semptomatik hâle geldiğini, 40 yaşından sonraki başlangıcın seyrek ve genellikle hafif seyirli olduğunu belirtir.",
       "secenekAciklamalari": {
         "A": "DOGRU — Atak öyküsü olmadan amiloidoz ile başvuru = Fenotip 2'nin tanımı.",
         "B": "YANLIS — Fenotip 1 tekrarlayan ATAK öyküsü gerektirir; bu hastada atak öyküsü yoktur.",
-        "C": "YANLIS — Fenotip 3 tamamen asemptomatiktir; bu hastada aktif hastalık (amiloidoz) mevcuttur, asemptomatik değildir.",
+        "C": "YANLIS — Kayıtta tip 3, iki MEFV mutasyonu taşıdığı hâlde FMF ya da amiloidoz belirtisi hiç göstermeyen sessiz tiptir; bu hastada amiloidoz vardır.",
         "D": "YANLIS — AA amiloidoz, FMF'in tanınmış ve en mortal komplikasyonudur; Fenotip 2 tam olarak bunu tanımlar.",
         "E": "YANLIS — Fenotip 2 yaşa özgü değildir; herhangi bir yaşta (bu vakada 24 yaş erişkin) görülebilir."
       },
@@ -152,27 +172,32 @@
         "Nefrotik Sendrom"
       ],
       "zorluk": "orta",
-      "kaynak": "Ben-Zvi & Livneh Nat Rev Rheumatol 2011; Lachmann et al. N Engl J Med 2007"
+      "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; The vasculopathic reaction pattern. Bölüm 9, s. 259-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; The vasculopathic reaction pattern. Bölüm 9, s. 259-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+        "yontem": "Fenotip 2 tanımı bir kayıtta birebir var: 'klasik belirtilerin yokluğunda AA amiloidozuyla başvuru fenotip 2 olarak adlandırılır', ve aynı kayıt bunun kohortlarda hastaların %2'sinden azı olduğunu, tanının başka kronik inflamasyon nedenlerinin dışlanmasını gerektirdiğini söylüyor — ikisi de metne eklendi. DÜZELTME: açıklama 'üç temel fenotip' diyordu; ikinci kayıt geleneksel iki fenotipe ek olarak İKİ fenotip daha tanımlıyor (sessiz tip 3 ve heterozigotlarda hafif/eksik biçim), yani dört. Kayıttan ayrıca hastaların %80-90'ının 20 yaşından önce semptomatik olduğu eklendi."
+      }
     },
     {
       "id": "s6",
-      "metin": "FMF tanılı bir hastada eşlik eden hastalıklar sorgulanıyor. Hastada perirenal hematom ve mikroskobik glomerüler tutulum ile giden bir vaskülit tablosu gelişiyor.\n\nBu bulgu ile en uyumlu eşlik eden hastalık ve FMF'e özgü özelliği hangisidir?",
+      "metin": "FMF tanılı bir hastada eşlik eden hastalıklar sorgulanıyor. Hastada perirenal hematom ve glomerüler tutulum ile giden bir vaskülit tablosu gelişiyor.\n\nBu bulgu ile en uyumlu eşlik eden hastalık ve FMF'e özgü özelliği hangisidir?",
       "secenekler": {
         "A": "ANCA ilişkili vaskülit; FMF ile hiçbir ilişkisi tanımlanmamıştır.",
-        "B": "Poliarteritis Nodoza (PAN); FMF hastalarında genel popülasyona kıyasla daha erken başlar, perirenal hematom ve mikroskobik glomerüler tutulum daha sık görülür.",
+        "B": "Poliarteritis Nodoza (PAN); FMF hastalarında genel popülasyona kıyasla daha erken başlar, perirenal hematom ve glomerüler tutulum daha sık görülür.",
         "C": "Behçet hastalığı; perirenal hematom Behçet'in patognomonik bulgusudur.",
         "D": "IgA vasküliti; yalnızca çocuklarda görülür ve FMF ile ilişkisi yoktur.",
         "E": "Ankilozan Spondilit; renal tutulum AS'nin karakteristik özelliğidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "Perirenal hematom + mikroskobik glomerüler tutulum = FMF ile ilişkili Poliarteritis Nodoza (PAN)'nın karakteristik özellikleri. FMF hastalarında PAN genel popülasyona göre daha erken başlar.",
-      "aciklama_detay": "FMF, sistemik inflamasyon yükü nedeniyle bazı otoimmün/vaskülitik hastalıklara yatkınlığı artırır. Bunlar arasında Poliarteritis Nodoza (PAN), IgA vasküliti (Henoch-Schönlein purpurası), Ankilozan Spondilit (tipik olarak HLA-B27 NEGATİF kronik sakroiliit paterni ile), Behçet hastalığı, İnflamatuar Bağırsak Hastalıkları ve Multipl Skleroz sayılabilir. Bunlar arasında PAN'ın FMF ile ilişkisi özellikle iyi tanımlanmıştır: FMF hastalarında görülen PAN, genel popülasyondaki PAN'a kıyasla daha erken yaşta başlar ve perirenal hematom ile mikroskobik glomerüler tutulum daha sık izlenir — bu, spesifik bir ayrımdır.",
+      "aciklama_kisa": "Perirenal hematom ve glomerüler tutulum, FMF zemininde gelişen poliarteritis nodozanın kayıtta sayılarla tanımlanmış özellikleridir: ortalama 17,9 yaşta başlar, perirenal hematom %49, glomerüler tutulum %33.",
+      "aciklama_detay": "FMF, sistemik inflamasyon yükü nedeniyle bazı vaskülitik ve inflamatuvar hastalıklara yatkınlığı artırır. Kayda göre FMF hastalarındaki en sık vaskülit IgA vaskülitidir (%2,7-7), onu poliarteritis nodoza (%0,9-1,4) ve Behçet hastalığı izler. PAN'ın FMF ile ilişkisi kayıtta sayılarla tanımlanmıştır: FMF zemininde gelişen PAN, tek başına PAN'a kıyasla daha erken başlar (ortalama 17,9 yaş) ve perirenal hematom (%49), glomerüler tutulum (%33) ile santral sinir sistemi tutulumu (%31) daha sık izlenir. FMF'teki IgA vaskülitinin kendine özgü yanı, bağırsak komplikasyonu olarak invajinasyonun daha sık olması (%8,7) ve biyopside IgA birikiminin FMF'i olmayanlara göre paradoksal biçimde daha az bulunmasıdır. Kronik sakroiliit FMF'te kolşisin tedavisi altında bile görülebilir; bir kayıt Türk FMF hastalarında ankilozan spondilit ve spondiloartritin yüksek sıklıkta olduğunu ve bu kişilerin HLA-B27 pozitif olmadığını, bir başka kayıt ise sakroiliitin HLA-B27 antijeninden bağımsız geliştiğini belirtir. M694V, Behçet sendromu ve ankilozan spondilit için risk etkeni olarak gösterilmiştir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Soruda tarif edilen bulgular PAN'a özgüdür, ANCA ilişkili vaskülitlere değil; ayrıca FMF-vaskülit ilişkisi iyi tanımlıdır.",
-        "B": "DOGRU — Perirenal hematom + mikroskobik glomerüler tutulum + erken başlangıç = FMF-ilişkili PAN.",
+        "A": "YANLIS — Soruda tarif edilen bulgular kayıtta PAN'a bağlanmıştır; ayrıca FMF-vaskülit ilişkisi kayıtlarda sayılarla tanımlıdır.",
+        "B": "DOGRU — Perirenal hematom (%49), glomerüler tutulum (%33) ve erken başlangıç (ortalama 17,9 yaş) kayıtta FMF ile birlikte görülen PAN'ın ayırt edici özellikleridir.",
         "C": "YANLIS — Behçet'in patognomonik bulgusu oral/genital ülserler ve üveittir, perirenal hematom değildir.",
-        "D": "YANLIS — IgA vasküliti erişkinlerde de görülebilir ve FMF hastalarında anlamlı derecede daha sıktır.",
-        "E": "YANLIS — AS'de renal tutulum karakteristik değildir; AS-FMF ilişkisi HLA-B27 negatif sakroiliit paterni ile tanımlanır, renal bulgu ile değil."
+        "D": "YANLIS — IgA vasküliti kayda göre FMF'teki en sık vaskülittir (%2,7-7) ve yalnızca çocuklara özgü değildir; FMF'te invajinasyon daha sık (%8,7) görülür.",
+        "E": "YANLIS — AS'de renal tutulum karakteristik değildir; kayıtlarda FMF-AS ilişkisi HLA-B27 pozitifliği olmayan hastalarda yüksek sıklık ve HLA-B27'den bağımsız sakroiliit olarak tanımlanır."
       },
       "etiketler": [
         "Poliarteritis Nodoza",
@@ -182,7 +207,12 @@
         "Eşlik Eden Hastalıklar"
       ],
       "zorluk": "zor",
-      "kaynak": "Ozdogan & Ugurlu Curr Opin Rheumatol 2017; Tunca et al. Medicine (Baltimore) 2005"
+      "kaynak": "Siligato R, Gembillo G, Calabrese V, Conti G, Santoro D. Amyloidosis and Glomerular Diseases in Familial Mediterranean Fever. Medicina 2021;57:1049; Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; The vasculopathic reaction pattern. Bölüm 9, s. 259-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Siligato R, Gembillo G, Calabrese V, Conti G, Santoro D. Amyloidosis and Glomerular Diseases in Familial Mediterranean Fever. Medicina 2021;57:1049; Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; The vasculopathic reaction pattern. Bölüm 9, s. 259-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+        "yontem": "Bir kayıt iddiayı sayılarıyla doğruluyor: FMF zemininde gelişen PAN tek başına PAN'a göre daha erken başlıyor (ortalama 17,9 yaş) ve perirenal hematom %49, glomerüler tutulum %33, SSS tutulumu %31 oranında görülüyor; aynı kayıt FMF'teki vaskülit sıklıklarını da veriyor (IgA vasküliti %2,7-7, PAN %0,9-1,4). DÜZELTME: şıkta ve açıklamalarda geçen 'mikroskobik glomerüler tutulum' ifadesindeki niteleyici kayıtta yok, kayıt yalnızca 'glomerüler tutulum (%33)' diyor — niteleyici çıkarıldı. HLA-B27 iddiası iki kayıttan doğrulandı ve ikisinin farklı ifadesi (pozitif olmama / HLA-B27'den bağımsız) metne olduğu gibi yazıldı."
+      }
     },
     {
       "id": "s7",
@@ -190,18 +220,18 @@
       "secenekler": {
         "A": "Kolşisin dozu yetersizdir; erişkin maksimum dozunun üzerine (5-6 mg/gün) çıkılmalıdır.",
         "B": "Hasta ilacı yanlış kullanıyor olmalıdır; tedaviye devam edilip yeniden değerlendirme 6 ay sonra yapılmalıdır.",
-        "C": "Bu tablo kolşisin dirençli FMF (crFMF) ile uyumludur (olguların ~%5-10'u, sıklıkla M694V homozigotlarında); sonraki adım kolşisine devam ederek IL-1 inhibitörü (örn. canakinumab) eklenmesidir.",
+        "C": "Bu tablo kolşisin dirençli FMF (crFMF) ile uyumludur (olguların ~%5-10'u); sonraki adım kolşisine devam ederek IL-1 inhibitörü (örn. canakinumab) eklenmesidir.",
         "D": "Bu SAA düzeyi normal sınırlar içindedir ve tedavi değişikliği gerektirmez.",
         "E": "Kolşisin kesilip doğrudan yüksek doz kortikosteroide geçilmelidir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Maksimum tolere doza rağmen ayda ≥1 atak veya inatçı yüksek SAA/CRP = kolşisin direnci (crFMF, olguların %5-10'u, genellikle M694V homozigot). Sonraki adım: kolşisine devam + IL-1 inhibitörü ekleme.",
-      "aciklama_detay": "Kolşisine maksimum tolere edilebilir doza (erişkinde genelde 3 mg/gün) çıkılmasına rağmen son 6 ayda ayda en az 1 veya daha fazla atak geçiren ya da ataklar arası inflamatuar belirteçleri (SAA, CRP) inatçı şekilde yüksek kalan hastalar (olguların yaklaşık %5-10'u) kolşisin dirençli (crFMF) kabul edilir. Bu direnç genellikle M694V homozigotlarında görülür ve moleküler temelinde patojenik pirin mutasyonlarının inflamozom aktivasyonu için mikrotübüllere olan bağımlılığı ortadan kaldırması yatar (kolşisin mikrotübül polimerizasyonunu engelleyerek etki gösterir). Bu durumda standart yaklaşım IL-1 inhibitörü eklenmesidir (anakinra veya canakinumab — canakinumab FMF'te kolşisin direncinde FDA/EMA onaylıdır); ancak kolşisine amiloidoz koruyuculuğu için tolere edilebilen optimal dozda devam edilmelidir, kesilmez. Kolşisin dozunun erişkin standart maksimumun üzerine (>3 mg/gün) rutin olarak çıkılması güvenlik nedeniyle önerilmez.",
+      "aciklama_kisa": "Maksimum tolere dozda (erişkinde günde 3 mg'a kadar) üç aylık dönemde ayda ortalama ≥1 atak ya da ataklar arası inatçı yüksek CRP/SAA = kolşisin direnci (olguların ~%5-10'u). Sonraki adım: kolşisine devam + IL-1 inhibitörü ekleme.",
+      "aciklama_detay": "Kayda göre kolşisin FMF hastalarının %90-95'inde etkilidir ve %5-10'unda etkisiz kalır; bu hastalar dirençli sayılır. Direnç, erişkinde günde 3 mg'a kadar çıkan maksimum tolere edilebilir dozu alan bir hastada süren hastalık etkinliği olarak tanımlanır: ya tekrarlayan klinik ataklar (üç aylık bir dönemde ayda ortalama bir ya da daha fazla atak) ya da ataklar arasında inatçı yüksek CRP veya SAA. Bir kayıt kesin bir uzlaşı tanımının bulunmadığını, en yaygın kabul edilen tanımın maksimum tolere dozdaki hastada aylık ataklar ya da inatçı yüksek inflamasyon belirteçleri olduğunu belirtir. Direncin moleküler temeli kayıtlarda BİLİNMEMEKTEDİR; kayıt yalnızca belirli pirin mutasyonlarının ve ilaç taşıyıcı gen polimorfizmlerinin suçlandığını söyler. Genotip bağı da mutlak değildir: bir kayıt, M694V homozigot hastaların bir kısmında subklinik inflamasyonun kolşisin tek başına giderilemediğini ve kolşisin ile biyolojik ilacın birlikte kullanıldığını aktarır. Bu durumda IL-1 inhibitörü eklenir; kolşisin amiloidoz koruyuculuğu için sürdürülür ve amiloidoz riski olan hastada dozun 1,5 mg/günün altına inmemesi önerilir. Kaynaklar arası fark: yanıtsızlık/direnç oranı iki kayıtta %5-10, bir kayıtta %5-15 veriliyor. Tercih sizin.",
       "secenekAciklamalari": {
         "A": "YANLIS — 3 mg/gün zaten erişkin için standart maksimum dozdur; rutin olarak bunun üzerine çıkmak toksisite riski taşır ve önerilmez.",
         "B": "YANLIS — Hasta uyumlu olduğunu belirtmiştir; klinik tablo direnç kriterlerini net şekilde karşılamaktadır, beklemek gerekmez.",
-        "C": "DOGRU — crFMF tanımı karşılanıyor; tedavi kolşisine devam + IL-1 inhibitörü eklenmesidir.",
-        "D": "YANLIS — SAA 35 mg/L, hedef düzeyin (<10, tercihen <3 mg/L) belirgin üzerindedir; inatçı yükseklik amiloidoz riski taşır.",
+        "C": "DOGRU — Kaydın direnç tanımı karşılanıyor; tedavi kolşisine devam edip IL-1 inhibitörü eklemektir.",
+        "D": "YANLIS — Kayda göre amiloidozu olan ve inflamasyonu süren hastada hedef SAA değeri 10 mg/L'nin altıdır (bu eşikte amiloid birikiminde %60 gerileme şansı bildirilmiştir); normal aralık ise 3 mg/L'nin altıdır. Hastanın 35 mg/L değeri hedefin belirgin üzerindedir ve kayıt SAA yüksekliğiyle amiloidoza bağlı ölüm riski arasında doğrudan ilişki bildirir.",
         "E": "YANLIS — Kortikosteroidler FMF'in standart tedavisi değildir; kolşisin kesilmez, IL-1 inhibitörü eklenir."
       },
       "etiketler": [
@@ -212,7 +242,12 @@
         "M694V Homozigot"
       ],
       "zorluk": "orta",
-      "kaynak": "Ozen et al. Ann Rheum Dis 2016 (EULAR); Ben-Zvi et al. Arthritis Rheumatol 2017"
+      "kaynak": "Kharouf F, Tsemach-Toren T, Ben-Chetrit E. IL-1 inhibition in familial Mediterranean fever. Clin Exp Rheumatol 2022;40:1567-74; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Kılıç B, Güler Y, Azman FN, Bostancı E, Uğurlu S. Efficacy and safety of anti-interleukin-1 treatment in familial Mediterranean fever patients: a systematic review and meta-analysis. Rheumatology (Oxford) 2024;63:925-35; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Kharouf F, Tsemach-Toren T, Ben-Chetrit E. IL-1 inhibition in familial Mediterranean fever. Clin Exp Rheumatol 2022;40:1567-74; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Kılıç B, Güler Y, Azman FN, Bostancı E, Uğurlu S. Efficacy and safety of anti-interleukin-1 treatment in familial Mediterranean fever patients: a systematic review and meta-analysis. Rheumatology (Oxford) 2024;63:925-35; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+        "yontem": "DÜZELTME 1: açıklamadaki direnç tanımı 'son 6 ayda ayda en az 1 atak' diyordu; kayıt bunu 'üç aylık bir dönemde ayda ortalama bir ya da daha fazla atak' olarak tanımlıyor — süre kayda göre düzeltildi (hastanın altı aylık öyküsü tanımı zaten karşılıyor, doğru şık değişmedi). DÜZELTME 2: direncin moleküler temeli pirin mutasyonlarının mikrotübül bağımlılığını ortadan kaldırmasına bağlanıyordu; kayıt mekanizmanın BİLİNMEDİĞİNİ açıkça söylüyor, iddia kaldırıldı. DÜZELTME 3: SAA hedefi '<10, tercihen <3' olarak yazılmıştı; kayıtta <10 mg/L hedef, <3 mg/L ise normal aralıktır. Oran (%5-10), %90-95 etkinlik ve erişkinde 3 mg tavanı kayıtlardan doğrulandı; bir kaydın %5-15 vermesi 'Kaynaklar arası fark' notuyla yazıldı. M694V bağı kaydın kendi ölçülü ifadesine çekildi."
+      }
     },
     {
       "id": "s8",
@@ -225,14 +260,14 @@
         "E": "Risk yalnızca teorik olup hiçbir klinik vaka bildirilmemiştir."
       },
       "dogru": "D",
-      "aciklama_kisa": "Kolşisin CYP3A4/P-gp substratıdır; klaritromisin (güçlü CYP3A4/P-gp inhibitörü) ile birlikte kullanımı kolşisin plazma düzeylerini artırarak fatal nöromiyopati ve kemik iliği süpresyonuna yol açabilir — bilinen, ciddi bir etkileşimdir.",
-      "aciklama_detay": "Kolşisin dar bir terapötik indekse sahiptir; CYP3A4 enzimi ve P-glikoprotein (MDR1 efflux pompası) üzerinden metabolize edilir/atılır. Makrolid antibiyotikler (özellikle klaritromisin ve eritromisin) ve bazı azol grubu antifungaller (itrakonazol, ketokonazol gibi) güçlü CYP3A4 ve/veya P-gp inhibitörleridir. Bu ilaçlarla eş zamanlı kullanım, kolşisinin metabolizmasını/atılımını yavaşlatarak plazma düzeylerinin toksik seviyelere yükselmesine yol açar — bu durum fatal seyredebilen nöromiyopati (rabdomiyoliz) ve kemik iliği süpresyonu (pansitopeni) ile sonuçlanabilir. Bu, klinik pratikte iyi bilinen ve önlenebilir bir ilaç etkileşimidir; FMF hastalarında antibiyotik reçetelenirken makrolid/azol alternatifleri (örn. penisilin türevleri) tercih edilmeli veya kolşisin dozu geçici olarak azaltılıp yakın izlem yapılmalıdır.",
+      "aciklama_kisa": "Kolşisin kayda göre tubulin, CYP3A4 ve P-glikoprotein ile güçlü etkileşir; klaritromisinle birlikte kullanımda ölümle sonuçlanan olgular bildirilmiştir. Toksisite ağır gastrointestinal tutulum, kemik iliği süpresyonu ve nöromusküler tutulumla seyreder.",
+      "aciklama_detay": "Kolşisin dar bir terapötik indekse sahiptir. Kayda göre tubulin, sitokrom P450 3A4 (CYP3A4) ve P-glikoprotein ile güçlü biçimde etkileşir; bu nedenle bu proteinlerin substratı olan ilaç ya da besinlerle birlikte kullanıldığında toksisite riski artar. Kayıt, ölümle sonuçlanan pek çok olgunun klaritromisin, siklosporin, lipid düşürücü ilaçlar ve greyfurtla birlikte kullanımda bildirildiğini belirtir. Kolşisinin başlıca yan etkileri ishal, transaminaz yüksekliği, lökopeni ve nöromusküler toksisitedir; hepsi düzenli izlem gerektirir. Kolşisin toksisitesi, kayıtta intoleranstan ayrı tutulur ve ağır gastrointestinal tutulum, kemik iliği süpresyonu ve nöromusküler tutulum olarak tanımlanır. Bu nedenle FMF hastasına antibiyotik seçilirken bu etkileşimi taşımayan seçenekler yeğlenmeli ya da kolşisin dozu geçici olarak azaltılıp yakın izlem yapılmalıdır. Kayıt ayrıca böbrek işlevi azalmış hastalarda toksisite riskinin çok yüksek olduğunu, kolşisin toksisitesi belirtilerinin ve CPK'nın dikkatle izlenip dozun buna göre azaltılması gerektiğini vurgular.",
       "secenekAciklamalari": {
         "A": "YANLIS — Risk emilim azalması/etkinlik kaybı değil, TOKSİK BİRİKİM ve ciddi/fatal yan etkilerdir.",
         "B": "YANLIS — Mekanizma renal atılım artışı değil, CYP3A4/P-gp inhibisyonuna bağlı metabolizma/atılım AZALMASI ve birikimdir.",
         "C": "YANLIS — Bu, literatürde iyi tanımlanmış, potansiyel olarak fatal bir etkileşimdir; klinik olarak anlamsız değildir.",
         "D": "DOGRU — CYP3A4/P-gp inhibisyonu → kolşisin düzeyi artışı → fatal nöromiyopati + kemik iliği süpresyonu riski.",
-        "E": "YANLIS — Klinik vaka raporları ve ölümcül sonuçlar literatürde bildirilmiştir; risk teorik değildir."
+        "E": "YANLIS — Kayıt, klaritromisin ve siklosporin gibi ilaçlarla birlikte kullanımda ölümle sonuçlanan pek çok olgu bildirildiğini belirtir; risk teorik değildir."
       },
       "etiketler": [
         "Kolşisin Toksisitesi",
@@ -242,7 +277,12 @@
         "İlaç Etkileşimi"
       ],
       "zorluk": "orta",
-      "kaynak": "Terkeltaub et al. Arthritis Rheum 2011; Hung et al. Clin Pharmacol Ther 2005"
+      "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813",
+        "yontem": "Kayıt sorunun mekanizmasını ve sonucunu birebir veriyor: kolşisin tubulin, CYP3A4 ve P-glikoprotein ile güçlü etkileşir, bu proteinlerin substratlarıyla birlikte kullanımda toksisite riski artar ve klaritromisin, siklosporin, lipid düşürücü ilaçlar ve greyfurtla birlikte kullanımda ölümle sonuçlanan pek çok olgu bildirilmiştir. İkinci kayıt toksisiteyi intoleranstan ayırıp ağır gastrointestinal tutulum, kemik iliği süpresyonu ve nöromusküler tutulum olarak tanımlıyor — sorudaki 'fatal nöromiyopati ve kemik iliği süpresyonu' ifadesi bu kayıtla destekleniyor. Kayıttan eklendi: yan etki izlemi, böbrek işlevi azalmışta doz azaltımı ve CPK izlemi."
+      }
     },
     {
       "id": "s9",
@@ -252,17 +292,17 @@
         "B": "Kolşisin kullanımı ile ilgili gebelikte yeterli veri yoktur; bu nedenle hastanın kendi kararına bırakılmalıdır.",
         "C": "Kolşisin yalnızca 2. ve 3. trimesterde güvenlidir; 1. trimesterde organogenez nedeniyle kesilmelidir.",
         "D": "Kolşisin gebelikte dozunun yarısına düşürülerek devam edilmeli, tam doz teratojenik risk taşır.",
-        "E": "Kolşisin gebelikte ve laktasyonda MUTLAKA devam edilmelidir; teratojenik değildir ve kesilmesi ataklara bağlı inflamasyon üzerinden abortus riskini artırır."
+        "E": "Kolşisin gebelikte ve laktasyonda sürdürülmelidir; kesilmesi FMF ataklarına bağlı inflamasyon üzerinden düşük riskini artırır."
       },
       "dogru": "E",
-      "aciklama_kisa": "Kolşisin gebelik ve laktasyonda MUTLAKA devam edilmelidir — teratojenik değildir; kesilmesi ise kontrolsüz FMF ataklarına bağlı inflamasyon üzerinden abortus riskini ARTIRIR.",
-      "aciklama_detay": "Kolşisin, FMF tedavisinin temel taşıdır ve gebelik ile laktasyon döneminde kesilmemesi gereken, güvenli kabul edilen bir ilaçtır. Geniş kohort verileri kolşisinin teratojenik olmadığını göstermiştir (fetal malformasyon riskini artırmaz). Aksine, gebelik sırasında kolşisinin kesilmesi kontrolsüz FMF ataklarına, artmış sistemik inflamasyona ve buna sekonder olarak düşük (abortus), erken doğum ve preeklampsi gibi obstetrik komplikasyon risklerinin artmasına yol açar. Bu nedenle FMF tanılı gebe hastalarda kolşisin tedavisine standart dozda devam edilmesi güncel kılavuzların (EULAR dahil) net önerisidir; doz azaltımı veya trimestere göre kesme gibi yaklaşımlar önerilmez.",
+      "aciklama_kisa": "Kayıtlar kolşisinin gebe kalma döneminde, gebelikte ve laktasyonda kesilmemesini önerir; kesilmesi FMF ataklarına bağlı inflamasyon üzerinden düşük riskini artırır. Bir kayıt amniyosentezin gerekmediğini, bir başkası ise trizomi 21 riskinde küçük bir artış bildirir.",
+      "aciklama_detay": "Kolşisin FMF tedavisinin temel taşıdır. Bir kayıt, kolşisinin gebe kalma döneminde, gebelikte ve laktasyonda kesilmemesi gerektiğini ve mevcut kanıtların amniyosentezi gerektirmediğini açıkça önerir; aynı kayıt erkeklerin genel olarak gebelik öncesi kolşisini bırakmasına gerek olmadığını, yalnızca kolşisine bağlı olduğu gösterilmiş azoospermi/oligospermi gibi seyrek durumlarda geçici doz azaltımı ya da kesme gerekebileceğini ekler. Bir başka kayıt kolşisinin güvenli olduğunu ve gebelik sonucunu iyileştirdiğini, bu nedenle gebelik ve emzirme boyunca sürdürülmesi gerektiğini belirtir. Üçüncü kayıt ise daha ölçülü bir ifade kullanır: kolşisin gebelikte genellikle sürdürülür, çünkü FMF ataklarına bağlı düşük riskinin kolşisinin fetal gelişim üzerindeki herhangi bir etkisine ağır bastığı düşünülür; aynı kayıt, gebe kalma sırasında ebeveynlerden herhangi biri tarafından alındığında kolşisinin trizomi 21 riskinde küçük bir artışa yol açabileceğini bildirir. Kaynaklar arası fark: bir kayıt kolşisini güvenli sayıp kesilmemesini önerirken, bir başka kayıt küçük bir trizomi 21 riski bildirip kararı yarar-zarar dengesine bağlıyor. Tercih sizin. Üç kayıt da tedavinin sürdürülmesinde birleşir; doz azaltımı ya da trimestere göre kesme hiçbir kayıtta önerilmez.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Kolşisin teratojenik DEĞİLDİR; kesilmesi tam tersine riski artırır.",
-        "B": "YANLIS — Bu konuda yeterli ve tutarlı klinik veri mevcuttur; karar hasta inisiyatifine değil, kanıta dayalı öneriye bırakılmalıdır.",
+        "A": "YANLIS — Kayıtlar kolşisinin kesilmemesini öneriyor; kesilmesi ataklara bağlı düşük riskini artırır. Bir kayıttaki küçük trizomi 21 sinyali de ilacın kesilmesini değil, yarar-zarar dengesinin tartılmasını gerektirir.",
+        "B": "YANLIS — Kayıtlarda bu konuda açık öneri vardır (gebe kalma, gebelik ve laktasyonda kesilmemesi); karar hasta inisiyatifine bırakılmaz.",
         "C": "YANLIS — Trimestere göre kesme önerisi yoktur; ilaç tüm gebelik boyunca güvenli kabul edilir ve devam edilmelidir.",
         "D": "YANLIS — Doz yarıya düşürülmesi önerisi yoktur; standart dozda devam önerilir, teratojenik risk zaten söz konusu değildir.",
-        "E": "DOGRU — Gebelik/laktasyonda mutlaka devam; teratojenik değil, kesilmesi abortus riskini inflamasyon üzerinden artırır."
+        "E": "DOGRU — Kayıtlar gebelik ve laktasyonda tedavinin sürdürülmesini öneriyor; kesilmesi ataklara bağlı inflamasyon üzerinden düşük riskini artırır."
       },
       "etiketler": [
         "Gebelik",
@@ -272,25 +312,30 @@
         "Obstetrik Risk"
       ],
       "zorluk": "orta",
-      "kaynak": "Ben-Chetrit et al. Semin Arthritis Rheum 2010; Ozen et al. Ann Rheum Dis 2016 (EULAR)"
+      "kaynak": "Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025",
+        "yontem": "Üç kayıttan doğrulandı: biri 'kolşisin gebe kalma, gebelik ya da laktasyon sırasında kesilmemelidir; mevcut kanıt amniyosentezi gerektirmez' diyor, biri 'güvenlidir ve hatta gebelik sonucunu iyileştirir', üçüncüsü 'gebelikte genellikle sürdürülür, çünkü FMF ataklarına bağlı düşük riskinin ilacın fetal gelişime etkisine ağır bastığı düşünülür'. DÜZELTME: metin 'teratojenik değildir' ve 'MUTLAKA devam edilmelidir' diyordu; üçüncü kayıt gebe kalma anında her iki ebeveyn için trizomi 21 riskinde küçük bir artış bildirdiği için mutlak ifade kaldırıldı ve 'Kaynaklar arası fark … Tercih sizin' notu eklendi. Doğru şık her üç kayıtta da geçerliliğini koruyor. Kayıttan eklendi: amniyosentez gerekmez, erkekte gebelik öncesi kesme gerekmez."
+      }
     },
     {
       "id": "s10",
       "metin": "Kolşisin ve ardışık olarak eklenen anakinra tedavisine rağmen atakları devam eden ve masif proteinürisi (nefrotik düzeyde) ile renal AA amiloidoz progresyonu gösteren bir FMF hastasında, karaciğerden IL-6 uyarısı ile devam eden yüksek SAA sentezinin durdurulması hedefleniyor.\n\nBu spesifik klinik senaryoda hangi tedavi seçeneği en güçlü rasyonele sahiptir?",
       "secenekler": {
-        "A": "Tocilizumab (anti-IL-6 reseptör monoklonal antikoru) eklenmesi; SAA karaciğerde esas olarak IL-6 uyarısıyla sentezlenir, bu nedenle kolşisin ve IL-1 inhibitörlerine dirençli, renal AA amiloidozu ilerleyen kompleks olgularda progresyonu durdurmada etkilidir.",
+        "A": "Tocilizumab (anti-IL-6 reseptör monoklonal antikoru) eklenmesi; SAA karaciğerde esas olarak IL-6 uyarısıyla sentezlenir ve kayıtlar tocilizumabın yerleşik renal AA amiloidozu olup kolşisin ile IL-1 inhibitörlerine yanıtsız kalan olgularda ilgi çekici olabileceğini bildirir.",
         "B": "Anti-TNF ajan eklenmesi; TNF-α, SAA sentezinin birincil uyarıcısıdır.",
         "C": "Tofacitinib monoterapisine geçilmesi; JAK inhibitörleri SAA sentezini doğrudan ve öncelikli olarak baskılar.",
         "D": "Kolşisin dozu maksimumun üzerine çıkılarak (6 mg/gün) SAA sentezi durdurulmaya çalışılmalıdır.",
         "E": "Rilonacept ile anakinra değiştirilmelidir; bu, SAA sentezini IL-6'dan bağımsız olarak durdurur."
       },
       "dogru": "A",
-      "aciklama_kisa": "SAA karaciğerde esas olarak IL-6 uyarısıyla sentezlenir. Kolşisin + IL-1 inhibitörüne dirençli, renal AA amiloidozu ilerleyen olgularda tocilizumab (anti-IL-6R) progresyonu durdurmada ve böbreği korumada etkili gösterilmiştir.",
-      "aciklama_detay": "Serum Amiloid A (SAA), karaciğerde akut faz proteini olarak esas olarak IL-6 uyarısı ile sentezlenir (IL-1β ve TNF-α de katkıda bulunur ancak IL-6 SAA transkripsiyonunun en güçlü indükleyicisidir). Kolşisine ve IL-1 inhibitörlerine (anakinra/canakinumab) dirençli olan, özellikle karaciğerden direkt IL-6 uyarısıyla sentezlenen SAA yüksekliğine bağlı renal (AA) amiloidoz ve masif proteinürisi gelişmiş kompleks FMF hastalarında, tocilizumab (anti-IL-6 reseptör monoklonal antikoru) progresyonu durdurmak ve böbreği korumak adına oldukça etkili sonuçlar göstermiştir. Bu, IL-1 blokajının yetersiz kaldığı, SAA sentezinin devam ettiği refrakter amiloidoz olgularında özel bir tedavi basamağını temsil eder. Anti-TNF ajanlar genellikle eşlik eden destrüktif artrit/sakroiliit için kullanılır, amiloidoz-spesifik birincil endikasyon değildir.",
+      "aciklama_kisa": "SAA karaciğerde esas olarak IL-6 uyarısıyla sentezlenir. Kayda göre kolşisin dirençli hastalıkta ilk tercih IL-1 inhibitörleridir ve IL-6 blokajını önermek için kanıt hâlâ yetersizdir; tocilizumab yalnızca yerleşik AA amiloidozu olup kolşisin ve IL-1 inhibitörlerine yanıtsız kalan olgularda ilgi çekici olabilir — bu vaka tam olarak o tablodur.",
+      "aciklama_detay": "Kayda göre pirin inflamozomunun anormal aktivasyonu IL-1β ve IL-18 üretimini artırır; bu sitokinler IL-6 ve TNF-α sentezini tetikler ve IL-6, karaciğerde CRP ile serum amiloid A (SAA) üretimini uyarmada belirleyicidir. Tocilizumab IL-6 reseptörünü hedefler ve IL-6 ile etkileşimini engeller; kayıt bunun mantıksal olarak karaciğerde SAA üretiminin ve AA amiloidoz ilerlemesinin baskılanmasına yol açtığını söyler. SAA fibrilleri NLRP3 inflamozomunu da etkinleştirebildiğinden, yerleşik amiloidozda IL-6 ekseninin baskılanması bu ek döngüyü de kırabilir. Kanıt düzeyi kayıtta açıkça sınırlıdır: bu soruyu doğrudan inceleyen sistematik derlemede çok merkezli çift kör randomize çalışmalar AA amiloidozu olmayan FMF hastalarında KARIŞIK sonuçlar vermiştir ve kayıt bunu çalışmaların genetik/sınıflama heterojenliğine, olası yanlış tanılı hastalara ve çalışma tasarımına bağlar; derlemeye alınan hastaların çoğunun klasik FMF sınıflama ölçütlerini karşılamadığı da belirtilir. Retrospektif çalışmalar ise yerleşik renal amiloidozu olan hastalarda yarar sağlayabileceğini düşündürmektedir. Kaydın kendi anahtar mesajı nettir: kolşisin dirençli ya da kolşisine intoleran hastalıkta ilk tercih IL-1β inhibitörleridir ve IL-6 blokajını önermek için kanıt hâlâ yetersizdir; tocilizumab, yerleşik AA amiloidozu olup hem kolşisine hem IL-1β inhibitörlerine yanıtsız kalan FMF hastalarında ilgi çekici olabilir. Kayıt, atak önlemede etkisizliğini de açıklar: atak belirtileri esas olarak IL-1 ve IL-18 aracılıdır, bu nedenle amiloidozu olmayan hastada IL-6 blokajı atakları önlemez.",
       "secenekAciklamalari": {
-        "A": "DOGRU — SAA sentezi esas olarak IL-6 bağımlıdır; tocilizumab refrakter renal amiloidozda etkili gösterilmiştir.",
+        "A": "DOGRU — SAA sentezi kayda göre esas olarak IL-6 bağımlıdır; tocilizumab bu soruda tarif edilen dar grupta (yerleşik renal AA amiloidozu, kolşisin ve IL-1 inhibitörüne yanıtsızlık) kayıtta ilgi çekici bir seçenek olarak geçer. Kanıt retrospektif çalışmalara dayanır; randomize veriler karışıktır.",
         "B": "YANLIS — TNF-α, SAA sentezinin BİRİNCİL uyarıcısı değildir; bu rol esas olarak IL-6'ya aittir.",
-        "C": "YANLIS — JAK inhibitörlerinin SAA sentezi üzerine birincil ve doğrudan etkisi bu derece net kanıtlanmamıştır; bu, araştırma aşamasında bir seçenektir.",
+        "C": "YANLIS — JAK inhibitörlerinin SAA sentezi üzerine birincil ve doğrudan etkisi kayıtlarda gösterilmemiştir.",
         "D": "YANLIS — Kolşisin standart maksimum dozun (3 mg/gün) üzerine rutin çıkılması güvenli değildir ve önerilmez.",
         "E": "YANLIS — Rilonacept de bir IL-1 hedefli ajandır (IL-1 Trap); IL-6'dan bağımsız SAA baskısı sağlamaz, tocilizumab'ın yerini tutmaz."
       },
@@ -302,7 +347,12 @@
         "Refrakter FMF"
       ],
       "zorluk": "zor",
-      "kaynak": "Ugurlu et al. Rheumatology 2017; Akar & Ozen Int J Rheum Dis 2020"
+      "kaynak": "Mertz P, Hentgen V, Georgin-Lavialle S. Could tocilizumab be used in familial Mediterranean fever? A systematic review. Rheumatology (Oxford) 2025;64:12-21",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Mertz P, Hentgen V, Georgin-Lavialle S. Could tocilizumab be used in familial Mediterranean fever? A systematic review. Rheumatology (Oxford) 2025;64:12-21",
+        "yontem": "Sorunun öncülü kayıtta birebir var: 'IL-6, CRP ve serum amiloid A üretimini uyarmada belirleyicidir' ve tocilizumab IL-6 reseptörünü bloke ederek karaciğerde SAA üretimini baskılar. DÜZELTME: metin tocilizumabın 'etkili gösterildiğini' ve 'oldukça etkili sonuçlar verdiğini' söylüyordu; bu soruyu doğrudan inceleyen sistematik derleme randomize çalışmaların KARIŞIK sonuç verdiğini, retrospektif verinin yalnızca yarar sağlayabileceğini düşündürdüğünü ve anahtar mesaj olarak 'IL-6 blokajını önermek için kanıt hâlâ yetersiz, ilk tercih IL-1β inhibitörleri' dediğini belirtiyor — kanıt düzeyi kaydın tonuna çekildi ve şık metni buna göre yeniden yazıldı. Kayıttan eklendi: derlemedeki hastaların çoğu klasik FMF sınıflama ölçütlerini karşılamıyor; atak belirtileri IL-1/IL-18 aracılı olduğu için amiloidozsuz hastada IL-6 blokajı atak önlemiyor."
+      }
     },
     {
       "id": "s11",
@@ -315,11 +365,11 @@
         "E": "Sweet sendromu düşünüp kemik iliği incelemesi yapmak"
       },
       "dogru": "D",
-      "aciklama_kisa": "Alt ekstremitede, çoğunlukla ayak bileği-ayak sırtında, 2–3 günde kendiliğinden geçen, sınırları keskin, sıcak ve ağrılı eritem FMF'nin patognomonik deri bulgusu olan erizipel benzeri eritemdir (ELE). Eşlik eden ateşli karın ağrısı atakları tanıyı destekler.",
-      "aciklama_detay": "Erizipel benzeri eritem (ELE) FMF hastalarının bir kısmında görülür ve tipik olarak alt bacak, ayak bileği ya da ayak sırtında tek taraflı, sıcak, hassas, keskin sınırlı eritemli plak şeklindedir. Ateşle birlikte olabilir, egzersiz ya da uzun süre ayakta kalmayla tetiklenebilir ve 48–72 saatte kendiliğinden geriler. Histolojide dermiste nötrofilik perivasküler infiltrasyon ve C3 birikimi görülür. Selülitten ayırt ettiren özellikler: tekrarlayıcı olması, antibiyotiksiz kısa sürede düzelmesi ve diğer FMF ataklarıyla (steril peritonit, plörit, monoartrit) birlikteliğidir. Bu hastada ateşli karın ağrısı atakları, ailede normal apendiksli apendektomi ve ataklar arası CRP'nin normalleşmesi FMF'yi destekler. Kolşisin hem atak sıklığını azaltır hem de AA amiloidozdan korur; MEFV analizi tanıyı destekler ama tek mutasyon ya da negatif sonuç klinik tanıyı dışlamaz.",
+      "aciklama_kisa": "Alt ekstremitede, en sık ayak sırtı, ayak bileği ya da alt bacakta görülen, kendiliğinden geçen, sınırları keskin, sıcak ve ağrılı eritem kayıtlarda FMF'in en karakteristik deri bulgusu olan erizipel benzeri eritemdir (ELE). Eşlik eden ateşli karın ağrısı atakları tanıyı destekler.",
+      "aciklama_detay": "Erizipel benzeri eritem (ELE), kayıtlarda FMF'in en karakteristik deri bulgusu olarak geçer: kabarık, eritemli bir döküntüdür ve en sık ayak sırtı, ayak bileği ya da alt bacakta görülür; tek başına ya da karın ağrısı, plörezi veya artritle birlikte olabilir. Kayda göre deri atakları genellikle uzun yolculuk ya da uzun süre yürümenin ardından gelir. Histolojide kayıtlar perivasküler granülosit ve monosit infiltrasyonu, biyopside belirgin karışık hücreli bir tablo, bir dermatopatoloji kaydında ise hafif nötrofilik dermatoz, yer yer perivasküler yoğunlaşma ve lökositoklazi bildirir. Döküntü en sık M694V homozigotlarında görülür. Selülitten ayırt ettiren özellikler tekrarlayıcı olması, antibiyotiksiz kısa sürede düzelmesi ve diğer FMF ataklarıyla birlikteliğidir; kayıt FMF ataklarının 1-3 gün içinde kendiliğinden sonlandığını belirtir. Kayıtlarda ELE'si olan çocuklarda artritin daha sık olduğu, artritin en çok ayak bileği, diz ve kalçayı tuttuğu da bildirilir. Bu hastada ateşli karın ağrısı atakları, ailede normal apendiksli apendektomi ve ataklar arası CRP'nin normalleşmesi FMF'i destekler. Kolşisin hem atak sıklığını azaltır hem de AA amiloidozdan korur; MEFV analizi tanıyı destekler ama tek mutasyon ya da negatif sonuç klinik tanıyı dışlamaz.",
       "secenekAciklamalari": {
         "A": "YANLIS — Antibiyotiksiz 48–72 saatte geçen, tekrarlayan ve ateşli serozit atakları eşlik eden tablo selülit değildir.",
-        "B": "YANLIS — Eritema nodozum genellikle bilateral pretibial, nodüler ve haftalar süren lezyonlardır; ayak sırtında keskin sınırlı 2–3 günlük plak değildir.",
+        "B": "YANLIS — Eritema nodozum genellikle bilateral pretibial, nodüler ve haftalar süren lezyonlardır; kayıtlarda ELE ayak sırtı, ayak bileği ya da alt bacakta yerleşen kabarık eritemli döküntü olarak tanımlanır.",
         "C": "YANLIS — Gut, 23 yaşında ateşli karın ağrısı ataklarıyla birlikte değil, eklem merkezli artritle gelir; tablo eklem değil deri lezyonudur.",
         "D": "DOGRU — Keskin sınırlı, kısa süreli, tekrarlayan ayak bileği eritemi + ateşli peritonit atakları ELE ve FMF'yi gösterir.",
         "E": "YANLIS — Sweet sendromu ağrılı, ödemli papül-plaklarla gelir, genellikle üst gövde ve yüzü tutar ve kendiliğinden 2–3 günde gerilemez."
@@ -332,7 +382,12 @@
         "Fenotip 1"
       ],
       "zorluk": "kolay",
-      "kaynak": "Ozen et al. Ann Rheum Dis 2016 (EULAR FMF önerileri); Konu anlatımı (MediSea premium)"
+      "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); The vasculopathic reaction pattern. Bölüm 9, s. 259-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); The vasculopathic reaction pattern. Bölüm 9, s. 259-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+        "yontem": "Lezyon ve yerleşimi üç kayıtta birebir doğrulandı: 'FMF'in en karakteristik deri bulgusu, en sık ayak sırtı, ayak bileği ya da alt bacakta görülen kabarık eritemli döküntü olan erizipel benzeri eritemdir', deri atakları uzun yolculuk ya da uzun yürümenin ardından geliyor ve döküntü en sık M694V homozigotlarında görülüyor. DÜZELTME: açıklama histolojiyi 'dermiste nötrofilik perivasküler infiltrasyon ve C3 birikimi' olarak veriyordu; kırk üç kaydın hiçbirinde ELE için C3 birikimi geçmiyor. Kayıtların kendi ifadeleri yazıldı: perivasküler granülosit ve monosit infiltrasyonu, belirgin karışık hücreli tablo, hafif nötrofilik dermatoz ve lökositoklazi. Kayıttan eklendi: ELE'si olan çocuklarda artrit daha sık, en çok ayak bileği-diz-kalça tutuluyor."
+      }
     },
     {
       "id": "s12",
@@ -345,14 +400,14 @@
         "E": "Kolşisin miyopatisi düşünüp kolşisini kesmek"
       },
       "dogru": "B",
-      "aciklama_kisa": "FMF'de ateşle birlikte günler-haftalar süren şiddetli miyalji, çok yüksek akut faz ve normal CK uzamış febril miyalji sendromunu gösterir; kolşisine yanıt vermez ve glukokortikoidlere hızla yanıt verir.",
-      "aciklama_detay": "Uzamış febril miyalji sendromu (PFMS), özellikle M694V homozigotlarında görülen ve tipik FMF ataklarından farklı olarak haftalarca (tedavisiz 6 haftaya kadar) sürebilen bir tablodur: ateş, alt ekstremitelerde ağırlıklı çok şiddetli kas ağrısı, karın ağrısı, artrit-artralji ve bazen geçici vaskülitik purpura. ESH ve CRP çok yüksek, CK ise tipik olarak normaldir; bu, onu inflamatuvar miyopatilerden ve kolşisin toksisitesinden ayırır. EULAR 2016 FMF önerileri PFMS'nin glukokortikoidlere yanıt verdiğini, NSAİİ ve IL-1 blokajının alternatif olabileceğini belirtir; genellikle 1 mg/kg/gün prednizolon birkaç haftada azaltılarak verilir, steroid bağımlılığında anakinra kullanılabilir. Kolşisin dozunu artırmak bu tabloyu düzeltmez; kolşisin amiloidoz koruması için sürdürülür.",
+      "aciklama_kisa": "FMF'te ateşle birlikte uzayan şiddetli miyalji, çok yüksek akut faz ve NORMAL CK uzamış febril miyaljiyi gösterir; kayda göre şikâyetler 10 haftaya kadar sürebilir, tablo kolşisine dirençlidir ve glukokortikoidler belirtilerin gerilemesine yol açabilir.",
+      "aciklama_detay": "Uzamış febril miyalji (PFM), kayıtlarda FMF'in en ağır kas tutulumu ve seyrek görülen dramatik bir bulgusu olarak geçer: yoğun miyalji ve ateşle birlikte şikâyetler 10 haftaya kadar uzayabilir. Kayda göre belirgin bir akut faz yanıtı yaratır ve manyetik rezonans görüntülemede kas ödemi saptanır; tablo kolşisine dirençlidir ve düzenli kolşisin kullanımına rağmen bile ortaya çıkabilir. Kolşisine bağlı miyopatiden ayırt etmek önemlidir: ateş, yüksek eritrosit sedimentasyon hızı, NORMAL kreatin kinaz düzeyi ve elektromiyografide inflamatuvar miyopati bulgusu kolşisini olası etken olmaktan çıkarmaya yardımcı olur. Tedavide kayıt, glukokortikoidlerin belirtilerin gerilemesine yol açabileceğini, NSAİİ ve IL-1 blokajının da düşünülebileceğini belirtir; bir başka kayıt uzamış febril miyaljinin kolşisine dirençli olduğunu ve glukokortikoid, NSAİİ ve IL-1 antagonistleriyle tedavi edilebileceğini söyler. Anakinranın, uzun süreceği beklenen ya da kalıcı hasar bırakabilecek akut ataklarda — febril miyalji bunlardan biri olarak sayılır — kullanılabileceği de kayıtta geçer. Kolşisin dozunu artırmak bu tabloyu düzeltmez; kolşisin amiloidoz koruması için sürdürülür. Kayda göre FMF'teki en sık kas yakınması ise efor sonrası baldırda ortaya çıkan ayakta durma miyaljisidir; bu, hastaların yaklaşık %20'sinde görülür, birkaç saatten 2-3 güne kadar sürer ve istirahatle geçer.",
       "secenekAciklamalari": {
-        "A": "YANLIS — PFMS kolşisine yanıt vermez; doz artırımı tabloyu çözmez, yalnızca toksisite riskini artırır.",
-        "B": "DOGRU — PFMS glukokortikoidlere hızla yanıt verir; prednizolon azaltılarak kesilir, kolşisin sürdürülür.",
+        "A": "YANLIS — Kayda göre uzamış febril miyalji kolşisine dirençlidir ve düzenli kolşisin kullanımına rağmen ortaya çıkabilir; doz artırımı tabloyu çözmez, yalnızca toksisite riskini artırır.",
+        "B": "DOGRU — Kayıtlar uzamış febril miyaljide glukokortikoidlerin belirtilerin gerilemesine yol açabileceğini, NSAİİ ve IL-1 blokajının da düşünülebileceğini belirtir; kolşisin amiloidoz koruması için sürdürülür.",
         "C": "YANLIS — Fokal şişlik/fluktuasyon yok, kültürler negatif ve tutulum yaygın simetriktir; piyomiyozit düşündürmez.",
         "D": "YANLIS — Dermatomiyozitte proksimal güçsüzlük, tipik deri bulguları ve CK yüksekliği beklenir; burada CK normaldir.",
-        "E": "YANLIS — Kolşisin miyopatisi ateşsiz, CK yüksekliği ve proksimal güçsüzlükle seyreder; bu hastada CK normaldir ve kolşisin kesilmemelidir."
+        "E": "YANLIS — Kayıt ayırt edici ölçütü veriyor: ateş, yüksek sedimentasyon ve NORMAL kreatin kinaz kolşisini olası etken olmaktan çıkarır; bu hastada CK normaldir ve kolşisin kesilmemelidir."
       },
       "etiketler": [
         "Uzamış Febril Miyalji",
@@ -362,7 +417,12 @@
         "Kas Tutulumu"
       ],
       "zorluk": "zor",
-      "kaynak": "Ozen et al. Ann Rheum Dis 2016 (EULAR FMF önerileri)"
+      "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025)",
+        "yontem": "DÜZELTME: açıklama süreyi 'tedavisiz 6 haftaya kadar' veriyordu; kayıt 'şikâyetler 10 haftaya kadar uzayabilir' diyor — süre kayda göre düzeltildi. İkinci düzeltme: '1 mg/kg/gün prednizolon birkaç haftada azaltılarak verilir' dozu kırk üç kaydın hiçbirinde yok, çıkarıldı. Üçüncüsü: 'glukokortikoidlere hızla yanıt verir' ifadesi kaydın kendi tonuna çekildi ('belirtilerin gerilemesine yol açabilir'). Doğrulananlar: kolşisine dirençli olması ve düzenli kolşisin altında bile çıkabilmesi, normal CK ile inflamatuvar miyopatilerden ayrılması, NSAİİ ve IL-1 blokajının seçenek olması. Kayıttan eklendi: MRG'de kas ödemi, anakinranın uzun süreceği beklenen ataklarda kullanımı, efor miyaljisinin ~%20 sıklığı."
+      }
     },
     {
       "id": "s13",
@@ -375,13 +435,13 @@
         "E": "Doğrulayıcı olmayan genotip ve iki klinik bulguyla FMF olarak sınıflanır"
       },
       "dogru": "E",
-      "aciklama_kisa": "Eurofever/PRINTO 2019'da doğrulayıcı MEFV genotipi (iki patojenik varyant) + 1 klinik bulgu ya da doğrulayıcı olmayan genotip (ör. tek heterozigot patojenik varyant) + en az 2 klinik bulgu FMF sınıflaması için yeterlidir. Bu hastada atak süresi 1–3 gün ve karın ağrısı vardır.",
-      "aciklama_detay": "Eurofever/PRINTO sınıflama ölçütleri klinik ve genetik veriyi birleştirir. Klinik bulgular: atak süresinin 1–3 gün olması, artrit, göğüs ağrısı ve karın ağrısı. Doğrulayıcı genotip (homozigot ya da bileşik heterozigot patojenik MEFV varyantları) varsa bu bulgulardan en az biri; doğrulayıcı olmayan genotip (tek heterozigot patojenik varyant ya da önemi belirsiz varyantlar) varsa en az ikisi gereklidir. Ölçütler, başka nedenlerin (enfeksiyon, malignite, diğer otoinflamatuvar ve otoimmün hastalıklar) dışlandığı tekrarlayan ateşli hastalarda uygulanır. FMF hastalarının yaklaşık üçte birinde yalnızca tek patojenik varyant saptanır ve bu, klinik tablo uyumluysa tanıyı dışlamaz. Bu hasta aynı zamanda Tel-Hashomer'e göre de major kriteri (tekrarlayan ateşli peritonit atakları) karşılamaktadır; kolşisin başlanması ve yanıtın izlenmesi uygundur.",
+      "aciklama_kisa": "Kayda göre doğrulayıcı MEFV genotipi (biallelik patojenik varyant) + 1 klinik bulgu ya da doğrulayıcı olmayan genotip (ör. tek heterozigot patojenik varyant) + en az 2 klinik bulgu FMF sınıflaması için yeterlidir. Bu hastada atak süresi 1-3 gün ve karın ağrısı vardır.",
+      "aciklama_detay": "Eurofever/PRINTO ölçütleri kayıtlarda klinik ve genetik veriyi birleştiren SINIFLAMA (tanı değil) ölçütleri olarak geçer. Dört klinik bulgu şunlardır: atak süresinin 1-3 gün olması, artrit, göğüs ağrısı ve karın ağrısı. Kayıt iki seçeneği ayırır: doğrulayıcı MEFV genotipi varsa bu dört bulgudan en az biri, doğrulayıcı OLMAYAN MEFV genotipi varsa en az ikisi gereklidir. Kayıt doğrulayıcı genotipi iki allelli (biallelik) patojenik/olası patojenik varyant olarak, doğrulayıcı olmayan genotipi ise tek patojenik ya da olası patojenik varyant veya düşük penetranslı biallelik varyantlar olarak tanımlar. Genetik analiz yapılamıyorsa ölçütler 9 klinik ölçütün en az 6'sına dayanan klinik-yalnız bir seçenek de sunar. Kayda göre Türk çocuklarında Eurofever/PRINTO ölçütleri üç ölçüt setinin en duyarlısı (%96; Tel-Hashomer %89, Yalçınkaya-Özen %93) ama en az özgülüdür (%73; Tel-Hashomer %93, Yalçınkaya-Özen %84). Ölçütler, enfeksiyon, malignite ve diğer otoinflamatuvar/otoimmün hastalıkların dışlandığı tekrarlayan ateşli hastalarda uygulanır. FMF hastalarının yaklaşık üçte birinde yalnızca tek patojenik varyant saptanır ve bu, klinik tablo uyumluysa tanıyı dışlamaz. Bu hasta aynı zamanda Tel-Hashomer'e göre de major ölçütü (tekrarlayan ateşli peritonit atakları) karşılamaktadır; kolşisin başlanması ve yanıtın izlenmesi uygundur.",
       "secenekAciklamalari": {
         "A": "YANLIS — Tek patojenik varyant doğrulayıcı olmayan genotip olarak kabul edilir; iki klinik bulguyla birlikte sınıflama mümkündür.",
-        "B": "YANLIS — Heterozigot tek varyant doğrulayıcı genotip değildir; sonuç doğru olsa da gerekçe (tek bulgu yeterli) yanlıştır.",
+        "B": "YANLIS — Kayıt doğrulayıcı genotipi biallelik patojenik/olası patojenik varyant olarak tanımlar; tek heterozigot varyant doğrulayıcı değildir. Sonuç doğru olsa da gerekçe (tek bulgu yeterli) yanlıştır.",
         "C": "YANLIS — Doğrulayıcı olmayan genotipte gereken klinik bulgu sayısı ikidir, üç değil.",
-        "D": "YANLIS — Ölçütler genetik ve klinik veriyi birlikte kullanır; ikinci alelin gösterilmesi şart değildir.",
+        "D": "YANLIS — Kayıt ölçütleri genetik ve klinik veriyi birlikte kullanır ve genetik analiz yapılamadığında 9 klinik ölçütün 6'sına dayanan bir seçenek de sunar; ikinci alelin gösterilmesi şart değildir.",
         "E": "DOGRU — Doğrulayıcı olmayan genotip + 1–3 gün süren atak ve karın ağrısı (iki bulgu) sınıflamayı karşılar."
       },
       "etiketler": [
@@ -392,7 +452,12 @@
         "Tanı"
       ],
       "zorluk": "zor",
-      "kaynak": "Gattorno et al. Ann Rheum Dis 2019 (Eurofever/PRINTO sınıflama ölçütleri)"
+      "kaynak": "Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Mertz P, Hentgen V, Georgin-Lavialle S. Could tocilizumab be used in familial Mediterranean fever? A systematic review. Rheumatology (Oxford) 2025;64:12-21",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610; Mertz P, Hentgen V, Georgin-Lavialle S. Could tocilizumab be used in familial Mediterranean fever? A systematic review. Rheumatology (Oxford) 2025;64:12-21",
+        "yontem": "Ölçütler bir kaydın tablosunda birebir var: 'doğrulayıcı MEFV genotipinin varlığı ve şunlardan en az biri: atak süresi 1-3 gün, artrit, göğüs ağrısı, karın ağrısı — YA DA doğrulayıcı olmayan MEFV genotipinin varlığı ve aynı dörtlüden en az ikisi.' İkinci kayıt aynı ayrımı sözle veriyor (biallelik patojenik varyant + bir bulgu; tek varyant ya da düşük penetranslı biallelik varyant + iki bulgu). Soru, şıkları ve açıklaması bu ölçütlerle tutarlı; düzeltme gerekmedi. Kayıttan eklendi: bunların SINIFLAMA (tanı değil) ölçütleri olduğu, genetik analiz yoksa 9 ölçütün 6'sına dayanan klinik-yalnız seçenek, ve Türk çocuklarında duyarlılık/özgüllük değerleri (%96/%73)."
+      }
     },
     {
       "id": "s14",
@@ -405,13 +470,13 @@
         "E": "Erişkin başlangıçlı Still hastalığı"
       },
       "dogru": "A",
-      "aciklama_kisa": "Otozomal dominant geçiş, 1–3 hafta süren uzun ataklar, altındaki eritemle birlikte göç eden miyalji, periorbital ödem/konjonktivit ve kolşisine yanıtsızlık TRAPS'ı (TNFRSF1A) gösterir.",
-      "aciklama_detay": "TRAPS, TNFRSF1A genindeki (TNF reseptör süperailesi 1A) mutasyonlarla gelişen otozomal dominant bir otoinflamatuvar hastalıktır. FMF'den ayırt ettiren özellikleri: ataklar uzundur (genellikle 1–3 hafta), miyalji altındaki ağrılı eritemle birlikte merkezden çevreye doğru göç eder (fasiit/miyozit), periorbital ödem ve konjonktivit sıktır, kolşisine yanıt yoktur ve glukokortikoidlere yanıt verir. AA amiloidoz riski taşır. Uzun dönem tedavide IL-1 blokajı (kanakinumab; CLUSTER çalışmasında TRAPS'ta etkin) tercih edilir; monoklonal anti-TNF antikorları paradoksal alevlenmeye yol açabilir. Mevalonat kinaz eksikliği otozomal resesiftir, genellikle bebeklikte başlar, 3–7 gün süren ataklarda servikal lenfadenopati, ishal ve aftlarla gider. CAPS'ta soğukla tetiklenen ürtiker benzeri döküntü, işitme kaybı ve kısa ataklar öne çıkar. Negatif MEFV analizi, dominant aile öyküsü ve kolşisine hiç yanıt olmaması, dirençli FMF'den çok başka bir periyodik ateş sendromunu düşündürmelidir.",
+      "aciklama_kisa": "Otozomal dominant geçiş, uzun ataklar, altındaki eritemle birlikte göç eden miyalji, periorbital ödem/konjonktivit ve kolşisine yanıtsızlık TRAPS'ı (TNFRSF1A) gösterir. Kayda göre kolşisin TRAPS'ın ataklarını ve amiloidozunu önlemede etkisizdir.",
+      "aciklama_detay": "TRAPS, TNFRSF1A genindeki mutasyonlarla gelişen otozomal dominant bir otoinflamatuvar hastalıktır. Kayıtlardaki ayırt edici özellikleri göç eden miyalji ve üzerindeki eritem ile periorbital ödem ve konjonktivittir; AA amiloidoz riski taşır. Tedavide kayıt nettir: kolşisin TRAPS'ın febril ataklarını ve sistemik amiloidoz gelişimini önlemede ETKİSİZDİR. Kortikosteroidler hafif atakların tedavisinde kullanılır, ancak hastalar sıklıkla giderek artan dozlara gerek duyar ve bu dozlarda etkinlik azalırken ciddi toksisite ortaya çıkar. TNF blokajında kayıt iki ajanı ayırır: p75:Fc füzyon proteini etanersept orta düzeyde iyileşme ve TRAPS'ta renal amiloidozun gerilemesi ya da ilerlemesinin yavaşlamasını sağlarken, infliksimab alan TRAPS hastalarında paradoksal inflamatuvar reaksiyon bildirilmiştir. Orta-ağır TRAPS'ta IL-1 blokajı tercih edilen tedavi hâline gelmiştir; kanakinumab bu endikasyonda randomize, çift kör, plasebo kontrollü bir çalışmaya dayanarak onaylanmıştır. Seyrek ataklı hastalarda aralıklı prednizon, daha sık ataklarda kısa etkili anakinra ile aralıklı IL-1 blokajı yeterli olabilir. Mevalonat kinaz eksikliği otozomal resesiftir ve ataklarında servikal lenfadenopati ile aftlar öne çıkar. CAPS'ta soğukla tetiklenen ürtiker benzeri döküntü ve sensörinöral işitme kaybı belirgindir. Negatif MEFV analizi, dominant aile öyküsü ve kolşisine hiç yanıt olmaması, dirençli FMF'den çok başka bir periyodik ateş sendromunu düşündürmelidir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Dominant geçiş, uzun ataklar, göç eden miyalji ve eritem, periorbital ödem ve kolşisin yanıtsızlığı TRAPS'ın klasik bulgularıdır.",
+        "A": "DOGRU — Dominant geçiş, uzun ataklar, göç eden miyalji ve üzerindeki eritem, periorbital ödem ve kolşisine yanıtsızlık kayıtlarda TRAPS'ın ayırt edici bulgularıdır.",
         "B": "YANLIS — Mevalonat kinaz eksikliği otozomal resesiftir, bebeklikte başlar ve 3–7 günlük ataklarda lenfadenopati, ishal, aftlarla gider.",
-        "C": "YANLIS — CAPS'ta soğukla tetiklenen ürtiker benzeri döküntü ve sensörinöral işitme kaybı öne çıkar; göç eden miyalji ve haftalarca süren ataklar tipik değildir.",
-        "D": "YANLIS — FMF atakları 12–72 saat sürer, genellikle otozomal resesiftir ve kolşisine en azından kısmi yanıt verir; bu tablo FMF ile uyumlu değildir.",
+        "C": "YANLIS — Kayıtlarda CAPS'ın ayırt edici bulguları soğukla tetiklenen ürtiker benzeri döküntü ve sensörinöral işitme kaybıdır; göç eden miyalji TRAPS'a özgüdür.",
+        "D": "YANLIS — FMF atakları kayıtlarda 24-72 saat sürer ve genellikle otozomal resesiftir; kolşisin FMF'te etkiliyken TRAPS'ta etkisizdir, bu hastada hiç yanıt alınmamıştır.",
         "E": "YANLIS — Still hastalığında somon renkli geçici döküntü, günlük çift pik ateş, artrit, ferritin yüksekliği beklenir; ailevi ve periyodik bir örüntü göstermez."
       },
       "etiketler": [
@@ -422,7 +487,12 @@
         "Otoinflamatuvar Hastalık"
       ],
       "zorluk": "zor",
-      "kaynak": "De Benedetti et al. N Engl J Med 2018 (CLUSTER); Gattorno et al. Ann Rheum Dis 2019 (Eurofever/PRINTO)"
+      "kaynak": "Monogenic autoinflammatory diseases. Bölüm 174, s. 1519-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Monogenic autoinflammatory diseases. Bölüm 174, s. 1519-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Barron K, Kastner DL. Periodic Fever Syndromes and Other Inherited Autoinflammatory Diseases. Bölüm 39, s. 525-. Elsevier; 2025 (ClinicalKey, erişim 7 Ağustos 2025); Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025",
+        "yontem": "Kayıtlar tanıyı doğruluyor: bir kaydın karşılaştırma tablosunda TRAPS'ın ayırt edici özellikleri 'göç eden miyalji ve eritem, periorbital ödem' olarak, göz bulguları 'konjonktivit, periorbital ödem' olarak veriliyor. Tedavi bir başka kayıtta birebir var: 'kolşisin TRAPS'ın febril ataklarını ve sistemik amiloidoz gelişimini önlemede etkisizdir'; kanakinumab randomize, çift kör, plasebo kontrollü bir çalışmaya dayanarak TRAPS'ta onaylanmış. DÜZELTME/KESKİNLEŞTİRME: metin 'monoklonal anti-TNF antikorları paradoksal alevlenmeye yol açabilir' diyordu; kayıt ajanları ayırıyor — etanersept orta düzeyde iyileşme ve renal amiloidozda gerileme sağlıyor, paradoksal inflamatuvar reaksiyon infliksimab alanlarda bildirilmiş. Kayıttan eklendi: kortikosteroidlerde artan doz gereksinimi ve toksisite, seyrek atakta aralıklı prednizon, sık atakta aralıklı anakinra."
+      }
     },
     {
       "id": "s15",
@@ -435,12 +505,12 @@
         "E": "Amiloid nöropatisi düşünüp anakinra eklemek"
       },
       "dogru": "C",
-      "aciklama_kisa": "Azalmış GFR ve siklosporinin P-gp/CYP3A4 inhibisyonu kolşisin birikimine yol açar: CK yüksekliğiyle proksimal miyopati + aksonal polinöropati (nöromiyopati). Kolşisin kesilince haftalar içinde düzelir; amiloid nüksünü önlemek için sonra doz azaltılarak yeniden başlanır.",
-      "aciklama_detay": "Kolşisin nöromiyopatisi, kolşisinin mikrotübül işlevini bozmasıyla kas liflerinde otofajik vakuoler miyopati ve aksonal polinöropatiye yol açmasıdır. Başlıca risk etkenleri böbrek yetmezliği (atılımın azalması) ve CYP3A4/P-glikoprotein inhibitörleriyle (siklosporin, klaritromisin, azoller) birlikte kullanımdır; statinler de miyopati riskini artırır. Klinikte subakut proksimal güçsüzlük, belirgin CK yüksekliği, EMG'de miyopatik değişiklikler ve distal duyusal nöropati görülür. Kolşisin kesildikten sonra güçsüzlük ve CK genellikle 3–4 haftada düzelir. FMF'ye bağlı amiloidoz nedeniyle nakil yapılan hastada kolşisin greftte amiloid nüksünü önlemek için gereklidir; bu yüzden düzelme sonrası eGFR ve etkileşimler göz önünde bulundurularak düşük dozla ve CK izlemiyle yeniden başlanır. EULAR 2016 FMF önerileri böbrek ya da karaciğer yetmezliğinde kolşisin toksisitesinin izlenmesini ve doz ayarlanmasını vurgular.",
+      "aciklama_kisa": "Azalmış böbrek işlevi ve siklosporinin MDR1 üzerinden kolşisinin karaciğerden atılımını engellemesi kolşisin birikimine yol açar: CK yüksekliğiyle proksimal miyopati ve aksonal polinöropati. Kayıt bu tabloyu amiloidoz nedeniyle nakil yapılmış hastada adıyla bildirir.",
+      "aciklama_detay": "Kolşisin nöromiyopatisi kayıtlarda, kolşisinin birikmesiyle ortaya çıkan ve proksimal kas güçsüzlüğü ile kreatin kinaz yüksekliğiyle seyreden bir miyonöropati olarak tanımlanır. Bu vakadaki iki risk etkeni de kayıtta adıyla geçer. Birincisi böbrek işlevinin azalmasıdır: kayıt, böbrek işlevi azalmış hastalarda toksisite riskinin çok yüksek olduğunu, kolşisin toksisitesi belirtilerinin ve CPK'nın dikkatle izlenip dozun buna göre azaltılması gerektiğini önerir; bir başka kayıt miyonöropatiyi özellikle böbrek yetmezliği olan hastalarda bildirir. İkincisi siklosporindir: kayıt, siklosporinin çoklu ilaç direnci 1 (MDR1) taşıma sistemi üzerindeki etkisiyle kolşisinin karaciğerden atılımını engellediğini ve bunun amiloidoz nedeniyle böbrek nakli yapılmış hastalarda kolşisin toksisitesine yol açabildiğini doğrudan söyler — bu hastanın tablosu kayıttaki bu senaryonun kendisidir. Kayıtlar ayrıca kolşisinin tubulin, CYP3A4 ve P-glikoproteinle güçlü etkileştiğini, klaritromisin, siklosporin, lipid düşürücü ilaçlar ve greyfurtla birlikte kullanımında ölümle sonuçlanan pek çok olgu bildirildiğini belirtir; bu hastanın statin kullanmaması bu yönden ek bir yük getirmemektedir. FMF'ye bağlı amiloidoz nedeniyle nakil yapılan hastada kolşisin greftte amiloid nüksünü önlemek için gereklidir; bu yüzden ilaç geçici kesildikten sonra böbrek işlevi ve etkileşimler göz önünde bulundurularak düşük dozla ve CK izlemiyle yeniden başlanır. Kayıt, amiloidoz riski olan hastada dozun 1,5 mg/günün altına inmemesini, azalmış kreatinin klirensinde ise doz ayarlaması yapılmasını önerir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Steroid miyopatisinde CK normaldir ve nöropati eşlik etmez; ayrıca 5 mg prednizolon bu tabloyu açıklamaz ve kolşisine devam etmek hasarı sürdürür.",
+        "A": "YANLIS — Kayıtta kolşisin miyonöropatisi CK yüksekliğiyle tanımlanır; steroid miyopatisinde CK yüksekliği ve aksonal nöropati beklenmez ve 5 mg prednizolon bu tabloyu açıklamaz. Kolşisine aynı dozda devam etmek hasarı sürdürür.",
         "B": "YANLIS — Aksonal nöropati ile birlikte yüksek CK, kolşisin birikimi riski olan hastada önce ilaç toksisitesini düşündürür; yüksek doz steroid gereksiz ve zararlıdır.",
-        "C": "DOGRU — Azalmış GFR + siklosporin etkileşimiyle gelişen kolşisin nöromiyopatisinde ilaç geçici kesilir, düzelince düşük dozla yeniden başlanır.",
+        "C": "DOGRU — Azalmış böbrek işlevi ve siklosporin etkileşimiyle gelişen kolşisin nöromiyopatisinde ilaç geçici kesilir, düzelme sonrası amiloid nüksünü önlemek için düşük dozla ve CK izlemiyle yeniden başlanır.",
         "D": "YANLIS — CMV miyoziti nadirdir ve polinöropatiyle birlikte bu tabloyu açıklamaz; ilaç etkileşimi çok daha olasıdır.",
         "E": "YANLIS — Amiloid nöropatisi CK yüksekliği ve miyopati yapmaz; anakinra eklemek sorunu çözmez."
       },
@@ -452,7 +522,12 @@
         "AA Amiloidoz"
       ],
       "zorluk": "orta",
-      "kaynak": "Ozen et al. Ann Rheum Dis 2016 (EULAR FMF önerileri); Konu anlatımı (MediSea premium)"
+      "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+      "dogrulama": {
+        "tarih": "2026-12-24",
+        "kaynak": "Kastner DL. Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Bölüm 381. Harrison's Principles of Internal Medicine, 22. baskı. McGraw Hill; 2025; Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics 2025;15:813; Tufan A, Lachmann HJ. Familial Mediterranean fever, from pathogenesis to treatment: a contemporary review. Turk J Med Sci 2020;50:1591-610",
+        "yontem": "Vaka kayıtta neredeyse birebir var: 'böbrek yetmezliği olan hastalarda kolşisin, proksimal kas güçsüzlüğü ve kreatin kinaz yüksekliğiyle seyreden bir miyonöropatiye yol açabilir. Siklosporin, çoklu ilaç direnci 1 (MDR1) taşıma sistemi üzerindeki etkisiyle kolşisinin karaciğerden atılımını engeller ve bu, amiloidoz nedeniyle böbrek nakli yapılmış hastalarda kolşisin toksisitesine yol açabilir.' İkinci kayıt böbrek işlevi azalmışta CPK izlemi ve doz azaltımını öneriyor. DÜZELTME: 'otofajik vakuoler miyopati' kırk üç kaydın hiçbirinde geçmiyor, çıkarıldı ve yerine kaydın kendi tanımı kondu. İkinci düzeltme: 'güçsüzlük ve CK genellikle 3-4 haftada düzelir' süresi de hiçbir kayıtta yok, çıkarıldı. Kayıttan eklendi: amiloidoz riskinde dozun 1,5 mg/günün altına inmemesi, azalmış klirenste doz ayarlaması."
+      }
     }
   ]
 }
