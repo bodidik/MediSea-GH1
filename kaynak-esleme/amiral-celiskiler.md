@@ -1,5 +1,7 @@
 # Amiral sayfalar: çelişkiler ve istenecek makaleler · 23 Ara 2026
 
+> **Kullanıcı kararı (24 Ara 2026): özgün yayın esas alınır.** Özetin açıkça gösterdiği çelişkiler sayfada düzeltildi; satırlarda işaretli. İşaretsiz satırlar değişmedi: ya özet meseleyi çözmüyor ya da iki bilgi bağdaşıyor. "Metin değiştirilmedi" ifadeleri bu karardan öncesine aittir.
+
 Pilot sonrası sayfalar. Metindeki hiçbir doz, eşik ya da oran değiştirilmedi. Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Pilotun kendi listesi `pilot-celiskiler.md` içinde.
 
 ## SIADH tedavi protokolleri; ODS ve yeniden düşürme
@@ -8,13 +10,13 @@ Pilot sonrası sayfalar. Metindeki hiçbir doz, eşik ya da oran değiştirilmed
 
 | sayfa | sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
 |---|---|---|---|
-| ODS | Yedi sağlıklı kadında **hızlı** düzeltme sonrası geç kötüleşme, ODS'ye bağlı olabilir | Arieff 1986: 15 kadın; düzeltme hızı saatte 0,7 mmol/L altındaydı, hiçbirinde santral pontin miyelinoliz kanıtı yoktu | Arieff 1986; UpToDate |
-| ODS | SALT'ta tolvaptan alanların %1,8'i günlük 12 mEq/L hedefini aştı | Schrier 2006 (tam metin elimizde): %1,8 olan oran sodyumun 146 mmol/L'yi aşması. Tedavi sayfası bunu zaten doğru anlatıyor, iki sayfa çelişiyor | UpToDate (değişmedi) |
+| ODS | Yedi sağlıklı kadında **hızlı** düzeltme sonrası geç kötüleşme, ODS'ye bağlı olabilir | Arieff 1986: 15 kadın; düzeltme hızı saatte 0,7 mmol/L altındaydı, hiçbirinde santral pontin miyelinoliz kanıtı yoktu | Arieff 1986; UpToDate — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| ODS | SALT'ta tolvaptan alanların %1,8'i günlük 12 mEq/L hedefini aştı | Schrier 2006 (tam metin elimizde): %1,8 olan oran sodyumun 146 mmol/L'yi aşması. Tedavi sayfası bunu zaten doğru anlatıyor, iki sayfa çelişiyor | UpToDate (değişmedi) — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Tedavi | Tolvaptanla 24 saatte 12 mEq/L'den fazla düzeltme: medyan sodyumu 127 olanda %12, 121 altında olanda %22 | Burst 2017: aşırı hızlı düzeltme %11,7, özete göre tüm tedaviler için. Verbalis 2011: SIADH alt grubunda %5,9. %22 iki özette de yok | UpToDate (değişmedi) |
 | Tedavi, ODS | Daha yüksek hipertonik salin dozu daha çok aşırı düzeltme yapar | Baek 2021: karşılaştırma doz değil, bolus ile sürekli infüzyon; aşırı düzeltmede anlamlı fark yok | UpToDate (değişmedi) |
 | Tedavi, ODS | Kılavuzlar aşırı düzeltmede saatte 2-3 mL/kg %5 dekstroz ve 2-4 µg desmopressin önerir (Acqua) | Acqua'nın gösterdiği Avrupa kılavuzu (Spasovski 2014), Wernicke'nin aktarımıyla 10 mL/kg dekstroz (1 saatte) ve 2 µg önerir | Acqua 2023 (değişmedi) |
-| Tedavi | Filtrasyon hızı 60 altında su dengesi yeteneği azalabilir | Khan 2016: özette sınır 30 mL/dk | Acqua 2023 (değişmedi) |
-| ODS | 62 hastanın %74'ünde artış formülün beklediğinden büyüktü | Mohmand 2007: %74,2 oranı yalnız sodyumu 120 altında olan hastalar için | Mohmand 2007 |
+| Tedavi | Filtrasyon hızı 60 altında su dengesi yeteneği azalabilir | Khan 2016: özette sınır 30 mL/dk | Acqua 2023 (değişmedi) — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| ODS | 62 hastanın %74'ünde artış formülün beklediğinden büyüktü | Mohmand 2007: %74,2 oranı yalnız sodyumu 120 altında olan hastalar için | Mohmand 2007 — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özette sayısı görünmeyen bilgiler
 
@@ -49,7 +51,7 @@ Pilot sonrası sayfalar. Metindeki hiçbir doz, eşik ya da oran değiştirilmed
 
 | sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
 |---|---|---|
-| Yüksek ANP aldosteronu baskılar | Chute 2006 destekliyor (3 hasta). Johnson 1997 (Am J Respir Crit Care Med) ANP'nin renin ve aldosteronu baskılamadığını yazıyor | Chute 2006; UpToDate |
+| Yüksek ANP aldosteronu baskılar | Chute 2006 destekliyor (3 hasta). Johnson 1997 (Am J Respir Crit Care Med) ANP'nin renin ve aldosteronu baskılamadığını yazıyor | Chute 2006; UpToDate — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Düşük sodyum (SIADH) SCLC'de kötü prognoz etkeni | List 1986: 350 hastada SIADH sağkalımı bağımsız olarak etkilemedi. Lokich 1982: ektopik hormon sendromlarında sağkalım daha kötü. Sayfa bu ayrılığı Prognoz bölümünde anlatıyor | Dingemans 2021; Elsevier PoC |
 | Kemoterapi 18 hastanın 17'sinde hiponatremiyi düzeltti | Sørensen'in gösterdiği yayın (no 133) taranmış PDF'te okunamadı. List 1986'da oran %80 | Sørensen 1995 (değişmedi) |
 
@@ -74,13 +76,13 @@ Sayfa metni değiştirilmedi. Karşılaştırma özgün yayının özetiyle yap�
 
 | sayfa | sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
 |---|---|---|---|
-| Klinik tablo, Sheehan | Prolaktin eksikliğinin bilinen tek bulgusu emzirememe | Paragliola 2026 eksikliğin daha yaygın sistemik etkileri olabileceğini yazıyor | UpToDate; Paragliola eklenmedi |
-| Sheehan | Keşmir'de sıklık %3,1, "doğurganlık çağındaki kadınlarda" | Zargar 2005: 20 yaş ve üzerindeki **doğum yapmış** kadınlar | Zargar 2005 |
-| Sheehan | Koroner kalsiyum skoru >10 oranı %27 (**60** hasta) | Laway 2023: %26,9, **63** hasta | Laway 2023 |
-| Hormon replasmanı | Yardımcı üremeyle gebelik oranı %80'in üzerinde | Vila 2020 (11 yayın): %47-100. Hall 2006: kadınların yalnız %42'si canlı doğuma ulaştı. %80 rakamı Mc Donald 2025 derlemesinin, Overton 2002 ve Correa 2017'ye dayanıyor | dördü birlikte |
-| Hormon replasmanı | Günde 30 mg hidrokortizonla osteoporoz, daha düşük dozda ilişki yok | Jódar 2003: hastaların %56'sında osteoporoz ölçütü var, daha çok prednizon alanlarda; hızlanmış kemik kaybı yok. "Daha düşük doz" kısmı özette geçmiyor | Jódar 2003; Varlamov-Fleseriu |
-| Hormon replasmanı | Deri altı hidrokortizon pompası | Oksnes 2014 ve Nella 2016 yaşam kalitesinde düzelme, Gagliardi 2014 fark olmadığını bildiriyor | üçü birlikte |
-| Tanısal değerlendirme | IGF-1 ≤95 ng/mL (TEMD) | Hartman 2002: <84 µg/L (Esoterix ölçümü) | Hartman 2002; TEMD |
+| Klinik tablo, Sheehan | Prolaktin eksikliğinin bilinen tek bulgusu emzirememe | Paragliola 2026 eksikliğin daha yaygın sistemik etkileri olabileceğini yazıyor | UpToDate; Paragliola eklenmedi — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Sheehan | Keşmir'de sıklık %3,1, "doğurganlık çağındaki kadınlarda" | Zargar 2005: 20 yaş ve üzerindeki **doğum yapmış** kadınlar | Zargar 2005 — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Sheehan | Koroner kalsiyum skoru >10 oranı %27 (**60** hasta) | Laway 2023: %26,9, **63** hasta | Laway 2023 — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hormon replasmanı | Yardımcı üremeyle gebelik oranı %80'in üzerinde | Vila 2020 (11 yayın): %47-100. Hall 2006: kadınların yalnız %42'si canlı doğuma ulaştı. %80 rakamı Mc Donald 2025 derlemesinin, Overton 2002 ve Correa 2017'ye dayanıyor | dördü birlikte — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hormon replasmanı | Günde 30 mg hidrokortizonla osteoporoz, daha düşük dozda ilişki yok | Jódar 2003: hastaların %56'sında osteoporoz ölçütü var, daha çok prednizon alanlarda; hızlanmış kemik kaybı yok. "Daha düşük doz" kısmı özette geçmiyor | Jódar 2003; Varlamov-Fleseriu — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hormon replasmanı | Deri altı hidrokortizon pompası | Oksnes 2014 ve Nella 2016 yaşam kalitesinde düzelme, Gagliardi 2014 fark olmadığını bildiriyor | üçü birlikte — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Tanısal değerlendirme | IGF-1 ≤95 ng/mL (TEMD) | Hartman 2002: <84 µg/L (Esoterix ölçümü) | Hartman 2002; TEMD — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### İstenecek tam metinler
 
@@ -96,13 +98,13 @@ Sayfa metni değiştirilmedi. Karşılaştırma özgün yayının özetiyle yap�
 
 | sayfa | sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
 |---|---|---|---|
-| KBH-osteoporoz | Diyalizde denosumab: kalp krizi daha sık, kardiyovasküler ve toplam ölüm farksız | Masuda 2025: büyük kardiyovasküler olay riski oranı **1,36** (%95 GA 0,99-1,87). Bu sonuç sayfada yok, UpToDate de yazmıyor | Masuda 2025 |
-| KBH-osteoporoz | Sklerostin yüksekliği adinamik kemiğe eşlik eder | Cejka 2012: diyalizde sklerostin yüksek, ama kemik yoğunluğuyla **pozitif** ilişkili; yazarlar bunu beklenmedik buluyor | Cejka 2012 ve 2011; UpToDate |
+| KBH-osteoporoz | Diyalizde denosumab: kalp krizi daha sık, kardiyovasküler ve toplam ölüm farksız | Masuda 2025: büyük kardiyovasküler olay riski oranı **1,36** (%95 GA 0,99-1,87). Bu sonuç sayfada yok, UpToDate de yazmıyor | Masuda 2025 — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| KBH-osteoporoz | Sklerostin yüksekliği adinamik kemiğe eşlik eder | Cejka 2012: diyalizde sklerostin yüksek, ama kemik yoğunluğuyla **pozitif** ilişkili; yazarlar bunu beklenmedik buluyor | Cejka 2012 ve 2011; UpToDate — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Bisfosfonat | Kalsitriol alanların %80'inde adinamik kemik gelişti | Baker 1989 özeti bu oranı vermiyor, hiperparatiroidi bulgularında düzelme bildiriyor; döngünün fazla baskılanabileceği yalnız uyarı olarak geçiyor | Goodman 1994; Kuizon 1998; Baker 1989 |
-| Hiperfosfatemi | Ortalama fosfat ancak GFR 20 mL/dk'nın altında yükselir | Levin 2007: fosfor eGFR **40**'ın altına inene kadar normal. UpToDate da 25-40 aralığını veriyor | Portales-Castillo; Levin eklenmedi |
-| Hiperfosfatemi | Bütün bağlayıcılar fosfatı düşürmede eşdeğer | Luo 2023 ağ meta-analizi: düşüş 0,85 ile 1,61 mg/dL arasında, en güçlüsü magnezyum karbonat (kanıt kesinliği orta-çok düşük) | UpToDate; Luo eklenmedi |
-| Hiperfosfatemi | Fosfat seansın ilk ~2 saatinde hızla düşer | DeSoi 1993 (6 hasta): düşüş ilk **1 saatte**; 4. saatte diyaliz öncesiyle fark yok | DeSoi 1993; Raju-Saxena |
-| Hiperfosfatemi | Bağlayıcılar diyaliz dışı KBH'de FGF-23'ü etkilemez | Chue 2013: ilacını düzenli kullanan alt grupta sevelamer FGF-23'ü düşürdü | Chue 2013 ve dört çalışma; Marando |
+| Hiperfosfatemi | Ortalama fosfat ancak GFR 20 mL/dk'nın altında yükselir | Levin 2007: fosfor eGFR **40**'ın altına inene kadar normal. UpToDate da 25-40 aralığını veriyor | Portales-Castillo; Levin eklenmedi — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hiperfosfatemi | Bütün bağlayıcılar fosfatı düşürmede eşdeğer | Luo 2023 ağ meta-analizi: düşüş 0,85 ile 1,61 mg/dL arasında, en güçlüsü magnezyum karbonat (kanıt kesinliği orta-çok düşük) | UpToDate; Luo eklenmedi — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hiperfosfatemi | Fosfat seansın ilk ~2 saatinde hızla düşer | DeSoi 1993 (6 hasta): düşüş ilk **1 saatte**; 4. saatte diyaliz öncesiyle fark yok | DeSoi 1993; Raju-Saxena — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hiperfosfatemi | Bağlayıcılar diyaliz dışı KBH'de FGF-23'ü etkilemez | Chue 2013: ilacını düzenli kullanan alt grupta sevelamer FGF-23'ü düşürdü | Chue 2013 ve dört çalışma; Marando — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### İstenecek tam metinler
 
@@ -113,7 +115,7 @@ Sayfa metni değiştirilmedi. Karşılaştırma özgün yayının özetiyle yap�
 
 ## Diüretikler (23 Ara 2026)
 
-**Ürik asit ve kalp yetersizliği (diüretikler).** Sayfa, ESC 2021'i izleyerek ürik asitteki her 1 mg/dL artışın kalp yetersizliği *yatışı* riskini %28 artırdığını yazıyor. ESC'nin atıf verdiği Huang 2014 özetinde %28, kalp yetersizliği hastalarındaki *bileşik sonlanımın* oranıdır ve güven aralığı 1'i kesiyor (HR 1,28; 0,97–1,70). Aynı özette %4 ölüm oranı doğrulanıyor (HR 1,04; 1,02–1,06). Metin değiştirilmedi.
+**Ürik asit ve kalp yetersizliği (diüretikler).** Sayfa, ESC 2021'i izleyerek ürik asitteki her 1 mg/dL artışın kalp yetersizliği *yatışı* riskini %28 artırdığını yazıyor. ESC'nin atıf verdiği Huang 2014 özetinde %28, kalp yetersizliği hastalarındaki *bileşik sonlanımın* oranıdır ve güven aralığı 1'i kesiyor (HR 1,28; 0,97–1,70). Aynı özette %4 ölüm oranı doğrulanıyor (HR 1,04; 1,02–1,06). Sayfa düzeltildi (kullanıcı kararı, 24 Ara 2026).
 
 **Geri çekilmiş kaynak.** HFA 2019'un tavan etkisi cümlesinde andığı Faris 2012 Cochrane derlemesi 2016'da geri çekilmiş (PubMed kaydı); kaynak listesine alınmadı, cümle Ellison 2017 ile duruyor.
 
@@ -123,9 +125,9 @@ Metin değiştirilmedi. Karşılaştırma özgün yayınların PubMed özetiyle 
 
 | sayfa | sayfadaki bilgi | özgün yayının özeti | şimdiki atıf |
 |---|---|---|---|
-| Şiddetli Cushing | Ketokonazolde *hafif* transaminaz artışı %2,5 | Castinetti 2014: hafif artış (<5 kat) %13,5; *belirgin* artış (>5 kat) %2,5 | sayfadaki gibi |
-| Şiddetli Cushing | Ektopik ACTH'de idrar serbest kortizolü ilaçla %74 hastada normale indi (SEEN) | Corcuff: %73 | sayfadaki gibi |
-| VKA–DOAC | Rivaroksabanda *Gİ kanama* daha yüksek (HR 1,11); metinde ve çalışma tablosunda | Lip 2021 (ARISTOPHANES alt grubu): HR 1,11 *majör kanama* içindir | cümle UpToDate'e dayanıyor |
-| Oküler kandidiyazis | Göz lezyonu yaklaşık %2 (UpToDate'in aktarımı, Oude Lashof 2011) | Göz tutulumu 370 hastanın 60'ında (%16); endoftalmi %1,6 | UpToDate |
-| Ektopik ACTH | Öncül (prekürsör) ölçümünün ektopik kaynağı gösterdiği kanıtlanmamış (Williams) | Oliver 2003: tanıda yararlı, petrozal örneklemeyle karşılaştırılabilir | Williams |
-| Ektopik ACTH | Açıklama: alternatif promotor ve uzun POMC transkriptleri | Clark 1989: bu tek başına yeterli açıklama değil | Williams |
+| Şiddetli Cushing | Ketokonazolde *hafif* transaminaz artışı %2,5 | Castinetti 2014: hafif artış (<5 kat) %13,5; *belirgin* artış (>5 kat) %2,5 | sayfadaki gibi — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Şiddetli Cushing | Ektopik ACTH'de idrar serbest kortizolü ilaçla %74 hastada normale indi (SEEN) | Corcuff: %73 | sayfadaki gibi — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| VKA–DOAC | Rivaroksabanda *Gİ kanama* daha yüksek (HR 1,11); metinde ve çalışma tablosunda | Lip 2021 (ARISTOPHANES alt grubu): HR 1,11 *majör kanama* içindir | cümle UpToDate'e dayanıyor — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Oküler kandidiyazis | Göz lezyonu yaklaşık %2 (UpToDate'in aktarımı, Oude Lashof 2011) | Göz tutulumu 370 hastanın 60'ında (%16); endoftalmi %1,6 | UpToDate — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Ektopik ACTH | Öncül (prekürsör) ölçümünün ektopik kaynağı gösterdiği kanıtlanmamış (Williams) | Oliver 2003: tanıda yararlı, petrozal örneklemeyle karşılaştırılabilir | Williams — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Ektopik ACTH | Açıklama: alternatif promotor ve uzun POMC transkriptleri | Clark 1989: bu tek başına yeterli açıklama değil | Williams — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
