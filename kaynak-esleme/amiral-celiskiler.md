@@ -152,6 +152,9 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | KBH'de diyet | Meyve-sebzeyi günde 2 kezden az yiyenlerde son dönem böbrek hastalığı riski %41 yüksek (Wathanavasin 2024) | Banerjee 2021: 1,45 (1,24–1,68), yani %45 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Akut böbrek hasarı | RIFLE-F hastalarının hastane ölümü ABH olmayanların beş katından fazla (KDIGO 2012 aktarımı) | Hoste 2006: %26,3 ve %5,5 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Nöropatik ağrıda koadjuvan tedavi | KKPN gabapentin çalışması 3 hafta (kitap bölümü 10) | Rao 2007 (PMID 17853395): her tedavi dönemi 6 hafta, arada 2 hafta arınma | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Akut miyeloid lösemi | RATIFY: midostaurin hastalıksız ve genel sağkalımı iyileştirdi | Stone 2017: *olaysız* ve genel sağkalım | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Akut miyeloid lösemi | VIALE-A: medyan sağkalım 14,7'den 20,5 aya çıktı (Goldman-Cecil aktarımı) | DiNardo 2020: 14,7 ve 9,6 ay (HR 0,66); 20,5 ay medyan izlem süresi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Akut miyeloid lösemi | AZA-AML-001: azasitidin sağkalımı 6,5'ten 10,4 aya çıkardı, tek başına HMA yarar sağlar | Dombret 2015: 10,4 ve 6,5 ay, HR 0,85, p=0,10; fark anlamlı değil | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özetin çözmediği, değiştirilmeyen bilgiler
 
@@ -175,3 +178,5 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Opioid rotasyonu (2025 uzlaşısı, ilkeler): MASCC 2025 dönüşüm nedenlerini (%39, %24, %16, %11, %9) Kloke 2000'e bağlıyor; o özette nedenler başka (yetersiz analjezi %43, yan etki %20). Atıf, listede hemen önce gelen de Stoutz 1995'e bağlandı.
 - Opioid toleransı: Ribeiro 2026 genetik ve epigenetik cümlesine TLR4 yayınlarını (47, 48), HDAC cümlesine endometrium ve over kanseri çalışmasını (51) gösteriyor; konuyla ilgisiz oldukları için alınmadı, cümlede Ribeiro 2026 kaldı.
 - Metadon ve metadona geçiş tablosu (<60, 60–199, ≥200 mg): UpToDate'in dayandığı uzman paneli McPherson 2019; doz basamakları özette yok, tam metin istenecek.
+- Toplum kökenli pnömoni: diyabette pnömoni RR 1,73, ölüm OR 1,67 ve yatış %30–50 (Xie 2026). Xie'nin gösterdiği özetler bu sayıları vermiyor: Silverii 2024'te yok, López-de-Andrés 2017 hastane ölümünü daha düşük buluyor (OR 0,92), Kornum yatış RR 1,26. Atıf Xie 2026 olarak kaldı.
+- Sarkoidoz ayırıcı tanı: EBUS ya da EUS ile %80–90 tanı verimi UpToDate'in özeti; gösterdiği yayınlar ATS 2020 ve Crombag 2022. Atıf UpToDate olarak kaldı.
