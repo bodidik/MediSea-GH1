@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">AL amiloidozda plazma hücre klonundan kalp hasarına giden iki yol</title>
+<desc id="d">Düzensiz bir B hücre klonu, genellikle plazma hücresi, yanlış katlanmaya eğilimli kappa ya da lambda hafif zincir üretir; olguların yüzde 70’i lambdadır. Birinci yol: fibriller interstisyel ve perivasküler alanda birikir, doku yapısı bozulur ve mikrovasküler işlev bozulur. İkinci yol: hafif zincir kardiyomiyositlere doğrudan toksiktir; kısmen p38 MAPK, reaktif oksijen türleri ve apoptoz üzerinden etki ettiği düşünülür. Daratumumab ile siklofosfamid, bortezomib ve deksametazon klonu hedefler ve hafif zincir yapımını azaltır.</desc>
+<rect width="640" height="430" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">AL: hafif zincir kalbe iki yoldan zarar verir</text>
+<ellipse cx="90" cy="98" rx="44" ry="32" fill="#ddd6fe" stroke="#6d28d9" stroke-width="2"/><circle cx="72" cy="98" r="15" fill="#7c3aed"/>
+<text x="90" y="148" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">plazma hücre klonu</text>
+<path d="M136 98 L196 98" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="205" y="82" width="18" height="8" rx="4" fill="#f59e0b" stroke="#92400e"/>
+<rect x="223" y="100" width="18" height="8" rx="4" fill="#f59e0b" stroke="#92400e"/>
+<rect x="241" y="84" width="18" height="8" rx="4" fill="#f59e0b" stroke="#92400e"/>
+<rect x="259" y="102" width="18" height="8" rx="4" fill="#f59e0b" stroke="#92400e"/>
+<text x="242" y="132" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">yanlış katlanan hafif zincir</text>
+<text x="242" y="148" font-size="11.5" text-anchor="middle" fill="#1e293b">%70 lambda</text>
+<path d="M400 98 C380 60 200 44 96 62" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="402" y="60" width="218" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="414" y="80" font-size="12.5" font-weight="800" fill="#064e3b">Klonu hedefleyen tedavi</text><text x="414" y="99" font-size="11.5" fill="#064e3b">daratumumab + siklofosfamid,</text><text x="414" y="117" font-size="11.5" fill="#064e3b">bortezomib, deksametazon</text>
+<path d="M210 156 L165 178" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M274 156 L440 178" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="180" width="290" height="86" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="200" font-size="12.5" font-weight="800" fill="#78350f">1. Fibril birikimi</text><text x="32" y="219" font-size="11.5" fill="#78350f">interstisyel ve perivasküler alan</text><text x="32" y="237" font-size="11.5" fill="#78350f">→ doku yapısı bozulur</text><text x="32" y="255" font-size="11.5" fill="#78350f">→ mikrovasküler işlev bozulur</text>
+<rect x="330" y="180" width="290" height="86" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="200" font-size="12.5" font-weight="800" fill="#7f1d1d">2. Doğrudan toksisite</text><text x="342" y="219" font-size="11.5" fill="#7f1d1d">p38 MAPK, reaktif oksijen türleri,</text><text x="342" y="237" font-size="11.5" fill="#7f1d1d">apoptoz (kısmen bunlar üzerinden)</text><text x="342" y="255" font-size="11.5" fill="#7f1d1d">→ kardiyomiyosit hasarı</text>
+<path d="M165 266 L240 292" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 266 L400 292" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="170" y="294" width="300" height="30" rx="8" fill="#7f1d1d"/><text x="320" y="313" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">AL kardiyomiyopatisi</text>
+<rect x="20" y="340" width="600" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="360" font-size="12.5" font-weight="800" fill="#1e293b">Akılda tut</text><text x="32" y="379" font-size="11.5" fill="#1e293b">Hafif zincir düzeyi hangi organda birikeceğini öngörmez.</text><text x="32" y="397" font-size="11.5" fill="#1e293b">İki mekanizmanın birlikte hasar verdiği düşünülür.</text>
+</svg>
