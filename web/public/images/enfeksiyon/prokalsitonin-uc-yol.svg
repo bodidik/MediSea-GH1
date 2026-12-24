@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Prokalsitonin yapımının normal, bakteriyel ve viral durumdaki yolları</title>
+<desc id="d">Üç sütun vardır. Normalde prokalsitonin yalnız tiroidin nöroendokrin hücrelerinde yapılır, kana verilmeden önce kalsitonine bölünür ve serumda standart testlerle saptanmaz. Bakteriyel enfeksiyonda endotoksin ve TNF-alfa, IL-1beta, IL-6 neredeyse tüm dokularda CALCA geninden prokalsitonin yapımını başlatır; protein doğrudan kana geçer ve düzeyi yükselir, kalsitonin belirgin yükselmez. Viral enfeksiyonların çoğunda yapım başlamaz; olası açıklama, başında interferon-gama gelen sitokinlerin TNF-alfa yapımını baskılamasıdır. Ayrım mutlak değildir: ağır viral hastalık ve şok, travma, yanık gibi ağır stres de prokalsitonini yükseltebilir.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Prokalsitonin: normalde, bakteride ve virüste</text>
+<rect x="20" y="44" width="186" height="264" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#1e293b">Normal</text>
+<rect x="227" y="44" width="186" height="264" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="239" y="64" font-size="12.5" font-weight="800" fill="#7f1d1d">Bakteri</text>
+<rect x="434" y="44" width="186" height="264" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="446" y="64" font-size="12.5" font-weight="800" fill="#1e3a8a">Virüs</text>
+<rect x="30" y="76" width="166" height="50" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="113" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">tiroidin nöroendokrin</text><text x="113" y="114" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">hücreleri</text>
+<path d="M113 126 L113 144" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="30" y="146" width="166" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="113" y="166" font-size="11.5" text-anchor="middle" fill="#1e293b">prokalsitonin</text>
+<path d="M113 177 L113 195" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="30" y="197" width="166" height="50" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="113" y="217" font-size="11.5" text-anchor="middle" fill="#1e293b">hücrede kalsitonine</text><text x="113" y="235" font-size="11.5" text-anchor="middle" fill="#1e293b">bölünür</text>
+<path d="M113 247 L113 268" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="113" y="290" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">serumda saptanmaz</text>
+<rect x="237" y="76" width="166" height="50" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="320" y="96" font-size="11.5" text-anchor="middle" fill="#1e293b">endotoksin, TNF-α,</text><text x="320" y="114" font-size="11.5" text-anchor="middle" fill="#1e293b">IL-1β, IL-6</text>
+<path d="M320 126 L320 144" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="237" y="146" width="166" height="50" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="320" y="166" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">hemen tüm dokular</text><text x="320" y="184" font-size="11.5" text-anchor="middle" fill="#1e293b">CALCA geni açılır</text>
+<path d="M320 196 L320 214" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="237" y="216" width="166" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="320" y="236" font-size="11.5" text-anchor="middle" fill="#1e293b">doğrudan kana geçer</text>
+<path d="M320 247 L320 268" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="320" y="290" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">prokalsitonin ↑↑</text>
+<rect x="444" y="76" width="166" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="527" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">interferon-γ</text>
+<path d="M527 107 L527 136" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="444" y="142" width="166" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="527" y="162" font-size="11.5" text-anchor="middle" fill="#1e293b">TNF-α yapımı</text>
+<path d="M527 173 L527 214" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<rect x="444" y="216" width="166" height="31" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/><text x="527" y="236" font-size="11.5" text-anchor="middle" fill="#1e293b">yapım başlamaz</text>
+<path d="M527 247 L527 268" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="527" y="290" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">düşük kalır (olası açıklama)</text>
+<rect x="20" y="324" width="290" height="86" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="344" font-size="12.5" font-weight="800" fill="#78350f">Bakteride de düşük kalabilir</text><text x="32" y="363" font-size="11.5" fill="#78350f">erken örnek, sınırlı enfeksiyon (apse,</text><text x="32" y="381" font-size="11.5" fill="#78350f">ampiyem, sistit), Mycoplasma,</text><text x="32" y="399" font-size="11.5" fill="#78350f">Chlamydia</text>
+<rect x="330" y="324" width="290" height="86" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="344" font-size="12.5" font-weight="800" fill="#78350f">Bakteri olmadan da yükselebilir</text><text x="342" y="363" font-size="11.5" fill="#78350f">ağır viral hastalık; şok, travma, cerrahi,</text><text x="342" y="381" font-size="11.5" fill="#78350f">yanık, pankreatit (olası: bağırsaktan</text><text x="342" y="399" font-size="11.5" fill="#78350f">lipopolisakkarit geçişi)</text>
+</svg>
