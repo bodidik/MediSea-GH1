@@ -1689,3 +1689,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 2.4 esas kaynak düzeni
 
 10 maddelik liste 108 esas çalışma + 9 atıfsız kaynağa döndü, kaynakça 4 sayfa (s.141–144). Casey 2017 ve CATS (Lazarus 2012) tam metinden, ötekiler özetten kontrol edildi. 10 düzeltme ve 10 yeni karşılaştırma satırı `kaynak-esleme/2.4.md` içinde; en önemlisi gebelikte LT4 artışının nedene göre oranları (Loh 2009) ve Çinli gebelerde TSH aralığı (Li 2014).
+
+## 24 Ara 2026 · Bölüm 3.1 esas kaynak düzeni
+
+12 maddelik liste 109 esas çalışma + 12 atıfsız kaynağa döndü, kaynakça 4 sayfa (s.159–162). İlaç dozları 2021 uzlaşısının ve LINC 4’ün tam metninden kontrol edildi. En önemli düzeltme osilodrostat: günde 2 kez 2 mg başlanır, en çok günde 2 kez 30 mg. Ayrıntı `kaynak-esleme/3.1.md` içinde.
