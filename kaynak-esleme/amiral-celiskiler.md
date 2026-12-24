@@ -185,7 +185,7 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Metadon ve metadona geçiş tablosu (<60, 60–199, ≥200 mg): UpToDate'in dayandığı uzman paneli McPherson 2019; doz basamakları özette yok, tam metin istenecek.
 - Toplum kökenli pnömoni: diyabette pnömoni RR 1,73, ölüm OR 1,67 ve yatış %30–50 (Xie 2026). Xie'nin gösterdiği özetler bu sayıları vermiyor: Silverii 2024'te yok, López-de-Andrés 2017 hastane ölümünü daha düşük buluyor (OR 0,92), Kornum yatış RR 1,26. Atıf Xie 2026 olarak kaldı.
 - Sarkoidoz ayırıcı tanı: EBUS ya da EUS ile %80–90 tanı verimi UpToDate'in özeti; gösterdiği yayınlar ATS 2020 ve Crombag 2022. Atıf UpToDate olarak kaldı.
-- Refrakter çölyak: kladribin dozu sayfada 0,15 mg/kg/gün (ESsCD 2025 önerisi), Al-Toma 2006 özetinde 0,1 mg/kg/gün. Kılavuzun kendi önerisi olduğu için değiştirilmedi; **kullanıcı kararı bekliyor**.
+- Refrakter çölyak: kladribin dozu sayfada 0,15 mg/kg/gün (ESsCD 2025 önerisi), Al-Toma 2006 özetinde 0,1 mg/kg/gün. **Kullanıcı kararı (24 Ara 2026): 0,15 kaldı, fark sayfaya not edildi.**
 - Refrakter çölyak: RCD-II 5 yıllık sağkalım %44–58; %58 Al-Toma 2007'de var. ESsCD'nin öteki atfı (Malamut 2013) EATL serisi, RCD-II sağkalımı vermiyor; kullanılmadı.
 - Kısa bağırsak: UpToDate mide hipersekresyonu için Williams 1985'e (PMID 4029719) atıf yapıyor, özet asit artışı olmadığını söylüyor. Atıf alınmadı, cümle UpToDate'te kaldı; **kullanıcı kararı bekliyor**.
 - Kısa bağırsak: loperamid ile kodeinin sinerjik olduğu cümlesinin atfı King 1982 (PMID 7044361) iki ilacı birbiriyle karşılaştırıyor, birlikte vermiyor. Atıf alınmadı.
