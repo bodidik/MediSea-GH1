@@ -131,3 +131,26 @@ Metin değiştirilmedi. Karşılaştırma özgün yayınların PubMed özetiyle 
 | Oküler kandidiyazis | Göz lezyonu yaklaşık %2 (UpToDate'in aktarımı, Oude Lashof 2011) | Göz tutulumu 370 hastanın 60'ında (%16); endoftalmi %1,6 | UpToDate — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Ektopik ACTH | Öncül (prekürsör) ölçümünün ektopik kaynağı gösterdiği kanıtlanmamış (Williams) | Oliver 2003: tanıda yararlı, petrozal örneklemeyle karşılaştırılabilir | Williams — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Ektopik ACTH | Açıklama: alternatif promotor ve uzun POMC transkriptleri | Clark 1989: bu tek başına yeterli açıklama değil | Williams — **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+
+## Yüzbaşı sayfaları (24 Ara 2026)
+
+Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açıkça gösterdiği çelişki sayfada düzeltildi; özetin çözmediği doz, eşik ve oran değişmedi.
+
+### Düzeltilenler
+
+| sayfa | önceki bilgi | özgün yayının özeti | durum |
+|---|---|---|---|
+| Hipofiz adenomları | Rezeksiyondan sonra hastaların yaklaşık %30'unda 37 yıla kadar kalıntı ya da büyüme (UpToDate'in aktarımı) | Tampourlou 2017: yalnız *yeniden büyümüş* 237 adenom; 5 yılda ikinci büyüme %35,3; izlem 0,4–37,7 yıl | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hipofiz hastalıkları klinik kılavuz | Rathke kistleri adenom dışı lezyonların %40'ına kadarı | Famini 2011 (MR serisi): %19. Valassi 2010 (cerrahi seri): %42 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Adrenal yetmezlik tanı | Otoimmün yetmezlikte başka otoimmün hastalık %50–65 | Zelissen 1995: %47. Erichsen 2009: %66 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Gebelikte hipertiroidi | Karbimazol %40 daha yüksek doz gerektirir; 10 ve 20 mg, 6 ve 15 mg metimazole denk | Jansson 1983: mol olarak eşdeğer; 15 mg karbimazol = 9,2 mg metimazol (oran yaklaşık 1,6) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+
+### Özetin çözmediği, değiştirilmeyen bilgiler
+
+- Hipofiz adenomları: çap 3 cm üstünde tam çıkarım %70; Knosp 3–4'te mikroskobik %40, endoskopik %60. Little 2020 özeti yalnız genel oranları verir (%80,0 ve %83,7).
+- Santral adrenal yetmezlik: yeni ya da kısmi eksiklikte uyarılmış kortizolde 23 mcg/dL üstü. Javorsky 2021 özeti bu eşiği anmaz, 30. dakika için yeni yöntemlerde 14,5–14,8 µg/dL verir.
+- Santral adrenal yetmezlik: sabah kortizolü 3,6 mcg/dL altında %99,2 özgüllük. Struja 2017 özeti aynı sınırda (100 nmol/L) pozitif öngörü değerini %93,2 verir; bağdaşıyor, özgüllüğün kendisi özette yok.
+- Adrenal kriz: yetmezlik türüne göre medyan kriz sayıları (Li 2021) özette yok.
+- Gebelikte hipertiroidi: Casey'nin 433 kadınlık verisi TEMD'den; 3,9 ve 2,2 olasılık oranları özetlerde görünmüyor.
+- Riedel tiroiditi: Zala 2020 (tedavi oranları, 171 hasta), Beahrs 1957 (%25 adenom), Fatourechi 2011 (21 hastanın 18'i) sayıları özetlerde yok.
+- Subklinik tiroid hastalıkları: Collet 2012 alt grup oranları, Sawin (%28, 16, 11) ve Díez (%57) özetlerde görünmüyor.
