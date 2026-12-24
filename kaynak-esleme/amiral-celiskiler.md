@@ -151,6 +151,7 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | KBH'de diyet | KoGES: en yüksek protein alımında böbrek işlevi kaybı 3,5 kat (Mafra 2025) | Jhee 2020: 3,48 kat olan *hiperfiltrasyon* riski; hızlı eGFR düşüşü riski 1,32 kat | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | KBH'de diyet | Meyve-sebzeyi günde 2 kezden az yiyenlerde son dönem böbrek hastalığı riski %41 yüksek (Wathanavasin 2024) | Banerjee 2021: 1,45 (1,24–1,68), yani %45 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Akut böbrek hasarı | RIFLE-F hastalarının hastane ölümü ABH olmayanların beş katından fazla (KDIGO 2012 aktarımı) | Hoste 2006: %26,3 ve %5,5 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Nöropatik ağrıda koadjuvan tedavi | KKPN gabapentin çalışması 3 hafta (kitap bölümü 10) | Rao 2007 (PMID 17853395): her tedavi dönemi 6 hafta, arada 2 hafta arınma | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özetin çözmediği, değiştirilmeyen bilgiler
 
@@ -171,3 +172,6 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - KBH'de diyet: NHS alt grubu sayfada eGFR 50–88, Knight 2003 özetinde 55–80; 10 g süt dışı hayvansal protein başına 1,2 mL/dk değeri özette yok. Lew 2017 özeti kırmızı et yerine başka protein için en çok %62,4 azalma veriyor; soya ve baklagil için %50,4 özette yok.
 - KBH'de diyet: Avesani 2023 PDF'i klasörlerde yok; ona dayanan 11 atıf değişmedi.
 - Akut böbrek hasarı: KDIGO 2012 PDF'i klasörlerde yok. Adı geçen 22 çalışma PubMed'de bulundu. Joannidis 2009'un %9 ve %26,9 kaçırma oranları ile Hoste 2006'nın %14 KRT oranı özetlerde yok. "Normal SCr'li 75 yoğun bakım hastası" ve "%6–35 arka plan dalgalanması" cümlelerinin özgün yayını kesin bulunamadı, atıfsız kaldı.
+- Opioid rotasyonu (2025 uzlaşısı, ilkeler): MASCC 2025 dönüşüm nedenlerini (%39, %24, %16, %11, %9) Kloke 2000'e bağlıyor; o özette nedenler başka (yetersiz analjezi %43, yan etki %20). Atıf, listede hemen önce gelen de Stoutz 1995'e bağlandı.
+- Opioid toleransı: Ribeiro 2026 genetik ve epigenetik cümlesine TLR4 yayınlarını (47, 48), HDAC cümlesine endometrium ve over kanseri çalışmasını (51) gösteriyor; konuyla ilgisiz oldukları için alınmadı, cümlede Ribeiro 2026 kaldı.
+- Metadon ve metadona geçiş tablosu (<60, 60–199, ≥200 mg): UpToDate'in dayandığı uzman paneli McPherson 2019; doz basamakları özette yok, tam metin istenecek.
