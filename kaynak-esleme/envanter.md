@@ -1181,7 +1181,7 @@ Sütunlar: U/K/M = UpToDate/kitap/makale sayısı; PDF = bulundu/şüpheli/bulun
 - [bulunamadı] Rinaldi I, Winston K. Chronic Myeloid Leukemia, from Pathophysiology to Treatment-Free Remission: A Narrative Literature Review. J Blood Med 2023;14:261-277 — ortak: kml
 - [şüpheli] Rizwan ZM, Gavrilović S. Pain management in the intensive care unit and emergency department. In: Pain Management in Palliative Care for Patients With Cancer. Elsevier; 2026. s. 465-471 — palyatif/coklu-analjezik-sonrasi-ajan-geri-cekme
 - [şüpheli] Roberts LE, Williams CEC, Oni L, Barratt J, Selvaskandan H. IgA Nephropathy: Emerging Mechanisms of Disease. Indian J Nephrol 2024;34(4):297-309 — ortak: iga-nefropatisi
-- [bulunamadı] Robertson RP, ed. DeGroot's Endocrinology: Basic Science and Clinical Practice. 8. baskı. Elsevier; 2022. Bölümler: Graves' Disease; Graves' Orbitopathy — ortak: hipertiroidi
+- [kullanıcı bildirdi] Robertson RP, ed. DeGroot's Endocrinology: Basic Science and Clinical Practice. 8. baskı. Elsevier; 2023. Bölümler: Graves' Disease; Graves' Orbitopathy — ortak: hipertiroidi
 - [bulunamadı] Rocco MV, Moossavi S. Hemodialysis. CURRENT Diagnosis & Treatment: Nephrology & Hypertension, 2. baskı, Bölüm 49. McGraw Hill — nefroloji/diyaliz-tedavisi
 - [bulunamadı] Romano M, Piskin D, Kul Cinar O, Sag E. Familial Mediterranean Fever; Recent Advances, Future Prospectives. Diagnostics (Basel) 2025;15(7):813 — ortak: fmf
 - [bulunamadı] Rossing P, Anker SD, Filippatos G, ve ark. Finerenone in Patients With Chronic Kidney Disease and Type 2 Diabetes by Sodium–Glucose Cotransporter 2 Inhibitor Treatment: The FIDELITY Analysis. Diabetes Care 2022;45(12):2991-2998 — nefroloji/finerenon-sglt2-inhibitoru-birlikteligi
