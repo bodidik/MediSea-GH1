@@ -147,6 +147,10 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | Statin miyopatisi ve SAMS | SLCO1B1 varyantı miyopati olgularının küçük bir kısmını açıklar (AHA bildirgesi) | Link 2008 (SEARCH): simvastatin 80 mg ile olguların %60'tan fazlası C varyantına bağlanabilir | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Statin miyopatisi ve SAMS | Başlangıç ve düzelme süreleri 44 olguluk seriden | Hansen 2005: 45 hasta | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Statin miyopatisi ve SAMS | 58.390 kişilik risk puanı daha hafif miyonekrozu öngörmedi | Hopewell 2020: puan *öteki kas yakınmalarıyla* ilişkisizdi (15.208 olgu) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| SGLT2 inhibitörleri: ileri KBH ve diyaliz | TriNetX G5 kohortu: diyaliz riski HR 0,54, kalp yetersizliği 0,81, MI 0,70 (Duni 2026) | Anuforo 2025: son dönem böbrek hastalığı HR 0,60, kalp yetersizliği 0,73, MI 0,65, ölüm 0,65 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| KBH'de diyet | KoGES: en yüksek protein alımında böbrek işlevi kaybı 3,5 kat (Mafra 2025) | Jhee 2020: 3,48 kat olan *hiperfiltrasyon* riski; hızlı eGFR düşüşü riski 1,32 kat | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| KBH'de diyet | Meyve-sebzeyi günde 2 kezden az yiyenlerde son dönem böbrek hastalığı riski %41 yüksek (Wathanavasin 2024) | Banerjee 2021: 1,45 (1,24–1,68), yani %45 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Akut böbrek hasarı | RIFLE-F hastalarının hastane ölümü ABH olmayanların beş katından fazla (KDIGO 2012 aktarımı) | Hoste 2006: %26,3 ve %5,5 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özetin çözmediği, değiştirilmeyen bilgiler
 
@@ -161,3 +165,9 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Düşük LDL-C hedefleri: LDL-C 77 mg/dL altında başlayanlarda 1 mmol/L başına %21 azalma. ACC/AHA bunu Baigent 2010'a bağlıyor; özet genel oranı %22 verir.
 - PCSK9 inhibitörleri: ORION-10 ve 11 havuzunda statin intoleransında %45,8 düşüş yalnız kongre özetinde (McQuillan 2023, Heart Lung Circ 32:S299); PubMed kaydı yok, atıf ACC/AHA olarak kaldı.
 - Statin karşılaştırması: rosuvastatin 80 mg'ın %1 miyopati riski FDA inceleme belgesine dayanıyor; atıf AHA 2019 olarak kaldı.
+- SGLT2 inhibitörleri: Duni 2026, 10 çalışmalık meta-analizi (70.361 kişi) Neuen 2019'a bağlıyor; o yayında 4 çalışma ve 38.723 kişi var. Anlatılan çalışma Neuen 2026 (JAMA); atıf ona verildi. G4 diyabetli alt grubunun HR 0,66 değeri özette yok.
+- SGLT2 inhibitörleri: 9 çalışma ve 62.329 kişilik kalp yetersizliği meta-analizi için Duni'nin gösterdiği yayın (Maddaloni 2023) 13 çalışma ve 90.402 kişi veriyor. Özgün çalışma bulunamadı, atıf Duni 2026 olarak kaldı.
+- SGLT2 inhibitörleri: Huang 2025 özeti HR 0,59 (GA 0,59–0,74) yazıyor, sayfa 0,61 (0,47–0,77). Özetin kendi aralığı tutarsız; tam metin gerek. Heerspink 2021'in diyaliz sonrası ölüm hızları ve Perrin 2024'ün eGFR eğimleri özette yok.
+- KBH'de diyet: NHS alt grubu sayfada eGFR 50–88, Knight 2003 özetinde 55–80; 10 g süt dışı hayvansal protein başına 1,2 mL/dk değeri özette yok. Lew 2017 özeti kırmızı et yerine başka protein için en çok %62,4 azalma veriyor; soya ve baklagil için %50,4 özette yok.
+- KBH'de diyet: Avesani 2023 PDF'i klasörlerde yok; ona dayanan 11 atıf değişmedi.
+- Akut böbrek hasarı: KDIGO 2012 PDF'i klasörlerde yok. Adı geçen 22 çalışma PubMed'de bulundu. Joannidis 2009'un %9 ve %26,9 kaçırma oranları ile Hoste 2006'nın %14 KRT oranı özetlerde yok. "Normal SCr'li 75 yoğun bakım hastası" ve "%6–35 arka plan dalgalanması" cümlelerinin özgün yayını kesin bulunamadı, atıfsız kaldı.
