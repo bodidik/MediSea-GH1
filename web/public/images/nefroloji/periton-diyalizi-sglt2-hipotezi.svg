@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 414" width="640" height="414" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Periton diyalizinde ozmotik gradyan hipotezi ve randomize çalışmanın sonucu</title>
+<desc id="d">Solda kılcal damar, ortada periton zarı, sağda glukozlu diyalizat çizilidir. Su, diyalizattaki glukozun ozmotik çekimiyle kandan diyalizata geçer; buna ultrafiltrasyon denir. Glukoz ters yönde kana geçtikçe gradyan azalır. Hipotez, SGLT2 inhibitörünün glukoz geçişini azaltarak gradyanı koruması ve ultrafiltrasyonu artırmasıdır. Deneysel bulgular tutarsızdır. Çapraz randomize çalışmada empagliflozin 8. haftada günlük ultrafiltrasyonu plaseboya göre değiştirmemiştir: fark eksi 38 mililitre, güven aralığı eksi 120 ile artı 44.</desc>
+<rect width="640" height="414" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Periton diyalizinde SGLT2 inhibitörü: hipotez ve randomize sonuç</text>
+<rect x="20" y="52" width="210" height="190" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<rect x="258" y="52" width="60" height="190" fill="#fde68a" stroke="#b45309"/>
+<rect x="346" y="52" width="274" height="190" rx="10" fill="#e0f2fe" stroke="#0284c7"/>
+<text x="34" y="74" font-size="11.5" font-weight="800" fill="#7f1d1d">kılcal damar (kan)</text>
+<text x="288" y="74" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">periton</text>
+<text x="360" y="74" font-size="11.5" font-weight="800" fill="#075985">glukozlu diyalizat</text>
+<rect x="464" y="94" width="12" height="12" fill="#f59e0b" stroke="#92400e"/>
+<rect x="514" y="106" width="12" height="12" fill="#f59e0b" stroke="#92400e"/>
+<rect x="564" y="92" width="12" height="12" fill="#f59e0b" stroke="#92400e"/>
+<rect x="594" y="122" width="12" height="12" fill="#f59e0b" stroke="#92400e"/>
+<rect x="494" y="210" width="12" height="12" fill="#f59e0b" stroke="#92400e"/>
+<rect x="544" y="216" width="12" height="12" fill="#f59e0b" stroke="#92400e"/>
+<rect x="594" y="200" width="12" height="12" fill="#f59e0b" stroke="#92400e"/>
+<path d="M150 122 L440 122" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#o)"/>
+<text x="34" y="112" font-size="11.5" font-weight="800" fill="#075985">su</text>
+<text x="34" y="130" font-size="11.5" fill="#075985">(ultrafiltrasyon)</text>
+<path d="M440 186 L150 186" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+<text x="452" y="190" font-size="11.5" font-weight="800" fill="#92400e">glukoz</text>
+<text x="34" y="176" font-size="11.5" fill="#92400e">glukoz emilir</text>
+<text x="34" y="206" font-size="11.5" fill="#92400e">→ gradyan azalır</text>
+<path d="M288 262 L288 194" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="264" width="600" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="284" font-size="12.5" font-weight="800" fill="#1e3a8a">Hipotez</text><text x="32" y="303" font-size="11.5" fill="#1e3a8a">SGLT2 inhibitörü glukoz geçişini azaltır → ozmotik gradyan korunur → ultrafiltrasyon artar</text>
+<rect x="20" y="328" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="348" font-size="12.5" font-weight="800" fill="#78350f">Deneysel: tutarsız</text><text x="32" y="367" font-size="11.5" fill="#78350f">üremik kemirgende yalnız SGLT1/2</text><text x="32" y="385" font-size="11.5" fill="#78350f">inhibitörü sotagliflozin etkiliydi</text>
+<rect x="330" y="328" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="348" font-size="12.5" font-weight="800" fill="#7f1d1d">Randomize çapraz çalışma: fark yok</text><text x="342" y="367" font-size="11.5" fill="#7f1d1d">empagliflozin, 8. hafta: −38 mL/gün</text><text x="342" y="385" font-size="11.5" fill="#7f1d1d">(%95 GA −120 ile +44)</text>
+</svg>
