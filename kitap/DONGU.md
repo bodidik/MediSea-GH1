@@ -1697,3 +1697,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 3.2 esas kaynak düzeni
 
 12 maddelik liste 87 esas çalışma + 12 atıfsız kaynağa döndü, kaynakça s.174–177. Dozlar 2016 Endocrine Society kılavuzunun tam metninden kontrol edildi. En önemli düzeltme metirapon testi: 11-deoksikortizol eşiği >200 nmol/L (~7 µg/dL); eski metin 10 kat yüksekti. Ayrıntı `kaynak-esleme/3.2.md` içinde.
+
+## 24 Ara 2026 · Bölüm 3.3 esas kaynak düzeni
+
+11 maddelik liste 84 esas çalışma + 11 atıfsız kaynağa döndü, kaynakça s.192–194. Otopsi oranı, SDHA penetransı, 131I-MIBG ve CVD yanıtları özgün yayına göre düzeltildi; olasılık puanına eksik olan terleme eklendi. Doz basamaklarının özgün kaynağı bulunamadı. Ayrıntı `kaynak-esleme/3.3.md` içinde.
