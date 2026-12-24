@@ -1717,3 +1717,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 6.2 esas kaynak düzeni
 
 8 maddelik liste 299 esas çalışma + 8 atıfsız kaynağa döndü, kaynakça s.380–388. SURMOUNT-3 ve 4, STEP plasebo oranları, OASIS 1, setmelanotid (LEPR ve Bardet-Biedl), kagrilintid, naltrekson/bupropion, Look AHEAD, SOS infarktüs/inme, bant ve tüp midede diyabet gerilemesi ile tutumlu gen cümlesi özgün yayına göre düzeltildi; 13 karşılaştırma satırı eklendi (s.379). Ayrıntı `kaynak-esleme/6.2.md` içinde.
+
+## 24 Ara 2026 · Bölüm 7.1 esas kaynak düzeni
+
+30 maddelik liste 221 esas çalışma + 27 atıfsız kaynağa döndü, kaynakça s.434–441. MEN2A'da ameliyat sonrası hiperparatiroidi tablosu, Ga-68 trivehexinin hedefi, subtotal ameliyattan sonra yineleme, hepatik ven insülini eşiği, oktreotid alan hasta sayısı, çocukta Cushing hastalığı ve timektomiden sonra timus tümörü özgün yayına göre düzeltildi; 15 karşılaştırma satırı eklendi (s.433). Medüller tiroid kanseri eşikleri ATA 2015 tam metniyle karşılaştırıldı. Ayrıntı `kaynak-esleme/7.1.md` içinde.
