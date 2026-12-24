@@ -1693,3 +1693,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 3.1 esas kaynak düzeni
 
 12 maddelik liste 109 esas çalışma + 12 atıfsız kaynağa döndü, kaynakça 4 sayfa (s.159–162). İlaç dozları 2021 uzlaşısının ve LINC 4’ün tam metninden kontrol edildi. En önemli düzeltme osilodrostat: günde 2 kez 2 mg başlanır, en çok günde 2 kez 30 mg. Ayrıntı `kaynak-esleme/3.1.md` içinde.
+
+## 24 Ara 2026 · Bölüm 3.2 esas kaynak düzeni
+
+12 maddelik liste 87 esas çalışma + 12 atıfsız kaynağa döndü, kaynakça s.174–177. Dozlar 2016 Endocrine Society kılavuzunun tam metninden kontrol edildi. En önemli düzeltme metirapon testi: 11-deoksikortizol eşiği >200 nmol/L (~7 µg/dL); eski metin 10 kat yüksekti. Ayrıntı `kaynak-esleme/3.2.md` içinde.
