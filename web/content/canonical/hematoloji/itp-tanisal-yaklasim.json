@@ -2,7 +2,7 @@
   "title": "İmmün Trombositopeni (İTP) Tanısal Yaklaşım ve Değerlendirme",
   "meta": {
     "kaynakca": "itp",
-    "updatedAt": "22 Kas 2026",
+    "updatedAt": "24 Ara 2026",
     "tags": [
       "Hematoloji",
       "İTP",
@@ -14,6 +14,54 @@
     "order": 5,
     "nisan": "tegmen",
     "kaynaklar": [
+      {
+        "ad": "Chiao EY, Engels EA, Kramer JR, et al. Risk of immune thrombocytopenic purpura and autoimmune hemolytic anemia among 120 908 US veterans with hepatitis C virus infection. Arch Intern Med 2009;169(4):357–363",
+        "yil": 2009,
+        "url": "https://doi.org/10.1001/archinternmed.2008.576",
+        "tur": "makale"
+      },
+      {
+        "ad": "DiMaggio D, Anderson A, Bussel JB. Cytomegalovirus can make immune thrombocytopenic purpura refractory. Br J Haematol 2009;146(1):104–112",
+        "yil": 2009,
+        "url": "https://doi.org/10.1111/j.1365-2141.2009.07714.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Jubelirer SJ, Harpold R. The role of the bone marrow examination in the diagnosis of immune thrombocytopenic purpura: case series and literature review. Clin Appl Thromb Hemost 2002;8(1):73–76",
+        "yil": 2002,
+        "url": "https://doi.org/10.1177/107602960200800110",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mahabir VK, Ross C, Popovic S, et al. A blinded study of bone marrow examinations in patients with primary immune thrombocytopenia. Eur J Haematol 2013;90(2):121–126",
+        "yil": 2013,
+        "url": "https://doi.org/10.1111/ejh.12041",
+        "tur": "makale"
+      },
+      {
+        "ad": "Neunert C, Lim W, Crowther M, et al. The American Society of Hematology 2011 evidence-based practice guideline for immune thrombocytopenia. Blood 2011;117(16):4190–4207",
+        "yil": 2011,
+        "url": "https://doi.org/10.1182/blood-2010-08-302984",
+        "tur": "makale"
+      },
+      {
+        "ad": "Vrbensky JR, Moore JE, Arnold DM, et al. The sensitivity and specificity of platelet autoantibody testing in immune thrombocytopenia: a systematic review and meta-analysis of a diagnostic test. J Thromb Haemost 2019;17(5):787–794",
+        "yil": 2019,
+        "url": "https://doi.org/10.1111/jth.14419",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wright JF, Blanchette VS, Wang H, et al. Characterization of platelet-reactive antibodies in children with varicella-associated acute immune thrombocytopenic purpura (ITP). Br J Haematol 1996;95(1):145–152",
+        "yil": 1996,
+        "url": "https://doi.org/10.1046/j.1365-2141.1996.d01-1872.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Zhang W, Nardi MA, Borkowsky W, et al. Role of molecular mimicry of hepatitis C virus protein with platelet GPIIIa in hepatitis C-related immunologic thrombocytopenia. Blood 2009;113(17):4086–4093",
+        "yil": 2009,
+        "url": "https://doi.org/10.1182/blood-2008-09-181073",
+        "tur": "makale"
+      },
       {
         "ad": "Arnold DM, Cuker A. Immune thrombocytopenia (ITP) in adults: Clinical manifestations and diagnosis. UpToDate; son güncelleme 16 Haz 2026",
         "yil": 2026,
@@ -59,11 +107,11 @@
     },
     {
       "heading": "4. Kemik İliği ve Antikor Testi",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Kemik iliği</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li>Eskiden &gt;60 yaşta MDS'yi dışlamak için rutin yapılıyordu; <strong>artık önerilmiyor</strong>: yaşlı İTP hastalarının uzun izleminde MDS sıklığı artmadı ve körleştirilmiş bir çalışmada kemik iliği İTP'yi kontrollerden ayıramadı.</li><li>Endikasyonlar: açıklanamayan başka sitopeni (anemi, lökopeni), yaymada displazi, beklenmeyen hematolojik bulgu, başka neden kuşkusu; <strong>tedaviye yanıtsızlık</strong> (MDS ya da edinsel amegakaryositik trombositopeni).</li><li>İTP'de tipik görünüm: normal hücresellik, normal ya da artmış megakaryosit; bazı hastalarda daha genç, daha az poliploid megakaryositlere kayma.</li><li>Yaşlıda MDS'yi dışlamak için yapılacaksa sitogenetik ve yeni kuşak dizileme birlikte; lenfoma kuşkusunda akım sitometrisi ve biyopsi (Crickx).</li></ul></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Trombosit antikoru testi</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>Hastaların yaklaşık <strong>yarısında</strong> trombosit antikoru gösterilemez (duyarlılık düşük) ve sonuç klinik gidişle ilişkili değil; tanı ve yönetimde <strong>önerilmez</strong> (UpToDate).</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Kemik iliği</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li>Eskiden &gt;60 yaşta MDS'yi dışlamak için rutin yapılıyordu; <strong>artık önerilmiyor</strong>: yaşlı İTP hastalarının uzun izleminde MDS sıklığı artmadı Neunert 2011; Jubelirer 2002; Mahabir 2013 ve körleştirilmiş bir çalışmada kemik iliği İTP'yi kontrollerden ayıramadı Mahabir 2013.</li><li>Endikasyonlar: açıklanamayan başka sitopeni (anemi, lökopeni), yaymada displazi, beklenmeyen hematolojik bulgu, başka neden kuşkusu; <strong>tedaviye yanıtsızlık</strong> (MDS ya da edinsel amegakaryositik trombositopeni).</li><li>İTP'de tipik görünüm: normal hücresellik, normal ya da artmış megakaryosit; bazı hastalarda daha genç, daha az poliploid megakaryositlere kayma.</li><li>Yaşlıda MDS'yi dışlamak için yapılacaksa sitogenetik ve yeni kuşak dizileme birlikte; lenfoma kuşkusunda akım sitometrisi ve biyopsi (Crickx).</li></ul></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Trombosit antikoru testi</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>Hastaların yaklaşık <strong>yarısında</strong> trombosit antikoru gösterilemez (duyarlılık düşük) Vrbensky 2019 ve sonuç klinik gidişle ilişkili değil; tanı ve yönetimde <strong>önerilmez</strong> (UpToDate).</li></ul></div>"
     },
     {
       "heading": "5. İkincil İTP ve Ayırıcı Tanı",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"İkincil İTP nedenleri\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Grup</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Örnekler (UpToDate)</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Edinsel otoimmün</td><td class=\"border border-slate-200 p-2 align-top\">Antifosfolipid sendromu, Evans sendromu, inflamatuvar barsak hastalığı, romatoid artrit, SLE</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İmmün yetmezlik / düzensizlik</td><td class=\"border border-slate-200 p-2 align-top\">Yaygın değişken immün yetmezlik, APDS, ALPS, selektif IgA eksikliği</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Malignite</td><td class=\"border border-slate-200 p-2 align-top\">KLL ve düşük dereceli lenfoproliferatif hastalıklar (özellikle pürin analoğu alanlar)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Enfeksiyon</td><td class=\"border border-slate-200 p-2 align-top\">HIV, hepatit C, CMV, varisella-zoster, <em>H. pylori</em>, COVID-19</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer</td><td class=\"border border-slate-200 p-2 align-top\">KMR aşısı, hematopoietik kök hücre nakli; ilaca bağlı immün trombositopeni ayrı değerlendirilir</td></tr></tbody></table></div>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"İkincil İTP nedenleri\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Grup</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Örnekler (UpToDate)</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Edinsel otoimmün</td><td class=\"border border-slate-200 p-2 align-top\">Antifosfolipid sendromu, Evans sendromu, inflamatuvar barsak hastalığı, romatoid artrit, SLE</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İmmün yetmezlik / düzensizlik</td><td class=\"border border-slate-200 p-2 align-top\">Yaygın değişken immün yetmezlik, APDS, ALPS, selektif IgA eksikliği</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Malignite</td><td class=\"border border-slate-200 p-2 align-top\">KLL ve düşük dereceli lenfoproliferatif hastalıklar (özellikle pürin analoğu alanlar)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Enfeksiyon</td><td class=\"border border-slate-200 p-2 align-top\">HIV, hepatit C, CMV, varisella-zoster, DiMaggio 2009; Wright 1996; Chiao 2009; Zhang 2009 <em>H. pylori</em>, COVID-19</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Diğer</td><td class=\"border border-slate-200 p-2 align-top\">KMR aşısı, hematopoietik kök hücre nakli; ilaca bağlı immün trombositopeni ayrı değerlendirilir</td></tr></tbody></table></div>"
     },
     {
       "heading": "Çalışma Tablosu",
@@ -71,7 +119,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-rose-900 space-y-1.5 list-disc pl-4\"><li><strong>\"Retikülosit, kantitatif Ig, kan grubu ve viral seroloji mutlaka istenmeli\"</strong> deniyordu; UpToDate herkese yalnız yayma ile HIV ve HCV'yi önerir, immünoglobulin seçilmiş hastada (özellikle gençte).</li><li><strong>HBV herkese</strong> değil: rituksimab alacak hastada ve IVIG'den önce.</li><li><strong>\"İmmatür trombosit fraksiyonu (IPF) periferik yıkımı doğrular\"</strong> okunan kaynaklarda yok; çıkarıldı. Liu 2023 İTP'de mutlak retiküle trombosit sayısının <em>azaldığını</em> (yetersiz yapım) yazar.</li><li><strong>\"Splenektomi öncesi NGS\"</strong> yerine: kalıtsal trombositopeni kuşkusunda genetik test; yaşlıda kemik iliği yapılıyorsa NGS.</li><li>Antikorun <strong>\"%40–50'sinde\"</strong> saptanmaması UpToDate'te \"yaklaşık %50\".</li></ul></div>"
+      "html": "<div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-rose-900 space-y-1.5 list-disc pl-4\"><li><strong>\"Retikülosit, kantitatif Ig, kan grubu ve viral seroloji mutlaka istenmeli\"</strong> deniyordu; UpToDate herkese yalnız yayma ile HIV ve HCV'yi önerir, immünoglobulin seçilmiş hastada (özellikle gençte).</li><li><strong>HBV herkese</strong> değil: rituksimab alacak hastada ve IVIG'den önce.</li><li><strong>\"İmmatür trombosit fraksiyonu (IPF) periferik yıkımı doğrular\"</strong> okunan kaynaklarda yok; çıkarıldı. Liu 2023 İTP'de mutlak retiküle trombosit sayısının <em>azaldığını</em> (yetersiz yapım) yazar.</li><li><strong>\"Splenektomi öncesi NGS\"</strong> yerine: kalıtsal trombositopeni kuşkusunda genetik test; yaşlıda kemik iliği yapılıyorsa NGS.</li><li>Antikorun <strong>\"%40–50'sinde\"</strong> saptanmaması UpToDate'te \"yaklaşık %50\".</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Crickx 2023 adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
