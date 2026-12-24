@@ -144,6 +144,9 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | Hipofiz hastalıkları klinik kılavuz | Rathke kistleri adenom dışı lezyonların %40'ına kadarı | Famini 2011 (MR serisi): %19. Valassi 2010 (cerrahi seri): %42 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Adrenal yetmezlik tanı | Otoimmün yetmezlikte başka otoimmün hastalık %50–65 | Zelissen 1995: %47. Erichsen 2009: %66 | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Gebelikte hipertiroidi | Karbimazol %40 daha yüksek doz gerektirir; 10 ve 20 mg, 6 ve 15 mg metimazole denk | Jansson 1983: mol olarak eşdeğer; 15 mg karbimazol = 9,2 mg metimazol (oran yaklaşık 1,6) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Statin miyopatisi ve SAMS | SLCO1B1 varyantı miyopati olgularının küçük bir kısmını açıklar (AHA bildirgesi) | Link 2008 (SEARCH): simvastatin 80 mg ile olguların %60'tan fazlası C varyantına bağlanabilir | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Statin miyopatisi ve SAMS | Başlangıç ve düzelme süreleri 44 olguluk seriden | Hansen 2005: 45 hasta | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Statin miyopatisi ve SAMS | 58.390 kişilik risk puanı daha hafif miyonekrozu öngörmedi | Hopewell 2020: puan *öteki kas yakınmalarıyla* ilişkisizdi (15.208 olgu) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özetin çözmediği, değiştirilmeyen bilgiler
 
@@ -154,3 +157,7 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Gebelikte hipertiroidi: Casey'nin 433 kadınlık verisi TEMD'den; 3,9 ve 2,2 olasılık oranları özetlerde görünmüyor.
 - Riedel tiroiditi: Zala 2020 (tedavi oranları, 171 hasta), Beahrs 1957 (%25 adenom), Fatourechi 2011 (21 hastanın 18'i) sayıları özetlerde yok.
 - Subklinik tiroid hastalıkları: Collet 2012 alt grup oranları, Sawin (%28, 16, 11) ve Díez (%57) özetlerde görünmüyor.
+- Statin miyopatisi: USAGE'de bırakanların üçte birinin hekime danışmaması (Cohen 2012), Hansen 2005'in %58 ve %93 düzelme oranları ve Taylor 2017'nin %91 negatif öngörü değeri özetlerde yok.
+- Düşük LDL-C hedefleri: LDL-C 77 mg/dL altında başlayanlarda 1 mmol/L başına %21 azalma. ACC/AHA bunu Baigent 2010'a bağlıyor; özet genel oranı %22 verir.
+- PCSK9 inhibitörleri: ORION-10 ve 11 havuzunda statin intoleransında %45,8 düşüş yalnız kongre özetinde (McQuillan 2023, Heart Lung Circ 32:S299); PubMed kaydı yok, atıf ACC/AHA olarak kaldı.
+- Statin karşılaştırması: rosuvastatin 80 mg'ın %1 miyopati riski FDA inceleme belgesine dayanıyor; atıf AHA 2019 olarak kaldı.

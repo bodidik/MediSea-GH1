@@ -3,7 +3,7 @@
   "meta": {
     "nisan": "yuzbasi",
     "kaynakca": "lipidoloji",
-    "updatedAt": "29 Kas 2026",
+    "updatedAt": "24 Ara 2026",
     "tags": [
       "Lipidoloji",
       "Farmakoloji",
@@ -16,6 +16,24 @@
     "parent": "lipidoloji-tedavi-ana",
     "order": 36,
     "kaynaklar": [
+      {
+        "ad": "Nissen SE, Lincoff AM, Brennan D, et al. Bempedoic Acid and Cardiovascular Outcomes in Statin-Intolerant Patients. N Engl J Med 2023;388(15):1353–1364",
+        "yil": 2023,
+        "url": "https://doi.org/10.1056/NEJMoa2215024",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nissen SE, Menon V, Nicholls SJ, et al. Bempedoic Acid for Primary Prevention of Cardiovascular Events in Statin-Intolerant Patients. JAMA 2023;330(2):131–140",
+        "yil": 2023,
+        "url": "https://doi.org/10.1001/jama.2023.9696",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ray KK, Nicholls SJ, Li N, et al. Efficacy and safety of bempedoic acid among patients with and without diabetes: prespecified analysis of the CLEAR Outcomes randomised trial. Lancet Diabetes Endocrinol 2024;12(1):19–28",
+        "yil": 2024,
+        "url": "https://doi.org/10.1016/S2213-8587(23)00316-9",
+        "tur": "makale"
+      },
       {
         "ad": "Blumenthal RS, Morris PB, ve ark. 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia. J Am Coll Cardiol 2026",
         "yil": 2026,
@@ -44,7 +62,7 @@
   "sections": [
     {
       "heading": "Genel Bakış",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bempedoik asit karaciğerde ATP sitrat liyazı (ACLY) inhibe eder; böylece kolesterol sentez yolunda HMG-KoA redüktazın yukarısında kolesterol yapımı azalır ve hepatosit yüzeyinde LDL reseptörü artar (ACC/AHA 2026). ACLY sitrat ve koenzim A'yı oksaloasetat ve asetil-KoA'ya çevirir; asetil-KoA kolesterol sentezinin öncülüdür (Williams 15).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">İlaç bir ön ilaçtır ve başlıca karaciğerde bulunan çok uzun zincirli açil-KoA sentetaz ile etkinleşir (ACC/AHA 2026). Etkinleştirici enzimin iskelet kasında az bulunmasının kas yakınmalarının seyrek olmasını açıkladığı öne sürülür; CLEAR Outcomes'ta yeni miyalji ya da kas güçsüzlüğü plaseboyla benzerdi (ACC/AHA 2026). İlaç sınıflarının bütünü <a href=\"/topics/kardiyoloji/lipidoloji-tedavi-ana\" class=\"text-sky-700 underline font-semibold\">Klinik Lipidoloji Tedavi</a>, statin intoleransı <a href=\"/topics/kardiyoloji/lipidoloji-statin-miyopatisi-sams\" class=\"text-sky-700 underline font-semibold\">Statin Miyopatisi ve SAMS</a>, ezetimible birleşimin kanıtı <a href=\"/topics/kardiyoloji/bempedoik-ezetimib-mace\" class=\"text-sky-700 underline font-semibold\">Bempedoik asit + ezetimib</a> sayfalarındadır.</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bempedoik asit karaciğerde ATP sitrat liyazı (ACLY) inhibe eder; böylece kolesterol sentez yolunda HMG-KoA redüktazın yukarısında kolesterol yapımı azalır ve hepatosit yüzeyinde LDL reseptörü artar (ACC/AHA 2026). ACLY sitrat ve koenzim A'yı oksaloasetat ve asetil-KoA'ya çevirir; asetil-KoA kolesterol sentezinin öncülüdür (Williams 15).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">İlaç bir ön ilaçtır ve başlıca karaciğerde bulunan çok uzun zincirli açil-KoA sentetaz ile etkinleşir (ACC/AHA 2026). Etkinleştirici enzimin iskelet kasında az bulunmasının kas yakınmalarının seyrek olmasını açıkladığı öne sürülür; CLEAR Outcomes'ta yeni miyalji ya da kas güçsüzlüğü plaseboyla benzerdi (Nissen 2023, N Engl J Med). İlaç sınıflarının bütünü <a href=\"/topics/kardiyoloji/lipidoloji-tedavi-ana\" class=\"text-sky-700 underline font-semibold\">Klinik Lipidoloji Tedavi</a>, statin intoleransı <a href=\"/topics/kardiyoloji/lipidoloji-statin-miyopatisi-sams\" class=\"text-sky-700 underline font-semibold\">Statin Miyopatisi ve SAMS</a>, ezetimible birleşimin kanıtı <a href=\"/topics/kardiyoloji/bempedoik-ezetimib-mace\" class=\"text-sky-700 underline font-semibold\">Bempedoik asit + ezetimib</a> sayfalarındadır.</p>"
     },
     {
       "heading": "1. Ne Kadar Düşürür?",
@@ -52,7 +70,7 @@
     },
     {
       "heading": "2. CLEAR Outcomes",
-      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li>13.970 hasta: statini yan etki yüzünden alamayan ya da başlangıç dozunun üstünde almak istemeyen, ASCVD'si olan ya da yüksek riskli, LDL-C ≥70 mg/dL. Bempedoik asit 180 mg ile plasebo, ortanca 40,6 ay (ACC/AHA 2026; UpToDate (Pignone, Cannon)).</li><li>Dört bileşenli birincil sonlanımda (KV ölüm, ölümcül olmayan inme, ölümcül olmayan MI, koroner revaskülarizasyon) göreli azalma %13; plasebo kolunda ≥3 yılda olay oranı %13'ün üstündeyken mutlak azalma %1,6. hsCRP de düştü (ACC/AHA 2026).</li><li><strong>Primer koruma alt grubu (4206 hasta):</strong> birincil sonlanım %5,3'e karşı %7,6 (HR 0,70; %95 GA 0,55–0,89); mutlak azalma %2,3. KV ölüm, ölümcül olmayan inme ya da MI %4,0'a karşı %6,4; ölümcül ya da ölümcül olmayan MI %1,4'e karşı %2,2; KV ölüm %1,8'e karşı %3,1 (UpToDate (Pignone, Cannon); ACC/AHA 2026). Bu alt grup yüksek risk ölçütleriyle seçilmişti: 10 yıllık Reynolds riski &gt;%30, SCORE &gt;%7,5, CAC &gt;400 AU ya da 65 yaş üstü kadın / 60 yaş üstü erkekte diyabet; hastaların %65–67'si diyabetliydi (ACC/AHA 2026).</li><li>Diyabetli hastalarda (primer ya da sekonder) MACE'te göreli azalma %17'ydi (ACC/AHA 2026).</li><li>Bempedoik asit çalışmada çoğunlukla tek başına kullanıldı; orta ya da yüksek yoğunluklu statinle birlikte alan çok azdı (ACC/AHA 2026). Standart statin tedavisiyle birleşimi sınayan sonlanım çalışması yoktur; ACC/AHA bu yüzden ASCVD'de bempedoik aside COR 2a verir (ACC/AHA 2026).</li></ul>"
+      "html": "<ul class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700 space-y-1.5 list-disc pl-5\"><li>13.970 hasta: statini yan etki yüzünden alamayan ya da başlangıç dozunun üstünde almak istemeyen, ASCVD'si olan ya da yüksek riskli, LDL-C ≥70 mg/dL. Bempedoik asit 180 mg ile plasebo, ortanca 40,6 ay (Nissen 2023, N Engl J Med).</li><li>Dört bileşenli birincil sonlanımda (KV ölüm, ölümcül olmayan inme, ölümcül olmayan MI, koroner revaskülarizasyon) göreli azalma %13; plasebo kolunda ≥3 yılda olay oranı %13'ün üstündeyken mutlak azalma %1,6. hsCRP de düştü (Nissen 2023, N Engl J Med; ACC/AHA 2026).</li><li><strong>Primer koruma alt grubu (4206 hasta):</strong> birincil sonlanım %5,3'e karşı %7,6 (HR 0,70; %95 GA 0,55–0,89); mutlak azalma %2,3. KV ölüm, ölümcül olmayan inme ya da MI %4,0'a karşı %6,4; ölümcül ya da ölümcül olmayan MI %1,4'e karşı %2,2; KV ölüm %1,8'e karşı %3,1 (Nissen 2023, JAMA). Bu alt grup yüksek risk ölçütleriyle seçilmişti: 10 yıllık Reynolds riski &gt;%30, SCORE &gt;%7,5, CAC &gt;400 AU ya da 65 yaş üstü kadın / 60 yaş üstü erkekte diyabet; hastaların %65–67'si diyabetliydi (Nissen 2023, JAMA; ACC/AHA 2026).</li><li>Diyabetli hastalarda (primer ya da sekonder) MACE'te göreli azalma %17'ydi (Ray 2024).</li><li>Bempedoik asit çalışmada çoğunlukla tek başına kullanıldı; orta ya da yüksek yoğunluklu statinle birlikte alan çok azdı (Nissen 2023, N Engl J Med; ACC/AHA 2026). Standart statin tedavisiyle birleşimi sınayan sonlanım çalışması yoktur; ACC/AHA bu yüzden ASCVD'de bempedoik aside COR 2a verir (ACC/AHA 2026).</li></ul>"
     },
     {
       "heading": "3. Kime? (ACC/AHA 2026)",
@@ -72,7 +90,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>\"ACSVL1 yalnız karaciğerde bulunur; kasta aktive edici enzim yoktur\":</strong> ACC/AHA enzimin \"başlıca karaciğerde\" bulunduğunu yazar. Kas yakınmalarının azlığına yönelik açıklama hipotez diline çevrildi.</li><li><strong>\"Sekonder koruma ... (Sınıf 2a)\" yarım cümlesi:</strong> öneri metni tamamlandı.</li><li><strong>\"Ağır hiperkolesterolemide ezetimib ya da PCSK9 ile kombine eklenmesi önerilir (Sınıf 1)\":</strong> bu turda yalnız homozigot FH önerisi (COR 2a) sınandı; ağır hiperkolesterolemi satırı çıkarıldı.</li><li><strong>\"OAT2 aracılığıyla ürik asit klerensini azaltır\":</strong> mekanizma kaynaklarımızda yok; çıkarıldı, yan etki bırakıldı.</li><li><strong>\"Pravastatin ve simvastatin düzeyini artırabilir\":</strong> UpToDate \"bazı statinler için doz sınırı\" der, ilaç adı vermez. Genelleştirildi.</li><li><strong>\"Hafif safra taşı riski\" ve \"gebelik ve laktasyonda kontrendike\":</strong> safra taşı kaynaklarımızda yok; çıkarıldı. ACC/AHA'nın gebelik tablosu PDF çıkarımında satır eşlemesi bozuk okunduğu için gebelikle ilgili cümle bu turda yazılmadı.</li><li><strong>Primer koruma alt grubunda \"KV ölümleri belirgin azalttı\":</strong> sayılar (%1,8'e karşı %3,1) bir alt grup analizine aittir; olduğu gibi verildi.</li></ul></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Kaynakların sınırları</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>Williams'ın bölümü CLEAR Outcomes sonuçlanmadan yazılmış (\"sonlanım çalışması sürüyor\").</li><li>UpToDate tablosundaki tek başına %15–19'luk değer, ACC/AHA'nın statin intoleranslı hastalardaki %21–24'ünden düşüktür; hasta grubu ve kaynak tablolar farklıdır.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>\"ACSVL1 yalnız karaciğerde bulunur; kasta aktive edici enzim yoktur\":</strong> ACC/AHA enzimin \"başlıca karaciğerde\" bulunduğunu yazar. Kas yakınmalarının azlığına yönelik açıklama hipotez diline çevrildi.</li><li><strong>\"Sekonder koruma ... (Sınıf 2a)\" yarım cümlesi:</strong> öneri metni tamamlandı.</li><li><strong>\"Ağır hiperkolesterolemide ezetimib ya da PCSK9 ile kombine eklenmesi önerilir (Sınıf 1)\":</strong> bu turda yalnız homozigot FH önerisi (COR 2a) sınandı; ağır hiperkolesterolemi satırı çıkarıldı.</li><li><strong>\"OAT2 aracılığıyla ürik asit klerensini azaltır\":</strong> mekanizma kaynaklarımızda yok; çıkarıldı, yan etki bırakıldı.</li><li><strong>\"Pravastatin ve simvastatin düzeyini artırabilir\":</strong> UpToDate \"bazı statinler için doz sınırı\" der, ilaç adı vermez. Genelleştirildi.</li><li><strong>\"Hafif safra taşı riski\" ve \"gebelik ve laktasyonda kontrendike\":</strong> safra taşı kaynaklarımızda yok; çıkarıldı. ACC/AHA'nın gebelik tablosu PDF çıkarımında satır eşlemesi bozuk okunduğu için gebelikle ilgili cümle bu turda yazılmadı.</li><li><strong>Primer koruma alt grubunda \"KV ölümleri belirgin azalttı\":</strong> sayılar (%1,8'e karşı %3,1) bir alt grup analizine aittir; olduğu gibi verildi.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. ACC/AHA 2026, UpToDate ve Williams 15 adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Kaynakların sınırları</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>Williams'ın bölümü CLEAR Outcomes sonuçlanmadan yazılmış (\"sonlanım çalışması sürüyor\").</li><li>UpToDate tablosundaki tek başına %15–19'luk değer, ACC/AHA'nın statin intoleranslı hastalardaki %21–24'ünden düşüktür; hasta grubu ve kaynak tablolar farklıdır.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
