@@ -3,7 +3,7 @@
   "meta": {
     "nisan": "tegmen",
     "kaynakca": "pankreas-kanseri",
-    "updatedAt": "8 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Onkoloji",
       "Gastroenteroloji",
@@ -18,6 +18,12 @@
         "ad": "Bekaii-Saab TS, Yaeger R, Spira AI, ve ark. Adagrasib in Advanced Solid Tumors Harboring a KRAS G12C Mutation. J Clin Oncol 2023;41(25):4097-4106",
         "yil": 2023,
         "url": "https://doi.org/10.1200/JCO.23.00434",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rojas LA, Sethna Z, Soares KC, et al. Personalized RNA neoantigen vaccines stimulate T cells in pancreatic cancer. Nature 2023;618(7963):144–150",
+        "yil": 2023,
+        "url": "https://doi.org/10.1038/s41586-023-06063-y",
         "tur": "makale"
       },
       {
@@ -53,7 +59,7 @@
     },
     {
       "heading": "İmmünoterapi",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">PDAC'ın büyük bölümü bağışıklık kontrol noktası inhibitörlerine yanıtsızdır. SITC, GM-CSF ve peptit aşı kombinasyonları, sitokinle uyarılmış NK hücreleri, mezotelin CAR-T, CD40 agonistleri ve SBRT + kontrol noktası denemelerine rağmen yalnızca MSI-H/dMMR (ve TMB-yüksek) hastalık için FDA onayı bulunduğunu bildirir.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• dMMR/MSI-yüksekte pembrolizumab önerilir. ESMO verisi yanıtın sınırlı olduğunu gösterir (22 hasta, ORR %18,2, PFS 2,1 ay).</li><li class=\"bg-slate-50 p-2 rounded\">• POLE/POLD1 varyantı ve ultramutasyonda ICI düşünülebilir (SITC, ruhsat dışı).</li><li class=\"bg-slate-50 p-2 rounded\">• RNA neoantijen aşıları için ayrıntı: <a href=\"/topics/onkoloji/pankreas-kanseri-rna-asilar\" class=\"text-sky-700 underline font-bold\">RNA Aşıları</a>. Klasördeki kaynaklarda bu sınıf için sağkalım verisi yoktur; deneysel kabul edilmelidir.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">PDAC'ın büyük bölümü bağışıklık kontrol noktası inhibitörlerine yanıtsızdır. SITC, GM-CSF ve peptit aşı kombinasyonları, sitokinle uyarılmış NK hücreleri, mezotelin CAR-T, CD40 agonistleri ve SBRT + kontrol noktası denemelerine rağmen yalnızca MSI-H/dMMR (ve TMB-yüksek) hastalık için FDA onayı bulunduğunu bildirir.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• dMMR/MSI-yüksekte pembrolizumab önerilir. ESMO verisi yanıtın sınırlı olduğunu gösterir (22 hasta, ORR %18,2, PFS 2,1 ay).</li><li class=\"bg-slate-50 p-2 rounded\">• POLE/POLD1 varyantı ve ultramutasyonda ICI düşünülebilir (SITC, ruhsat dışı).</li><li class=\"bg-slate-50 p-2 rounded\">• RNA neoantijen aşıları için ayrıntı: <a href=\"/topics/onkoloji/pankreas-kanseri-rna-asilar\" class=\"text-sky-700 underline font-bold\">RNA Aşıları</a>. Eldeki veri 16 hastalık, randomize olmayan faz 1 çalışmadır (Rojas 2023); deneysel kabul edilmelidir.</li></ul></div>"
     },
     {
       "heading": "TTFields",
