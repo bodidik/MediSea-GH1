@@ -229,6 +229,11 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | Nakil sonrası osteoporoz | Pamidronatla kalça kaybı −%5,5 (UpToDate) | Kananen 2005: −%5,1 (kontrolde −%7,8) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Santral hipotiroidi | Beyin hasarlı 60 hastada GH eksikliği 3 hasta (UpToDate) | Marina 2024: GH eksikliği 2 hasta (1 tek başına, 1 hipogonadizmle birlikte) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Tümör lizis sendromu (iki yerde) | 19 çalışma: ürik asit <12 mg/dL ise tek doz 3 mg rasburikaz yeterli | Yu 2017: erişkinde tek 6 mg yeterli; ürik asit <12 mg/dL ise yakın izlemle tek 3 mg düşünülebilir | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Karbapenem dirençli K. pneumoniae | 2017'de CDC'ye gönderilen 4440 CRE (UpToDate) | Woodworth 2018: 4442 CRE | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Lipid tedavisi (dört yerde) | IMPROVE-IT: 6 yılda mutlak %2 azalma (ACC/AHA) | Cannon 2015: 7. yılda %32,7 ve %34,7, fark 2,0 puan; 6 yıl ortanca izlem süresi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Lipid tedavisi | Pelakarsen ayda 80 mg ile Lp(a) %80 düştü (Williams) | Tsimikas 2020: %80 düşüş haftada 20 mg ile; ayda bir tek doz değil. Cümle “haftada 20 mg (ayda toplam 80 mg)” oldu | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Polikistik böbrek hastalığı tedavisi | TEMPO 3:4: 1157 hasta (UpToDate) | Torres 2012: 1445 hasta randomize edildi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Polikistik böbrek hastalığı tedavisi | Everolimus çalışması: 431 hasta (UpToDate) | Walz 2010: 433 hasta randomize edildi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özetin çözmediği, değiştirilmeyen bilgiler
 
@@ -253,11 +258,29 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - KHDAK: EBUS %73–85 için gösterilen Paone 2005 ve Steinfort 2011 periferik radial EBUS çalışmaları; yalnız Herth 2004 kullanıldı. EUS-FNA %87–97 özetlerde yok.
 - HCC: kanama %1,5–2,6 (Maharaj 1992, Piccinino 1986) ve HBV'de TERT <%10 özetlerde yok; GLOBOCAN ölüm sayısı IARC sayfası.
 - Akciğer kanseri: Kocher 2015 belirti yüzdeleri, NELSON aşırı tanı oranı ve 8–14 kat risk özetlerde yok.
+- IMPROVE-IT süresi: listede olmayan Ezetimib sayfası (`lipid-ezetimibe`) aynı sonucu ACC/AHA'ya göre “~%2 / 6 yıl” diye yazıyor. O sayfaya dokunulmadı; lipid tedavisi sayfasıyla aynı yapılıp yapılmayacağı kullanıcı kararı.
+- C. difficile: Nelson 2017 (%71, %61), Alsoubani 2024 (%2,4, %13,6), Cohen 2022 (24. haftada %21, %47), Minkoff 2023 (%77, %40) oranları özetlerde yok; özetler yalnız sonucun yönünü ya da göreli riski veriyor. Johnson 2021 kaydının özeti yok.
+- Linezolid: Conradie 2020 toksisite oranları (%81, %48), Kawasuji 2021 ve Xu 2023 için %14 ve %64, Gatti 2021 FDA bildirim sayıları (154, 369) özetlerden doğrulanamadı.
+- Bruselloz: Memish 2002 tanı oranları (%45, %79, %94, %97), Solís 2012 başarısızlık oranları (%6,7, %18,2) ve Pappas 2004 (%17, %43) özetlerde bu biçimde yok.
+- Vankomisin: Lodise 2009 ve 2020 AUC eşikleri, DiMondi 2013 infüzyon dozları, Hage 2019 galaktomannan oranları özetlerde yok.
+- Asit ve siroz: D'Amico 2006 kaydının özeti yok (%3,4, %1,0). Salerno 2007 yıllık oranları, Bush 2022 pankreatik asit ölçütleri ve DeSitter 1984 yüzdeleri özetlerde görülmedi. 400/160 mg diüretik tavanı AASLD kılavuzuna (Biggins 2021) bağlandı; özetinde doz yok.
+- KOAH: Wedzicha 2017 azitromisin dozu özette yok.
+- Kardiyak amiloidoz: ATTRibute-CM'de ölümde %6,4 mutlak azalma ve yatışta %50 azalma Gillmore 2024 özetinde yok; özet kazanma oranını veriyor.
+- AKS ve antikoagülan: AUGUSTUS'ta stent trombozlarının %80'inin ilk 30 günde olması için Lopes 2020 kaydının özeti yok; atıf konmadı.
+- Polikistik böbrek: TEMPO eGFR eğimi (−2,72, −3,70), ağrı HR 0,64 ve DIPAK 1 böbrek hacmi oranları özetlerde aynı biçimde yok.
+- IgA nefropatisi, finerenon ve KBH: Perkovic 2025 ve 2026, Lafayette 2026, Praga 2003 ve Lv 2022'nin bazı oranları özetlerde yok; cümleler değişmedi.
 
 ### Dönüştürülmeyen sayfalar ve nedeni
 
 - Pankreas kanseri dört sayfası (ana sayfa, diyabet, ileri tedaviler, nedenler): zaten özgün yayınlara dayanıyor.
 - Kanser ağrısı yönetimi: cümleler NCCN, ASCO ve MASCC'nin kendi önerileri; UpToDate adıyla kalan cümlelerde eşleşen özgün atıf yok.
+- Zaten özgün yayın ve kılavuzlara dayanan sayfalar: amiodaron ilişkili tirotoksikoz, gebelikte hipotiroidizm, GREAT skoru, yaşlıda hipertiroidizm, çölyak, hastane kaynaklı pnömoni, sarkoidoz ana sayfa, akut koroner sendromlar.
+- Tek ya da ana kaynağı ders kitabı olan sayfalar: hipotiroidizm ana sayfa, bağırsak hastalıkları, gastrointestinal motilite, anemiler, glomerüler hastalıklar, romatoid artrit.
+- Kılavuzun ya da UpToDate'in kendi önerisi olan, güvenilir atıf bulunamayan sayfalar: Hashimoto ve miksödem, hücre duvarı sentez inhibitörleri, bebeklerde gluten başlama, tanısız glutensiz diyet, trombositopeni ve İTP ana sayfa, polikistik böbrek hastalığı, palyatif bakımda ağrı.
+- Lipidoloji güncel kılavuz: kılavuz atıf numaralarını her bölümde yeniden başlatıyor, numarayla eşleme yanlış yayına gidiyor.
+- Mantar enfeksiyonları ana sayfa: eşleşen tek kayıt yazarsız bir düzeltme notu.
+- Metabolik alkaloz: eşleşen atıflar solunumsal kompansasyonla ilgili, cümleleri desteklemiyor.
+- Opioidler ve solunum: birleşik etki büyüklüğü sayfada adı geçen derlemenin kendi sonucu; FDA uyarılarının PubMed kaydı yok.
 
 ### İstenecek tam metinler
 
@@ -268,3 +291,8 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Lenfoma ve MPN: Casulo 2022, Martin 1995, Leonard 2019, Falchi 2026; Rumi 2007, Tefferi 2013, 2014 ve 2015, Szuber 2019, GISP 1995, Gangat 2006 ve 2020, Mesa 2007, Barbui 2012, Barosi, Hasle.
 - Enfeksiyon: Lauf 2014 (tigesiklin), Giorgobiani 2023, Sobrino (dalbavansin).
 - Onkoloji: Kocher 2015, NELSON, Mangiavillano, Maharaj 1992, Piccinino 1986.
+- Enfeksiyon: Nelson 2017, Alsoubani 2024, Cohen 2022, Minkoff 2023, Johnson 2021; Conradie 2020, Kawasuji 2021, Xu 2023, Gatti 2021; Memish 2002, Solís García del Pozo 2012, Pappas 2004; Lodise 2009 ve 2020, DiMondi 2013, Hage 2019.
+- Gastroenteroloji: D'Amico 2006, Salerno 2007, Bush 2022, DeSitter 1984, Biggins 2021.
+- Kardiyoloji: Gillmore 2024, Lopes 2020 (stent trombozu), Tsimikas 2020.
+- Nefroloji: Torres 2012, Meijer 2018, Perkovic 2025 ve 2026, Lafayette 2026, Praga 2003, Lv 2022.
+- Göğüs: Wedzicha 2017.
