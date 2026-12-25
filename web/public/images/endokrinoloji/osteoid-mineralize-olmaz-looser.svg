@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Osteomalazide kalın osteoid, Looser çizgisi ve çocukta büyüme plağı</title>
+<desc id="d">Üç çizim. Normal kemikte mineralize gövdenin çevresinde ince bir osteoid tabakası vardır. Osteomalazide osteoid mineralize olamaz: mineralli bölüm incelir, yumuşak osteoid kalınlaşır. Üçüncü çizim uyluk kemiği üst ucudur: yük binen iç kenarda mineralize olmamış osteoid şeridi, yani Looser çizgisi görülür. Epifiz plağı açık çocukta kıkırdak da etkilenir ve raşitizm gelişir.</desc>
+<rect width="640" height="320" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Matriks yapılır ama sertleşmez</text>
+<text x="105" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Normal</text>
+<rect x="30" y="84" width="150" height="96" rx="34" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/><rect x="37" y="91" width="136" height="82" rx="27" fill="#a8a29e" stroke="#57534e" stroke-width="2"/>
+<text x="105" y="136" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">mineralli kemik</text>
+<text x="105" y="202" font-size="11.5" text-anchor="middle" fill="#064e3b">osteoid ince</text>
+<text x="305" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Osteomalazi</text>
+<rect x="230" y="84" width="150" height="96" rx="34" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/><rect x="256" y="110" width="98" height="44" rx="8" fill="#a8a29e" stroke="#57534e" stroke-width="2"/>
+<text x="305" y="136" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">mineral az</text>
+<text x="305" y="202" font-size="11.5" text-anchor="middle" fill="#7f1d1d">osteoid kalın, yumuşak</text>
+<text x="510" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Looser çizgisi</text>
+<path d="M470 92 C452 70 494 62 506 86 L528 96 C544 84 562 96 554 116 L548 210 L506 210 L506 136 C500 122 486 116 470 110 Z" fill="#e7e5e4" stroke="#57534e" stroke-width="2" stroke-linejoin="round"/>
+<path d="M505 150 L530 146" fill="none" stroke="#dc2626" stroke-width="6"/>
+<text x="566" y="144" font-size="11.5" font-weight="800" fill="#7f1d1d">osteoid</text>
+<text x="566" y="160" font-size="11.5" font-weight="800" fill="#7f1d1d">şeridi</text>
+<path d="M562 146 L534 146" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="484" y="172" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">yük</text>
+<text x="30" y="226" font-size="11.5" fill="#1e293b">pembe: osteoid · gri: mineralli kemik</text>
+<rect x="20" y="240" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="260" font-size="12.5" font-weight="800" fill="#1e3a8a">Çocuk: raşitizm</text><text x="32" y="279" font-size="11.5" fill="#1e3a8a">epifiz plağı açık: kıkırdak da etkilenir</text><text x="32" y="297" font-size="11.5" fill="#1e3a8a">bacakta eğrilme, raşitik tespih</text>
+<rect x="330" y="240" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="260" font-size="12.5" font-weight="800" fill="#78350f">Erişkin: osteomalazi</text><text x="342" y="279" font-size="11.5" fill="#78350f">epifiz plağı kapalı: kemik yumuşar</text><text x="342" y="297" font-size="11.5" fill="#78350f">kemik ağrısı, proksimal miyopati</text>
+</svg>

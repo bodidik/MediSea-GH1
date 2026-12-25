@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 474" width="640" height="474" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">D vitamini eksikliğinde laboratuvar bulgularının oluş sırası</title>
+<desc id="d">25(OH)D düşer; bağırsaktan kalsiyum ve fosfor emilimi azalır. Kalsiyum düşme eğilimine PTH artışı yanıt verir. PTH kemikten kalsiyum çeker ve kalsiyumu normale yaklaştırır, ama böbrekten fosforu attırır; fosfor düşük kalır. Mineral yetersizliğinde osteoid sertleşemez, osteoblast etkinliği artar ve alkali fosfataz yükselir.</desc>
+<rect width="640" height="474" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kalsiyum neden normal, fosfor neden düşük?</text>
+<rect x="200" y="50" width="240" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="212" y="70" font-size="12.5" font-weight="800" fill="#7f1d1d">25(OH)D ↓↓</text><text x="212" y="89" font-size="11.5" fill="#7f1d1d">20 ng/mL altı</text>
+<path d="M320 100 L320 120" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="170" y="124" width="300" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="182" y="144" font-size="12.5" font-weight="800" fill="#78350f">Bağırsaktan Ca ve fosfor emilimi ↓</text>
+<path d="M320 156 L320 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="200" y="180" width="240" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="212" y="200" font-size="12.5" font-weight="800" fill="#4c1d95">PTH ↑</text><text x="212" y="219" font-size="11.5" fill="#4c1d95">kalsiyumu korumaya çalışır</text>
+<path d="M230 230 L130 256" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M410 230 L510 256" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="260" width="220" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="280" font-size="12.5" font-weight="800" fill="#064e3b">Kemikten Ca çekilir</text><text x="32" y="299" font-size="11.5" fill="#064e3b">Ca normal ya da düşük</text>
+<rect x="400" y="260" width="220" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="412" y="280" font-size="12.5" font-weight="800" fill="#7f1d1d">Böbrekten fosfor atılır</text><text x="412" y="299" font-size="11.5" fill="#7f1d1d">fosfor ↓</text>
+<path d="M130 310 L250 336" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M510 310 L390 336" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="170" y="340" width="300" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="182" y="360" font-size="12.5" font-weight="800" fill="#1e293b">Osteoid mineralize olamaz</text><text x="182" y="379" font-size="11.5" fill="#1e293b">osteoblast etkinliği artar: ALP ↑↑</text>
+<rect x="20" y="410" width="600" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="430" font-size="12.5" font-weight="800" fill="#1e3a8a">Böbrek yetmezliğinde</text><text x="32" y="449" font-size="11.5" fill="#1e3a8a">1α-hidroksilasyon yapılamaz; etkin form olan kalsitriol verilir.</text>
+</svg>
