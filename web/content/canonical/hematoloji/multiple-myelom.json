@@ -1,7 +1,7 @@
 {
   "title": "Multipl Miyelom (MM)",
   "meta": {
-    "updatedAt": "14 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "Multipl Miyelom", "Plazma Hücresi", "CRAB", "Daratumumab", "CAR-T", "Yapay Zeka Taslağı"],
     "parent": "hematolojik-maligniteler",
     "order": 22
@@ -9,7 +9,7 @@
   "sections": [
     {
       "heading": "Tanım ve Patofizyoloji",
-      "html": "<p><strong>Multipl Miyelom (MM)</strong>, kemik iliğinde klonal (kanserleşmiş) plazma hücrelerinin kontrolsüz çoğalması ve genellikle kana veya idrara monoklonal bir immünglobulin (M-proteini / Paraprotein) salgılamasıyla karakterize bir B hücreli malignitedir.</p><p>Neoplastik plazma hücreleri, kemik iliğini istila ederek normal kan yapımını bozar (anemi) ve osteoklastları aşırı aktive edip osteoblastları baskılayarak kemik yıkımına (litik lezyonlar ve hiperkalsemi) neden olur. Ayrıca salgılanan serbest hafif zincirler (Bence-Jones proteinleri) böbrek tübüllerini tıkayarak <strong>Kast (Cast) Nefropatisi</strong> adı verilen akut böbrek yetmezliğine yol açar.</p>"
+      "html": "<p><strong>Multipl Miyelom (MM)</strong>, kemik iliğinde klonal (kanserleşmiş) plazma hücrelerinin kontrolsüz çoğalması ve genellikle kana veya idrara monoklonal bir immünglobulin (M-proteini / Paraprotein) salgılamasıyla karakterize bir B hücreli malignitedir.</p><p>Neoplastik plazma hücreleri, kemik iliğini istila ederek normal kan yapımını bozar (anemi) ve osteoklastları aşırı aktive edip osteoblastları baskılayarak kemik yıkımına (litik lezyonlar ve hiperkalsemi) neden olur. Ayrıca salgılanan serbest hafif zincirler (Bence-Jones proteinleri) böbrek tübüllerini tıkayarak <strong>Kast (Cast) Nefropatisi</strong> adı verilen akut böbrek yetmezliğine yol açar.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/miyelom-plazma-hucresi-crab.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/miyelom-plazma-hucresi-crab.svg\" width=\"640\" height=\"366\" loading=\"lazy\" alt=\"Klonal plazma hücresi osteoklastı aktive ederek litik lezyon ve hiperkalsemi, hafif zincirle kast nefropatisi, iliği istila ederek anemi yapar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Klonal plazma hücresinden CRAB bulgularına (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Klinik Prezantasyon (CRAB Kriterleri)",
@@ -29,7 +29,7 @@
     },
     {
       "heading": "Nüks/Dirençli (R/R) Miyelom ve Yenilikçi İmmünoterapiler",
-      "html": "<p>Miyelom günümüzde hala kesin şifası (kürü) olmayan, sürekli nüks eden bir hastalıktır. Refrakter vakalarda oyunun kurallarını değiştiren <strong>BCMA (B-Cell Maturation Antigen)</strong> hedefli ajanlar kullanılır:</p><ul class=\"mb-4\"><li><strong>CAR-T Hücre Tedavileri:</strong> <em>Idecabtagene vicleucel (Ide-cel)</em> ve <em>Ciltacabtagene autoleucel (Cilta-cel)</em>, çoklu tedavi almış ve dirençli hastalarda benzeri görülmemiş derin yanıtlar (MRD negatifliği) sağlamaktadır.</li><li><strong>Bispesifik Antikorlar (T-cell Engagers):</strong> <em>Teclistamab</em> (BCMAxCD3) ve <em>Talquetamab</em> (GPRC5DxCD3), CAR-T'ye ulaşamayan hastalar için rafta hazır bulunan ve poliklinik şartlarında uygulanabilen devrim niteliğinde güçlü antikorlardır.</li></ul>"
+      "html": "<p>Miyelom günümüzde hala kesin şifası (kürü) olmayan, sürekli nüks eden bir hastalıktır. Refrakter vakalarda oyunun kurallarını değiştiren <strong>BCMA (B-Cell Maturation Antigen)</strong> hedefli ajanlar kullanılır:</p><ul class=\"mb-4\"><li><strong>CAR-T Hücre Tedavileri:</strong> <em>Idecabtagene vicleucel (Ide-cel)</em> ve <em>Ciltacabtagene autoleucel (Cilta-cel)</em>, çoklu tedavi almış ve dirençli hastalarda benzeri görülmemiş derin yanıtlar (MRD negatifliği) sağlamaktadır.</li><li><strong>Bispesifik Antikorlar (T-cell Engagers):</strong> <em>Teclistamab</em> (BCMAxCD3) ve <em>Talquetamab</em> (GPRC5DxCD3), CAR-T'ye ulaşamayan hastalar için rafta hazır bulunan ve poliklinik şartlarında uygulanabilen devrim niteliğinde güçlü antikorlardır.</li></ul><figure class=\"my-6\"><a href=\"/images/hematoloji/miyelom-bcma-gprc5d-t-hucre.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/miyelom-bcma-gprc5d-t-hucre.svg\" width=\"640\" height=\"318\" loading=\"lazy\" alt=\"CAR-T hücresi BCMA’yı kendi reseptörüyle tanır; bispesifik antikor CD3 ile BCMA ya da GPRC5D arasında köprü kurar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. T hücresini miyeloma yönelten iki yol (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }
