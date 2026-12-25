@@ -2,7 +2,7 @@
   "title": "Osilodrostat + Spironolakton: Çift Mekanizmalı Terapötik Koruma",
   "meta": {
     "kaynakca": "men1",
-    "updatedAt": "27 Eki 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Endokrinoloji", "Spironolakton", "Osilodrostat", "DOC", "Mineralokortikoid", "Androjen", "MEN1"],
     "parent": "men1-osilodrostat-mineralokortikoid",
     "order": 1
@@ -14,7 +14,7 @@
     },
     {
       "heading": "1. Mineralokortikoid Reseptör Antagonizması (MR Blokajı)",
-      "html": "<p><strong>Mekanizma Zinciri:</strong></p><ol class=\"mb-4\"><li>Osilodrostat → CYP11B1 blokajı → kortizol ↓</li><li>Kortizol ↓ → negatif geri bildirim kalkar → ACTH ↑</li><li>ACTH ↑ → enzim blokajı gerisinde <strong>11-deoksikortikosteron (DOC)</strong> birikimi</li><li>DOC → renal distal tübüllerdeki MR uyarısı → Na⁺/su tutulumu + K⁺ atılımı</li></ol><p><strong>Klinik Tablo:</strong> Dirençli hipertansiyon, periferik ödem, derin hipokalemi.</p><p><strong>Spironolaktonun Rolü:</strong> Kompetitif MR antagonisti olarak DOC'un reseptör üzerindeki uyarısını bloke eder. Sodyum ve su atılımını sağlar, kan basıncını kontrol altına alır, periferik ödemi çözer.</p>"
+      "html": "<p><strong>Mekanizma Zinciri:</strong></p><ol class=\"mb-4\"><li>Osilodrostat → CYP11B1 blokajı → kortizol ↓</li><li>Kortizol ↓ → negatif geri bildirim kalkar → ACTH ↑</li><li>ACTH ↑ → enzim blokajı gerisinde <strong>11-deoksikortikosteron (DOC)</strong> birikimi</li><li>DOC → renal distal tübüllerdeki MR uyarısı → Na⁺/su tutulumu + K⁺ atılımı</li></ol><p><strong>Klinik Tablo:</strong> Dirençli hipertansiyon, periferik ödem, derin hipokalemi.</p><p><strong>Spironolaktonun Rolü:</strong> Kompetitif MR antagonisti olarak DOC'un reseptör üzerindeki uyarısını bloke eder. Sodyum ve su atılımını sağlar, kan basıncını kontrol altına alır, periferik ödemi çözer.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/osilodrostat-doc-mr-spironolakton.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/osilodrostat-doc-mr-spironolakton.svg\" width=\"640\" height=\"448\" loading=\"lazy\" alt=\"Osilodrostat CYP11B1’i durdurunca kortizol düşer, ACTH artar ve DOC birikir. DOC mineralokortikoid reseptörünü uyarır: sodyum ve su tutulur, potasyum atılır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Osilodrostat: kortizol düşer, DOC birikir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Potasyum Homeostazisi ve Kardiyak Güvenlik",
@@ -22,7 +22,7 @@
     },
     {
       "heading": "3. Androjen Reseptör Antagonizması (Hiperandrojenizm Kontrolü)",
-      "html": "<p><strong>Mekanizma:</strong> Kronik ACTH uyarısı, steroid sentez yolağını androjen öncüllerine (DHEA-S, androstenedion) kaydırır. Özellikle kadın hastalarda akne, hirsutizm ve androjenik alopesi gelişir.</p><p><strong>Spironolaktonun Rolü:</strong> Spironolakton yalnızca bir MRA değildir; aynı zamanda <strong>güçlü bir androjen reseptör antagonistidir</strong>. Periferik dokularda AR'ı bloke ederek osilodrostat kullanımına bağlı androjenik yan etkileri doğrudan tedavi eder.</p><p>Bu çift etki — MR ve AR antagonizması — spironolaktonu osilodrostat kombinasyonunda <strong>tek ilaçla iki hedefe ulaşan</strong> bir ajan haline getirir.</p>"
+      "html": "<p><strong>Mekanizma:</strong> Kronik ACTH uyarısı, steroid sentez yolağını androjen öncüllerine (DHEA-S, androstenedion) kaydırır. Özellikle kadın hastalarda akne, hirsutizm ve androjenik alopesi gelişir.</p><p><strong>Spironolaktonun Rolü:</strong> Spironolakton yalnızca bir MRA değildir; aynı zamanda <strong>güçlü bir androjen reseptör antagonistidir</strong>. Periferik dokularda AR'ı bloke ederek osilodrostat kullanımına bağlı androjenik yan etkileri doğrudan tedavi eder.</p><p>Bu çift etki — MR ve AR antagonizması — spironolaktonu osilodrostat kombinasyonunda <strong>tek ilaçla iki hedefe ulaşan</strong> bir ajan haline getirir.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/spironolakton-iki-reseptor-mr-ar.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/spironolakton-iki-reseptor-mr-ar.svg\" width=\"640\" height=\"372\" loading=\"lazy\" alt=\"Spironolakton böbrekte MR’yi, deride androjen reseptörünü kapatır; eplerenon yalnız MR’yi kapatır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Tek ilaç iki kilidi birden kapatır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Spironolakton vs Eplerenon: Hangisi Ne Zaman?",
