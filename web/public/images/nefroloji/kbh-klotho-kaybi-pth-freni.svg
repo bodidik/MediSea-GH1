@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kronik böbrek hastalığında Klotho eksikliğiyle FGF-23’ün PTH’yi baskılayamaması</title>
+<desc id="d">Solda sağlıklı paratiroid: FGF-23, FGFR1c ve Klotho’ya bağlanır, MAPK çalışır ve PTH baskılanır. Sağda kronik böbrek hastalığı: FGF-23 çok yüksektir ama Klotho kaybolmuştur; sinyal hücreye girmez. Yüksek FGF-23 böbrekte 1alfa-hidroksilazı baskıladığı için kalsitriol de düşer ve paratiroid üzerindeki ikinci fren kalkar. PTH artar: sekonder hiperparatiroidizm.</desc>
+<rect width="640" height="340" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Klotho azalınca fren pedalı boşa basar</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Sağlıklı</text>
+<rect x="20" y="128" width="290" height="132" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="32" y="250" font-size="11" fill="#1e293b">paratiroid hücresi</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">KBH</text>
+<rect x="330" y="128" width="290" height="132" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="342" y="250" font-size="11" fill="#1e293b">paratiroid hücresi</text>
+<rect x="80" y="112" width="16" height="36" rx="5" fill="#2563eb"/>
+<rect x="100" y="106" width="14" height="42" rx="5" fill="#7c3aed"/>
+<rect x="390" y="112" width="16" height="36" rx="5" fill="#2563eb"/>
+<rect x="410" y="106" width="14" height="42" rx="5" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="92" cy="90" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="108" cy="82" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="352" cy="76" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="370" cy="88" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="388" cy="76" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="404" cy="90" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="422" cy="78" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="440" cy="90" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="458" cy="76" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="376" cy="104" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="352" cy="102" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<circle cx="446" cy="108" r="8" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+<text x="122" y="90" font-size="11.5" fill="#1e293b">FGF-23</text>
+<text x="122" y="120" font-size="11.5" font-weight="800" fill="#4c1d95">FGFR1c + Klotho</text>
+<text x="474" y="84" font-size="11.5" font-weight="800" fill="#78350f">FGF-23 ↑↑</text>
+<text x="474" y="120" font-size="11.5" font-weight="800" fill="#7f1d1d">Klotho yok</text>
+<path d="M98 152 L98 174" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="98" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">MAPK</text>
+<path d="M124 186 L168 186" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="180" y="170" width="116" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="192" y="190" font-size="12.5" font-weight="800" fill="#064e3b">PTH ↓</text>
+<path d="M392 160 L408 176 M408 160 L392 176" stroke="#dc2626" stroke-width="4"/>
+<text x="400" y="196" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">MAPK çalışmaz</text>
+<path d="M452 186 L490 186" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="494" y="170" width="112" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="506" y="190" font-size="12.5" font-weight="800" fill="#7f1d1d">PTH ↑↑</text>
+<rect x="20" y="276" width="290" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="296" font-size="12.5" font-weight="800" fill="#1e293b">İkinci fren: kalsitriol</text><text x="32" y="315" font-size="11.5" fill="#1e293b">normalde PTH’yi o da baskılar</text>
+<rect x="330" y="276" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="296" font-size="12.5" font-weight="800" fill="#7f1d1d">FGF-23 ↑ → kalsitriol ↓</text><text x="342" y="315" font-size="11.5" fill="#7f1d1d">ikinci fren de kalkar: sekonder HPT</text>
+</svg>

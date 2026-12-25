@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 354" width="640" height="354" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">PTH ve FGF-23’ün 1alfa-hidroksilaz ve 24-hidroksilaz üzerine zıt etkisi</title>
+<desc id="d">Ortada proksimal tübülde 25-hidroksivitamin D, 1alfa-hidroksilaz (CYP27B1) ile aktif kalsitriole çevrilir; 24-hidroksilaz kalsitriolü yıkar. PTH, PKA ve PKC üzerinden 1alfa-hidroksilazı artırır. FGF-23, Ras/MAPK üzerinden 1alfa-hidroksilazı baskılar ve 24-hidroksilazı uyarır; kalsitriol azalır.</desc>
+<rect width="640" height="354" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">D vitamininde yollar ayrılır</text>
+<rect x="20" y="146" width="120" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="166" font-size="12.5" font-weight="800" fill="#1e293b">25(OH)D</text>
+<path d="M140 162 L296 162" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="218" y="154" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">1α-hidroksilaz</text>
+<text x="218" y="180" font-size="11.5" text-anchor="middle" fill="#1e293b">(CYP27B1)</text>
+<rect x="300" y="146" width="130" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="312" y="166" font-size="12.5" font-weight="800" fill="#78350f">Kalsitriol</text>
+<path d="M430 162 L496 162" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="500" y="146" width="120" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="512" y="166" font-size="12.5" font-weight="800" fill="#1e293b">yıkım</text>
+<text x="463" y="140" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">24-hidroksilaz</text>
+<rect x="20" y="52" width="210" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="72" font-size="12.5" font-weight="800" fill="#4c1d95">PTH</text><text x="32" y="91" font-size="11.5" fill="#4c1d95">PKA ve PKC ile artırır</text>
+<path d="M190 102 L200 138" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#o)"/>
+<text x="208" y="126" font-size="18" font-weight="800" fill="#064e3b">+</text>
+<rect x="230" y="222" width="260" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="242" y="242" font-size="12.5" font-weight="800" fill="#7f1d1d">FGF-23</text><text x="242" y="261" font-size="11.5" fill="#7f1d1d">Ras/MAPK ile etki eder</text>
+<path d="M262 222 L226 190" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M462 222 L466 174" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#o)"/>
+<text x="476" y="206" font-size="18" font-weight="800" fill="#064e3b">+</text>
+<rect x="20" y="290" width="290" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="310" font-size="12.5" font-weight="800" fill="#4c1d95">PTH baskınsa: kalsitriol ↑</text><text x="32" y="329" font-size="11.5" fill="#4c1d95">fosfatüri + D vitamini yapımı</text>
+<rect x="330" y="290" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="310" font-size="12.5" font-weight="800" fill="#7f1d1d">FGF-23 baskınsa: kalsitriol ↓</text><text x="342" y="329" font-size="11.5" fill="#7f1d1d">fosfatüri + D vitamini yıkımı</text>
+</svg>
