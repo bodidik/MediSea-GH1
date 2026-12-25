@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 434" width="640" height="434" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Enteral beslenme intoleransında prokinetik ve postpilorik beslenme</title>
+<desc id="d">İki mide çizimi. Solda tüpün ucu midededir; mide boşalmaz, içinde besin birikir ve 6 saatlik rezidü 500 mililitreyi geçer. Beslenme yavaşlatılır ya da ertelenir, prokinetik verilir: ilk seçenek damardan eritromisin, seçenek metoklopramiddir. Sağda tüp piloru geçip jejunuma ulaşır; besin mideyi atlar. Prokinetiğe karşın düzelmezse ya da aspirasyon riski yüksekse bu yola geçilir.</desc>
+<rect width="640" height="434" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Mide boşalmıyorsa tüpü ileri al</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Tüp midede</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Tüp jejunumda</text>
+<path d="M320 48 L320 262" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M112 72 L128 72 L132 104 C180 80 216 130 188 182 C166 222 112 224 90 198 L70 206 C56 212 56 236 70 240 L270 240 L270 256 L64 256 C34 250 34 200 62 190 L88 180 C120 184 118 130 112 72 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+<path d="M123 140 L198 140 C198 170 180 200 152 208 C124 214 102 206 94 194 C118 190 124 164 123 140 Z" fill="#fde68a" stroke="#d97706" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M120 66 L121 100 C126 130 146 140 154 160" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="156" cy="168" r="4" fill="#d97706" stroke="none" stroke-width="1.5"/>
+<text x="212" y="150" font-size="11.5" font-weight="800" fill="#7f1d1d">besin birikir</text>
+<text x="212" y="166" font-size="11.5" font-weight="800" fill="#7f1d1d">&gt;500 mL / 6 saat</text>
+<text x="24" y="172" font-size="11.5" font-weight="800" fill="#78350f">pilor</text>
+<text x="226" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">jejunum</text>
+<path d="M422 72 L438 72 L442 104 C490 80 526 130 498 182 C476 222 422 224 400 198 L380 206 C366 212 366 236 380 240 L580 240 L580 256 L374 256 C344 250 344 200 372 190 L398 180 C430 184 428 130 422 72 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+
+<path d="M430 66 L431 100 C442 140 458 176 434 192 C414 202 396 188 374 199 C352 210 354 244 378 248 L500 248" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="512" cy="248" r="4" fill="#d97706" stroke="none" stroke-width="1.5"/><circle cx="526" cy="248" r="4" fill="#d97706" stroke="none" stroke-width="1.5"/><circle cx="540" cy="248" r="4" fill="#d97706" stroke="none" stroke-width="1.5"/><circle cx="554" cy="248" r="4" fill="#d97706" stroke="none" stroke-width="1.5"/>
+<text x="522" y="130" font-size="11.5" font-weight="800" fill="#064e3b">mide atlanır</text>
+
+<text x="334" y="172" font-size="11.5" font-weight="800" fill="#78350f">pilor</text>
+<text x="536" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">jejunum</text>
+<rect x="20" y="274" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="294" font-size="12.5" font-weight="800" fill="#78350f">Önce prokinetik</text><text x="32" y="313" font-size="11.5" fill="#78350f">IV eritromisin, en çok 3 gün</text><text x="32" y="331" font-size="11.5" fill="#78350f">seçenek: metoklopramid</text>
+<rect x="330" y="274" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="294" font-size="12.5" font-weight="800" fill="#064e3b">Ne zaman geçilir?</text><text x="342" y="313" font-size="11.5" fill="#064e3b">prokinetiğe karşın sürüyorsa</text><text x="342" y="331" font-size="11.5" fill="#064e3b">ya da aspirasyon riski yüksekse</text>
+<rect x="20" y="352" width="600" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="372" font-size="12.5" font-weight="800" fill="#7f1d1d">Enteral beslenmeyi durdur</text><text x="32" y="391" font-size="11.5" fill="#7f1d1d">bağırsak iskemisi, kontrolsüz şok, abdominal kompartman sendromu,</text><text x="32" y="409" font-size="11.5" fill="#7f1d1d">onarılmamış anastomoz kaçağı, yüksek debili fistül (distal erişim yoksa)</text>
+</svg>
