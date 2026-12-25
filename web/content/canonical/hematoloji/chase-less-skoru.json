@@ -1,7 +1,7 @@
 {
   "title": "CHASE-LESS Skoru: İnme Sonrası Okült Atriyal Fibrilasyon Öngörü Modeli",
   "meta": {
-    "updatedAt": "06 Eyl 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Hematoloji",
       "Atriyal Fibrilasyon",
@@ -26,7 +26,7 @@
     },
     {
       "heading": "🔀 3. Negatif Puan Paradoksu: Neden Diyabet ve Hiperlipidemi Puan Düşürür",
-      "html": "<p>İlk bakışta ters görünen bu katsayılar, skorun <strong>ne öngördüğünü</strong> hatırlayınca yerine oturur: model inme riskini değil, <strong>inmenin arkasındaki mekanizmanın kardiyoembolik olma olasılığını</strong> tahmin eder.</p><p><strong>Patofizyolojik çözümleme:</strong> Hiperlipidemi, diyabet ve geçirilmiş inme öyküsü; <strong>büyük damar aterosklerozu</strong> (aterotrombotik inme) veya <strong>küçük damar tıkanıklığı</strong> (laküner inme) patolojileriyle doğrudan ilişkilidir. Bir hastada bu geleneksel aterosklerotik risk faktörleri baskınsa, inmenin etiyolojisinin aterotrombotik olma olasılığı artar — yani aranan şey gizli AF olmayabilir.</p><p>Aksine bu risk faktörleri <strong>yoksa</strong> (diyabeti ve lipid yüksekliği olmayan, ileri yaşta, kalp yetmezliği veya koroner hastalığı eşlik eden, inme tablosu ağır / NIHSS yüksek bir hasta), inmenin arkasında <strong>okült bir kardiyoembolik kaynak</strong> — yani yeni tanı alacak gizli bir AF — bulunma olasılığı belirgin biçimde yükselir. Modelde bu parametrelere negatif katsayı verilmesinin nedeni budur.</p>"
+      "html": "<p>İlk bakışta ters görünen bu katsayılar, skorun <strong>ne öngördüğünü</strong> hatırlayınca yerine oturur: model inme riskini değil, <strong>inmenin arkasındaki mekanizmanın kardiyoembolik olma olasılığını</strong> tahmin eder.</p><p><strong>Patofizyolojik çözümleme:</strong> Hiperlipidemi, diyabet ve geçirilmiş inme öyküsü; <strong>büyük damar aterosklerozu</strong> (aterotrombotik inme) veya <strong>küçük damar tıkanıklığı</strong> (laküner inme) patolojileriyle doğrudan ilişkilidir. Bir hastada bu geleneksel aterosklerotik risk faktörleri baskınsa, inmenin etiyolojisinin aterotrombotik olma olasılığı artar — yani aranan şey gizli AF olmayabilir.</p><p>Aksine bu risk faktörleri <strong>yoksa</strong> (diyabeti ve lipid yüksekliği olmayan, ileri yaşta, kalp yetmezliği veya koroner hastalığı eşlik eden, inme tablosu ağır / NIHSS yüksek bir hasta), inmenin arkasında <strong>okült bir kardiyoembolik kaynak</strong> — yani yeni tanı alacak gizli bir AF — bulunma olasılığı belirgin biçimde yükselir. Modelde bu parametrelere negatif katsayı verilmesinin nedeni budur.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/chase-less-inme-kaynagi-kalp-damar.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/chase-less-inme-kaynagi-kalp-damar.svg\" width=\"640\" height=\"402\" loading=\"lazy\" alt=\"Artı puanlar kalpten gelen pıhtıyı, eksi puanlar ateroskleroz ya da küçük damar tıkanmasını düşündürür; yüksek skorda uzun ritim izlemi yapılır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Skor şunu sorar: pıhtı kalpten mi geldi, damardan mı? (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "📈 4. Validasyon: Diğer Risk Skorlarıyla Karşılaştırma",

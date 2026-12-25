@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 402" width="640" height="402" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">CHASE-LESS skorunda artı ve eksi puanların inme kaynağıyla ilişkisi</title>
+<desc id="d">Solda kalp kaynaklı inme: atriyal fibrilasyonda sol atriyumda pıhtı oluşur ve beyne gider; ileri yaş, kalp yetmezliği, koroner hastalık ve ağır inme artı puandır. Sağda damar kaynaklı inme: karotis plağından kopan pıhtı ya da küçük damar tıkanması; diyabet, hiperlipidemi ve geçirilmiş inme eksi puandır.</desc>
+<rect width="640" height="402" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Skor şunu sorar: pıhtı kalpten mi geldi, damardan mı?</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Kalpten: gizli AF</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Damardan: plak, küçük damar</text>
+<path d="M320 48 L320 250" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M54 112 C46 84 76 70 100 76 C130 68 154 88 148 112 C144 128 114 126 100 126 C82 130 58 128 54 112 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/><path d="M70 98 C82 88 90 106 104 96 C116 88 122 106 134 98" fill="none" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="76" cy="116" r="12" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M100 176 C112 160 142 166 140 190 C138 212 112 226 100 238 C86 226 60 212 60 190 C60 168 88 162 100 176 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="120" cy="186" r="8" fill="#7f1d1d" stroke="#450a0a" stroke-width="1.5"/>
+<path d="M112 178 C104 164 92 156 84 132" fill="none" stroke="#7f1d1d" stroke-width="2" marker-end="url(#o)"/>
+<text x="148" y="184" font-size="11.5" font-weight="800" fill="#7f1d1d">sol atriyumda</text>
+<text x="148" y="200" font-size="11.5" font-weight="800" fill="#7f1d1d">pıhtı</text>
+<text x="152" y="100" font-size="11.5" font-weight="800" fill="#1e293b">ağır inme</text>
+<path d="M364 112 C356 84 386 70 410 76 C440 68 464 88 458 112 C454 128 424 126 410 126 C392 130 368 128 364 112 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/><path d="M380 98 C392 88 400 106 414 96 C426 88 432 106 444 98" fill="none" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="384" cy="112" r="6" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="432" cy="98" r="4" fill="#475569" stroke="none" stroke-width="1.5"/>
+<path d="M402 238 L402 190 L386 134 M418 238 L418 190 L434 134 M402 190 L410 172 L418 190" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<path d="M403 226 C413 220 413 198 403 194 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/>
+<text x="440" y="204" font-size="11.5" font-weight="800" fill="#78350f">karotis plağı</text>
+<path d="M436 200 L414 206" fill="none" stroke="#a16207" stroke-width="1.5"/>
+<text x="466" y="96" font-size="11.5" font-weight="800" fill="#1e293b">küçük damar</text>
+<text x="466" y="112" font-size="11.5" font-weight="800" fill="#1e293b">tıkanması</text>
+<path d="M462 98 L438 98" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="20" y="258" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="278" font-size="12.5" font-weight="800" fill="#7f1d1d">Artı puan</text><text x="32" y="297" font-size="11.5" fill="#7f1d1d">her 10 yaş +1 · kalp yetmezliği +1 · KAH +1</text><text x="32" y="315" font-size="11.5" fill="#7f1d1d">NIHSS 6–13: +1 · NIHSS ≥14: +4</text>
+<rect x="330" y="258" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="278" font-size="12.5" font-weight="800" fill="#1e3a8a">Eksi puan</text><text x="342" y="297" font-size="11.5" fill="#1e3a8a">hiperlipidemi −1 · diyabet −1</text><text x="342" y="315" font-size="11.5" fill="#1e3a8a">geçirilmiş inme ya da GİA −1</text>
+<rect x="20" y="340" width="600" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="360" font-size="12.5" font-weight="800" fill="#064e3b">Yüksek skor: uzun ritim izlemi</text><text x="32" y="379" font-size="11.5" fill="#064e3b">yama monitör ya da implante kaydedici; CHA₂DS₂-VASc ise AF tanısı konduktan sonra kullanılır</text>
+</svg>
