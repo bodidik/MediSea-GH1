@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Bazal-bolus insülin rejiminde bir günlük insülin düzeyi</title>
+<desc id="d">Yatay eksen günün saatleridir. Bazal insülin gün boyu düz bir taban oluşturur. Kahvaltı, öğle ve akşam öğünlerinden önce yapılan hızlı etkili insülin 15 dakikada başlar, 1–2 saatte tepe yapar ve tabanın üstüne üç çıkıntı ekler. Toplam dozun yarısı bazal, yarısı üç öğüne bölünen bolustur. Eğri şematiktir.</desc>
+<rect width="640" height="370" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Bazal açlığı, bolus öğünü karşılar</text>
+<rect x="60" y="176" width="528" height="44" fill="#bfdbfe" stroke="none"/>
+<path d="M104 176 C117.19999999999999 176 121.60000000000002 88 137 88 C154.60000000000002 88 165.60000000000002 176 200.8 176 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M214 176 C227.2 176 231.60000000000002 88 247 88 C264.6 88 275.6 176 310.79999999999995 176 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M346 176 C359.20000000000005 176 363.6 88 379 88 C396.6 88 407.6 176 442.79999999999995 176 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M60 220 L60 62" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M60 220 L604 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="20" y="56" font-size="11.5" font-weight="800" fill="#1e293b">insülin düzeyi</text>
+<text x="324" y="204" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">bazal: açlık şekerini tutar</text>
+<text x="137" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">bolus</text>
+<path d="M104 246 L104 224" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="104" y="260" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kahvaltı</text>
+<text x="247" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">bolus</text>
+<path d="M214 246 L214 224" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="214" y="260" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">öğle</text>
+<text x="379" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">bolus</text>
+<path d="M346 246 L346 224" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="346" y="260" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">akşam</text>
+<text x="64" y="276" font-size="11" text-anchor="middle" fill="#475569">06:00</text>
+<text x="192" y="276" font-size="11" text-anchor="middle" fill="#475569">12:00</text>
+<text x="324" y="276" font-size="11" text-anchor="middle" fill="#475569">18:00</text>
+<text x="456" y="276" font-size="11" text-anchor="middle" fill="#475569">24:00</text>
+<rect x="20" y="290" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="310" font-size="12.5" font-weight="800" fill="#1e3a8a">Bazal: dozun %50’si</text><text x="32" y="329" font-size="11.5" fill="#1e3a8a">glarjin, detemir, degludek</text><text x="32" y="347" font-size="11.5" fill="#1e3a8a">24–42 saat, tepe yapmaz</text>
+<rect x="330" y="290" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="310" font-size="12.5" font-weight="800" fill="#78350f">Bolus: dozun %50’si</text><text x="342" y="329" font-size="11.5" fill="#78350f">aspart, lispro, glulisin</text><text x="342" y="347" font-size="11.5" fill="#78350f">15 dakikada başlar, 1–2 saatte tepe</text>
+</svg>

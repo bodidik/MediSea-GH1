@@ -1,7 +1,7 @@
 {
   "title": "İnsülin Tedavisi ve Modern Diyabet Teknolojileri",
   "meta": {
-    "updatedAt": "16 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "İnsülin", "CGM", "İnsülin Pompası", "Yapay Pankreas", "Time in Range"],
     "parent": "diabetes-mellitus-ana",
     "order": 6
@@ -17,7 +17,7 @@
     },
     {
       "heading": "2. Tedavi Rejimleri: Bazal-Bolus Stratejisi",
-      "html": "<p>Yoğun insülin tedavisi altın standarttır. Günde bir kez bazal insülin ve her ana yemek öncesi hızlı etkili bolus insülin uygulanır. Toplam dozun %50'si bazal, %50'si bolus olarak paylaştırılır.</p>"
+      "html": "<p>Yoğun insülin tedavisi altın standarttır. Günde bir kez bazal insülin ve her ana yemek öncesi hızlı etkili bolus insülin uygulanır. Toplam dozun %50'si bazal, %50'si bolus olarak paylaştırılır.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/bazal-bolus-gunluk-insulin-egrisi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/bazal-bolus-gunluk-insulin-egrisi.svg\" width=\"640\" height=\"370\" loading=\"lazy\" alt=\"Günde bir bazal insülin düz taban sağlar; her öğünden önceki hızlı etkili insülin tepe yapar. Dozun yarısı bazal, yarısı bolustur.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Bazal açlığı, bolus öğünü karşılar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "3. Sürekli Glukoz Monitörizasyonu (CGM)",
@@ -25,7 +25,7 @@
     },
     {
       "heading": "4. Akıllı Pompa Sistemleri ve Yapay Pankreas",
-      "html": "<p>Modern pompalar (AID - Automated Insulin Delivery), CGM ile haberleşerek insülin dozunu otomatik ayarlar:</p><ul class=\"mb-4\"><li><strong>Düşük Şekerde Duraklatma:</strong> Şeker düşmeye başladığında pompayı durdurarak ağır hipoglisemiyi engeller.</li><li><strong>Hibrit Kapalı Devre (Hybrid Closed-Loop):</strong> Bazal insülini sensör verisine göre sürekli günceller. Kullanıcı sadece yemeklerde karbonhidrat miktarını girer.</li></ul>"
+      "html": "<p>Modern pompalar (AID - Automated Insulin Delivery), CGM ile haberleşerek insülin dozunu otomatik ayarlar:</p><ul class=\"mb-4\"><li><strong>Düşük Şekerde Duraklatma:</strong> Şeker düşmeye başladığında pompayı durdurarak ağır hipoglisemiyi engeller.</li><li><strong>Hibrit Kapalı Devre (Hybrid Closed-Loop):</strong> Bazal insülini sensör verisine göre sürekli günceller. Kullanıcı sadece yemeklerde karbonhidrat miktarını girer.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/hibrit-kapali-devre-dongu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/hibrit-kapali-devre-dongu.svg\" width=\"640\" height=\"398\" loading=\"lazy\" alt=\"Sensör glukozu ölçer, algoritma pompanın bazal hızını değiştirir; düşüşte pompa durur. Kullanıcı yalnız öğün karbonhidratını girer.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Sensör ölçer, pompa kendini ayarlar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "5. İnsülin Tedavisinin Komplikasyonları",
