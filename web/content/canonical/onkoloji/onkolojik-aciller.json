@@ -2,7 +2,7 @@
   "title": "Onkolojik Aciller",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "24 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Onkoloji",
       "Acil",
@@ -15,6 +15,24 @@
     "parent": null,
     "order": 4,
     "kaynaklar": [
+      {
+        "ad": "Culakova E, Thota R, Poniewierski MS, et al. Patterns of chemotherapy-associated toxicity and supportive care in US oncology practice: a nationwide prospective cohort study. Cancer Med 2014;3(2):434–444",
+        "yil": 2014,
+        "url": "https://doi.org/10.1002/cam4.200",
+        "tur": "makale"
+      },
+      {
+        "ad": "Flowers CR, Seidenfeld J, Bow EJ, et al. Antimicrobial prophylaxis and outpatient management of fever and neutropenia in adults treated for malignancy: American Society of Clinical Oncology clinical practice guideline. J Clin Oncol 2013;31(6):794–810",
+        "yil": 2013,
+        "url": "https://doi.org/10.1200/JCO.2012.45.8661",
+        "tur": "makale"
+      },
+      {
+        "ad": "Freifeld AG, Bow EJ, Sepkowitz KA, et al. Clinical practice guideline for the use of antimicrobial agents in neutropenic patients with cancer: 2010 update by the infectious diseases society of america. Clin Infect Dis 2011;52(4):e56–93",
+        "yil": 2011,
+        "url": "https://doi.org/10.1093/cid/cir073",
+        "tur": "makale"
+      },
       {
         "ad": "Wingard JR. Overview of neutropenic fever syndromes. UpToDate (son güncelleme 2 Nis 2026)",
         "yil": 2026,
@@ -66,7 +84,7 @@
     },
     {
       "heading": "1. Ateşli Nötropeni",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Sitotoksik tedavi kemik iliğini ve bağırsak mukozasını bozduğunda bağırsak florası invaziv enfeksiyon yapabilir; nötrofil yanıtı baskılandığı için ateş çoğu kez tek belirtidir. Erken tanınmazsa sepsise ve ölüme ilerleyebilir (UpToDate, Wingard).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ateşli nötropenide çekirdek kurallar\" tabindex=\"0\"><table class=\"w-full min-w-[600px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Konu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kural</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ateş</td><td class=\"border border-slate-200 p-2 align-top\">Tek ölçümde ağızdan ≥38,3 °C ya da 1 saat süren ≥38,0 °C (IDSA). Glukokortikoid ateşi baskılar: ateşsiz ama taşikardik, takipneik ya da hipotansif hastada da enfeksiyon düşünülür</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Nötropeni</td><td class=\"border border-slate-200 p-2 align-top\">Klinik önemli enfeksiyon riski ANS 500/µL altında artar, 100/µL altında daha da artar</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Sıklık</td><td class=\"border border-slate-200 p-2 align-top\">Düşük riskli solid tümör %5–10 · lösemi dışı hematolojik malignite %20–25 · akut lösemi %85–95</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Triyaj</td><td class=\"border border-slate-200 p-2 align-top\">Son 6 hafta içinde sistemik kanser tedavisi almış olmak nötropenik olma olasılığını gösterir</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İlk adım</td><td class=\"border border-slate-200 p-2 align-top\">En az iki set kan kültürü (santral kateter varsa biri kateterden); hemen ardından, başvurudan itibaren 60 dakika içinde ampirik antibiyotik; görüntüleme ve laboratuvar tedaviyi geciktirmez</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Risk</td><td class=\"border border-slate-200 p-2 align-top\">Talcott, MASCC ve CISNE geçerli; MASCC ≥21 ya da CISNE 0 düşük risk. Skorlar nötropeninin derinliğine ve süresine bakmaz</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yüksek risk</td><td class=\"border border-slate-200 p-2 align-top\">Yatış ve IV antipsödomonal beta-laktam monoterapisi (sefepim, meropenem, imipenem, piperasilin-tazobaktam)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Düşük risk</td><td class=\"border border-slate-200 p-2 align-top\">İlk dozdan sonra en az 4 saat gözlem; ağızdan siprofloksasin 750 mg günde iki + amoksisilin-klavulanat</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Ayrıntı ve tüm dozlar: <a href=\"/topics/onkoloji/febril-notropeni-konu\" class=\"text-teal-700 underline font-semibold\">Febril Nötropeni</a>.</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Sitotoksik tedavi kemik iliğini ve bağırsak mukozasını bozduğunda bağırsak florası invaziv enfeksiyon yapabilir; nötrofil yanıtı baskılandığı için ateş çoğu kez tek belirtidir. Erken tanınmazsa sepsise ve ölüme ilerleyebilir (UpToDate, Wingard).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Ateşli nötropenide çekirdek kurallar\" tabindex=\"0\"><table class=\"w-full min-w-[600px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Konu</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kural</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ateş</td><td class=\"border border-slate-200 p-2 align-top\">Tek ölçümde ağızdan ≥38,3 °C ya da 1 saat süren ≥38,0 °C Freifeld 2011 (IDSA). Glukokortikoid ateşi baskılar: ateşsiz ama taşikardik, takipneik ya da hipotansif hastada da enfeksiyon düşünülür</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Nötropeni</td><td class=\"border border-slate-200 p-2 align-top\">Klinik önemli enfeksiyon riski ANS 500/µL altında artar, 100/µL altında daha da artar</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Sıklık</td><td class=\"border border-slate-200 p-2 align-top\">Düşük riskli solid tümör %5–10 Culakova 2014 · lösemi dışı hematolojik malignite %20–25 · akut lösemi %85–95 Flowers 2013</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Triyaj</td><td class=\"border border-slate-200 p-2 align-top\">Son 6 hafta içinde sistemik kanser tedavisi almış olmak nötropenik olma olasılığını gösterir</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İlk adım</td><td class=\"border border-slate-200 p-2 align-top\">En az iki set kan kültürü (santral kateter varsa biri kateterden); hemen ardından, başvurudan itibaren 60 dakika içinde ampirik antibiyotik; görüntüleme ve laboratuvar tedaviyi geciktirmez</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Risk</td><td class=\"border border-slate-200 p-2 align-top\">Talcott, MASCC ve CISNE geçerli; MASCC ≥21 ya da CISNE 0 düşük risk. Skorlar nötropeninin derinliğine ve süresine bakmaz</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yüksek risk</td><td class=\"border border-slate-200 p-2 align-top\">Yatış ve IV antipsödomonal beta-laktam monoterapisi (sefepim, meropenem, imipenem, piperasilin-tazobaktam)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Düşük risk</td><td class=\"border border-slate-200 p-2 align-top\">İlk dozdan sonra en az 4 saat gözlem; ağızdan siprofloksasin 750 mg günde iki + amoksisilin-klavulanat</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Ayrıntı ve tüm dozlar: <a href=\"/topics/onkoloji/febril-notropeni-konu\" class=\"text-teal-700 underline font-semibold\">Febril Nötropeni</a>.</p>"
     },
     {
       "heading": "2. Tümör Lizis Sendromu",
@@ -78,7 +96,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürüm</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li>Önceki sürümde yalnız iki başlık (“Metabolik Aciller”, “Yapısal ve Enfeksiyöz Aciller”) vardı, içerik yoktu. Sayfa bu sitede kaynaklı olarak işlenmiş iki acille dolduruldu.</li><li><strong>Omurilik basısı, vena kava superior sendromu, malignite hiperkalsemisi</strong> gibi öteki onkolojik aciller için bu sayfanın kaynak klasöründe yayın yok; kaynaksız özet yazılmadı. Kaynaklar eklendiğinde bu sayfaya bölüm olarak girer. Kanser ağrısında omurilik basısının ilk yönetimi: <a href=\"/topics/onkoloji/kanser-agrisi-yonetimi\" class=\"text-teal-700 underline font-semibold\">kanser ağrısı</a>.</li></ul></div>"
+      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürüm</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li>Önceki sürümde yalnız iki başlık (“Metabolik Aciller”, “Yapısal ve Enfeksiyöz Aciller”) vardı, içerik yoktu. Sayfa bu sitede kaynaklı olarak işlenmiş iki acille dolduruldu.</li><li><strong>Omurilik basısı, vena kava superior sendromu, malignite hiperkalsemisi</strong> gibi öteki onkolojik aciller için bu sayfanın kaynak klasöründe yayın yok; kaynaksız özet yazılmadı. Kaynaklar eklendiğinde bu sayfaya bölüm olarak girer. Kanser ağrısında omurilik basısının ilk yönetimi: <a href=\"/topics/onkoloji/kanser-agrisi-yonetimi\" class=\"text-teal-700 underline font-semibold\">kanser ağrısı</a>.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate adı, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
