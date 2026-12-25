@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 366" width="640" height="366" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kasıktan lenf düğümü alınırken tersine lenfatik haritalama</title>
+<desc id="d">Kasık bölgesi. Ayak parmak aralarına verilen Teknesyum-99m bacağı boşaltan düğümlerde toplanır; gama probu bunları sıcak bulur, bu düğümler korunur. Gövde ve kasık derisine verilen ICG ya da mavi boya gövdeyi boşaltan düğümlerde toplanır; radyoaktif olmayan bu düğümler flebe alınır. Böylece donör bacakta lenfödem riski çok azalır.</desc>
+<rect width="640" height="366" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Bacağın düğümü kalır, gövdenin düğümü alınır</text>
+<path d="M236 50 L404 50 C408 90 404 120 410 150 C414 210 392 270 384 352 L330 352 C332 280 326 230 316 192 L300 176 L236 164 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M240 82 L402 140" fill="none" stroke="#a8a29e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="350" y="68" font-size="11.5" font-weight="800" fill="#78350f">gövde</text>
+<text x="276" y="250" font-size="11.5" font-weight="800" fill="#78350f">bacak</text>
+<circle cx="300" cy="60" r="6" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<path d="M300 66 C306 86 316 98 326 112 M300 66 C318 88 338 98 350 116" fill="none" stroke="#16a34a" stroke-width="3"/>
+<ellipse cx="326" cy="120" rx="12" ry="9" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<ellipse cx="352" cy="124" rx="12" ry="9" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<path d="M356 336 C352 280 350 220 356 184 M362 336 C366 280 372 220 376 184" fill="none" stroke="#dc2626" stroke-width="3"/>
+<ellipse cx="354" cy="176" rx="12" ry="9" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<ellipse cx="378" cy="174" rx="12" ry="9" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<rect x="20" y="60" width="196" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="80" font-size="12.5" font-weight="800" fill="#064e3b">ICG ya da mavi boya</text><text x="32" y="99" font-size="11.5" fill="#064e3b">gövde ve kasık derisine</text>
+<path d="M216 84 L292 62" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="424" y="84" width="196" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="436" y="104" font-size="12.5" font-weight="800" fill="#064e3b">Kritik olmayan düğüm</text><text x="436" y="123" font-size="11.5" fill="#064e3b">radyoaktif değil</text><text x="436" y="141" font-size="11.5" fill="#064e3b">→ flebe alınır</text>
+<path d="M424 118 L366 124" fill="none" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="424" y="184" width="196" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="436" y="204" font-size="12.5" font-weight="800" fill="#7f1d1d">Kritik düğüm</text><text x="436" y="223" font-size="11.5" fill="#7f1d1d">gama probunda sıcak</text><text x="436" y="241" font-size="11.5" fill="#7f1d1d">→ yerinde bırakılır</text>
+<path d="M424 210 L390 180" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="20" y="284" width="196" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="304" font-size="12.5" font-weight="800" fill="#7f1d1d">Teknesyum-99m</text><text x="32" y="323" font-size="11.5" fill="#7f1d1d">ayak parmak aralarına</text>
+<path d="M216 310 L346 334" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#o)"/>
+<rect x="424" y="284" width="196" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="436" y="304" font-size="12.5" font-weight="800" fill="#1e293b">Sonuç</text><text x="436" y="323" font-size="11.5" fill="#1e293b">donör bacakta lenfödem</text><text x="436" y="341" font-size="11.5" fill="#1e293b">riski %0’a yaklaşır</text>
+</svg>
