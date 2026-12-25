@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 374" width="640" height="374" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İnme sonrası infarkt boyutuna göre antikoagülan başlama zamanı</title>
+<desc id="d">Üç beyin çizimi ve gün çizelgesi. GİA’da doku hasarı yoktur, antikoagülan ilk 24 saatte başlanabilir. Hafif–orta infarktta 1–4. günler arasında başlanır. Geniş infarkt, kontrolsüz hipertansiyon ya da hemorajik dönüşümde en az 4–7 gün, bazen 12–14 güne kadar beklenir ve önce BT ya da MR yinelenir. Büyük infarktta hasarlı damardan kanama riski yüksektir.</desc>
+<rect width="640" height="374" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İnfarkt büyüdükçe antikoagülan gecikir</text>
+<path d="M250 66 L250 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="250" y="60" font-size="11" text-anchor="middle" fill="#1e293b">0</text>
+<path d="M300 66 L300 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="300" y="60" font-size="11" text-anchor="middle" fill="#1e293b">2</text>
+<path d="M350 66 L350 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="350" y="60" font-size="11" text-anchor="middle" fill="#1e293b">4</text>
+<path d="M400 66 L400 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="400" y="60" font-size="11" text-anchor="middle" fill="#1e293b">6</text>
+<path d="M450 66 L450 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="450" y="60" font-size="11" text-anchor="middle" fill="#1e293b">8</text>
+<path d="M500 66 L500 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="500" y="60" font-size="11" text-anchor="middle" fill="#1e293b">10</text>
+<path d="M550 66 L550 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="550" y="60" font-size="11" text-anchor="middle" fill="#1e293b">12</text>
+<path d="M600 66 L600 282" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="600" y="60" font-size="11" text-anchor="middle" fill="#1e293b">14</text>
+<text x="196" y="60" font-size="11.5" font-weight="800" fill="#1e293b">gün</text>
+<ellipse cx="54" cy="104" rx="34" ry="28" fill="#fce7f3" stroke="#be185d" stroke-width="2"/><path d="M54 76 L54 132" fill="none" stroke="#be185d" stroke-width="1.5"/>
+<text x="98" y="100" font-size="11.5" font-weight="800" fill="#1e293b">GİA</text>
+<text x="98" y="117" font-size="11.5" fill="#1e293b">infarkt yok</text>
+<rect x="250" y="90" width="25" height="28" fill="#34d399" stroke="none"/>
+<text x="283" y="108" font-size="11.5" font-weight="800" fill="#1e293b">ilk 24 saat</text>
+<ellipse cx="54" cy="176" rx="34" ry="28" fill="#fce7f3" stroke="#be185d" stroke-width="2"/><path d="M54 148 L54 204" fill="none" stroke="#be185d" stroke-width="1.5"/><ellipse cx="70" cy="176" rx="6" ry="6.8999999999999995" fill="#7f1d1d" stroke="#450a0a" stroke-width="1"/>
+<text x="98" y="172" font-size="11.5" font-weight="800" fill="#1e293b">Hafif–orta</text>
+<text x="98" y="189" font-size="11.5" fill="#1e293b">küçük alan</text>
+<rect x="275" y="162" width="75" height="28" fill="#fbbf24" stroke="none"/>
+<text x="358" y="180" font-size="11.5" font-weight="800" fill="#1e293b">24–96 saat</text>
+<ellipse cx="54" cy="248" rx="34" ry="28" fill="#fce7f3" stroke="#be185d" stroke-width="2"/><path d="M54 220 L54 276" fill="none" stroke="#be185d" stroke-width="1.5"/><ellipse cx="70" cy="248" rx="14" ry="16.099999999999998" fill="#7f1d1d" stroke="#450a0a" stroke-width="1"/>
+<text x="98" y="244" font-size="11.5" font-weight="800" fill="#1e293b">Geniş infarkt</text>
+<text x="98" y="261" font-size="11.5" fill="#1e293b">ya da kanama</text>
+<rect x="350" y="234" width="75" height="28" fill="#f87171" stroke="none"/>
+<rect x="425" y="234" width="175" height="28" fill="#fecaca" stroke="#dc2626" stroke-dasharray="4 3"/>
+<text x="387.5" y="252" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">en az 4–7</text>
+<text x="512.5" y="252" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">ağırsa 12–14’e kadar</text>
+<rect x="20" y="292" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="312" font-size="12.5" font-weight="800" fill="#1e293b">Neden beklenir?</text><text x="32" y="331" font-size="11.5" fill="#1e293b">geniş hasarlı dokuya kanama riski</text><text x="32" y="349" font-size="11.5" fill="#1e293b">başlamadan önce BT/MR yinelenir</text>
+<rect x="330" y="292" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="312" font-size="12.5" font-weight="800" fill="#1e3a8a">48 saatten uzun bekleniyorsa</text><text x="342" y="331" font-size="11.5" fill="#1e3a8a">kanama yoksa aspirin köprüsü</text><text x="342" y="349" font-size="11.5" fill="#1e3a8a">antikoagülan başlayınca aspirin kesilir</text>
+</svg>

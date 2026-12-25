@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 348" width="640" height="348" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Paroksismal AF ataklarını yakalamada izlem süresinin etkisi</title>
+<desc id="d">Üstte zaman çizgisi üzerinde seyrek ve kısa AF atakları kırmızı çizgilerle gösterilir. Altta üç izlem penceresi: 24–48 saatlik Holter atakların arasına denk gelir ve kaçırır; 14–30 günlük yama bir atağı yakalar; implante edilen monitör yıllarca kaydeder ve hepsini yakalar. CRYSTAL-AF’de ICM ile AF saptama 6. ayda yüzde 8,9, 12. ayda 12,4, 36. ayda 30,0’dır. Atakların yerleri örnektir.</desc>
+<rect width="640" height="348" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kısa pencere, seyrek atağı kaçırır</text>
+<text x="20" y="62" font-size="11.5" font-weight="800" fill="#1e293b">kalp ritmi</text>
+<path d="M130 58 L616 58" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<rect x="246" y="44" width="8" height="28" fill="#dc2626" stroke="none"/>
+<rect x="368" y="44" width="8" height="28" fill="#dc2626" stroke="none"/>
+<rect x="394" y="44" width="8" height="28" fill="#dc2626" stroke="none"/>
+<rect x="516" y="44" width="8" height="28" fill="#dc2626" stroke="none"/>
+<rect x="592" y="44" width="8" height="28" fill="#dc2626" stroke="none"/>
+<text x="130" y="88" font-size="11.5" fill="#1e293b">inme</text>
+<path d="M136 78 L136 64" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="262" y="88" font-size="11.5" fill="#7f1d1d">kırmızı: kısa, belirtisiz AF atağı</text>
+<text x="20" y="130" font-size="11.5" font-weight="800" fill="#1e293b">24–48 saat Holter</text>
+<rect x="130" y="112" width="24" height="28" fill="#fca5a5" stroke="#475569"/>
+<text x="162" y="130" font-size="11.5" font-weight="800" fill="#7f1d1d">kaçırır</text>
+<text x="20" y="174" font-size="11.5" font-weight="800" fill="#1e293b">14–30 gün yama</text>
+<rect x="130" y="156" width="140" height="28" fill="#fcd34d" stroke="#475569"/>
+<circle cx="250" cy="170" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="278" y="174" font-size="11.5" font-weight="800" fill="#78350f">bir atak yakalar</text>
+<text x="20" y="218" font-size="11.5" font-weight="800" fill="#1e293b">ICM (yıllarca)</text>
+<rect x="130" y="200" width="486" height="28" fill="#86efac" stroke="#475569"/>
+<circle cx="250" cy="214" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="372" cy="214" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="398" cy="214" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="520" cy="214" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="596" cy="214" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="272" y="218" font-size="11.5" font-weight="800" fill="#064e3b">hepsini yakalar</text>
+<text x="20" y="266" font-size="13" font-weight="800" fill="#1e293b">CRYSTAL-AF: AF saptanan hasta</text>
+<text x="20" y="290" font-size="11.5" font-weight="800" fill="#1e293b">6. ay</text>
+<rect x="20" y="298" width="35.6" height="16" fill="#34d399" stroke="none"/>
+<text x="61.6" y="311" font-size="11.5" fill="#1e293b">ICM %8,9</text>
+<rect x="20" y="320" width="5.6" height="16" fill="#94a3b8" stroke="none"/>
+<text x="31.6" y="333" font-size="11.5" fill="#1e293b">standart %1,4</text>
+<text x="225" y="290" font-size="11.5" font-weight="800" fill="#1e293b">12. ay</text>
+<rect x="225" y="298" width="49.6" height="16" fill="#34d399" stroke="none"/>
+<text x="280.6" y="311" font-size="11.5" fill="#1e293b">ICM %12,4</text>
+<rect x="225" y="320" width="8" height="16" fill="#94a3b8" stroke="none"/>
+<text x="239" y="333" font-size="11.5" fill="#1e293b">standart %2</text>
+<text x="430" y="290" font-size="11.5" font-weight="800" fill="#1e293b">36. ay</text>
+<rect x="430" y="298" width="120" height="16" fill="#34d399" stroke="none"/>
+<text x="556" y="311" font-size="11.5" fill="#1e293b">ICM %30</text>
+<rect x="430" y="320" width="12" height="16" fill="#94a3b8" stroke="none"/>
+<text x="448" y="333" font-size="11.5" fill="#1e293b">standart %3</text>
+</svg>
