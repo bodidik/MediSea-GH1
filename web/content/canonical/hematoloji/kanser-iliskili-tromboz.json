@@ -1,8 +1,76 @@
 {
   "title": "Kanser İlişkili Tromboz (CAT): Risk Sınıflaması, Profilaksi ve Tedavi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Carrier M, Abou-Nassar K, Mallick R, et al. Apixaban to Prevent Venous Thromboembolism in Patients with Cancer. N Engl J Med 2019;380(8):711–719",
+        "yil": 2019,
+        "url": "https://doi.org/10.1056/NEJMoa1814468",
+        "tur": "makale"
+      },
+      {
+        "ad": "Khorana AA, Kuderer NM, Culakova E, et al. Development and validation of a predictive model for chemotherapy-associated thrombosis. Blood 2008;111(10):4902–4907",
+        "yil": 2008,
+        "url": "https://doi.org/10.1182/blood-2007-10-116327",
+        "tur": "makale"
+      },
+      {
+        "ad": "Khorana AA, Soff GA, Kakkar AK, et al. Rivaroxaban for Thromboprophylaxis in High-Risk Ambulatory Patients with Cancer. N Engl J Med 2019;380(8):720–728",
+        "yil": 2019,
+        "url": "https://doi.org/10.1056/NEJMoa1814630",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lee AY, Levine MN, Baker RI, et al. Low-molecular-weight heparin versus a coumarin for the prevention of recurrent venous thromboembolism in patients with cancer. N Engl J Med 2003;349(2):146–153",
+        "yil": 2003,
+        "url": "https://doi.org/10.1056/NEJMoa025313",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lee AYY, Kamphuisen PW, Meyer G, et al. Tinzaparin vs Warfarin for Treatment of Acute Venous Thromboembolism in Patients With Active Cancer: A Randomized Clinical Trial. JAMA 2015;314(7):677–686",
+        "yil": 2015,
+        "url": "https://doi.org/10.1001/jama.2015.9243",
+        "tur": "makale"
+      },
+      {
+        "ad": "Li A, Wu Q, Luo S, et al. Derivation and Validation of a Risk Assessment Model for Immunomodulatory Drug-Associated Thrombosis Among Patients With Multiple Myeloma. J Natl Compr Canc Netw 2019;17(7):840–847",
+        "yil": 2019,
+        "url": "https://doi.org/10.6004/jnccn.2018.7273",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mahé I, Carrier M, Mayeur D, et al. Extended Reduced-Dose Apixaban for Cancer-Associated Venous Thromboembolism. N Engl J Med 2025;392(14):1363–1373",
+        "yil": 2025,
+        "url": "https://doi.org/10.1056/NEJMoa2416112",
+        "tur": "makale"
+      },
+      {
+        "ad": "McBane RD 2nd, Wysokinski WE, Le-Rademacher JG, et al. Apixaban and dalteparin in active malignancy-associated venous thromboembolism: The ADAM VTE trial. J Thromb Haemost 2020;18(2):411–421",
+        "yil": 2020,
+        "url": "https://doi.org/10.1111/jth.14662",
+        "tur": "makale"
+      },
+      {
+        "ad": "Raskob GE, van Es N, Verhamme P, et al. Edoxaban for the Treatment of Cancer-Associated Venous Thromboembolism. N Engl J Med 2018;378(7):615–624",
+        "yil": 2018,
+        "url": "https://doi.org/10.1056/NEJMoa1711948",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sanfilippo KM, Luo S, Wang TF, et al. Predicting venous thromboembolism in multiple myeloma: development and validation of the IMPEDE VTE score. Am J Hematol 2019;94(11):1176–1184",
+        "yil": 2019,
+        "url": "https://doi.org/10.1002/ajh.25603",
+        "tur": "makale"
+      },
+      {
+        "ad": "Young AM, Marshall A, Thirlwall J, et al. Comparison of an Oral Factor Xa Inhibitor With Low Molecular Weight Heparin in Patients With Cancer With Venous Thromboembolism: Results of a Randomized Trial (SELECT-D). J Clin Oncol 2018;36(20):2017–2023",
+        "yil": 2018,
+        "url": "https://doi.org/10.1200/JCO.2018.78.8034",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "antikoagulasyon",
-    "updatedAt": "06 Eyl 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Hematoloji",
       "Kanser İlişkili Tromboz",
@@ -23,7 +91,7 @@
     },
     {
       "heading": "📊 2. Khorana Skoru: Ambulatuar Hastada Risk Sınıflaması",
-      "html": "<p>Kemoterapiye başlanacak <strong>ambulatuar solid tümör</strong> hastalarında VTE riskini öngörmek için kılavuzlarca önerilen standart araçtır.</p><table class=\"min-w-full text-xs\"><thead><tr><th>Risk faktörü</th><th>Puan</th></tr></thead><tbody><tr><td><strong>Çok yüksek riskli tümör bölgesi</strong> (mide, pankreas)</td><td><strong>+2</strong></td></tr><tr><td><strong>Yüksek riskli tümör bölgesi</strong> (akciğer, lenfoma, mesane, testis, jinekolojik maligniteler)</td><td><strong>+1</strong></td></tr><tr><td>Kemoterapi öncesi trombosit <strong>≥ 350.000/µL</strong> (350 × 10⁹/L)</td><td><strong>+1</strong></td></tr><tr><td>Hemoglobin <strong>&lt; 10 g/dL</strong> veya eritropoetin (ESA) kullanımı</td><td><strong>+1</strong></td></tr><tr><td>Kemoterapi öncesi lökosit <strong>&gt; 11.000/µL</strong> (11 × 10⁹/L)</td><td><strong>+1</strong></td></tr><tr><td>Vücut kitle indeksi <strong>≥ 35 kg/m²</strong></td><td><strong>+1</strong></td></tr></tbody></table><p><strong>Risk kategorileri:</strong> düşük risk <strong>0 puan</strong> · orta risk <strong>1-2 puan</strong> · yüksek risk <strong>≥ 3 puan.</strong> Bazı güncel kılavuzlar modifiye kesim değeri olarak <strong>≥ 2 puanı</strong> yüksek risk kabul etmektedir.</p>"
+      "html": "<p>Kemoterapiye başlanacak <strong>ambulatuar solid tümör</strong> hastalarında VTE riskini öngörmek için kılavuzlarca önerilen standart araçtır (Khorana 2008).</p><table class=\"min-w-full text-xs\"><thead><tr><th>Risk faktörü</th><th>Puan</th></tr></thead><tbody><tr><td><strong>Çok yüksek riskli tümör bölgesi</strong> (mide, pankreas)</td><td><strong>+2</strong></td></tr><tr><td><strong>Yüksek riskli tümör bölgesi</strong> (akciğer, lenfoma, mesane, testis, jinekolojik maligniteler)</td><td><strong>+1</strong></td></tr><tr><td>Kemoterapi öncesi trombosit <strong>≥ 350.000/µL</strong> (350 × 10⁹/L)</td><td><strong>+1</strong></td></tr><tr><td>Hemoglobin <strong>&lt; 10 g/dL</strong> veya eritropoetin (ESA) kullanımı</td><td><strong>+1</strong></td></tr><tr><td>Kemoterapi öncesi lökosit <strong>&gt; 11.000/µL</strong> (11 × 10⁹/L)</td><td><strong>+1</strong></td></tr><tr><td>Vücut kitle indeksi <strong>≥ 35 kg/m²</strong></td><td><strong>+1</strong></td></tr></tbody></table><p><strong>Risk kategorileri:</strong> düşük risk <strong>0 puan</strong> · orta risk <strong>1-2 puan</strong> · yüksek risk <strong>≥ 3 puan.</strong> Bazı güncel kılavuzlar modifiye kesim değeri olarak <strong>≥ 2 puanı</strong> yüksek risk kabul etmektedir.</p>"
     },
     {
       "heading": "🧬 3. Khorana'nın Genişletilmiş Modelleri",
@@ -31,11 +99,11 @@
     },
     {
       "heading": "🩸 4. Multiple Myelom: IMPEDE-VTE ve SAVED",
-      "html": "<p>Multiple myelomda, özellikle <strong>immünmodülatör ilaç (IMiD: lenalidomid, talidomid, pomalidomid)</strong> alan ve bunu yüksek doz deksametazon ile antrasiklinlerle (doksorubisin) kombine eden hastalarda VTE riski çok yüksektir. NCCN ve uluslararası kılavuzlar bu grupta iki skoru önerir.</p><p><strong>IMPEDE-VTE:</strong></p><table class=\"min-w-full text-xs\"><thead><tr><th>Parametre</th><th>Puan</th></tr></thead><tbody><tr><td>İmmünmodülatör ilaç (IMiD) kullanımı</td><td><strong>+4</strong></td></tr><tr><td>Pelvis, kalça veya femur kırığı</td><td><strong>+4</strong></td></tr><tr><td>MM tanısından önce geçirilmiş VTE</td><td><strong>+5</strong></td></tr><tr><td>Tünelli hat veya santral venöz kateter</td><td><strong>+2</strong></td></tr><tr><td>Doksorubisin veya çoklu ajan kemoterapi</td><td><strong>+2</strong></td></tr><tr><td>Deksametazon — yüksek doz (&gt; 480 mg/ay)</td><td><strong>+2</strong></td></tr><tr><td>Deksametazon — düşük doz (≤ 480 mg/ay)</td><td><strong>+1</strong></td></tr><tr><td>Vücut kitle indeksi ≥ 30 kg/m²</td><td><strong>+1</strong></td></tr><tr><td>Eritropoetin (ESA) kullanımı</td><td><strong>+1</strong></td></tr><tr><td>Asya veya Pasifik Adalı köken</td><td><strong>-3</strong></td></tr><tr><td>Terapötik LMWH / warfarin altında olmak</td><td><strong>-4</strong></td></tr><tr><td>Profilaktik LMWH / aspirin altında olmak</td><td><strong>-2</strong></td></tr></tbody></table><p>Toplam <strong>≥ 8 puan</strong> yüksek riski temsil eder.</p><p><strong>SAVED:</strong> cerrahi öyküsü (+1) · Asya kökeni (-1) · geçmiş VTE öyküsü (+3) · yaş ≥ 65 (+1) · deksametazon dozu (standart doz +1, yüksek doz +2). <strong>≥ 2 puan</strong> yüksek risk.</p><p><strong>Tedavi yaklaşımı (NCCN):</strong></p><ul class=\"mb-4\"><li><strong>Düşük risk</strong> (IMPEDE &lt; 8 veya SAVED &lt; 2): günlük <strong>81-325 mg aspirin</strong> monoterapisi yeterlidir.</li><li><strong>Yüksek risk</strong> (IMPEDE ≥ 8 veya SAVED ≥ 2): profilaktik dozda <strong>LMWH</strong> (örn. enoksaparin 40 mg/gün SC) veya oral <strong>rivaroksaban 10 mg/gün.</strong></li></ul>"
+      "html": "<p>Multiple myelomda, özellikle <strong>immünmodülatör ilaç (IMiD: lenalidomid, talidomid, pomalidomid)</strong> alan ve bunu yüksek doz deksametazon ile antrasiklinlerle (doksorubisin) kombine eden hastalarda VTE riski çok yüksektir. NCCN ve uluslararası kılavuzlar bu grupta iki skoru önerir (Sanfilippo 2019; Li 2019).</p><p><strong>IMPEDE-VTE:</strong></p><table class=\"min-w-full text-xs\"><thead><tr><th>Parametre</th><th>Puan</th></tr></thead><tbody><tr><td>İmmünmodülatör ilaç (IMiD) kullanımı</td><td><strong>+4</strong></td></tr><tr><td>Pelvis, kalça veya femur kırığı</td><td><strong>+4</strong></td></tr><tr><td>MM tanısından önce geçirilmiş VTE</td><td><strong>+5</strong></td></tr><tr><td>Tünelli hat veya santral venöz kateter</td><td><strong>+2</strong></td></tr><tr><td>Doksorubisin veya çoklu ajan kemoterapi</td><td><strong>+2</strong></td></tr><tr><td>Deksametazon — yüksek doz (&gt; 480 mg/ay)</td><td><strong>+2</strong></td></tr><tr><td>Deksametazon — düşük doz (≤ 480 mg/ay)</td><td><strong>+1</strong></td></tr><tr><td>Vücut kitle indeksi ≥ 30 kg/m²</td><td><strong>+1</strong></td></tr><tr><td>Eritropoetin (ESA) kullanımı</td><td><strong>+1</strong></td></tr><tr><td>Asya veya Pasifik Adalı köken</td><td><strong>-3</strong></td></tr><tr><td>Terapötik LMWH / warfarin altında olmak</td><td><strong>-4</strong></td></tr><tr><td>Profilaktik LMWH / aspirin altında olmak</td><td><strong>-2</strong></td></tr></tbody></table><p>Toplam <strong>≥ 8 puan</strong> yüksek riski temsil eder.</p><p><strong>SAVED:</strong> cerrahi öyküsü (+1) · Asya kökeni (-1) · geçmiş VTE öyküsü (+3) · yaş ≥ 65 (+1) · deksametazon dozu (standart doz +1, yüksek doz +2). <strong>≥ 2 puan</strong> yüksek risk.</p><p><strong>Tedavi yaklaşımı (NCCN):</strong></p><ul class=\"mb-4\"><li><strong>Düşük risk</strong> (IMPEDE &lt; 8 veya SAVED &lt; 2): günlük <strong>81-325 mg aspirin</strong> monoterapisi yeterlidir.</li><li><strong>Yüksek risk</strong> (IMPEDE ≥ 8 veya SAVED ≥ 2): profilaktik dozda <strong>LMWH</strong> (örn. enoksaparin 40 mg/gün SC) veya oral <strong>rivaroksaban 10 mg/gün.</strong></li></ul>"
     },
     {
       "heading": "🛡️ 5. Ambulatuar Birincil Profilaksi ve DOAC Sınırlandırmaları",
-      "html": "<p>ASCO, ASH ve NCCN, ayaktan kemoterapi alan <strong>tüm</strong> kanser hastalarına rutin birincil farmakolojik profilaksi uygulanmasını <strong>önermemektedir.</strong></p><p>Ancak kanama yönünden aktif odağı veya yüksek riski olmayan, <strong>Khorana skoru ≥ 2</strong> olan orta-yüksek riskli ambulatuar hastalarda birincil profilaksi düşünülmelidir:</p><ul class=\"mb-4\"><li><strong>DOAC:</strong> apiksaban <strong>2.5 mg BID</strong> veya rivaroksaban <strong>10 mg QD.</strong> <strong>AVERT</strong> ve <strong>CASSINI</strong> randomize çalışmalarında DOAC'lar plaseboya kıyasla majör kanamayı hafif artırmakla birlikte VTE riskini anlamlı ölçüde düşürmüştür.</li><li><strong>Parenteral:</strong> profilaktik dozda LMWH (dalteparin veya enoksaparin).</li></ul><p><strong>DOAC'ın sınırlandırıldığı üç grup:</strong></p><ul class=\"mb-4\"><li><strong>Rezeke edilmemiş Gİ ve gastroözofageal tümörler:</strong> mide, gastroözofageal bileşke veya özofagus kanserinde DOAC (özellikle rivaroksaban) mukozal hasara bağlı <strong>majör Gİ kanama riskini ciddi şekilde artırır.</strong> Profilakside LMWH tercih edilir.</li><li><strong>Gİ rezeksiyonu geçirmiş hastalar:</strong> mide, proksimal ince bağırsak veya kolon (apiksaban için özellikle kolon) rezeksiyonunda DOAC emilimi suboptimal kalabilir ve yetersiz antikoagülasyona yol açar; parenteral LMWH daha güvenlidir.</li><li><strong>İlaç etkileşimi:</strong> güçlü <strong>CYP3A4 ve P-glikoprotein</strong> inhibitörü/indükleyicisi alan hastalarda birikim veya yetersizlik riski nedeniyle DOAC önerilmez.</li></ul>"
+      "html": "<p>ASCO, ASH ve NCCN, ayaktan kemoterapi alan <strong>tüm</strong> kanser hastalarına rutin birincil farmakolojik profilaksi uygulanmasını <strong>önermemektedir.</strong></p><p>Ancak kanama yönünden aktif odağı veya yüksek riski olmayan, <strong>Khorana skoru ≥ 2</strong> olan orta-yüksek riskli ambulatuar hastalarda birincil profilaksi düşünülmelidir:</p><ul class=\"mb-4\"><li><strong>DOAC:</strong> apiksaban <strong>2.5 mg BID</strong> veya rivaroksaban <strong>10 mg QD.</strong> <strong>AVERT</strong> çalışmasında apiksaban VTE riskini plaseboya göre anlamlı ölçüde düşürdü, majör kanamayı artırdı (Carrier 2019). <strong>CASSINI</strong>'de rivaroksabanın 180 günlük VTE azalması anlamlı değildi; ilaç alınan dönemde VTE daha azdı (Khorana 2019).</li><li><strong>Parenteral:</strong> profilaktik dozda LMWH (dalteparin veya enoksaparin).</li></ul><p><strong>DOAC'ın sınırlandırıldığı üç grup:</strong></p><ul class=\"mb-4\"><li><strong>Rezeke edilmemiş Gİ ve gastroözofageal tümörler:</strong> mide, gastroözofageal bileşke veya özofagus kanserinde DOAC (özellikle rivaroksaban) mukozal hasara bağlı <strong>majör Gİ kanama riskini ciddi şekilde artırır.</strong> Profilakside LMWH tercih edilir.</li><li><strong>Gİ rezeksiyonu geçirmiş hastalar:</strong> mide, proksimal ince bağırsak veya kolon (apiksaban için özellikle kolon) rezeksiyonunda DOAC emilimi suboptimal kalabilir ve yetersiz antikoagülasyona yol açar; parenteral LMWH daha güvenlidir.</li><li><strong>İlaç etkileşimi:</strong> güçlü <strong>CYP3A4 ve P-glikoprotein</strong> inhibitörü/indükleyicisi alan hastalarda birikim veya yetersizlik riski nedeniyle DOAC önerilmez.</li></ul>"
     },
     {
       "heading": "🔪 6. Cerrahi Onkolojide Uzatılmış Postoperatif Profilaksi",
@@ -43,11 +111,11 @@
     },
     {
       "heading": "💊 7. Akut CAT Tedavisi: LMWH ve DOAC Çalışmaları",
-      "html": "<p>Akut CAT (DVT veya PE) gelişen hastada <strong>en az 6 ay</strong> antikoagülasyon gerekir.</p><p><strong>Geleneksel standart — LMWH:</strong> <strong>CLOT</strong> (dalteparin vs. warfarin) ve <strong>CATCH</strong> (tinzaparin vs. warfarin) çalışmaları, LMWH'nin VTE nüksünü önlemede warfarine kıyasla anlamlı derecede daha etkili ve kanama yönünden benzer olduğunu göstermiş; LMWH uzun süre altın standart olmuştur.</p><p><strong>Güncel standart:</strong> Gİ kanama riski veya ciddi ilaç etkileşimi bulunmayan hastalarda kılavuzlar akut CAT tedavisinde <strong>DOAC'ları LMWH'ye tercih eder.</strong> Bu geçişin dayanağı üç randomize çalışmadır:</p><ul class=\"mb-4\"><li><strong>Hokusai-VTE Cancer</strong> (edoksaban vs. dalteparin): Edoksaban VTE rekürrensi yönünden <strong>non-inferior.</strong> Kritik güvenlik sinyali: majör kanama oranları, özellikle <strong>rezeke edilmemiş gastrointestinal tümörü olan hastalarda</strong> anlamlı derecede yüksek saptanmıştır.</li><li><strong>ADAM-VTE</strong> (apiksaban vs. dalteparin): Apiksaban benzer düşük VTE nüks oranları sağlamış; majör kanama dalteparine kıyasla <strong>artmamıştır.</strong></li><li><strong>SELECT-D</strong> (rivaroksaban vs. dalteparin): Rivaroksaban VTE nüksünü önlemede etkili; ancak edoksabana benzer şekilde <strong>luminal Gİ malignitelerinde mukozal kanama eğilimini artırmıştır.</strong></li></ul>"
+      "html": "<p>Akut CAT (DVT veya PE) gelişen hastada <strong>en az 6 ay</strong> antikoagülasyon gerekir.</p><p><strong>Geleneksel standart — LMWH:</strong> <strong>CLOT</strong> (dalteparin vs. warfarin) ve <strong>CATCH</strong> (tinzaparin vs. warfarin) çalışmalarından CLOT'ta dalteparin VTE nüksünü anlamlı ölçüde azalttı, majör kanama benzerdi (Lee 2003); CATCH'te tinzaparinin nüksteki azalması anlamlılığa ulaşmadı, klinik olarak ilgili majör dışı kanama daha azdı (Lee 2015). LMWH uzun süre altın standart olmuştur.</p><p><strong>Güncel standart:</strong> Gİ kanama riski veya ciddi ilaç etkileşimi bulunmayan hastalarda kılavuzlar akut CAT tedavisinde <strong>DOAC'ları LMWH'ye tercih eder.</strong> Bu geçişin dayanağı üç randomize çalışmadır:</p><ul class=\"mb-4\"><li><strong>Hokusai-VTE Cancer</strong> (edoksaban vs. dalteparin): Edoksaban VTE rekürrensi yönünden <strong>non-inferior.</strong> Kritik güvenlik sinyali: majör kanama oranları, özellikle <strong>rezeke edilmemiş gastrointestinal tümörü olan hastalarda</strong> anlamlı derecede yüksek saptanmıştır (Raskob 2018).</li><li><strong>ADAM-VTE</strong> (apiksaban vs. dalteparin): Apiksaban benzer düşük VTE nüks oranları sağlamış; majör kanama dalteparine kıyasla <strong>artmamıştır (McBane 2020).</strong></li><li><strong>SELECT-D</strong> (rivaroksaban vs. dalteparin): Rivaroksaban VTE nüksünü önlemede etkili; ancak edoksabana benzer şekilde <strong>luminal Gİ malignitelerinde mukozal kanama eğilimini artırmıştır (Young 2018).</strong></li></ul>"
     },
     {
       "heading": "⏳ 8. Uzatılmış Tedavi: API-CAT Çalışması",
-      "html": "<p>İlk 3-6 aylık terapötik fazı tamamlayan ve <strong>aktif kanseri veya kalıcı risk faktörü devam eden</strong> hastalarda antikoagülasyon süresi belirsizdir (indefinite). Bu uzatılmış sekonder profilaksi fazında azaltılmış dozun yeterliliği yakın döneme kadar netleşmemişti.</p><p><strong>API-CAT</strong> (New England Journal of Medicine, Nisan 2025): Akut CAT tanısıyla ilk <strong>3 ilâ 12 ay</strong> standart tam doz antikoagülan alan ve kanseri hâlen aktif olan hastalarda sekonder korumayı değerlendiren çok merkezli, randomize, çift kör çalışma. Hastalar uzatılmış fazda <strong>apiksaban 2.5 mg BID</strong> ile <strong>apiksaban 5 mg BID</strong> kollarına randomize edilmiştir.</p><ul class=\"mb-4\"><li><strong>Etkinlik:</strong> Düşük doz apiksaban, tam doza kıyasla rekürren trombozları önlemede <strong>non-inferior</strong> bulunmuştur.</li><li><strong>Güvenlik:</strong> Düşük doz kolunda majör ve klinik olarak ilgili non-majör (CRNMB) kanama sıklığı <strong>anlamlı derecede daha düşüktür.</strong></li></ul><p><strong>Klinik çıkarım:</strong> Aktif kanseri olan ve ilk 6 aylık terapötik dönemi kanama ve nüks olmadan atlatan CAT hastasında, uzatılmış sekonder profilakside <strong>apiksaban 2.5 mg BID</strong> — benzer koruma, üstün güvenlik — kılavuzlara yeni standart rejim olarak girmiştir.</p>"
+      "html": "<p>İlk 3-6 aylık terapötik fazı tamamlayan ve <strong>aktif kanseri veya kalıcı risk faktörü devam eden</strong> hastalarda antikoagülasyon süresi belirsizdir (indefinite). Bu uzatılmış sekonder profilaksi fazında azaltılmış dozun yeterliliği yakın döneme kadar netleşmemişti.</p><p><strong>API-CAT</strong> (New England Journal of Medicine, Nisan 2025): Akut CAT tanısıyla ilk <strong>3 ilâ 12 ay</strong> standart tam doz antikoagülan alan ve kanseri hâlen aktif olan hastalarda sekonder korumayı değerlendiren çok merkezli, randomize, çift kör çalışma. Hastalar uzatılmış fazda <strong>apiksaban 2.5 mg BID</strong> ile <strong>apiksaban 5 mg BID</strong> kollarına randomize edilmiştir.</p><ul class=\"mb-4\"><li><strong>Etkinlik:</strong> Düşük doz apiksaban, tam doza kıyasla rekürren trombozları önlemede <strong>non-inferior</strong> bulunmuştur.</li><li><strong>Güvenlik:</strong> Düşük doz kolunda majör ve klinik olarak ilgili non-majör (CRNMB) kanama sıklığı <strong>anlamlı derecede daha düşüktür (Mahé 2025).</strong></li></ul><p><strong>Klinik çıkarım:</strong> Aktif kanseri olan ve ilk 6 aylık terapötik dönemi kanama ve nüks olmadan atlatan CAT hastasında, uzatılmış sekonder profilakside <strong>apiksaban 2.5 mg BID</strong> — benzer koruma, üstün güvenlik — kılavuzlara yeni standart rejim olarak girmiştir.</p>"
     }
   ]
 }

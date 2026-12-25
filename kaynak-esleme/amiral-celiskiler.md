@@ -297,3 +297,19 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Kardiyoloji: Gillmore 2024, Lopes 2020 (stent trombozu), Tsimikas 2020.
 - Nefroloji: Torres 2012, Meijer 2018, Perkovic 2025 ve 2026, Lafayette 2026, Praga 2003, Lv 2022.
 - Göğüs: Wedzicha 2017.
+
+## Nişansız sayfalar (25 Ara 2026)
+
+Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin okunmadı. Özetin açıkça gösterdiği çelişki sayfada düzeltildi; özetin çözmediği doz, eşik ve oran değişmedi.
+
+### Düzeltilenler
+
+| sayfa | önceki bilgi | özgün yayının özeti (PMID) | durum |
+|---|---|---|---|
+| Metabolik asidoz | BICAR-ICU: hafif/orta asidemide ağır böbrek hasarı varsa bikarbonat diyaliz ihtiyacını ve 28 günlük ölümü azaltır | Jaber 2018 (PMID 29910040): çalışma şiddetli asidemide; ana sonuçta fark yok, 28 günlük sağkalım yalnız AKIN 2–3 alt grubunda daha iyi. Jung 2025, BICARICU-2 (PMID 41159812): bu grupta ölüm farkı yok (%62,1 ve %61,7), diyaliz daha az (%35 ve %50) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Kanser ilişkili tromboz | CLOT ve CATCH: LMWH nüksü warfarinden anlamlı daha çok önler | CLOT, Lee 2003 (PMID 12853587): anlamlı. CATCH, Lee 2015 (PMID 26284719): nüks bileşik ölçütünde anlamlı azalma yok; majör dışı kanama daha az | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Kanser ilişkili tromboz | AVERT ve CASSINI: DOAC VTE riskini anlamlı düşürür | AVERT, Carrier 2019 (PMID 30511879): anlamlı. CASSINI, Khorana 2019 (PMID 30786186): 180 günde anlamlı değil; ilaç alınan dönemde daha az | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+
+### Değiştirilmeyen, kullanıcı kararı bekleyen bilgiler
+
+- Metabolik asidoz: albümin düzeltmesi 2,5 katsayısıyla yazılı. Feldman 2005 (PMID 16310513) 2,3 buluyor ve iki katsayının benzer sonuç verdiğini söylüyor; değişmedi.
