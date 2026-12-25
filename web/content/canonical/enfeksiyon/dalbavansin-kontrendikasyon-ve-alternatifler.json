@@ -1,7 +1,7 @@
 {
   "title": "Dalbavansin: Kontrendikasyonlar, Uyarılar ve Alternatifler",
   "meta": {
-    "updatedAt": "22 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Enfeksiyon",
       "Dalbavansin",
@@ -14,6 +14,36 @@
     "order": 3,
     "nisan": "tegmen",
     "kaynaklar": [
+      {
+        "ad": "Moellering RC. Linezolid: the first oxazolidinone antimicrobial. Ann Intern Med 2003;138(2):135–142",
+        "yil": 2003,
+        "url": "https://doi.org/10.7326/0003-4819-138-2-200301210-00015",
+        "tur": "makale"
+      },
+      {
+        "ad": "Palenzuela L, Hahn NM, Nelson RP Jr, et al. Does linezolid cause lactic acidosis by inhibiting mitochondrial protein synthesis? Clin Infect Dis 2005;40(12):e113–116",
+        "yil": 2005,
+        "url": "https://doi.org/10.1086/430441",
+        "tur": "makale"
+      },
+      {
+        "ad": "Senneville E, Legout L, Valette M, et al. Effectiveness and tolerability of prolonged linezolid treatment for chronic osteomyelitis: a retrospective study. Clin Ther 2006;28(8):1155–1163",
+        "yil": 2006,
+        "url": "https://doi.org/10.1016/j.clinthera.2006.08.001",
+        "tur": "makale"
+      },
+      {
+        "ad": "Weigelt J, Itani K, Stevens D, et al. Linezolid versus vancomycin in treatment of complicated skin and soft tissue infections. Antimicrob Agents Chemother 2005;49(6):2260–2266",
+        "yil": 2005,
+        "url": "https://doi.org/10.1128/AAC.49.6.2260-2266.2005",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wu VC, Wang YT, Wang CY, et al. High frequency of linezolid-associated thrombocytopenia and anemia among patients with end-stage renal disease. Clin Infect Dis 2006;42(1):66–72",
+        "yil": 2006,
+        "url": "https://doi.org/10.1086/498509",
+        "tur": "makale"
+      },
       {
         "ad": "Dalbavancin: Drug information. UpToDate (Lexicomp), 2026",
         "yil": 2026,
@@ -49,11 +79,11 @@
     },
     {
       "heading": "3. Ağır Glikopeptit Reaksiyonunda Alternatifler",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Vankomisine ya da teikoplanine karşı SJS, TEN, DRESS ya da hızlı anafilaksi öyküsü olan hastada çapraz duyarlılık riski göze alınmaz; yapıca glikopeptitlerle ilişkisi olmayan bir sınıf seçilir. Hangi ilacın seçileceği enfeksiyona ve duyarlılığa bağlıdır:</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Glikopeptit dışı seçenekler (MRSA)\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">İlaç</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Etki yeri</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Dikkat</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Daptomisin</td><td class=\"border border-slate-200 p-2 align-top\">Hücre zarı</td><td class=\"border border-slate-200 p-2 align-top\">Pnömoni kaynaklı bakteriyemide kullanılmaz; süren bakteriyemide birleşik tedavi seçenekleri ayrı ele alınır</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Linezolid</td><td class=\"border border-slate-200 p-2 align-top\">Protein sentezi (50S ribozom)</td><td class=\"border border-slate-200 p-2 align-top\">Uzun kullanımda trombositopeni, anemi, laktik asidoz, nöropati, göz toksisitesi; seçici serotonin geri alım engelleyicileriyle serotonin sendromu</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Seftarolin</td><td class=\"border border-slate-200 p-2 align-top\">Hücre duvarı (MRSA'ya etkili beta-laktam)</td><td class=\"border border-slate-200 p-2 align-top\">Beta-laktam alerjisini ayrıca değerlendirin</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ayrıntı: <a href=\"/topics/enfeksiyon/dalbavansin-VISA-VRSA\">VISA ve VRSA</a> · <a href=\"/topics/enfeksiyon/dalbavansin-derleme\">dalbavansin derlemesi</a>.</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Vankomisine ya da teikoplanine karşı SJS, TEN, DRESS ya da hızlı anafilaksi öyküsü olan hastada çapraz duyarlılık riski göze alınmaz; yapıca glikopeptitlerle ilişkisi olmayan bir sınıf seçilir. Hangi ilacın seçileceği enfeksiyona ve duyarlılığa bağlıdır:</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Glikopeptit dışı seçenekler (MRSA)\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">İlaç</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Etki yeri</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Dikkat</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Daptomisin</td><td class=\"border border-slate-200 p-2 align-top\">Hücre zarı</td><td class=\"border border-slate-200 p-2 align-top\">Pnömoni kaynaklı bakteriyemide kullanılmaz; süren bakteriyemide birleşik tedavi seçenekleri ayrı ele alınır</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Linezolid</td><td class=\"border border-slate-200 p-2 align-top\">Protein sentezi (50S ribozom) (Moellering 2003; Weigelt 2005)</td><td class=\"border border-slate-200 p-2 align-top\">Uzun kullanımda trombositopeni, anemi, laktik asidoz, nöropati, göz toksisitesi; seçici serotonin geri alım engelleyicileriyle serotonin sendromu (Wu 2006; Senneville 2006; Palenzuela 2005)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Seftarolin</td><td class=\"border border-slate-200 p-2 align-top\">Hücre duvarı (MRSA'ya etkili beta-laktam)</td><td class=\"border border-slate-200 p-2 align-top\">Beta-laktam alerjisini ayrıca değerlendirin</td></tr></tbody></table></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ayrıntı: <a href=\"/topics/enfeksiyon/dalbavansin-VISA-VRSA\">VISA ve VRSA</a> · <a href=\"/topics/enfeksiyon/dalbavansin-derleme\">dalbavansin derlemesi</a>.</p>"
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Eski sürümde düzeltilenler</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>Sayfa alerji sayfasının kopyasıydı</strong> (aynı 10 hastalık seri, aynı uzun yarı ömür bölümü). Çapraz duyarlılık kararı alerji sayfasına bırakıldı; bu sayfa artık ilacın tüm kontrendikasyon ve uyarılarını topluyor.</li><li><strong>\"10 hastanın tamamı dalbavansin aldı\"</strong> doğru; ama 10'unun reaksiyon tipleri karışıktı (2'si akut böbrek hasarı, 1'i tahammülsüzlük) ve seri çapraz duyarlılığın olmadığını kanıtlamaz.</li><li><strong>\"Belirtiler aylar sonra bile sürer\"</strong> kaynakta böyle değil: kaynak \"ilaç kesildikten çok sonra\" der, süre vermez.</li><li><strong>\"Kesin kontrendikasyonlar: DRESS, SJS, anafilaksi\"</strong> üretici kontrendikasyonu değildir; UpToDate'in vankomisine yeniden maruziyet için koyduğu kuraldan çıkarılan bir sakınmadır. Böyle adlandırıldı.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Eski sürümde düzeltilenler</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>Sayfa alerji sayfasının kopyasıydı</strong> (aynı 10 hastalık seri, aynı uzun yarı ömür bölümü). Çapraz duyarlılık kararı alerji sayfasına bırakıldı; bu sayfa artık ilacın tüm kontrendikasyon ve uyarılarını topluyor.</li><li><strong>\"10 hastanın tamamı dalbavansin aldı\"</strong> doğru; ama 10'unun reaksiyon tipleri karışıktı (2'si akut böbrek hasarı, 1'i tahammülsüzlük) ve seri çapraz duyarlılığın olmadığını kanıtlamaz.</li><li><strong>\"Belirtiler aylar sonra bile sürer\"</strong> kaynakta böyle değil: kaynak \"ilaç kesildikten çok sonra\" der, süre vermez.</li><li><strong>\"Kesin kontrendikasyonlar: DRESS, SJS, anafilaksi\"</strong> üretici kontrendikasyonu değildir; UpToDate'in vankomisine yeniden maruziyet için koyduğu kuraldan çıkarılan bir sakınmadır. Böyle adlandırıldı.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate adı, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
