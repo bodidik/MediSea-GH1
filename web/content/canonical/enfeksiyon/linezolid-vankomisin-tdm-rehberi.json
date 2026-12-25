@@ -3,7 +3,7 @@
   "meta": {
     "nisan": "tegmen",
     "kaynakca": "linezolid",
-    "updatedAt": "21 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Enfeksiyon",
       "Antibiyotikler",
@@ -17,6 +17,24 @@
     "parent": "linezolid-derleme",
     "order": 3,
     "kaynaklar": [
+      {
+        "ad": "Abdul-Aziz MH, Alffenaar JC, Bassetti M, et al. Antimicrobial therapeutic drug monitoring in critically ill adult patients: a Position Paper(). Intensive Care Med 2020;46(6):1127–1153",
+        "yil": 2020,
+        "url": "https://doi.org/10.1007/s00134-020-06050-1",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kawasuji H, Tsuji Y, Ogami C, et al. Proposal of initial and maintenance dosing regimens with linezolid for renal impairment patients. BMC Pharmacol Toxicol 2021;22(1):13",
+        "yil": 2021,
+        "url": "https://doi.org/10.1186/s40360-021-00479-w",
+        "tur": "makale"
+      },
+      {
+        "ad": "Xu J, Lu J, Yuan Y, et al. Establishment and validation of a risk prediction model incorporating concentrations of linezolid and its metabolite PNU142300 for linezolid-induced thrombocytopenia. J Antimicrob Chemother 2023;78(8):1974–1981",
+        "yil": 2023,
+        "url": "https://doi.org/10.1093/jac/dkad191",
+        "tur": "makale"
+      },
       {
         "ad": "Drew RH, Peel TN. Linezolid and tedizolid (oxazolidinones): An overview. UpToDate (son güncelleme 2 Haz 2025)",
         "yil": 2025,
@@ -56,7 +74,7 @@
   "sections": [
     {
       "heading": "Genel Bakış",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kritik hastada enflamasyon, artmış böbrek klirensi, hipoalbüminemi, akut böbrek hasarı, sürekli böbrek yerine koyma tedavisi ve ECMO ilaç düzeyini öngörülemez kılar. Sitokinler damar geçirgenliğini artırıp suda çözünen ilaçların dağılım hacmini büyütür ve yıkım enzimlerini baskılar (Tanaka 2025). Bu yüzden dört uluslararası derneğin ortak yazısı kritik hastada vankomisin, teikoplanin, aminoglikozitler, linezolid, beta-laktamlar ve vorikonazol için rutin ilaç düzeyi izlemini önerir.</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kritik hastada enflamasyon, artmış böbrek klirensi, hipoalbüminemi, akut böbrek hasarı, sürekli böbrek yerine koyma tedavisi ve ECMO ilaç düzeyini öngörülemez kılar. Sitokinler damar geçirgenliğini artırıp suda çözünen ilaçların dağılım hacmini büyütür ve yıkım enzimlerini baskılar (Tanaka 2025). Bu yüzden dört uluslararası derneğin ortak yazısı kritik hastada vankomisin, teikoplanin, aminoglikozitler, linezolid, beta-laktamlar ve vorikonazol için rutin ilaç düzeyi izlemini önerir (Abdul-Aziz 2020).</p>"
     },
     {
       "heading": "⚖️ 1. Vankomisin ve Linezolid: Kritik Hastada Karşılaştırma",
@@ -68,7 +86,7 @@
     },
     {
       "heading": "📊 3. Kanıt ve Engeller",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Düzey izlenen 108 hastalık geriye dönük çalışmada (21'inin eGFR'si &lt;60) tedavi başarısızlığı (toksisite ya da süren enfeksiyon) %14'e karşı %64'tü (UpToDate). Tanaka 2025'in aktardığı ileriye dönük, açık etiketli bir girişim çalışması, proaktif izlemin doza bağlı trombositopeniyi önlemede ya da düzeltmede yararını düşündürdü.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Engeller:</strong> yerleşik tepe ve çukur hedeflerinin olmaması, testin kolay bulunmaması ve istenen dozu verecek ilaç formunun bulunmaması. Etkinliği artırmak için izlemin yararı gösterilmedi. Japonya'da Şubat 2025 itibarıyla linezolid düzeyi sağlık sigortasınca karşılanmıyordu.</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Düzey izlenen 108 hastalık geriye dönük çalışmada (21'inin eGFR'si &lt;60) tedavi başarısızlığı (toksisite ya da süren enfeksiyon) %14'e karşı %64'tü (Kawasuji 2021; Xu 2023). Tanaka 2025'in aktardığı ileriye dönük, açık etiketli bir girişim çalışması, proaktif izlemin doza bağlı trombositopeniyi önlemede ya da düzeltmede yararını düşündürdü.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Engeller:</strong> yerleşik tepe ve çukur hedeflerinin olmaması, testin kolay bulunmaması ve istenen dozu verecek ilaç formunun bulunmaması. Etkinliği artırmak için izlemin yararı gösterilmedi. Japonya'da Şubat 2025 itibarıyla linezolid düzeyi sağlık sigortasınca karşılanmıyordu.</p>"
     },
     {
       "heading": "Çalışma Tablosu: Kanıtın Ağırlığı",
@@ -76,7 +94,7 @@
     },
     {
       "heading": "Okurken Dikkat: Rakamların Arkası",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Önceki sürümden düzeltilenler:</strong> \"inaktif metabolitler 7–8 kat birikir\" (kaynakta katsayı yok), \"hemodiyaliz ilacın %30–35'ini temizler\" (kaynakta 3 saatte %30), obezitede \"8 saatte bir 600 mg\" (UpToDate en çok 450 mg ×3), vankomisin için \"kritik hastada ~%15 akut böbrek hasarı\" ve BOS geçişi için \"%10–30\" (kaynaklarda bu sayılar yok), linezolid için akciğer geçişinin \"%100'ün üstünde\" olduğu.</li><li><strong>\"C<sub>min</sub> &gt;7 ise 12 saatte bir 300 mg'a düşür\" bir kural değildir.</strong> 300 mg ×2 böbrek ve karaciğer yetmezliğinde çalışmalarda denendi; karar düzeye ve kliniğe göre verilir.</li><li><strong>\"Trombositopeni %50 artar\"</strong> ifadesi okunan kaynaklarda yok; çıkarıldı.</li><li><strong>Hedef aralıklar uzlaşıdır, RKÇ ile sınanmadı.</strong> 2–7 ile 2–8 arasındaki fark bu belirsizliği yansıtır.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Önceki sürümden düzeltilenler:</strong> \"inaktif metabolitler 7–8 kat birikir\" (kaynakta katsayı yok), \"hemodiyaliz ilacın %30–35'ini temizler\" (kaynakta 3 saatte %30), obezitede \"8 saatte bir 600 mg\" (UpToDate en çok 450 mg ×3), vankomisin için \"kritik hastada ~%15 akut böbrek hasarı\" ve BOS geçişi için \"%10–30\" (kaynaklarda bu sayılar yok), linezolid için akciğer geçişinin \"%100'ün üstünde\" olduğu.</li><li><strong>\"C<sub>min</sub> &gt;7 ise 12 saatte bir 300 mg'a düşür\" bir kural değildir.</strong> 300 mg ×2 böbrek ve karaciğer yetmezliğinde çalışmalarda denendi; karar düzeye ve kliniğe göre verilir.</li><li><strong>\"Trombositopeni %50 artar\"</strong> ifadesi okunan kaynaklarda yok; çıkarıldı.</li><li><strong>Hedef aralıklar uzlaşıdır, RKÇ ile sınanmadı.</strong> 2–7 ile 2–8 arasındaki fark bu belirsizliği yansıtır.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Mandell adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",

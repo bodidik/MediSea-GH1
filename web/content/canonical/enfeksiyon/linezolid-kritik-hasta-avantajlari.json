@@ -3,7 +3,7 @@
   "meta": {
     "nisan": "tegmen",
     "kaynakca": "linezolid",
-    "updatedAt": "24 Ara 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Enfeksiyon",
       "Antibiyotikler",
@@ -17,6 +17,12 @@
     "parent": "linezolid-derleme",
     "order": 2,
     "kaynaklar": [
+      {
+        "ad": "Stevens DL, Herr D, Lampiris H, et al. Linezolid versus vancomycin for the treatment of methicillin-resistant Staphylococcus aureus infections. Clin Infect Dis 2002;34(11):1481–1490",
+        "yil": 2002,
+        "url": "https://doi.org/10.1086/340353",
+        "tur": "makale"
+      },
       {
         "ad": "Drew RH, Peel TN. Linezolid and tedizolid (oxazolidinones): An overview. UpToDate (son güncelleme 2 Haz 2025)",
         "yil": 2025,
@@ -81,7 +87,7 @@
     },
     {
       "heading": "🫘 3. Böbrek ve Vankomisinle Karşılaştırma",
-      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Böbrek</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>Etikette böbrek yetmezliğinde doz ayarı yok; linezolid böbreğe toksik değildir. Ama metabolitler birikir ve UpToDate'e göre linezolid de birikir; böbrek yetmezliğinde trombositopeni riski artar. \"Böbrek dostu\" demek kan toksisitesi riskini unutturmamalı.</li><li>MRSA hastane pnömonisinde dokuz RKÇ'lik meta-analizde etkinlik ve ölüm farkı yoktu; tek fark vankomisinde daha fazla böbrek toksisitesiydi (Mandell). ZEPHyR'de linezolidle klinik başarı daha yüksekti, 60 gün ölüm farkı yoktu (Wunderink 2012).</li><li>Vankomisinde böbrek hasarı dozlama yöntemine ve eş ilaçlara bağlı: 252 hastada çukur düzeye göre dozlamada %8, EAA'ya göre dozlamada %0–2; aminoglikozitle birlikte %20–30'a kadar; piperasilin-tazobaktamla birlikte bazı çalışmalarda OR 3,5'e kadar (UpToDate, vankomisin).</li><li>MRSA bakteriyemisinde 95 hastalık RKÇ'de klinik kür linezolidle %56, vankomisinle %50 (UpToDate, MRSA bakteriyemisi).</li></ul></div>"
+      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Böbrek</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>Etikette böbrek yetmezliğinde doz ayarı yok; linezolid böbreğe toksik değildir. Ama metabolitler birikir ve UpToDate'e göre linezolid de birikir; böbrek yetmezliğinde trombositopeni riski artar. \"Böbrek dostu\" demek kan toksisitesi riskini unutturmamalı.</li><li>MRSA hastane pnömonisinde dokuz RKÇ'lik meta-analizde etkinlik ve ölüm farkı yoktu; tek fark vankomisinde daha fazla böbrek toksisitesiydi (Mandell). ZEPHyR'de linezolidle klinik başarı daha yüksekti, 60 gün ölüm farkı yoktu (Wunderink 2012).</li><li>Vankomisinde böbrek hasarı dozlama yöntemine ve eş ilaçlara bağlı: 252 hastada çukur düzeye göre dozlamada %8, EAA'ya göre dozlamada %0–2; aminoglikozitle birlikte %20–30'a kadar; piperasilin-tazobaktamla birlikte bazı çalışmalarda OR 3,5'e kadar (UpToDate, vankomisin).</li><li>MRSA bakteriyemisinde 95 hastalık RKÇ'de klinik kür linezolidle %56, vankomisinle %50 (Stevens 2002).</li></ul></div>"
     },
     {
       "heading": "💊 4. Ağızdan Geçiş",
@@ -97,7 +103,7 @@
     },
     {
       "heading": "Okurken Dikkat: Rakamların Arkası",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Önceki sürümden düzeltilenler:</strong> tüberküloz menenjitinde linezolidin \"nörolojik sekeli kısıtladığı ve sağkalım avantajı sağladığı gösterildi\" deniyordu; meta-analizde etki kanıtlanmış değil. Vankomisin için \"yaklaşık %15 akut böbrek hasarı\" kaynakta yok; UpToDate oranı dozlama yöntemine ve eş ilaçlara göre veriyor.</li><li><strong>Kaynağı bulunamayıp çıkarılanlar:</strong> endotrakeal tüpte MRSA biyofilmini azaltma, ağızdan tedavinin \"kateter enfeksiyonu riskini kısıtladığı\" ve sürekli infüzyonun hedefe ulaşmayı \"belirgin artırdığı\" yönündeki kesin ifade (kaynak farmakokinetik üstünlük bildiriyor, klinik değil).</li><li><strong>Doku geçişi ile klinik üstünlük aynı şey değil.</strong> Akciğer epitel sıvısında yüksek düzeye karşın pnömoni RKÇ'lerinde ölüm farkı çıkmadı.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Önceki sürümden düzeltilenler:</strong> tüberküloz menenjitinde linezolidin \"nörolojik sekeli kısıtladığı ve sağkalım avantajı sağladığı gösterildi\" deniyordu; meta-analizde etki kanıtlanmış değil. Vankomisin için \"yaklaşık %15 akut böbrek hasarı\" kaynakta yok; UpToDate oranı dozlama yöntemine ve eş ilaçlara göre veriyor.</li><li><strong>Kaynağı bulunamayıp çıkarılanlar:</strong> endotrakeal tüpte MRSA biyofilmini azaltma, ağızdan tedavinin \"kateter enfeksiyonu riskini kısıtladığı\" ve sürekli infüzyonun hedefe ulaşmayı \"belirgin artırdığı\" yönündeki kesin ifade (kaynak farmakokinetik üstünlük bildiriyor, klinik değil).</li><li><strong>Doku geçişi ile klinik üstünlük aynı şey değil.</strong> Akciğer epitel sıvısında yüksek düzeye karşın pnömoni RKÇ'lerinde ölüm farkı çıkmadı.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Mandell adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
