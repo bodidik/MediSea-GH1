@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">B12 ve folatın homosistein ile metilmalonik asit yıkımındaki rolü</title>
+<desc id="d">İki tepkime çizilidir. Homosisteinin metiyonine dönüşmesi hem folatı hem B12’yi gerektirir. Metilmalonik asidin süksinil-CoA’ya dönüşmesi yalnız B12’yi gerektirir. Bu yüzden folat eksikliğinde yalnız homosistein yükselir, metilmalonik asit normal kalır; B12 eksikliğinde ikisi birden yükselir.</desc>
+<rect width="640" height="320" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">MMA ve homosistein B12 ile folatı nasıl ayırır?</text>
+<rect x="40" y="92" width="180" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="130" y="112" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Homosistein</text>
+<path d="M220 108 L416 108" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="420" y="92" width="180" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="510" y="112" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Metiyonin</text>
+<rect x="240" y="58" width="70" height="26" rx="8" fill="#064e3b"/><text x="275" y="75" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">folat</text>
+<rect x="326" y="58" width="70" height="26" rx="8" fill="#1e3a8a"/><text x="361" y="75" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">B12</text>
+<rect x="40" y="180" width="180" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="130" y="200" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Metilmalonik asit (MMA)</text>
+<path d="M220 196 L416 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="420" y="180" width="180" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="510" y="200" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Süksinil-CoA</text>
+<rect x="284" y="146" width="70" height="26" rx="8" fill="#1e3a8a"/><text x="319" y="163" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">B12</text>
+<rect x="20" y="236" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="256" font-size="12.5" font-weight="800" fill="#064e3b">Folat eksikliği</text><text x="32" y="275" font-size="11.5" fill="#064e3b">homosistein ↑</text><text x="32" y="293" font-size="11.5" fill="#064e3b">MMA normal: B12’li tepkime sürer</text>
+<rect x="330" y="236" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="256" font-size="12.5" font-weight="800" fill="#1e3a8a">B12 eksikliği</text><text x="342" y="275" font-size="11.5" fill="#1e3a8a">homosistein ↑</text><text x="342" y="293" font-size="11.5" fill="#1e3a8a">MMA ↑: iki tepkime de aksar</text>
+</svg>
