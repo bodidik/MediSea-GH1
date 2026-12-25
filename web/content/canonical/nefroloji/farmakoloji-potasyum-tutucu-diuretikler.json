@@ -1,7 +1,21 @@
 {
   "title": "MRA ve ENaC İnhibitörlerinin Karşılaştırmalı Analizi",
   "meta": {
-    "updatedAt": "03 Nis 2026",
+    "kaynaklar": [
+      {
+        "ad": "Pitt B, Zannad F, Remme WJ, et al. The effect of spironolactone on morbidity and mortality in patients with severe heart failure. Randomized Aldactone Evaluation Study Investigators. N Engl J Med 1999;341(10):709–717",
+        "yil": 1999,
+        "url": "https://doi.org/10.1056/NEJM199909023411001",
+        "tur": "makale"
+      },
+      {
+        "ad": "Zannad F, McMurray JJ, Krum H, et al. Eplerenone in patients with systolic heart failure and mild symptoms. N Engl J Med 2011;364(1):11–21",
+        "yil": 2011,
+        "url": "https://doi.org/10.1056/NEJMoa1009492",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Farmakoloji", "Spironolakton", "Amilorid", "Liddle Sendromu", "Kalp Yetmezliği", "MRA"],
     "parent": "diuretikler",
     "order": 5
@@ -17,7 +31,7 @@
     },
     {
       "heading": "2. Ekstra-Renal Etkiler ve Kardiyovasküler Koruma",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki grup arasındaki en kritik klinik fark kalp ve damar sistemi üzerindeki etkileridir:</p>  <div class=\"space-y-4\"><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-xs uppercase mb-1 flex items-center gap-2\">🫀 MRA'lar ve Sistemik Koruma</h4><p class=\"text-xs text-slate-700 leading-relaxed\">MR'lar kardiyomiyosit, endotel, vasküler düz kas ve makrofajlarda yoğun bulunur. Yüksek aldosteron; NADPH oksidaz (oksidatif stres), <strong>PAI-1 ve TGF-β</strong> üzerinden şiddetli kalp-damar fibrozisi (kollajen birikimi) yapar. MRA'lar sistemik reseptörleri bloke ettikleri için <strong>kalp yetmezliğinde (HFrEF/HFpEF) morbidite ve ani kardiyak ölümü dramatik azaltırlar (RALES, EMPHASIS-HF).</strong></p></div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-xs uppercase mb-1 flex items-center gap-2\">⚠️ ENaC İnhibitörleri ve Primer Aldosteronizm</h4><p class=\"text-xs text-slate-700 leading-relaxed\">Sadece böbrekteki ENaC'leri bloke eder, ekstra-renal MR'ları açık bırakırlar. Bu yüzden hiperaldosteronizmin yarattığı miyokardiyal fibrozisi ve KV yıkımı <strong>engelleyemezler</strong>. Bu nedenle primer aldosteronizmde ilk seçenek MRA'dır; amilorid ancak MRA tolere edilemezse kan basıncı için ikinci basamakta kullanılır.</p></div></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki grup arasındaki en kritik klinik fark kalp ve damar sistemi üzerindeki etkileridir:</p>  <div class=\"space-y-4\"><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-xs uppercase mb-1 flex items-center gap-2\">🫀 MRA'lar ve Sistemik Koruma</h4><p class=\"text-xs text-slate-700 leading-relaxed\">MR'lar kardiyomiyosit, endotel, vasküler düz kas ve makrofajlarda yoğun bulunur. Yüksek aldosteron; NADPH oksidaz (oksidatif stres), <strong>PAI-1 ve TGF-β</strong> üzerinden şiddetli kalp-damar fibrozisi (kollajen birikimi) yapar. MRA'lar sistemik reseptörleri bloke ettikleri için <strong>kalp yetmezliğinde (HFrEF/HFpEF) morbidite ve ani kardiyak ölümü dramatik azaltırlar (RALES, EMPHASIS-HF) (Pitt 1999; Zannad 2011).</strong></p></div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-xs uppercase mb-1 flex items-center gap-2\">⚠️ ENaC İnhibitörleri ve Primer Aldosteronizm</h4><p class=\"text-xs text-slate-700 leading-relaxed\">Sadece böbrekteki ENaC'leri bloke eder, ekstra-renal MR'ları açık bırakırlar. Bu yüzden hiperaldosteronizmin yarattığı miyokardiyal fibrozisi ve KV yıkımı <strong>engelleyemezler</strong>. Bu nedenle primer aldosteronizmde ilk seçenek MRA'dır; amilorid ancak MRA tolere edilemezse kan basıncı için ikinci basamakta kullanılır.</p></div></div>"
     },
     {
       "heading": "3. Patofizyolojik ve Genetik Endikasyon (Liddle Sendromu)",

@@ -1,6 +1,32 @@
 {
   "title": "ADPKD İleri Okuma: Moleküler Fizyopatoloji ve Sinyal Yolakları",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Lemoine H, Raud L, Foulquier F, et al. Monoallelic pathogenic ALG5 variants cause atypical polycystic kidney disease and interstitial fibrosis. Am J Hum Genet 2022;109(8):1484–1499",
+        "yil": 2022,
+        "url": "https://doi.org/10.1016/j.ajhg.2022.06.013",
+        "tur": "makale"
+      },
+      {
+        "ad": "Pei Y, Watnick T, He N, et al. Somatic PKD2 mutations in individual kidney and liver cysts support a \"two-hit\" model of cystogenesis in type 2 autosomal dominant polycystic kidney disease. J Am Soc Nephrol 1999;10(7):1524–1529",
+        "yil": 1999,
+        "url": "https://doi.org/10.1681/ASN.V1071524",
+        "tur": "makale"
+      },
+      {
+        "ad": "Senum SR, Li YSM, Benson KA, et al. Monoallelic IFT140 pathogenic variants are an important cause of the autosomal dominant polycystic kidney-spectrum phenotype. Am J Hum Genet 2022;109(1):136–156",
+        "yil": 2022,
+        "url": "https://doi.org/10.1016/j.ajhg.2021.11.016",
+        "tur": "makale"
+      },
+      {
+        "ad": "Watnick TJ, Torres VE, Gandolph MA, et al. Somatic mutation in individual liver cysts supports a two-hit model of cystogenesis in autosomal dominant polycystic kidney disease. Mol Cell 1998;2(2):247–251",
+        "yil": 1998,
+        "url": "https://doi.org/10.1016/s1097-2765(00)80135-5",
+        "tur": "makale"
+      }
+    ],
     "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "ADPKD", "Moleküler", "cAMP", "Warburg Etkisi", "Siliyopati"],
     "parent": "polikistik-bobrek-hastaligi-pkd",
@@ -13,7 +39,7 @@
     },
     {
       "heading": "1. Genetik Temel ve \"İkinci Vuruş\" (Two-Hit) Modeli",
-      "html": "<p>ADPKD vakalarının %78-85'i 16. kromozomda bulunan <strong>PKD1</strong> genindeki, %15-20'si ise 4. kromozomda bulunan <strong>PKD2</strong> genindeki mutasyonlardan kaynaklanır. Son yıllarda tanımlanan GANAB, DNAJB11, ALG5, ALG8, ALG9, IFT140 ve NEK8 gibi minör genlerdeki patojenik varyantlar ise genetik vakaların ufak bir kısmını oluşturur ve genellikle Polikistin-1'in (PC1) endoplazmik retikulumda (ER) olgunlaşmasını veya taşınmasını etkiler.</p><p><strong>Hücresel Mekanizma:</strong> Hastalık genetik olarak otozomal dominant geçişli olsa da, hücresel düzeyde kistogenezin başlaması için sıklıkla normal alelin de somatik bir mutasyona uğraması (heterozigotluk kaybı - LOH) gerektiği (<strong>\"İkinci Vuruş\" modeli</strong>) gösterilmiştir. Son çalışmalar ayrıca bir <strong>\"eşik (threshold) modeli\"</strong>ni de desteklemektedir; buna göre kistogenezin tetiklenmesi için hücre içi PC1/PC2 kompleks aktivitesinin belirli bir kritik eşiğin altına düşmesi yeterlidir.</p>"
+      "html": "<p>ADPKD vakalarının %78-85'i 16. kromozomda bulunan <strong>PKD1</strong> genindeki, %15-20'si ise 4. kromozomda bulunan <strong>PKD2</strong> genindeki mutasyonlardan kaynaklanır (Senum 2022). Son yıllarda tanımlanan GANAB, DNAJB11, ALG5, ALG8, ALG9, IFT140 ve NEK8 gibi minör genlerdeki patojenik varyantlar ise genetik vakaların ufak bir kısmını oluşturur ve genellikle Polikistin-1'in (PC1) endoplazmik retikulumda (ER) olgunlaşmasını veya taşınmasını etkiler (Lemoine 2022; Senum 2022).</p><p><strong>Hücresel Mekanizma:</strong> Hastalık genetik olarak otozomal dominant geçişli olsa da, hücresel düzeyde kistogenezin başlaması için sıklıkla normal alelin de somatik bir mutasyona uğraması (heterozigotluk kaybı - LOH) gerektiği (<strong>\"İkinci Vuruş\" modeli</strong>) gösterilmiştir (Watnick 1998; Pei 1999). Son çalışmalar ayrıca bir <strong>\"eşik (threshold) modeli\"</strong>ni de desteklemektedir; buna göre kistogenezin tetiklenmesi için hücre içi PC1/PC2 kompleks aktivitesinin belirli bir kritik eşiğin altına düşmesi yeterlidir.</p>"
     },
     {
       "heading": "2. Polikistin Kompleksi ve Primer Silyum Disfonksiyonu",

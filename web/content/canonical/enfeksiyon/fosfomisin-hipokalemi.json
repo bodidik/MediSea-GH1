@@ -1,7 +1,15 @@
 {
   "title": "Fosfomisin Sodyum Yükü ve Hipokalemi Yönetimi",
   "meta": {
-    "updatedAt": "28 Mar 2026",
+    "kaynaklar": [
+      {
+        "ad": "Tseng TC, Chuang YC, Yang JL, et al. The Combination of Daptomycin with Fosfomycin is More Effective than Daptomycin Alone in Reducing Mortality of Vancomycin-Resistant Enterococcal Bloodstream Infections: A Retrospective, Comparative Cohort Study. Infect Dis Ther 2023;12(2):589–606",
+        "yil": 2023,
+        "url": "https://doi.org/10.1007/s40121-022-00754-1",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Enfeksiyon", "Antibiyotikler", "Fosfomisin", "Hipokalemi", "Sodyum", "Elektrolit"],
     "parent": "fosfomisin-klinik-rehber",
     "order": 2
@@ -17,7 +25,7 @@
     },
     {
       "heading": "2. Klinik İnsidans ve Çalışma Verileri",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Literatürdeki güncel çalışmalar, hipokalemi sıklığının kullanılan doza ve hasta popülasyonuna bağlı olarak oldukça yüksek olabileceğini göstermektedir:</p><ul class=\"grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-slate-800\"><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>Zirpe ve ark. (2021):</strong> Kritik yoğun bakım hastalarında hipokalemi oranını <strong class=\"text-rose-700\">%61.5</strong> olarak raporlamıştır.</div></li><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>Tseng ve ark. (2023):</strong> VRE bakteremisinde daptomisin-fosfomisin kombinasyonu sırasında <strong class=\"text-amber-600\">%33</strong> oranında hipokalemi gözlemlemiştir.</div></li><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>Karbysheva ve ark. (PROOF):</strong> Protez eklem enfeksiyonu (PJI) olan hastaların <strong class=\"text-amber-600\">%29'unda</strong> hipokalemi saptamıştır.</div></li><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>CONTEPO Verisi (Trial 1):</strong> Daha kontrollü/düşük dozlu rejimleri yansıtan bu çalışmada ciddi hipokalemi (K+ <3.0 mEq/L) oranı <strong class=\"text-indigo-600\">%9.9</strong> olarak bildirilmiştir.</div></li></ul>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Literatürdeki güncel çalışmalar, hipokalemi sıklığının kullanılan doza ve hasta popülasyonuna bağlı olarak oldukça yüksek olabileceğini göstermektedir:</p><ul class=\"grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-slate-800\"><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>Zirpe ve ark. (2021):</strong> Kritik yoğun bakım hastalarında hipokalemi oranını <strong class=\"text-rose-700\">%61.5</strong> olarak raporlamıştır.</div></li><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>Tseng ve ark. (2023):</strong> VRE bakteremisinde daptomisin-fosfomisin kombinasyonu sırasında <strong class=\"text-amber-600\">%33</strong> oranında hipokalemi gözlemlemiştir (Tseng 2023).</div></li><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>Karbysheva ve ark. (PROOF):</strong> Protez eklem enfeksiyonu (PJI) olan hastaların <strong class=\"text-amber-600\">%29'unda</strong> hipokalemi saptamıştır.</div></li><li><div class=\"bg-slate-50 p-3 rounded-xl border border-slate-200\"><strong>CONTEPO Verisi (Trial 1):</strong> Daha kontrollü/düşük dozlu rejimleri yansıtan bu çalışmada ciddi hipokalemi (K+ <3.0 mEq/L) oranı <strong class=\"text-indigo-600\">%9.9</strong> olarak bildirilmiştir.</div></li></ul>"
     },
     {
       "heading": "3. Klinik Yönetim ve Uzman Düzeyinde Yaklaşım",

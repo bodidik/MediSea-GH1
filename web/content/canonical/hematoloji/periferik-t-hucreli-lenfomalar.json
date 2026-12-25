@@ -1,6 +1,26 @@
 {
   "title": "Periferik T-Hücreli Lenfomalar (PTCL)",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Horwitz S, O'Connor OA, Pro B, et al. Brentuximab vedotin with chemotherapy for CD30-positive peripheral T-cell lymphoma (ECHELON-2): a global, double-blind, randomised, phase 3 trial. Lancet 2019;393(10168):229–240",
+        "yil": 2019,
+        "url": "https://doi.org/10.1016/S0140-6736(18)32984-2",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nguyen TB, Sakata-Yanagimoto M, Asabe Y, et al. Identification of cell-type-specific mutations in nodal T-cell lymphomas. Blood Cancer J 2017;7(1):e516",
+        "yil": 2017,
+        "url": "https://doi.org/10.1038/bcj.2016.122",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wang C, McKeithan TW, Gong Q, et al. IDH2R172 mutations define a unique subgroup of patients with angioimmunoblastic T-cell lymphoma. Blood 2015;126(15):1741–1752",
+        "yil": 2015,
+        "url": "https://doi.org/10.1182/blood-2015-05-644591",
+        "tur": "makale"
+      }
+    ],
     "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "NHL", "PTCL", "T-Hücreli Lenfoma", "CD30", "Brentuximab", "Yapay Zeka Taslağı"],
     "parent": "nhl-genel",
@@ -13,11 +33,11 @@
     },
     {
       "heading": "Majör Alt Tipler (WHO / ICC 2022)",
-      "html": "<ul class=\"mb-4\"><li><strong>PTCL, NOS (Başka Türlü Adlandırılamayan):</strong> En sık görülen alt tiptir (~%30). Spesifik bir fenotipi olmayan, adeta bir 'çöp tenekesi' tanısıdır ve prognozu kötüdür.</li><li><strong>Anaplastik Büyük Hücreli Lenfoma (ALCL):</strong> Evrensel olarak <strong>CD30 (Ki-1) pozitifliği</strong> ve <em>hallmark (at nalı) hücreleri</em> ile karakterizedir. <strong>ALK pozitif</strong> olanlar genellikle çocuk/genç erişkinlerde görülür ve prognozu mükemmeldir. <strong>ALK negatif</strong> olanlar ise ileri yaşta görülür ve prognozu daha kötüdür.</li><li><strong>Anjiyoimmünoblastik T-Hücreli Lenfoma (AITL):</strong> T-Folliküler Helper (TFH) hücrelerinden köken alır. Poliklonal hipergammaglobulinemi, yaygın deri döküntüsü (rash), otoimmün hemolitik anemi (Coombs +) ve eozinofili gibi immün disregülasyon bulgularıyla prezante olur. <em>RHOA, TET2, IDH2</em> ve <em>DNMT3A</em> mutasyonları tipiktir.</li><li><strong>Ekstranodal NK/T-Hücreli Lenfoma, Nazal Tip:</strong> Neredeyse tamamı <strong>Epstein-Barr Virüsü (EBV)</strong> ile ilişkilidir ve Asya/Güney Amerika popülasyonunda sıktır. Yüz orta hattında (nazal kavite, damak) nekrotizan, yıkıcı kitlelerle gelir.</li><li><strong>Erişkin T-Hücreli Lösemi/Lenfoma (ATLL):</strong> <strong>HTLV-1</strong> virüsü endemik bölgelerinde (Japonya, Karayipler) görülür. Hiperkalsemi, litik kemik lezyonları, yonca yaprağı (flower cells) morfolojisi ve deri tutulumu tipiktir.</li></ul><figure class=\"my-6\"><a href=\"/images/hematoloji/ptcl-koken-alt-tip-hedef.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/ptcl-koken-alt-tip-hedef.svg\" width=\"640\" height=\"452\" loading=\"lazy\" alt=\"Olgun T ya da NK hücresinden çıkan beş alt tip CD30, TFH, EBV ve HTLV-1 gibi ipuçlarıyla ayrılır; CD30 brentuksimabın, CCR4 mogamulizumabın hedefidir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Alt tipi tanıtan ipucu ve tedavideki karşılığı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<ul class=\"mb-4\"><li><strong>PTCL, NOS (Başka Türlü Adlandırılamayan):</strong> En sık görülen alt tiptir (~%30). Spesifik bir fenotipi olmayan, adeta bir 'çöp tenekesi' tanısıdır ve prognozu kötüdür.</li><li><strong>Anaplastik Büyük Hücreli Lenfoma (ALCL):</strong> Evrensel olarak <strong>CD30 (Ki-1) pozitifliği</strong> ve <em>hallmark (at nalı) hücreleri</em> ile karakterizedir. <strong>ALK pozitif</strong> olanlar genellikle çocuk/genç erişkinlerde görülür ve prognozu mükemmeldir. <strong>ALK negatif</strong> olanlar ise ileri yaşta görülür ve prognozu daha kötüdür.</li><li><strong>Anjiyoimmünoblastik T-Hücreli Lenfoma (AITL):</strong> T-Folliküler Helper (TFH) hücrelerinden köken alır. Poliklonal hipergammaglobulinemi, yaygın deri döküntüsü (rash), otoimmün hemolitik anemi (Coombs +) ve eozinofili gibi immün disregülasyon bulgularıyla prezante olur. <em>RHOA, TET2, IDH2</em> ve <em>DNMT3A</em> mutasyonları tipiktir (Wang 2015; Nguyen 2017).</li><li><strong>Ekstranodal NK/T-Hücreli Lenfoma, Nazal Tip:</strong> Neredeyse tamamı <strong>Epstein-Barr Virüsü (EBV)</strong> ile ilişkilidir ve Asya/Güney Amerika popülasyonunda sıktır. Yüz orta hattında (nazal kavite, damak) nekrotizan, yıkıcı kitlelerle gelir.</li><li><strong>Erişkin T-Hücreli Lösemi/Lenfoma (ATLL):</strong> <strong>HTLV-1</strong> virüsü endemik bölgelerinde (Japonya, Karayipler) görülür. Hiperkalsemi, litik kemik lezyonları, yonca yaprağı (flower cells) morfolojisi ve deri tutulumu tipiktir.</li></ul><figure class=\"my-6\"><a href=\"/images/hematoloji/ptcl-koken-alt-tip-hedef.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/ptcl-koken-alt-tip-hedef.svg\" width=\"640\" height=\"452\" loading=\"lazy\" alt=\"Olgun T ya da NK hücresinden çıkan beş alt tip CD30, TFH, EBV ve HTLV-1 gibi ipuçlarıyla ayrılır; CD30 brentuksimabın, CCR4 mogamulizumabın hedefidir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Alt tipi tanıtan ipucu ve tedavideki karşılığı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Birinci Basamak Tedavi Stratejileri",
-      "html": "<p>T-hücreli lenfomalarda (ALK+ ALCL hariç) standart <strong>CHOP kemoterapisi genellikle yetersiz kalır</strong>. Daha genç ve fit hastalarda CHOP rejimine <em>Etoposid</em> eklenmesi (<strong>CHOEP</strong>) progresyonsuz sağkalımı artırabilir.</p><p><strong>ECHELON-2 Devrimi (CD30+ Hastalar):</strong> Anaplastik Büyük Hücreli Lenfoma (ALCL) ve diğer CD30 eksprese eden PTCL alt tiplerinde, anti-CD30 antikor-ilaç konjugatı olan <strong>Brentuximab vedotin</strong>'in CHP (Vinkristin çıkarılmış CHOP) ile kombinasyonu (<strong>BV+CHP</strong>), standart CHOP'a göre hem progresyonsuz hem de genel sağkalımı anlamlı şekilde uzatmış ve 1. basamak standart tedavi olmuştur.</p><p><strong>Konsolidasyon:</strong> B-hücreli lenfomaların aksine, çoğu PTCL alt tipinde (ALK+ ALCL hariç) birinci tam remisyona (CR1) giren hastalarda, hastalığın yüksek nüks riski nedeniyle <strong>upfront (erken dönem) Otolog Kök Hücre Nakli (ASCT)</strong> ile konsolidasyon standart yaklaşımdır.</p>"
+      "html": "<p>T-hücreli lenfomalarda (ALK+ ALCL hariç) standart <strong>CHOP kemoterapisi genellikle yetersiz kalır</strong>. Daha genç ve fit hastalarda CHOP rejimine <em>Etoposid</em> eklenmesi (<strong>CHOEP</strong>) progresyonsuz sağkalımı artırabilir.</p><p><strong>ECHELON-2 Devrimi (CD30+ Hastalar):</strong> Anaplastik Büyük Hücreli Lenfoma (ALCL) ve diğer CD30 eksprese eden PTCL alt tiplerinde, anti-CD30 antikor-ilaç konjugatı olan <strong>Brentuximab vedotin</strong>'in CHP (Vinkristin çıkarılmış CHOP) ile kombinasyonu (<strong>BV+CHP</strong>), standart CHOP'a göre hem progresyonsuz hem de genel sağkalımı anlamlı şekilde uzatmış ve 1. basamak standart tedavi olmuştur (Horwitz 2019).</p><p><strong>Konsolidasyon:</strong> B-hücreli lenfomaların aksine, çoğu PTCL alt tipinde (ALK+ ALCL hariç) birinci tam remisyona (CR1) giren hastalarda, hastalığın yüksek nüks riski nedeniyle <strong>upfront (erken dönem) Otolog Kök Hücre Nakli (ASCT)</strong> ile konsolidasyon standart yaklaşımdır.</p>"
     },
     {
       "heading": "Relaps/Refrakter (R/R) Hastalık ve İleri Tedaviler",

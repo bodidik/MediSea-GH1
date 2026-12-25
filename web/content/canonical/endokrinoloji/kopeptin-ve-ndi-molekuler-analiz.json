@@ -1,7 +1,33 @@
 {
   "title": "Kopeptin Algoritması ve NDI Moleküler Tedavi Paradoksları",
   "meta": {
-    "updatedAt": "13 Ara 2026",
+    "kaynaklar": [
+      {
+        "ad": "Fenske W, Refardt J, Chifu I, et al. A Copeptin-Based Approach in the Diagnosis of Diabetes Insipidus. N Engl J Med 2018;379(5):428–439",
+        "yil": 2018,
+        "url": "https://doi.org/10.1056/NEJMoa1803760",
+        "tur": "makale"
+      },
+      {
+        "ad": "Refardt J, Atila C, Chifu I, et al. Arginine or Hypertonic Saline-Stimulated Copeptin to Diagnose AVP Deficiency. N Engl J Med 2023;389(20):1877–1887",
+        "yil": 2023,
+        "url": "https://doi.org/10.1056/NEJMoa2306263",
+        "tur": "makale"
+      },
+      {
+        "ad": "Timper K, Fenske W, Kühn F, et al. Diagnostic Accuracy of Copeptin in the Differential Diagnosis of the Polyuria-polydipsia Syndrome: A Prospective Multicenter Study. J Clin Endocrinol Metab 2015;100(6):2268–2274",
+        "yil": 2015,
+        "url": "https://doi.org/10.1210/jc.2014-4507",
+        "tur": "makale"
+      },
+      {
+        "ad": "Winzeler B, Cesana-Nigro N, Refardt J, et al. Arginine-stimulated copeptin measurements in the differential diagnosis of diabetes insipidus: a prospective diagnostic study. Lancet 2019;394(10198):587–595",
+        "yil": 2019,
+        "url": "https://doi.org/10.1016/S0140-6736(19)31255-3",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Kopeptin", "Diabetes İnsipidus", "V2R", "AQP2", "Tiyazid Paradoksu"],
     "parent": "arka-hipofiz-bozukluklari-di-ve-siadh",
     "order": 15
@@ -9,7 +35,7 @@
   "sections": [
     {
       "heading": "🧬 Kopeptin: Tanısal Altın Standart ve Co-MED Verileri",
-      "html": "<p>AVP'nin teknik kısıtlılıkları (kısa yarı ömür, trombosit bağlanması) nedeniyle, eşmolar salınan stabil <strong>Kopeptin</strong> tanıya yerleşmiştir. Klasik su kısıtlama testinin %76'lık doğruluğuna karşın, Kopeptin odaklı yaklaşım %96.5 doğruluk sunar.</p><ul class=\"mb-4\"><li><strong>Bazal Kopeptin > 21.4 pmol/L:</strong> %100 özgüllükle Nefrojenik DI (NDI).</li><li><strong>Uyarılmış Kopeptin (Hipertonik Salin veya Arjinin sonrası) > 4.9 pmol/L:</strong> Primer Polidipsi.</li><li><strong>Uyarılmış Kopeptin ≤ 4.9 pmol/L:</strong> Santral DI (CDI).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/kopeptin-tani-algoritmasi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/kopeptin-tani-algoritmasi.svg\" width=\"640\" height=\"400\" loading=\"lazy\" alt=\"Karar ağacı. Bazal kopeptin 21,4 pmol/L üzerindeyse nefrojenik DI. Değilse hipertonik salin ya da arjinin sonrası uyarılmış kopeptin: 4,9 üzerinde primer polidipsi, 4,9 ve altında santral DI. Doğruluk yüzde 96,5, su kısıtlama testinde yüzde 76.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Kopeptin tanı algoritması (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p>AVP'nin teknik kısıtlılıkları (kısa yarı ömür, trombosit bağlanması) nedeniyle, eşmolar salınan stabil <strong>Kopeptin</strong> tanıya yerleşmiştir. Klasik su kısıtlama testinin %76'lık doğruluğuna karşın, Kopeptin odaklı yaklaşım %96.5 doğruluk sunar (Fenske 2018).</p><ul class=\"mb-4\"><li><strong>Bazal Kopeptin > 21.4 pmol/L:</strong> %100 özgüllükle Nefrojenik DI (NDI) (Timper 2015).</li><li><strong>Uyarılmış Kopeptin > 4.9 pmol/L (hipertonik salin) veya > 3.8 pmol/L (arjinin, 60. dakika):</strong> Primer Polidipsi (Fenske 2018; Winzeler 2019; Refardt 2023).</li><li><strong>Uyarılmış Kopeptin ≤ 4.9 pmol/L (hipertonik salin) veya ≤ 3.8 pmol/L (arjinin, 60. dakika):</strong> Santral DI (CDI).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/kopeptin-tani-algoritmasi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/kopeptin-tani-algoritmasi.svg\" width=\"640\" height=\"400\" loading=\"lazy\" alt=\"Karar ağacı. Bazal kopeptin 21,4 pmol/L üzerindeyse nefrojenik DI. Değilse hipertonik salin ya da arjinin sonrası uyarılmış kopeptin: 4,9 üzerinde primer polidipsi, 4,9 ve altında santral DI. Doğruluk yüzde 96,5, su kısıtlama testinde yüzde 76.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Kopeptin tanı algoritması (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🔬 Primer Polidipside 'Wash-out' ve AQP2 Down-regülasyonu",

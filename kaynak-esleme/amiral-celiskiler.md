@@ -323,6 +323,9 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 | Menin: moleküler gelişmeler | HR 2,34 timik NET ve GEP-NET kaynaklı kanser ölümü içindir | Thevenon 2013, Hum Mol Genet (PMID 23376981): HR 2,34 MEN1 spektrumundaki bütün kanserlerden ölüm için | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | SAMS'ta yeni nesil araçlar | GAUSS-3 ve ODYSSEY ALTERNATIVE: PCSK9 inhibitörleri kas yan etkisi yaratmaz | Nissen 2016 (PMID 27039291): kas yakınması %20,7'ye karşı ezetimib ile %28,8, fark anlamlı değil. Moriarty 2015 (PMID 26687696): atorvastatine göre HR 0,61 | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | Bempedoik asit, ezetimib ve MACE | Ezetimib: 6 yılda KV ölüm, MI ve inmede ARR %2,2 | IMPROVE-IT, Cannon 2015 (PMID 26039521): birleşik sonlanım 7 yılda %32,7 ve %34,7, ARR %2,0; ortanca izlem 6 yıl | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Kopeptin ve NDI moleküler analizi | Arjinin testinde de kopeptin eşiği 4,9 pmol/L | Arjininde 60. dakika eşiği 3,8 pmol/L; 4,9 pmol/L hipertonik salin eşiği (Winzeler 2019, PMID 31303316; Refardt 2023, PMID 37966286) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Behçet hasar indeksleri | BODI 34 maddeden oluşur, toplam skor 0–34 | 34 madde ve 12 alt madde, toplam skor 0–46 (Piga 2020, PMID 32703843; açık tam metindeki ilgili cümleler de görüldü) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| ADPKD: kardiyovasküler bulgular | %55 LVH oranı, ileri evre KBH'li ama ADPKD'si olmayan hastalara ait | %55, böbrek verici adaylarının oranı; ADPKD'de %65 (Arjune 2023, PMID 36821607) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 
 ### Değiştirilmeyen, kullanıcı kararı bekleyen bilgiler
 
@@ -335,6 +338,11 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 - KOAH, akciğer koruyucu ventilasyon|Normokapnik hastada hedef SpO₂ >%94|Echevarria 2021 (PMID 33243839): alevlenmede normokapnik hastada da %93 ve üzeri satürasyonda ölüm yüksek, hepsinde %88–92 öneriyor. Çalışma ventilasyondaki hastaları ayrı incelemiyor; metin değiştirilmedi
 - ET'de aspirin formülasyonu|ARES: enterik kaplıya dirençli hastalar düz aspirinle normale döndü|Rocca 2024 (PMID 38877813): ARES günde iki kez ile tek dozu karşılaştırıyor. Düz ve enterik kaplı farkını gösteren yayın Scavone 2020 (PMID 32717754) olabilir; metin değiştirilmedi
 - Tirzepatid ve semaglutid|SURPASS: 104 haftada HbA1c düşüşü %1,87–3,02, semaglutidden üstün|SURPASS-2, Frías 2021 (PMID 34170647): semaglutidle doğrudan karşılaştırma 40 hafta; 104 hafta başka SURPASS çalışmalarından geliyor olabilir, metin değiştirilmedi
+- **Behçet hasar indeksleri.** Sayfa BODI'yi BDI'dan "çok daha güvenilir" sayıyor ve BDI'nın salt uzman görüşüne dayandığını söylüyor. Gheita 2021 (PMID 34288457) BDI'yı 1252 hastada geliştirip sınadı; Hassan 2023 (PMID 37145347) BDI'yı hasar artışını saptamada daha duyarlı buldu.
+- **Membranöz nefropati tedavisi.** Sayfa DAPA-CKD ve EMPA-KIDNEY'in yararı membranöz nefropati hastalarında kanıtladığını yazıyor. EMPA-KIDNEY alt analizinin özeti (PMID 38061372) glomerüler hastalıkların bütünü için sonuç veriyor, membranöz nefropatiye özgü kanıt göstermiyor.
+- **Aprocitentan, KBH ve yaşlı.** Sayfadaki UACR düşüşü %28–31. PRECISION'ın yüksek riskli KBH analizinin özeti (Rossignol 2026, PMID 41363010) 4. haftada %47 (12,5 mg) ve %60 (25 mg) düşüş veriyor; hasta grubu farklı olduğu için sayı değiştirilmedi.
+- **Fosfomisin ve hipokalemi.** Sayfa CONTEPO çalışmasını düşük dozlu sayıyor. ZEUS çalışmasında (Kaye 2019, PMID 30861061) doz 8 saatte bir 6 g, yani günde 18 g.
+- **Fosfomisin ve daptomisin sinerjisi.** Sayfa BACSARM'ı olumlu sonuç olarak veriyor. Özette (Pujol 2021, PMID 32725216) birincil sonlanım farkı anlamlı değil (%54,1 ve %42,0; p=0,135), yan etki nedeniyle tedavi bırakma daha sık.
 
 ### İstenecek tam metinler
 
@@ -347,3 +355,8 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 - Bempedoik asit, ezetimib ve MACE|SAMS hastalarında kombinasyonla LDL-K düşüşü %38|Ballantyne 2020 (PMID 31357887): plaseboya göre %38, ama hastalar en yüksek tolere edilen statini alıyordu
 - SF3B1 ve metastatik prolaktinoma|SF3B1 mutasyonlu prolaktinomaların %50'si metastatik|Li 2020 (PMID 32427851): özette metastaz oranı yok
 - PCSK9 inhibitörleri ve Lp(a)|MACE azalması ile ilişki yalnız Lp(a) ≥50 mg/dL iken anlamlı|Bittner 2020 (PMID 31948641) ve O'Donoghue 2019 (PMID 30586750): özetlerde bu eşik yok
+- Fosfomisin ve daptomisin sinerjisi|7. günde kalıcı bakteremi %0 ve %6,2|Pujol 2021 (PMID 32725216): özette yok
+- Fosfomisin ve hipokalemi|Ciddi hipokalemi %9,9; yoğun bakımda hipokalemi %61,5|Kaye 2019 (PMID 30861061) ve Zirpe 2021 (PMID 34963727): özetlerde yok
+- Aprocitentan, KBH ve yaşlı|75 yaş ve üzerinde daha güçlü etki; ödem KBH'de %32, KBH yokken %15|Schlaich 2022 (PMID 36356632): özette yok
+- MASCC indeksi|Komplikasyon ve ölüm oranları: %8 ve %2, %23 ve %9, %37 ve %29|Paesmans 2011 (PMID 20596732): elimizdeki PDF bu yayına atıf veriyor, özette oranlar yok
+- Dirençli hipertansiyon|PRECISION'da spironolakton kullanılamayan KBH hastalarında yarar|Schlaich 2022 (PMID 36356632): özette böyle bir hasta grubu yok

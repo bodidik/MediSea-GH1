@@ -1,7 +1,21 @@
 {
   "title": "ESPEN Kılavuzu: Enteral Beslenme İntoleransı ve Yönetimi",
   "meta": {
-    "updatedAt": "14 May 2026",
+    "kaynaklar": [
+      {
+        "ad": "Reintam Blaser A, Padar M, Mändul M, et al. Development of the Gastrointestinal Dysfunction Score (GIDS) for critically ill patients - A prospective multicenter observational study (iSOFA study). Clin Nutr 2021;40(8):4932–4940",
+        "yil": 2021,
+        "url": "https://doi.org/10.1016/j.clnu.2021.07.015",
+        "tur": "makale"
+      },
+      {
+        "ad": "Reintam Blaser A, Starkopf J, Alhazzani W, et al. Early enteral nutrition in critically ill patients: ESICM clinical practice guidelines. Intensive Care Med 2017;43(3):380–398",
+        "yil": 2017,
+        "url": "https://doi.org/10.1007/s00134-016-4665-0",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Klinik Nütrisyon", "ESPEN", "Enteral Beslenme", "Gastroparezi", "GRV"],
     "parent": "klinik-nutrisyon-ana-unite",
     "order": 5
@@ -21,7 +35,7 @@
     },
     {
       "heading": "📊 4. Gastrik Rezidüel Volüm (GRV) Takibi",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Eşik Değer ve İzlem Kuralı</h4><p class=\"text-[11px] text-amber-800 leading-relaxed mb-2\">Gastrik aspirat hacmi <strong>6 saatte 500 mL'nin üzerindeyse</strong> enteral beslenme yavaşlatılmalı veya ertelenmelidir. Ancak beslenme düzene girdikten sonra rutinde sürekli GRV ölçümü yapmak gerekli DEĞİLDİR.</p><p class=\"text-[11px] font-bold text-amber-900 bg-amber-100 p-2 rounded\">Not: İntolerans sadece mideyle sınırlandırılmamalı, GIDS (Gastrointestinal Disfonksiyon Skoru) gibi araçlarla tüm bağırsak disfonksiyonu değerlendirilmelidir.</p></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Eşik Değer ve İzlem Kuralı</h4><p class=\"text-[11px] text-amber-800 leading-relaxed mb-2\">Gastrik aspirat hacmi <strong>6 saatte 500 mL'nin üzerindeyse</strong> enteral beslenme yavaşlatılmalı veya ertelenmelidir (Reintam Blaser 2017). Ancak beslenme düzene girdikten sonra rutinde sürekli GRV ölçümü yapmak gerekli DEĞİLDİR.</p><p class=\"text-[11px] font-bold text-amber-900 bg-amber-100 p-2 rounded\">Not: İntolerans sadece mideyle sınırlandırılmamalı, GIDS (Gastrointestinal Disfonksiyon Skoru) gibi araçlarla tüm bağırsak disfonksiyonu değerlendirilmelidir (Reintam Blaser 2021).</p></div>"
     },
     {
       "heading": "🚨 5. Beslenmenin Ertelenmesi/Kesilmesi Gereken Durumlar",

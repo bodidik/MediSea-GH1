@@ -1,7 +1,15 @@
 {
   "title": "NEJM: FLAURA2 Faz 3 - EGFR-Mutant KHDAK'de Osimertinib ve Kemoterapi",
   "meta": {
-    "updatedAt": "29 Mar 2026",
+    "kaynaklar": [
+      {
+        "ad": "Jänne PA, Planchard D, Kobayashi K, et al. Survival with Osimertinib plus Chemotherapy in EGFR-Mutated Advanced NSCLC. N Engl J Med 2026;394(1):27–38",
+        "yil": 2026,
+        "url": "https://doi.org/10.1056/NEJMoa2510308",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Onkoloji", "KHDAK", "Osimertinib", "FLAURA2", "Genel Sağkalım", "Faz 3", "Journal Club"],
     "parent": "journal-club",
     "order": 4
@@ -17,11 +25,11 @@
     },
     {
       "heading": "2. Etkinlik Sonuçları: Genel Sağkalım (OS)",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Progresyonsuz sağkalım (PFS) daha önce kombinasyon lehine anlamlı bulunmuştu. Bu nihai analiz, kombinasyon tedavisinin <strong>yaklaşık 10 aylık net bir sağkalım avantajı</strong> sağladığını kanıtlamıştır.</p>  <div class=\"space-y-3\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><h4 class=\"font-black text-blue-900 text-xs uppercase mb-1\">Medyan Genel Sağkalım (OS)</h4><p class=\"text-xs text-blue-800 leading-relaxed\">Yaklaşık 42.6 aylık takipte medyan OS, kemoterapi eklenen kolda <strong>47.5 ay</strong> iken, monoterapi kolunda <strong>37.6 ay</strong> olarak saptanmıştır (HR: 0.77; p=0.02). 36. aydaki OS oranı kombinasyon kolunda %63, monoterapi kolunda %51'dir.</p></div><div class=\"bg-cyan-50 border-l-4 border-cyan-500 p-4 rounded-r-xl\"><h4 class=\"font-black text-cyan-900 text-xs uppercase mb-1\">Alt Grup Analizleri (MSS ve Mutasyon Tipi)</h4><p class=\"text-xs text-cyan-800 leading-relaxed\">Sağkalım avantajı kritik alt gruplarda da korunmuştur:<br/>• <strong>MSS Metastazı Olanlar:</strong> 36 aylık OS %57'ye karşılık %40.<br/>• <strong>Ekson 19 Delesyonu:</strong> 36 aylık OS %69'a karşılık %57.<br/>• <strong>L858R Mutasyonu:</strong> 36 aylık OS %54'e karşılık %42.</p></div></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Progresyonsuz sağkalım (PFS) daha önce kombinasyon lehine anlamlı bulunmuştu. Bu nihai analiz, kombinasyon tedavisinin <strong>yaklaşık 10 aylık net bir sağkalım avantajı</strong> sağladığını kanıtlamıştır.</p>  <div class=\"space-y-3\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><h4 class=\"font-black text-blue-900 text-xs uppercase mb-1\">Medyan Genel Sağkalım (OS)</h4><p class=\"text-xs text-blue-800 leading-relaxed\">Yaklaşık 42.6 aylık takipte medyan OS, kemoterapi eklenen kolda <strong>47.5 ay</strong> iken, monoterapi kolunda <strong>37.6 ay</strong> olarak saptanmıştır (HR: 0.77; p=0.02) (Jänne 2026). 36. aydaki OS oranı kombinasyon kolunda %63, monoterapi kolunda %51'dir.</p></div><div class=\"bg-cyan-50 border-l-4 border-cyan-500 p-4 rounded-r-xl\"><h4 class=\"font-black text-cyan-900 text-xs uppercase mb-1\">Alt Grup Analizleri (MSS ve Mutasyon Tipi)</h4><p class=\"text-xs text-cyan-800 leading-relaxed\">Sağkalım avantajı kritik alt gruplarda da korunmuştur:<br/>• <strong>MSS Metastazı Olanlar:</strong> 36 aylık OS %57'ye karşılık %40.<br/>• <strong>Ekson 19 Delesyonu:</strong> 36 aylık OS %69'a karşılık %57.<br/>• <strong>L858R Mutasyonu:</strong> 36 aylık OS %54'e karşılık %42.</p></div></div>"
     },
     {
       "heading": "3. Güvenlilik ve Tolerabilite Profili",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki yıllık ek takip süresi boyunca yeni bir güvenlik sinyali gözlenmemiştir. Beklendiği üzere kemoterapi eklenmesi toksisiteyi artırmıştır ancak bu etkiler yönetilebilirdir.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl h-full\"><h4 class=\"font-black text-amber-800 text-xs uppercase mb-2\">Grade ≥3 Advers Olaylar</h4><p class=\"text-xs text-slate-700 leading-relaxed\">Grade 3 veya daha yüksek advers olaylar kombinasyon kolunda <strong>%70</strong>, monoterapi kolunda <strong>%34</strong> oranındadır. Bu fark büyük ölçüde yönetilebilir ve geri dönüşlü miyelosüpresif etkilere (nötropeni, anemi) dayanmaktadır.</p></div></div><div><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl h-full\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-2\">Tedavi Bırakma ve Ölümcül Toksisite</h4><p class=\"text-xs text-slate-700 leading-relaxed\">İlacın kesilmesine yol açan olaylar kombinasyon kolunda %12, monoterapide %7'dir. Tedaviyle ilişkili olabileceği düşünülen ölümcül advers olaylar her iki kolda da çok düşüktür (kombinasyonda %2, monoterapide %1).</p></div></div></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki yıllık ek takip süresi boyunca yeni bir güvenlik sinyali gözlenmemiştir. Beklendiği üzere kemoterapi eklenmesi toksisiteyi artırmıştır ancak bu etkiler yönetilebilirdir.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl h-full\"><h4 class=\"font-black text-amber-800 text-xs uppercase mb-2\">Grade ≥3 Advers Olaylar</h4><p class=\"text-xs text-slate-700 leading-relaxed\">Grade 3 veya daha yüksek advers olaylar kombinasyon kolunda <strong>%70</strong>, monoterapi kolunda <strong>%34</strong> oranındadır (Jänne 2026). Bu fark büyük ölçüde yönetilebilir ve geri dönüşlü miyelosüpresif etkilere (nötropeni, anemi) dayanmaktadır.</p></div></div><div><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl h-full\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-2\">Tedavi Bırakma ve Ölümcül Toksisite</h4><p class=\"text-xs text-slate-700 leading-relaxed\">İlacın kesilmesine yol açan olaylar kombinasyon kolunda %12, monoterapide %7'dir. Tedaviyle ilişkili olabileceği düşünülen ölümcül advers olaylar her iki kolda da çok düşüktür (kombinasyonda %2, monoterapide %1).</p></div></div></div>"
     },
     {
       "heading": "4. Onkolojik Pratik İçin Çıkarımlar",

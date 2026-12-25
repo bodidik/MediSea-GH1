@@ -1,7 +1,15 @@
 {
   "title": "Daptomisin Direncinin Kırılması (mprF Mutasyon Baskılaması)",
   "meta": {
-    "updatedAt": "28 Mar 2026",
+    "kaynaklar": [
+      {
+        "ad": "Ai Q, Wang S, Chen Z, et al. Synergistic antibacterial activity and prevention of drug resistance of daptomycin combined with fosfomycin against methicillin-resistant Staphylococcus aureus. Antimicrob Agents Chemother 2025;69(8):e0160924",
+        "yil": 2025,
+        "url": "https://doi.org/10.1128/aac.01609-24",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Enfeksiyon", "Fosfomisin", "Daptomisin", "mprF", "Direnç", "MRSA", "VRE"],
     "parent": "fosfomisin-daptomisin-sinerji",
     "order": 5
@@ -13,7 +21,7 @@
     },
     {
       "heading": "1. Direnç Mutasyonlarının Engellenmesi",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Daptomisin monoterapisi altında, özellikle MRSA suşlarında daptomisin direncinden sorumlu olan en yaygın genetik değişiklik <strong><em>mprF</em> genindeki mutasyonlardır.</strong> Yakın zamanda yapılan çalışmalar (Ai ve ark., 2025), bu kombinasyonun direnç gelişimini nasıl yönettiğini şu şekilde ortaya koymuştur:</p><div class=\"space-y-3\"><div class=\"bg-rose-50 border border-rose-100 p-4 rounded-xl\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-1\">Monoterapide Mutasyonlar</h4><p class=\"text-xs text-rose-900 leading-relaxed\">Tek başına daptomisin kullanımı <em>mprF</em> mutasyonlarını, tek başına fosfomisin kullanımı ise <em>murA</em> mutasyonlarını doğrudan tetikler.</p></div><div class=\"bg-indigo-50 border border-indigo-100 p-4 rounded-xl\"><h4 class=\"font-black text-indigo-800 text-xs uppercase mb-1\">Kombinasyonda Baskılama</h4><p class=\"text-xs text-indigo-900 leading-relaxed\">Fosfomisin ve daptomisin birlikte uygulandığında, kombinasyon grubunda <strong>ne <em>mprF</em> ne de <em>murA</em> mutasyonlarına</strong> rastlanmıştır. Bu durum, kombinasyonun dirençle ilişkili genetik evrimi (evolution of resistance) doğrudan baskıladığını kanıtlamaktadır.</p></div></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Daptomisin monoterapisi altında, özellikle MRSA suşlarında daptomisin direncinden sorumlu olan en yaygın genetik değişiklik <strong><em>mprF</em> genindeki mutasyonlardır.</strong> Yakın zamanda yapılan çalışmalar (Ai ve ark., 2025), bu kombinasyonun direnç gelişimini nasıl yönettiğini şu şekilde ortaya koymuştur:</p><div class=\"space-y-3\"><div class=\"bg-rose-50 border border-rose-100 p-4 rounded-xl\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-1\">Monoterapide Mutasyonlar</h4><p class=\"text-xs text-rose-900 leading-relaxed\">Tek başına daptomisin kullanımı <em>mprF</em> mutasyonlarını, tek başına fosfomisin kullanımı ise <em>murA</em> mutasyonlarını doğrudan tetikler.</p></div><div class=\"bg-indigo-50 border border-indigo-100 p-4 rounded-xl\"><h4 class=\"font-black text-indigo-800 text-xs uppercase mb-1\">Kombinasyonda Baskılama</h4><p class=\"text-xs text-indigo-900 leading-relaxed\">Fosfomisin ve daptomisin birlikte uygulandığında, kombinasyon grubunda <strong>ne <em>mprF</em> ne de <em>murA</em> mutasyonlarına</strong> rastlanmıştır (Ai 2025). Bu durum, kombinasyonun dirençle ilişkili genetik evrimi (evolution of resistance) doğrudan baskıladığını kanıtlamaktadır.</p></div></div>"
     },
     {
       "heading": "2. Hücre Zarfı Resensitizasyonu (Yeniden Duyarlı Hale Getirme)",

@@ -1,7 +1,15 @@
 {
   "title": "Klinik Nütrisyon: Temel Prensipler ve Uygulamalar",
   "meta": {
-    "updatedAt": "21 May 2026",
+    "kaynaklar": [
+      {
+        "ad": "Cederholm T, Jensen GL, Correia Mitd, et al. GLIM criteria for the diagnosis of malnutrition - A consensus report from the global clinical nutrition community. J Cachexia Sarcopenia Muscle 2019;10(1):207–217",
+        "yil": 2019,
+        "url": "https://doi.org/10.1002/jcsm.12383",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Klinik Nütrisyon", "Malnütrisyon", "ESPEN", "Enteral", "Parenteral", "Refeeding"],
     "parent": null,
     "order": 0
@@ -13,7 +21,7 @@
     },
     {
       "heading": "🔎 2. Nütrisyonel Tarama ve Değerlendirme",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tüm hastalar (obez olsalar dahi) rutin olarak doğrulanmış araçlarla taranmalıdır.</p><div class=\"space-y-4 mb-4\"><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Tarama Araçları Eşleştirmesi</h4><ul class=\"text-[11px] text-sky-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Hastanede yatan hastalar:</strong> NRS-2002</li><li><strong>Poliklinik/Toplum:</strong> MUST</li><li><strong>Geriatrik yaş grubu:</strong> MNA</li></ul></div><div class=\"bg-indigo-900 border border-indigo-700 p-5 rounded-xl shadow-xl text-white\"><h4 class=\"font-black text-emerald-400 text-[11px] uppercase mb-2 flex items-center gap-2\">Detaylı Değerlendirme: GLIM Kriterleri</h4><p class=\"text-[11px] text-indigo-100 leading-relaxed mb-2\">Malnütrisyon riski saptananlarda daha detaylı olan <strong>GLIM (Global Leadership Initiative on Malnutrition)</strong> kriterleri kullanılır.</p><p class=\"text-[11px] font-bold text-white bg-indigo-800 p-2 rounded\">Fenotipik Kriterler: Kilo kaybı, düşük VKİ, azalmış kas kütlesi.<br>Etiyolojik Kriterler: Azalmış gıda alımı, inflamasyon/hastalık yükü.</p></div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm\"><p class=\"text-[11px] text-rose-800 leading-relaxed font-bold\">Kritik Kural: Yoğun bakım ünitelerinde (YBÜ) 48 saatten uzun süre kalan HER KRİTİK HASTA malnütrisyon riski altında kabul edilmelidir!</p></div></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tüm hastalar (obez olsalar dahi) rutin olarak doğrulanmış araçlarla taranmalıdır.</p><div class=\"space-y-4 mb-4\"><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Tarama Araçları Eşleştirmesi</h4><ul class=\"text-[11px] text-sky-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Hastanede yatan hastalar:</strong> NRS-2002</li><li><strong>Poliklinik/Toplum:</strong> MUST</li><li><strong>Geriatrik yaş grubu:</strong> MNA</li></ul></div><div class=\"bg-indigo-900 border border-indigo-700 p-5 rounded-xl shadow-xl text-white\"><h4 class=\"font-black text-emerald-400 text-[11px] uppercase mb-2 flex items-center gap-2\">Detaylı Değerlendirme: GLIM Kriterleri</h4><p class=\"text-[11px] text-indigo-100 leading-relaxed mb-2\">Malnütrisyon riski saptananlarda daha detaylı olan <strong>GLIM (Global Leadership Initiative on Malnutrition)</strong> kriterleri kullanılır (Cederholm 2019).</p><p class=\"text-[11px] font-bold text-white bg-indigo-800 p-2 rounded\">Fenotipik Kriterler: Kilo kaybı, düşük VKİ, azalmış kas kütlesi.<br>Etiyolojik Kriterler: Azalmış gıda alımı, inflamasyon/hastalık yükü.</p></div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm\"><p class=\"text-[11px] text-rose-800 leading-relaxed font-bold\">Kritik Kural: Yoğun bakım ünitelerinde (YBÜ) 48 saatten uzun süre kalan HER KRİTİK HASTA malnütrisyon riski altında kabul edilmelidir!</p></div></div>"
     },
     {
       "heading": "🧮 3. Enerji ve Makrobesin Gereksinimlerinin Hesaplanması",

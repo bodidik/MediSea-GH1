@@ -1,7 +1,15 @@
 {
   "title": "Aprocitentan: İleri Yaş ve KBH (İleri Okuma)",
   "meta": {
-    "updatedAt": "22 Kas 2026",
+    "kaynaklar": [
+      {
+        "ad": "Schlaich MP, Bellet M, Weber MA, et al. Dual endothelin antagonist aprocitentan for resistant hypertension (PRECISION): a multicentre, blinded, randomised, parallel-group, phase 3 trial. Lancet 2022;400(10367):1927–1937",
+        "yil": 2022,
+        "url": "https://doi.org/10.1016/S0140-6736(22)02034-7",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Kardiyoloji", "Nefroloji", "Aprocitentan", "KBH", "Kalp Yetmezliği", "Diüretik", "İleri Okuma"],
     "parent": "aprocitentan-direncli-hipertansiyon",
     "order": 1
@@ -17,7 +25,7 @@
     },
     {
       "heading": "💡 Klinik Yönetim: Diüretik Optimizasyonu",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">İleri yaş ve KBH hastaları, ilacın en majör yan etkisi olan <strong>sıvı retansiyonu (ödem)</strong> açısından en yüksek risk altındaki gruptur.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Diüretik Sınıf Değişimi</h4><p class=\"text-[11px] text-slate-700 leading-relaxed\">Övolemi sağlamak şarttır. eGFR &lt; 30 mL/dk altına düştüğünde tiyazidler etkisini yitirir. Bu hastalarda aprocitentan ile birlikte <strong>güçlü bir loop diüretiği (furosemid) veya yüksek doz tiyazid benzeri (klortalidon)</strong> kullanımına geçilmelidir.</p></div></div><div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Volüm Takibi ve Doz Seçimi</h4><p class=\"text-[11px] text-slate-700 leading-relaxed\">Sıvı retansiyonu riski tedavinin ilk 4-6 haftasında en yüksektir. Yüksek riskli KBH hastalarında <strong>Onaylı tek doz olan 12,5 mg (25 mg ek düşüş sağlamadı, ödemi iki katına çıkardı)</strong> ve yakın kilo-ödem izlemi ödemi tolere edilebilir düzeyde tutmanın yoludur. PRECISION'ın 32 haftalık evresinde KBH'lilerde ödem ~%32, KBH olmayanlarda ~%15 idi.</p></div></div></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">İleri yaş ve KBH hastaları, ilacın en majör yan etkisi olan <strong>sıvı retansiyonu (ödem)</strong> açısından en yüksek risk altındaki gruptur.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Diüretik Sınıf Değişimi</h4><p class=\"text-[11px] text-slate-700 leading-relaxed\">Övolemi sağlamak şarttır. eGFR &lt; 30 mL/dk altına düştüğünde tiyazidler etkisini yitirir. Bu hastalarda aprocitentan ile birlikte <strong>güçlü bir loop diüretiği (furosemid) veya yüksek doz tiyazid benzeri (klortalidon)</strong> kullanımına geçilmelidir.</p></div></div><div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Volüm Takibi ve Doz Seçimi</h4><p class=\"text-[11px] text-slate-700 leading-relaxed\">Sıvı retansiyonu riski tedavinin ilk 4-6 haftasında en yüksektir. Yüksek riskli KBH hastalarında <strong>Onaylı tek doz olan 12,5 mg (25 mg ek düşüş sağlamadı, ödemi iki katına çıkardı (Schlaich 2022))</strong> ve yakın kilo-ödem izlemi ödemi tolere edilebilir düzeyde tutmanın yoludur. PRECISION'ın 32 haftalık evresinde KBH'lilerde ödem ~%32, KBH olmayanlarda ~%15 idi.</p></div></div></div>"
     }
   ]
 }

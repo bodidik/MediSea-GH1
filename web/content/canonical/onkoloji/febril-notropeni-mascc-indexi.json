@@ -1,7 +1,15 @@
 {
   "title": "MASCC Risk İndeksi ve Febril Nötropeni Risk Stratifikasyonu",
   "meta": {
-    "updatedAt": "11 Jun 2026",
+    "kaynaklar": [
+      {
+        "ad": "Klastersky J, Paesmans M, Rubenstein EB, et al. The Multinational Association for Supportive Care in Cancer risk index: A multinational scoring system for identifying low-risk febrile neutropenic cancer patients. J Clin Oncol 2000;18(16):3038–3051",
+        "yil": 2000,
+        "url": "https://doi.org/10.1200/JCO.2000.18.16.3038",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Onkoloji", "Hematoloji", "Febril Nötropeni", "MASCC Skoru", "Risk Stratifikasyonu"],
     "parent": "febril-notropeni-konu",
     "order": 2
@@ -9,7 +17,7 @@
   "sections": [
     {
       "heading": "📋 1. Tanım ve Klinik Karar Mekanizması",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Multinational Association for Supportive Care in Cancer (MASCC) risk indeksi, febril nötropeni (FN) atakları ile başvuran yetişkin kanser hastalarında ciddi tıbbi komplikasyonların ve mortalitenin öngörülmesi amacıyla geliştirilmiş, valide bir değerlendirme aracıdır. Bu skorlama sistemi, ampirik antibiyotik tedavisinin <strong>yatarak veya ayaktan, intravenöz veya oral yoldan</strong> planlanmasına doğrudan rehberlik eder.</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Multinational Association for Supportive Care in Cancer (MASCC) risk indeksi, febril nötropeni (FN) atakları ile başvuran yetişkin kanser hastalarında ciddi tıbbi komplikasyonların ve mortalitenin öngörülmesi amacıyla geliştirilmiş, valide bir değerlendirme aracıdır (Klastersky 2000). Bu skorlama sistemi, ampirik antibiyotik tedavisinin <strong>yatarak veya ayaktan, intravenöz veya oral yoldan</strong> planlanmasına doğrudan rehberlik eder.</p>"
     },
     {
       "heading": "🧮 2. Skorlama Parametreleri ve Puanlama Sistemi",

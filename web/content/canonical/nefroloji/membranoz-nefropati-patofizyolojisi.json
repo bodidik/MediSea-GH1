@@ -1,6 +1,20 @@
 {
   "title": "Membranöz Nefropati (MN) Patofizyolojisi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Cybulsky AV, Quigg RJ, Salant DJ. Experimental membranous nephropathy redux. Am J Physiol Renal Physiol 2005;289(4):F660–671",
+        "yil": 2005,
+        "url": "https://doi.org/10.1152/ajprenal.00437.2004",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nangaku M, Shankland SJ, Couser WG. Cellular response to injury in membranous nephropathy. J Am Soc Nephrol 2005;16(5):1195–1204",
+        "yil": 2005,
+        "url": "https://doi.org/10.1681/ASN.2004121098",
+        "tur": "makale"
+      }
+    ],
     "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Membranöz Nefropati", "Patofizyoloji", "Kompleman", "Podosit Hasarı"],
     "parent": "membranoz-nefropati-mn",
@@ -9,7 +23,7 @@
   "sections": [
     {
       "heading": "🔬 1. İmmün Kompleks Oluşumu ve Kompleman Aktivasyon Dinamikleri",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Membranöz nefropatinin temel patofizyolojik olayı, dolaşan otoantikorların podositlerin bazolateral yüzeyindeki endojen antijenlere (örn. PLA2R, THSD7A) veya glomerüler bazal membrana (GBM) implante olmuş ekzojen antijenlere bağlanarak <strong>in situ immün kompleksler</strong> oluşturmasıdır.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-indigo-900 border border-indigo-700 p-4 rounded-xl shadow-xl text-white h-full\"><h4 class=\"font-black text-indigo-300 text-[11px] uppercase mb-2 flex items-center gap-2\">IgG4 ve Lektin Yolağı Paradoksu</h4><p class=\"text-[11px] text-indigo-100 leading-relaxed mb-2\">Primer MN'de (PMN) baskın olan antikor alt tipi <strong>IgG4</strong>'tür. Normal şartlarda IgG4 molekülü, klasik kompleman yolağını başlatan C1q'ya bağlanma yeteneğinden yoksundur.</p><p class=\"text-[11px] font-bold text-slate-900 bg-emerald-400 p-2 rounded\">Kritik Nokta: PMN hastalarında, IgG4 moleküllerindeki bozulmuş glikozilasyon (galaktoz eksikliği) profilleri, immün komplekslerin mannoz bağlayıcı lektin (MBL) ile etkileşime girmesine olanak tanıyarak lektin yolağı üzerinden kompleman sistemini aktive eder.</p></div></div><div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Amplifikasyon ve MAC Birikimi</h4><p class=\"text-[11px] text-sky-800 leading-relaxed mb-2\">Lektin yolağı aktivasyonuna ek olarak, <strong>alternatif kompleman yolağı</strong> (Faktör B, C3 ve Properdin aracılığıyla) sürece katılarak güçlü bir amplifikasyon döngüsü yaratır.</p><p class=\"text-[11px] text-sky-900 font-bold bg-sky-100 p-2 rounded border border-sky-200\">Sonuç: Tüm bu kompleman kaskadlarının nihai aktivasyonu, podosit zarı üzerinde sublitik C5b-9 membran atak kompleksinin (MAC) birikimi ile sonuçlanır.</p></div></div></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Membranöz nefropatinin temel patofizyolojik olayı, dolaşan otoantikorların podositlerin bazolateral yüzeyindeki endojen antijenlere (örn. PLA2R, THSD7A) veya glomerüler bazal membrana (GBM) implante olmuş ekzojen antijenlere bağlanarak <strong>in situ immün kompleksler</strong> oluşturmasıdır.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-indigo-900 border border-indigo-700 p-4 rounded-xl shadow-xl text-white h-full\"><h4 class=\"font-black text-indigo-300 text-[11px] uppercase mb-2 flex items-center gap-2\">IgG4 ve Lektin Yolağı Paradoksu</h4><p class=\"text-[11px] text-indigo-100 leading-relaxed mb-2\">Primer MN'de (PMN) baskın olan antikor alt tipi <strong>IgG4</strong>'tür. Normal şartlarda IgG4 molekülü, klasik kompleman yolağını başlatan C1q'ya bağlanma yeteneğinden yoksundur.</p><p class=\"text-[11px] font-bold text-slate-900 bg-emerald-400 p-2 rounded\">Kritik Nokta: PMN hastalarında, IgG4 moleküllerindeki bozulmuş glikozilasyon (galaktoz eksikliği) profilleri, immün komplekslerin mannoz bağlayıcı lektin (MBL) ile etkileşime girmesine olanak tanıyarak lektin yolağı üzerinden kompleman sistemini aktive eder.</p></div></div><div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Amplifikasyon ve MAC Birikimi</h4><p class=\"text-[11px] text-sky-800 leading-relaxed mb-2\">Lektin yolağı aktivasyonuna ek olarak, <strong>alternatif kompleman yolağı</strong> (Faktör B, C3 ve Properdin aracılığıyla) sürece katılarak güçlü bir amplifikasyon döngüsü yaratır.</p><p class=\"text-[11px] text-sky-900 font-bold bg-sky-100 p-2 rounded border border-sky-200\">Sonuç: Tüm bu kompleman kaskadlarının nihai aktivasyonu, podosit zarı üzerinde sublitik C5b-9 membran atak kompleksinin (MAC) birikimi ile sonuçlanır (Nangaku 2005; Cybulsky 2005).</p></div></div></div>"
     },
     {
       "heading": "💥 2. Sublitik Podosit Hasarı ve Proteinürinin Moleküler Temeli",

@@ -1,6 +1,10 @@
 # Kaynağı olmayan rütbesiz sayfalar: durum listesi (25 Ara 2026)
 
-187 sayfanın meta alanında ne kendi kaynak listesi ne ortak kaynakça var. Bu sayfalara dokunulmadı ve kaynak eklenmedi; ne yapılacağına kullanıcı karar verecek.
+187 sayfanın meta alanında ne kendi kaynak listesi ne ortak kaynakça var. Liste ilk durumu gösterir.
+
+**Güncel durum:** Kullanıcı "PDF'i olanlardan başla" dedi. PDF'i olan ve gizli olmayan 75 sayfa işlendi: 27 sayfa özgün yayınlara bağlandı, 48 sayfada uygun atıf bulunamadı (nedeni sayfanın `kaynak-esleme/` dosyasında). PDF'i olmayan 74 sayfaya ve PDF'i olan 38 gizli sayfaya dokunulmadı.
+
+Bağlanan sayfalar: endokrinoloji/kopeptin-ve-ndi-molekuler-analiz, enfeksiyon/fosfomisin-daptomisin-mprf, enfeksiyon/fosfomisin-hipokalemi, hematoloji/hematolojik-maligniteler, hematoloji/periferik-t-hucreli-lenfomalar, journal-club/flaura2-osimertinib-kemoterapi-nejm, journal-club/iptacopan-igan-faz3, journal-club/sac-tmt-optitrop-lung04-nejm, kardiyoloji/aprocitentan-direncsiz-kbh-kullanimi, kardiyoloji/aprocitentan-kbh-ve-yasli, kardiyoloji/aprocitentan-kombinasyon-stratejileri, kardiyoloji/direncli-hipertansiyon-yeni-nesil, klinik-nutrisyon/espen-enteral-beslenme-intoleransi, klinik-nutrisyon/klinik-nutrisyon-ana-unite, nefroloji/bobrek-fosfor-homeostazi-fizyoloji, nefroloji/farmakoloji-potasyum-tutucu-diuretikler, nefroloji/membranoz-nefropati-mn, nefroloji/membranoz-nefropati-patofizyolojisi, nefroloji/membranoz-nefropati-tedavi-yonetimi, nefroloji/polikistik-bobrek-ekstrarenal, nefroloji/polikistik-bobrek-kardiyovaskuler, nefroloji/polikistik-bobrek-molekuler, onkoloji/febril-notropeni-cisne-indexi, onkoloji/febril-notropeni-mascc-indexi, romatoloji/behcet-hasar-indeksleri, romatoloji/behcet-vaskuler-tutulum, romatoloji/hughes-stovin-sendromu.
 
 | | Sayfa |
 |---|---|

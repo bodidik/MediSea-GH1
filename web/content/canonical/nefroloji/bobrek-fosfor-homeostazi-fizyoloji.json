@@ -3,6 +3,26 @@
   {
   "title": "Böbrekte Fosfor Homeostazı ve Transport Fizyolojisi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Bergwitz C, Roslin NM, Tieder M, et al. SLC34A3 mutations in patients with hereditary hypophosphatemic rickets with hypercalciuria predict a key role for the sodium-phosphate cotransporter NaPi-IIc in maintaining phosphate homeostasis. Am J Hum Genet 2006;78(2):179–192",
+        "yil": 2006,
+        "url": "https://doi.org/10.1086/499409",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lorenz-Depiereux B, Benet-Pages A, Eckstein G, et al. Hereditary hypophosphatemic rickets with hypercalciuria is caused by mutations in the sodium-phosphate cotransporter gene SLC34A3. Am J Hum Genet 2006;78(2):193–201",
+        "yil": 2006,
+        "url": "https://doi.org/10.1086/499410",
+        "tur": "makale"
+      },
+      {
+        "ad": "Schlingmann KP, Ruminska J, Kaufmann M, et al. Autosomal-Recessive Mutations in SLC34A1 Encoding Sodium-Phosphate Cotransporter 2A Cause Idiopathic Infantile Hypercalcemia. J Am Soc Nephrol 2016;27(2):604–614",
+        "yil": 2016,
+        "url": "https://doi.org/10.1681/ASN.2014101025",
+        "tur": "makale"
+      }
+    ],
     "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Fizyoloji", "Fosfor Homeostazı", "NaPi-IIa", "FGF-23", "G-3-P Yolağı"],
     "parent": "kbh-hiperfosfatemi-yonetimi",
@@ -11,7 +31,7 @@
   "sections": [
     {
       "heading": "🔬 1. Fosfor Transportunun Moleküler Anatomisi",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Böbrekler, sistemik fosfor dengesinin ana düzenleyicisi (\"kapı tutucu\") konumundadır. Filtre edilen fosforun %80-85'i proksimal tübülün (PT) apikal fırçamsı kenarında yer alan sodyuma bağımlı fosfat (NaPi) ko-transporterleri ile geri emilir.</p><div class=\"space-y-4 mb-4\"><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Apikal (Lüminal) Giriş Taşıyıcıları</h4><ul class=\"text-[11px] text-sky-800 space-y-3 list-disc list-inside ml-1\"><li><strong>NaPi-IIa (SLC34A1):</strong> Böbrekteki geri emilimin en büyük yükünü (%70-80) çeken ana taşıyıcıdır. <em>Kritik Nokta: İnaktive edici mutasyonları, idiyopatik infantil hiperkalsemiye (IIH), şiddetli hipofosfatemiye ve böbrek taşlarına neden olur.</em></li><li><strong>NaPi-IIc (SLC34A3):</strong> Erişkinlerde daha az katkı sağlar. <em>Mutasyonları Hiperkalsiürili Herediter Hipofosfatemik Rikets (HHRH) yapar.</em></li><li><strong>PiT-2 (SLC20A2):</strong> Tip III sodyum-fosfat eş taşıyıcısıdır.</li></ul></div><div class=\"bg-indigo-900 border border-indigo-700 p-4 rounded-xl shadow-xl text-white\"><h4 class=\"font-black text-indigo-300 text-[11px] uppercase mb-1 flex items-center gap-2\">Bazolateral Çıkış (Effluks): XPR1 Proteini</h4><p class=\"text-[11px] text-indigo-100 leading-relaxed\">Hücreye alınan fosforun kana (interstisyuma) geçişi <strong>XPR1 (Xenotropic and polytropic retrovirus receptor 1)</strong> aracılığıyla gerçekleşir. Eksikliği Fanconi benzeri sendrom yapar.</p></div></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Böbrekler, sistemik fosfor dengesinin ana düzenleyicisi (\"kapı tutucu\") konumundadır. Filtre edilen fosforun %80-85'i proksimal tübülün (PT) apikal fırçamsı kenarında yer alan sodyuma bağımlı fosfat (NaPi) ko-transporterleri ile geri emilir.</p><div class=\"space-y-4 mb-4\"><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Apikal (Lüminal) Giriş Taşıyıcıları</h4><ul class=\"text-[11px] text-sky-800 space-y-3 list-disc list-inside ml-1\"><li><strong>NaPi-IIa (SLC34A1):</strong> Böbrekteki geri emilimin en büyük yükünü (%70-80) çeken ana taşıyıcıdır. <em>Kritik Nokta: İnaktive edici mutasyonları, idiyopatik infantil hiperkalsemiye (IIH), şiddetli hipofosfatemiye ve böbrek taşlarına neden olur (Schlingmann 2016).</em></li><li><strong>NaPi-IIc (SLC34A3):</strong> Erişkinlerde daha az katkı sağlar. <em>Mutasyonları Hiperkalsiürili Herediter Hipofosfatemik Rikets (HHRH) yapar (Bergwitz 2006; Lorenz-Depiereux 2006).</em></li><li><strong>PiT-2 (SLC20A2):</strong> Tip III sodyum-fosfat eş taşıyıcısıdır.</li></ul></div><div class=\"bg-indigo-900 border border-indigo-700 p-4 rounded-xl shadow-xl text-white\"><h4 class=\"font-black text-indigo-300 text-[11px] uppercase mb-1 flex items-center gap-2\">Bazolateral Çıkış (Effluks): XPR1 Proteini</h4><p class=\"text-[11px] text-indigo-100 leading-relaxed\">Hücreye alınan fosforun kana (interstisyuma) geçişi <strong>XPR1 (Xenotropic and polytropic retrovirus receptor 1)</strong> aracılığıyla gerçekleşir. Eksikliği Fanconi benzeri sendrom yapar.</p></div></div>"
     },
     {
       "heading": "🧬 2. Endokrin Regülasyon: Fosfatürik Hormonlar",

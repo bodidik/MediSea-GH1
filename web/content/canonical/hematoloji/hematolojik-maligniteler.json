@@ -1,6 +1,15 @@
 {
   "title": "Hematolojik Maligniteler",
   "meta": {
+    "updatedAt": "25 Ara 2026",
+    "kaynaklar": [
+      {
+        "ad": "DiNardo CD, Bannon SA, Routbort M, et al. Evaluation of Patients and Families With Concern for Predispositions to Hematologic Malignancies Within the Hereditary Hematologic Malignancy Clinic (HHMC). Clin Lymphoma Myeloma Leuk 2016;16(7):417–428.e2",
+        "yil": 2016,
+        "url": "https://doi.org/10.1016/j.clml.2016.04.001",
+        "tur": "makale"
+      }
+    ],
     "order": 4,
     "tags": ["Onkoloji", "Malignite", "Genel Bakış", "WHO5", "ICC 2022"],
     "parent": null,
@@ -20,7 +29,7 @@
     },
     {
       "heading": "Genetik, Çevresel ve Kalıtsal Risk Faktörleri",
-      "text": "<p>Hematolojik malignitelerin çoğu, yaşam boyunca kazanılan spontan somatik mutasyonlar (ör. FLT3, NPM1, TP53 mutasyonları) ve kromozomal translokasyonlar sonucunda <em>de novo</em> (birincil) olarak ortaya çıkar. Ancak bazı spesifik risk faktörleri de tanımlanmıştır:</p><ul><li><strong>Tedavi İlişkili (Sekonder) Neoplaziler:</strong> Başka bir kanser türü nedeniyle daha önceden DNA hasarı yaratan sitotoksik kemoterapi (ör. alkilleyici ajanlar, topoizomeraz II inhibitörleri) veya radyoterapi almış hastalarda, yıllar sonra ortaya çıkan oldukça agresif seyirli hematolojik malignitelerdir (t-MN).</li><li><strong>Kalıtsal (Germline) Yatkınlıklar:</strong> Çoğu lösemi edinsel mutasyonlara bağlı olsa da; Down sendromu (Trizomi 21), Fanconi anemisi ve Diamond-Blackfan anemisi gibi konjenital kemik iliği yetmezliği sendromları olan veya <em>RUNX1, CEBPA, TP53, GATA2</em> gibi genlerde kalıtsal kusurları bulunan bireylerde hematolojik malignite riski çok daha yüksektir.</li></ul>",
+      "text": "<p>Hematolojik malignitelerin çoğu, yaşam boyunca kazanılan spontan somatik mutasyonlar (ör. FLT3, NPM1, TP53 mutasyonları) ve kromozomal translokasyonlar sonucunda <em>de novo</em> (birincil) olarak ortaya çıkar. Ancak bazı spesifik risk faktörleri de tanımlanmıştır:</p><ul><li><strong>Tedavi İlişkili (Sekonder) Neoplaziler:</strong> Başka bir kanser türü nedeniyle daha önceden DNA hasarı yaratan sitotoksik kemoterapi (ör. alkilleyici ajanlar, topoizomeraz II inhibitörleri) veya radyoterapi almış hastalarda, yıllar sonra ortaya çıkan oldukça agresif seyirli hematolojik malignitelerdir (t-MN).</li><li><strong>Kalıtsal (Germline) Yatkınlıklar:</strong> Çoğu lösemi edinsel mutasyonlara bağlı olsa da; Down sendromu (Trizomi 21), Fanconi anemisi ve Diamond-Blackfan anemisi gibi konjenital kemik iliği yetmezliği sendromları olan veya <em>RUNX1, CEBPA, TP53, GATA2</em> gibi genlerde kalıtsal kusurları bulunan bireylerde hematolojik malignite riski çok daha yüksektir (DiNardo 2016).</li></ul>",
       "visibility": "V"
     },
     {

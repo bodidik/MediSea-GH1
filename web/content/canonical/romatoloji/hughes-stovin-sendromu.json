@@ -1,6 +1,20 @@
 {
   "title": "Hughes-Stovin Sendromu: Vasküler Behçet Varyantı",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Emad Y, Ragab Y, Cozzi D, et al. Pulmonary vasculitis in Behçet's disease: reference atlas computed tomography pulmonary angiography (CTPA) findings and risk assessment-management proposal. Sarcoidosis Vasc Diffuse Lung Dis 2023;40(3):e2023026",
+        "yil": 2023,
+        "url": "https://doi.org/10.36141/svdld.v40i3.13726",
+        "tur": "makale"
+      },
+      {
+        "ad": "Erkan D, Yazici Y, Sanders A, et al. Is Hughes-Stovin syndrome Behçet's disease? Clin Exp Rheumatol 2004;22(4 Suppl 34):S64–68",
+        "yil": 2004,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15515789/",
+        "tur": "makale"
+      }
+    ],
     "updatedAt": "25 Ara 2026",
     "tags": ["Romatoloji", "Behçet", "Hughes-Stovin", "Pulmoner Anevrizma", "Hemoptizi"],
     "parent": "behcet-vaskuler-tutulum",
@@ -9,11 +23,11 @@
   "sections": [
     {
       "heading": "🧩 1. Hughes-Stovin Sendromu (HSS) Nedir?",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hughes-Stovin Sendromu (HSS), karakteristik olarak <strong>pulmoner arter anevrizmaları (veya trombozu)</strong> ile <strong>periferik venöz trombozların (tromboflebit veya DVT)</strong> eş zamanlı olarak görüldüğü, nadir ve hayatı tehdit eden bir vasküler tablodur.</p><div class=\"bg-indigo-50 border-l-4 border-indigo-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1\">Anjiyo-Behçet Varyantı</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Güncel literatürde ve klinik pratikte bu sendrom, bağımsız bir hastalıktan ziyade Behçet sendromunun vasküler spektrumunda yer alan ve \"Anjiyo-Behçet\" (Vasküler Behçet) sendromunun spesifik bir klinik varyantı olarak kabul edilmektedir.</p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Hughes-Stovin Sendromu (HSS), karakteristik olarak <strong>pulmoner arter anevrizmaları (veya trombozu)</strong> ile <strong>periferik venöz trombozların (tromboflebit veya DVT)</strong> eş zamanlı olarak görüldüğü, nadir ve hayatı tehdit eden bir vasküler tablodur (Erkan 2004).</p><div class=\"bg-indigo-50 border-l-4 border-indigo-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1\">Anjiyo-Behçet Varyantı</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Güncel literatürde ve klinik pratikte bu sendrom, bağımsız bir hastalıktan ziyade Behçet sendromunun vasküler spektrumunda yer alan ve \"Anjiyo-Behçet\" (Vasküler Behçet) sendromunun spesifik bir klinik varyantı olarak kabul edilmektedir.</p></div>"
     },
     {
       "heading": "🩸 2. Vasküler Tutulum Paternleri ve Ölümcül Prognoz",
-      "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">İkili Tutulum Paterni</h4><p class=\"text-[11px] text-sky-800 leading-relaxed\">Hastada venöz sistemde (sıklıkla alt ekstremitelerde DVT veya yüzeyel tromboflebit) inflamasyona bağlı oklüzyonlar görülürken, <strong>eş zamanlı olarak</strong> pulmoner arteriyel yatakta anevrizma dilatasyonları veya in-situ trombozlar gelişir.</p></div></div><div><div class=\"bg-rose-900 border border-rose-700 p-4 rounded-xl shadow-xl text-white h-full\"><h4 class=\"font-black text-rose-300 text-[11px] uppercase mb-2 flex items-center gap-2\">Morbidite ve Mortalite</h4><p class=\"text-[11px] text-rose-100 leading-relaxed mb-2\">HSS'de prognozu belirleyen temel faktör pulmoner arter anevrizmalarıdır. Bu anevrizmaların rüptürü, masif ve fatal hemoptizi (pulmoner hemoraji) tablolarına yol açar.</p><p class=\"text-[11px] font-bold text-slate-900 bg-rose-400 p-2 rounded\">Kritik İstatistik: Pulmoner arter patolojisine sahip hastaların %90.5'inde hemoptizi görüldüğü ve bunun %19 oranında fatal seyrettiği bildirilmiştir.</p></div></div></div>"
+      "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">İkili Tutulum Paterni</h4><p class=\"text-[11px] text-sky-800 leading-relaxed\">Hastada venöz sistemde (sıklıkla alt ekstremitelerde DVT veya yüzeyel tromboflebit) inflamasyona bağlı oklüzyonlar görülürken, <strong>eş zamanlı olarak</strong> pulmoner arteriyel yatakta anevrizma dilatasyonları veya in-situ trombozlar gelişir.</p></div></div><div><div class=\"bg-rose-900 border border-rose-700 p-4 rounded-xl shadow-xl text-white h-full\"><h4 class=\"font-black text-rose-300 text-[11px] uppercase mb-2 flex items-center gap-2\">Morbidite ve Mortalite</h4><p class=\"text-[11px] text-rose-100 leading-relaxed mb-2\">HSS'de prognozu belirleyen temel faktör pulmoner arter anevrizmalarıdır. Bu anevrizmaların rüptürü, masif ve fatal hemoptizi (pulmoner hemoraji) tablolarına yol açar.</p><p class=\"text-[11px] font-bold text-slate-900 bg-rose-400 p-2 rounded\">Kritik İstatistik: Pulmoner arter patolojisine sahip hastaların %90.5'inde hemoptizi görüldüğü ve bunun %19 oranında fatal seyrettiği bildirilmiştir (Emad 2023).</p></div></div></div>"
     },
     {
       "heading": "⚔️ 3. Klinik Yönetim ve Antikoagülan Tuzağı",
@@ -21,7 +35,7 @@
     },
     {
       "heading": "🎯 4. Vaka Özeti (Klasik Prezentasyon)",
-      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-5 rounded-2xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Şablon Vaka</h4><p class=\"text-[11px] text-emerald-800 leading-relaxed\">Genç bir erkek hastada rekürren alt ekstremite venöz trombozları ile birlikte akciğer grafisinde/toraks BT'de <strong>hiler dolgunluk, pulmoner anevrizma şüphesi veya hemoptizi tablosu</strong> mevcutsa, akla mutlaka Behçet sendromunun majör bir vasküler varyantı olan <strong>Hughes-Stovin Sendromu</strong> gelmeli ve hasta pulmoner rüptür riski açısından acil immünsüpresif tedaviye alınmalıdır.</p></div>"
+      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-5 rounded-2xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Şablon Vaka</h4><p class=\"text-[11px] text-emerald-800 leading-relaxed\">Genç bir erkek hastada rekürren alt ekstremite venöz trombozları ile birlikte akciğer grafisinde/toraks BT'de <strong>hiler dolgunluk, pulmoner anevrizma şüphesi veya hemoptizi tablosu</strong> mevcutsa, akla mutlaka Behçet sendromunun majör bir vasküler varyantı olan <strong>Hughes-Stovin Sendromu</strong> gelmeli ve hasta pulmoner rüptür riski açısından acil immünsüpresif tedaviye alınmalıdır (Erkan 2004).</p></div>"
     },
     {
       "heading": "🚫 5. Antikoagülan Kullanımı Neden Kontrendikedir?",
