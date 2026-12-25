@@ -2,6 +2,14 @@
   "title": "Burkitt Lenfoma",
   "meta": {
     "updatedAt": "25 Ara 2026",
+    "kaynaklar": [
+      {
+        "ad": "Howard SC, Jones DP, Pui CH. The Tumor Lysis Syndrome. N Engl J Med 2011;364(19):1844-1854",
+        "yil": 2011,
+        "url": "https://doi.org/10.1056/NEJMra0904569",
+        "tur": "makale"
+      }
+    ],
     "tags": ["Hematoloji", "NHL", "Burkitt Lenfoma", "c-MYC", "Tümör Lizis Sendromu", "Yapay Zeka Taslağı"],
     "parent": "nhl-genel",
     "order": 10
@@ -25,7 +33,7 @@
     },
     {
       "heading": "Tedavi Stratejisi",
-      "html": "<p>Burkitt Lenfoma, standart lenfoma kemoterapisi olan R-CHOP'a iyi yanıt <em>vermez</em> (yetersiz kalır). Küratiftir ancak tedavisi son derece yoğun (intensive), kısa süreli ve SSS penetrasyonu yüksek rejimler gerektirir:</p><ul class=\"mb-4\"><li><strong>Yoğun Rejimler:</strong> CODOX-M/IVAC, Dose-adjusted (DA) EPOCH-R veya HyperCVAD gibi yüksek doz Metotreksat ve Sitarabin içeren, anti-CD20 (Rituksimab) destekli protokoller kullanılır.</li><li><strong>SSS Profilaksisi:</strong> Her hastaya mutlaka intratekal kemoterapi (MTX, Sitarabin) uygulanmalıdır.</li><li><strong>TLS Yönetimi:</strong> Kemoterapi öncesi ve sırasında agresif intravenöz hidrasyon, idrar alkalinizasyonu ve yüksek riskli hastalarda ürik asiti allantoin'e yıkan <strong>Rasburikaz</strong> enzimi hayat kurtarıcıdır.</li></ul>"
+      "html": "<p>Burkitt Lenfoma, standart lenfoma kemoterapisi olan R-CHOP'a iyi yanıt <em>vermez</em> (yetersiz kalır). Küratiftir ancak tedavisi son derece yoğun (intensive), kısa süreli ve SSS penetrasyonu yüksek rejimler gerektirir:</p><ul class=\"mb-4\"><li><strong>Yoğun Rejimler:</strong> CODOX-M/IVAC, Dose-adjusted (DA) EPOCH-R veya HyperCVAD gibi yüksek doz Metotreksat ve Sitarabin içeren, anti-CD20 (Rituksimab) destekli protokoller kullanılır.</li><li><strong>SSS Profilaksisi:</strong> Her hastaya mutlaka intratekal kemoterapi (MTX, Sitarabin) uygulanmalıdır.</li><li><strong>TLS Yönetimi:</strong> Kemoterapi öncesi ve sırasında agresif intravenöz hidrasyon ve yüksek riskli hastalarda ürik asiti allantoin'e yıkan <strong>Rasburikaz</strong> enzimi hayat kurtarıcıdır. İdrar alkalinizasyonundan kaçınılır: ürik asidin çözünürlüğünü artırır ama kalsiyum fosfatınkini azaltır, yani böbrekte çökmesini kolaylaştırır (Howard 2011).</li></ul>"
     }
   ]
 }
