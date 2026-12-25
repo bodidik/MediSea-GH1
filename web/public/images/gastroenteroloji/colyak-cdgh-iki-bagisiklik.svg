@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 354" width="640" height="354" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Çölyak hastalığında adaptif, çölyak dışı gluten hassasiyetinde doğal bağışıklık</title>
+<desc id="d">Solda çölyak: gluten tTG enzimiyle deamide edilir, HLA-DQ2 ya da DQ8 taşıyan sunucu hücre T hücresini uyarır; anti-tTG antikoru oluşur, villus düzleşir ve kript uzar. Sağda çölyak dışı gluten hassasiyeti: gluten yanında amilaz-tripsin inhibitörleri TLR-4 üzerinden doğal bağışıklığı uyarır, FODMAP’ler de belirti yapar; antikor yoktur ve villus korunur (Marsh 0–1).</desc>
+<rect width="640" height="354" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aynı yemek, iki ayrı bağışıklık yanıtı</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Çölyak: adaptif yanıt</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">ÇDGH: doğal yanıt</text>
+<path d="M320 48 L320 250" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M20 118 L20 96 C34 90 50 90 64 96 C80 90 98 90 112 96 C128 90 146 90 160 96 C176 90 194 90 208 96 C226 90 246 90 262 96 C276 90 296 90 310 96 L310 118 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+<text x="165" y="82" font-size="11.5" text-anchor="middle" fill="#7f1d1d">villus düz, kript uzun (Marsh 2–3)</text>
+<path d="M330 118 L334 118 L337 78 C338 68 352 68 353 78 L356 118 L366 118 L369 78 C370 68 384 68 385 78 L388 118 L398 118 L401 78 C402 68 416 68 417 78 L420 118 L430 118 L433 78 C434 68 448 68 449 78 L452 118 L462 118 L465 78 C466 68 480 68 481 78 L484 118 L494 118 L497 78 C498 68 512 68 513 78 L516 118 L526 118 L529 78 C530 68 544 68 545 78 L548 118 L558 118 L561 78 C562 68 576 68 577 78 L580 118 L590 118 L593 78 C594 68 608 68 609 78 L612 118 L620 118 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="20" y="130" width="120" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="150" font-size="12.5" font-weight="800" fill="#78350f">Gluten</text><text x="32" y="169" font-size="11.5" fill="#78350f">tTG deamide eder</text>
+<path d="M140 155 L166 155" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="170" y="130" width="140" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="182" y="150" font-size="12.5" font-weight="800" fill="#4c1d95">HLA-DQ2/DQ8</text><text x="182" y="169" font-size="11.5" fill="#4c1d95">peptidi sunar</text>
+<path d="M240 180 L240 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="170" y="206" width="140" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="182" y="226" font-size="12.5" font-weight="800" fill="#1e3a8a">CD4 T hücresi</text>
+<path d="M170 222 L144 222" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="206" width="120" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="226" font-size="12.5" font-weight="800" fill="#7f1d1d">IgA anti-tTG</text>
+<rect x="330" y="130" width="140" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="150" font-size="12.5" font-weight="800" fill="#78350f">Gluten, ATI</text>
+<rect x="480" y="130" width="140" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="492" y="150" font-size="12.5" font-weight="800" fill="#1e293b">FODMAP</text>
+<path d="M400 162 L400 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="206" width="140" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="226" font-size="12.5" font-weight="800" fill="#1e3a8a">TLR-4</text>
+<path d="M550 162 L550 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="480" y="206" width="140" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="492" y="226" font-size="12.5" font-weight="800" fill="#1e293b">gaz, şişkinlik</text>
+<text x="475" y="256" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">antikor yok, villus korunur (Marsh 0–1)</text>
+<rect x="20" y="272" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="292" font-size="12.5" font-weight="800" fill="#7f1d1d">Çölyak: eser gluten bile yasak</text><text x="32" y="311" font-size="11.5" fill="#7f1d1d">malabsorpsiyon, osteoporoz</text><text x="32" y="329" font-size="11.5" fill="#7f1d1d">EATL ve adenokarsinom riski</text>
+<rect x="330" y="272" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="292" font-size="12.5" font-weight="800" fill="#064e3b">ÇDGH: kişisel tolerans sınırı</text><text x="342" y="311" font-size="11.5" fill="#064e3b">malabsorpsiyon ve kanser artışı yok</text><text x="342" y="329" font-size="11.5" fill="#064e3b">düşük FODMAP diyeti yararlı</text>
+</svg>
