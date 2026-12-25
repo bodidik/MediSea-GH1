@@ -326,6 +326,8 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 | Kopeptin ve NDI moleküler analizi | Arjinin testinde de kopeptin eşiği 4,9 pmol/L | Arjininde 60. dakika eşiği 3,8 pmol/L; 4,9 pmol/L hipertonik salin eşiği (Winzeler 2019, PMID 31303316; Refardt 2023, PMID 37966286) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | Behçet hasar indeksleri | BODI 34 maddeden oluşur, toplam skor 0–34 | 34 madde ve 12 alt madde, toplam skor 0–46 (Piga 2020, PMID 32703843; açık tam metindeki ilgili cümleler de görüldü) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | ADPKD: kardiyovasküler bulgular | %55 LVH oranı, ileri evre KBH'li ama ADPKD'si olmayan hastalara ait | %55, böbrek verici adaylarının oranı; ADPKD'de %65 (Arjune 2023, PMID 36821607) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| KOAH ve torasik epidural analjezi | Majör karın ve toraks cerrahisinde 30 günlük ölüm anlamlı düşer | van Lier 2011 (PMID 21796055): majör karın cerrahisinde epidural ile %5, epiduralsiz %9 (p=0,03). Hausman 2015 (PMID 25526396): rejyonel ve genel anestezide benzer | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Aşamalı lenfödem cerrahisi (şema kutusu) | %87–111 azalma aşamalı tedavinin sonucu gösteriliyordu | Granzow 2014 (PMID 24522988): oranlar SAPL sonucudur | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 
 ### Değiştirilmeyen, kullanıcı kararı bekleyen bilgiler
 
