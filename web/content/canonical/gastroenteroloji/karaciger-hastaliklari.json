@@ -2,7 +2,7 @@
   "title": "Karaciğer ve Safra Yolu Hastalıkları",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "24 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Gastroenteroloji",
       "Hepatoloji",
@@ -14,6 +14,24 @@
     "parent": null,
     "order": 4,
     "kaynaklar": [
+      {
+        "ad": "D'Amico G, De Franchis R. Upper digestive bleeding in cirrhosis. Post-therapeutic outcome and prognostic indicators. Hepatology 2003;38(3):599–612",
+        "yil": 2003,
+        "url": "https://doi.org/10.1053/jhep.2003.50385",
+        "tur": "makale"
+      },
+      {
+        "ad": "D'Amico G, Garcia-Tsao G, Pagliaro L. Natural history and prognostic indicators of survival in cirrhosis: a systematic review of 118 studies. J Hepatol 2006;44(1):217–231",
+        "yil": 2006,
+        "url": "https://doi.org/10.1016/j.jhep.2005.10.013",
+        "tur": "makale"
+      },
+      {
+        "ad": "Tapper EB, Parikh ND. Diagnosis and Management of Cirrhosis and Its Complications: A Review. JAMA 2023;329(18):1589–1602",
+        "yil": 2023,
+        "url": "https://doi.org/10.1001/jama.2023.5997",
+        "tur": "makale"
+      },
       {
         "ad": "Davidson's Principles and Practice of Medicine, 25. baskı. Elsevier; 2027. Hepatoloji bölümü (Bölüm 23)",
         "yil": 2027,
@@ -42,7 +60,7 @@
     },
     {
       "heading": "3. Siroz ve Prognoz",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Siroz iki prognostik gruba ayrılır. <strong>Kompanse</strong> sirozda ortanca sağkalım 12 yıldan uzundur; varisi olan ama kanamamış hasta kompanse sayılır, ama bir yıllık ölüm oranı varissizden yüksektir (%3,4'e karşı %1,0). <strong>Dekompanse</strong> sirozda ortanca sağkalım yaklaşık 2 yıldır, hastadan hastaya büyük değişkenlikle (Davidson 2027; UpToDate, Goldberg ve Chopra).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Sirozda prognoz\" tabindex=\"0\"><table class=\"w-full min-w-[480px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Durum</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bilgi</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kompanse</td><td class=\"border border-slate-200 p-2 align-top\">Ortanca sağkalım &gt;12 yıl</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Dekompanse</td><td class=\"border border-slate-200 p-2 align-top\">Ortanca sağkalım ~2 yıl</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Child-Pugh ≥12 ya da MELD ≥21 (dekompanse)</td><td class=\"border border-slate-200 p-2 align-top\">Ortanca sağkalım ≤6 ay (sistematik derleme)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Varis kanaması, 30 günlük ölüm</td><td class=\"border border-slate-200 p-2 align-top\">Önceden dekompanse hastada %15–20; önceden kompanse hastada %0'a kadar düşük</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Portal hipertansif gastropati</td><td class=\"border border-slate-200 p-2 align-top\">Portal hipertansiyonda çok sık, ama önemli kanamanın seyrek nedeni</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Prognoz skorları: sirozda <a href=\"/tools/child-pugh\" class=\"text-teal-700 underline font-semibold\">Child-Pugh</a> ve <a href=\"/tools/meld-na\" class=\"text-teal-700 underline font-semibold\">MELD</a>, alkolik hepatitte Glasgow skoru, akut karaciğer yetmezliğinde nakil için King's College ölçütleri. Ayrıntı: <a href=\"/topics/gastroenteroloji/siroz-ve-komplikasyonlari\" class=\"text-teal-700 underline font-semibold\">siroz ve komplikasyonları</a>.</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Siroz iki prognostik gruba ayrılır. <strong>Kompanse</strong> sirozda ortanca sağkalım 12 yıldan uzundur; varisi olan ama kanamamış hasta kompanse sayılır, ama bir yıllık ölüm oranı varissizden yüksektir (%3,4'e karşı %1,0) (D'Amico 2006). <strong>Dekompanse</strong> sirozda ortanca sağkalım yaklaşık 2 yıldır, hastadan hastaya büyük değişkenlikle (Davidson 2027; UpToDate, Goldberg ve Chopra).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Sirozda prognoz\" tabindex=\"0\"><table class=\"w-full min-w-[480px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Durum</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Bilgi</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kompanse</td><td class=\"border border-slate-200 p-2 align-top\">Ortanca sağkalım &gt;12 yıl</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Dekompanse</td><td class=\"border border-slate-200 p-2 align-top\">Ortanca sağkalım ~2 yıl</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Child-Pugh ≥12 ya da MELD ≥21 (dekompanse)</td><td class=\"border border-slate-200 p-2 align-top\">Ortanca sağkalım ≤6 ay (sistematik derleme)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Varis kanaması, 30 günlük ölüm</td><td class=\"border border-slate-200 p-2 align-top\">Önceden dekompanse hastada %15–20; önceden kompanse hastada %0'a kadar düşük (Tapper 2023; D'Amico 2003)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Portal hipertansif gastropati</td><td class=\"border border-slate-200 p-2 align-top\">Portal hipertansiyonda çok sık, ama önemli kanamanın seyrek nedeni</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Prognoz skorları: sirozda <a href=\"/tools/child-pugh\" class=\"text-teal-700 underline font-semibold\">Child-Pugh</a> ve <a href=\"/tools/meld-na\" class=\"text-teal-700 underline font-semibold\">MELD</a>, alkolik hepatitte Glasgow skoru, akut karaciğer yetmezliğinde nakil için King's College ölçütleri. Ayrıntı: <a href=\"/topics/gastroenteroloji/siroz-ve-komplikasyonlari\" class=\"text-teal-700 underline font-semibold\">siroz ve komplikasyonları</a>.</p>"
     },
     {
       "heading": "Çalışma Tablosu",
@@ -50,7 +68,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li>Sayfa önceki sürümde <strong>“Harrison Bölüm 3 indeksi”</strong> adıyla bir giriş ve kaynaksız genel bilgilerdi. Sayfanın kaynak klasöründe Harrison'ın karaciğer bölümleri yok; içerik Davidson 2027 Hepatoloji bölümü ve UpToDate siroz genel bakışıyla yeniden kuruldu.</li><li><strong>“Karaciğer rezervinin %70–80'i tükenene kadar klinik bulgu vermeyebilir”</strong> sayfanın kaynaklarında bulunamadı, çıkarıldı. Yerine kaynağın ifadesi: karaciğer hastalığı sıklıkla taramada saptanan enzim ya da görüntüleme anormalliğiyle sessiz başvurur.</li><li>Enzim paterni, akut karaciğer yetmezliği sınıflaması, ensefalopati derecesi ve sirozda prognoz eklendi.</li></ul></div>"
+      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li>Sayfa önceki sürümde <strong>“Harrison Bölüm 3 indeksi”</strong> adıyla bir giriş ve kaynaksız genel bilgilerdi. Sayfanın kaynak klasöründe Harrison'ın karaciğer bölümleri yok; içerik Davidson 2027 Hepatoloji bölümü ve UpToDate siroz genel bakışıyla yeniden kuruldu.</li><li><strong>“Karaciğer rezervinin %70–80'i tükenene kadar klinik bulgu vermeyebilir”</strong> sayfanın kaynaklarında bulunamadı, çıkarıldı. Yerine kaynağın ifadesi: karaciğer hastalığı sıklıkla taramada saptanan enzim ya da görüntüleme anormalliğiyle sessiz başvurur.</li><li>Enzim paterni, akut karaciğer yetmezliği sınıflaması, ensefalopati derecesi ve sirozda prognoz eklendi.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate, Harrison ve Davidson adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
