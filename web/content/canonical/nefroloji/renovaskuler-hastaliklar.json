@@ -1,7 +1,7 @@
 {
   "title": "Trombotik ve Renovasküler Hastalıklar",
   "meta": {
-    "updatedAt": "16 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Stenoz", "HUS", "TTP", "Hipertansiyon"],
     "parent": null
 ,
@@ -10,15 +10,15 @@
   "sections": [
     {
       "heading": "Renal Arter Stenozu (RAS)",
-      "text": "<p>Böbrek damarlarının daralması sonucu gelişen sekonder hipertansiyon ve iskemik nefropatidir. İki ana nedeni vardır:</p><ul class='list-disc pl-5 mt-2 space-y-1'><li><strong>Ateroskleroz (%90):</strong> Genellikle yaşlı, sigara içen, diyabetik hastalarda görülür.</li><li><strong>Fibromusküler Displazi (%10):</strong> Genç kadınlarda görülür (tespih tanesi görünümü). Anjiyoplasti ile tedavi edilebilir.</li></ul>"
+      "text": "<p>Böbrek damarlarının daralması sonucu gelişen sekonder hipertansiyon ve iskemik nefropatidir. İki ana nedeni vardır:</p><ul class='list-disc pl-5 mt-2 space-y-1'><li><strong>Ateroskleroz (%90):</strong> Genellikle yaşlı, sigara içen, diyabetik hastalarda görülür.</li><li><strong>Fibromusküler Displazi (%10):</strong> Genç kadınlarda görülür (tespih tanesi görünümü). Anjiyoplasti ile tedavi edilebilir.</li></ul><figure class=\"my-6\"><a href=\"/images/nefroloji/ras-ateroskleroz-fibromuskuler-bicim.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/ras-ateroskleroz-fibromuskuler-bicim.svg\" width=\"640\" height=\"364\" loading=\"lazy\" alt=\"Ateroskleroz çıkışta plakla daraltır; fibromusküler displazi orta ve distal arterde tespih tanesi görünümü yapar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Aynı arter, iki farklı darlık (şematik). Büyütmek için şekle dokunun.</figcaption></figure><figure class=\"my-6\"><a href=\"/images/nefroloji/ras-renin-hipertansiyon-zinciri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/ras-renin-hipertansiyon-zinciri.svg\" width=\"640\" height=\"380\" loading=\"lazy\" alt=\"Renal arter darlığında azalan perfüzyon renin, anjiyotensin II ve aldosteron üzerinden hipertansiyon yapar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Darlık renini artırır, anjiyotensin ve aldosteron tansiyonu yükseltir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Trombotik Mikroanjiyopatiler (TMA)",
-      "text": "<div class='bg-red-50 p-4 rounded border-l-4 border-red-500'><h5 class='font-bold text-red-900'>HUS ve TTP</h5><p class='text-sm mt-2 text-gray-700'>Endotel hasarı, trombosit tüketimi (trombositopeni) ve mekanik hemoliz (şistositler) ile giden acil tablolardır.</p><ul class='list-none mt-2 text-xs text-gray-800 space-y-1'><li>🩸 <strong>TTP:</strong> ADAMTS13 eksikliği. Ateş + Nörolojik bulgular ön planda. Plazmaferez şarttır.</li><li>🦠 <strong>HUS:</strong> Genellikle Shiga-toksin (E.coli O157:H7) kaynaklıdır. Böbrek yetmezliği ön planda. Çocuklarda sıktır.</li></ul></div>"
+      "text": "<div class='bg-red-50 p-4 rounded border-l-4 border-red-500'><h5 class='font-bold text-red-900'>HUS ve TTP</h5><p class='text-sm mt-2 text-gray-700'>Endotel hasarı, trombosit tüketimi (trombositopeni) ve mekanik hemoliz (şistositler) ile giden acil tablolardır.</p><ul class='list-none mt-2 text-xs text-gray-800 space-y-1'><li>🩸 <strong>TTP:</strong> ADAMTS13 eksikliği. Ateş + Nörolojik bulgular ön planda. Plazmaferez şarttır.</li><li>🦠 <strong>HUS:</strong> Genellikle Shiga-toksin (E.coli O157:H7) kaynaklıdır. Böbrek yetmezliği ön planda. Çocuklarda sıktır.</li></ul></div><figure class=\"my-6\"><a href=\"/images/nefroloji/tma-uc-tetik-ortak-yol.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/tma-uc-tetik-ortak-yol.svg\" width=\"640\" height=\"400\" loading=\"lazy\" alt=\"ADAMTS13 eksikliği ve Shiga toksini ayrı tetiklerdir; ikisi de küçük damarda trombosit tıkacı, trombositopeni ve şistosit yapar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 3. TTP ve HÜS farklı başlar, aynı mikrotrombüste birleşir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Renal Ven Trombozu",
-      "text": "<p>Genellikle <strong>Nefrotik Sendrom</strong> (özellikle Membranöz Nefropati) hastalarında, antikoagülan faktörlerin (Antitrombin III) idrarla kaybı sonucu gelişir. Yan ağrısı ve hematüri ile bulgu verir.</p>"
+      "text": "<p>Genellikle <strong>Nefrotik Sendrom</strong> (özellikle Membranöz Nefropati) hastalarında, antikoagülan faktörlerin (Antitrombin III) idrarla kaybı sonucu gelişir. Yan ağrısı ve hematüri ile bulgu verir.</p><figure class=\"my-6\"><a href=\"/images/nefroloji/nefrotik-antitrombin-kaybi-rvt.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/nefrotik-antitrombin-kaybi-rvt.svg\" width=\"640\" height=\"304\" loading=\"lazy\" alt=\"Nefrotik sendromda antitrombin idrara kaçar, denge pıhtılaşmaya kayar ve renal vende trombüs oluşur.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 4. Antikoagülan protein idrarla kaybolur, renal vende pıhtı oluşur (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }
