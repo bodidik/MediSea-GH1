@@ -228,6 +228,7 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | Hipertiroidi | Karbimazol dozu metimazolden %40 yüksek; 10 mg karbimazol ≈ 6 mg metimazol | Jansson 1983: mol olarak eşdeğer; 15 mg karbimazol = 9,2 mg metimazol (oran yaklaşık 1,6) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Nakil sonrası osteoporoz | Pamidronatla kalça kaybı −%5,5 (UpToDate) | Kananen 2005: −%5,1 (kontrolde −%7,8) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Santral hipotiroidi | Beyin hasarlı 60 hastada GH eksikliği 3 hasta (UpToDate) | Marina 2024: GH eksikliği 2 hasta (1 tek başına, 1 hipogonadizmle birlikte) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Tümör lizis sendromu (iki yerde) | 19 çalışma: ürik asit <12 mg/dL ise tek doz 3 mg rasburikaz yeterli | Yu 2017: erişkinde tek 6 mg yeterli; ürik asit <12 mg/dL ise yakın izlemle tek 3 mg düşünülebilir | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
 ### Özetin çözmediği, değiştirilmeyen bilgiler
 
@@ -236,9 +237,34 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Hiperparatiroidizm: 69 taş hastasında %54 hiperkalsiüri. Derlemenin verdiği Charles 2021 özeti %47 diyor, hasta kümesi farklı olabilir; atıf TEMD olarak kaldı.
 - İnsülinoma: 224 hastada %7 çoklu, %6 metastatik. UpToDate'in o cümledeki atfı tek olguluk bir yayın (Brennan 1980); atıf konmadı.
 - Hiperparatiroidizm: Vannucci 2019 künyesi UpToDate'te kitap bölümü olarak geçiyor ve PubMed kaydıyla uyuşmuyor; atıf konmadı.
+- Tümör lizis: Burkitt %9 ve %26, diyaliz %3 ve %15. UpToDate'in gösterdiği Cairo 2007 özeti rasburikazdan söz etmiyor; atıf konmadı. Jeha 2005'in %1,5 ve %5 oranları özette yok. Laboratuvar TLS %9,3 ve %6,7 bir kongre bildirisi (Blood 2012), PubMed kaydı yok.
+- Ateşli nötropeni: %5–10, %20–25, %85–95 (Culakova, Flowers), %21 ve %38 (Farnell), Kang'ın ESBL gecikmesi ve Bow 2006'nın kandidemi günleri özetlerde yok. NI Cancer Network 2010 kılavuzu PubMed'de yok.
+- İTP: fostamatinib dozunun kaynağı FDA etiketi, UpToDate adı kaldı. Kojouri %22, Ghanima 16/7, Broome 22/5, Lambert 4,5 kat özetlerde görülmedi.
+- KLL: hipogamaglobulinemi "üçte ikisine kadarında". UpToDate Parikh 2015'i gösteriyor; özeti tanıda %25, 10 yılda ek %23 diyor. Atıf konmadı, cümle değişmedi. Otoimmün hemolitik anemi için gösterilen Bergsagel 1967 desteklemiyor. Richter 3,3 ay bir kongre bildirisi (ASCO 2017).
+- KML: monosit <%3 için gösterilen Ravandi 1999 ve Melo 1994 p190 olguları; atıf konmadı. Evre ilerlemesi %0,8 ve %3,0 Yun 2016 özetinde yok (göreli risk 0,37 var). OPTIC dozu kongre bildirisi.
+- Allojenik nakil: iyi riskte üçte bir nüks için gösterilen Hospital 2014 özeti desteklemiyor, Cornelissen 2016 kaldı. EORTC/GIMEMA sağkalımı %50,2 ve %29,4 Suciu 2003 özetinde yok.
+- ALL: yedi özgün çalışma listeye eklendi; kitapların atıf koymadığı cümlelerde kitap adı kaldı.
+- Dalbavansin: 2014 ve 2015 onay tarihleri için gösterilen Treu 2025 cümlesi oritavansinle ilgili. CrCl <30'da tek doz 1,125 g, Sobrino'da 1000 mg; değişmedi.
+- Tigesiklin: tet(Y) için MİK artışı özgün yayında 2–4 kat, sayfada 4 kat; Lauf 2014 hipoglisemi yüzdesi özette yok.
+- Foliküler lenfoma: Casulo 2022 HR 4,85 ve 3,06, sayfada 3,03; hangi analiz olduğu özetten anlaşılmıyor.
+- Polisitemia vera: Rumi 2007, %7,6 ile %8,7 farkı özetten çözülmedi. Primer miyelofibroz: splenektomi, radyoterapi ve insidans cümlelerinde Goldman adı kaldı.
+- Esansiyel trombositoz: Gugliotta 1997, Gill 2022 ve Reis 2022 kongre bildirisi.
+- HIT: Wallis 1999 (%38), ECMO'da %6,6 özetlerde görülmedi.
+- KHDAK: EBUS %73–85 için gösterilen Paone 2005 ve Steinfort 2011 periferik radial EBUS çalışmaları; yalnız Herth 2004 kullanıldı. EUS-FNA %87–97 özetlerde yok.
+- HCC: kanama %1,5–2,6 (Maharaj 1992, Piccinino 1986) ve HBV'de TERT <%10 özetlerde yok; GLOBOCAN ölüm sayısı IARC sayfası.
+- Akciğer kanseri: Kocher 2015 belirti yüzdeleri, NELSON aşırı tanı oranı ve 8–14 kat risk özetlerde yok.
 
 ### Dönüştürülmeyen sayfalar ve nedeni
+
+- Pankreas kanseri dört sayfası (ana sayfa, diyabet, ileri tedaviler, nedenler): zaten özgün yayınlara dayanıyor.
+- Kanser ağrısı yönetimi: cümleler NCCN, ASCO ve MASCC'nin kendi önerileri; UpToDate adıyla kalan cümlelerde eşleşen özgün atıf yok.
 
 ### İstenecek tam metinler
 
 - Endokrinoloji (teğmen): Charles 2021 (paratiroidektomi ve taş), Clar 2012, Musso 2012.
+- Tümör lizis ve ateşli nötropeni: Cairo 2007, Jeha 2005, Culakova, Flowers, Farnell, Kamana, Kang, Bow 2006, Smith 2015.
+- Lösemi ve nakil: Parikh 2015, Yun 2016, Suciu 2003.
+- İTP ve HIT: Rodeghiero 2016, Thomsen 2010, Sirotich, Kojouri, Ghanima, Broome, Lambert; Wallis 1999, Warkentin 2001 ve 2006, Lindhoff-Last 2023, Hursting 2010, Dhakal 2015.
+- Lenfoma ve MPN: Casulo 2022, Martin 1995, Leonard 2019, Falchi 2026; Rumi 2007, Tefferi 2013, 2014 ve 2015, Szuber 2019, GISP 1995, Gangat 2006 ve 2020, Mesa 2007, Barbui 2012, Barosi, Hasle.
+- Enfeksiyon: Lauf 2014 (tigesiklin), Giorgobiani 2023, Sobrino (dalbavansin).
+- Onkoloji: Kocher 2015, NELSON, Mangiavillano, Maharaj 1992, Piccinino 1986.
