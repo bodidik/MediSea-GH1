@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Aldosteron paradoksunda distal nefron</title>
+<desc id="d">İki nefron şeridi. Üstte hipovolemi: anjiyotensin II yüksektir, WNK4 ve SPAK üzerinden distal kıvrımlı tübüldeki NCC etkinleşir, sodyum orada emilir, toplayıcı kanala az sodyum ve az akış ulaşır; ENaC ile ROMK eşleşmesi zayıf kalır ve potasyum korunur. Altta hiperkalemi: anjiyotensin II düşüktür, NCC baskılanır, toplayıcı kanala bol sodyum ulaşır; ENaC sodyumu alır, lümen negatifleşir ve ROMK ile BK kanallarından potasyum atılır. Aldosteron iki durumda da yüksektir.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aldosteron paradoksu: farkı distal tübüle ulaşan sodyum yaratır</text>
+<rect x="20" y="44" width="600" height="164" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#1e3a8a">Hipovolemi: aldosteron ↑, anjiyotensin II ↑</text>
+<rect x="36" y="118" width="452" height="30" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+<text x="130" y="166" font-size="11" text-anchor="middle" fill="#1e293b">distal kıvrımlı tübül</text>
+<text x="376" y="166" font-size="11" text-anchor="middle" fill="#1e293b">toplayıcı kanal</text>
+<path d="M250 118 L250 148" stroke="#2563eb" stroke-dasharray="3 3"/>
+<path d="M130 132 L130 98" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="140" y="104" font-size="11.5" font-weight="800" fill="#1e293b">NCC açık: Na⁺ emilir</text>
+<circle cx="48" cy="133" r="5" fill="#2563eb"/>
+<circle cx="66" cy="133" r="5" fill="#2563eb"/>
+<circle cx="84" cy="133" r="5" fill="#2563eb"/>
+<circle cx="102" cy="133" r="5" fill="#2563eb"/>
+<circle cx="290" cy="133" r="5" fill="#2563eb"/>
+<path d="M376 132 L376 106" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="386" y="104" font-size="11.5" fill="#1e293b">ENaC: az Na⁺</text>
+<text x="554" y="130" font-size="11" text-anchor="middle" fill="#1e293b">idrarda</text>
+<text x="554" y="146" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">K⁺ az</text>
+<text x="320" y="192" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">Sodyum tutulur, potasyum korunur</text>
+<rect x="20" y="222" width="600" height="164" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="242" font-size="12.5" font-weight="800" fill="#78350f">Hiperkalemi: aldosteron ↑, anjiyotensin II ↓</text>
+<rect x="36" y="296" width="452" height="30" fill="#fff" stroke="#d97706" stroke-width="2"/>
+<text x="130" y="344" font-size="11" text-anchor="middle" fill="#1e293b">distal kıvrımlı tübül</text>
+<text x="376" y="344" font-size="11" text-anchor="middle" fill="#1e293b">toplayıcı kanal</text>
+<path d="M250 296 L250 326" stroke="#d97706" stroke-dasharray="3 3"/>
+<path d="M130 310 L130 288" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="140" y="282" font-size="11.5" font-weight="800" fill="#b91c1c">NCC baskılı</text>
+<circle cx="48" cy="311" r="5" fill="#2563eb"/>
+<circle cx="74" cy="311" r="5" fill="#2563eb"/>
+<circle cx="164" cy="311" r="5" fill="#2563eb"/>
+<circle cx="190" cy="311" r="5" fill="#2563eb"/>
+<circle cx="216" cy="311" r="5" fill="#2563eb"/>
+<circle cx="274" cy="311" r="5" fill="#2563eb"/>
+<circle cx="300" cy="311" r="5" fill="#2563eb"/>
+<circle cx="326" cy="311" r="5" fill="#2563eb"/>
+<circle cx="352" cy="311" r="5" fill="#2563eb"/>
+<path d="M376 310 L376 276" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="386" y="282" font-size="11.5" font-weight="800" fill="#1e293b">ENaC: bol Na⁺</text>
+<path d="M478 278 L478 308" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="484" y="282" font-size="11.5" font-weight="800" fill="#6d28d9">ROMK, BK: K⁺</text>
+<text x="554" y="308" font-size="11" text-anchor="middle" fill="#1e293b">idrarda</text>
+<text x="554" y="324" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">K⁺ çok</text>
+<text x="320" y="370" font-size="12.5" font-weight="800" text-anchor="middle" fill="#78350f">Potasyum atılır</text>
+<rect x="20" y="398" width="600" height="34" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="320" y="418" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">mavi nokta: Na⁺ · Distale ulaşan Na⁺ ve akış artınca lümen negatifleşir, K⁺ salgılanır</text>
+</svg>

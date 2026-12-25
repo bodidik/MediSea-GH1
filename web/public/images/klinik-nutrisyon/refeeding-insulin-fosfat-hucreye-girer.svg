@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Refeeding sendromunun mekanizması</title>
+<desc id="d">Solda uzun açlık: insülin düşüktür, hücre içi fosfat, potasyum ve magnezyum depoları boşalır, kan düzeyi normal görünebilir. Sağda beslenmenin başlaması: insülin yükselir, glukozla birlikte fosfat, potasyum ve magnezyum hücreye girer, tiamin tüketimi artar; kan düzeyleri hızla düşer. Kalp, solunum kası ve sinir sistemi etkilenir. Enerji ilk 72 saatte kademeli artırılır, eksik elektrolit ve tiamin verilir; yoğun bakımda hipofosfatemi gelişirse enerji 48 saat kısıtlanır.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Yeniden beslenince fosfat neden düşer?</text>
+<rect x="20" y="44" width="290" height="176" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#1e293b">Uzun açlık</text><text x="32" y="83" font-size="11.5" font-weight="800" fill="#1e293b">insülin ↓</text>
+<rect x="196" y="60" width="98" height="104" rx="22" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="245" y="78" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">hücre</text>
+<text x="80" y="104" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">kan</text>
+<circle cx="234" cy="112" r="6" fill="#7c3aed"/>
+<circle cx="260" cy="134" r="6" fill="#7c3aed"/>
+<circle cx="54" cy="120" r="6" fill="#7c3aed"/>
+<circle cx="78" cy="126" r="6" fill="#7c3aed"/>
+<circle cx="104" cy="118" r="6" fill="#7c3aed"/>
+<circle cx="66" cy="144" r="6" fill="#7c3aed"/>
+<circle cx="94" cy="146" r="6" fill="#7c3aed"/>
+<text x="165" y="188" font-size="11.5" text-anchor="middle" fill="#1e293b">depo boşalır, kan düzeyi normal</text>
+<text x="165" y="206" font-size="11.5" text-anchor="middle" fill="#1e293b">görünebilir</text>
+<rect x="330" y="44" width="290" height="176" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="64" font-size="12.5" font-weight="800" fill="#78350f">Beslenme başlar</text><text x="342" y="83" font-size="11.5" font-weight="800" fill="#78350f">insülin ↑</text>
+<rect x="506" y="60" width="98" height="104" rx="22" fill="#fff" stroke="#d97706" stroke-width="2"/>
+<text x="555" y="78" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">hücre</text>
+<text x="390" y="104" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">kan</text>
+<circle cx="530" cy="98" r="6" fill="#7c3aed"/>
+<circle cx="552" cy="92" r="6" fill="#7c3aed"/>
+<circle cx="576" cy="100" r="6" fill="#7c3aed"/>
+<circle cx="538" cy="122" r="6" fill="#7c3aed"/>
+<circle cx="564" cy="120" r="6" fill="#7c3aed"/>
+<circle cx="584" cy="138" r="6" fill="#7c3aed"/>
+<circle cx="548" cy="146" r="6" fill="#7c3aed"/>
+<circle cx="380" cy="134" r="6" fill="#7c3aed"/>
+<path d="M422 120 L502 120" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="460" y="112" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">P, K, Mg</text>
+<text x="475" y="188" font-size="11.5" text-anchor="middle" fill="#78350f">glukozla birlikte hücreye girer</text>
+<text x="475" y="206" font-size="11.5" text-anchor="middle" fill="#78350f">tiamin tüketimi artar</text>
+<path d="M312 130 L328 130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 220 L475 242" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="244" width="600" height="54" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="320" y="264" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Kanda fosfat, potasyum, magnezyum hızla düşer; tiamin yetmez</text><text x="320" y="282" font-size="11.5" text-anchor="middle" fill="#7f1d1d">kalp ve solunum kası zayıflar, ritim bozulur, bilinç etkilenebilir</text>
+<path d="M165 298 L165 320" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 298 L475 320" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="322" width="290" height="90" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="342" font-size="12.5" font-weight="800" fill="#064e3b">Önle: ilk 72 saat</text><text x="32" y="361" font-size="11.5" fill="#064e3b">enerjiyi yavaş, kademeli artır</text><text x="32" y="379" font-size="11.5" fill="#064e3b">P, Mg, K ve tiamini izle</text><text x="32" y="397" font-size="11.5" font-weight="800" fill="#064e3b">hafif eksikte bile yerine koy</text>
+<rect x="330" y="322" width="290" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="342" y="342" font-size="12.5" font-weight="800" fill="#4c1d95">Yoğun bakımda hipofosfatemi</text><text x="342" y="361" font-size="11.5" font-weight="800" fill="#4c1d95">enerjiyi 48 saat kısıtla</text><text x="342" y="379" font-size="11.5" fill="#4c1d95">eksiği yerine koy</text><text x="342" y="397" font-size="11.5" fill="#4c1d95">sonra kademeli artışa dön</text>
+<text x="320" y="432" font-size="11" text-anchor="middle" fill="#1e293b">mor nokta: fosfat ve diğer hücre içi iyonlar</text>
+</svg>
