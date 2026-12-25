@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 336" width="640" height="336" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ristosetin ve öteki uyaranlarla agregasyon: normal, Bernard-Soulier, Glanzmann</title>
+<desc id="d">Üstte iki bağ gösterilir. Ristosetin, von Willebrand faktörü ile GpIb’yi birleştirerek trombositleri kümeler. ADP, epinefrin ve kollajen ise GpIIb/IIIa ve fibrinojen köprüsü ister. Bernard-Soulier sendromunda GpIb eksik olduğu için ristosetinle agregasyon olmaz, öteki uyaranlarla olur. Glanzmann trombastenisinde GpIIb/IIIa eksik olduğu için ADP, epinefrin ve kollajenle agregasyon olmaz, ristosetinle olur.</desc>
+<rect width="640" height="336" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Agregasyon testi hangi bağı sınar?</text>
+<rect x="180" y="46" width="200" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="192" y="66" font-size="12.5" font-weight="800" fill="#1e3a8a">Ristosetin</text><text x="192" y="85" font-size="11.5" fill="#1e3a8a">vWF ile GpIb’yi birleştirir</text>
+<rect x="400" y="46" width="220" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="412" y="66" font-size="12.5" font-weight="800" fill="#064e3b">ADP, epinefrin, kollajen</text><text x="412" y="85" font-size="11.5" fill="#064e3b">GpIIb/IIIa – fibrinojen köprüsü</text>
+<text x="20" y="130" font-size="13" font-weight="800" fill="#1e293b">Normal</text>
+<text x="20" y="148" font-size="11.5" fill="#1e293b">iki bağ da sağlam</text>
+<ellipse cx="224" cy="136" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="316" cy="136" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M247 136 L293 136" fill="none" stroke="#2563eb" stroke-width="6"/>
+
+<text x="348" y="140" font-size="11.5" font-weight="800" fill="#064e3b">var</text>
+<ellipse cx="444" cy="136" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="536" cy="136" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M467 136 L513 136" fill="none" stroke="#059669" stroke-width="6"/>
+
+<text x="568" y="140" font-size="11.5" font-weight="800" fill="#064e3b">var</text>
+<path d="M20 170 L620 170" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+<text x="20" y="200" font-size="13" font-weight="800" fill="#1e293b">Bernard-Soulier</text>
+<text x="20" y="218" font-size="11.5" fill="#1e293b">GpIb eksik</text>
+<ellipse cx="224" cy="206" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="316" cy="206" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M248 206 L258 206 M282 206 L292 206" fill="none" stroke="#94a3b8" stroke-width="5"/>
+<path d="M263 199 L277 213 M277 199 L263 213" stroke="#dc2626" stroke-width="4"/>
+<text x="348" y="210" font-size="11.5" font-weight="800" fill="#b91c1c">YOK</text>
+<ellipse cx="444" cy="206" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="536" cy="206" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M467 206 L513 206" fill="none" stroke="#059669" stroke-width="6"/>
+
+<text x="568" y="210" font-size="11.5" font-weight="800" fill="#064e3b">var</text>
+<path d="M20 240 L620 240" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+<text x="20" y="270" font-size="13" font-weight="800" fill="#1e293b">Glanzmann</text>
+<text x="20" y="288" font-size="11.5" fill="#1e293b">GpIIb/IIIa eksik</text>
+<ellipse cx="224" cy="276" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="316" cy="276" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M247 276 L293 276" fill="none" stroke="#2563eb" stroke-width="6"/>
+
+<text x="348" y="280" font-size="11.5" font-weight="800" fill="#064e3b">var</text>
+<ellipse cx="444" cy="276" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="536" cy="276" rx="22" ry="15" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M468 276 L478 276 M502 276 L512 276" fill="none" stroke="#94a3b8" stroke-width="5"/>
+<path d="M483 269 L497 283 M497 269 L483 283" stroke="#dc2626" stroke-width="4"/>
+<text x="568" y="280" font-size="11.5" font-weight="800" fill="#b91c1c">YOK</text>
+<text x="20" y="322" font-size="11.5" fill="#475569">var / YOK: o uyaranla trombosit kümelenmesi</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 332" width="640" height="332" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Adezyon, aktivasyon ve agregasyonda trombosit reseptörleri</title>
+<desc id="d">Üç kare yan yana çizilidir. Adezyon: endotel hasarlanınca subendotelyal kollajen açığa çıkar, von Willebrand faktörü kollajene bağlanır ve trombosit GpIb/IX/V reseptörüyle ona tutunur; Bernard-Soulier sendromunda bu basamak bozuktur. Aktivasyon: trombosit şekil değiştirir, ADP, serotonin ve tromboksan A2 ile başka trombositleri çağırır. Agregasyon: GpIIb/IIIa şekil değiştirir ve fibrinojen trombositleri birbirine bağlar; Glanzmann trombastenisinde bu basamak bozuktur.</desc>
+<rect width="640" height="332" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Primer hemostazın üç basamağı</text>
+<rect x="20" y="46" width="190" height="204" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="115" y="66" font-size="13" font-weight="800" text-anchor="middle" fill="#7c2d12">1. Adezyon</text>
+<rect x="40" y="222" width="150" height="18" fill="#fed7aa" stroke="#c2410c"/><path d="M46 231 q8 -8 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="225" y="46" width="190" height="204" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="320" y="66" font-size="13" font-weight="800" text-anchor="middle" fill="#7c2d12">2. Aktivasyon</text>
+<rect x="245" y="222" width="150" height="18" fill="#fed7aa" stroke="#c2410c"/><path d="M251 231 q8 -8 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<rect x="430" y="46" width="190" height="204" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="525" y="66" font-size="13" font-weight="800" text-anchor="middle" fill="#7c2d12">3. Agregasyon</text>
+<rect x="450" y="222" width="150" height="18" fill="#fed7aa" stroke="#c2410c"/><path d="M456 231 q8 -8 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<path d="M60 222 q-8 -12 0 -22 q8 -10 0 -20" fill="none" stroke="#2563eb" stroke-width="3"/>
+<ellipse cx="60" cy="164" rx="17" ry="12" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M110 222 q-8 -12 0 -22 q8 -10 0 -20" fill="none" stroke="#2563eb" stroke-width="3"/>
+<ellipse cx="110" cy="164" rx="17" ry="12" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M160 222 q-8 -12 0 -22 q8 -10 0 -20" fill="none" stroke="#2563eb" stroke-width="3"/>
+<ellipse cx="160" cy="164" rx="17" ry="12" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="115" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">GpIb → vWF → kollajen</text>
+<text x="115" y="120" font-size="11.5" text-anchor="middle" fill="#1e293b">trombosit yapışır</text>
+<path d="M257 196 L268 190 L275 178 L282 190 L293 196 L282 202 L275 214 L268 202z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M302 198 L313 192 L320 180 L327 192 L338 198 L327 204 L320 216 L313 204z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M348 196 L359 190 L366 178 L373 190 L384 196 L373 202 L366 214 L359 202z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="262" cy="162" r="4" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5"/>
+<circle cx="290" cy="156" r="4" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5"/>
+<circle cx="312" cy="164" r="4" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5"/>
+<circle cx="338" cy="154" r="4" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5"/>
+<circle cx="362" cy="164" r="4" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5"/>
+<circle cx="388" cy="168" r="4" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5"/>
+<text x="320" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">şekil değişir, uyarı salınır</text>
+<text x="320" y="116" font-size="11.5" text-anchor="middle" fill="#1e293b">ADP · serotonin</text>
+<text x="320" y="134" font-size="11.5" text-anchor="middle" fill="#1e293b">tromboksan A2</text>
+<ellipse cx="470" cy="204" rx="16" ry="11" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="525" cy="204" rx="16" ry="11" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="580" cy="204" rx="16" ry="11" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="497" cy="166" rx="16" ry="11" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="552" cy="166" rx="16" ry="11" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<path d="M486 204 L509 204 M541 204 L564 204 M479 193 L488 177 M506 177 L516 193 M534 193 L543 177 M561 177 L571 193 M513 166 L536 166" fill="none" stroke="#059669" stroke-width="4"/>
+<text x="525" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">GpIIb/IIIa – fibrinojen</text>
+<text x="525" y="120" font-size="11.5" text-anchor="middle" fill="#1e293b">sağlam primer tıkaç</text>
+<path d="M210 148 L224 148" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M415 148 L429 148" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="266" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="286" font-size="12.5" font-weight="800" fill="#7f1d1d">Adezyon bozuk: Bernard-Soulier</text><text x="32" y="305" font-size="11.5" fill="#7f1d1d">GpIb yok; trombosit dev, sayı hafif düşük</text>
+<rect x="330" y="266" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="286" font-size="12.5" font-weight="800" fill="#7f1d1d">Agregasyon bozuk: Glanzmann</text><text x="342" y="305" font-size="11.5" fill="#7f1d1d">GpIIb/IIIa yok; sayı ve morfoloji normal</text>
+</svg>
