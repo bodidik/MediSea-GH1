@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ameliyat sonrası atelektazi, hiperkapni ve NIV’in etkisi</title>
+<desc id="d">Solda ameliyat sonrası: ağrı ve sedatif nedeniyle sığ soluk, kas gevşetici artığı ve düşük fonksiyonel rezidüel kapasite alveolleri kapatır; sekresyon atılamaz, karbondioksit birikir. Sağda NIV: maskeyle verilen EPAP alveolü soluk sonunda açık tutar, IPAP tidal hacmi artırır ve diyaframın işini azaltır; reentübasyon gereksinimi azalır.</desc>
+<rect width="640" height="340" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Ameliyat alveolü kapatır, basınç açık tutar</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Ameliyat sonrası</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">NIV ile</text>
+<path d="M320 48 L320 250" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="72" width="150" height="86" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="92" font-size="12.5" font-weight="800" fill="#1e293b">Sığ soluk</text><text x="32" y="111" font-size="11.5" fill="#1e293b">ağrı, opioid, sedatif</text><text x="32" y="129" font-size="11.5" fill="#1e293b">kas gevşetici artığı</text><text x="32" y="147" font-size="11.5" fill="#1e293b">FRC düşük</text>
+<path d="M170 115 L196 115" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M230 72 L230 98" fill="none" stroke="#64748b" stroke-width="8"/><path d="M206 122 C206 105.2 224 118 230 98 C236 118 254 105.2 254 122 C244.4 130 215.6 130 206 122 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M284 72 L284 98" fill="none" stroke="#64748b" stroke-width="8"/><path d="M260 122 C260 105.2 278 118 284 98 C290 118 308 105.2 308 122 C298.4 130 269.6 130 260 122 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>
+<text x="257" y="152" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">alveol kapanır</text>
+<rect x="20" y="176" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="196" font-size="12.5" font-weight="800" fill="#7f1d1d">Atelektazi + hipoventilasyon</text><text x="32" y="215" font-size="11.5" fill="#7f1d1d">PaCO₂ ↑, solunum yetmezliği riski</text>
+<path d="M344 90 C362 78 384 86 386 112 C386 134 366 142 348 134 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"/>
+<text x="365" y="158" font-size="11.5" font-weight="800" text-anchor="middle" fill="#075985">maske</text>
+<path d="M390 112 L424 112" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#o)"/>
+<path d="M466 64 L466 90" fill="none" stroke="#64748b" stroke-width="8"/><circle cx="466" cy="118" r="28" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+<path d="M534 64 L534 90" fill="none" stroke="#64748b" stroke-width="8"/><circle cx="534" cy="118" r="28" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+<path d="M466 112 L466 136" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#o)"/>
+<path d="M534 112 L534 136" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#o)"/>
+<text x="500" y="162" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">alveol açık kalır</text>
+<rect x="330" y="176" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="196" font-size="12.5" font-weight="800" fill="#064e3b">EPAP açık tutar, IPAP soluğu büyütür</text><text x="342" y="215" font-size="11.5" fill="#064e3b">diyaframın işi azalır, CO₂ atılır</text>
+<rect x="20" y="258" width="600" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="278" font-size="12.5" font-weight="800" fill="#1e3a8a">Erken başla</text><text x="32" y="297" font-size="11.5" fill="#1e3a8a">Takipne, yardımcı kas kullanımı ya da sığ soluğun ilk belirtisinde; ağır asidoz beklenmez.</text><text x="32" y="315" font-size="11.5" fill="#1e3a8a">Önce kontrendikasyon: yeni özofagus/mide cerrahisi, havayolunu koruyamama, masif sekresyon</text>
+</svg>

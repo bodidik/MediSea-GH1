@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 436" width="640" height="436" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Bilevel NIV basınç eğrisi ve oto-PEEP’in dengelenmesi</title>
+<desc id="d">Üstte zaman-basınç eğrisi: ekspirasyonda EPAP 3–5 cmH₂O, inspirasyonda IPAP 8–12 cmH₂O; aradaki fark basınç desteğidir ve tidal hacmi belirler. Altta oto-PEEP: KOAH’ta soluk sonunda akciğerde basınç kalır ve hasta bunu yenmeden cihazı tetikleyemez. EPAP dışarıdan benzer basınç verince yenilecek fark küçülür. Hedef satürasyon yüzde 88–92’dir.</desc>
+<rect width="640" height="436" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">EPAP kapıyı aralar, IPAP soluğu doldurur</text>
+<path d="M70 206 L70 56" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M70 206 L440 206" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="20" y="52" font-size="11.5" font-weight="800" fill="#1e293b">basınç, cmH₂O</text>
+<text x="420" y="222" font-size="11.5" text-anchor="middle" fill="#1e293b">zaman</text>
+<text x="38" y="112" font-size="11" fill="#1e293b">8–12</text>
+<text x="44" y="176" font-size="11" fill="#1e293b">3–5</text>
+<path d="M72 172 L110 172 L120 108 L170 108 L180 172 L240 172 L250 108 L300 108 L310 172 L370 172 L380 108 L420 108" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<path d="M72 108 L430 108 M72 172 L430 172" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="145" y="98" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">IPAP</text>
+<text x="210" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">EPAP</text>
+<path d="M210 140 L210 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M210 140 L210 168" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="214" y="144" font-size="11.5" font-weight="800" fill="#1e293b">fark</text>
+<text x="76" y="224" font-size="11.5" font-weight="800" fill="#1e293b">fark = basınç desteği</text>
+<rect x="450" y="60" width="170" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="462" y="80" font-size="12.5" font-weight="800" fill="#1e3a8a">IPAP</text><text x="462" y="99" font-size="11.5" fill="#1e3a8a">Vt 6–10 mL/kg</text><text x="462" y="117" font-size="11.5" fill="#1e3a8a">2’şer artır, en çok 15–20</text>
+<rect x="450" y="140" width="170" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="462" y="160" font-size="12.5" font-weight="800" fill="#064e3b">EPAP</text><text x="462" y="179" font-size="11.5" fill="#064e3b">oto-PEEP’i dengeler</text><text x="462" y="197" font-size="11.5" fill="#064e3b">atelektaziyi önler</text>
+<path d="M20 236 L620 236" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="20" y="258" font-size="13" font-weight="800" fill="#1e293b">Tetiklemek için yenilecek fark (örnek)</text>
+<rect x="60" y="282" width="60" height="58" fill="#fca5a5" stroke="#b91c1c"/>
+<text x="90" y="358" font-size="11" text-anchor="middle" fill="#1e293b">oto-PEEP 6</text>
+<path d="M194 282 L194 340 M189 282 L199 282 M189 340 L199 340" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="206" y="316" font-size="11.5" font-weight="800" fill="#7f1d1d">fark 6: zor</text>
+<rect x="360" y="282" width="60" height="58" fill="#fca5a5" stroke="#b91c1c"/>
+<text x="390" y="358" font-size="11" text-anchor="middle" fill="#1e293b">oto-PEEP 6</text>
+<rect x="426" y="306" width="60" height="34" fill="#86efac" stroke="#15803d"/>
+<text x="456" y="358" font-size="11" text-anchor="middle" fill="#1e293b">EPAP 4</text>
+<path d="M494 282 L494 306 M489 282 L499 282 M489 306 L499 306" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="506" y="299" font-size="11.5" font-weight="800" fill="#064e3b">fark 2: kolay</text>
+<rect x="20" y="372" width="600" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="392" font-size="12.5" font-weight="800" fill="#78350f">Oksijen: SpO₂ %88–92</text><text x="32" y="411" font-size="11.5" fill="#78350f">Fazla O₂ hipoksik vazokonstriksiyonu bozar, V/Q uyumsuzluğu ve Haldane etkisiyle PaCO₂ ↑</text>
+</svg>
