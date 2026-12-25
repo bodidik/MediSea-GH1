@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 366" width="640" height="366" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Uzamış aPTT’de 1:1 karışım testinin mantığı</title>
+<desc id="d">Uzun aPTTli hasta plazması normal plazma ile bire bir karıştırılır. Sorun faktör eksikliğiyse normal plazma eksik faktörü yerine koyar ve aPTT normale döner: hemofili. Sorun inhibitörse karışımdaki pıhtılaşma da engellenir ve aPTT uzun kalır: edinsel hemofili veya lupus antikoagülanı. Kesin tanı faktör VIII ve IX düzeyleriyle konur.</desc>
+<rect width="640" height="366" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Karışım testi: eksik faktör mü, inhibitör mü?</text>
+<rect x="60" y="44" width="230" height="44" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="175" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Hasta plazması: aPTT uzun</text>
+<text x="320" y="72" font-size="18" font-weight="800" text-anchor="middle" fill="#1e293b">+</text>
+<rect x="350" y="44" width="230" height="44" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="465" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#064e3b">Normal plazma</text>
+<path d="M175 88 L290 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M465 88 L350 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="200" y="114" width="240" height="32" rx="8" fill="#1e293b"/><text x="320" y="134" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">1:1 karışım</text>
+<path d="M260 146 L165 172" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M380 146 L475 172" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="174" width="290" height="116" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="194" font-size="12.5" font-weight="800" fill="#064e3b">aPTT normale döner</text><text x="32" y="213" font-size="11.5" fill="#064e3b">normal plazma eksik faktörü</text><text x="32" y="231" font-size="11.5" fill="#064e3b">yerine koymuştur</text><text x="32" y="249" font-size="11.5" font-weight="800" fill="#064e3b">→ faktör eksikliği</text><text x="32" y="267" font-size="11.5" fill="#064e3b">hemofili A veya B</text>
+<rect x="330" y="174" width="290" height="116" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="194" font-size="12.5" font-weight="800" fill="#7f1d1d">aPTT uzun kalır</text><text x="342" y="213" font-size="11.5" fill="#7f1d1d">inhibitör, eklenen plazmanın</text><text x="342" y="231" font-size="11.5" fill="#7f1d1d">pıhtılaşmasını da engeller</text><text x="342" y="249" font-size="11.5" font-weight="800" fill="#7f1d1d">→ inhibitör</text><text x="342" y="267" font-size="11.5" fill="#7f1d1d">edinsel hemofili, lupus antikoagülanı</text>
+<rect x="20" y="304" width="600" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="320" y="324" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">Kesin tanı: faktör VIII ve faktör IX aktivite düzeyleri</text>
+</svg>
