@@ -54,7 +54,7 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
             </li>
             <li>
               <Link href="/topics/nefroloji/kolesterol-emboli-sendromu" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Kolesterol Emboli Sendromu (Aterotrombotik Renal Hastalık)
+                Kolesterol Emboli Sendromu (Ateroembolik Renal Hastalık)
               </Link>
             </li>
             <li>
