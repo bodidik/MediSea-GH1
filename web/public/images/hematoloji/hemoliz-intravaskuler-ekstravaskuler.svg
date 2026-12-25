@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" width="640" height="426" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ekstravasküler ve intravasküler hemolizin karşılaştırması</title>
+<desc id="d">Solda ekstravasküler hemoliz: eritrosit dalak ve karaciğer makrofajında yıkılır, hemoglobin böbrekten süzülmez, hemoglobinüri olmaz; splenomegali, sarılık ve pigment taşı görülür. Örnek: herediter sferositoz, sıcak tip otoimmün hemolitik anemi. Sağda intravasküler hemoliz: eritrosit damar içinde parçalanır, serbest hemoglobin plazmaya geçer, böbrekten süzülüp hemoglobinüri yapar; kronikleşirse tübül hücresinde biriken demir hemosiderinüri olarak atılır. Örnek: PNH, mikroanjiyopatiler, mekanik kapak.</desc>
+<rect width="640" height="426" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Hemolizin yeri bulguları nasıl belirler?</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Ekstravasküler (en sık)</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">İntravasküler</text>
+<rect x="20" y="70" width="290" height="96" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M110 118 q-6 -40 40 -38 q50 -6 52 34 q6 42 -46 42 q-44 2 -46 -38z" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="140" cy="112" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="140" cy="112" r="5" fill="#fecaca"/>
+<circle cx="172" cy="128" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="172" cy="128" r="5" fill="#fecaca"/>
+<circle cx="56" cy="118" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="56" cy="118" r="5" fill="#fecaca"/>
+<path d="M72 118 L104 118" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="212" y="98" font-size="11.5" fill="#1e293b">dalak ve</text>
+<text x="212" y="114" font-size="11.5" fill="#1e293b">karaciğer</text>
+<text x="212" y="130" font-size="11.5" fill="#1e293b">makrofajı</text>
+<rect x="330" y="70" width="290" height="96" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<circle cx="368" cy="108" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="368" cy="108" r="5" fill="#fecaca"/>
+<path d="M358 98 L378 118" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="420" cy="128" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="420" cy="128" r="5" fill="#fecaca"/>
+<path d="M410 138 L430 118" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="395" cy="92" r="4" fill="#991b1b" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="452" cy="100" r="4" fill="#991b1b" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="470" cy="130" r="4" fill="#991b1b" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="440" cy="150" r="4" fill="#991b1b" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="386" cy="146" r="4" fill="#991b1b" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="490" cy="112" r="4" fill="#991b1b" stroke="#991b1b" stroke-width="1.5"/>
+<text x="508" y="104" font-size="11.5" fill="#1e293b">damar içinde</text>
+<text x="508" y="120" font-size="11.5" fill="#1e293b">serbest Hb</text>
+<path d="M165 166 L165 186" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 166 L475 186" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="188" width="290" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="208" font-size="12.5" font-weight="800" fill="#4c1d95">Hb hücre içinde yıkılır</text><text x="32" y="227" font-size="11.5" fill="#4c1d95">böbrekten süzülmez</text>
+<path d="M165 238 L165 258" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="258" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="278" font-size="12.5" font-weight="800" fill="#064e3b">Hemoglobinüri YOK</text><text x="32" y="297" font-size="11.5" fill="#064e3b">splenomegali, sarılık,</text><text x="32" y="315" font-size="11.5" fill="#064e3b">uzun dönemde pigment safra taşı</text>
+<rect x="330" y="188" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="208" font-size="12.5" font-weight="800" fill="#7f1d1d">Hemoglobinemi</text><text x="342" y="227" font-size="11.5" fill="#7f1d1d">plazma kırmızı-kahverengi</text>
+<path d="M475 238 L475 258" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="258" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="278" font-size="12.5" font-weight="800" fill="#7f1d1d">Hemoglobinüri: çay/kola rengi idrar</text><text x="342" y="297" font-size="11.5" fill="#7f1d1d">kronikse tübülde demir birikir</text><text x="342" y="315" font-size="11.5" fill="#7f1d1d">→ hemosiderinüri</text>
+<rect x="20" y="342" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="362" font-size="12.5" font-weight="800" fill="#1e293b">Örnek</text><text x="32" y="381" font-size="11.5" fill="#1e293b">herediter sferositoz</text><text x="32" y="399" font-size="11.5" fill="#1e293b">sıcak tip otoimmün hemolitik anemi</text>
+<rect x="330" y="342" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="342" y="362" font-size="12.5" font-weight="800" fill="#1e293b">Örnek</text><text x="342" y="381" font-size="11.5" fill="#1e293b">PNH · TTP, HÜS, DİK</text><text x="342" y="399" font-size="11.5" fill="#1e293b">mekanik kalp kapağı</text>
+</svg>

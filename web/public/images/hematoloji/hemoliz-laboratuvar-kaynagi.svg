@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 369" width="640" height="369" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Eritrosit yıkımından ve kemik iliği yanıtından doğan laboratuvar bulguları</title>
+<desc id="d">Ortada parçalanan eritrosit vardır. Yıkım kolu: hücre içi enzimler kana geçer ve LDH yükselir; hem yıkımıyla indirekt bilirubin artar; serbest hemoglobini bağlayan haptoglobin tüketilir ve düşer. Üretim kolu: anemi eritropoetini artırır, kemik iliği üretimi 6–8 katına kadar çıkarır, eritroid hiperplazi gelişir; retikülosit artar, yaymada polikromazi ve normoblast görülür. Yıkım bu kapasiteyi aşınca anemi ortaya çıkar.</desc>
+<rect width="640" height="369" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Hemoliz bulguları nereden gelir?</text>
+<circle cx="320" cy="74" r="18" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="320" cy="74" r="8" fill="#fecaca"/>
+<path d="M306 60 L334 88 M334 58 L308 92" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="320" y="112" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">erken eritrosit yıkımı</text>
+<path d="M290 78 L170 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M350 78 L470 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="150" y="76" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Yıkım</text>
+<text x="490" y="76" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Üretim yanıtı</text>
+<rect x="20" y="126" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="146" font-size="12.5" font-weight="800" fill="#7f1d1d">Hücre içi enzimler kana geçer</text><text x="32" y="165" font-size="11.5" fill="#7f1d1d">LDH ↑</text>
+<rect x="20" y="190" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="210" font-size="12.5" font-weight="800" fill="#7f1d1d">Hem yıkılır</text><text x="32" y="229" font-size="11.5" fill="#7f1d1d">indirekt bilirubin ↑</text>
+<rect x="20" y="254" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="274" font-size="12.5" font-weight="800" fill="#7f1d1d">Serbest hemoglobin haptoglobine bağlanır</text><text x="32" y="293" font-size="11.5" fill="#7f1d1d">haptoglobin tüketilir ↓ (çok duyarlı)</text>
+<rect x="330" y="126" width="290" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="146" font-size="12.5" font-weight="800" fill="#1e3a8a">Eritropoetin ↑</text>
+<path d="M475 158 L475 181" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="181" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="201" font-size="12.5" font-weight="800" fill="#064e3b">Kemik iliği üretimi 6–8 kata çıkar</text><text x="342" y="220" font-size="11.5" fill="#064e3b">eritroid hiperplazi</text>
+<path d="M475 231 L475 254" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="254" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="274" font-size="12.5" font-weight="800" fill="#064e3b">Retikülosit ↑ (RPI &gt; 2)</text><text x="342" y="293" font-size="11.5" fill="#064e3b">yaymada polikromazi, normoblast</text>
+<rect x="20" y="324" width="600" height="31" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="344" font-size="11.5" fill="#1e293b">Yıkım hızı iliğin en yüksek üretim kapasitesini aştığında klinik anemi ortaya çıkar.</text>
+</svg>
