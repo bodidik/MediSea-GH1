@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 304" width="640" height="304" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Saçlı hücreli lösemide BRAF V600E ve MAP kinaz yolu</title>
+<desc id="d">Klasik saçlı hücreli löseminin yüzde 95’inden fazlasında BRAF V600E vardır. BRAF, MEK ve ERK zinciri sürekli çalışır; hücre çoğalır ve apoptozdan kaçar. Vemurafenib ve dabrafenib BRAF’ı durdurur. Varyant tipte BRAF V600E yoktur, çoğunda MEK’i kodlayan MAP2K1 mutasyonu vardır.</desc>
+<rect width="640" height="304" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tek mutasyon, tek yol: BRAF V600E</text>
+<path d="M122.0 112.0 L127.7 117.0 M119.8 124.3 L126.1 132.3 M113.6 135.1 L114.7 142.7 M104.0 143.2 L103.7 153.4 M92.3 147.5 L88.3 153.9 M79.7 147.5 L72.9 155.1 M68.0 143.2 L60.8 145.6 M58.4 135.1 L48.3 136.6 M52.2 124.3 L45.1 121.5 M50.0 112.0 L41.3 106.6 M52.2 99.7 L48.5 93.0 M58.4 88.9 L55.2 79.2 M68.0 80.8 L69.5 73.4 M79.7 76.5 L83.5 67.1 M92.3 76.5 L98.2 71.8 M104.0 80.8 L113.0 76.0 M113.6 88.9 L121.2 89.0 M119.8 99.7 L129.8 101.8 " fill="none" stroke="#6d28d9" stroke-width="1.8"/><circle cx="86" cy="112" r="36" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.5"/><circle cx="86" cy="112" r="18" fill="#6d28d9" stroke="none" stroke-width="1.5"/>
+<text x="86" y="180" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">klasik HCL</text>
+<rect x="166" y="98" width="110" height="28" rx="8" fill="#7f1d1d"/><text x="221" y="116" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">BRAF V600E</text>
+<rect x="316" y="98" width="70" height="28" rx="8" fill="#4c1d95"/><text x="351" y="116" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">MEK</text>
+<rect x="426" y="98" width="70" height="28" rx="8" fill="#4c1d95"/><text x="461" y="116" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">ERK</text>
+<path d="M136 112 L164 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M276 112 L314 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M386 112 L424 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M496 112 L522 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="526" y="100" font-size="11.5" font-weight="800" fill="#7f1d1d">çoğalır</text>
+<text x="526" y="118" font-size="11.5" font-weight="800" fill="#7f1d1d">apoptozdan</text>
+<text x="526" y="134" font-size="11.5" font-weight="800" fill="#7f1d1d">kaçar</text>
+<text x="221" y="84" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">&gt; %95</text>
+<rect x="146" y="158" width="150" height="28" rx="8" fill="#064e3b"/><text x="221" y="176" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">BRAF inhibitörü</text>
+<path d="M221 158 L221 133" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="221" y="202" font-size="11.5" text-anchor="middle" fill="#064e3b">vemurafenib, dabrafenib</text>
+<text x="316" y="174" font-size="11.5" font-weight="800" fill="#78350f">varyant tip: MAP2K1 (MEK) mutasyonu</text>
+<path d="M351 162 L351 130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="220" width="290" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="240" font-size="12.5" font-weight="800" fill="#4c1d95">Klasik HCL</text><text x="32" y="259" font-size="11.5" fill="#4c1d95">BRAF V600E (+), CD25 (+)</text><text x="32" y="277" font-size="11.5" fill="#4c1d95">monositopeni var</text>
+<rect x="330" y="220" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="240" font-size="12.5" font-weight="800" fill="#78350f">HCL-varyant</text><text x="342" y="259" font-size="11.5" fill="#78350f">BRAF V600E (−), CD25 (−)</text><text x="342" y="277" font-size="11.5" fill="#78350f">monositopeni yok, kladribin yanıtı kötü</text>
+</svg>
