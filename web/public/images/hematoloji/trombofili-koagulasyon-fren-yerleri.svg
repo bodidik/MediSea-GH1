@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" width="640" height="384" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kalıtsal trombofililerin pıhtılaşma yolundaki yerleri</title>
+<desc id="d">Ortada aşağı doğru: faktör Va, protrombinin trombine dönüşmesi, trombin, fibrin pıhtı. Sağda doğal frenler: protein S ile birlikte aktif protein C faktör Va’yı yıkar; antitrombin trombini engeller, heparin antitrombin üzerinden etki eder. Solda bozukluklar: faktör V Leiden aktif protein C’ye dirençlidir; protrombin G20210A protrombin düzeyini artırır. Protein C, protein S ya da antitrombin eksikliğinde fren zayıflar.</desc>
+<rect width="640" height="384" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kalıtsal trombofili: gaz fazla ya da fren zayıf</text>
+<rect x="235" y="66" width="170" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="247" y="86" font-size="12.5" font-weight="800" fill="#78350f">Faktör Va</text>
+<path d="M320 98 L320 122" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="235" y="122" width="170" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="247" y="142" font-size="12.5" font-weight="800" fill="#78350f">Protrombin → trombin</text><text x="247" y="161" font-size="11.5" fill="#78350f">faktör Va hızlandırır</text>
+<path d="M320 172 L320 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="235" y="196" width="170" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="247" y="216" font-size="12.5" font-weight="800" fill="#7f1d1d">Trombin</text>
+<path d="M320 228 L320 252" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="235" y="252" width="170" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="247" y="272" font-size="12.5" font-weight="800" fill="#7f1d1d">Fibrin pıhtı</text>
+<text x="115" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Gaz fazla</text>
+<text x="530" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Doğal fren</text>
+<rect x="20" y="66" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="86" font-size="12.5" font-weight="800" fill="#7f1d1d">Faktör V Leiden</text><text x="32" y="105" font-size="11.5" fill="#7f1d1d">APC yıkamaz</text><text x="32" y="123" font-size="11.5" fill="#7f1d1d">en sık kalıtsal neden</text>
+<path d="M210 84 L233 84" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="146" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="166" font-size="12.5" font-weight="800" fill="#7f1d1d">Protrombin G20210A</text><text x="32" y="185" font-size="11.5" fill="#7f1d1d">protrombin düzeyi ↑</text><text x="32" y="203" font-size="11.5" fill="#7f1d1d">ikinci sık</text>
+<path d="M210 150 L233 150" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="440" y="66" width="180" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="452" y="86" font-size="12.5" font-weight="800" fill="#064e3b">Aktif protein C + S</text><text x="452" y="105" font-size="11.5" fill="#064e3b">faktör Va’yı yıkar</text>
+<path d="M440 84 L410 84" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="440" y="184" width="180" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="452" y="204" font-size="12.5" font-weight="800" fill="#064e3b">Antitrombin</text><text x="452" y="223" font-size="11.5" fill="#064e3b">trombini engeller</text>
+<path d="M440 206 L410 206" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="300" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="320" font-size="12.5" font-weight="800" fill="#78350f">Fren eksikse</text><text x="32" y="339" font-size="11.5" fill="#78350f">protein C, S ya da antitrombin eksikliği</text><text x="32" y="357" font-size="11.5" fill="#78350f">daha nadir ama riski daha çok artırır</text>
+<rect x="330" y="300" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="342" y="320" font-size="12.5" font-weight="800" fill="#1e293b">Antitrombin eksikliğinde heparin</text><text x="342" y="339" font-size="11.5" fill="#1e293b">heparin antitrombin üzerinden etkir</text><text x="342" y="357" font-size="11.5" fill="#1e293b">→ heparin direnci</text>
+</svg>
