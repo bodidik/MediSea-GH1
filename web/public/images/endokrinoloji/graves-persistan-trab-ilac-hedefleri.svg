@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Dirençli Graves hastalığında deneysel biyolojik ilaçların ve eski ilaçların etki yeri</title>
+<desc id="d">Soldan sağa: T hücresi CD40 ligandı ile B hücresini uyarır; iscalimab CD40’ı engeller. B hücresi TRAb üretimine yol açar; rituksimab CD20 üzerinden B hücresini tüketir. TRAb tiroid hücresindeki TSH reseptörünü uyarır; K1-70 antikoru reseptöre bağlanıp bunu engeller. Tiroid hücresi T4 ve T3 yapar; metimazol yapımı azaltır. ATX-GD-59 peptidi T hücresinde toleransı yeniden kurmayı hedefler. Biyolojik ilaçlar klinik çalışma aşamasındadır.</desc>
+<rect width="640" height="330" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">TRAb zincirini nereden kesebiliriz?</text>
+<circle cx="66" cy="142" r="34" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/><text x="66" y="146" font-size="15" font-weight="800" text-anchor="middle" fill="#1e293b">T</text>
+<path d="M100 142 L150 142" fill="none" stroke="#059669" stroke-width="5"/>
+<text x="126" y="194" font-size="11" font-weight="800" text-anchor="middle" fill="#064e3b">CD40L–CD40</text>
+<circle cx="186" cy="142" r="34" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/><text x="186" y="146" font-size="15" font-weight="800" text-anchor="middle" fill="#1e293b">B</text>
+<path d="M222 142 L258 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M276 134 l0 -12 l-7 -8 M276 122 l7 -8" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M298 148 l0 -12 l-7 -8 M298 136 l7 -8" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M287 162 l0 -12 l-7 -8 M287 150 l7 -8" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<text x="288" y="186" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">TRAb</text>
+<path d="M314 142 L352 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="376" y="96" width="142" height="96" rx="20" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<rect x="358" y="130" width="26" height="24" fill="#2563eb" stroke="#1e3a8a"/>
+<text x="388" y="146" font-size="11" font-weight="800" fill="#1e3a8a">TSHR</text>
+<text x="474" y="138" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">tiroid</text>
+<text x="474" y="154" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">hücresi</text>
+<path d="M520 142 L552 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="558" y="138" font-size="13" font-weight="800" fill="#7f1d1d">T4, T3</text>
+<text x="558" y="154" font-size="11.5" font-weight="800" fill="#7f1d1d">artar</text>
+<rect x="12" y="56" width="108" height="26" rx="8" fill="#4c1d95"/><text x="66" y="73" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">ATX-GD-59</text>
+<path d="M66 82 L66 104" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#o)"/>
+<rect x="126" y="56" width="100" height="26" rx="8" fill="#064e3b"/><text x="176" y="73" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">İscalimab</text>
+<path d="M150 82 L128 136" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="232" y="56" width="100" height="26" rx="8" fill="#064e3b"/><text x="282" y="73" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">Rituksimab</text>
+<path d="M252 82 L212 114" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="338" y="56" width="80" height="26" rx="8" fill="#064e3b"/><text x="378" y="73" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">K1-70</text>
+<path d="M372 82 L366 126" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="424" y="56" width="100" height="26" rx="8" fill="#1e3a8a"/><text x="474" y="73" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">Metimazol</text>
+<path d="M474 82 L474 92" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="20" y="214" font-size="11.5" fill="#1e293b">yeşil ve mor kutular klinik çalışma aşamasında · mavi: standart tedavi</text>
+<rect x="20" y="228" width="190" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="248" font-size="12.5" font-weight="800" fill="#1e3a8a">Uzun süre metimazol</text><text x="32" y="267" font-size="11.5" fill="#1e3a8a">TRAb 18. ayda ≥0,9 IU/L</text><text x="32" y="285" font-size="11.5" fill="#1e3a8a">en az 5 yıl, düşük doz</text>
+<rect x="225" y="228" width="190" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="237" y="248" font-size="12.5" font-weight="800" fill="#78350f">Kolestiramin eklenir</text><text x="237" y="267" font-size="11.5" fill="#78350f">hormonun bağırsaktan</text><text x="237" y="285" font-size="11.5" fill="#78350f">geri emilimini keser</text>
+<rect x="430" y="228" width="190" height="86" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="442" y="248" font-size="12.5" font-weight="800" fill="#7f1d1d">Radyoiyot: göze dikkat</text><text x="442" y="267" font-size="11.5" fill="#7f1d1d">TRAb geçici yükselir</text><text x="442" y="285" font-size="11.5" fill="#7f1d1d">aktif göz hastasında</text><text x="442" y="303" font-size="11.5" fill="#7f1d1d">steroid ya da erteleme</text>
+</svg>
