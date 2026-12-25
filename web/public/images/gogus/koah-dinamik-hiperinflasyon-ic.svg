@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" width="640" height="398" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Dinamik hiperinflasyonda operasyonel akciğer hacminin yükselmesi</title>
+<desc id="d">Düşey eksen akciğer hacmi, yatay eksen zamandır. Üstte total akciğer kapasitesi çizgisi sabittir. İstirahatte soluk sonu hacim aynı düzeye döner ve inspiratuar kapasite geniştir. Egzersiz ya da alevlenmede sıklık artınca ekspirasyon süresi kısalır, akciğer boşalamadan yeni soluk başlar; soluk sonu hacim her solukta yükselir, inspiratuar kapasite daralır. Diyafram yassılaşır, uzunluk-gerim ilişkisi bozulur ve dispne artar. Eğri şematiktir.</desc>
+<rect width="640" height="398" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Solunum hızlanınca inspiratuar kapasite neden daralır?</text>
+<path d="M60 280 L480 280" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M60 280 L60 54" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="420" y="300" font-size="11.5" font-weight="800" fill="#1e293b">zaman →</text>
+<text x="70" y="62" font-size="11.5" font-weight="800" fill="#1e293b">akciğer hacmi</text>
+<path d="M60 84 L470 84" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="476" y="88" font-size="11.5" font-weight="800" fill="#1e293b">TLC (toplam kapasite)</text>
+<path d="M70 240.0 L73 239.6 L76 238.3 L79 236.2 L82 233.4 L85 230.0 L88 226.2 L91 222.1 L94 217.9 L97 213.8 L100 210.0 L103 206.6 L106 203.8 L109 201.7 L112 200.4 L115 200.0 L118 200.4 L121 201.7 L124 203.8 L127 206.6 L130 210.0 L133 213.8 L136 217.9 L139 222.1 L142 226.2 L145 230.0 L148 233.4 L151 236.2 L154 238.3 L157 239.6 L160 240.0 L163 239.6 L166 238.3 L169 236.2 L172 233.4 L175 230.0 L178 226.2 L181 222.1 L184 217.9 L187 213.8 L190 210.0 L193 206.6 L196 203.8 L199 201.7 L202 200.4 L205 200.0 L208 200.4 L211 201.7 L214 203.8 L217 206.6 L220 210.0 L223 213.8 L226 217.9 L229 222.1 L232 226.2 L235 230.0 L238 233.4 L241 236.2 L244 238.3 L247 239.6 L250 240.0 L253 235.8 L256 227.2 L259 215.6 L262 203.3 L265 192.5 L268 185.2 L271 182.7 L274 185.2 L277 191.7 L280 200.5 L283 209.3 L286 215.8 L289 218.3 L292 215.8 L295 208.5 L298 197.7 L301 185.4 L304 173.8 L307 165.2 L310 161.0 L313 161.9 L316 167.2 L319 175.5 L322 184.5 L325 192.0 L328 196.0 L331 195.2 L334 189.4 L337 179.6 L340 167.5 L343 155.4 L346 145.6 L349 139.8 L352 139.0 L355 143.0 L358 150.5 L361 159.5 L364 167.8 L367 173.1 L370 174.0 L373 169.8 L376 161.2 L379 149.6 L382 137.3 L385 126.5 L388 119.2 L391 116.7 L394 119.2 L397 125.7 L400 134.5 L403 143.3 L406 149.8 L409 152.3 L412 149.8 L415 142.5 L418 131.7 L421 119.4 L424 107.8 L427 99.2 L430 95.0 L433 96.5 L436 103.5 L439 113.4 L442 124.1 L445 133.3 L448 138.9" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M250 74 L250 280" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="3 4"/>
+<text x="155" y="262" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">istirahat</text>
+<text x="350" y="262" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">egzersiz / alevlenme</text>
+<path d="M160 90 L160 234" fill="none" stroke="#059669" stroke-width="3"/>
+<text x="168" y="130" font-size="11.5" font-weight="800" fill="#064e3b">IC geniş</text>
+<path d="M455 88 L455 138" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="476" y="116" font-size="11.5" font-weight="800" fill="#7f1d1d">IC dar</text>
+<text x="476" y="150" font-size="11.5" fill="#1e3a8a">soluk sonu hacim ↑</text>
+<text x="476" y="166" font-size="11.5" fill="#1e3a8a">(hava hapsi)</text>
+<rect x="20" y="316" width="190" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="336" font-size="12.5" font-weight="800" fill="#78350f">Ekspirasyon kısalır</text><text x="32" y="355" font-size="11.5" fill="#78350f">akciğer boşalamadan</text><text x="32" y="373" font-size="11.5" fill="#78350f">yeni soluk başlar</text>
+<rect x="225" y="316" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="237" y="336" font-size="12.5" font-weight="800" fill="#7f1d1d">Diyafram yassılaşır</text><text x="237" y="355" font-size="11.5" fill="#7f1d1d">uzunluk-gerim ilişkisi</text><text x="237" y="373" font-size="11.5" fill="#7f1d1d">bozulur</text>
+<rect x="430" y="316" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="442" y="336" font-size="12.5" font-weight="800" fill="#7f1d1d">Dispne</text><text x="442" y="355" font-size="11.5" fill="#7f1d1d">kas mekanik</text><text x="442" y="373" font-size="11.5" fill="#7f1d1d">dezavantajda</text>
+<path d="M210 350 L224 350" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M415 350 L429 350" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+</svg>
