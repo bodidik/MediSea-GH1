@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 344" width="640" height="344" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Menin, JunD ve mSin3A–HDAC kompleksiyle gen baskılanması ve etkileşim kaybı</title>
+<desc id="d">Solda normal: JunD promotora bağlıdır; menin JunD’ye tutunur ve mSin3A–HDAC ko-represörünü çağırır, çoğalma genleri kapanır. Sağda JunD etkileşim alanını bozan varyant: menin JunD’ye tutunamaz, susturucu gelmez ve genler okunur. Fransız GTE kohortunda bu varyantlarda genel ölüm riski HR 1,88, MEN1 kanserlerinden ölüm HR 2,34’tür.</desc>
+<rect width="640" height="344" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Menin JunD’nin üstüne susturucu çağırır</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Normal menin</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Etkileşim alanı bozuk</text>
+<path d="M320 48 L320 250" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M30 206 L300 206 M30 214 L300 214" fill="none" stroke="#475569" stroke-width="2.5"/>
+<ellipse cx="90" cy="186" rx="42" ry="18" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="90" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">JunD</text>
+<ellipse cx="102" cy="146" rx="46" ry="20" fill="#a7f3d0" stroke="#047857" stroke-width="2"/>
+<text x="102" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">menin</text>
+<ellipse cx="196" cy="132" rx="62" ry="24" fill="#ddd6fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="196" y="136" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">mSin3A–HDAC</text>
+<path d="M210 158 L226 200" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="244" y="234" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">çoğalma geni kapalı</text>
+<path d="M340 206 L610 206 M340 214 L610 214" fill="none" stroke="#475569" stroke-width="2.5"/>
+<ellipse cx="400" cy="186" rx="42" ry="18" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="400" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">JunD</text>
+<ellipse cx="412" cy="100" rx="46" ry="20" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<text x="412" y="104" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">menin*</text>
+<path d="M398 134 L414 150 M414 134 L398 150" stroke="#dc2626" stroke-width="4"/>
+<text x="424" y="146" font-size="11.5" font-weight="800" fill="#7f1d1d">bağlanamaz</text>
+<path d="M480 204 L480 178 L516 178" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="524" y="182" font-size="11.5" font-weight="800" fill="#7f1d1d">gen okunur</text>
+<text x="554" y="234" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">çoğalma geni açık</text>
+<rect x="20" y="262" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="282" font-size="12.5" font-weight="800" fill="#1e293b">c.1078del (2025)</text><text x="32" y="301" font-size="11.5" fill="#1e293b">p.Ile360Serfs*8: C-ucu alan kesilir</text><text x="32" y="319" font-size="11.5" fill="#1e293b">agresif timik karsinoid ile ilişkili</text>
+<rect x="330" y="262" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="282" font-size="12.5" font-weight="800" fill="#7f1d1d">Fransız GTE kohortu</text><text x="342" y="301" font-size="11.5" fill="#7f1d1d">genel ölüm: HR 1,88</text><text x="342" y="319" font-size="11.5" fill="#7f1d1d">MEN1 kanserinden ölüm: HR 2,34</text>
+</svg>

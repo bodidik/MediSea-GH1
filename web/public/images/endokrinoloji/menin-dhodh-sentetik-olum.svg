@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 366" width="640" height="366" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Menin eksik tümör hücresinde DHODH inhibisyonuyla sentetik ölümcüllük</title>
+<desc id="d">Dört durum tablosu. Menin var ve DHODH çalışıyorsa hücre yaşar. Menin var, DHODH durdurulmuşsa hücre yine yaşar. Menin yok, DHODH çalışıyorsa tümör hücresi yaşar. Menin yok ve leflunomid DHODH’u durdurmuşsa hücre apoptoza girer. DHODH pirimidin yapımının bir basamağıdır. Leflunomid MEN1 hastalarında LUMEN1 faz II çalışmasında deneniyor.</desc>
+<rect width="640" height="366" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tek kayıp yaşar, iki kayıp ölür</text>
+<text x="270" y="62" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">DHODH çalışır</text>
+<text x="490" y="62" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">leflunomid: DHODH durur</text>
+<text x="20" y="118" font-size="11.5" font-weight="800" fill="#064e3b">Menin var</text>
+<text x="20" y="136" font-size="11.5" fill="#1e293b">(sağlıklı hücre)</text>
+<text x="20" y="216" font-size="11.5" font-weight="800" fill="#7f1d1d">Menin yok</text>
+<text x="20" y="234" font-size="11.5" fill="#1e293b">(tümör hücresi)</text>
+<rect x="160" y="76" width="216" height="92" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="210" cy="122" r="30" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><circle cx="210" cy="122" r="12" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5"/>
+<text x="258" y="126" font-size="13" font-weight="800" fill="#064e3b">yaşar</text>
+<rect x="380" y="76" width="216" height="92" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="430" cy="122" r="30" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><circle cx="430" cy="122" r="12" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5"/>
+<text x="478" y="126" font-size="13" font-weight="800" fill="#064e3b">yaşar</text>
+<rect x="160" y="176" width="216" height="92" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="210" cy="222" r="30" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><circle cx="210" cy="222" r="12" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5"/>
+<text x="258" y="226" font-size="13" font-weight="800" fill="#064e3b">yaşar</text>
+<rect x="380" y="176" width="216" height="92" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<circle cx="430" cy="222" r="30" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/><circle cx="430" cy="222" r="12" fill="#f87171" stroke="#b91c1c" stroke-width="1.5"/><path d="M410 202 L450 242 M450 202 L410 242" stroke="#dc2626" stroke-width="4"/>
+<text x="478" y="226" font-size="13" font-weight="800" fill="#7f1d1d">apoptoz</text>
+<rect x="20" y="284" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="304" font-size="12.5" font-weight="800" fill="#1e3a8a">DHODH ne yapar?</text><text x="32" y="323" font-size="11.5" fill="#1e3a8a">pirimidin (DNA/RNA yapı taşı) yapımının</text><text x="32" y="341" font-size="11.5" fill="#1e3a8a">bir basamağıdır</text>
+<rect x="330" y="284" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="342" y="304" font-size="12.5" font-weight="800" fill="#1e293b">LUMEN1, faz II (NCT05605587)</text><text x="342" y="323" font-size="11.5" fill="#1e293b">leflunomid, genetik doğrulanmış MEN1’de</text><text x="342" y="341" font-size="11.5" fill="#1e293b">deneniyor; klinik sonuç bekleniyor</text>
+</svg>
