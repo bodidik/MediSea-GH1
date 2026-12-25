@@ -2,7 +2,7 @@
   "title": "Modül 5 (Genişletilmiş): ODS Patofizyolojisi ve Aktif Re-lowering Yönetimi",
   "meta": {
     "kaynakca": "siadh",
-    "updatedAt": "19 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nöroloji", "ODS", "Krenasyon", "Re-lowering", "Ozmolitler", "Hipokalemi"],
     "parent": "siadh-ods-ve-relowering",
     "order": 1
@@ -10,15 +10,15 @@
   "sections": [
     {
       "heading": "🔬 Hücresel Mekanizma: Ozmotik Stres ve Krenasyon",
-      "html": "<p>Kronik hiponatremide beyin hücreleri, inorganik iyonlardan sonra <strong>myoinositol, glutamin ve taurin</strong> gibi organik ozmolitleri dışarı atarak denge sağlar. Hızlı sodyum düzeltilmesi, ekstraselüler hipertonisite yaratarak hücreden suyun aniden çıkmasına (<strong>krenasyon</strong>) ve oligodendrosit apoptozuna yol açar.</p>"
+      "html": "<p>Kronik hiponatremide beyin hücreleri, inorganik iyonlardan sonra <strong>myoinositol, glutamin ve taurin</strong> gibi organik ozmolitleri dışarı atarak denge sağlar. Hızlı sodyum düzeltilmesi, ekstraselüler hipertonisite yaratarak hücreden suyun aniden çıkmasına (<strong>krenasyon</strong>) ve oligodendrosit apoptozuna yol açar.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/ods-ozmolit-geri-alim.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/ods-ozmolit-geri-alim.svg\" width=\"640\" height=\"462\" loading=\"lazy\" alt=\"Kronik hiponatremide beyin hücresi organik ozmolit kaybeder; sodyum hızla yükselirse ozmolit yavaş geri alındığı için su hücreden çıkar ve hücre büzülür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Hızlı düzeltmede beyin hücresi büzülür (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🧠 Klinik Seyir: Locked-in Sendromu ve Radyolojik Gecikme",
-      "html": "<p>ODS semptomları tipik olarak <strong>bifaziktir</strong>; sodyum düzeltildikten günler sonra disartri, spastik kuadriparezi ve 'locked-in' tablosu gelişir. ⚠️ <em>Kritik Not:</em> Beyin MR'ındaki (T2/FLAIR hiperintensite) patolojik bulgular klinik semptomlardan <strong>2-4 hafta sonra</strong> ortaya çıkabilir; erken dönem negatif MR tanıyı dışlamaz.</p>"
+      "html": "<p>ODS semptomları tipik olarak <strong>bifaziktir</strong>; sodyum düzeltildikten günler sonra disartri, spastik kuadriparezi ve 'locked-in' tablosu gelişir. ⚠️ <em>Kritik Not:</em> Beyin MR'ındaki (T2/FLAIR hiperintensite) patolojik bulgular klinik semptomlardan <strong>2-4 hafta sonra</strong> ortaya çıkabilir; erken dönem negatif MR tanıyı dışlamaz.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/ods-iki-evre-mr-gecikmesi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/ods-iki-evre-mr-gecikmesi.svg\" width=\"640\" height=\"348\" loading=\"lazy\" alt=\"Sodyum hızlı düzeltildikten günler sonra belirtiler başlar; MR bulgusu belirtiden 2–4 hafta sonra çıkabilir, erken normal MR tanıyı dışlamaz.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Belirti günler sonra, MR bulgusu haftalar sonra (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🚨 Aktif Re-lowering (Sodyumu Geri Düşürme) Protokolü",
-      "html": "<p>Düzeltme sınırları (Yüksek riskli: 6-8 mmol/L, Standart: 10-12 mmol/L / 24 saat) aşılırsa uygulanacak acil manevra:</p><ol class=\"mb-4\"><li><strong>Durdur:</strong> Tüm sodyum artırıcı tedaviler derhal kesilir.</li><li><strong>Bloke Et:</strong> Serbest su kaybını (akuarez) durdurmak için <strong>Desmopressin (DDAVP)</strong> (1-4 mcg IV/SC, 6-8 saatte bir).</li><li><strong>Replase Et:</strong> 3 mL/kg/saat hızında <strong>IV %5 Dekstroz (D5W)</strong> infüzyonu ile sodyum güvenli hedefe geri çekilir.</li></ol>"
+      "html": "<p>Düzeltme sınırları (Yüksek riskli: 6-8 mmol/L, Standart: 10-12 mmol/L / 24 saat) aşılırsa uygulanacak acil manevra:</p><ol class=\"mb-4\"><li><strong>Durdur:</strong> Tüm sodyum artırıcı tedaviler derhal kesilir.</li><li><strong>Bloke Et:</strong> Serbest su kaybını (akuarez) durdurmak için <strong>Desmopressin (DDAVP)</strong> (1-4 mcg IV/SC, 6-8 saatte bir).</li><li><strong>Replase Et:</strong> 3 mL/kg/saat hızında <strong>IV %5 Dekstroz (D5W)</strong> infüzyonu ile sodyum güvenli hedefe geri çekilir.</li></ol><figure class=\"my-6\"><a href=\"/images/endokrinoloji/ods-su-diurezi-desmopressin-freni.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/ods-su-diurezi-desmopressin-freni.svg\" width=\"640\" height=\"454\" loading=\"lazy\" alt=\"Aşırı düzeltmede desmopressin V2 reseptörünü uyarıp suyu geri tutar; yüzde 5 dekstroz kaybedilen suyu yerine koyar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 3. Desmopressin su kaybını durdurur (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }
