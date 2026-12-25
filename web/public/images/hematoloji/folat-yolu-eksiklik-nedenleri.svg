@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 396" width="640" height="396" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Besinden DNA sentezine folat yolu ve eksiklik nedenlerinin yeri</title>
+<desc id="d">Üstte yol: besindeki folat, jejunumdan emilim, dihidrofolat redüktaz ile etkin folat, timidilat ve pürin sentezi, DNA. Her basamağın altında onu bozan neden: yetersiz alım ve aşırı kaynatma; çölyak, tropikal sprue ve fenitoin; metotreksat ve trimetoprim; gebelik ve hemolitik anemide artan ihtiyaç. Altta sonuç: DNA yapılamaz, çekirdek olgunlaşamaz, sitoplazma büyür ve makrositik hücre oluşur.</desc>
+<rect width="640" height="396" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Folat yolu hangi basamakta kesilir?</text>
+<rect x="20" y="48" width="135" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="68" font-size="12.5" font-weight="800" fill="#064e3b">Besin</text><text x="32" y="87" font-size="11.5" fill="#064e3b">yeşil sebze</text><text x="32" y="105" font-size="11.5" fill="#064e3b">narenciye, karaciğer</text>
+<path d="M155 82 L175 82" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="175" y="48" width="135" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="187" y="68" font-size="12.5" font-weight="800" fill="#064e3b">Jejunum</text><text x="187" y="87" font-size="11.5" fill="#064e3b">folat buradan</text><text x="187" y="105" font-size="11.5" fill="#064e3b">emilir</text>
+<path d="M310 82 L330 82" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="48" width="135" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="68" font-size="12.5" font-weight="800" fill="#064e3b">Etkin folat</text><text x="342" y="87" font-size="11.5" fill="#064e3b">DHFR enzimi</text><text x="342" y="105" font-size="11.5" fill="#064e3b">ile oluşur</text>
+<path d="M465 82 L485 82" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="485" y="48" width="135" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="497" y="68" font-size="12.5" font-weight="800" fill="#064e3b">DNA</text><text x="497" y="87" font-size="11.5" fill="#064e3b">timidilat ve</text><text x="497" y="105" font-size="11.5" fill="#064e3b">pürin sentezi</text>
+<rect x="20" y="144" width="135" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="164" font-size="12.5" font-weight="800" fill="#7f1d1d">Alım az</text><text x="32" y="183" font-size="11.5" fill="#7f1d1d">alkolizm, ileri yaş</text><text x="32" y="201" font-size="11.5" fill="#7f1d1d">aşırı kaynatma</text>
+<path d="M87 144 L87 122" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="175" y="144" width="135" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="187" y="164" font-size="12.5" font-weight="800" fill="#7f1d1d">Emilim az</text><text x="187" y="183" font-size="11.5" fill="#7f1d1d">çölyak, sprue</text><text x="187" y="201" font-size="11.5" fill="#7f1d1d">fenitoin</text>
+<path d="M242 144 L242 122" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="330" y="144" width="135" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="164" font-size="12.5" font-weight="800" fill="#7f1d1d">Enzim bloke</text><text x="342" y="183" font-size="11.5" fill="#7f1d1d">metotreksat</text><text x="342" y="201" font-size="11.5" fill="#7f1d1d">trimetoprim</text>
+<path d="M397 144 L397 122" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="485" y="144" width="135" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="497" y="164" font-size="12.5" font-weight="800" fill="#7f1d1d">İhtiyaç çok</text><text x="497" y="183" font-size="11.5" fill="#7f1d1d">gebelik, laktasyon</text><text x="497" y="201" font-size="11.5" fill="#7f1d1d">kronik hemoliz</text>
+<path d="M552 144 L552 122" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M320 214 L320 236" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="238" width="290" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="258" font-size="12.5" font-weight="800" fill="#78350f">Çekirdek geride kalır</text><text x="32" y="277" font-size="11.5" fill="#78350f">DNA yapılamaz, bölünme yavaşlar</text>
+<rect x="330" y="238" width="290" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="258" font-size="12.5" font-weight="800" fill="#78350f">Sitoplazma büyür</text><text x="342" y="277" font-size="11.5" fill="#78350f">RNA ve protein yapımı sürer</text>
+<path d="M165 288 L270 314" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 288 L372 314" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="320" cy="340" r="27" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="320" cy="340" r="9" fill="#fecaca" stroke="none" stroke-width="1.5"/>
+<circle cx="250" cy="346" r="17" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="250" cy="346" r="7" fill="#fecaca"/>
+<text x="250" y="382" font-size="11.5" text-anchor="middle" fill="#1e293b">normal</text>
+<text x="320" y="382" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">MCV &gt; 100 fL</text>
+<rect x="430" y="316" width="190" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="442" y="336" font-size="12.5" font-weight="800" fill="#1e293b">Depo 3–4 ay yeter</text><text x="442" y="355" font-size="11.5" fill="#1e293b">eksiklik hızlı gelişir</text>
+</svg>
