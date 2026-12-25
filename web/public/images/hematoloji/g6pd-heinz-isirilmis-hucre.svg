@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Denatüre hemoglobinin zara yapışması ve dalakta koparılması</title>
+<desc id="d">Soldan sağa üç basamak: oksidatif stresle denatüre olan hemoglobin çöker ve Heinz cisimciği olarak eritrosit zarına yapışır; dalak makrofajı cisimciği zarın bir kısmıyla birlikte koparır; geriye kenarı eksik ısırılmış hücre kalır. Heinz cisimciği standart Wright-Giemsa boyasıyla görülmez, supravital boya gerekir.</desc>
+<rect width="640" height="280" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Heinz cisimciğinden ısırılmış hücreye</text>
+<circle cx="70" cy="112" r="34" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="70" cy="112" r="14" fill="#fecaca"/>
+<path d="M114 112 L176 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="145" y="88" font-size="11.5" text-anchor="middle" fill="#1e293b">oksidatif</text>
+<text x="145" y="102" font-size="11.5" text-anchor="middle" fill="#1e293b">stres</text>
+<circle cx="224" cy="112" r="34" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="250" cy="96" r="6" fill="#4c1d95" stroke="#fff" stroke-width="1.5"/><circle cx="252" cy="116" r="6" fill="#4c1d95" stroke="#fff" stroke-width="1.5"/><circle cx="242" cy="132" r="6" fill="#4c1d95" stroke="#fff" stroke-width="1.5"/>
+<path d="M268 112 L322 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M342 112 C336 72 386 58 414 74 C446 70 460 100 448 122 C452 150 408 162 388 150 C360 160 340 140 342 112Z" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="412" cy="108" r="14" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<circle cx="368" cy="104" r="6" fill="#4c1d95" stroke="#fff" stroke-width="1.5"/>
+<circle cx="374" cy="122" r="6" fill="#4c1d95" stroke="#fff" stroke-width="1.5"/>
+<path d="M462 112 L516 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M582 88 A34 34 0 1 0 582 136 A16 16 0 0 1 582 88Z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<text x="70" y="178" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">eritrosit</text>
+<text x="224" y="178" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">Heinz cisimciği</text>
+<text x="224" y="195" font-size="11.5" text-anchor="middle" fill="#1e293b">zara yapışır</text>
+<text x="396" y="178" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">dalak makrofajı</text>
+<text x="396" y="195" font-size="11.5" text-anchor="middle" fill="#1e293b">zarla birlikte koparır</text>
+<text x="560" y="178" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">ısırılmış hücre</text>
+<text x="560" y="195" font-size="11.5" text-anchor="middle" fill="#1e293b">yaymada görülür</text>
+<rect x="20" y="214" width="600" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="234" font-size="12.5" font-weight="800" fill="#78350f">Boya farkı</text><text x="32" y="253" font-size="11.5" fill="#78350f">Heinz cisimciği Wright-Giemsa ile görülmez; kristal viyole ya da metilen mavisi gerekir</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 344" width="640" height="344" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Normal eritrositte ve G6PD eksikliğinde oksidatif strese yanıt</title>
+<desc id="d">Üst sırada normal eritrosit: G6PD, heksoz monofosfat şantının ilk ve hız kısıtlayıcı basamağında NADPH üretir; NADPH glutatyonu redükte tutar; redükte glutatyon peroksit ve serbest radikallere karşı hemoglobini korur. Alt sırada G6PD eksikliği: NADPH üretilemez, redükte glutatyon azalır, oksidanlar hemoglobinin sülfhidril gruplarına saldırır ve hemoglobin denatüre olur.</desc>
+<rect width="640" height="344" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">G6PD, NADPH ve glutatyon: eritrositin oksidan kalkanı</text>
+<text x="20" y="64" font-size="13" font-weight="800" fill="#064e3b">Normal</text>
+<rect x="20" y="76" width="146" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="96" font-size="12.5" font-weight="800" fill="#064e3b">G6PD</text><text x="32" y="115" font-size="11.5" fill="#064e3b">şantın ilk basamağı</text>
+<path d="M166 101 L186 101" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="186" y="76" width="100" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="198" y="96" font-size="12.5" font-weight="800" fill="#064e3b">NADPH ↑</text><text x="198" y="115" font-size="11.5" fill="#064e3b">üretilir</text>
+<path d="M286 101 L306 101" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="306" y="76" width="158" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="318" y="96" font-size="12.5" font-weight="800" fill="#064e3b">Redükte glutatyon</text><text x="318" y="115" font-size="11.5" fill="#064e3b">kalkan</text>
+<path d="M464 101 L484 101" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="484" y="76" width="136" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="496" y="96" font-size="12.5" font-weight="800" fill="#064e3b">Hemoglobin</text><text x="496" y="115" font-size="11.5" fill="#064e3b">korunur</text>
+<text x="20" y="196" font-size="13" font-weight="800" fill="#7f1d1d">G6PD eksikliği</text>
+<rect x="20" y="208" width="146" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="228" font-size="12.5" font-weight="800" fill="#7f1d1d">G6PD ↓</text><text x="32" y="247" font-size="11.5" fill="#7f1d1d">X’e bağlı enzim defekti</text>
+<path d="M166 233 L186 233" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="186" y="208" width="100" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="198" y="228" font-size="12.5" font-weight="800" fill="#7f1d1d">NADPH ↓</text><text x="198" y="247" font-size="11.5" fill="#7f1d1d">üretilemez</text>
+<path d="M286 233 L306 233" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="306" y="208" width="158" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="318" y="228" font-size="12.5" font-weight="800" fill="#7f1d1d">Redükte glutatyon ↓</text><text x="318" y="247" font-size="11.5" fill="#7f1d1d">kalkan zayıf</text>
+<path d="M464 233 L484 233" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="484" y="208" width="136" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="496" y="228" font-size="12.5" font-weight="800" fill="#7f1d1d">Hemoglobin</text><text x="496" y="247" font-size="11.5" fill="#7f1d1d">denatüre olur</text>
+<rect x="306" y="138" width="314" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="318" y="158" font-size="12.5" font-weight="800" fill="#78350f">Oksidan: peroksit, serbest radikal</text>
+<path d="M385 138 L385 130" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M552 170 L552 206" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="278" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="298" font-size="12.5" font-weight="800" fill="#1e293b">Neden eritrosit?</text><text x="32" y="317" font-size="11.5" fill="#1e293b">mitokondrisi yoktur; enerji ve koruyucu molekül sentezi kısıtlıdır</text>
+</svg>
