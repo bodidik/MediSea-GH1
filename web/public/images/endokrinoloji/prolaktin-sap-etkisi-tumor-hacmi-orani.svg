@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 376" width="640" height="376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Prolaktinoma ile sap etkisinin prolaktin ve tümör hacmi oranıyla ayrılması</title>
+<desc id="d">Solda prolaktinoma: tümör hücreleri prolaktin üretir, bu yüzden tümör büyüdükçe prolaktin de yükselir ve prolaktin bölü hacim oranı yüksektir. Sağda işlevsiz adenom: büyük kitle hipofiz sapına basar, hipotalamustan gelen dopamin hipofize ulaşamaz, normal laktotrof hücreler frensiz kalıp prolaktin salar; prolaktin hacme göre düşüktür. Oran 0,065 ya da altındaysa sap etkisi düşünülür.</desc>
+<rect width="640" height="376" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Prolaktini tümör mü yapıyor, basılan sap mı?</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Prolaktinoma</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">İşlevsiz adenom, sap etkisi</text>
+<path d="M320 48 L320 236" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M156 84 L174 84 L172 116 L158 116 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/><ellipse cx="165" cy="142" rx="58" ry="32" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<circle cx="180" cy="146" r="18" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="216" cy="176" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="232" cy="190" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="250" cy="178" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="246" cy="202" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="264" cy="194" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="222" cy="206" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/>
+<path d="M196 160 L210 172" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="262" y="222" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">prolaktin ↑↑</text>
+<path d="M165 72 L165 108" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#o)"/>
+<text x="176" y="86" font-size="11.5" font-weight="800" fill="#064e3b">dopamin geçer</text>
+<text x="24" y="206" font-size="11.5" font-weight="800" fill="#4c1d95">tümörün kendisi</text>
+<text x="24" y="222" font-size="11.5" font-weight="800" fill="#4c1d95">üretir</text>
+<path d="M466 100 L484 100 L482 132 L468 132 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/><ellipse cx="475" cy="160" rx="70" ry="34" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<circle cx="475" cy="146" r="38" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<text x="475" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kitle</text>
+<path d="M475 70 L475 94" fill="none" stroke="#059669" stroke-width="2"/>
+<path d="M468 95 L482 109 M482 95 L468 109" stroke="#dc2626" stroke-width="4"/>
+<text x="488" y="86" font-size="11.5" font-weight="800" fill="#7f1d1d">dopamin geçemez</text>
+<circle cx="562" cy="190" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="576" cy="202" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/>
+<text x="566" y="224" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">prolaktin ↑</text>
+<text x="336" y="214" font-size="11.5" font-weight="800" fill="#78350f">normal hücre</text>
+<text x="336" y="230" font-size="11.5" font-weight="800" fill="#78350f">frensiz kalır</text>
+<rect x="20" y="250" width="290" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="270" font-size="12.5" font-weight="800" fill="#4c1d95">Prolaktin ÷ hacim yüksek</text><text x="32" y="289" font-size="11.5" fill="#4c1d95">prolaktin tümörle birlikte artar</text>
+<rect x="330" y="250" width="290" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="270" font-size="12.5" font-weight="800" fill="#78350f">Oran ≤0,065 (ng/mL)/mm³</text><text x="342" y="289" font-size="11.5" fill="#78350f">büyük kitle, görece düşük prolaktin</text>
+<rect x="20" y="312" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="332" font-size="12.5" font-weight="800" fill="#1e293b">Ne zaman bakılır?</text><text x="32" y="351" font-size="11.5" fill="#1e293b">MR’de kitle var ve prolaktin 150 ng/mL’nin altındaysa</text>
+</svg>
