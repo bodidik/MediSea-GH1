@@ -1,7 +1,7 @@
 {
   "title": "Hodgkin Lenfoma (HL)",
   "meta": {
-    "updatedAt": "14 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "Hodgkin", "Reed-Sternberg", "ABVD", "Brentuximab", "PD-1 İnhibitörleri", "Yapay Zeka Taslağı"],
     "parent": "lenfomalar",
     "order": 20
@@ -25,7 +25,7 @@
     },
     {
       "heading": "Relaps/Refrakter Hastalık ve İmmünoterapi",
-      "html": "<p>Birinci basamakta kür sağlanamayan veya nüks eden hastalarda <strong>kurtarma kemoterapisi (ICE, DHAP, IGEV)</strong> ve ardından <strong>Otolog Kök Hücre Nakli (ASCT)</strong> standarttır.</p><p>ASCT sonrası nüks eden veya nakle uygun olmayan hastalarda HL'nin o eşsiz genetiği (9p24.1 amplifikasyonu) devreye girer. Tümör hücreleri üzerindeki PD-L1/L2 kalkanını indiren <strong>PD-1 İnhibitörleri (Nivolumab, Pembrolizumab)</strong>, dirençli HL'de muazzam (%70'e varan) yanıt oranları sağlar. Ayrıca anti-CD30 <strong>Brentuximab vedotin</strong>, hem nakil öncesi köprülemede hem de nakil sonrası idamede temel taşlardan biridir.</p>"
+      "html": "<p>Birinci basamakta kür sağlanamayan veya nüks eden hastalarda <strong>kurtarma kemoterapisi (ICE, DHAP, IGEV)</strong> ve ardından <strong>Otolog Kök Hücre Nakli (ASCT)</strong> standarttır.</p><p>ASCT sonrası nüks eden veya nakle uygun olmayan hastalarda HL'nin o eşsiz genetiği (9p24.1 amplifikasyonu) devreye girer. Tümör hücreleri üzerindeki PD-L1/L2 kalkanını indiren <strong>PD-1 İnhibitörleri (Nivolumab, Pembrolizumab)</strong>, dirençli HL'de muazzam (%70'e varan) yanıt oranları sağlar. Ayrıca anti-CD30 <strong>Brentuximab vedotin</strong>, hem nakil öncesi köprülemede hem de nakil sonrası idamede temel taşlardan biridir.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/hodgkin-rs-pdl1-cd30-hedefleri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/hodgkin-rs-pdl1-cd30-hedefleri.svg\" width=\"640\" height=\"402\" loading=\"lazy\" alt=\"Reed-Sternberg hücresi PD-L1 ile T hücresini frenler; PD-1 inhibitörleri freni kaldırır, brentuksimab vedotin CD30’a bağlanıp hücreyi öldürür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Reed-Sternberg hücresi: PD-L1 kalkanı ve iki tedavi hedefi (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }

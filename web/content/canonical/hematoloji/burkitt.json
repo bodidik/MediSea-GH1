@@ -1,7 +1,7 @@
 {
   "title": "Burkitt Lenfoma",
   "meta": {
-    "updatedAt": "14 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "NHL", "Burkitt Lenfoma", "c-MYC", "Tümör Lizis Sendromu", "Yapay Zeka Taslağı"],
     "parent": "nhl-genel",
     "order": 10
@@ -13,7 +13,7 @@
     },
     {
       "heading": "Genetik Patogenez: c-MYC Translokasyonu",
-      "html": "<p>Hastalığın mutlak genetik karakteristiği, 8. kromozomdaki <strong>c-MYC</strong> proto-onkogeninin aktivasyonudur. Vakaların %80'inde <strong>t(8;14)(q24;q32)</strong> translokasyonu izlenir ve c-MYC, İmmünglobulin Ağır Zincir (IGH) promotörünün kontrolüne girer. Kalan vakalarda t(2;8) veya t(8;22) gibi hafif veya kappa zincir bölgelerine translokasyonlar görülür.</p><p>c-MYC'nin bu aşırı (konstitütif) ekspresyonu, hücre döngüsünü durdurulamaz bir şekilde hızlandırarak o devasa proliferasyon hızını (Ki-67 ~%100) yaratır.</p>"
+      "html": "<p>Hastalığın mutlak genetik karakteristiği, 8. kromozomdaki <strong>c-MYC</strong> proto-onkogeninin aktivasyonudur. Vakaların %80'inde <strong>t(8;14)(q24;q32)</strong> translokasyonu izlenir ve c-MYC, İmmünglobulin Ağır Zincir (IGH) promotörünün kontrolüne girer. Kalan vakalarda t(2;8) veya t(8;22) gibi hafif veya kappa zincir bölgelerine translokasyonlar görülür.</p><p>c-MYC'nin bu aşırı (konstitütif) ekspresyonu, hücre döngüsünü durdurulamaz bir şekilde hızlandırarak o devasa proliferasyon hızını (Ki-67 ~%100) yaratır.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/burkitt-myc-translokasyon-sonuclar.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/burkitt-myc-translokasyon-sonuclar.svg\" width=\"640\" height=\"470\" loading=\"lazy\" alt=\"MYC geni IGH bölgesinin yanına taşınınca sürekli çalışır; tümör hızla büyür, yıldızlı gökyüzü görünümü ve tümör lizis sendromu oluşur.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. t(8;14): MYC, ağır zincir geninin kontrolüne girince (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Morfoloji ve İmmünofenotip",

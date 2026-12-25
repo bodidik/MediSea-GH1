@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Akut interstisyel nefritte hasar zinciri</title>
+<desc id="d">İlaç ya da enfeksiyon antijeni T hücrelerini uyarır; 7–14 gün sonra interstisyuma T hücresi ve monosit baskın hücre sızar, ödem oluşur. Tübüller sıkışır ve iltihaplanır, glomerül korunur. Sonuç: kreatinin artışı, steril piyüri ve lökosit silendirleri, hafif proteinüri. Etken erken kesilirse çoğu düzelir; sürerse fibrozis ve kalıcı kayıp gelişir. İlaç kesilmesine karşın 3–7 günde düzelme başlamazsa steroid verilir.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İlaçtan böbrek yetmezliğine: hasar glomerülde değil, interstisyumdadır</text>
+<rect x="20" y="44" width="180" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#78350f">Antijen</text><text x="32" y="83" font-size="11.5" fill="#78350f">antibiyotik, NSAİİ, PPI</text><text x="32" y="101" font-size="11.5" fill="#78350f">(olguların %70–75’i ilaç)</text><text x="32" y="119" font-size="11.5" fill="#78350f">enfeksiyon %5–10</text>
+<path d="M200 89 L224 89" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="226" y="44" width="180" height="90" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="238" y="64" font-size="12.5" font-weight="800" fill="#4c1d95">T hücre yanıtı (tip IV)</text><text x="238" y="83" font-size="11.5" fill="#4c1d95">7–14 gün sonra</text><text x="238" y="101" font-size="11.5" fill="#4c1d95">tekrar maruziyette</text><text x="238" y="119" font-size="11.5" font-weight="800" fill="#4c1d95">daha erken ve ağır</text>
+<path d="M406 89 L430 89" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="432" y="44" width="188" height="90" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="444" y="64" font-size="12.5" font-weight="800" fill="#7f1d1d">İnterstisyel iltihap</text><text x="444" y="83" font-size="11.5" fill="#7f1d1d">T hücresi ve monosit</text><text x="444" y="101" font-size="11.5" fill="#7f1d1d">baskın sızma</text><text x="444" y="119" font-size="11.5" font-weight="800" fill="#7f1d1d">yaygın ödem</text>
+<rect x="20" y="152" width="290" height="122" rx="10" fill="#f8fafc" stroke="#94a3b8"/><rect x="330" y="152" width="290" height="122" rx="10" fill="#fef2f2" stroke="#dc2626"/>
+<text x="165" y="170" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">normal</text>
+<text x="475" y="170" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">AİN</text>
+<rect x="50" y="178" width="50" height="70" rx="25" fill="#fff" stroke="#2563eb" stroke-width="5"/>
+<rect x="108" y="178" width="50" height="70" rx="25" fill="#fff" stroke="#2563eb" stroke-width="5"/>
+<rect x="166" y="178" width="50" height="70" rx="25" fill="#fff" stroke="#2563eb" stroke-width="5"/>
+<rect x="224" y="178" width="50" height="70" rx="25" fill="#fff" stroke="#2563eb" stroke-width="5"/>
+<rect x="354" y="178" width="28" height="70" rx="14" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+<rect x="432" y="178" width="28" height="70" rx="14" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+<rect x="510" y="178" width="28" height="70" rx="14" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+<rect x="574" y="178" width="28" height="70" rx="14" fill="#fff" stroke="#dc2626" stroke-width="5"/>
+<circle cx="398" cy="190" r="6" fill="#d97706"/>
+<circle cx="408" cy="214" r="6" fill="#7c3aed"/>
+<circle cx="396" cy="238" r="6" fill="#7c3aed"/>
+<circle cx="474" cy="196" r="6" fill="#d97706"/>
+<circle cx="488" cy="222" r="6" fill="#7c3aed"/>
+<circle cx="476" cy="244" r="6" fill="#7c3aed"/>
+<circle cx="554" cy="188" r="6" fill="#d97706"/>
+<circle cx="548" cy="214" r="6" fill="#7c3aed"/>
+<circle cx="558" cy="238" r="6" fill="#7c3aed"/>
+<text x="165" y="266" font-size="11" text-anchor="middle" fill="#1e293b">tübüller bitişik</text>
+<text x="475" y="266" font-size="11" text-anchor="middle" fill="#7f1d1d">ödem ve hücreler tübülleri ayırıp sıkıştırır</text>
+<path d="M475 274 L475 294" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="296" width="290" height="72" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="316" font-size="12.5" font-weight="800" fill="#7f1d1d">Bulgu</text><text x="342" y="335" font-size="11.5" fill="#7f1d1d">kreatinin ↑, hafif proteinüri</text><text x="342" y="353" font-size="11.5" font-weight="800" fill="#7f1d1d">steril piyüri, lökosit silendirleri</text>
+<rect x="20" y="296" width="290" height="72" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="316" font-size="12.5" font-weight="800" fill="#1e293b">Triad seyrektir (%10–15)</text><text x="32" y="335" font-size="11.5" fill="#1e293b">ateş, döküntü, eozinofili</text><text x="32" y="353" font-size="11.5" font-weight="800" fill="#1e293b">yokluğu tanıyı dışlatmaz</text>
+<rect x="20" y="382" width="290" height="46" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="402" font-size="11.5" font-weight="800" fill="#064e3b">Etken erken kesilir → çoğu düzelir</text><text x="32" y="420" font-size="11.5" fill="#064e3b">3–7 günde düzelme yoksa steroid</text>
+<rect x="330" y="382" width="290" height="46" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="402" font-size="11.5" font-weight="800" fill="#7f1d1d">Etken sürer → fibrozis</text><text x="342" y="420" font-size="11.5" fill="#7f1d1d">kalıcı böbrek işlev kaybı</text>
+</svg>

@@ -1,7 +1,7 @@
 {
   "title": "Diffüz Büyük B Hücreli Lenfoma (DLBCL)",
   "meta": {
-    "updatedAt": "14 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "NHL", "DLBCL", "Agresif Lenfoma", "R-CHOP", "CAR-T", "Yapay Zeka Taslağı"],
     "parent": "nhl-genel",
     "order": 8
@@ -13,7 +13,7 @@
     },
     {
       "heading": "Hücresel Köken (Cell of Origin - COO)",
-      "html": "<p>Gen ekspresyon profili (GEP) veya immünhistokimyasal <strong>Hans Algoritması</strong> (CD10, BCL6 ve MUM1 boyanması) ile DLBCL iki ana biyolojik alt tipe ayrılır:</p><ul class=\"mb-4\"><li><strong>Germinal Merkez B-Hücreli (GCB):</strong> CD10+ veya (CD10-, BCL6+, MUM1-) paternidir. Genellikle EZH2 ve BCL2 mutasyonları taşır. Kemoterapiye yanıtı ve prognozu <em>daha iyidir</em>.</li><li><strong>Aktive B-Hücreli (ABC / Non-GCB):</strong> (CD10-, MUM1+) paternidir. Kronik aktif B-hücre reseptör (BCR) sinyali ve <strong>NF-κB</strong> yolağı aktivasyonu (MYD88, CD79b mutasyonları) ile karakterizedir. Standart R-CHOP tedavisine yanıtı <em>daha kötüdür</em>.</li></ul>"
+      "html": "<p>Gen ekspresyon profili (GEP) veya immünhistokimyasal <strong>Hans Algoritması</strong> (CD10, BCL6 ve MUM1 boyanması) ile DLBCL iki ana biyolojik alt tipe ayrılır:</p><ul class=\"mb-4\"><li><strong>Germinal Merkez B-Hücreli (GCB):</strong> CD10+ veya (CD10-, BCL6+, MUM1-) paternidir. Genellikle EZH2 ve BCL2 mutasyonları taşır. Kemoterapiye yanıtı ve prognozu <em>daha iyidir</em>.</li><li><strong>Aktive B-Hücreli (ABC / Non-GCB):</strong> (CD10-, MUM1+) paternidir. Kronik aktif B-hücre reseptör (BCR) sinyali ve <strong>NF-κB</strong> yolağı aktivasyonu (MYD88, CD79b mutasyonları) ile karakterizedir. Standart R-CHOP tedavisine yanıtı <em>daha kötüdür</em>.</li></ul><figure class=\"my-6\"><a href=\"/images/hematoloji/dlbcl-hans-hucresel-koken.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/dlbcl-hans-hucresel-koken.svg\" width=\"640\" height=\"424\" loading=\"lazy\" alt=\"CD10, BCL6 ve MUM1 boyamasıyla DLBCL germinal merkez ve germinal merkez dışı tiplere ayrılır; ikincisinde NF-κB sürekli etkindir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Hans algoritması ve iki alt tipin itici yolağı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Double-Hit ve Triple-Hit Lenfomalar (HGBL)",

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 432" width="640" height="432" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hepatit C’de anti-HCV ve HCV RNA ile değerlendirme</title>
+<desc id="d">Anti-HCV pozitifse HCV RNA bakılır. RNA negatifse enfeksiyon kendiliğinden temizlenmiş ya da başarıyla tedavi edilmiştir. RNA pozitifse etkin enfeksiyon vardır; pangenotipik doğrudan etkili antiviral 8–12 hafta verilir. Tedavi bitiminden 12 hafta sonra RNA negatifse kalıcı viral yanıt, yani kür vardır; anti-HCV pozitif kalabilir. Siroz gelişmişse kürden sonra da altı ayda bir ultrasonla karaciğer kanseri taranır. Akut enfeksiyonların yüzde 75–85i kronikleşir.</desc>
+<rect width="640" height="432" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Anti-HCV izi, HCV RNA ise etkin virüsü gösterir</text>
+<rect x="20" y="44" width="180" height="72" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#1e293b">1. Anti-HCV pozitif</text><text x="32" y="83" font-size="11.5" fill="#1e293b">virüsle karşılaşmış</text><text x="32" y="101" font-size="11.5" font-weight="800" fill="#1e293b">hasta demek değildir</text>
+<path d="M200 80 L228 80" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="230" y="44" width="180" height="72" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="242" y="64" font-size="12.5" font-weight="800" fill="#4c1d95">2. HCV RNA</text><text x="242" y="83" font-size="11.5" fill="#4c1d95">kanda virüs var mı?</text><text x="242" y="101" font-size="11.5" font-weight="800" fill="#4c1d95">etkin enfeksiyonu gösterir</text>
+<path d="M410 80 L438 80" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="424" y="72" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">−</text>
+<rect x="440" y="44" width="180" height="72" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="452" y="64" font-size="12.5" font-weight="800" fill="#064e3b">RNA negatif</text><text x="452" y="83" font-size="11.5" fill="#064e3b">kendiliğinden temizlenmiş</text><text x="452" y="101" font-size="11.5" fill="#064e3b">ya da tedavi edilmiş</text>
+<path d="M320 116 L320 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="330" y="134" font-size="11.5" font-weight="800" fill="#1e293b">+</text>
+<rect x="150" y="144" width="340" height="54" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="320" y="164" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Etkin enfeksiyon</text><text x="320" y="182" font-size="11.5" text-anchor="middle" fill="#7f1d1d">akut enfeksiyonların %75–85’i kronikleşir</text>
+<path d="M320 198 L320 218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M40 274 L600 274" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="262" width="210" height="24" rx="6" fill="#059669"/>
+<text x="165" y="278" font-size="11.5" font-weight="800" text-anchor="middle" fill="#fff">DAA 8–12 hafta</text>
+<rect x="270" y="262" width="230" height="24" rx="6" fill="#cbd5e1"/>
+<text x="385" y="278" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">12 hafta ilaçsız bekleme</text>
+<circle cx="512" cy="274" r="10" fill="#7c3aed"/>
+<text x="320" y="236" font-size="11.5" text-anchor="middle" fill="#1e293b">pangenotipik: sofosbuvir/velpatasvir ya da glekaprevir/pibrentasvir</text>
+<text x="60" y="304" font-size="11" fill="#1e293b">başlangıç</text>
+<text x="270" y="304" font-size="11" text-anchor="middle" fill="#1e293b">tedavi biter</text>
+<text x="512" y="304" font-size="11" text-anchor="middle" fill="#1e293b">RNA kontrolü</text>
+<text x="512" y="254" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">SVR12</text>
+<path d="M512 310 L512 330" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="332" width="290" height="82" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="352" font-size="12.5" font-weight="800" fill="#064e3b">RNA negatif = kür</text><text x="342" y="371" font-size="11.5" fill="#064e3b">anti-HCV pozitif kalabilir</text><text x="342" y="389" font-size="11.5" font-weight="800" fill="#064e3b">izlemde antikora değil RNA’ya bakılır</text>
+<path d="M330 373 L312 373" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="332" width="290" height="82" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="352" font-size="12.5" font-weight="800" fill="#78350f">Siroz gelişmişse</text><text x="32" y="371" font-size="11.5" fill="#78350f">kürden sonra da kanser riski sürer</text><text x="32" y="389" font-size="11.5" font-weight="800" fill="#78350f">6 ayda bir ultrason</text>
+</svg>
