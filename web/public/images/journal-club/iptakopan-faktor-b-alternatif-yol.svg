@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" width="640" height="416" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Alternatif kompleman yolunda iptakopanın hedefi</title>
+<desc id="d">Glomerülde biriken IgA1 immün kompleksleri alternatif yolu uyarır. C3b yüzeye yapışır, faktör B ona bağlanır ve faktör D onu keser; oluşan C3 konvertaz (C3bBb) yeni C3b üretir ve döngü büyür. Ardından C5 konvertaz, C5a ve membran atak kompleksi oluşur, glomerül hasarlanır. İptakopan faktör B’ye bağlanıp döngüyü durdurur. Aynı sistem kapsüllü bakteriye karşı savunmadır, bu yüzden enfeksiyon izlenir.</desc>
+<rect width="640" height="416" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Faktör B durursa döngü kendini büyütemez</text>
+<rect x="20" y="52" width="210" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="72" font-size="12.5" font-weight="800" fill="#78350f">Glomerülde IgA1 kompleksi</text><text x="32" y="91" font-size="11.5" fill="#78350f">alternatif yolu uyarır</text>
+<path d="M230 77 L262 77" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="292" cy="86" r="26" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="292" y="90" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">C3b</text>
+<path d="M320 86 L372 86" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="404" cy="86" r="26" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="404" y="90" font-size="11" font-weight="800" text-anchor="middle" fill="#78350f">faktör B</text>
+<rect x="500" y="72" width="120" height="28" rx="8" fill="#064e3b"/><text x="560" y="90" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">iptakopan</text>
+<path d="M500 86 L436 86" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M404 114 L404 146" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="414" y="134" font-size="11.5" fill="#1e293b">faktör D keser</text>
+<rect x="320" y="150" width="170" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="332" y="170" font-size="12.5" font-weight="800" fill="#7f1d1d">C3bBb</text><text x="332" y="189" font-size="11.5" fill="#7f1d1d">= C3 konvertaz</text>
+<path d="M320 176 C290 176 280 150 288 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="196" y="150" font-size="11.5" font-weight="800" fill="#1e3a8a">yeni C3b:</text>
+<text x="196" y="166" font-size="11.5" font-weight="800" fill="#1e3a8a">döngü büyür</text>
+<path d="M404 200 L404 222" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="320" y="226" width="170" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="332" y="246" font-size="12.5" font-weight="800" fill="#7f1d1d">C5 konvertaz</text>
+<path d="M404 258 L404 280" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="250" y="284" width="310" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="262" y="304" font-size="12.5" font-weight="800" fill="#7f1d1d">C5a + membran atak kompleksi</text><text x="262" y="323" font-size="11.5" fill="#7f1d1d">inflamasyon, glomerül hasarı, proteinüri</text>
+<rect x="20" y="196" width="220" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="216" font-size="12.5" font-weight="800" fill="#064e3b">APPLAUSE-IgAN, 24 ay</text><text x="32" y="235" font-size="11.5" fill="#064e3b">eGFR kaybı −3,10 / yıl</text><text x="32" y="253" font-size="11.5" fill="#064e3b">plasebo −6,12 / yıl</text>
+<rect x="20" y="352" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="372" font-size="12.5" font-weight="800" fill="#1e293b">Aynı yol savunmada da görevli</text><text x="32" y="391" font-size="11.5" fill="#1e293b">Kapsüllü bakteriye karşı gerekli; ciddi enfeksiyon %6,7 (plasebo %2,1), menenjit bildirilmedi.</text>
+</svg>
