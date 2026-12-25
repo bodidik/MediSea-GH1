@@ -2,7 +2,7 @@
   "title": "Palyatif Bakım: Kapsamlı Bir Genel Bakış",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "24 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Palyatif Bakım",
       "Hospis",
@@ -14,6 +14,18 @@
     "parent": null,
     "order": 9,
     "kaynaklar": [
+      {
+        "ad": "Ferrell BR, Temel JS, Temin S, et al. Integration of Palliative Care Into Standard Oncology Care: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol 2017;35(1):96–112",
+        "yil": 2017,
+        "url": "https://doi.org/10.1200/JCO.2016.70.1474",
+        "tur": "makale"
+      },
+      {
+        "ad": "Temel JS, Greer JA, Muzikansky A, et al. Early palliative care for patients with metastatic non-small-cell lung cancer. N Engl J Med 2010;363(8):733–742",
+        "yil": 2010,
+        "url": "https://doi.org/10.1056/NEJMoa1000678",
+        "tur": "makale"
+      },
       {
         "ad": "Meier DE, McCormick E. Benefits, services, and models of subspecialty palliative care. UpToDate; son güncelleme 23 Haz 2026",
         "yil": 2026,
@@ -78,7 +90,7 @@
     },
     {
       "heading": "2. Kime ve Ne Zaman?",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Palyatif bakım yalnız kansere özgü değildir: ciddi hastalığın her türünde ve her evresinde, küratif, iyileştirici ve yaşamı uzatan tedaviyle eşzamanlı sunulabilir. Randomize çalışmalar, kapsamlı ayaktan palyatif bakımın potansiyel olarak küratif tedavi dahil hastalığa yönelik tedaviyle birlikte başarıyla verilebildiğini göstermiştir.</p><div class=\"bg-violet-50 border border-violet-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-violet-900 text-[11px] uppercase mb-2\">İleri kanserde erken palyatif bakım</h4><ul class=\"text-[11px] text-violet-900 space-y-1.5 list-disc pl-4\"><li>İleri kanser tanısından sonraki <strong>8 hafta içinde</strong> tüm hastalara erken palyatif bakım yönlendirmesi önerilir. İleri kanser: uzak metastaz, geç evre ya da 6–24 aylık yaşamı sınırlayan prognoz (Goreshnik ve Wright 2023).</li><li><strong>“Şaşırtıcı soru”:</strong> “Bu hasta 12 ay içinde ölse şaşırır mıydım?” sorusuna “hayır” yanıtı, palyatif bakım değerlendirmesi gerektiğini düşündürür.</li><li>Temel ve ark. (2010): yeni tanı metastatik küçük hücre dışı akciğer kanserinde ilk 8 haftada başlayan erken palyatif bakım yaşam kalitesini, depresyon oranını ve yaşam sonu bakımını iyileştirdi; sağkalım 8,9'a karşı 11,6 ay.</li></ul></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Kalp yetersizliği ve kanser dışı akciğer hastalığında da erken palyatif bakım çalışılmıştır; sağkalım yararı tutarlı değildir (Kaynaklar Arası Fark).</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Palyatif bakım yalnız kansere özgü değildir: ciddi hastalığın her türünde ve her evresinde, küratif, iyileştirici ve yaşamı uzatan tedaviyle eşzamanlı sunulabilir. Randomize çalışmalar, kapsamlı ayaktan palyatif bakımın potansiyel olarak küratif tedavi dahil hastalığa yönelik tedaviyle birlikte başarıyla verilebildiğini göstermiştir.</p><div class=\"bg-violet-50 border border-violet-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-violet-900 text-[11px] uppercase mb-2\">İleri kanserde erken palyatif bakım</h4><ul class=\"text-[11px] text-violet-900 space-y-1.5 list-disc pl-4\"><li>İleri kanser tanısından sonraki <strong>8 hafta içinde</strong> tüm hastalara erken palyatif bakım yönlendirmesi önerilir. İleri kanser: uzak metastaz, geç evre ya da 6–24 aylık yaşamı sınırlayan prognoz (Ferrell 2017).</li><li><strong>“Şaşırtıcı soru”:</strong> “Bu hasta 12 ay içinde ölse şaşırır mıydım?” sorusuna “hayır” yanıtı, palyatif bakım değerlendirmesi gerektiğini düşündürür.</li><li>Temel ve ark. (2010): yeni tanı metastatik küçük hücre dışı akciğer kanserinde ilk 8 haftada başlayan erken palyatif bakım yaşam kalitesini, depresyon oranını ve yaşam sonu bakımını iyileştirdi; sağkalım 8,9'a karşı 11,6 ay (Temel 2010).</li></ul></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Kalp yetersizliği ve kanser dışı akciğer hastalığında da erken palyatif bakım çalışılmıştır; sağkalım yararı tutarlı değildir (Kaynaklar Arası Fark).</p>"
     },
     {
       "heading": "3. Birinci Basamak ve Uzman Palyatif Bakım",
@@ -102,7 +114,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li><strong>Hospis:</strong> “küratif tedaviler TAMAMEN bırakılır” yazıyordu. Bu ABD sigorta kuralıdır: hasta terminal hastalığının küratif tedavisinin sigorta kapsamından vazgeçer, ama istediği zaman hospisten ayrılıp yeniden girebilir.</li><li><strong>Üç düzeyli model</strong> (temel, genel, uzman palyatif bakım) sayfanın kaynaklarında bulunamadı. Kaynaklar iki düzey tanımlar: birinci basamak ve uzman palyatif bakım.</li><li><strong>DSÖ tanımındaki “kusursuz tedavi”</strong> ifadesi kaynakta yok; kaynaktaki tanım acının önlenmesi ve giderilmesidir.</li><li><strong>Erken palyatif bakımın zamanı</strong> eklendi: ileri kanserde ilk 8 hafta.</li><li>Türkiye'deki yasal düzenleme ve SKS ölçütleri eklendi.</li></ul></div>"
+      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li><strong>Hospis:</strong> “küratif tedaviler TAMAMEN bırakılır” yazıyordu. Bu ABD sigorta kuralıdır: hasta terminal hastalığının küratif tedavisinin sigorta kapsamından vazgeçer, ama istediği zaman hospisten ayrılıp yeniden girebilir.</li><li><strong>Üç düzeyli model</strong> (temel, genel, uzman palyatif bakım) sayfanın kaynaklarında bulunamadı. Kaynaklar iki düzey tanımlar: birinci basamak ve uzman palyatif bakım.</li><li><strong>DSÖ tanımındaki “kusursuz tedavi”</strong> ifadesi kaynakta yok; kaynaktaki tanım acının önlenmesi ve giderilmesidir.</li><li><strong>Erken palyatif bakımın zamanı</strong> eklendi: ileri kanserde ilk 8 hafta.</li><li>Türkiye'deki yasal düzenleme ve SKS ölçütleri eklendi.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Goreshnik adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",

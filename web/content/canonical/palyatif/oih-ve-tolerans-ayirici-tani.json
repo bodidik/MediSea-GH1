@@ -1,7 +1,7 @@
 {
   "title": "İleri Okuma: OIH ve Toleransın Ayırıcı Tanısı",
   "meta": {
-    "updatedAt": "27 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Algoloji",
       "Opioid",
@@ -16,6 +16,18 @@
     "kaynakca": "opioid-kanser-agrisi",
     "nisan": "tegmen",
     "kaynaklar": [
+      {
+        "ad": "Al-Hasani R, Bruchas MR. Molecular mechanisms of opioid receptor-dependent signaling and behavior. Anesthesiology 2011;115(6):1363–1381",
+        "yil": 2011,
+        "url": "https://doi.org/10.1097/ALN.0b013e318238bba6",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lamberts JT, Traynor JR. Opioid receptor interacting proteins and the control of opioid signaling. Curr Pharm Des 2013;19(42):7333–7347",
+        "yil": 2013,
+        "url": "https://doi.org/10.2174/138161281942140105160625",
+        "tur": "makale"
+      },
       {
         "ad": "Davis MP, Davies A, McPherson ML, Reddy AS, ve ark. Opioid conversion in adults with cancer: MASCC-ASCO-AAHPM-HPNA-NICSO guideline. Support Care Cancer 2025;33(3):243",
         "yil": 2025,
@@ -71,7 +83,7 @@
     },
     {
       "heading": "5. Mekanizmalar Kısaca",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Mekanizmalar\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\"></th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tolerans</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">OIH</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Reseptör</td><td class=\"border border-slate-200 p-2 align-top\">Fosforilasyon ve β-arrestin bağlanması → reseptör hücre içine alınır; farmakolojik toleransın en önemli süreci (Ribeiro)</td><td class=\"border border-slate-200 p-2 align-top\">μ dışı reseptör ve kanal etkinleşmesi (MASCC)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Omurilik ve beyin</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü toleransın gelişiminde rol oynar (Jojić)</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü hiperaljezi ve allodinide; santral sensitizasyon opioide duyarlılığı azaltır (Jojić)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İnflamasyon</td><td class=\"border border-slate-200 p-2 align-top\">—</td><td class=\"border border-slate-200 p-2 align-top\">Opioid maruziyetinden doğan nöroinflamasyon (MASCC)</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki tablo NMDA reseptörü ve santral sensitizasyon üzerinden kesişir: arka boynuz nöronlarının sensitizasyonu hiperaljeziyi, allodiniyi ve opioide görece yanıtsızlığı artırır (Jojić). Ayrıntı: <a href=\"/topics/palyatif/opioid-toleransi-mekanizmalari\" class=\"text-indigo-700 underline\">Opioid Toleransı Mekanizmaları</a>.</p>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Mekanizmalar\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\"></th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tolerans</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">OIH</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Reseptör</td><td class=\"border border-slate-200 p-2 align-top\">Fosforilasyon ve β-arrestin bağlanması → reseptör hücre içine alınır; farmakolojik toleransın en önemli süreci (Lamberts 2013; Al-Hasani 2011)</td><td class=\"border border-slate-200 p-2 align-top\">μ dışı reseptör ve kanal etkinleşmesi (MASCC)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Omurilik ve beyin</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü toleransın gelişiminde rol oynar (Jojić)</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü hiperaljezi ve allodinide; santral sensitizasyon opioide duyarlılığı azaltır (Jojić)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İnflamasyon</td><td class=\"border border-slate-200 p-2 align-top\">—</td><td class=\"border border-slate-200 p-2 align-top\">Opioid maruziyetinden doğan nöroinflamasyon (MASCC)</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki tablo NMDA reseptörü ve santral sensitizasyon üzerinden kesişir: arka boynuz nöronlarının sensitizasyonu hiperaljeziyi, allodiniyi ve opioide görece yanıtsızlığı artırır (Jojić). Ayrıntı: <a href=\"/topics/palyatif/opioid-toleransi-mekanizmalari\" class=\"text-indigo-700 underline\">Opioid Toleransı Mekanizmaları</a>.</p>"
     },
     {
       "heading": "6. Yönetim",
@@ -83,7 +95,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li><strong>Allodini “orijinal bölgeden farklı anatomik alanlarda ağrı” diye tanımlanmıştı:</strong> yanlış. Allodini ağrısız uyaranla ağrıdır (UpToDate); bölge dışına taşma ayrı bir ipucudur (Ribeiro).</li><li><strong>“OIH'de doz artırıldığında ağrı daha da kötüleşir”:</strong> MASCC'ye göre önce kısa süreli yarar olabilir, kötüleşme sonra gelir; düzeltildi.</li><li><strong>“Spinal dinorfin içeriğinin artması” ve “merkezi glutaminerjik sistem”:</strong> kaynak klasördeki yayınlarda OIH mekanizması olarak geçmiyor, çıkarıldı. Kaynakların yazdığı eklendi: NMDA, santral sensitizasyon, μ dışı reseptör ve kanal etkinleşmesi, nöroinflamasyon.</li><li><strong>“Düşük doz naltrekson” adjuvan olarak:</strong> kaynaklarda OIH tedavisi olarak yok, çıkarıldı.</li><li><strong>“Opioidin tamamen kesilmesi gerekir”:</strong> kaynaklar doz azaltma, rotasyon ya da kademeli bırakma der; OIH için iyi tanımlanmış tedavi yoktur. Düzeltildi.</li><li><strong>Reseptör “aşağı regülasyonu” ile fonksiyonel reseptör sayısının azalması:</strong> kaynak fosforilasyon, β-arrestin ve internalizasyonu yazar; buna göre düzeltildi.</li><li><strong>Kaynaksız alıntı cümlesi</strong> (“Tolerans ilacın etkisinin kaybıdır…”) çıkarıldı.</li><li><strong>Eksikler:</strong> OIH'nin klinik kanıt tartışması, %18 sıklık, ayırıcı tanıda ilk bakılacaklar, deliryum tuzağı, nörotoksisitede dönüşüm önerisi ve doz azaltırken yoksunluk hiperaljezisi eklendi.</li></ul></div>"
+      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li><strong>Allodini “orijinal bölgeden farklı anatomik alanlarda ağrı” diye tanımlanmıştı:</strong> yanlış. Allodini ağrısız uyaranla ağrıdır (UpToDate); bölge dışına taşma ayrı bir ipucudur (Ribeiro).</li><li><strong>“OIH'de doz artırıldığında ağrı daha da kötüleşir”:</strong> MASCC'ye göre önce kısa süreli yarar olabilir, kötüleşme sonra gelir; düzeltildi.</li><li><strong>“Spinal dinorfin içeriğinin artması” ve “merkezi glutaminerjik sistem”:</strong> kaynak klasördeki yayınlarda OIH mekanizması olarak geçmiyor, çıkarıldı. Kaynakların yazdığı eklendi: NMDA, santral sensitizasyon, μ dışı reseptör ve kanal etkinleşmesi, nöroinflamasyon.</li><li><strong>“Düşük doz naltrekson” adjuvan olarak:</strong> kaynaklarda OIH tedavisi olarak yok, çıkarıldı.</li><li><strong>“Opioidin tamamen kesilmesi gerekir”:</strong> kaynaklar doz azaltma, rotasyon ya da kademeli bırakma der; OIH için iyi tanımlanmış tedavi yoktur. Düzeltildi.</li><li><strong>Reseptör “aşağı regülasyonu” ile fonksiyonel reseptör sayısının azalması:</strong> kaynak fosforilasyon, β-arrestin ve internalizasyonu yazar; buna göre düzeltildi.</li><li><strong>Kaynaksız alıntı cümlesi</strong> (“Tolerans ilacın etkisinin kaybıdır…”) çıkarıldı.</li><li><strong>Eksikler:</strong> OIH'nin klinik kanıt tartışması, %18 sıklık, ayırıcı tanıda ilk bakılacaklar, deliryum tuzağı, nörotoksisitede dönüşüm önerisi ve doz azaltırken yoksunluk hiperaljezisi eklendi.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Ribeiro adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",

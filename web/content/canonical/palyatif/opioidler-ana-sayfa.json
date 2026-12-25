@@ -2,7 +2,7 @@
   "title": "Opioidler: Klinik Farmakoloji ve Reseptör Mekanizmaları",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "24 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Farmakoloji",
       "Opioid",
@@ -15,6 +15,30 @@
     "parent": null,
     "order": 1,
     "kaynaklar": [
+      {
+        "ad": "Pon D, Hwang J, Lo T, et al. Decreased responsiveness to oxycodone: A case of a pharmacokinetic drug interaction? J Opioid Manag 2015;11(4):357–361",
+        "yil": 2015,
+        "url": "https://doi.org/10.5055/jom.2015.0284",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sakamoto A, Yamashita M, Hori Y, et al. Oxycodone Resistance Due to Rifampin Use in an Osteosarcoma Patient with Tuberculosis. Am J Case Rep 2017;18:1130–1134",
+        "yil": 2017,
+        "url": "https://doi.org/10.12659/ajcr.905637",
+        "tur": "makale"
+      },
+      {
+        "ad": "Vicente-Valor J, Escudero-Vilaplana V, Collado-Borrell R, et al. Potential and real drug interactions in patients treated with abiraterone or enzalutamide in clinical practice. Expert Opin Drug Metab Toxicol 2021;17(12):1467–1473",
+        "yil": 2021,
+        "url": "https://doi.org/10.1080/17425255.2021.2027908",
+        "tur": "makale"
+      },
+      {
+        "ad": "Westdorp H, Kuip EJM, van Oort IM, et al. Difficulties in Pain Management Using Oxycodone and Fentanyl in Enzalutamide-Treated Patients With Advanced Prostate Cancer. J Pain Symptom Manage 2018;55(4):e6–e8",
+        "yil": 2018,
+        "url": "https://doi.org/10.1016/j.jpainsymman.2017.11.016",
+        "tur": "makale"
+      },
       {
         "ad": "Portenoy RK, Mehta Z, Ahmed E. Cancer pain management with opioids: Optimizing analgesia. UpToDate; son güncelleme 10 Eyl 2026",
         "yil": 2026,
@@ -50,7 +74,7 @@
     },
     {
       "heading": "3. İlaç Etkileşimleri",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Kanser hastalarında opioid analjeziklerle klinik önemli ilaç etkileşimlerinin güncellenmiş sistematik derlemesinde (Kotlińska-Lemieszek ve ark. 2025) farmakokinetik ve farmakodinamik etkileşimler bildirilen olguların yaklaşık yarısını oluşturdu.</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Opioid ilaç etkileşimleri\" tabindex=\"0\"><table class=\"w-full min-w-[480px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tür</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Örnek</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CYP3A4 indüksiyonu → opioid düzeyi düşer</td><td class=\"border border-slate-200 p-2 align-top\">Oksikodon ve fentanil (ikisi de etkin ilaç, etkisiz türevlere yıkılır) + fosfenitoin, rifampin, enzalutamid → ağrı kontrolü bozulur, yoksunluk</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CYP3A4 inhibisyonu → opioid düzeyi artar</td><td class=\"border border-slate-200 p-2 align-top\">Vorikonazol, eritromisin, siprofloksasin → solunum depresyonu, miyoklonus, deliryum</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Farmakodinamik</td><td class=\"border border-slate-200 p-2 align-top\">Serotonin sendromu, solunum depresyonu, miyoklonus, deliryum ve halüsinasyon bildirildi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CYP2D6</td><td class=\"border border-slate-200 p-2 align-top\">Kodein ve tramadolün etkisi metabolizör durumuna bağlı (MASCC 2025; bkz. <a href=\"/topics/onkoloji/kanser-agrisi-yonetimi\" class=\"text-teal-700 underline font-semibold\">kanser ağrısı</a>)</td></tr></tbody></table></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Kanser hastalarında opioid analjeziklerle klinik önemli ilaç etkileşimlerinin güncellenmiş sistematik derlemesinde (Kotlińska-Lemieszek ve ark. 2025) farmakokinetik ve farmakodinamik etkileşimler bildirilen olguların yaklaşık yarısını oluşturdu.</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Opioid ilaç etkileşimleri\" tabindex=\"0\"><table class=\"w-full min-w-[480px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tür</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Örnek</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CYP3A4 indüksiyonu → opioid düzeyi düşer</td><td class=\"border border-slate-200 p-2 align-top\">Oksikodon ve fentanil (ikisi de etkin ilaç, etkisiz türevlere yıkılır) + fosfenitoin, rifampin, enzalutamid → ağrı kontrolü bozulur, yoksunluk (Pon 2015; Sakamoto 2017; Westdorp 2018; Vicente-Valor 2021)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CYP3A4 inhibisyonu → opioid düzeyi artar</td><td class=\"border border-slate-200 p-2 align-top\">Vorikonazol, eritromisin, siprofloksasin → solunum depresyonu, miyoklonus, deliryum</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Farmakodinamik</td><td class=\"border border-slate-200 p-2 align-top\">Serotonin sendromu, solunum depresyonu, miyoklonus, deliryum ve halüsinasyon bildirildi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">CYP2D6</td><td class=\"border border-slate-200 p-2 align-top\">Kodein ve tramadolün etkisi metabolizör durumuna bağlı (MASCC 2025; bkz. <a href=\"/topics/onkoloji/kanser-agrisi-yonetimi\" class=\"text-teal-700 underline font-semibold\">kanser ağrısı</a>)</td></tr></tbody></table></div>"
     },
     {
       "heading": "Çalışma Tablosu",
@@ -58,7 +82,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li><strong>Buprenorfin:</strong> “solunum depresyonu için güvenli tavan etkisi” yazıyordu. Kaynak, analjezi tavanının klinik önemini belirsiz sayar; solunum depresyonu kaygısında yararlı olabileceğini söyler, “güvenli tavan” demez.</li><li><strong>Opioide bağlı hiperaljezi</strong> kesin bir klinik tablo gibi anlatılıyordu; kaynakta klinik önemi tartışmalı.</li><li><strong>“Fentanil morfinden 100 kat güçlü”</strong>, <strong>“tapentadol/tramadol daha az GİS yan etkisi”</strong> ve <strong>“kabızlık ve miyozise tolerans gelişmez”</strong> bu sayfanın kaynaklarında doğrulanamadı, çıkarıldı. Kabızlık sıklığı (%60–90) ve tedavi yaklaşımı eklendi.</li><li><strong>Köken sınıflaması</strong> (doğal, yarı sentetik, sentetik) ve <strong>hücresel sinyal ayrıntıları</strong> (Gi, cAMP, GRK, β-arrestin, mikroglia) ana sayfanın kaynaklarında yoktu; ana sayfa artık kaynaktaki mu reseptörü sınıflamasını kullanıyor. Tolerans mekanizmaları alt sayfada.</li><li><strong>Nosiseptin reseptörü</strong> kaynakta “en iyi tanınan reseptörler” arasında sayılmıyor; çıkarıldı.</li></ul></div>"
+      "html": "<div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Önceki sürümden düzeltilenler</h4><ul class=\"text-[11px] text-slate-800 space-y-1.5 list-disc pl-4\"><li><strong>Buprenorfin:</strong> “solunum depresyonu için güvenli tavan etkisi” yazıyordu. Kaynak, analjezi tavanının klinik önemini belirsiz sayar; solunum depresyonu kaygısında yararlı olabileceğini söyler, “güvenli tavan” demez.</li><li><strong>Opioide bağlı hiperaljezi</strong> kesin bir klinik tablo gibi anlatılıyordu; kaynakta klinik önemi tartışmalı.</li><li><strong>“Fentanil morfinden 100 kat güçlü”</strong>, <strong>“tapentadol/tramadol daha az GİS yan etkisi”</strong> ve <strong>“kabızlık ve miyozise tolerans gelişmez”</strong> bu sayfanın kaynaklarında doğrulanamadı, çıkarıldı. Kabızlık sıklığı (%60–90) ve tedavi yaklaşımı eklendi.</li><li><strong>Köken sınıflaması</strong> (doğal, yarı sentetik, sentetik) ve <strong>hücresel sinyal ayrıntıları</strong> (Gi, cAMP, GRK, β-arrestin, mikroglia) ana sayfanın kaynaklarında yoktu; ana sayfa artık kaynaktaki mu reseptörü sınıflamasını kullanıyor. Tolerans mekanizmaları alt sayfada.</li><li><strong>Nosiseptin reseptörü</strong> kaynakta “en iyi tanınan reseptörler” arasında sayılmıyor; çıkarıldı.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate adı, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
