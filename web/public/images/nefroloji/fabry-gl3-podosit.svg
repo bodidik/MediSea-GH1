@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 304" width="640" height="304" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Fabry hastalığında GL-3 birikimi ve podosit hasarı</title>
+<desc id="d">Normalde alfa-galaktosidaz A, GL-3’ü lizozomda yıkar. Fabry hastalığında enzim eksiktir; GL-3 podositte ve diğer hücrelerde birikir, elektron mikroskobunda zebra cisimciği görünür. Podosit hasarı proteinüri ve böbrek yetmezliğine, sinir tutulumu nöropatik ağrı ve terleme azlığına, deri tutulumu anjiyokeratoma yol açar.</desc>
+<rect width="640" height="304" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Enzim yok, GL-3 lizozomda birikir</text>
+<text x="20" y="86" font-size="13" font-weight="800" fill="#064e3b">Normal</text>
+<rect x="100" y="68" width="64" height="28" rx="8" fill="#78350f"/><text x="132" y="86" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">GL-3</text>
+<path d="M164 82 L318 82" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="241" y="72" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">alfa-galaktosidaz A</text>
+<rect x="320" y="64" width="150" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="332" y="84" font-size="12.5" font-weight="800" fill="#064e3b">yıkılır</text>
+<text x="20" y="150" font-size="13" font-weight="800" fill="#7f1d1d">Fabry</text>
+<rect x="100" y="132" width="64" height="28" rx="8" fill="#78350f"/><text x="132" y="150" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">GL-3</text>
+<path d="M164 146 L318 146" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="241" y="136" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">enzim eksik</text>
+<path d="M233 140 L249 156 M249 140 L233 156" stroke="#dc2626" stroke-width="4"/>
+<path d="M330 128 C360 104 430 108 446 134 C456 158 440 186 400 186 C350 188 316 160 330 128 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="424" cy="166" r="11" fill="#78350f" stroke="none" stroke-width="1.5"/>
+<circle cx="362" cy="140" r="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<path d="M352 135 L372 135 M350 140 L374 140 M352 145 L372 145" fill="none" stroke="#4c1d95" stroke-width="2"/>
+<circle cx="396" cy="134" r="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<path d="M386 129 L406 129 M384 134 L408 134 M386 139 L406 139" fill="none" stroke="#4c1d95" stroke-width="2"/>
+<circle cx="372" cy="168" r="13" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+<path d="M362 163 L382 163 M360 168 L384 168 M362 173 L382 173" fill="none" stroke="#4c1d95" stroke-width="2"/>
+<text x="466" y="140" font-size="11.5" font-weight="800" fill="#4c1d95">zebra cisimciği</text>
+<text x="466" y="158" font-size="11.5" fill="#1e293b">(miyelin figürü, EM)</text>
+<text x="388" y="204" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">podosit</text>
+<rect x="20" y="220" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="240" font-size="12.5" font-weight="800" fill="#7f1d1d">Podosit</text><text x="32" y="259" font-size="11.5" fill="#7f1d1d">proteinüri →</text><text x="32" y="277" font-size="11.5" fill="#7f1d1d">böbrek yetmezliği</text>
+<rect x="225" y="220" width="190" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="237" y="240" font-size="12.5" font-weight="800" fill="#78350f">Sinir</text><text x="237" y="259" font-size="11.5" fill="#78350f">nöropatik ağrı</text><text x="237" y="277" font-size="11.5" fill="#78350f">terleme azlığı</text>
+<rect x="430" y="220" width="190" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="442" y="240" font-size="12.5" font-weight="800" fill="#4c1d95">Deri</text><text x="442" y="259" font-size="11.5" fill="#4c1d95">anjiyokeratom</text>
+</svg>
