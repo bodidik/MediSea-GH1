@@ -1,6 +1,44 @@
 {
   "title": "ADPKD İleri Okuma: Vasküler Patofizyoloji ve Anevrizma",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "AbouAlaiwi WA, Takahashi M, Mell BR, et al. Ciliary polycystin-2 is a mechanosensitive calcium channel involved in nitric oxide signaling cascades. Circ Res 2009;104(7):860–869",
+        "yil": 2009,
+        "url": "https://doi.org/10.1161/CIRCRESAHA.108.192765",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kip SN, Hunter LW, Ren Q, et al. [Ca2+]i reduction increases cellular proliferation and apoptosis in vascular smooth muscle cells: relevance to the ADPKD phenotype. Circ Res 2005;96(8):873–880",
+        "yil": 2005,
+        "url": "https://doi.org/10.1161/01.RES.0000163278.68142.8a",
+        "tur": "makale"
+      },
+      {
+        "ad": "Narayanan D, Bulley S, Leo MD, et al. Smooth muscle cell transient receptor potential polycystin-2 (TRPP2) channels contribute to the myogenic response in cerebral arteries. J Physiol 2013;591(20):5031–5046",
+        "yil": 2013,
+        "url": "https://doi.org/10.1113/jphysiol.2013.258319",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nauli SM, Kawanabe Y, Kaminski JJ, et al. Endothelial cilia are fluid shear sensors that regulate calcium signaling and nitric oxide production through polycystin-1. Circulation 2008;117(9):1161–1171",
+        "yil": 2008,
+        "url": "https://doi.org/10.1161/CIRCULATIONAHA.107.710111",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sanchis IM, Shukoor S, Irazabal MV, et al. Presymptomatic Screening for Intracranial Aneurysms in Patients with Autosomal Dominant Polycystic Kidney Disease. Clin J Am Soc Nephrol 2019;14(8):1151–1160",
+        "yil": 2019,
+        "url": "https://doi.org/10.2215/CJN.14691218",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sharif-Naeini R, Folgering JH, Bichet D, et al. Polycystin-1 and -2 dosage regulates pressure sensing. Cell 2009;139(3):587–596",
+        "yil": 2009,
+        "url": "https://doi.org/10.1016/j.cell.2009.08.045",
+        "tur": "makale"
+      }
+    ],
     "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "ADPKD", "Vasküler", "Anevrizma", "Endotel", "Nitrik Oksit"],
     "parent": "polikistik-bobrek-ekstrarenal",
@@ -13,15 +51,15 @@
     },
     {
       "heading": "1. Endotel Disfonksiyonu ve Azalan Nitrik Oksit (NO)",
-      "html": "<p class=\"text-sm leading-relaxed\">PC1 ve PC2 proteinleri, kan damarlarının iç yüzeyini kaplayan endotel hücrelerinin primer silyumlarında, kan akışının yarattığı <strong>sıvı kayma stresini (fluid shear stress)</strong> algılayan temel mekanosensörler olarak görev yapar.</p><ul class=\"list-disc pl-5 mt-3 space-y-2 text-sm text-slate-700\"><li>Normal fizyolojide kan basıncı arttığında, silyumlar bu mekanik kuvveti algılar ve PC1/PC2 kanal kompleksi aracılığıyla hücre içine <strong>kalsiyum (Ca<sup>2+</sup>)</strong> girişini başlatır.</li><li>Hücre içi kalsiyumdaki bu artış, nitrik oksit sentezini (NO) ve endotelyal hiperpolarizasyonu uyarır. Üretilen NO düz kas hücrelerine geçerek vazodilatasyonu (damar genişlemesini) sağlar.</li><li><span class=\"text-rose-700 font-bold\">ADPKD Patolojisi:</span> PKD1 veya PKD2 mutasyonlarında bu silyer mekanosensör fonksiyon kaybolur. Sıvı kayma stresine bağlı kalsiyum akışı engellendiği için NO üretimi ve salınımı ciddi şekilde körelir, endotele bağımlı damar gevşemesi (vazorelaksasyon) bozulur.</li></ul> "
+      "html": "<p class=\"text-sm leading-relaxed\">PC1 ve PC2 proteinleri, kan damarlarının iç yüzeyini kaplayan endotel hücrelerinin primer silyumlarında, kan akışının yarattığı <strong>sıvı kayma stresini (fluid shear stress)</strong> algılayan temel mekanosensörler olarak görev yapar.</p><ul class=\"list-disc pl-5 mt-3 space-y-2 text-sm text-slate-700\"><li>Normal fizyolojide kan basıncı arttığında, silyumlar bu mekanik kuvveti algılar ve PC1/PC2 kanal kompleksi aracılığıyla hücre içine <strong>kalsiyum (Ca<sup>2+</sup>)</strong> girişini başlatır.</li><li>Hücre içi kalsiyumdaki bu artış, nitrik oksit sentezini (NO) ve endotelyal hiperpolarizasyonu uyarır. Üretilen NO düz kas hücrelerine geçerek vazodilatasyonu (damar genişlemesini) sağlar.</li><li><span class=\"text-rose-700 font-bold\">ADPKD Patolojisi:</span> PKD1 veya PKD2 mutasyonlarında bu silyer mekanosensör fonksiyon kaybolur. Sıvı kayma stresine bağlı kalsiyum akışı engellendiği için NO üretimi ve salınımı ciddi şekilde körelir, endotele bağımlı damar gevşemesi (vazorelaksasyon) bozulur (Nauli 2008; AbouAlaiwi 2009).</li></ul> "
     },
     {
       "heading": "2. Vasküler Düz Kas Hücreleri (VSMC) ve Miyojenik Tonus Kaybı",
-      "html": "<p class=\"text-sm leading-relaxed mb-3\">Polikistinler, vasküler düz kas hücrelerinde damar içi basınca karşı verilen koruyucu kasılma yanıtını (miyojenik tonus ve otoregülasyon) kontrol etmek üzere birbirleriyle oldukça karmaşık bir etkileşim halindedir.</p><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl text-sm space-y-3\"><p>Normalde PC2, düz kas hücrelerinde mekanik gerilime bağlı katyon girişini ve kasılabilirliği inhibe eden bir rol oynar. PC1 ise PC2 ile bir kompleks oluşturup onu bağlayarak PC2'nin bu inhibitör etkisini baskılar ve böylece damarın gerilime karşı kasılabilme (mekanosensitivite) yeteneğini serbest bırakır.</p><p><strong>PKD1 eksikliğinde</strong>, düz kas hücrelerinin basınca bağlı miyojenik kasılma ve mekanosensitivite özellikleri bozulur. <strong>PKD2 eksikliğinde</strong>, serebral arterlerdeki gerilime duyarlı katyonik akımlar kaybolur ve basınca bağlı daralma azalır.</p><p class=\"font-bold text-amber-900\">Hücresel düzeyde bu disfonksiyonlara, mutant düz kas hücrelerindeki düşük kalsiyum (Ca<sup>2+</sup>) ve yüksek siklik AMP (cAMP) seviyeleri eşlik eder. Bu hücresel sinyal bozuklukları, düz kas hücrelerinin anormal bir şekilde çoğalmasına ve damarın tunica media tabakasının düzensizce kalınlaşmasına yol açar.</p></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3\">Polikistinler, vasküler düz kas hücrelerinde damar içi basınca karşı verilen koruyucu kasılma yanıtını (miyojenik tonus ve otoregülasyon) kontrol etmek üzere birbirleriyle oldukça karmaşık bir etkileşim halindedir.</p><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl text-sm space-y-3\"><p>Normalde PC2, düz kas hücrelerinde mekanik gerilime bağlı katyon girişini ve kasılabilirliği inhibe eden bir rol oynar. PC1 ise PC2 ile bir kompleks oluşturup onu bağlayarak PC2'nin bu inhibitör etkisini baskılar ve böylece damarın gerilime karşı kasılabilme (mekanosensitivite) yeteneğini serbest bırakır (Sharif-Naeini 2009).</p><p><strong>PKD1 eksikliğinde</strong>, düz kas hücrelerinin basınca bağlı miyojenik kasılma ve mekanosensitivite özellikleri bozulur. <strong>PKD2 eksikliğinde</strong>, serebral arterlerdeki gerilime duyarlı katyonik akımlar kaybolur ve basınca bağlı daralma azalır (Narayanan 2013).</p><p class=\"font-bold text-amber-900\">Hücresel düzeyde bu disfonksiyonlara, mutant düz kas hücrelerindeki düşük kalsiyum (Ca<sup>2+</sup>) ve yüksek siklik AMP (cAMP) seviyeleri eşlik eder (Kip 2005, fare). Bu hücresel sinyal bozuklukları, düz kas hücrelerinin anormal bir şekilde çoğalmasına ve damarın tunica media tabakasının düzensizce kalınlaşmasına yol açar.</p></div>"
     },
     {
       "heading": "3. Anevrizma Oluşumu ve Damar Duvarı Kırılganlığı",
-      "html": "<p class=\"text-sm leading-relaxed mb-3\">PC2'nin damar kasılmasını düzenleyici etkileri, aktin hücre iskeleti (sitoskeleton) ile yapısal olarak doğrudan etkileşimine bağlıdır.</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 rounded-r-xl text-sm space-y-2 text-rose-900\"><p>Mutasyonlar nedeniyle PC2 ve aktin hücre iskeleti arasındaki etkileşim bozulduğunda, damarın basınca bağlı kasılma ve kendini koruma (otoregülasyon) yeteneği zayıflar.</p><p>Basınç kontrolünün (miyojenik yanıtın) bozulması, damar duvarını aşırı basınca ve hemodinamik strese karşı doğrudan korumasız bırakır.</p><p><strong>Klinik Sonuç:</strong> Zayıflamış damar bütünlüğü; anormal vasküler yeniden modellenme, tunika media kalınlaşması ve fokal kanamalarla sonuçlanır. Bu mekanik ve yapısal zayıflık, ADPKD hastalarında genel popülasyona kıyasla çok daha yüksek oranlarda görülen <strong>intrakraniyal anevrizmalar (İKA), aort diseksiyonları ve vasküler rüptürlerin (yırtılmaların)</strong> moleküler temel sebebidir.</p></div> <figure class=\"my-6\"><a href=\"/images/nefroloji/adpkd-damar-endotel-duz-kas-anevrizma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/adpkd-damar-endotel-duz-kas-anevrizma.svg\" width=\"640\" height=\"446\" loading=\"lazy\" alt=\"ADPKD’de endotel akımı algılayamayıp daha az nitrik oksit üretir, düz kas basınca karşı kasılamaz; korumasız kalan duvarda anevrizma gelişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. ADPKD’de damar iki yerden zayıflar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3\">PC2'nin damar kasılmasını düzenleyici etkileri, aktin hücre iskeletini çapraz bağlayan filamin A proteiniyle etkileşimine bağlıdır (Sharif-Naeini 2009).</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 rounded-r-xl text-sm space-y-2 text-rose-900\"><p>Mutasyonlar nedeniyle PC1/PC2 dengesi ve bu bağlantı bozulduğunda, damarın basınca bağlı kasılma ve kendini koruma (otoregülasyon) yeteneği zayıflar.</p><p>Basınç kontrolünün (miyojenik yanıtın) bozulması, damar duvarını aşırı basınca ve hemodinamik strese karşı doğrudan korumasız bırakır.</p><p><strong>Klinik Sonuç:</strong> Zayıflamış damar bütünlüğü; anormal vasküler yeniden modellenme, tunika media kalınlaşması ve fokal kanamalarla sonuçlanır. Bu mekanik ve yapısal zayıflık, ADPKD hastalarında genel popülasyona kıyasla çok daha yüksek oranlarda görülen <strong>intrakraniyal anevrizmaların (İKA; tarananların %9'unda, Sanchis 2019), aort diseksiyonlarının ve vasküler rüptürlerin (yırtılmaların)</strong> altında yatan düzenek olarak düşünülür; yukarıdaki veriler hücre ve hayvan deneylerinden gelir.</p></div> <figure class=\"my-6\"><a href=\"/images/nefroloji/adpkd-damar-endotel-duz-kas-anevrizma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/adpkd-damar-endotel-duz-kas-anevrizma.svg\" width=\"640\" height=\"446\" loading=\"lazy\" alt=\"ADPKD’de endotel akımı algılayamayıp daha az nitrik oksit üretir, düz kas basınca karşı kasılamaz; korumasız kalan duvarda anevrizma gelişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. ADPKD’de damar iki yerden zayıflar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "4. Vasküler Oksidatif Stres ve İnflamasyon",
