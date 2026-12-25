@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 346" width="640" height="346" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ağır hipomagnezeminin PTH salınımına ve doku yanıtına etkisi</title>
+<desc id="d">Üstte magnezyum normal: paratiroid hücresi PTH salar, kemik ve böbrek yanıt verir, kalsiyum yükselir. Altta ağır magnezyum eksikliği: PTH salınımı azalır ve dokunun PTH yanıtı bozulur; kalsiyum düşük kalır. Bu yüzden önce magnezyum düzeltilir, yoksa verilen kalsiyum kan düzeyini yükseltmez.</desc>
+<rect width="640" height="346" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Magnezyum düşükse PTH hem az salınır hem az işler</text>
+<text x="20" y="60" font-size="13" font-weight="800" fill="#064e3b">Magnezyum normal</text>
+<ellipse cx="90" cy="112" rx="66" ry="34" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+<text x="90" y="116" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">paratiroid</text>
+<circle cx="178" cy="100" r="6" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="196" cy="112" r="6" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="214" cy="100" r="6" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="232" cy="116" r="6" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="250" cy="104" r="6" fill="#7c3aed" stroke="none" stroke-width="1.5"/>
+<text x="214" y="142" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">PTH</text>
+<path d="M164 124 L268 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="276" y="87" width="164" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="288" y="107" font-size="12.5" font-weight="800" fill="#1e3a8a">Kemik ve böbrek</text><text x="288" y="126" font-size="11.5" fill="#1e3a8a">PTH’ye yanıt verir</text>
+<path d="M442 112 L472 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="478" y="96" width="142" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="490" y="116" font-size="12.5" font-weight="800" fill="#064e3b">Kalsiyum yükselir</text>
+<text x="20" y="176" font-size="13" font-weight="800" fill="#7f1d1d">Magnezyum ağır düşük</text>
+<ellipse cx="90" cy="228" rx="66" ry="34" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="90" y="232" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">paratiroid</text>
+<circle cx="206" cy="226" r="6" fill="#7c3aed" stroke="none" stroke-width="1.5"/>
+<text x="214" y="258" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">PTH az</text>
+<path d="M164 240 L268 240" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<rect x="276" y="203" width="164" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="288" y="223" font-size="12.5" font-weight="800" fill="#1e293b">Kemik ve böbrek</text><text x="288" y="242" font-size="11.5" fill="#1e293b">PTH’ye yanıtı bozuk</text>
+<path d="M442 228 L472 228" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<rect x="478" y="212" width="142" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="490" y="232" font-size="12.5" font-weight="800" fill="#7f1d1d">Kalsiyum düşük</text>
+<path d="M20 164 L620 164" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="282" width="600" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="302" font-size="12.5" font-weight="800" fill="#78350f">Önce magnezyum</text><text x="32" y="321" font-size="11.5" fill="#78350f">Magnezyum düzeltilmeden verilen kalsiyum kan düzeyini yükseltmez.</text>
+</svg>

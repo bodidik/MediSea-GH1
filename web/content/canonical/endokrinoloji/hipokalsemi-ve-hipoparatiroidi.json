@@ -1,7 +1,7 @@
 {
   "title": "Hipokalsemi ve Hipoparatiroidi",
   "meta": {
-    "updatedAt": "16 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Hipokalsemi", "PTH", "Tetani", "Chvostek", "Trousseau"],
     "parent": "kalsiyum-homeostazi-fizyoloji",
     "order": 3
@@ -13,11 +13,11 @@
     },
     {
       "heading": "Etiyoloji: PTH Eksikliği mi, Direnci mi?",
-      "html": "<p>Hipokalsemi, iyonize kalsiyumun düşmesiyle karakterizedir. Mekanizmalar şöyledir:</p><ul class=\"mb-4\"><li><strong>1. Hipoparatiroidi (Düşük PTH):</strong> <ul><li><strong>Postoperatif:</strong> En sık neden (Tiroidektomi/Paratiroidektomi sonrası hasar).</li><li><strong>Otoimmün:</strong> APS Tip 1'in parçası olarak.</li><li><strong>Hipomagnezemi:</strong> Şiddetli düşük Mg, hem PTH salınımını bozar hem de doku yanıtını azaltır.</li></ul></li><li><strong>2. İkincil Nedenler (Yüksek PTH):</strong> <ul><li>Vitamin D eksikliği (en yaygın).</li><li>Kronik Böbrek Hastalığı (Kalsitriol sentezlenemez).</li><li>Psödohipoparatiroidi (PTH direnci).</li></ul></li></ul>"
+      "html": "<p>Hipokalsemi, iyonize kalsiyumun düşmesiyle karakterizedir. Mekanizmalar şöyledir:</p><ul class=\"mb-4\"><li><strong>1. Hipoparatiroidi (Düşük PTH):</strong> <ul><li><strong>Postoperatif:</strong> En sık neden (Tiroidektomi/Paratiroidektomi sonrası hasar).</li><li><strong>Otoimmün:</strong> APS Tip 1'in parçası olarak.</li><li><strong>Hipomagnezemi:</strong> Şiddetli düşük Mg, hem PTH salınımını bozar hem de doku yanıtını azaltır.</li></ul></li><li><strong>2. İkincil Nedenler (Yüksek PTH):</strong> <ul><li>Vitamin D eksikliği (en yaygın).</li><li>Kronik Böbrek Hastalığı (Kalsitriol sentezlenemez).</li><li>Psödohipoparatiroidi (PTH direnci).</li></ul></li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/hipomagnezemi-pth-iki-kusur.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/hipomagnezemi-pth-iki-kusur.svg\" width=\"640\" height=\"346\" loading=\"lazy\" alt=\"Magnezyum ağır düşükken paratiroidden PTH az salınır ve kemikle böbrek PTH’ye az yanıt verir; kalsiyum ancak magnezyum düzelince yükselir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Magnezyum düşükse PTH hem az salınır hem az işler (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Klinik: Nöromüsküler İrritabilite",
-      "html": "<p>Düşük kalsiyum, sinir hücrelerinin eşik değerini düşürerek uyarılabilirliği artırır:</p><ul class=\"mb-4\"><li><strong>Paresteziler:</strong> El, ayak ve ağız çevresinde uyuşma (karıncalanma).</li><li><strong>Tetani:</strong> Kas spazmları.</li><li><strong>Kritik Bulgular:</strong> Laringospazm ve Jeneralize Nöbetler (Acil müdahale gerektirir).</li><li>⚠️ <em>Kardiyak:</em> EKG'de <strong>QT mesafesinde uzama</strong> (Torsades de Pointes riski).</li></ul>"
+      "html": "<p>Düşük kalsiyum, sinir hücrelerinin eşik değerini düşürerek uyarılabilirliği artırır:</p><ul class=\"mb-4\"><li><strong>Paresteziler:</strong> El, ayak ve ağız çevresinde uyuşma (karıncalanma).</li><li><strong>Tetani:</strong> Kas spazmları.</li><li><strong>Kritik Bulgular:</strong> Laringospazm ve Jeneralize Nöbetler (Acil müdahale gerektirir).</li><li>⚠️ <em>Kardiyak:</em> EKG'de <strong>QT mesafesinde uzama</strong> (Torsades de Pointes riski).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/hipokalsemi-sinir-esigi-qt.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/hipokalsemi-sinir-esigi-qt.svg\" width=\"640\" height=\"392\" loading=\"lazy\" alt=\"Düşük kalsiyumda uyarılma eşiği dinlenim düzeyine yaklaşır; aynı uyarı aksiyon potansiyeli başlatır. EKG’de QT uzar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Kalsiyum düşünce küçük uyarı bile siniri ateşler (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Fizik Muayene İpuçları: Klasik İşaretler",
