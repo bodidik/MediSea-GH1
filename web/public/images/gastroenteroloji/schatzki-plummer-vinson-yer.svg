@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 352" width="640" height="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Üst özofagusta web ve alt özofagusta Schatzki halkası</title>
+<desc id="d">Boyuna özofagus kesiti. Üst özofagusta yalnız mukoza ve submukozadan oluşan ince zar (web) Plummer-Vinson sendromunda görülür; demir eksikliği anemisi ve atrofik glossit eşlik eder, skuamöz hücreli kanser riski artar. Altta, skuamokolumnar bileşkede Schatzki halkası vardır; büyük lokma halkada aniden takılır ve aralıklı disfaji yapar.</desc>
+<rect width="640" height="352" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aynı ince zar, iki ayrı yer</text>
+<rect x="286" y="50" width="12" height="230" fill="#be185d"/><rect x="342" y="50" width="12" height="230" fill="#be185d"/><rect x="298" y="50" width="8" height="230" fill="#fbcfe8"/><rect x="334" y="50" width="8" height="230" fill="#fbcfe8"/>
+<path d="M286 280 C240 288 230 330 280 338 L372 338 C420 326 402 288 354 280 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<path d="M306 88 L326 94 L306 100 Z" fill="#ec4899" stroke="#9d174d" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M306 265 L315 270 L306 275 Z M334 265 L325 270 L334 275 Z" fill="#ec4899" stroke="#9d174d" stroke-width="1.2" stroke-linejoin="round"/>
+<ellipse cx="320" cy="247" rx="12" ry="17" fill="#92400e"/>
+<path d="M320 130 L320 216" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M314 270 L326 270" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="326" y="318" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">mide</text>
+<rect x="20" y="62" width="220" height="86" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="82" font-size="12.5" font-weight="800" fill="#4c1d95">Plummer-Vinson: üst web</text><text x="32" y="101" font-size="11.5" fill="#4c1d95">demir eksikliği anemisi</text><text x="32" y="119" font-size="11.5" fill="#4c1d95">atrofik glossit, disfaji</text><text x="32" y="137" font-size="11.5" fill="#4c1d95">skuamöz hücreli kanser riski ↑</text>
+<path d="M240 94 L304 94" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+<rect x="400" y="218" width="220" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="412" y="238" font-size="12.5" font-weight="800" fill="#78350f">Schatzki halkası: alt</text><text x="412" y="257" font-size="11.5" fill="#78350f">büyük et parçası aniden takılır</text><text x="412" y="275" font-size="11.5" fill="#78350f">aralıklı disfaji (biftek sendromu)</text>
+<path d="M400 262 L336 270" fill="none" stroke="#b45309" stroke-width="1.5"/>
+<rect x="400" y="62" width="220" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="412" y="82" font-size="12.5" font-weight="800" fill="#1e293b">Zarın yapısı</text><text x="412" y="101" font-size="11.5" fill="#1e293b">mukoza + submukoza</text><text x="412" y="119" font-size="11.5" fill="#1e293b">kas tabakası katılmaz</text>
+<path d="M400 90 L340 90" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="20" y="262" font-size="11.5" font-weight="800" fill="#4c1d95">skuamokolumnar bileşke</text>
+<path d="M168 264 L294 270" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3"/>
+</svg>
