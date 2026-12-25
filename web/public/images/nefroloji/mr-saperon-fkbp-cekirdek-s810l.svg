@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Mineralokortikoid reseptörünün şaperonlu bekleyişi, aldosteron, spironolakton ve S810L mutasyonunda progesteron</title>
+<desc id="d">Üç sıra. Aldosteron, Hsp90 ve FKBP51 ile bekleyen reseptöre bağlanınca FKBP51 ayrılır, reseptör çekirdeğe gider ve gen okunur. Spironolakton bağlanınca bu değişim engellenir, ko-represörler çekilir ve gen okunmaz. S810L mutasyonunda reseptör biçimi değişmiştir; normalde antagonist olan progesteron güçlü agonist gibi davranır ve gebelikte hipertansiyon şiddetlenir.</desc>
+<rect width="640" height="380" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Aynı kilit: kim açar, kim tutar?</text>
+<rect x="24" y="68" width="112" height="28" rx="8" fill="#1e3a8a"/><text x="80" y="86" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">aldosteron</text>
+<path d="M136 82 L170 82" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="178" y="64" width="62" height="36" rx="10" fill="#2563eb"/>
+<text x="209" y="86" font-size="11.5" font-weight="800" text-anchor="middle" fill="#fff">MR</text>
+<rect x="180" y="103" width="58" height="17" rx="6" fill="#cbd5e1" stroke="#64748b"/>
+<text x="209" y="116" font-size="11" text-anchor="middle" fill="#1e293b">Hsp90</text>
+<path d="M244 82 L424 82" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="496" cy="86" rx="66" ry="32" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="496" y="82" font-size="11" text-anchor="middle" fill="#1e293b">çekirdek</text>
+<text x="496" y="98" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">gen okunur</text>
+<rect x="262" y="52" width="58" height="18" rx="6" fill="#fcd34d" stroke="#b45309"/>
+<text x="291" y="65" font-size="11" text-anchor="middle" fill="#1e293b">FKBP51</text>
+<text x="334" y="104" font-size="11.5" text-anchor="middle" fill="#1e293b">FKBP51 ayrılır, MR göç eder</text>
+<path d="M20 132 L620 132" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="24" y="156" width="112" height="28" rx="8" fill="#1e293b"/><text x="80" y="174" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">spironolakton</text>
+<path d="M136 170 L170 170" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="178" y="152" width="62" height="36" rx="10" fill="#2563eb"/>
+<text x="209" y="174" font-size="11.5" font-weight="800" text-anchor="middle" fill="#fff">MR</text>
+<rect x="180" y="191" width="58" height="17" rx="6" fill="#cbd5e1" stroke="#64748b"/>
+<text x="209" y="204" font-size="11" text-anchor="middle" fill="#1e293b">Hsp90</text>
+<path d="M244 170 L404 170" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<ellipse cx="496" cy="174" rx="66" ry="32" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="496" y="170" font-size="11" text-anchor="middle" fill="#1e293b">çekirdek</text>
+<text x="496" y="186" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">gen susar</text>
+<rect x="248" y="184" width="58" height="18" rx="6" fill="#fcd34d" stroke="#b45309"/>
+<text x="277" y="197" font-size="11" text-anchor="middle" fill="#1e293b">FKBP51</text>
+<text x="328" y="160" font-size="11.5" text-anchor="middle" fill="#1e293b">değişim engellenir</text>
+<text x="366" y="197" font-size="11" text-anchor="middle" fill="#1e293b">ko-represör</text>
+<path d="M20 220 L620 220" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="24" y="244" width="112" height="28" rx="8" fill="#78350f"/><text x="80" y="262" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">progesteron</text>
+<path d="M136 258 L170 258" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="178" y="240" width="62" height="36" rx="10" fill="#db2777"/>
+<text x="209" y="262" font-size="11.5" font-weight="800" text-anchor="middle" fill="#fff">S810L</text>
+<rect x="180" y="279" width="58" height="17" rx="6" fill="#cbd5e1" stroke="#64748b"/>
+<text x="209" y="292" font-size="11" text-anchor="middle" fill="#1e293b">Hsp90</text>
+<path d="M244 258 L424 258" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="496" cy="262" rx="66" ry="32" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="496" y="258" font-size="11" text-anchor="middle" fill="#1e293b">çekirdek</text>
+<text x="496" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">gen okunur</text>
+<text x="334" y="248" font-size="11.5" font-weight="800" text-anchor="middle" fill="#831843">antagonist → agonist</text>
+<text x="334" y="282" font-size="11.5" text-anchor="middle" fill="#1e293b">gebelikte progesteron artar</text>
+<rect x="20" y="316" width="600" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="336" font-size="12.5" font-weight="800" fill="#7f1d1d">S810L: gebelikte şiddetlenen hipertansiyon</text><text x="32" y="355" font-size="11.5" fill="#7f1d1d">Reseptör yanlış hormona yanıt verir.</text>
+</svg>
