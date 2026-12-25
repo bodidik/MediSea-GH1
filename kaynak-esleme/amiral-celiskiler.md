@@ -232,6 +232,7 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 | Karbapenem dirençli K. pneumoniae | 2017'de CDC'ye gönderilen 4440 CRE (UpToDate) | Woodworth 2018: 4442 CRE | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Lipid tedavisi (dört yerde) | IMPROVE-IT: 6 yılda mutlak %2 azalma (ACC/AHA) | Cannon 2015: 7. yılda %32,7 ve %34,7, fark 2,0 puan; 6 yıl ortanca izlem süresi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Lipid tedavisi | Pelakarsen ayda 80 mg ile Lp(a) %80 düştü (Williams) | Tsimikas 2020: %80 düşüş haftada 20 mg ile; ayda bir tek doz değil. Cümle “haftada 20 mg (ayda toplam 80 mg)” oldu | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| AML | Azasitidin tek başına 6,5 → 10,4 ay (bir cümlede anlamlılık yazmıyordu) | Dombret 2015: HR 0,85; p=0,10, anlamlı değil | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Polikistik böbrek hastalığı tedavisi | TEMPO 3:4: 1157 hasta (UpToDate) | Torres 2012: 1445 hasta randomize edildi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 | Polikistik böbrek hastalığı tedavisi | Everolimus çalışması: 431 hasta (UpToDate) | Walz 2010: 433 hasta randomize edildi | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
 
