@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 364" width="640" height="364" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Midostaurin ve gilteritinibin AML seyrindeki yeri</title>
+<desc id="d">Zaman çizgisi tanıdan nükse. Tanıda FLT3 mutasyonu bulunan hastaya 7+3 verilir; midostaurin aynı siklusun 8–21. günlerinde günde iki kez 50 mg eklenir, konsolidasyonda sürer ve idamede kullanılabilir. Nükste ya da dirençte gilteritinib tek ilaç olarak günde bir kez 120 mg verilir. Altta direnç: midostaurinde FLT3 N676 mutasyonu, gilteritinibde NRAS gibi yan yol mutasyonları.</desc>
+<rect width="640" height="364" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İki FLT3 ilacı, hastalığın iki ayrı zamanı</text>
+<path d="M20 166 L622 166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="150" width="70" height="32" rx="8" fill="#1e293b"/><text x="55" y="170" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">tanı</text>
+<rect x="404" y="150" width="70" height="32" rx="8" fill="#7f1d1d"/><text x="439" y="170" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">nüks</text>
+<rect x="102" y="78" width="72" height="28" rx="8" fill="#1e293b"/><text x="138" y="96" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">7+3</text>
+<text x="102" y="122" font-size="11" fill="#1e293b">gün 1–7</text>
+<rect x="180" y="78" width="112" height="28" rx="8" fill="#1e3a8a"/><text x="236" y="96" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">midostaurin</text>
+<text x="180" y="122" font-size="11" fill="#1e293b">gün 8–21</text>
+<rect x="298" y="78" width="92" height="28" rx="8" fill="#1e3a8a"/><text x="344" y="96" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">idame</text>
+<text x="298" y="122" font-size="11" fill="#1e293b">1 yıla kadar</text>
+<path d="M102 132 L390 132" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="246" y="148" font-size="11" text-anchor="middle" fill="#1e293b">indüksiyon, konsolidasyon, idame</text>
+<rect x="484" y="78" width="130" height="28" rx="8" fill="#4c1d95"/><text x="549" y="96" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">gilteritinib</text>
+<text x="484" y="122" font-size="11" fill="#1e293b">her gün, tek ilaç</text>
+<text x="102" y="64" font-size="11.5" font-weight="800" fill="#1e3a8a">Yeni tanı: kemoterapiyle birlikte</text>
+<text x="484" y="64" font-size="11.5" font-weight="800" fill="#4c1d95">Nüks ya da direnç</text>
+<rect x="20" y="200" width="290" height="86" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="220" font-size="12.5" font-weight="800" fill="#1e3a8a">Midostaurin: geniş hedefli</text><text x="32" y="239" font-size="11.5" fill="#1e3a8a">FLT3 yanında KIT gibi kinazlar</text><text x="32" y="257" font-size="11.5" fill="#1e3a8a">günde 2 × 50 mg</text><text x="32" y="275" font-size="11.5" fill="#1e3a8a">sağkalım 75 / 26 ay (RATIFY)</text>
+<rect x="330" y="200" width="290" height="86" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="342" y="220" font-size="12.5" font-weight="800" fill="#4c1d95">Gilteritinib: FLT3’e seçici</text><text x="342" y="239" font-size="11.5" fill="#4c1d95">günde 1 × 120 mg</text><text x="342" y="257" font-size="11.5" fill="#4c1d95">sağkalım 9,3 / 5,6 ay (ADMIRAL)</text><text x="342" y="275" font-size="11.5" fill="#4c1d95">diferansiyasyon sendromu, QT uzaması</text>
+<rect x="20" y="300" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="320" font-size="12.5" font-weight="800" fill="#7f1d1d">Direnç hedefte</text><text x="32" y="339" font-size="11.5" fill="#7f1d1d">FLT3 N676 mutasyonu</text>
+<rect x="330" y="300" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="320" font-size="12.5" font-weight="800" fill="#7f1d1d">Direnç yan yolda</text><text x="342" y="339" font-size="11.5" fill="#7f1d1d">NRAS gibi sinyal mutasyonları</text>
+</svg>
