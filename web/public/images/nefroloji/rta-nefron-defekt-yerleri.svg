@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" width="640" height="356" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Tip 1, tip 2 ve tip 4 renal tübüler asidozun nefrondaki yeri</title>
+<desc id="d">Nefron çizilidir. Tip 2’de proksimal tübülde NHE3 ya da NBCe1 bozuktur, bikarbonat geri emilemez ve idrara kaçar; distal asitleştirme korunur, potasyum düşüktür. Tip 1’de toplayıcı kanalın tip A interkalat hücresinde H-ATPaz ya da kAE1 bozuktur, idrar pH’sı 5,5’in altına inemez, potasyum düşüktür, taş ve nefrokalsinozis gelişir. Tip 4’te aldosteron eksik ya da etkisizdir; distal sodyum emilimi bozulur, lümen negatifliği kalkar, hidrojen ve potasyum atılamaz, potasyum yüksektir.</desc>
+<rect width="640" height="356" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Renal tübüler asidozun üç tipi nefronda nerede?</text>
+<circle cx="60" cy="90" r="22" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<text x="60" y="130" font-size="11.5" text-anchor="middle" fill="#1e293b">glomerül</text>
+<path d="M82 90 L112 90 q12 -26 24 0 q12 26 24 0 q12 -26 24 0 L214 90" fill="none" stroke="#d97706" stroke-width="9"/>
+<path d="M214 90 L214 170 q14 26 28 0 L242 90 L300 90" fill="none" stroke="#94a3b8" stroke-width="7"/>
+<path d="M300 90 L400 90" fill="none" stroke="#7c3aed" stroke-width="9"/>
+<path d="M400 86 L400 196" fill="none" stroke="#2563eb" stroke-width="11"/>
+<text x="148" y="62" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">proksimal tübül</text>
+<text x="228" y="212" font-size="11.5" text-anchor="middle" fill="#1e293b">Henle kulpu</text>
+<text x="340" y="72" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">distal nefron</text>
+<text x="412" y="190" font-size="11.5" font-weight="800" fill="#1e3a8a">toplayıcı kanal</text>
+<rect x="120" y="112" width="60" height="24" rx="8" fill="#78350f"/><text x="150" y="128" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">Tip 2</text>
+<rect x="318" y="108" width="60" height="24" rx="8" fill="#4c1d95"/><text x="348" y="124" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">Tip 4</text>
+<rect x="414" y="108" width="60" height="24" rx="8" fill="#1e3a8a"/><text x="444" y="124" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">Tip 1</text>
+<path d="M400 196 L400 216" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="236" width="190" height="104" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="256" font-size="12.5" font-weight="800" fill="#78350f">Tip 2 (proksimal)</text><text x="32" y="275" font-size="11.5" fill="#78350f">NHE3 / NBCe1 bozuk</text><text x="32" y="293" font-size="11.5" fill="#78350f">HCO₃⁻ idrara kaçar</text><text x="32" y="311" font-size="11.5" fill="#78350f">idrar pH &lt; 5,5 olabilir</text><text x="32" y="329" font-size="11.5" font-weight="800" fill="#78350f">K⁺ ↓</text>
+<rect x="225" y="236" width="190" height="104" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="237" y="256" font-size="12.5" font-weight="800" fill="#4c1d95">Tip 4</text><text x="237" y="275" font-size="11.5" fill="#4c1d95">aldosteron yok / etkisiz</text><text x="237" y="293" font-size="11.5" fill="#4c1d95">lümen negatifliği kalkar</text><text x="237" y="311" font-size="11.5" fill="#4c1d95">H⁺ ve K⁺ atılamaz</text><text x="237" y="329" font-size="11.5" font-weight="800" fill="#4c1d95">K⁺ ↑</text>
+<rect x="430" y="236" width="190" height="104" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="442" y="256" font-size="12.5" font-weight="800" fill="#1e3a8a">Tip 1 (distal)</text><text x="442" y="275" font-size="11.5" fill="#1e3a8a">H⁺-ATPaz / kAE1 bozuk</text><text x="442" y="293" font-size="11.5" fill="#1e3a8a">idrar pH asla &lt; 5,5 olmaz</text><text x="442" y="311" font-size="11.5" fill="#1e3a8a">taş, nefrokalsinozis</text><text x="442" y="329" font-size="11.5" font-weight="800" fill="#1e3a8a">K⁺ ↓</text>
+</svg>

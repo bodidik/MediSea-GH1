@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" width="640" height="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Normal, yüksek anyon açıklı ve hiperkloremik asidozda anyon sütunları</title>
+<desc id="d">Üç çift sütun vardır; her çiftte solda sodyum 140, sağda anyonlar bulunur. Normalde klorür 106, bikarbonat 24, anyon açığı 10’dur. Yüksek anyon açıklı asidozda bikarbonat 10’a iner, yerini ölçülmeyen asit anyonu doldurur ve açık 24 olur, klorür değişmez. Normal anyon açıklı asidozda bikarbonat 10’a iner, yerini klorür doldurur, klorür 120 olur ve açık 10’da kalır. Değerler örnektir.</desc>
+<rect width="640" height="386" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Bikarbonat azalınca yerini hangi anyon doldurur?</text>
+<text x="115" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Normal</text>
+<rect x="34" y="72" width="70" height="210" fill="#e2e8f0" stroke="#475569"/>
+<text x="69" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Na⁺</text>
+<text x="69" y="192" font-size="11.5" text-anchor="middle" fill="#1e293b">140</text>
+<rect x="112" y="72" width="84" height="15" fill="#fca5a5" stroke="#475569"/>
+<text x="154" y="83.5" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">AG 10</text>
+<rect x="112" y="87" width="84" height="36" fill="#bfdbfe" stroke="#475569"/>
+<text x="154" y="109" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">HCO₃⁻ 24</text>
+<rect x="112" y="123" width="84" height="159" fill="#bbf7d0" stroke="#475569"/>
+<text x="154" y="206.5" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">Cl⁻ 106</text>
+<text x="320" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Yüksek anyon açıklı</text>
+<rect x="239" y="72" width="70" height="210" fill="#e2e8f0" stroke="#475569"/>
+<text x="274" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Na⁺</text>
+<text x="274" y="192" font-size="11.5" text-anchor="middle" fill="#1e293b">140</text>
+<rect x="317" y="72" width="84" height="36" fill="#fca5a5" stroke="#475569"/>
+<text x="359" y="94" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">AG 24</text>
+<rect x="317" y="108" width="84" height="15" fill="#bfdbfe" stroke="#475569"/>
+<text x="359" y="119.5" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">HCO₃⁻ 10</text>
+<rect x="317" y="123" width="84" height="159" fill="#bbf7d0" stroke="#475569"/>
+<text x="359" y="206.5" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">Cl⁻ 106</text>
+<text x="525" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Normal anyon açıklı</text>
+<rect x="444" y="72" width="70" height="210" fill="#e2e8f0" stroke="#475569"/>
+<text x="479" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Na⁺</text>
+<text x="479" y="192" font-size="11.5" text-anchor="middle" fill="#1e293b">140</text>
+<rect x="522" y="72" width="84" height="15" fill="#fca5a5" stroke="#475569"/>
+<text x="564" y="83.5" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">AG 10</text>
+<rect x="522" y="87" width="84" height="15" fill="#bfdbfe" stroke="#475569"/>
+<text x="564" y="98.5" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">HCO₃⁻ 10</text>
+<rect x="522" y="102" width="84" height="180" fill="#bbf7d0" stroke="#475569"/>
+<text x="564" y="196" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">Cl⁻ 120</text>
+<rect x="20" y="300" width="190" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="320" font-size="12.5" font-weight="800" fill="#064e3b">Denge</text><text x="32" y="339" font-size="11.5" fill="#064e3b">AG = Na⁺ − (Cl⁻ + HCO₃⁻)</text>
+<rect x="225" y="300" width="190" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="237" y="320" font-size="12.5" font-weight="800" fill="#7f1d1d">Asit anyonu birikir</text><text x="237" y="339" font-size="11.5" fill="#7f1d1d">laktat, ketoasit, üremi…</text>
+<rect x="430" y="300" width="190" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="442" y="320" font-size="12.5" font-weight="800" fill="#7f1d1d">Klorür tutulur</text><text x="442" y="339" font-size="11.5" fill="#7f1d1d">ishal, renal tübüler asidoz</text>
+<text x="20" y="372" font-size="11.5" fill="#475569">Değerler mEq/L, örnektir. Hipoalbüminemi anyon açığını olduğundan düşük gösterir.</text>
+</svg>
