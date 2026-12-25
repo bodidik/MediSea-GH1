@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 324" width="640" height="324" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Tip A ve tip B interkalat hücrelerde taşıyıcıların ters yerleşimi</title>
+<desc id="d">İki hücre yan yana, her birinde solda lümen, sağda kan. Tip A: apikal H-ATPaz ve H/K-ATPaz lümene hidrojen atar, bazolateral kAE1 kana bikarbonat verir; asidoz ve hipokalemi bu hücreleri artırır. Tip B: apikal pendrin klor karşılığı lümene bikarbonat atar, bazolateral H-ATPaz kana hidrojen verir; metabolik alkalozda pendrin aktivitesi artar.</desc>
+<rect width="640" height="324" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tip A asit, tip B bikarbonat salgılar</text>
+<text x="165" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Tip A: asit salgılar</text>
+<rect x="20" y="72" width="70" height="170" fill="#fefce8"/><rect x="240" y="72" width="70" height="170" fill="#fee2e2"/>
+<rect x="90" y="72" width="150" height="170" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="2"/>
+<text x="55" y="90" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">lümen</text>
+<text x="275" y="90" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kan</text>
+<rect x="72" y="109" width="96" height="26" rx="8" fill="#7f1d1d"/><text x="120" y="126" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">H⁺-ATPaz</text>
+<path d="M72 122 L50 122" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="38" y="126" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">H⁺</text>
+<rect x="72" y="149" width="96" height="26" rx="8" fill="#7f1d1d"/><text x="120" y="166" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">H⁺/K⁺-ATPaz</text>
+<path d="M72 162 L50 162" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="38" y="166" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">H⁺</text>
+<rect x="170" y="189" width="80" height="26" rx="8" fill="#064e3b"/><text x="210" y="206" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">kAE1</text>
+<path d="M250 202 L270 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="290" y="206" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">HCO₃⁻</text>
+<text x="475" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Tip B: bikarbonat salgılar</text>
+<rect x="330" y="72" width="70" height="170" fill="#fefce8"/><rect x="550" y="72" width="70" height="170" fill="#fee2e2"/>
+<rect x="400" y="72" width="150" height="170" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="365" y="90" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">lümen</text>
+<text x="585" y="90" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kan</text>
+<rect x="382" y="129" width="96" height="26" rx="8" fill="#1e3a8a"/><text x="430" y="146" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">pendrin</text>
+<path d="M382 142 L360 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="356" y="130" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">HCO₃⁻</text>
+<rect x="480" y="179" width="80" height="26" rx="8" fill="#064e3b"/><text x="520" y="196" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">H⁺-ATPaz</text>
+<path d="M560 192 L580 192" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="600" y="196" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">H⁺</text>
+<rect x="20" y="258" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="278" font-size="12.5" font-weight="800" fill="#7f1d1d">Asidoz ve hipokalemi</text><text x="32" y="297" font-size="11.5" fill="#7f1d1d">tip A hücrelerin çoğalmasını artırır</text>
+<rect x="330" y="258" width="290" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="278" font-size="12.5" font-weight="800" fill="#1e3a8a">Metabolik alkaloz</text><text x="342" y="297" font-size="11.5" fill="#1e3a8a">pendrin aktivitesi ↑, baz atılır</text>
+</svg>
