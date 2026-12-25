@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 328" width="640" height="328" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Proksimal tübülde glikoliz, gliserol-3-fosfat ve FGF-23 geri bildirimi</title>
+<desc id="d">Proksimal tübül hücresine daha çok fosfor girince glikoliz hızlanır ve gliserol-3-fosfat artar. Gliserol-3-fosfat kanla kemiğe gider ve FGF-23 yapımını uyarır. FGF-23 böbreğe döner ve fosfor girişini azaltır.</desc>
+<rect width="640" height="328" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Böbrek fosforu tadar, kemiğe haber verir</text>
+<path transform="translate(90 130) scale(1.4)" d="M10 -52 C48 -52 60 -22 60 0 C60 22 48 52 10 52 C-12 52 -16 32 -4 16 C2 8 2 -8 -4 -16 C-16 -32 -12 -52 10 -52 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2"/>
+<text x="110" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">proksimal tübül hücresi</text>
+<rect x="190" y="56" width="180" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="202" y="76" font-size="12.5" font-weight="800" fill="#1e3a8a">Fosfor girişi ↑</text><text x="202" y="95" font-size="11.5" fill="#1e3a8a">NaPi taşıyıcıları</text>
+<path d="M280 106 L280 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="190" y="126" width="180" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="202" y="146" font-size="12.5" font-weight="800" fill="#78350f">Glikoliz hızlanır</text><text x="202" y="165" font-size="11.5" fill="#78350f">hız sınırlayan: fosfor</text>
+<path d="M280 176 L280 194" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="190" y="196" width="180" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="202" y="216" font-size="12.5" font-weight="800" fill="#4c1d95">G-3-P ↑</text><text x="202" y="235" font-size="11.5" fill="#4c1d95">gliserol-3-fosfat</text>
+<path d="M370 221 L522 168" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="462" y="218" font-size="11.5" text-anchor="middle" fill="#1e293b">kanla kemiğe</text>
+<path d="M486 118 C470 104 492 86 506 98 C514 80 540 92 532 110 L560 176 C578 170 588 194 570 202 C572 220 546 222 544 204 L510 134 C500 138 488 132 486 118 Z" fill="#fefce8" stroke="#a16207" stroke-width="2"/>
+<text x="570" y="120" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">osteosit</text>
+<path d="M484 100 L376 80" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="440" y="70" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">FGF-23 ↑</text>
+<rect x="20" y="262" width="600" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="282" font-size="12.5" font-weight="800" fill="#064e3b">Negatif geri bildirim</text><text x="32" y="301" font-size="11.5" fill="#064e3b">böbrek içeri giren fosforu ölçer, kemik FGF-23 ile girişi yavaşlatır</text>
+</svg>

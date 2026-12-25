@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 382" width="640" height="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Proksimal tübülde PTH ve FGF-23’ün NHERF1 üzerinden NaPi-IIa/c’yi azaltması</title>
+<desc id="d">Proksimal tübül hücresinde fosfor apikal NaPi-IIa ve NaPi-IIc ile girer, bazolateral XPR1 ile kana çıkar. Kan tarafında PTH, PTH1R üzerinden PKA ve PKC’yi; FGF-23, FGFR1c ve alfa-Klotho üzerinden ERK1/2’yi etkinleştirir. İkisi de NHERF1’i fosforiller; taşıyıcı iskeleden ayrılır, klatrinle içeri alınır ve lizozomda yıkılır. Fosfor idrarla atılır.</desc>
+<rect width="640" height="382" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İki hormon, tek hedef: NaPi zardan çekilir</text>
+<rect x="20" y="50" width="110" height="250" fill="#fefce8"/>
+<rect x="510" y="50" width="110" height="250" fill="#fee2e2"/>
+<rect x="130" y="50" width="380" height="250" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="75" y="68" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">idrar (lümen)</text>
+<text x="565" y="68" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kan</text>
+<rect x="98" y="86" width="92" height="28" rx="8" fill="#1e3a8a"/><text x="144" y="104" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">NaPi-IIa/c</text>
+<path d="M60 100 L96 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="44" y="104" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Pi</text>
+<path d="M192 100 L470 100" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="466" y="86" width="84" height="28" rx="8" fill="#064e3b"/><text x="508" y="104" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">XPR1</text>
+<path d="M552 100 L584 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="600" y="104" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Pi</text>
+<rect x="150" y="132" width="82" height="26" rx="8" fill="#4c1d95"/><text x="191" y="149" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">NHERF1</text>
+<path d="M172 114 L172 132" fill="none" stroke="#4c1d95" stroke-width="3"/>
+<text x="240" y="150" font-size="11.5" fill="#1e293b">iskele, taşıyıcıyı zarda tutar</text>
+<rect x="464" y="176" width="92" height="26" rx="8" fill="#78350f"/><text x="510" y="193" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">PTH1R</text>
+<text x="590" y="193" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">PTH</text>
+<rect x="464" y="240" width="92" height="34" rx="8" fill="#7f1d1d"/><text x="510" y="261" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">FGFR1c</text>
+<text x="590" y="261" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">FGF-23</text>
+<text x="560" y="284" font-size="11" fill="#1e293b">+ α-Klotho</text>
+<path d="M464 189 L392 200" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M464 257 L392 226" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="396" y="180" font-size="11.5" font-weight="800" fill="#78350f">PKA, PKC</text>
+<text x="398" y="266" font-size="11.5" font-weight="800" fill="#7f1d1d">ERK1/2</text>
+<rect x="262" y="196" width="128" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="274" y="216" font-size="12.5" font-weight="800" fill="#4c1d95">NHERF1-P</text><text x="274" y="235" font-size="11.5" fill="#4c1d95">iskele bırakır</text>
+<path d="M262 214 L192 214 L192 160" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="170" cy="250" r="17" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="158" y="244" width="24" height="12" rx="5" fill="#1e3a8a"/>
+<path d="M140 118 L140 240" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M190 252 L232 262" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="236" y="278" font-size="11.5" font-weight="800" fill="#7f1d1d">lizozom: yıkım</text>
+<rect x="20" y="316" width="600" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="336" font-size="12.5" font-weight="800" fill="#78350f">Sonuç: fosfatüri</text><text x="32" y="355" font-size="11.5" fill="#78350f">zarda taşıyıcı azalır → fosfor geri emilemez → idrarla atılır</text>
+</svg>
