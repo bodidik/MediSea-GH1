@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Miyeloid ve lenfoid seride akut ve kronik lösemilerin olgunlaşma basamağı</title>
+<desc id="d">Kök hücreden iki seri çıkar. Her seride soldan sağa olgunlaşma ilerler. Miyeloid seride olgunlaşmamış blast birikirse akut miyeloid lösemi, olgun görünümlü hücre birikirse kronik miyeloid lösemi oluşur. Lenfoid seride blast birikirse akut lenfoblastik lösemi, olgun görünümlü hücre birikirse kronik lenfositik lösemi oluşur. Akut lösemide blast oranı genellikle yüzde 20 ve üstüdür, seyir haftalar-aylardır; kronik lösemide birikim yavaştır, seyir yıllardır.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Dört ana lösemi: hangi seri, hangi olgunluk basamağı?</text>
+<circle cx="56" cy="180" r="26" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="56" y="184" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">kök</text>
+<text x="56" y="222" font-size="11.5" text-anchor="middle" fill="#1e293b">hücre</text>
+<path d="M80 168 L150 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M80 192 L150 248" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="240" y="74" font-size="11.5" font-weight="800" fill="#b91c1c">miyeloid seri</text>
+<circle cx="180" cy="108" r="15" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<circle cx="214" cy="110" r="15" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<circle cx="198" cy="88" r="15" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<path d="M240 100 L472 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="356" y="90" font-size="11.5" text-anchor="middle" fill="#475569">olgunlaşma</text>
+<circle cx="490" cy="98" r="10" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<circle cx="512" cy="112" r="10" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<circle cx="510" cy="86" r="10" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="140" y="134" width="200" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="152" y="154" font-size="12.5" font-weight="800" fill="#7f1d1d">AML: duraklama burada</text><text x="152" y="173" font-size="11.5" fill="#7f1d1d">blast birikir</text>
+<rect x="400" y="134" width="220" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="412" y="154" font-size="12.5" font-weight="800" fill="#7f1d1d">KML: birikim burada</text><text x="412" y="173" font-size="11.5" fill="#7f1d1d">olgun görünümlü hücre birikir</text>
+<text x="240" y="226" font-size="11.5" font-weight="800" fill="#1d4ed8">lenfoid seri</text>
+<circle cx="180" cy="260" r="15" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="214" cy="262" r="15" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="198" cy="240" r="15" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M240 252 L472 252" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="356" y="242" font-size="11.5" text-anchor="middle" fill="#475569">olgunlaşma</text>
+<circle cx="490" cy="250" r="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="512" cy="264" r="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="510" cy="238" r="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="140" y="286" width="200" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="152" y="306" font-size="12.5" font-weight="800" fill="#1e3a8a">ALL: duraklama burada</text><text x="152" y="325" font-size="11.5" fill="#1e3a8a">blast birikir</text>
+<rect x="400" y="286" width="220" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="412" y="306" font-size="12.5" font-weight="800" fill="#1e3a8a">KLL: birikim burada</text><text x="412" y="325" font-size="11.5" fill="#1e3a8a">olgun görünümlü hücre birikir</text>
+<rect x="20" y="356" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="376" font-size="12.5" font-weight="800" fill="#7f1d1d">Akut: olgunlaşmamış öncül</text><text x="32" y="395" font-size="11.5" fill="#7f1d1d">blast genellikle ≥ %20</text><text x="32" y="413" font-size="11.5" fill="#7f1d1d">tedavisiz haftalar-aylar içinde ölümcül</text>
+<rect x="330" y="356" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="376" font-size="12.5" font-weight="800" fill="#064e3b">Kronik: kısmen olgun hücre</text><text x="342" y="395" font-size="11.5" fill="#064e3b">yavaş ama sürekli birikim</text><text x="342" y="413" font-size="11.5" fill="#064e3b">yıllar süren sinsi seyir</text>
+</svg>
