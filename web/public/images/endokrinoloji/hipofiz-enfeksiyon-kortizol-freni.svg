@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 408" width="640" height="408" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Enfeksiyonda sitokin, HPA aksı ve kortizol yanıtı: sağlam aks ve ACTH eksikliği</title>
+<desc id="d">Solda sağlam aks: enfeksiyonda salınan IL-1, IL-6 ve TNF-alfa hipotalamus ve hipofizi uyarır, ACTH ve kortizol artar; kortizol aşırı sitokin yanıtını frenler, kan basıncı ve glukoz korunur. Sağda hipofiz yetmezliği: sitokinler yine artar ama ACTH ve kortizol yükselemez; fren yoktur, dirençli hipotansiyon, şok ve hipoglisemi gelişir. Bu yüzden ateşli enfeksiyonda glukokortikoid dozu 2–3 katına çıkarılır.</desc>
+<rect width="640" height="408" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Enfeksiyonda kortizol freni devreye giremez</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Sağlam aks</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Hipofiz yetmezliği</text>
+<path d="M320 48 L320 250" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="80" y="72" width="190" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="92" y="92" font-size="12.5" font-weight="800" fill="#78350f">Enfeksiyon</text><text x="92" y="111" font-size="11.5" fill="#78350f">IL-1, IL-6, TNF-α ↑</text>
+<path d="M175 122 L175 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="80" y="144" width="190" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="92" y="164" font-size="12.5" font-weight="800" fill="#1e3a8a">Hipotalamus → hipofiz</text><text x="92" y="183" font-size="11.5" fill="#1e3a8a">ACTH ↑</text>
+<path d="M175 194 L175 214" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="80" y="216" width="190" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="92" y="236" font-size="12.5" font-weight="800" fill="#064e3b">Kortizol ↑</text>
+<rect x="390" y="72" width="190" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="402" y="92" font-size="12.5" font-weight="800" fill="#78350f">Enfeksiyon</text><text x="402" y="111" font-size="11.5" fill="#78350f">IL-1, IL-6, TNF-α ↑</text>
+<path d="M485 122 L485 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="390" y="144" width="190" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="402" y="164" font-size="12.5" font-weight="800" fill="#1e293b">Hipotalamus → hipofiz</text><text x="402" y="183" font-size="11.5" fill="#1e293b">ACTH salınamaz</text>
+<path d="M485 194 L485 214" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<rect x="390" y="216" width="190" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="402" y="236" font-size="12.5" font-weight="800" fill="#7f1d1d">Kortizol artamaz</text>
+<path d="M80 232 L44 232 L44 97" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M44 97 L76 97" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="20" y="250" font-size="11.5" fill="#7f1d1d">sitokini</text>
+<text x="20" y="266" font-size="11.5" fill="#7f1d1d">frenler</text>
+<path d="M477 196 L493 212 M493 196 L477 212" stroke="#dc2626" stroke-width="4"/>
+<path d="M175 248 L175 276" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M485 248 L485 276" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="280" width="290" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="300" font-size="12.5" font-weight="800" fill="#064e3b">Kan basıncı ve glukoz korunur</text>
+<rect x="330" y="280" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="300" font-size="12.5" font-weight="800" fill="#7f1d1d">Adrenal kriz</text><text x="342" y="319" font-size="11.5" fill="#7f1d1d">dirençli hipotansiyon, şok, hipoglisemi</text>
+<rect x="20" y="344" width="600" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="364" font-size="12.5" font-weight="800" fill="#1e3a8a">Hasta gün kuralı</text><text x="32" y="383" font-size="11.5" fill="#1e3a8a">Ateşli enfeksiyonda idame glukokortikoid dozu hemen 2–3 katına çıkarılır.</text>
+</svg>
