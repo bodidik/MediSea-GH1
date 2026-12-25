@@ -1,7 +1,7 @@
 {
   "title": "HHG Aksı ve Steroidogenez Fizyolojisi",
   "meta": {
-    "updatedAt": "16 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Reprodüktif", "GnRH", "Steroidogenez", "LH", "FSH"],
     "parent": "reproduktif-endokrinoloji-ana",
     "order": 1
@@ -13,11 +13,11 @@
     },
     {
       "heading": "Hipotalamo-Hipofizer-Gonadal (HHG) Aks",
-      "html": "<p>Üreme fonksiyonlarının kontrolü, üç seviyeli bir hiyerarşiye dayanır:</p><ul class=\"mb-4\"><li><strong>GnRH (Gonadotropin Salgılatıcı Hormon):</strong> Hipotalamustan <strong>pulsatil</strong> olarak salınır. Sürekli (non-pulsatil) salınım, reseptörleri down-regüle ederek aksı susturur.</li><li><strong>LH ve FSH:</strong> Ön hipofizden salınır. LH esas olarak steroidogenezi (hormon üretimi), FSH ise gametogenezi (sperm/yumurta gelişimi) uyarır.</li><li><strong>İnhibinler:</strong> Gonadlardan salınarak selektif olarak FSH'ı baskılar.</li></ul>"
+      "html": "<p>Üreme fonksiyonlarının kontrolü, üç seviyeli bir hiyerarşiye dayanır:</p><ul class=\"mb-4\"><li><strong>GnRH (Gonadotropin Salgılatıcı Hormon):</strong> Hipotalamustan <strong>pulsatil</strong> olarak salınır. Sürekli (non-pulsatil) salınım, reseptörleri down-regüle ederek aksı susturur.</li><li><strong>LH ve FSH:</strong> Ön hipofizden salınır. LH esas olarak steroidogenezi (hormon üretimi), FSH ise gametogenezi (sperm/yumurta gelişimi) uyarır.</li><li><strong>İnhibinler:</strong> Gonadlardan salınarak selektif olarak FSH'ı baskılar.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/gnrh-puls-surekli-lh-fsh.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/gnrh-puls-surekli-lh-fsh.svg\" width=\"640\" height=\"348\" loading=\"lazy\" alt=\"Hipotalamustan aralıklı gelen GnRH, LH ve FSH salınımını sürdürür; sürekli GnRH reseptörü azaltıp aksı susturur. İnhibin yalnız FSH’yi baskılar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. GnRH aralıklı gelirse uyarır, sürekli gelirse susturur (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Steroidogenez: Kolesterolden Hormona",
-      "html": "<p>Tüm seks steroidlerinin ham maddesi kolesteroldür. En kritik adım, kolesterolün mitokondriye <strong>StAR</strong> proteini aracılığıyla taşınmasıdır.</p><ul class=\"mb-4\"><li><strong>İki Hücre-İki Gonadotropin Teorisi (Over):</strong> <ul><li><em>Techa Hücresi:</em> LH uyarısıyla kolesterolden <strong>Androstenedion</strong> üretir.</li><li><em>Granüloza Hücresi:</em> FSH uyarısıyla androjeni <strong>Aromatizasyon</strong> yoluyla Östradiol'e (E2) dönüştürür.</li></ul></li></ul>"
+      "html": "<p>Tüm seks steroidlerinin ham maddesi kolesteroldür. En kritik adım, kolesterolün mitokondriye <strong>StAR</strong> proteini aracılığıyla taşınmasıdır.</p><ul class=\"mb-4\"><li><strong>İki Hücre-İki Gonadotropin Teorisi (Over):</strong> <ul><li><em>Techa Hücresi:</em> LH uyarısıyla kolesterolden <strong>Androstenedion</strong> üretir.</li><li><em>Granüloza Hücresi:</em> FSH uyarısıyla androjeni <strong>Aromatizasyon</strong> yoluyla Östradiol'e (E2) dönüştürür.</li></ul></li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/over-iki-hucre-iki-gonadotropin.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/over-iki-hucre-iki-gonadotropin.svg\" width=\"640\" height=\"322\" loading=\"lazy\" alt=\"LH ile uyarılan teka hücresi kolesterolden androstenedion yapar; FSH ile uyarılan granüloza hücresi aromatazla bunu östradiole çevirir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Teka hammaddeyi yapar, granüloza östrojene çevirir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Klinik İnci: SHBG ve Serbest Hormon",

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 322" width="640" height="322" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Overde iki hücre-iki gonadotropin kuramı</title>
+<desc id="d">Solda teka hücresi: LH uyarır. Kolesterol StAR proteiniyle mitokondriye taşınır; bu en kritik adımdır. Hücre androstenedion yapar. Androstenedion komşu granüloza hücresine geçer. Sağda granüloza hücresi: FSH uyarır; aromataz androjeni östradiole çevirir.</desc>
+<rect width="640" height="322" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Teka hammaddeyi yapar, granüloza östrojene çevirir</text>
+<rect x="20" y="84" width="320" height="160" rx="24" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="390" y="84" width="230" height="160" rx="24" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<rect x="120" y="46" width="70" height="26" rx="8" fill="#1e3a8a"/><text x="155" y="63" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">LH</text>
+<path d="M155 72 L155 92" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="470" y="46" width="70" height="26" rx="8" fill="#064e3b"/><text x="505" y="63" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">FSH</text>
+<path d="M505 72 L505 92" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="36" y="112" font-size="13" font-weight="800" fill="#1e3a8a">Teka hücresi</text>
+<text x="530" y="112" font-size="13" font-weight="800" fill="#064e3b">Granüloza</text>
+<circle cx="62" cy="170" r="32" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+<text x="62" y="174" font-size="11" text-anchor="middle" fill="#1e293b">kolesterol</text>
+<path d="M96 170 L124 170" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="110" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">StAR</text>
+<ellipse cx="164" cy="170" rx="36" ry="24" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<path d="M138 170 C146 154 152 186 160 170 C168 154 174 186 190 168" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="164" y="212" font-size="11.5" text-anchor="middle" fill="#78350f">mitokondri</text>
+<path d="M202 170 L226 170" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="230" y="154" width="104" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="242" y="174" font-size="12.5" font-weight="800" fill="#7f1d1d">Androjen</text>
+<text x="282" y="206" font-size="11.5" text-anchor="middle" fill="#7f1d1d">androstenedion</text>
+<path d="M336 170 L404 170" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="365" y="160" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">geçer</text>
+<rect x="408" y="154" width="86" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="420" y="174" font-size="12.5" font-weight="800" fill="#7f1d1d">Androjen</text>
+<path d="M496 170 L526 170" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="530" y="154" width="80" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="542" y="174" font-size="12.5" font-weight="800" fill="#064e3b">Östradiol</text>
+<text x="505" y="212" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">aromataz</text>
+<path d="M505 200 L511 178" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="258" width="290" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="278" font-size="12.5" font-weight="800" fill="#78350f">Hız sınırlayan adım</text><text x="32" y="297" font-size="11.5" fill="#78350f">kolesterolün mitokondriye taşınması</text>
+<rect x="330" y="258" width="290" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="342" y="278" font-size="12.5" font-weight="800" fill="#1e293b">Ortak hammadde</text><text x="342" y="297" font-size="11.5" fill="#1e293b">tüm seks steroidleri kolesterolden yapılır</text>
+</svg>

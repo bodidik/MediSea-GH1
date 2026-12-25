@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 348" width="640" height="348" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Hipotalamus-hipofiz-gonad aksı ve GnRH salınım biçiminin etkisi</title>
+<desc id="d">Solda aks: hipotalamus GnRH salar, ön hipofiz LH ve FSH salar, gonad yanıt verir. LH steroid yapımını, FSH gamet gelişimini uyarır; gonaddan salınan inhibin yalnız FSH’yi baskılar. Sağda iki eğri: GnRH atımlar hâlinde gelirse LH ve FSH salınımı sürer; sürekli gelirse reseptör azalır ve LH ile FSH düşer. Eğriler şematiktir.</desc>
+<rect width="640" height="348" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">GnRH aralıklı gelirse uyarır, sürekli gelirse susturur</text>
+<rect x="60" y="50" width="200" height="32" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="72" y="70" font-size="12.5" font-weight="800" fill="#4c1d95">Hipotalamus</text>
+<path d="M160 82 L160 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="170" y="98" font-size="11.5" font-weight="800" fill="#4c1d95">GnRH</text>
+<rect x="60" y="108" width="200" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="72" y="128" font-size="12.5" font-weight="800" fill="#78350f">Ön hipofiz</text>
+<path d="M110 140 L110 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M210 140 L210 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="82" y="164" font-size="11.5" font-weight="800" fill="#1e3a8a">LH</text>
+<text x="220" y="164" font-size="11.5" font-weight="800" fill="#064e3b">FSH</text>
+<rect x="20" y="180" width="140" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="200" font-size="12.5" font-weight="800" fill="#1e3a8a">Hormon yapımı</text><text x="32" y="219" font-size="11.5" fill="#1e3a8a">steroidogenez</text>
+<rect x="170" y="180" width="124" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="182" y="200" font-size="12.5" font-weight="800" fill="#064e3b">Gamet gelişimi</text><text x="182" y="219" font-size="11.5" fill="#064e3b">sperm, yumurta</text>
+<text x="160" y="252" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">gonad</text>
+<path d="M250 230 L250 246 L310 246 L310 124" fill="none" stroke="#dc2626" stroke-width="2"/>
+<path d="M310 124 L264 124" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="196" y="270" font-size="11.5" fill="#7f1d1d">inhibin: yalnız FSH’yi baskılar</text>
+<path d="M330 48 L330 270" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="348" y="64" font-size="13" font-weight="800" fill="#064e3b">Atımlı GnRH</text>
+<path d="M350 74 L350 142 L540 142" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M352 138 L362 138 L370 92 L384 138 L406 138 L414 92 L428 138 L450 138 L458 92 L472 138 L494 138 L502 92 L516 138 L536 138" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M352 118 C390 110 410 122 440 114 C480 108 510 120 536 114" fill="none" stroke="#d97706" stroke-width="2.5"/>
+<text x="548" y="104" font-size="11.5" font-weight="800" fill="#4c1d95">GnRH</text>
+<text x="548" y="122" font-size="11.5" font-weight="800" fill="#78350f">LH, FSH</text>
+<text x="348" y="176" font-size="13" font-weight="800" fill="#7f1d1d">Sürekli GnRH</text>
+<path d="M350 186 L350 254 L540 254" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M352 212 L536 212" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<path d="M352 226 C400 226 410 248 536 249" fill="none" stroke="#d97706" stroke-width="2.5"/>
+<text x="548" y="216" font-size="11.5" font-weight="800" fill="#4c1d95">GnRH</text>
+<text x="548" y="250" font-size="11.5" font-weight="800" fill="#78350f">LH, FSH ↓</text>
+<rect x="20" y="284" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="304" font-size="12.5" font-weight="800" fill="#1e293b">Neden susar?</text><text x="32" y="323" font-size="11.5" fill="#1e293b">Sürekli uyarı hipofizdeki GnRH reseptörünü azaltır.</text>
+</svg>
