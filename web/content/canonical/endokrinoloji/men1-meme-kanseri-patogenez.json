@@ -3,6 +3,18 @@
   "meta": {
     "kaynaklar": [
       {
+        "ad": "Dreijerink KM, Mulder KW, Winkler GS, et al. Menin links estrogen receptor activation to histone H3K4 trimethylation. Cancer Res 2006;66(9):4929–4935",
+        "yil": 2006,
+        "url": "https://doi.org/10.1158/0008-5472.CAN-05-4461",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dreijerink KMA, Groner AC, Vos ESM, et al. Enhancer-Mediated Oncogenic Function of the Menin Tumor Suppressor in Breast Cancer. Cell Rep 2017;18(10):2359–2372",
+        "yil": 2017,
+        "url": "https://doi.org/10.1016/j.celrep.2017.02.025",
+        "tur": "makale"
+      },
+      {
         "ad": "Scarpa A, Chang DK, Nones K, et al. Whole-genome landscape of pancreatic neuroendocrine tumours. Nature 2017;543(7643):65–71",
         "yil": 2017,
         "url": "https://doi.org/10.1038/nature21063",
@@ -10,7 +22,7 @@
       }
     ],
     "kaynakca": "men1",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Endokrinoloji", "MEN1", "Meme Kanseri", "LOH", "Menin", "Östrojen Reseptörü", "Epigenetik", "Two-Hit"],
     "parent": "men1-meme-kanseri-tarama",
     "order": 1
@@ -18,7 +30,7 @@
   "sections": [
     {
       "heading": "Tümör Supresör Olarak MEN1: &quot;Two-Hit&quot; Patogenezi ve LOH",
-      "html": "<p>MEN1 geni, Knudson'un çift darbe hipoteziyle tam uyumlu klasik bir tümör supresör gendir. Meme karsinogenezinde şu adımlar izlenir:</p><ol class=\"mb-4\"><li><strong>Germline Mutasyon (1. Darbe):</strong> Hastalar doğumda bir adet inaktif germline MEN1 allelini taşır.</li><li><strong>Somatik Mutasyon/Delesyon (2. Darbe):</strong> Meme epitelyal hücrelerinde somatik bir mutasyon, delesyon veya kromozomal kayıp, sağlam vahşi tip allelin de kaybına yol açar.</li><li><strong>Heterozigotluk Kaybı (LOH):</strong> MEN1 hastalarından elde edilen meme kanseri doku örneklerinde <strong>11q13 lokusunda yüksek oranlı LOH</strong> gösterilmiştir. Bu biallelic inaktivasyon, menin proteininin tümör baskılayıcı fonksiyonunu tamamen ortadan kaldırarak klonal proliferasyonu ve neoplastik dönüşümü tetikler.</li></ol><p class=\"text-sm text-slate-500 dark:text-slate-400\"><em>Not: Menin-ER-α etkileşiminin biyokimyasal detayları ve ER+ versus üçlü negatif fenotiplerin moleküler ayrımı kaynak dışı bilgilerdir; klinik kararlar için bağımsız doğrulama önerilir.</em></p>"
+      "html": "<p>MEN1 geni, Knudson'un çift darbe hipoteziyle tam uyumlu klasik bir tümör supresör gendir. Meme karsinogenezinde şu adımlar izlenir:</p><ol class=\"mb-4\"><li><strong>Germline Mutasyon (1. Darbe):</strong> Hastalar doğumda bir adet inaktif germline MEN1 allelini taşır.</li><li><strong>Somatik Mutasyon/Delesyon (2. Darbe):</strong> Meme epitelyal hücrelerinde somatik bir mutasyon, delesyon veya kromozomal kayıp, sağlam vahşi tip allelin de kaybına yol açar.</li><li><strong>Heterozigotluk Kaybı (LOH):</strong> MEN1 hastalarından elde edilen meme kanseri doku örneklerinde <strong>11q13 lokusunda yüksek oranlı LOH</strong> gösterilmiştir. Bu biallelic inaktivasyon, menin proteininin tümör baskılayıcı fonksiyonunu tamamen ortadan kaldırarak klonal proliferasyonu ve neoplastik dönüşümü tetikler.</li></ol><p class=\"text-sm text-slate-500 dark:text-slate-400\"><em>Not: Menin-ER-α etkileşiminin biyokimyasal detayları ve ER+ versus üçlü negatif fenotiplerin moleküler ayrımı kaynak dışı bilgilerdir; klinik kararlar için bağımsız doğrulama önerilir.</em></p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/men1-meme-iki-darbe-menin-er.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/men1-meme-iki-darbe-menin-er.svg\" width=\"640\" height=\"474\" loading=\"lazy\" alt=\"MEN1 genindeki iki darbe menini yok eder, p21 ve p27 freni kalkar. Menin normal meme hücresinde frendir, ER+ kanser hücresinde ise çoğalmayı destekler.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Menin kaybı memede: iki darbe ve östrojen yolu (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Menin ve Östrojen Reseptör-Alfa (ER-α) Etkileşimi",

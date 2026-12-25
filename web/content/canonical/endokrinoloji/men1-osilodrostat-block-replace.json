@@ -1,8 +1,16 @@
 {
   "title": "MEN1'de Osilodrostat: Block-and-Replace Protokolü ve Klinik Avantajları",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Dormoy A, Haissaguerre M, Vitellius G, et al. Efficacy and Safety of Osilodrostat in Paraneoplastic Cushing Syndrome: A Real-World Multicenter Study in France. J Clin Endocrinol Metab 2023;108(6):1475–1487",
+        "yil": 2023,
+        "url": "https://doi.org/10.1210/clinem/dgac691",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "men1",
-    "updatedAt": "10 Ağu 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Endokrinoloji", "MEN1", "Cushing", "Osilodrostat", "Steroidogenez", "Block-and-Replace"],
     "parent": "men1-ektopik-cushing-sendromu",
     "order": 2
@@ -18,7 +26,7 @@
     },
     {
       "heading": "2. Block-and-Replace Protokolü",
-      "html": "<p>Tanısal belirsizliğin sürdüğü ve hiperkortizolizmin hayati risk taşıdığı akut dönemde uygulanır:</p><ul class=\"mb-4\"><li><strong>Blokaj:</strong> Yüksek doz osilodrostat (örn. 60 mg/gün) ile endojen kortizol üretimi tamamen baskılanır.</li><li><strong>Replasman:</strong> Eş zamanlı <strong>hidrokortizon replasmanı</strong> başlanarak akut adrenal yetmezlik (hipokortizolizm krizi) riski tamamen ortadan kaldırılır.</li></ul><p>Bu strateji, hastayı kortizol fazlalığından korurken güvenli bir hormonal denge sağlar.</p>"
+      "html": "<p>Tanısal belirsizliğin sürdüğü ve hiperkortizolizmin hayati risk taşıdığı akut dönemde uygulanır:</p><ul class=\"mb-4\"><li><strong>Blokaj:</strong> Yüksek doz osilodrostat (örn. 60 mg/gün) ile endojen kortizol üretimi tamamen baskılanır.</li><li><strong>Replasman:</strong> Eş zamanlı <strong>hidrokortizon replasmanı</strong> başlanarak akut adrenal yetmezlik (hipokortizolizm krizi) riski tamamen ortadan kaldırılır.</li></ul><p>Bu strateji, hastayı kortizol fazlalığından korurken güvenli bir hormonal denge sağlar.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/osilodrostat-blokla-yerine-koy.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/osilodrostat-blokla-yerine-koy.svg\" width=\"640\" height=\"466\" loading=\"lazy\" alt=\"Osilodrostat 11β-hidroksilazı kapatır, kortizol dışarıdan hidrokortizonla verilir. Gerisinde DOC birikir, potasyum düşer; adrenal yetmezlik riski azalır ama bitmez.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Blokla ve yerine koy: kortizolü ilaç kapatır, sen verirsin (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "3. Hayati Komplikasyonların Hızla Düzeltilmesi",

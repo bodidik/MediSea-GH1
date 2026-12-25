@@ -1,7 +1,21 @@
 {
   "title": "Candidozyma auris: Deri Dekolonizasyonu ve Yük Azaltma Stratejileri",
   "meta": {
-    "updatedAt": "10 May 2026",
+    "kaynaklar": [
+      {
+        "ad": "Huang X, Hurabielle C, Drummond RA, et al. Murine model of colonization with fungal pathogen Candida auris to explore skin tropism, host risk factors and therapeutic strategies. Cell Host Microbe 2021;29(2):210–221.e6",
+        "yil": 2021,
+        "url": "https://doi.org/10.1016/j.chom.2020.12.002",
+        "tur": "makale"
+      },
+      {
+        "ad": "Johnson CJ, Eix EF, Lam BC, et al. Augmenting the Activity of Chlorhexidine for Decolonization of Candida auris from Porcine skin. J Fungi (Basel) 2021;7(10):804",
+        "yil": 2021,
+        "url": "https://doi.org/10.3390/jof7100804",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "26 Ara 2026",
     "tags": ["Enfeksiyon Kontrolü", "C. auris Dekolonizasyon", "CHG", "Oktenidin", "Salgın Yönetimi"],
     "parent": "candidozyma-auris-nozokomiyal-persistans",
     "order": 2
@@ -9,7 +23,7 @@
   "sections": [
     {
       "heading": "🚨 1. Dekolonizasyon Zorluğu: \"Skin Load Reduction\" Stratejisi",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">C. auris dekolonizasyonu (tamamen ortadan kaldırma), patojenin kıl folikülleri ve yağ bezlerinin derinlerine yerleşmesi nedeniyle günümüzde imkansıza yakındır. Standart antiseptikler bu anatomik sığınaklara penetre olamaz.</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-1 flex items-center gap-2\">Klinik Hedef Değişikliği</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">Uluslararası rehberler (örn. CDC), kalıcı eliminasyonun sağlanamadığını ve hızlı rekolonizasyon geliştiğini belirterek; hedefin tam dekolonizasyondan ziyade <strong>\"deri yükünün azaltılması (skin load reduction)\"</strong> olması gerektiğini vurgulamaktadır.</p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">C. auris dekolonizasyonu (tamamen ortadan kaldırma), patojenin kıl folikülleri ve yağ bezlerinin derinlerine yerleşmesi nedeniyle günümüzde imkansıza yakındır. Standart antiseptikler bu anatomik sığınaklara penetre olamaz.</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-1 flex items-center gap-2\">Klinik Hedef Değişikliği</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">Uluslararası rehberler (örn. CDC), kalıcı eliminasyonun sağlanamadığını ve hızlı rekolonizasyon geliştiğini belirterek; hedefin tam dekolonizasyondan ziyade <strong>\"deri yükünün azaltılması (skin load reduction)\"</strong> olması gerektiğini vurgulamaktadır.</p></div><figure class=\"my-6\"><a href=\"/images/enfeksiyon/c-auris-deri-derin-yerlesim-chg.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/c-auris-deri-derin-yerlesim-chg.svg\" width=\"640\" height=\"466\" loading=\"lazy\" alt=\"C. auris kıl folikülü ve yağ bezinde saklanır. Klorheksidin yüzeydeki mayayı azaltır, derindekiler yeniden yayılır; bu yüzden hedef yükü azaltmaktır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. C. auris derinde saklanır: hedef yükü azaltmak (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🧼 2. Klorheksidin Glukonat (CHG) Uygulama Protokolü",
