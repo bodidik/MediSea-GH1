@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" width="640" height="368" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Endobronşiyal valfin inspiryum ve ekspiryumda davranışı ve kollateral ventilasyonun etkisi</title>
+<desc id="d">Üç panel. İnspiryumda valf kapanır, hedef loba hava giremez. Ekspiryumda valf açılır, hava ve mukus çıkar; kalan hava kapillerden emilir ve lob söner. Üçüncü panelde interlobar fissür eksiktir: komşu lobdan kollateral hava girer ve atelektazi gelişmez. Bu yüzden fissür bütünlüğünün yüzde 90’ın üzerinde olması ve kollateral ventilasyon bulunmaması aranır.</desc>
+<rect width="640" height="368" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Valf havayı tek yöne bırakır; fissür açıksa iş görmez</text>
+<text x="115" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">1 İnspiryum</text>
+<rect x="104" y="70" width="22" height="66" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="320" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">2 Ekspiryum</text>
+<rect x="309" y="70" width="22" height="66" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="525" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Fissür eksikse</text>
+<rect x="514" y="70" width="22" height="66" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<path d="M53 140 C75 124 155 124 177 140 L185 212 C145 224 85 224 45 212 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M258 166 C280 150 360 150 382 166 L390 212 C350 224 290 224 250 212 Z" fill="#7dd3fc" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M463 140 C485 124 565 124 587 140 L595 212 C555 224 495 224 455 212 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M104 104 L115 118 L126 104" fill="none" stroke="#dc2626" stroke-width="4"/>
+<path d="M115 118 L115 112" fill="none" stroke="#dc2626" stroke-width="4"/>
+<path d="M115 74 L115 98" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#o)"/>
+<text x="134" y="100" font-size="11.5" font-weight="800" fill="#7f1d1d">valf kapalı</text>
+<text x="115" y="184" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">hedef lob</text>
+<path d="M309 118 L314 104 M331 118 L326 104" fill="none" stroke="#059669" stroke-width="4"/>
+<path d="M320 166 L320 76" fill="none" stroke="#0369a1" stroke-width="2" marker-end="url(#o)"/>
+<text x="340" y="100" font-size="11.5" font-weight="800" fill="#064e3b">valf açık</text>
+<text x="320" y="196" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">lob söner</text>
+<path d="M514 104 L525 118 L536 104" fill="none" stroke="#dc2626" stroke-width="4"/>
+<path d="M455 216 C495 228 555 228 595 216 L600 262 C560 274 490 274 450 262 Z" fill="#ddd6fe" stroke="#6d28d9" stroke-width="2" stroke-linejoin="round"/>
+<path d="M505 222 L545 222" fill="none" stroke="#ddd6fe" stroke-width="7"/>
+<path d="M525 252 L525 190" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<text x="544" y="100" font-size="11.5" font-weight="800" fill="#7f1d1d">valf kapalı</text>
+<text x="538" y="192" font-size="11.5" font-weight="800" fill="#7f1d1d">yan hava</text>
+<text x="484" y="254" font-size="11" text-anchor="middle" fill="#4c1d95">komşu lob</text>
+<rect x="20" y="284" width="190" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="304" font-size="12.5" font-weight="800" fill="#1e3a8a">İçeri hava yok</text><text x="32" y="323" font-size="11.5" fill="#1e3a8a">yeni hava hapsolmaz</text>
+<rect x="225" y="284" width="190" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="237" y="304" font-size="12.5" font-weight="800" fill="#064e3b">Atelektazi</text><text x="237" y="323" font-size="11.5" fill="#064e3b">kalan havayı kapiller emer</text>
+<rect x="430" y="284" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="442" y="304" font-size="12.5" font-weight="800" fill="#7f1d1d">Lob sönmez</text><text x="442" y="323" font-size="11.5" fill="#7f1d1d">fissür &gt; %90 tam ve CV(–)</text><text x="442" y="341" font-size="11.5" fill="#7f1d1d">olan hasta seçilir</text>
+</svg>
