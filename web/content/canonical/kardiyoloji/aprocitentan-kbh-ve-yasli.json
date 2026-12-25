@@ -3,13 +3,25 @@
   "meta": {
     "kaynaklar": [
       {
+        "ad": "Agarwal R, Rossignol P, Romero A, et al. Patiromer versus placebo to enable spironolactone use in patients with resistant hypertension and chronic kidney disease (AMBER): a phase 2, randomised, double-blind, placebo-controlled trial. Lancet 2019;394(10208):1540–1550",
+        "yil": 2019,
+        "url": "https://doi.org/10.1016/S0140-6736(19)32135-X",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rossignol P, Clozel M, Dreier RF, et al. Aprocitentan in Patients With Chronic Kidney Disease and Resistant Hypertension. Hypertension 2026;83(2):e25563",
+        "yil": 2026,
+        "url": "https://doi.org/10.1161/HYPERTENSIONAHA.125.25563",
+        "tur": "makale"
+      },
+      {
         "ad": "Schlaich MP, Bellet M, Weber MA, et al. Dual endothelin antagonist aprocitentan for resistant hypertension (PRECISION): a multicentre, blinded, randomised, parallel-group, phase 3 trial. Lancet 2022;400(10367):1927–1937",
         "yil": 2022,
         "url": "https://doi.org/10.1016/S0140-6736(22)02034-7",
         "tur": "makale"
       }
     ],
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Kardiyoloji", "Nefroloji", "Aprocitentan", "KBH", "Kalp Yetmezliği", "Diüretik", "İleri Okuma"],
     "parent": "aprocitentan-direncli-hipertansiyon",
     "order": 1
@@ -17,7 +29,7 @@
   "sections": [
     {
       "heading": "🔬 Neden En Çok KBH ve Yaşlılar Fayda Görüyor?",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">PRECISION çalışması, aprocitentanın &ge;75 yaş ve Evre 3-4 KBH hastalarında genel popülasyondan daha güçlü bir kan basıncı düşüşü sağladığını kanıtlamıştır. Bunun temel patofizyolojik nedenleri şunlardır:</p><div class=\"space-y-4 mb-4\"><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1 flex items-center gap-2\">1. Hiperkalemi Riski Olmayan 4. Basamak</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Evre 3-4 KBH'da (eGFR &lt; 30-45) klasik 4. basamak ajanı <strong>spironolakton kontrendikedir</strong> (hiperkalemi riski). Aprocitentan serum potasyumunu artırmaz, hemodinamiği bozmaz, bu nedenle bu popülasyonda ideal bir alternatiftir.</p></div><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-1 flex items-center gap-2\">2. Artmış Endotelin-1'in (ET-1) Bloke Edilmesi</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">İleri yaş, KBH ve diyabette <strong>ET-1 üretimi ve aktivitesi fizyolojik olarak artmıştır.</strong> RAAS blokerlerinin etkisiz kaldığı bu hiperaktif ET-1 durumunu dual bloke etmek daha dramatik bir kan basıncı düşüşü sağlar.</p></div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-1\">3. Nefroprotektif ve Antiproteinürik Etki</h4><p class=\"text-[11px] text-amber-800 leading-relaxed\">Sadece kan basıncını düşürmekle kalmaz; makroalbüminürisi olanlarda albümin/kreatinin oranını (UACR) <strong>%28-31 azaltır.</strong> ET-1 blokajı inflamasyon ve fibrozisi azaltarak KBH progresyonunu yavaşlatır.</p></div></div><figure class=\"my-6\"><a href=\"/images/kardiyoloji/aprocitentan-eta-etb-kbh.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/kardiyoloji/aprocitentan-eta-etb-kbh.svg\" width=\"640\" height=\"466\" loading=\"lazy\" alt=\"Aprocitentan endotelin-1’in ETA ve ETB reseptörlerini kapatıp damarı gevşetir, albüminüriyi azaltır; karşılığında ödem yapar ve hemoglobini düşürür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Aprocitentan: damar gevşer, ama su tutulur (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">PRECISION’ın KBH’li 147 hastasında 4. haftada ofis sistolik basıncı 12,5 mg ile 13,5, 25 mg ile 16,6, plaseboyla 4,4 mmHg düştü (Rossignol 2026). Plaseboya göre fark, tüm hastalardaki 3,8 mmHg’den (Schlaich 2022) büyüktür; ancak bu, sonradan yapılmış bir alt grup analizidir, kanıt değil işarettir. &ge;75 yaşta etkinin daha büyük olduğunu destekleyen bir yayın bu sayfanın kaynaklarında yoktur. Olası nedenler:</p><div class=\"space-y-4 mb-4\"><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1 flex items-center gap-2\">1. Hiperkalemi Riski Olmayan 4. Basamak</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Evre 3-4 KBH'da (eGFR &lt; 30-45) klasik 4. basamak ajanı <strong>spironolaktonu hiperkalemi sınırlar</strong>; kesin engel değildir: eGFR 25–45 olan hastaların patiromerle %86’sı, plaseboyla %66’sı 12. haftada ilacı sürdürebilmiştir (Agarwal 2019). Aprocitentan KBH’li hastada potasyumu ve eGFR’yi değiştirmemiştir (Rossignol 2026); hiperkalemi spironolaktona izin vermiyorsa seçenektir.</p></div><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-1 flex items-center gap-2\">2. Artmış Endotelin-1'in (ET-1) Bloke Edilmesi</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">İleri yaş, KBH ve diyabette <strong>ET-1 üretimi ve aktivitesi fizyolojik olarak artmıştır.</strong> RAAS blokerlerinin etkisiz kaldığı bu hiperaktif ET-1 durumunu dual bloke etmek daha dramatik bir kan basıncı düşüşü sağlar.</p></div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-1\">3. Nefroprotektif ve Antiproteinürik Etki</h4><p class=\"text-[11px] text-amber-800 leading-relaxed\">Sadece kan basıncını düşürmekle kalmaz; KBH’lilerde albümin/kreatinin oranını (UACR) 4. haftada <strong>12,5 mg ile %47, 25 mg ile %60</strong> azaltmıştır; plaseboda %2 (Rossignol 2026). Tüm hastalarda düşüş yaklaşık %30’dur. KBH ilerlemesini yavaşlattığı henüz gösterilmemiştir.</p></div></div><figure class=\"my-6\"><a href=\"/images/kardiyoloji/aprocitentan-eta-etb-kbh.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/kardiyoloji/aprocitentan-eta-etb-kbh.svg\" width=\"640\" height=\"466\" loading=\"lazy\" alt=\"Aprocitentan endotelin-1’in ETA ve ETB reseptörlerini kapatıp damarı gevşetir, albüminüriyi azaltır; karşılığında ödem yapar ve hemoglobini düşürür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Aprocitentan: damar gevşer, ama su tutulur (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🚨 Kontrendikasyonlar ve Kaçınılması Gerekenler",

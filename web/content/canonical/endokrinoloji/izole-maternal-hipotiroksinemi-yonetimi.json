@@ -7,10 +7,16 @@
         "yil": 2017,
         "url": "https://doi.org/10.1056/NEJMoa1606205",
         "tur": "makale"
+      },
+      {
+        "ad": "Lazarus JH, Bestwick JP, Channon S, et al. Antenatal thyroid screening and childhood cognitive function. N Engl J Med 2012;366(6):493–501",
+        "yil": 2012,
+        "url": "https://doi.org/10.1056/NEJMoa1106104",
+        "tur": "makale"
       }
     ],
     "kaynakca": "gebelik-tiroid",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Endokrinoloji", "Kadın Doğum", "Hipotiroksinemi", "İyot", "Levotiroksin", "İleri Okuma"],
     "parent": "gebelikte-hipotiroidizm-yonetimi",
     "order": 2
@@ -22,7 +28,7 @@
     },
     {
       "heading": "📊 2. Bilimsel Gerekçeler (Neden LT4 Önerilmez?)",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bu kararın temelinde, LT4 tedavisinin gebelik komplikasyonlarını azalttığına veya çocuktaki nörogelişimsel fonksiyonları iyileştirdiğine dair literatürde <strong>yeterli kanıt bulunmaması</strong> yatmaktadır.</p><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><strong class=\"text-[11px] text-slate-800 uppercase block mb-2\">Nörobilişsel ve Obstetrik Sonuçlara Etkisizlik</strong><p class=\"text-[11px] text-slate-700 leading-relaxed mb-2\">Kapsamlı randomize kontrollü çalışmalarda, LT4 tedavisi (13.-16. haftalarda başlanan) alan ve almayan annelerin çocukları kıyaslandığında; çocukların <strong>zeka (IQ) skorlarında, nörogelişimsel süreçlerinde veya davranışsal sonuçlarında anlamlı bir farklılık saptanmamıştır.</strong></p><p class=\"text-[11px] text-slate-700 leading-relaxed\">Buna ek olarak levotiroksin tedavisinin <strong>erken doğum, preeklampsi, gestasyonel hipertansiyon veya düşük oranları</strong> gibi anne ve fetüse ait diğer obstetrik komplikasyonların sıklığında belirgin bir iyileşme sağlamadığı kanıtlanmıştır.</p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bu kararın temelinde, LT4 tedavisinin gebelik komplikasyonlarını azalttığına veya çocuktaki nörogelişimsel fonksiyonları iyileştirdiğine dair literatürde <strong>yeterli kanıt bulunmaması</strong> yatmaktadır.</p><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><strong class=\"text-[11px] text-slate-800 uppercase block mb-2\">Nörobilişsel ve Obstetrik Sonuçlara Etkisizlik</strong><p class=\"text-[11px] text-slate-700 leading-relaxed mb-2\">Kapsamlı randomize kontrollü çalışmalarda, LT4 tedavisi (ortalama 18. haftada başlanan, Casey 2017; ortanca 13. haftada başlanan, Lazarus 2012) alan ve almayan annelerin çocukları kıyaslandığında; çocukların <strong>zeka (IQ) skorlarında, nörogelişimsel süreçlerinde veya davranışsal sonuçlarında anlamlı bir farklılık saptanmamıştır.</strong></p><p class=\"text-[11px] text-slate-700 leading-relaxed\">Buna ek olarak levotiroksin tedavisinin <strong>erken doğum, preeklampsi, gestasyonel hipertansiyon veya düşük oranları</strong> gibi anne ve fetüse ait diğer obstetrik komplikasyonların sıklığında anlamlı bir fark yaratmamıştır (Casey 2017). İki çalışmada da tedavi ilk üç aydan sonra başlamıştır; daha erken başlamanın sonucu bu çalışmalardan çıkarılamaz.</p></div>"
     },
     {
       "heading": "💊 3. Klinik Yönetim Stratejisi: İyot ve Takip",

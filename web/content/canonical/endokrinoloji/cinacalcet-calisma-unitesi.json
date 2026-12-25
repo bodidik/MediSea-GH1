@@ -9,6 +9,12 @@
         "tur": "makale"
       },
       {
+        "ad": "Moe SM, Abdalla S, Chertow GM, et al. Effects of Cinacalcet on Fracture Events in Patients Receiving Hemodialysis: The EVOLVE Trial. J Am Soc Nephrol 2015;26(6):1466–1475",
+        "yil": 2015,
+        "url": "https://doi.org/10.1681/ASN.2014040414",
+        "tur": "makale"
+      },
+      {
         "ad": "Parfrey PS, Drüeke TB, Block GA, et al. The Effects of Cinacalcet in Older and Younger Patients on Hemodialysis: The Evaluation of Cinacalcet HCl Therapy to Lower Cardiovascular Events (EVOLVE) Trial. Clin J Am Soc Nephrol 2015;10(5):791–799",
         "yil": 2015,
         "url": "https://doi.org/10.2215/CJN.07730814",
@@ -16,7 +22,7 @@
       }
     ],
     "kaynakca": "hiperparatiroidi",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Farmakoloji", "Endokrinoloji", "Cinacalcet", "Kalsimimetik", "Hiperparatiroidi", "EVOLVE"],
     "parent": "kbh-dvitamini-ve-kalsimimetikler",
     "order": 1
@@ -40,7 +46,7 @@
     },
     {
       "heading": "5. Spot Bilgi: EVOLVE Çalışması",
-      "html": "<div class=\"bg-slate-900 border border-slate-700 p-5 rounded-2xl shadow-xl text-white mb-4\"><h4 class=\"font-black text-emerald-400 text-[12px] uppercase tracking-widest mb-3 flex items-center gap-2\">📊 EVOLVE Çalışması Paradoksu</h4><p class=\"text-[11.5px] text-slate-200 leading-relaxed mb-3\">Diyaliz hastalarında cinacalcet kullanımının incelendiği EVOLVE çalışmasında, genel popülasyonda mortalite veya kardiyovasküler olaylarda anlamlı azalma gösterilememiştir (Chertow 2012).</p><div class=\"bg-slate-800 p-3 rounded-xl border border-slate-600\"><strong class=\"text-[11px] text-amber-300 uppercase block mb-1\">Yaş Alt Grubu Farkı (&ge; 65 Yaş)</strong><p class=\"text-[11px] text-slate-300 leading-relaxed\">Ancak <strong>&ge; 65 yaş</strong> alt grupta majör kardiyovasküler olay, mortalite ve kemik kırığı riskini <strong>anlamlı ölçüde azalttığı</strong> saptanmıştır.</p></div></div>"
+      "html": "<div class=\"bg-slate-900 border border-slate-700 p-5 rounded-2xl shadow-xl text-white mb-4\"><h4 class=\"font-black text-emerald-400 text-[12px] uppercase tracking-widest mb-3 flex items-center gap-2\">📊 EVOLVE Çalışması Paradoksu</h4><p class=\"text-[11.5px] text-slate-200 leading-relaxed mb-3\">Diyaliz hastalarında cinacalcet kullanımının incelendiği EVOLVE çalışmasında, genel popülasyonda mortalite veya kardiyovasküler olaylarda anlamlı azalma gösterilememiştir (Chertow 2012).</p><div class=\"bg-slate-800 p-3 rounded-xl border border-slate-600\"><strong class=\"text-[11px] text-amber-300 uppercase block mb-1\">Yaş Alt Grubu Farkı (&ge; 65 Yaş)</strong><p class=\"text-[11px] text-slate-300 leading-relaxed\">Ancak <strong>&ge; 65 yaş</strong> alt grupta majör kardiyovasküler olay, mortalite ve kemik kırığı riskini <strong>anlamlı ölçüde azalttığı</strong> saptanmıştır: birincil sonlanımda HR 0,70, ölümde 0,68 (düzeltilmiş alt grup analizi, Parfrey 2015). Kırıkta ana analiz anlamlı değildir (HR 0,89; %95 GA 0,75–1,07); azalma yalnız düzeltilmiş analizlerde çıkmıştır ve yaşlıda daha belirgindir (Moe 2015).</p></div></div>"
     }
   ]
 }

@@ -3,6 +3,12 @@
   "meta": {
     "kaynaklar": [
       {
+        "ad": "Bhattacharyya S, Pal S, Chattopadhyay N. Abaloparatide, the second generation osteoanabolic drug: Molecular mechanisms underlying its advantages over the first-in-class teriparatide. Biochem Pharmacol 2019;166:185–191",
+        "yil": 2019,
+        "url": "https://doi.org/10.1016/j.bcp.2019.05.024",
+        "tur": "makale"
+      },
+      {
         "ad": "Yamamoto J, Nakazawa D, Nishio S, et al. Impact of Weekly Teriparatide on the Bone and Mineral Metabolism in Hemodialysis Patients With Relatively Low Serum Parathyroid Hormone: A Pilot Study. Ther Apher Dial 2020;24(2):146–153",
         "yil": 2020,
         "url": "https://doi.org/10.1111/1744-9987.12867",
@@ -10,7 +16,7 @@
       }
     ],
     "kaynakca": "hiperparatiroidi",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Nefroloji", "Endokrinoloji", "Adinamik Kemik Hastalığı", "Teriparatid", "Abaloparatid", "PTH Analogları", "Osteoporoz"],
     "parent": "kbh-adinamizm-vaskuler-kalsifikasyon",
     "order": 3
@@ -18,7 +24,7 @@
   "sections": [
     {
       "heading": "📈 Uzman Özeti: Kemik Döngüsünü Yeniden Başlatmak",
-      "html": "<p class=\"text-sm font-medium leading-relaxed text-slate-700 mb-3\">Adinamik kemik hastalığında (ABD) <strong>teriparatid ve abaloparatid (PTH analogları)</strong> kullanımı, kemik döngüsünü yeniden başlatmak ve kemik yapımını uyarmak için en ideal stratejidir. Uzman perspektifinden bu ajanların planlaması 4 kritik basamağa dayanır.</p><p class=\"text-[11px] font-bold text-indigo-900 bg-indigo-50 p-2 rounded border border-indigo-200\">Temel Etki: Her iki ajan da kemik yapımını artırırken, kemiğin yapımını durduran sklerostin salınımını GÜÇLÜ ŞEKİLDE BASKILAR.</p>"
+      "html": "<p class=\"text-sm font-medium leading-relaxed text-slate-700 mb-3\">Adinamik kemik hastalığında (ABD) <strong>teriparatid ve abaloparatid (PTH analogları)</strong> kullanımı, kemik döngüsünü yeniden başlatmak ve kemik yapımını uyarmak için mantıklı bir seçenektir; ancak diyaliz hastasındaki kanıt küçük çalışmalarla sınırlıdır (Yamamoto 2020). Uzman perspektifinden bu ajanların planlaması 4 kritik basamağa dayanır.</p><p class=\"text-[11px] font-bold text-indigo-900 bg-indigo-50 p-2 rounded border border-indigo-200\">Temel Etki: Her iki ajan da kemik yapımını artırırken, kemiğin yapımını durduran sklerostin salınımını GÜÇLÜ ŞEKİLDE BASKILAR.</p>"
     },
     {
       "heading": "1. Hiperparatiroidinin Dışlanması (Kesin Kontrendikasyon)",
@@ -30,7 +36,7 @@
     },
     {
       "heading": "3. Doz, Birikim ve Diyaliz (Hipotansiyon Tuzağı)",
-      "html": "<div class=\"bg-amber-100 border border-amber-300 p-5 rounded-2xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[12px] uppercase tracking-widest mb-2 flex items-center gap-2\">⚠️ Farmakokinetik ve Kritik Nokta</h4><p class=\"text-[11.5px] text-amber-900 leading-relaxed mb-3\">Her iki ilaç da böbrek yoluyla atıldığı için ileri evre KBH&apos;da klirensleri uzar ve yarı ömürleri artar, ancak <em>spesifik bir GFR doz ayarlaması zorunluluğu tanımlanmamıştır.</em></p><div class=\"space-y-3\"><div class=\"bg-white p-4 rounded-xl border border-amber-200\"><strong class=\"text-[11.5px] text-amber-900 block mb-1\">Diyaliz Hastalarında (Evre 5D) Hipotansiyon Tehlikesi</strong><p class=\"text-[11.5px] text-slate-700 leading-relaxed\">İlacın vasküler düz kas ve endotel hücrelerindeki <strong>PTH1R reseptörlerini</strong> aktive ederek doğrudan vazodilatasyona yol açması sebebiyle, enjeksiyon sonrası geçici ve ciddi hipotansiyon atakları görülebilir. Şiddetli hipotansiyon, hastaların bu tedaviyi bırakmasına (dropout) yol açan en yaygın nedendir.</p></div><div class=\"bg-amber-50 p-4 rounded-xl border border-amber-200\"><strong class=\"text-[11.5px] text-amber-900 block mb-1\">Klinik Yönetim: Kronoterapi (Doz Zamanlaması)</strong><p class=\"text-[11.5px] text-slate-700 leading-relaxed\">Bu riski yönetmek için en etkili strateji doz zamanlamasıdır. Vazodilatör etkinin, diyaliz sırasındaki hemodinamik dalgalanmalar ve sıvı çekilmesiyle çakışmasını önlemek için teriparatid enjeksiyonlarının <strong>diyaliz seansından SONRA</strong> yapılması ve tedavi süresince kan basıncının yakından izlenmesi şiddetle önerilir.</p></div></div></div>"
+      "html": "<div class=\"bg-amber-100 border border-amber-300 p-5 rounded-2xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[12px] uppercase tracking-widest mb-2 flex items-center gap-2\">⚠️ Farmakokinetik ve Kritik Nokta</h4><p class=\"text-[11.5px] text-amber-900 leading-relaxed mb-3\">Her iki ilaç da böbrek yoluyla atıldığı için ileri evre KBH&apos;da klirensleri uzar ve yarı ömürleri artar, ancak <em>spesifik bir GFR doz ayarlaması zorunluluğu tanımlanmamıştır.</em></p><div class=\"space-y-3\"><div class=\"bg-white p-4 rounded-xl border border-amber-200\"><strong class=\"text-[11.5px] text-amber-900 block mb-1\">Diyaliz Hastalarında (Evre 5D) Hipotansiyon Tehlikesi</strong><p class=\"text-[11.5px] text-slate-700 leading-relaxed\">İlacın vasküler düz kas ve endotel hücrelerindeki <strong>PTH1R reseptörlerini</strong> aktive ederek doğrudan vazodilatasyona yol açması sebebiyle, enjeksiyon sonrası geçici hipotansiyon atakları görülebilir. Haftalık teriparatid alan 10 hemodiyaliz hastasının 4’ü yan etki nedeniyle tedaviyi bırakmış, en sık yan etki geçici hipotansiyon olmuştur (Yamamoto 2020).</p></div><div class=\"bg-amber-50 p-4 rounded-xl border border-amber-200\"><strong class=\"text-[11.5px] text-amber-900 block mb-1\">Klinik Yönetim: Kronoterapi (Doz Zamanlaması)</strong><p class=\"text-[11.5px] text-slate-700 leading-relaxed\">Bu riski yönetmek için en etkili strateji doz zamanlamasıdır. Vazodilatör etkinin, diyaliz sırasındaki hemodinamik dalgalanmalar ve sıvı çekilmesiyle çakışmasını önlemek için teriparatid enjeksiyonlarının <strong>diyaliz seansından SONRA</strong> yapılması ve tedavi süresince kan basıncının yakından izlenmesi şiddetle önerilir.</p></div></div></div>"
     },
     {
       "heading": "4. Ardışık Tedavi (Sequential Therapy) İkilemi",
