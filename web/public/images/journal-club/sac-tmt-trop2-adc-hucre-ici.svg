@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Trop-2 hedefli antikor-ilaç konjugatının tümör hücresine girişi ve etkisi</title>
+<desc id="d">Tümör hücresi yüzeyinde Trop-2 taşır. Birinci basamak: sacituzumab Trop-2’ye bağlanır. İkinci: kompleks hücre içine alınır. Üçüncü: lizozomda bağlayıcı kopar ve kemoterapi yükü serbest kalır. Dördüncü: yük topoizomeraz I’i durdurur, DNA kırılır ve hücre ölür. EGFR yoluna bağlı değildir; bu yüzden EGFR-TKI direncinde de etki edebilir.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İlaç hücreye antikorun sırtında girer</text>
+<rect x="20" y="112" width="600" height="210" rx="40" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="420" y="306" font-size="11.5" font-weight="800" fill="#78350f">tümör hücresi (EGFR-mutant)</text>
+<g transform="rotate(180 110 84)"><path d="M110 84 L110 102 M110 84 L99 71 M110 84 L121 71" fill="none" stroke="#1d4ed8" stroke-width="5"/><circle cx="103" cy="92" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="117" cy="92" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="103" cy="102" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="117" cy="102" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/></g>
+<rect x="104" y="100" width="12" height="24" fill="#7c3aed" stroke="none"/>
+<text x="126" y="132" font-size="11.5" font-weight="800" fill="#4c1d95">Trop-2</text>
+<text x="132" y="76" font-size="11.5" font-weight="800" fill="#1e3a8a">1. bağlanır</text>
+<text x="132" y="92" font-size="11" fill="#1e293b">kırmızı nokta: ilaç yükü</text>
+<path d="M110 142 L142 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="180" cy="206" r="36" fill="#fff" stroke="#c2410c" stroke-width="1.5"/>
+<g transform="rotate(180 180 204)"><path d="M180 204 L180 222 M180 204 L169 191 M180 204 L191 191" fill="none" stroke="#1d4ed8" stroke-width="5"/><circle cx="173" cy="212" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="187" cy="212" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="173" cy="222" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="187" cy="222" r="3.4" fill="#dc2626" stroke="none" stroke-width="1.5"/></g>
+<text x="180" y="262" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">2. içeri alınır</text>
+<path d="M218 206 L254 206" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="296" cy="206" r="38" fill="#d1fae5" stroke="#047857" stroke-width="1.5"/>
+<circle cx="282" cy="196" r="4.5" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<circle cx="304" cy="190" r="4.5" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<circle cx="312" cy="212" r="4.5" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<circle cx="290" cy="220" r="4.5" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<text x="296" y="262" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">3. lizozomda yük ayrılır</text>
+<path d="M336 206 L386 206" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="490" cy="200" rx="96" ry="56" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M412 192 Q426 178 440 192 T468 192 M412 206 Q426 220 440 206 T468 206" fill="none" stroke="#4338ca" stroke-width="3"/>
+<path d="M502 192 Q516 178 530 192 T558 192 M502 206 Q516 220 530 206 T558 206" fill="none" stroke="#4338ca" stroke-width="3"/>
+<path d="M477 191 L493 207 M493 191 L477 207" stroke="#dc2626" stroke-width="4"/>
+<text x="490" y="170" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">topoizomeraz I durur</text>
+<text x="490" y="240" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">4. DNA kırılır</text>
+<rect x="20" y="338" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="358" font-size="12.5" font-weight="800" fill="#1e3a8a">Neden TKI direncinde de işler?</text><text x="32" y="377" font-size="11.5" fill="#1e3a8a">hedefi EGFR değil, yüzeydeki Trop-2</text><text x="32" y="395" font-size="11.5" fill="#1e3a8a">etkisi EGFR sinyalinden bağımsız</text>
+<rect x="330" y="338" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="358" font-size="12.5" font-weight="800" fill="#78350f">İzlenecek etki</text><text x="342" y="377" font-size="11.5" fill="#78350f">stomatit %64,4 (çoğu derece 1–2)</text><text x="342" y="395" font-size="11.5" fill="#78350f">ilaca bağlı ILD bildirilmedi</text>
+</svg>
