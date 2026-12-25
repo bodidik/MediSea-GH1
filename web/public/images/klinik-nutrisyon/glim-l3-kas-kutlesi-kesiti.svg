@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 352" width="640" height="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">L3 vertebra düzeyinde kas alanının ölçülmesi ve kas kaybının görünümü</title>
+<desc id="d">İki karın kesiti, L3 vertebra düzeyinde. Solda kas kütlesi normaldir: omurganın iki yanında psoas ve sırt kasları, karın duvarında ince kas halkası kalındır. Sağda kas kütlesi azalmıştır: kaslar incelmiş, yerini yağ almıştır; dış çevre aynı kalabilir. Ölçüm yolları DXA, BİA ve BT ya da MR’dır; kas işlevi el kavrama gücü ve sandalyeden kalkma testiyle değerlendirilir. Çizim şematiktir.</desc>
+<rect width="640" height="352" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kas kütlesi L3 kesitinde ölçülür</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Normal</text>
+<ellipse cx="165" cy="154" rx="128" ry="84" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
+<ellipse cx="165" cy="150" rx="106" ry="64" fill="#fff7ed" stroke="#dc2626" stroke-width="16"/>
+<circle cx="165" cy="176" r="17" fill="#e7e5e4" stroke="#57534e" stroke-width="1.5"/>
+<path d="M160 192 L170 192 L168 216 L162 216 Z" fill="#e7e5e4" stroke="#57534e" stroke-width="2" stroke-linejoin="round"/>
+<text x="165" y="180" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">L3</text>
+<ellipse cx="129" cy="172" rx="16" ry="17" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="129" cy="204" rx="28" ry="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="201" cy="172" rx="16" ry="17" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="201" cy="204" rx="28" ry="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<path d="M105 132 C125 108 145 146 165 124 C185 106 205 146 225 124" fill="none" stroke="#d6a77a" stroke-width="12"/>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Azalmış kas</text>
+<ellipse cx="475" cy="154" rx="128" ry="84" fill="#fef3c7" stroke="#a16207" stroke-width="2"/>
+<ellipse cx="475" cy="150" rx="106" ry="64" fill="#fff7ed" stroke="#dc2626" stroke-width="6"/>
+<circle cx="475" cy="176" r="17" fill="#e7e5e4" stroke="#57534e" stroke-width="1.5"/>
+<path d="M470 192 L480 192 L478 216 L472 216 Z" fill="#e7e5e4" stroke="#57534e" stroke-width="2" stroke-linejoin="round"/>
+<text x="475" y="180" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">L3</text>
+<ellipse cx="439" cy="172" rx="9" ry="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="439" cy="204" rx="17" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="511" cy="172" rx="9" ry="10" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="511" cy="204" rx="17" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<path d="M415 132 C435 108 455 146 475 124 C495 106 515 146 535 124" fill="none" stroke="#d6a77a" stroke-width="12"/>
+<text x="20" y="258" font-size="11.5" fill="#1e293b">kırmızı: kas · sarı: yağ</text>
+<rect x="20" y="270" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="290" font-size="12.5" font-weight="800" fill="#1e3a8a">Kütleyi ölç</text><text x="32" y="309" font-size="11.5" fill="#1e3a8a">DXA; yoksa BİA</text><text x="32" y="327" font-size="11.5" fill="#1e3a8a">ileri düzey: BT ya da MR, L3 kesiti</text>
+<rect x="330" y="270" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="290" font-size="12.5" font-weight="800" fill="#064e3b">İşlevi ölç</text><text x="342" y="309" font-size="11.5" fill="#064e3b">el kavrama gücü, diz ekstansörü</text><text x="342" y="327" font-size="11.5" fill="#064e3b">sandalyeden kalkma testi</text>
+</svg>
