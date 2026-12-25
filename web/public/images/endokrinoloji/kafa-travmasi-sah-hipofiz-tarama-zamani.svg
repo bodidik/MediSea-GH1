@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 308" width="640" height="308" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Travmatik beyin hasarı ve anevrizmal subaraknoid kanamada hipofiz eksenlerinin taranma zamanı</title>
+<desc id="d">Zaman çizgisi. Akut dönemde hayatı tehdit eden ACTH ve AVP eksikliği taranır ve tedavi edilir. Tiroid, gonad ve büyüme hormonu eksenleri akut hastalıktan etkilendiği için taburculuktan sonra 3. ve 6. aylarda yeniden değerlendirilir. Altta immün kontrol noktası inhibitörü hipofiziti ve gebelik notları.</desc>
+<rect width="640" height="308" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kafa travması ya da SAH: önce hayat kurtaran iki hormon</text>
+<path d="M20 196 L622 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="182" width="84" height="28" rx="8" fill="#7f1d1d"/><text x="62" y="200" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">akut</text>
+<rect x="330" y="182" width="84" height="28" rx="8" fill="#1e3a8a"/><text x="372" y="200" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">3. ay</text>
+<rect x="500" y="182" width="84" height="28" rx="8" fill="#1e3a8a"/><text x="542" y="200" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">6. ay</text>
+<text x="222" y="190" font-size="11" text-anchor="middle" fill="#1e293b">taburculuk</text>
+<path d="M222 196 L222 206" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M57 76 L75 76 L73 108 L59 108 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/><ellipse cx="66" cy="128" rx="42" ry="26" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<rect x="124" y="64" width="180" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="136" y="84" font-size="12.5" font-weight="800" fill="#7f1d1d">Şimdi bak, eksikse ver</text><text x="136" y="103" font-size="11.5" fill="#7f1d1d">ACTH → kortizol</text><text x="136" y="121" font-size="11.5" fill="#7f1d1d">AVP (ADH) → su dengesi</text>
+<path d="M108 124 L120 110" fill="none" stroke="#dc2626" stroke-width="2"/>
+<rect x="330" y="64" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="84" font-size="12.5" font-weight="800" fill="#1e3a8a">Sonra bak</text><text x="342" y="103" font-size="11.5" fill="#1e3a8a">tiroid, gonad, büyüme hormonu</text><text x="342" y="121" font-size="11.5" fill="#1e3a8a">akut hastalık bu testleri bozar</text>
+<path d="M372 132 L372 178" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M542 132 L542 178" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="226" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="246" font-size="12.5" font-weight="800" fill="#78350f">Kontrol noktası inhibitörü hipofiziti</text><text x="32" y="265" font-size="11.5" fill="#78350f">bez az büyüse de ACTH eksikliği çoğu kez kalıcı</text><text x="32" y="283" font-size="11.5" fill="#78350f">fizyolojik doz hidrokortizon ver</text>
+<rect x="330" y="226" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="246" font-size="12.5" font-weight="800" fill="#064e3b">Gebelik</text><text x="342" y="265" font-size="11.5" fill="#064e3b">glukokortikoid, T4, desmopressin sürer</text><text x="342" y="283" font-size="11.5" fill="#064e3b">östrojen, prolaktin, IGF-1 ölçümü yararsız</text>
+</svg>
