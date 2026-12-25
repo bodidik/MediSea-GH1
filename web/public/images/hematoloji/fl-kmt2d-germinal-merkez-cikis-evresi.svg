@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 402" width="640" height="402" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Klasik ve t(14;18) negatif foliküler lenfomanın germinal merkezdeki köken farkı ve KMT2D sıklığı</title>
+<desc id="d">Germinal merkez şeması: B hücresi soldan girer, merkezde çoğalır, sağdan olgunlaşarak çıkar. Klasik t(14;18) pozitif foliküler lenfoma merkezdeki hücreye benzer; KMT2D kaybı burada olgunlaşmayı durdurur ve hücreler birikir. t(14;18) negatif tümör geç, çıkış evresi hücresine benzer; KMT2D mutasyonu daha seyrek, STAT6 mutasyonu daha sıktır. Çubuklar: KMT2D klasik tipte yüzde 80–90, primer kutanöz tipte 20–25, pediatrik tipte 16.</desc>
+<rect width="640" height="402" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">t(14;18) negatif tümör germinal merkezin çıkışına benzer</text>
+<ellipse cx="290" cy="128" rx="170" ry="74" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="290" y="72" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">germinal merkez</text>
+<circle cx="56" cy="128" r="16" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/><text x="56" y="132" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">B</text>
+<path d="M74 128 L114 128" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="196" cy="112" r="14" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="226" cy="136" r="14" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="192" cy="148" r="14" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="250" cy="108" r="14" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="222" cy="168" r="14" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="256" cy="158" r="14" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<path d="M284 132 L372 132" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="328" y="122" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">olgunlaşma</text>
+<circle cx="404" cy="132" r="16" fill="#6ee7b7" stroke="#047857" stroke-width="1.5"/>
+<path d="M422 132 L512 132" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="536" cy="132" r="18" fill="#d1fae5" stroke="#047857" stroke-width="1.5"/><text x="536" y="136" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">B</text>
+<text x="536" y="170" font-size="11" text-anchor="middle" fill="#1e293b">olgun hücre</text>
+<path d="M222 216 L222 188" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M404 216 L404 152" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="218" width="290" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="238" font-size="12.5" font-weight="800" fill="#4c1d95">Klasik: t(14;18) pozitif</text><text x="32" y="257" font-size="11.5" fill="#4c1d95">KMT2D kaybı olgunlaşmayı durdurur</text><text x="32" y="275" font-size="11.5" fill="#4c1d95">hücreler merkezde birikir</text>
+<rect x="330" y="218" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="238" font-size="12.5" font-weight="800" fill="#064e3b">t(14;18) negatif</text><text x="342" y="257" font-size="11.5" fill="#064e3b">geç, çıkış evresi hücresine benzer</text><text x="342" y="275" font-size="11.5" fill="#064e3b">KMT2D seyrek, STAT6 daha sık</text>
+<text x="20" y="318" font-size="11.5" font-weight="800" fill="#1e293b">KMT2D mutasyonu sıklığı</text>
+<text x="20" y="342" font-size="11.5" fill="#1e293b">klasik FL</text>
+<rect x="150" y="331" width="340" height="14" fill="#7c3aed" stroke="none"/>
+<text x="498" y="342" font-size="11.5" font-weight="800" fill="#1e293b">%80–90</text>
+<text x="20" y="364" font-size="11.5" fill="#1e293b">primer kutanöz tip</text>
+<rect x="150" y="353" width="90" height="14" fill="#059669" stroke="none"/>
+<text x="248" y="364" font-size="11.5" font-weight="800" fill="#1e293b">%20–25</text>
+<text x="20" y="386" font-size="11.5" fill="#1e293b">pediatrik tip</text>
+<rect x="150" y="375" width="64" height="14" fill="#059669" stroke="none"/>
+<text x="222" y="386" font-size="11.5" font-weight="800" fill="#1e293b">%16</text>
+</svg>
