@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 314" width="640" height="314" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Adrenal tüberkülozda erken ve geç evre görüntüleme bulguları</title>
+<desc id="d">Zaman çizgisi. Erken evrede bez iltihap ve granülomla büyür; ortada nekroz, çevrede kontrastlanma vardır. Yaklaşık iki yıl sonra kazeöz nekrozun yerini fibrozis alır, bez normal boyuta döner ya da küçülür. Hastaların yaklaşık yarısında kalsifikasyon görülür. Yıkım genellikle kalıcıdır; tedaviye karşın ömür boyu replasman gerekir.</desc>
+<rect width="640" height="314" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Bez önce büyür, sonra küçülüp kireçlenir</text>
+<text x="150" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Erken: aktif enfeksiyon</text>
+<path d="M44 176 C46 110 104 78 150 80 C200 80 254 112 256 176 C220 204 186 184 150 184 C114 184 80 204 44 176 Z" fill="#fecaca" stroke="#dc2626" stroke-width="7" stroke-linejoin="round"/>
+<path d="M96 150 C108 118 138 112 160 122 C190 118 208 142 200 158 C170 168 120 172 96 150 Z" fill="#57534e" stroke="#292524" stroke-width="2" stroke-linejoin="round"/>
+<text x="150" y="146" font-size="11.5" font-weight="800" text-anchor="middle" fill="#fff">nekroz</text>
+<text x="150" y="214" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">çevresel kontrastlanma, bez büyük</text>
+<path d="M270 140 L382 140" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="326" y="128" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">~2 yıl</text>
+<text x="326" y="160" font-size="11.5" text-anchor="middle" fill="#1e293b">fibrozis</text>
+<text x="500" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">Geç: kronikleşme</text>
+<path d="M440 162 C446 128 480 112 500 112 C520 112 554 128 560 162 C536 172 518 156 500 156 C482 156 464 172 440 162 Z" fill="#d6d3d1" stroke="#57534e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="468" y="140" width="8" height="8" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="486" y="124" width="8" height="8" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="506" y="134" width="8" height="8" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="524" y="128" width="8" height="8" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="536" y="146" width="8" height="8" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="496" y="142" width="8" height="8" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+<rect x="454" y="150" width="8" height="8" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="500" y="196" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">normal boyut ya da küçük</text>
+<text x="500" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">beyaz kareler: kalsifikasyon (~%50)</text>
+<rect x="20" y="232" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="252" font-size="12.5" font-weight="800" fill="#1e293b">Kalsifikasyon ne söyler?</text><text x="32" y="271" font-size="11.5" fill="#1e293b">otoimmün adrenalitte genellikle yoktur</text><text x="32" y="289" font-size="11.5" fill="#1e293b">kanama, mantar ve tümörde de olabilir</text>
+<rect x="330" y="232" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="252" font-size="12.5" font-weight="800" fill="#7f1d1d">İşlev geri dönmez</text><text x="342" y="271" font-size="11.5" fill="#7f1d1d">yıkım çoğunlukla kalıcıdır</text><text x="342" y="289" font-size="11.5" fill="#7f1d1d">ömür boyu hormon replasmanı</text>
+</svg>
