@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" width="640" height="372" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Adrenal krizde kortizol ve aldosteron eksikliğinin bulguları</title>
+<desc id="d">Ortada çıkarılmış ya da çalışmayan böbrek üstü bezleri. Solda kortizol yokluğu: damar vazopressöre yanıt vermez, glukoz yapımı azalır; hipotansiyon, hipoglisemi, bulantı, kusma ve bilinç bulanıklığı olur. Sağda aldosteron yokluğu: böbrek sodyumu ve suyu kaybeder, potasyum ve asit tutulur; hiponatremi, hiperkalemi, metabolik asidoz ve hipovolemi gelişir. İkisi birleşince şok olur.</desc>
+<rect width="640" height="372" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Krizde hangi bulgu hangi hormondan?</text>
+<ellipse cx="286" cy="136" rx="26" ry="40" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/><path d="M264 96 C272 72 300 72 308 96 C294 90 278 90 264 96 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/><path d="M278 78 L294 94 M294 78 L278 94" stroke="#dc2626" stroke-width="4"/>
+<ellipse cx="354" cy="136" rx="26" ry="40" fill="#fca5a5" stroke="#991b1b" stroke-width="2"/><path d="M332 96 C340 72 368 72 376 96 C362 90 346 90 332 96 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/><path d="M346 78 L362 94 M362 78 L346 94" stroke="#dc2626" stroke-width="4"/>
+<text x="320" y="60" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">iki adrenal yok</text>
+<text x="320" y="196" font-size="11" text-anchor="middle" fill="#1e293b">ya da baskılı</text>
+<rect x="20" y="60" width="220" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="80" font-size="12.5" font-weight="800" fill="#78350f">Kortizol yok</text><text x="32" y="99" font-size="11.5" fill="#78350f">damar vazopressöre yanıtsız</text><text x="32" y="117" font-size="11.5" fill="#78350f">karaciğerde glukoz yapımı ↓</text>
+<rect x="400" y="60" width="220" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="412" y="80" font-size="12.5" font-weight="800" fill="#1e3a8a">Aldosteron yok</text><text x="412" y="99" font-size="11.5" fill="#1e3a8a">böbrek Na⁺ ve su kaybeder</text><text x="412" y="117" font-size="11.5" fill="#1e3a8a">K⁺ ve H⁺ atılamaz</text>
+<path d="M130 128 L130 152" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M510 128 L510 152" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="156" width="220" height="67" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="176" font-size="11.5" fill="#1e293b">hipotansiyon, hipoglisemi</text><text x="32" y="194" font-size="11.5" fill="#1e293b">bulantı, kusma, karın ağrısı</text><text x="32" y="212" font-size="11.5" fill="#1e293b">letarji, konfüzyon</text>
+<rect x="400" y="156" width="220" height="67" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="412" y="176" font-size="11.5" fill="#1e293b">hiponatremi, hiperkalemi</text><text x="412" y="194" font-size="11.5" fill="#1e293b">metabolik asidoz</text><text x="412" y="212" font-size="11.5" fill="#1e293b">hipovolemi</text>
+<path d="M130 223 L238 246" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M510 223 L402 246" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="170" y="250" width="300" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="182" y="270" font-size="12.5" font-weight="800" fill="#7f1d1d">Sıvı ve vazopressöre dirençli şok</text>
+<path d="M320 282 L320 304" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="308" width="600" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="328" font-size="12.5" font-weight="800" fill="#064e3b">Klinik şüphede beklenmez</text><text x="32" y="347" font-size="11.5" fill="#064e3b">100 mg hidrokortizon IV + %0,9 NaCl: ilk 1 saatte 1–2 L</text>
+</svg>
