@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 382" width="640" height="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Laboratuvar TLS tanısında Cairo-Bishop penceresi ile Howard 24 saat kuralı</title>
+<desc id="d">Üç zaman çizgisi; yatay eksen tedaviden 3 gün önceden 7 gün sonrasına uzanır. Birincide potasyum ve fosfat farklı günlerde bozuktur: klasik Cairo-Bishop ölçütü 10 günlük pencerede iki bozukluğu yeterli sayar. İkincide aynı hasta Howard ölçütüyle değerlendirilir: bozukluklar farklı günlerde olduğu için TLS sayılmaz. Üçüncüde iki bozukluk aynı 24 saat içindedir ve laboratuvar TLS tanısı konur. Günler örnektir.</desc>
+<rect width="640" height="382" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İki bozukluk aynı günde mi?</text>
+<text x="210" y="62" font-size="11" text-anchor="middle" fill="#1e293b">−3</text>
+<path d="M210 70 L210 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="242" y="62" font-size="11" text-anchor="middle" fill="#1e293b">−2</text>
+<path d="M242 70 L242 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="274" y="62" font-size="11" text-anchor="middle" fill="#1e293b">−1</text>
+<path d="M274 70 L274 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="306" y="62" font-size="11" text-anchor="middle" fill="#1e293b">0</text>
+<path d="M306 70 L306 250" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="338" y="62" font-size="11" text-anchor="middle" fill="#1e293b">+1</text>
+<path d="M338 70 L338 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="370" y="62" font-size="11" text-anchor="middle" fill="#1e293b">+2</text>
+<path d="M370 70 L370 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="402" y="62" font-size="11" text-anchor="middle" fill="#1e293b">+3</text>
+<path d="M402 70 L402 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="434" y="62" font-size="11" text-anchor="middle" fill="#1e293b">+4</text>
+<path d="M434 70 L434 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="466" y="62" font-size="11" text-anchor="middle" fill="#1e293b">+5</text>
+<path d="M466 70 L466 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="498" y="62" font-size="11" text-anchor="middle" fill="#1e293b">+6</text>
+<path d="M498 70 L498 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="530" y="62" font-size="11" text-anchor="middle" fill="#1e293b">+7</text>
+<path d="M530 70 L530 250" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<text x="150" y="62" font-size="11.5" font-weight="800" fill="#1e293b">gün</text>
+<text x="306" y="264" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">tedavi başlar</text>
+<text x="20" y="98" font-size="12.5" font-weight="800" fill="#1e293b">Cairo-Bishop</text>
+<text x="20" y="114" font-size="11.5" fill="#1e293b">klasik</text>
+<rect x="210" y="84" width="320" height="32" fill="#fef3c7" stroke="#d97706"/>
+<circle cx="338" cy="100" r="8" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<circle cx="466" cy="100" r="8" fill="#ea580c" stroke="#7c2d12" stroke-width="1.5"/>
+<text x="548" y="104" font-size="13" font-weight="800" fill="#7f1d1d">TLS</text>
+<text x="20" y="158" font-size="12.5" font-weight="800" fill="#1e293b">Howard</text>
+<text x="20" y="174" font-size="11.5" fill="#1e293b">farklı gün</text>
+<rect x="322" y="144" width="32" height="32" fill="none" stroke="#94a3b8"/><rect x="450" y="144" width="32" height="32" fill="none" stroke="#94a3b8"/>
+<circle cx="338" cy="160" r="8" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<circle cx="466" cy="160" r="8" fill="#ea580c" stroke="#7c2d12" stroke-width="1.5"/>
+<text x="548" y="164" font-size="13" font-weight="800" fill="#064e3b">değil</text>
+<text x="20" y="218" font-size="12.5" font-weight="800" fill="#1e293b">Howard</text>
+<text x="20" y="234" font-size="11.5" fill="#1e293b">aynı 24 saat</text>
+<rect x="386" y="204" width="32" height="32" fill="#dcfce7" stroke="#059669"/>
+<circle cx="395.6" cy="220" r="6" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<circle cx="408.4" cy="220" r="6" fill="#ea580c" stroke="#7c2d12" stroke-width="1.5"/>
+<text x="548" y="224" font-size="13" font-weight="800" fill="#7f1d1d">TLS</text>
+<circle cx="30" cy="284" r="6" fill="#7c3aed" stroke="none" stroke-width="1.5"/>
+<text x="42" y="288" font-size="11.5" fill="#1e293b">potasyum yüksek</text>
+<circle cx="160" cy="284" r="6" fill="#ea580c" stroke="none" stroke-width="1.5"/>
+<text x="172" y="288" font-size="11.5" fill="#1e293b">fosfat yüksek</text>
+<text x="280" y="288" font-size="11.5" fill="#1e293b">sarı: 10 günlük pencere · günler örnektir</text>
+<rect x="20" y="302" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="322" font-size="12.5" font-weight="800" fill="#1e3a8a">Eşikler değişmedi</text><text x="32" y="341" font-size="11.5" fill="#1e3a8a">ürik asit ≥8 mg/dL, K ≥6 mEq/L</text><text x="32" y="359" font-size="11.5" fill="#1e3a8a">fosfor ≥4,5 (erişkin), Ca ≤7 mg/dL</text>
+<rect x="330" y="302" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="322" font-size="12.5" font-weight="800" fill="#064e3b">Neden 24 saat?</text><text x="342" y="341" font-size="11.5" fill="#064e3b">ilgisiz dalgalanma TLS sanılmasın</text><text x="342" y="359" font-size="11.5" fill="#064e3b">ya da değerlerde %25 değişim</text>
+</svg>
