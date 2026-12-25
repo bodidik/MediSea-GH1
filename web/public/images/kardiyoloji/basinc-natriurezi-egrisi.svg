@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 372" width="640" height="372" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Normal ve hipertansif basınç-natriürez eğrisi</title>
+<desc id="d">Yatay eksen kan basıncı, düşey eksen idrarla sodyum atılımıdır. Normalde basınç yükselince sodyum atılımı dik biçimde artar ve basınç geri iner. Hipertansiyonda eğri sağa kaymıştır: alınan sodyumla dengelenen aynı atılıma ancak daha yüksek basınçta ulaşılır. Eğriler şematiktir, ölçek değildir.</desc>
+<rect width="640" height="372" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Bozulmuş basınç natriürezi: aynı sodyumu atmak için daha yüksek basınç</text>
+<path d="M70 290 L600 290" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M70 290 L70 56" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="500" y="312" font-size="11.5" font-weight="800" fill="#1e293b">kan basıncı →</text>
+<text x="82" y="64" font-size="11.5" font-weight="800" fill="#1e293b">idrarla Na⁺ atılımı ↑</text>
+<path d="M120 280 C200 276 220 200 240 160 S262 90 270 76" fill="none" stroke="#059669" stroke-width="4"/>
+<path d="M250 280 C330 276 350 200 370 160 S392 90 400 76" fill="none" stroke="#dc2626" stroke-width="4"/>
+<text x="196" y="100" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">normal</text>
+<text x="412" y="100" font-size="13" font-weight="800" fill="#7f1d1d">hipertansiyon</text>
+<path d="M70 180 L560 180" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="430" y="172" font-size="11.5" fill="#475569">alınan = atılan Na⁺</text>
+<circle cx="231" cy="180" r="6" fill="#059669" stroke="#064e3b" stroke-width="1.5"/>
+<circle cx="361" cy="180" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<path d="M231 186 L231 290" fill="none" stroke="#059669" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M361 186 L361 290" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3 3"/>
+<path d="M230 208 L342 208" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="284" y="200" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">sağa kayar</text>
+<rect x="20" y="326" width="600" height="31" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="346" font-size="11.5" fill="#1e293b">Eğriler şematiktir. Bozulmuş basınç natriürezi kronik hipertansiyonun en ortak özelliklerindendir.</text>
+</svg>
