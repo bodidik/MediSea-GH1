@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Akalazya, diffüz özofageal spazm ve skleroderma özofagusunun karşılaştırması</title>
+<desc id="d">Üç özofagus. Akalazyada gövde genişler, sfinkter kapalı kalır ve gıda birikir. Diffüz özofageal spazmda eşzamanlı, koordine olmayan kasılmalar tirbuşon görünümü verir, sfinkter gevşemesi normaldir; göğüs ağrısı yapar. Sklerodermada alt üçte ikide düz kas atrofisi ve fibrozis vardır; sfinkter kapanamaz, asit yukarı kaçar, reflü ve peptik darlık gelişir.</desc>
+<rect width="640" height="360" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Sfinkter kapalı, normal ya da hep açık</text>
+<text x="115" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Akalazya</text>
+<text x="320" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Diffüz spazm</text>
+<text x="525" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Skleroderma</text>
+<path d="M110 212 C71 216 61 256 105 264 L159 264 C183 246 161 216 120 212 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<path d="M91 74 C71 110 73 168 110 194 L110 214 L120 214 L120 194 C157 168 159 110 139 74 Z" fill="#fce7f3" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="104" cy="128" rx="10" ry="8" fill="#d97706"/>
+<ellipse cx="124" cy="140" rx="10" ry="8" fill="#d97706"/>
+<ellipse cx="108" cy="156" rx="10" ry="8" fill="#d97706"/>
+<ellipse cx="122" cy="168" rx="10" ry="8" fill="#d97706"/>
+<rect x="96" y="194" width="12" height="18" fill="#dc2626"/><rect x="122" y="194" width="12" height="18" fill="#dc2626"/>
+<path d="M310 212 C276 216 266 256 310 264 L364 264 C388 246 366 216 330 212 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<path d="M306 74 L306 90 C322 96 322 104 306 110 C294 116 294 124 306 130 C322 136 322 144 306 150 C294 156 294 164 308 172 L310 214 L330 214 L332 172 C346 164 346 156 332 150 C322 144 322 136 334 130 C346 124 346 116 334 110 C322 104 322 96 334 90 L334 74 Z" fill="#ede9fe" stroke="#6d28d9" stroke-width="2" stroke-linejoin="round"/>
+<path d="M284 102 L302 102" fill="none" stroke="#6d28d9" stroke-width="2" marker-end="url(#o)"/>
+<path d="M356 102 L338 102" fill="none" stroke="#6d28d9" stroke-width="2" marker-end="url(#o)"/>
+<path d="M284 141 L302 141" fill="none" stroke="#6d28d9" stroke-width="2" marker-end="url(#o)"/>
+<path d="M356 141 L338 141" fill="none" stroke="#6d28d9" stroke-width="2" marker-end="url(#o)"/>
+<path d="M505 212 C481 216 471 256 515 264 L569 264 C593 246 571 216 545 212 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<path d="M509 74 L507 214 L543 214 L541 74 Z" fill="#fce7f3" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="500" y="114" width="8" height="98" fill="#a8a29e"/><rect x="542" y="114" width="8" height="98" fill="#a8a29e"/>
+<path d="M525 240 L525 150" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<text x="556" y="170" font-size="11.5" fill="#44403c">fibrozis</text>
+<text x="462" y="130" font-size="11.5" font-weight="800" fill="#7f1d1d">asit</text>
+<path d="M484 134 L518 156" fill="none" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="20" y="278" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="298" font-size="12.5" font-weight="800" fill="#7f1d1d">AÖS açılmaz</text><text x="32" y="317" font-size="11.5" fill="#7f1d1d">gıda birikir</text><text x="32" y="335" font-size="11.5" fill="#7f1d1d">disfaji: katı + sıvı</text>
+<rect x="225" y="278" width="190" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="237" y="298" font-size="12.5" font-weight="800" fill="#4c1d95">AÖS gevşemesi normal</text><text x="237" y="317" font-size="11.5" fill="#4c1d95">gövde aynı anda kasılır</text><text x="237" y="335" font-size="11.5" fill="#4c1d95">retrosternal göğüs ağrısı</text>
+<rect x="430" y="278" width="190" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="442" y="298" font-size="12.5" font-weight="800" fill="#78350f">AÖS kapanmaz</text><text x="442" y="317" font-size="11.5" fill="#78350f">asit yukarı kaçar</text><text x="442" y="335" font-size="11.5" fill="#78350f">reflü → peptik darlık</text>
+</svg>
