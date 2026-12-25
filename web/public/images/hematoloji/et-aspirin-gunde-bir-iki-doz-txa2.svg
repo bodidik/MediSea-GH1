@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" width="640" height="368" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Esansiyel trombositozda günde bir ve günde iki doz aspirinin tromboksan baskısı</title>
+<desc id="d">İki grafik; yatay eksen 24 saat, dikey eksen tromboksan A2. Solda günde bir doz: aspirin alınınca tromboksan düşer, kemik iliğinden çıkan yeni trombositler bloke edilmemiş COX-1 taşıdığı için gün içinde yeniden yükselir. Sağda günde iki doz: ikinci doz yeni trombositleri de bloke eder ve tromboksan düşük kalır. Altta gri trombositler bloke, kırmızılar yenidir. Eğriler şematiktir.</desc>
+<rect width="640" height="368" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Yeni trombosit aspirinle karşılaşmamıştır</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Günde bir doz</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Günde iki doz</text>
+<path d="M320 48 L320 262" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M60 196 L60 74" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M60 196 L310 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="20" y="70" font-size="11.5" font-weight="800" fill="#1e293b">TxA2</text>
+<path d="M60 156 L285.6 156" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M60 100 C69.4 180 78.8 186 88.2 186 C144.60000000000002 184 201 140 285.6 102" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="64" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">0</text>
+<text x="172.8" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">12</text>
+<text x="285.6" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">24 saat</text>
+<text x="144.60000000000002" y="130" font-size="11.5" font-weight="800" fill="#7f1d1d">etki kaçar</text>
+<rect x="66" y="78" width="52" height="20" rx="8" fill="#1e3a8a"/><text x="92" y="92" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">aspirin</text>
+<ellipse cx="78" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="108" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="138" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="168" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="198" cy="240" rx="10" ry="6" fill="#ef4444" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="228" cy="240" rx="10" ry="6" fill="#ef4444" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="258" cy="240" rx="10" ry="6" fill="#ef4444" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="288" cy="240" rx="10" ry="6" fill="#ef4444" stroke="#475569" stroke-width="1.5"/>
+<path d="M370 196 L370 74" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M370 196 L620 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="330" y="70" font-size="11.5" font-weight="800" fill="#1e293b">TxA2</text>
+<path d="M370 156 L595.6 156" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M370 100 C379.4 180 388.8 186 398.2 186 C435.8 184 454.6 174 482.8 164 C488.44 184 492.2 186 501.6 186 C539.2 184 567.4 174 595.6 164" fill="none" stroke="#059669" stroke-width="3"/>
+<text x="374" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">0</text>
+<text x="482.8" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">12</text>
+<text x="595.6" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">24 saat</text>
+<text x="501.6" y="134" font-size="11.5" font-weight="800" fill="#064e3b">baskı sürer</text>
+<rect x="376" y="78" width="52" height="20" rx="8" fill="#1e3a8a"/><text x="402" y="92" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">aspirin</text>
+<rect x="456.8" y="78" width="52" height="20" rx="8" fill="#1e3a8a"/><text x="482.8" y="92" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">aspirin</text><path d="M482.8 98 L482.8 152" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="388" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="418" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="448" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="478" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="508" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="538" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="568" cy="240" rx="10" ry="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<ellipse cx="598" cy="240" rx="10" ry="6" fill="#ef4444" stroke="#475569" stroke-width="1.5"/>
+<text x="20" y="274" font-size="11.5" fill="#1e293b">gri: COX-1 bloke · kırmızı: yeni gelen, bloke edilmemiş trombosit</text>
+<rect x="20" y="286" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="306" font-size="12.5" font-weight="800" fill="#1e3a8a">Toplam doz aynı kalır</text><text x="32" y="325" font-size="11.5" fill="#1e3a8a">günde yaklaşık 100 mg</text><text x="32" y="343" font-size="11.5" fill="#1e3a8a">örnek: 2 × 50 mg</text>
+<rect x="330" y="286" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="306" font-size="12.5" font-weight="800" fill="#78350f">Trombosit normale dönünce</text><text x="342" y="325" font-size="11.5" fill="#78350f">yenilenme yavaşlar</text><text x="342" y="343" font-size="11.5" fill="#78350f">günde tek doza dönülür</text>
+</svg>
