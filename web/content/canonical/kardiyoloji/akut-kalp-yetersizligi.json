@@ -3,7 +3,7 @@
   "meta": {
     "kaynakca": "kalp-yetersizligi",
     "nisan": "tegmen",
-    "updatedAt": "15 Ara 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Kardiyoloji",
       "ADKY",
@@ -17,6 +17,24 @@
     "parent": "kalp-yetmezligi",
     "order": 1,
     "kaynaklar": [
+      {
+        "ad": "Januzzi JL Jr, Chen-Tournoux AA, Christenson RH, et al. N-Terminal Pro-B-Type Natriuretic Peptide in the Emergency Department: The ICON-RELOADED Study. J Am Coll Cardiol 2018;71(11):1191–1200",
+        "yil": 2018,
+        "url": "https://doi.org/10.1016/j.jacc.2018.01.021",
+        "tur": "makale"
+      },
+      {
+        "ad": "Januzzi JL, van Kimmenade R, Lainchbury J, et al. NT-proBNP testing for diagnosis and short-term prognosis in acute destabilized heart failure: an international pooled analysis of 1256 patients: the International Collaborative of NT-proBNP Study. Eur Heart J 2006;27(3):330–337",
+        "yil": 2006,
+        "url": "https://doi.org/10.1093/eurheartj/ehi631",
+        "tur": "makale"
+      },
+      {
+        "ad": "Maisel AS, Krishnaswamy P, Nowak RM, et al. Rapid measurement of B-type natriuretic peptide in the emergency diagnosis of heart failure. N Engl J Med 2002;347(3):161–167",
+        "yil": 2002,
+        "url": "https://doi.org/10.1056/NEJMoa020233",
+        "tur": "makale"
+      },
       {
         "ad": "Felker GM, Teerlink JR. Diagnosis and Management of Decompensated Heart Failure. In: Bonow RO, Mann DL, Tomaselli GF, ve ark., ed. Braunwald's Heart Disease: A Textbook of Cardiovascular Medicine. 13. baskı. Elsevier; 2026. Bölüm 57",
         "yil": 2026,
@@ -44,7 +62,7 @@
     },
     {
       "heading": "🔎 2. Tanı ve İlk Testler",
-      "html": "<ul class=\"mb-4\"><li><strong>En sık yakınma ilerleyici nefes darlığıdır;</strong> karın ve periferik konjesyon (bacak ödemi, karında dolgunluk) eşlik eder.</li><li><strong>İlk testler:</strong> 12 derivasyonlu EKG (AKS, aritmi), akciğer grafisi, natriüretik peptit, troponin, böbrek işlevi ve elektrolitler; yeni KY'de ya da işlev değişikliğinden kuşkulanılan hastada ekokardiyografi.</li><li><strong>Natriüretik peptit:</strong> nefes darlığı olan KY hastalarının çoğunda BNP &gt;400 pg/mL. NT-proBNP için yaşa göre tanısal eşik: <strong>&lt;50 yaş 450, 50–75 yaş 900, &gt;75 yaş 1800 pg/mL</strong>. En yararlı olan düşük değerdir: <strong>BNP &lt;100 ya da NT-proBNP &lt;300 pg/mL</strong> nefes darlığının nedeni olarak ADKY'yi çoğunlukla olasılık dışı bırakır, ancak klinik de önemlidir. BNP 200–400 pg/mL arası gri bölgedir; sonuç klinik yargının önüne geçmez.</li><li><strong>Sakubitril-valsartan (ARNI) alan hasta:</strong> BNP neprilisin tarafından yıkılır; neprilisin inhibisyonu BNP'yi yükseltir. Bu hastada BNP'yi yorumlarken dikkat gerekir.</li><li><strong>Plevral efüzyon</strong> de novo ADKY'de çoğu kez yoktur, kronik KY'nin dekompansasyonunda sıktır.</li></ul><p class=\"text-sm leading-relaxed mb-3 text-slate-700\"><strong>Ayrıntılı okuma:</strong> muayene bulgularının gücü ve sınırı, olasılık sınıflaması, fenotipler, natriüretik peptit tuzakları, akciğer ultrasonu, ekokardiyografi, Swan-Ganz ve ayırıcı tanı için <a href=\"/topics/kardiyoloji/akut-kalp-yetersizligi-tani\" class=\"text-sky-700 underline\">ADKY'de Tanı</a> sayfasına bakın.</p>"
+      "html": "<ul class=\"mb-4\"><li><strong>En sık yakınma ilerleyici nefes darlığıdır;</strong> karın ve periferik konjesyon (bacak ödemi, karında dolgunluk) eşlik eder.</li><li><strong>İlk testler:</strong> 12 derivasyonlu EKG (AKS, aritmi), akciğer grafisi, natriüretik peptit, troponin, böbrek işlevi ve elektrolitler; yeni KY'de ya da işlev değişikliğinden kuşkulanılan hastada ekokardiyografi.</li><li><strong>Natriüretik peptit:</strong> nefes darlığı olan KY hastalarının çoğunda BNP &gt;400 pg/mL. NT-proBNP için yaşa göre tanısal eşik: <strong>&lt;50 yaş 450, 50–75 yaş 900, &gt;75 yaş 1800 pg/mL</strong> (Januzzi 2006). En yararlı olan düşük değerdir: <strong>BNP &lt;100 ya da NT-proBNP &lt;300 pg/mL</strong> nefes darlığının nedeni olarak ADKY'yi çoğunlukla olasılık dışı bırakır, ancak klinik de önemlidir (Januzzi 2018; Maisel 2002). BNP 200–400 pg/mL arası gri bölgedir; sonuç klinik yargının önüne geçmez.</li><li><strong>Sakubitril-valsartan (ARNI) alan hasta:</strong> BNP neprilisin tarafından yıkılır; neprilisin inhibisyonu BNP'yi yükseltir. Bu hastada BNP'yi yorumlarken dikkat gerekir.</li><li><strong>Plevral efüzyon</strong> de novo ADKY'de çoğu kez yoktur, kronik KY'nin dekompansasyonunda sıktır.</li></ul><p class=\"text-sm leading-relaxed mb-3 text-slate-700\"><strong>Ayrıntılı okuma:</strong> muayene bulgularının gücü ve sınırı, olasılık sınıflaması, fenotipler, natriüretik peptit tuzakları, akciğer ultrasonu, ekokardiyografi, Swan-Ganz ve ayırıcı tanı için <a href=\"/topics/kardiyoloji/akut-kalp-yetersizligi-tani\" class=\"text-sky-700 underline\">ADKY'de Tanı</a> sayfasına bakın.</p>"
     },
     {
       "heading": "📊 3. Klinik Profiller (Sıcak/Soğuk · Islak/Kuru)",
@@ -72,7 +90,7 @@
     },
     {
       "heading": "Okurken Dikkat: Rakamların Arkası",
-      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Önceki sürümdeki şu ifadeler kaynakla uyuşmadığı için düzeltildi:</strong> EMPULSE'un \"mortaliteyi düşürdüğü\" (kaynak: taburculuk sonrası bileşik sonuç ve yaşam kalitesi); tiyazidin loop'tan \"30 dakika önce\" (UpToDate: 30–60 dakika, yalnız ilk doz için); diüretik yanıtı için \"2 saatte &lt;150 mL\" (UpToDate: ilk 6 saatte 100–150 mL/saat); \"%80'i kronik KY dekompansasyonu\" (UpToDate: %50–70); CARRESS-HF bulgusunun genel popülasyona yayılması (çalışma yüksek riskli, böbrek işlevi kötüleşen hastalardaydı).</li><li><strong>\"ARNI alan hastada KESİNLİKLE NT-proBNP\"</strong> ifadesi yumuşatıldı: kaynaklar neprilisinin BNP'yi yıktığını söylüyor, ama NT-proBNP'ye geçme önerisini bu sayfanın kaynakları açıkça yazmıyor.</li><li><strong>Loop diüretikleri sıkı randomize çalışmalarla sınanmamıştır;</strong> yüksek dozun kötü böbrek ve sağkalım sonuçlarıyla ilişkisi gözlemseldir ve endikasyon karıştırıcısı taşır.</li><li><strong>ESC ve ACC/AHA kılavuzlarının tam metni</strong> bu sayfanın kaynakları arasında değil; öneri sınıfları bu yüzden verilmedi.</li><li><strong>SMAC-HF</strong> (hipertonik salin + yüksek doz furosemid) yarar bildirdi ama körlenmemiş tasarım nedeniyle Braunwald pratiğe alınmadan önce yeni çalışma ister.</li></ul>"
+      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Önceki sürümdeki şu ifadeler kaynakla uyuşmadığı için düzeltildi:</strong> EMPULSE'un \"mortaliteyi düşürdüğü\" (kaynak: taburculuk sonrası bileşik sonuç ve yaşam kalitesi); tiyazidin loop'tan \"30 dakika önce\" (UpToDate: 30–60 dakika, yalnız ilk doz için); diüretik yanıtı için \"2 saatte &lt;150 mL\" (UpToDate: ilk 6 saatte 100–150 mL/saat); \"%80'i kronik KY dekompansasyonu\" (UpToDate: %50–70); CARRESS-HF bulgusunun genel popülasyona yayılması (çalışma yüksek riskli, böbrek işlevi kötüleşen hastalardaydı).</li><li><strong>\"ARNI alan hastada KESİNLİKLE NT-proBNP\"</strong> ifadesi yumuşatıldı: kaynaklar neprilisinin BNP'yi yıktığını söylüyor, ama NT-proBNP'ye geçme önerisini bu sayfanın kaynakları açıkça yazmıyor.</li><li><strong>Loop diüretikleri sıkı randomize çalışmalarla sınanmamıştır;</strong> yüksek dozun kötü böbrek ve sağkalım sonuçlarıyla ilişkisi gözlemseldir ve endikasyon karıştırıcısı taşır.</li><li><strong>ESC ve ACC/AHA kılavuzlarının tam metni</strong> bu sayfanın kaynakları arasında değil; öneri sınıfları bu yüzden verilmedi.</li><li><strong>SMAC-HF</strong> (hipertonik salin + yüksek doz furosemid) yarar bildirdi ama körlenmemiş tasarım nedeniyle Braunwald pratiğe alınmadan önce yeni çalışma ister.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Braunwald adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul>"
     },
     {
       "heading": "Kılavuzlar Arası Fark",
