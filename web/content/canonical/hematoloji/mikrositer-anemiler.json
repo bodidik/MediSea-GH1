@@ -1,7 +1,7 @@
 {
   "title": "Mikrositer Anemiler",
   "meta": {
-    "updatedAt": "14 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "Anemi", "Mikrositer", "MCV", "Talasemi", "Sideroblastik", "Yapay Zeka Taslağı"],
     "parent": "anemiler",
     "order": 31
@@ -13,7 +13,7 @@
     },
     {
       "heading": "Ayırıcı Tanı (TAILS Akronimi)",
-      "html": "<p>Mikrositer anemilerin ayırıcı tanısı, tıbbın en meşhur akronimlerinden biri olan <strong>TAILS</strong> ile akılda tutulur:</p><ul class=\"mb-4\"><li><strong>T - Talasemi (Thalassemia):</strong> Globin zinciri sentez kusuru. (Genetik mutasyonlar).</li><li><strong>A - Anemia of Chronic Disease (Kronik Hastalık Anemisi):</strong> İleri evrede demirin makrofajlarda hapsolması nedeniyle mikrositerleşir. (Hepsidin yüksekliği).</li><li><strong>I - Iron Deficiency (Demir Eksikliği Anemisi - DEA):</strong> Demir eksikliği. (Dünyada en sık neden).</li><li><strong>L - Lead Poisoning (Kurşun Zehirlenmesi):</strong> Porfirin sentezindeki enzimlerin (ALA dehidrataz ve Ferroşelataz) kurşun tarafından inhibe edilmesi.</li><li><strong>S - Sideroblastic Anemia (Sideroblastik Anemi):</strong> Porfirin halkasının sentez kusuru. Demir vardır ama hem halkasına giremez, mitokondride birikir.</li></ul>"
+      "html": "<p>Mikrositer anemilerin ayırıcı tanısı, tıbbın en meşhur akronimlerinden biri olan <strong>TAILS</strong> ile akılda tutulur:</p><ul class=\"mb-4\"><li><strong>T - Talasemi (Thalassemia):</strong> Globin zinciri sentez kusuru. (Genetik mutasyonlar).</li><li><strong>A - Anemia of Chronic Disease (Kronik Hastalık Anemisi):</strong> İleri evrede demirin makrofajlarda hapsolması nedeniyle mikrositerleşir. (Hepsidin yüksekliği).</li><li><strong>I - Iron Deficiency (Demir Eksikliği Anemisi - DEA):</strong> Demir eksikliği. (Dünyada en sık neden).</li><li><strong>L - Lead Poisoning (Kurşun Zehirlenmesi):</strong> Porfirin sentezindeki enzimlerin (ALA dehidrataz ve Ferroşelataz) kurşun tarafından inhibe edilmesi.</li><li><strong>S - Sideroblastic Anemia (Sideroblastik Anemi):</strong> Porfirin halkasının sentez kusuru. Demir vardır ama hem halkasına giremez, mitokondride birikir.</li></ul><figure class=\"my-6\"><a href=\"/images/hematoloji/mikrositer-hemoglobin-uc-bilesen.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/mikrositer-hemoglobin-uc-bilesen.svg\" width=\"640\" height=\"434\" loading=\"lazy\" alt=\"Demir eksikliği ve kronik hastalık demiri, kurşun ve sideroblastik anemi porfirini, talasemi globini etkiler; hemoglobin azalır, eritrosit küçülür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. TAILS: hemoglobin yapımı hangi basamakta aksar? (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Tanısal Algoritma ve Mentzer İndeksi",
