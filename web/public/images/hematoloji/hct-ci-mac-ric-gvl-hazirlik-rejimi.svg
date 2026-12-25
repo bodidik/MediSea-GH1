@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" width="640" height="398" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">HCT-CI yüksek hastada azaltılmış yoğunluklu hazırlık rejimi ve graft versus lösemi etkisi</title>
+<desc id="d">Solda miyeloablatif rejim: yüksek doz kemoterapi lösemi hücrelerini kendisi öldürür, organ yükü ağırdır. Sağda azaltılmış yoğunluklu rejim: kemoterapi hafiftir, kalan lösemi hücrelerini donörün T hücreleri öldürür. Altta yoğun indüksiyon alan 60 yaş üstü AML hastasında 8 haftalık ölüm: HCT-CI 0 da yüzde 3, 1–2 de yüzde 11, 3 ve üstünde yüzde 29.</desc>
+<rect width="640" height="398" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Organ rezervi azsa işi donör hücresi yapar</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Miyeloablatif (MAC)</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Azaltılmış yoğunluk (RIC, NMA)</text>
+<path d="M320 48 L320 224" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="84" width="110" height="28" rx="8" fill="#7f1d1d"/><text x="75" y="102" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">yüksek doz</text>
+<path d="M132 98 L170 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M132 98 L170 150" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="188" cy="106" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M183 101 L193 111 M193 101 L183 111" stroke="#dc2626" stroke-width="4"/>
+<circle cx="222" cy="124" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M217 119 L227 129 M227 119 L217 129" stroke="#dc2626" stroke-width="4"/>
+<circle cx="190" cy="150" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M185 145 L195 155 M195 145 L185 155" stroke="#dc2626" stroke-width="4"/>
+<circle cx="228" cy="164" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M223 159 L233 169 M233 159 L223 169" stroke="#dc2626" stroke-width="4"/>
+<text x="208" y="196" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">kemoterapi öldürür</text>
+<text x="20" y="144" font-size="11.5" font-weight="800" fill="#7f1d1d">organ yükü</text>
+<text x="20" y="160" font-size="11.5" font-weight="800" fill="#7f1d1d">ağır</text>
+<rect x="330" y="72" width="110" height="28" rx="8" fill="#1e293b"/><text x="385" y="90" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">hafif doz</text>
+<path d="M442 86 L494 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="352" cy="136" r="14" fill="#a7f3d0" stroke="#047857" stroke-width="1.5"/><text x="352" y="140" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">T</text><circle cx="384" cy="158" r="14" fill="#a7f3d0" stroke="#047857" stroke-width="1.5"/><text x="384" y="162" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">T</text><circle cx="354" cy="180" r="14" fill="#a7f3d0" stroke="#047857" stroke-width="1.5"/><text x="354" y="184" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">T</text>
+<path d="M370 136 L494 114" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#o)"/>
+<path d="M402 158 L494 144" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#o)"/>
+<path d="M372 180 L494 170" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="516" cy="98" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M511 93 L521 103 M521 93 L511 103" stroke="#dc2626" stroke-width="4"/>
+<circle cx="552" cy="116" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M547 111 L557 121 M557 111 L547 121" stroke="#dc2626" stroke-width="4"/>
+<circle cx="516" cy="142" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M511 137 L521 147 M521 137 L511 147" stroke="#dc2626" stroke-width="4"/>
+<circle cx="552" cy="160" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M547 155 L557 165 M557 155 L547 165" stroke="#dc2626" stroke-width="4"/>
+<circle cx="516" cy="176" r="13" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/><path d="M511 171 L521 181 M521 171 L511 181" stroke="#dc2626" stroke-width="4"/>
+<text x="376" y="212" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">donör T hücresi</text>
+<text x="540" y="212" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">GVL etkisi</text>
+<text x="20" y="250" font-size="11.5" font-weight="800" fill="#1e293b">8 haftalık ölüm (60 yaş üstü AML, yoğun indüksiyon; Giles 2007)</text>
+<text x="20" y="274" font-size="11.5" fill="#1e293b">HCT-CI 0</text>
+<rect x="110" y="263" width="36" height="14" fill="#059669" stroke="none"/>
+<text x="154" y="274" font-size="11.5" font-weight="800" fill="#1e293b">%3</text>
+<text x="20" y="296" font-size="11.5" fill="#1e293b">HCT-CI 1–2</text>
+<rect x="110" y="285" width="132" height="14" fill="#d97706" stroke="none"/>
+<text x="250" y="296" font-size="11.5" font-weight="800" fill="#1e293b">%11</text>
+<text x="20" y="318" font-size="11.5" fill="#1e293b">HCT-CI ≥3</text>
+<rect x="110" y="307" width="348" height="14" fill="#dc2626" stroke="none"/>
+<text x="466" y="318" font-size="11.5" font-weight="800" fill="#1e293b">%29</text>
+<rect x="20" y="336" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="356" font-size="12.5" font-weight="800" fill="#1e293b">Tek skor yetmez</text><text x="32" y="375" font-size="11.5" fill="#1e293b">HCT-CI organ hastalığını ölçer; yürüme, bilişsel durum, kırılganlık ve destek ayrıca değerlendirilir</text>
+</svg>
