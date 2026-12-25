@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 294" width="640" height="294" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">LDL-C’de eşit mutlak düşüşün kalan riskte eşit oranlı azalma yapması</title>
+<desc id="d">Üç sütun. Başlangıç riski 100 kabul edilir. LDL-C 40 mg/dL düşünce risk yüzde 22 azalır ve 78 kalır. Bir 40 mg/dL daha düşünce azalma 100 üzerinden değil 78 üzerinden hesaplanır: yaklaşık 17 birim, kalan yaklaşık 61. Toplam azalma yaklaşık yüzde 39–40’tır; oran sabittir, silinen miktar her basamakta küçülür.</desc>
+<rect width="640" height="294" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Her 40 mg/dL, kalan riskin %22’sini siler</text>
+<path d="M70 262 L70 62" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M70 262 L438 262" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="20" y="56" font-size="11.5" font-weight="800" fill="#1e293b">kalan risk (başlangıç = 100)</text>
+<rect x="95" y="82" width="84" height="180" fill="#fca5a5" stroke="#475569"/>
+<text x="137" y="106" font-size="16" font-weight="800" text-anchor="middle" fill="#1e293b">100</text>
+<text x="137" y="280" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">başlangıç</text>
+<rect x="215" y="121.6" width="84" height="140.4" fill="#fcd34d" stroke="#475569"/>
+<text x="257" y="145.6" font-size="16" font-weight="800" text-anchor="middle" fill="#1e293b">78</text>
+<text x="257" y="280" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">−40 mg/dL</text>
+<rect x="215" y="82" width="84" height="39.6" fill="#fff" stroke="#dc2626" stroke-dasharray="4 3"/>
+<text x="257" y="105.79999999999998" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">−%22</text>
+<rect x="335" y="152.2" width="84" height="109.8" fill="#86efac" stroke="#475569"/>
+<text x="377" y="176.2" font-size="16" font-weight="800" text-anchor="middle" fill="#1e293b">~61</text>
+<text x="377" y="280" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">−80 mg/dL</text>
+<rect x="335" y="121.6" width="84" height="30.6" fill="#fff" stroke="#dc2626" stroke-dasharray="4 3"/>
+<text x="377" y="140.89999999999998" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">−%22</text>
+<rect x="450" y="72" width="170" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="462" y="92" font-size="12.5" font-weight="800" fill="#78350f">Oran sabit</text><text x="462" y="111" font-size="11.5" fill="#78350f">her adımda %22</text>
+<rect x="450" y="136" width="170" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="462" y="156" font-size="12.5" font-weight="800" fill="#1e3a8a">Miktar küçülür</text><text x="462" y="175" font-size="11.5" fill="#1e3a8a">önce 22 birim</text><text x="462" y="193" font-size="11.5" fill="#1e3a8a">sonra ~17 birim</text>
+<rect x="450" y="218" width="170" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="462" y="238" font-size="12.5" font-weight="800" fill="#064e3b">Toplam ≈ %40</text><text x="462" y="257" font-size="11.5" fill="#064e3b">0,78 × 0,78 ≈ 0,61</text>
+</svg>
