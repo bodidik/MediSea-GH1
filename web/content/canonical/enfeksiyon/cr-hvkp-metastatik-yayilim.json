@@ -2,7 +2,7 @@
   "title": "CR-hvKP: Metastatik Yayılımın Klinik İzlemi",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "21 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Mikrobiyoloji",
       "Enfeksiyon Hastalıkları",
@@ -15,6 +15,24 @@
     "parent": "cr-hvkp-hipervirulan-varyant",
     "order": 3,
     "kaynaklar": [
+      {
+        "ad": "Cheng NC, Yu YC, Tai HC, et al. Recent trend of necrotizing fasciitis in Taiwan: focus on monomicrobial Klebsiella pneumoniae necrotizing fasciitis. Clin Infect Dis 2012;55(7):930–939",
+        "yil": 2012,
+        "url": "https://doi.org/10.1093/cid/cis565",
+        "tur": "makale"
+      },
+      {
+        "ad": "Durand ML, Calderwood SB, Weber DJ, et al. Acute bacterial meningitis in adults. A review of 493 episodes. N Engl J Med 1993;328(1):21–28",
+        "yil": 1993,
+        "url": "https://doi.org/10.1056/NEJM199301073280104",
+        "tur": "makale"
+      },
+      {
+        "ad": "Fang CT, Chen YC, Chang SC, et al. Klebsiella pneumoniae meningitis: timing of antimicrobial therapy and prognosis. QJM 2000;93(1):45–53",
+        "yil": 2000,
+        "url": "https://doi.org/10.1093/qjmed/93.1.45",
+        "tur": "makale"
+      },
       {
         "ad": "Yu WL. Clinical features, diagnosis, and treatment of Klebsiella pneumoniae infection. UpToDate (son güncelleme 1 Nis 2025)",
         "yil": 2025,
@@ -39,7 +57,7 @@
     },
     {
       "heading": "🧠 2. Merkezi Sinir Sistemi",
-      "html": "<div class=\"bg-violet-50 border border-violet-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-violet-900 text-[11px] uppercase mb-2\">Menenjit ve beyin apsesi (UpToDate)</h4><ul class=\"text-[11px] text-violet-900 space-y-1.5 list-disc pl-4\"><li>Tayvan serilerinde metastazların üçte biri (karaciğer apsesi hastalarının %4,2'si) menenjit ve/veya beyin apsesiydi; menenjit beyin apsesinden sıktır, bazı hastalarda ikisi birlikte olur.</li><li>Metastatik SSS enfeksiyonu olan 9 hastanın 5'inde tedavi sonrası belirgin nörolojik kalıntı kaldı. Uygun antibiyotikle tedavi edilen 29 <em>K. pneumoniae</em> menenjitinde kötü sonucun ana öngördürücüsü başlangıçta <strong>Glasgow koma skalasının 7 ya da altı</strong> olmasıydı.</li><li>Belirtiler: ateş, bilinç değişikliği, nöbet, ense sertliği (toplum kökenlide %94). BOS'ta yüksek lökosit ve protein, düşük şeker; Gram boyamada basil olguların üçte birinden azında görülür.</li><li>ABD ve Avrupa'da <em>K. pneumoniae</em> toplum kökenli menenjitin nadir nedenidir (Hollanda'da 696 olgunun 1'i); hastane kökenli menenjitte daha sıktır (ABD'de 151 olgunun %8,6'sı), özellikle beyin cerrahisinden sonra.</li></ul></div>"
+      "html": "<div class=\"bg-violet-50 border border-violet-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-violet-900 text-[11px] uppercase mb-2\">Menenjit ve beyin apsesi (UpToDate)</h4><ul class=\"text-[11px] text-violet-900 space-y-1.5 list-disc pl-4\"><li>Tayvan serilerinde metastazların üçte biri (karaciğer apsesi hastalarının %4,2'si) menenjit ve/veya beyin apsesiydi; menenjit beyin apsesinden sıktır, bazı hastalarda ikisi birlikte olur.</li><li>Metastatik SSS enfeksiyonu olan 9 hastanın 5'inde tedavi sonrası belirgin nörolojik kalıntı kaldı. Uygun antibiyotikle tedavi edilen 29 <em>K. pneumoniae</em> menenjitinde kötü sonucun ana öngördürücüsü başlangıçta <strong>Glasgow koma skalasının 7 ya da altı</strong> olmasıydı (Fang 2000).</li><li>Belirtiler: ateş, bilinç değişikliği, nöbet, ense sertliği (toplum kökenlide %94). BOS'ta yüksek lökosit ve protein, düşük şeker; Gram boyamada basil olguların üçte birinden azında görülür.</li><li>ABD ve Avrupa'da <em>K. pneumoniae</em> toplum kökenli menenjitin nadir nedenidir (Hollanda'da 696 olgunun 1'i); hastane kökenli menenjitte daha sıktır (ABD'de 151 olgunun %8,6'sı), özellikle beyin cerrahisinden sonra (Durand 1993).</li></ul></div>"
     },
     {
       "heading": "🫁 3. Akciğer ve Plevra",
@@ -47,7 +65,7 @@
     },
     {
       "heading": "💪 4. Kas, İskelet ve Yumuşak Doku",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">UpToDate</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>Nekrotizan fasiit ve miyozit:</strong> Tayvan'da daha sık; bir seride en sık etken. Ağrı, şişlik, kızarıklık ve sistemik toksisite; bazı hastalarda deri bulgusu olmadan <strong>dayanılmaz ağrı</strong> tek ilk belirtidir. 15 tek etkenli olguda bakteriyemi %80, uzak apse %27. Karaciğer apsesinden metastaz olarak da gelişebilir.</li><li><strong>Piyomiyozit:</strong> geçici bakteriyeminin önceki kas hasarına yerleşmesi; karaciğer apsesi, septik artrit, endoftalmi, akciğer apsesi eşlik edebilir.</li><li><strong>Omurga:</strong> spondilodiskit, vertebral osteomiyelit, epidural apse; karaciğer apsesinin metastazı olabilir.</li><li><strong>Septik artrit:</strong> diz ya da kalçada; eklem boşluğunda ve çevre dokuda gaz olabilir.</li><li><strong>Psoas apsesi:</strong> çoğunlukla Tayvan'dan; diyabet en sık altta yatan hastalık, karaciğer apsesi, idrar yolu ya da boyun apsesinden yayılım.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">UpToDate</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>Nekrotizan fasiit ve miyozit:</strong> Tayvan'da daha sık; bir seride en sık etken. Ağrı, şişlik, kızarıklık ve sistemik toksisite; bazı hastalarda deri bulgusu olmadan <strong>dayanılmaz ağrı</strong> tek ilk belirtidir. 15 tek etkenli olguda bakteriyemi %80, uzak apse %27 (Cheng 2012). Karaciğer apsesinden metastaz olarak da gelişebilir.</li><li><strong>Piyomiyozit:</strong> geçici bakteriyeminin önceki kas hasarına yerleşmesi; karaciğer apsesi, septik artrit, endoftalmi, akciğer apsesi eşlik edebilir.</li><li><strong>Omurga:</strong> spondilodiskit, vertebral osteomiyelit, epidural apse; karaciğer apsesinin metastazı olabilir.</li><li><strong>Septik artrit:</strong> diz ya da kalçada; eklem boşluğunda ve çevre dokuda gaz olabilir.</li><li><strong>Psoas apsesi:</strong> çoğunlukla Tayvan'dan; diyabet en sık altta yatan hastalık, karaciğer apsesi, idrar yolu ya da boyun apsesinden yayılım.</li></ul></div>"
     },
     {
       "heading": "🫄 5. Karın İçi, Damar ve Diğer",
@@ -63,7 +81,7 @@
     },
     {
       "heading": "Okurken Dikkat: Rakamların Arkası",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Önceki sürümden düzeltilenler:</strong> sayfa CR-hvKP'ye özgü metastaz verisi sunuyor gibiydi; okunan kaynaklardaki veriler hipervirülan (çoğu duyarlı) <em>K. pneumoniae</em> ve karaciğer apsesi serilerinden. Karbapenem direncinin metastaz sıklığını değiştirdiğine dair veri yok. \"Ventrikülit, subdural ampiyem, hidrosefali\" ve \"dalak için rutin abdominal USG\" ifadeleri kaynakta bu biçimde yok, çıkarıldı.</li><li><strong>Seriler Tayvan'dan.</strong> Batı'da sendrom daha seyrek; oranlar her yere taşınamaz.</li><li><strong>\"Metastaz %12\" ile \"%10–16\" aynı soruya yanıt değil;</strong> biri tüm metastazları, öbürü menenjit ve endoftalmi gibi ağır metastazları anlatıyor.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Önceki sürümden düzeltilenler:</strong> sayfa CR-hvKP'ye özgü metastaz verisi sunuyor gibiydi; okunan kaynaklardaki veriler hipervirülan (çoğu duyarlı) <em>K. pneumoniae</em> ve karaciğer apsesi serilerinden. Karbapenem direncinin metastaz sıklığını değiştirdiğine dair veri yok. \"Ventrikülit, subdural ampiyem, hidrosefali\" ve \"dalak için rutin abdominal USG\" ifadeleri kaynakta bu biçimde yok, çıkarıldı.</li><li><strong>Seriler Tayvan'dan.</strong> Batı'da sendrom daha seyrek; oranlar her yere taşınamaz.</li><li><strong>\"Metastaz %12\" ile \"%10–16\" aynı soruya yanıt değil;</strong> biri tüm metastazları, öbürü menenjit ve endoftalmi gibi ağır metastazları anlatıyor.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Mandell adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",

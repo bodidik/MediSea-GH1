@@ -2,7 +2,7 @@
   "title": "CR-hvKP ve hvKP: Yıkıcı Endoftalmi Komplikasyonu",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "21 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Mikrobiyoloji",
       "Enfeksiyon Hastalıkları",
@@ -15,6 +15,30 @@
     "parent": "cr-hvkp-metastatik-yayilim",
     "order": 1,
     "kaynaklar": [
+      {
+        "ad": "Ang M, Jap A, Chee SP. Prognostic factors and outcomes in endogenous Klebsiella pneumoniae endophthalmitis. Am J Ophthalmol 2011;151(2):338–44.e2",
+        "yil": 2011,
+        "url": "https://doi.org/10.1016/j.ajo.2010.08.036",
+        "tur": "makale"
+      },
+      {
+        "ad": "Cheng DL, Liu YC, Yen MY, et al. Septic metastatic lesions of pyogenic liver abscess. Their association with Klebsiella pneumoniae bacteremia in diabetic patients. Arch Intern Med 1991;151(8):1557–1559",
+        "yil": 1991,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1872659/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Fang CT, Lai SY, Yi WC, et al. Klebsiella pneumoniae genotype K1: an emerging pathogen that causes septic ocular or central nervous system complications from pyogenic liver abscess. Clin Infect Dis 2007;45(3):284–293",
+        "yil": 2007,
+        "url": "https://doi.org/10.1086/519262",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wang JH, Liu YC, Lee SS, et al. Primary liver abscess due to Klebsiella pneumoniae in Taiwan. Clin Infect Dis 1998;26(6):1434–1438",
+        "yil": 1998,
+        "url": "https://doi.org/10.1086/516369",
+        "tur": "makale"
+      },
       {
         "ad": "Yu WL. Clinical features, diagnosis, and treatment of Klebsiella pneumoniae infection. UpToDate (son güncelleme 1 Nis 2025)",
         "yil": 2025,
@@ -41,7 +65,7 @@
     },
     {
       "heading": "📊 1. Sıklık ve Kaynak Odaklar",
-      "html": "<div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">UpToDate</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Tayvan'dan üç seride (524 karaciğer apsesi hastası) metastatik enfeksiyon %12'ydi; bunların yarısı endoftalmi (<strong>toplamın %6'sı</strong>).</li><li>Karaciğer apsesine sınırlı değil: perinefrik apse, piyelonefrit, prostatit, prostat apsesi ve akciğer enfeksiyonundan da seyrek olarak bildirildi.</li><li>24 böbrek apsesi olgusunda metastatik enfeksiyon %13'tü ve endoftalmi olarak görülen olgular var.</li></ul></div>"
+      "html": "<div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">UpToDate</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Tayvan'dan üç seride (524 karaciğer apsesi hastası) metastatik enfeksiyon %12'ydi; bunların yarısı endoftalmi (<strong>toplamın %6'sı</strong>) (Fang 2007; Wang 1998; Cheng 1991).</li><li>Karaciğer apsesine sınırlı değil: perinefrik apse, piyelonefrit, prostatit, prostat apsesi ve akciğer enfeksiyonundan da seyrek olarak bildirildi.</li><li>24 böbrek apsesi olgusunda metastatik enfeksiyon %13'tü ve endoftalmi olarak görülen olgular var.</li></ul></div>"
     },
     {
       "heading": "🩺 2. Belirtiler ve Hipopiyon",
@@ -49,7 +73,7 @@
     },
     {
       "heading": "⏱️ 3. Seyir ve Görme Sonucu",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Enfeksiyon çoğu kez fulminan seyreder ve özellikle belirtilerden sonra <strong>24 saati aşan</strong> tanı ve tedavi gecikmesinde hızla kalıcı görme kaybına ilerler. 61 hastalık geriye dönük bir derlemede başvuruda hastaların <strong>%87</strong>'sinde görme keskinliği kötüydü (&lt;4/200); 3 ay sonra %76'sında kötü görme sürüyordu ve <strong>%58</strong>'inde ışık algısı yoktu. Başvuruda iyi görme ve tedaviye erken başlama görmenin korunma olasılığını artırır (UpToDate).</p><figure class=\"my-6\" data-hareketli><a href=\"/images/enfeksiyon/hvkp-metastaz-arama.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/hvkp-metastaz-arama.svg\" width=\"640\" height=\"830\" loading=\"lazy\" alt=\"Toplumda gelişen Klebsiella pneumoniae karaciğer apsesinde ya da kaynağı bilinmeyen bakteriyemide hipervirülan suş düşünülür ve metastatik odaklar aranır. Gözde ağrı, bulanık görme ya da kızarıklık varsa hemen göz muayenesi yapılır; belirtilerden sonra 24 saati aşan gecikme kalıcı görme kaybına yol açar. Bilinç değişikliği, nöbet ya da ense sertliğinde beyin görüntülemesi ve beyin omurilik sıvısı incelemesi yapılır; Glasgow koma skalası 7 ve altı kötü sonucu öngörür. Uygun antibiyotiğe karşın ateş sürüyorsa karın ultrasonografisi ya da bilgisayarlı tomografiyle sessiz apse ve metastaz aranır. Akciğer apsesi ve ampiyem için göğüs grafisi ve toraks tomografisi; boyun ve psoas apseleri de görülebilir. Deri bulgusu olmadan dayanılmaz ağrı nekrotizan fasiiti düşündürür; piyomiyozit, spondilit ve septik artrit de gelişebilir. Tedavi duyarlılığa göre antibiyotik ve apse drenajıdır; endoftalmide intravitreal antibiyotik ve vitrektomi sistemik tedaviye eklenir. Klasik hipervirülan suşlar çoğu kez her kuşak sefalosporine duyarlıdır. Karbapenem direnci de varsa tedavi karbapeneme dirençli Enterobacterales gibi karbapenemaz türüne göre yeni ilaçlarla yapılır; drenaj ve kaynak kontrolü daha da belirleyicidir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><button type=\"button\" data-sekil-oynat class=\"mt-3 mx-auto flex items-center gap-1.5 min-h-[44px] px-4 rounded-full border border-sky-200 bg-sky-50 text-sm font-bold text-sky-800 hover:bg-sky-100\"><span aria-hidden=\"true\">▶</span> Tekrar oynat</button><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Hipervirülan K. pneumoniae enfeksiyonunda metastatik odak nerede ve nasıl aranır (şematik; UpToDate, Mandell). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Enfeksiyon çoğu kez fulminan seyreder ve özellikle belirtilerden sonra <strong>24 saati aşan</strong> tanı ve tedavi gecikmesinde hızla kalıcı görme kaybına ilerler. 61 hastalık geriye dönük bir derlemede başvuruda hastaların <strong>%87</strong>'sinde görme keskinliği kötüydü (&lt;4/200) (Ang 2011); 3 ay sonra %76'sında kötü görme sürüyordu ve <strong>%58</strong>'inde ışık algısı yoktu. Başvuruda iyi görme ve tedaviye erken başlama görmenin korunma olasılığını artırır (UpToDate).</p><figure class=\"my-6\" data-hareketli><a href=\"/images/enfeksiyon/hvkp-metastaz-arama.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/hvkp-metastaz-arama.svg\" width=\"640\" height=\"830\" loading=\"lazy\" alt=\"Toplumda gelişen Klebsiella pneumoniae karaciğer apsesinde ya da kaynağı bilinmeyen bakteriyemide hipervirülan suş düşünülür ve metastatik odaklar aranır. Gözde ağrı, bulanık görme ya da kızarıklık varsa hemen göz muayenesi yapılır; belirtilerden sonra 24 saati aşan gecikme kalıcı görme kaybına yol açar. Bilinç değişikliği, nöbet ya da ense sertliğinde beyin görüntülemesi ve beyin omurilik sıvısı incelemesi yapılır; Glasgow koma skalası 7 ve altı kötü sonucu öngörür. Uygun antibiyotiğe karşın ateş sürüyorsa karın ultrasonografisi ya da bilgisayarlı tomografiyle sessiz apse ve metastaz aranır. Akciğer apsesi ve ampiyem için göğüs grafisi ve toraks tomografisi; boyun ve psoas apseleri de görülebilir. Deri bulgusu olmadan dayanılmaz ağrı nekrotizan fasiiti düşündürür; piyomiyozit, spondilit ve septik artrit de gelişebilir. Tedavi duyarlılığa göre antibiyotik ve apse drenajıdır; endoftalmide intravitreal antibiyotik ve vitrektomi sistemik tedaviye eklenir. Klasik hipervirülan suşlar çoğu kez her kuşak sefalosporine duyarlıdır. Karbapenem direnci de varsa tedavi karbapeneme dirençli Enterobacterales gibi karbapenemaz türüne göre yeni ilaçlarla yapılır; drenaj ve kaynak kontrolü daha da belirleyicidir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><button type=\"button\" data-sekil-oynat class=\"mt-3 mx-auto flex items-center gap-1.5 min-h-[44px] px-4 rounded-full border border-sky-200 bg-sky-50 text-sm font-bold text-sky-800 hover:bg-sky-100\"><span aria-hidden=\"true\">▶</span> Tekrar oynat</button><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Hipervirülan K. pneumoniae enfeksiyonunda metastatik odak nerede ve nasıl aranır (şematik; UpToDate, Mandell). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🔄 4. Çift Yönlü Klinik Refleks ve Tedavi",
@@ -61,7 +85,7 @@
     },
     {
       "heading": "Okurken Dikkat: Rakamların Arkası",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Veriler hipervirülan (çoğu duyarlı) K. pneumoniae'den.</strong> Sayfa başlığı CR-hvKP'yi de anıyor; ama karbapenem direncinin endoftalmi sıklığını ya da görme sonucunu değiştirdiğine dair veri yok.</li><li><strong>%58 ışık algısı kaybı</strong> geriye dönük ve seçilmiş bir seriden; hafif olgular yayımlanmamış olabilir.</li><li><strong>Önceki sürümle karşılaştırma:</strong> rakamların hepsi UpToDate'te birebir bulundu; bu sürüme yalnız tedavi ilkesi (intravitreal antibiyotik ve vitrektomi) ve kaynaklar eklendi.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Sayıyı alırken</h4><ul class=\"text-[11px] text-amber-800 space-y-2 list-disc list-inside ml-1\"><li><strong>Veriler hipervirülan (çoğu duyarlı) K. pneumoniae'den.</strong> Sayfa başlığı CR-hvKP'yi de anıyor; ama karbapenem direncinin endoftalmi sıklığını ya da görme sonucunu değiştirdiğine dair veri yok.</li><li><strong>%58 ışık algısı kaybı</strong> geriye dönük ve seçilmiş bir seriden; hafif olgular yayımlanmamış olabilir.</li><li><strong>Önceki sürümle karşılaştırma:</strong> rakamların hepsi UpToDate'te birebir bulundu; bu sürüme yalnız tedavi ilkesi (intravitreal antibiyotik ve vitrektomi) ve kaynaklar eklendi.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate ve Mandell adları, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
