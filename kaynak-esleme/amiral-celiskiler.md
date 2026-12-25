@@ -215,3 +215,30 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Palyatif: McPherson 2019 (metadon), Davis 2024 (fentanil ve kaşeksi).
 - Gastroenteroloji ve romatoloji: ESPEN 2023 kronik intestinal yetmezlik kılavuzu, Al-Toma 2006 (kladribin dozu), Fautrel 2002.
 - Tirzepatid: yukarıda adı geçen derlemeler.
+
+## Teğmen sayfaları (25 Ara 2026)
+
+Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açıkça gösterdiği çelişki sayfada düzeltildi; özetin çözmediği doz, eşik ve oran değişmedi.
+
+### Düzeltilenler
+
+| sayfa | önceki bilgi | özgün yayının özeti | durum |
+|---|---|---|---|
+| Adrenal yetmezlik | Otoimmün olguların %50–65'inde başka bir otoimmün endokrin hastalık (UpToDate) | Zelissen 1995: %47. Erichsen 2009: %66. Tanı sayfasıyla aynı düzeltme | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Hipertiroidi | Karbimazol dozu metimazolden %40 yüksek; 10 mg karbimazol ≈ 6 mg metimazol | Jansson 1983: mol olarak eşdeğer; 15 mg karbimazol = 9,2 mg metimazol (oran yaklaşık 1,6) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Nakil sonrası osteoporoz | Pamidronatla kalça kaybı −%5,5 (UpToDate) | Kananen 2005: −%5,1 (kontrolde −%7,8) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+| Santral hipotiroidi | Beyin hasarlı 60 hastada GH eksikliği 3 hasta (UpToDate) | Marina 2024: GH eksikliği 2 hasta (1 tek başına, 1 hipogonadizmle birlikte) | **düzeltildi (kullanıcı kararı, 24 Ara 2026)** |
+
+### Özetin çözmediği, değiştirilmeyen bilgiler
+
+- SGLT2 inhibitörleri (iki sayfa): kandidoz %9,5 ve %2,6, idrar yolu enfeksiyonu %8,8 ve %6,1. UpToDate Clar 2012 ve Musso 2012'yi gösteriyor; oranlar özetlerde yok.
+- SGLT2 inhibitörleri: Fournier gangreninde risk artmadığını bulan meta-analiz için UpToDate'in verdiği numaralar olgu bildirimleri; atıf konmadı. Amputasyon ve beksagliflozin verileri FDA sayfası ve ürün bilgisi, PubMed kaydı yok.
+- Hiperparatiroidizm: 69 taş hastasında %54 hiperkalsiüri. Derlemenin verdiği Charles 2021 özeti %47 diyor, hasta kümesi farklı olabilir; atıf TEMD olarak kaldı.
+- İnsülinoma: 224 hastada %7 çoklu, %6 metastatik. UpToDate'in o cümledeki atfı tek olguluk bir yayın (Brennan 1980); atıf konmadı.
+- Hiperparatiroidizm: Vannucci 2019 künyesi UpToDate'te kitap bölümü olarak geçiyor ve PubMed kaydıyla uyuşmuyor; atıf konmadı.
+
+### Dönüştürülmeyen sayfalar ve nedeni
+
+### İstenecek tam metinler
+
+- Endokrinoloji (teğmen): Charles 2021 (paratiroidektomi ve taş), Clar 2012, Musso 2012.
