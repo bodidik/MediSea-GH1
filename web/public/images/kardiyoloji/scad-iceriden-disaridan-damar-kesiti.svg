@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 412" width="640" height="412" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Spontan koroner arter disseksiyonunda iki mekanizma</title>
+<desc id="d">Üç damar kesiti. Normalde lümen geniş, medya ve adventisya bitişiktir. İçten dışa mekanizmada intima yırtılır, kan medyaya girer, yalancı lümen oluşur ve intima flebi görülür. Dıştan içe mekanizmada vasa vasorum kanar, duvar içi hematom büyür, intimada yırtık yoktur. İkisinde de gerçek lümen dıştan basıyla daralır ve miyokard iskemisi olur. Stent hematomu ilerletebilir; lezyonların yüzde 95ten fazlası 1–3 ayda kendiliğinden iyileşir.</desc>
+<rect width="640" height="412" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">SCAD’de damar kesiti: içten dışa ve dıştan içe</text>
+<text x="110" y="60" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Normal</text>
+<text x="320" y="60" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">İçten dışa</text>
+<text x="530" y="60" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Dıştan içe</text>
+<circle cx="110" cy="128" r="58" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+<circle cx="110" cy="128" r="48" fill="#fecaca" stroke="#ef4444" stroke-width="2"/>
+<circle cx="320" cy="128" r="58" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+<circle cx="320" cy="128" r="48" fill="#fecaca" stroke="#ef4444" stroke-width="2"/>
+<circle cx="530" cy="128" r="58" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+<circle cx="530" cy="128" r="48" fill="#fecaca" stroke="#ef4444" stroke-width="2"/>
+<circle cx="110" cy="128" r="32" fill="#fff" stroke="#7f1d1d" stroke-width="2"/>
+<text x="110" y="132" font-size="11" text-anchor="middle" fill="#1e293b">lümen</text>
+<path d="M312 82 A47 47 0 1 1 312 174 Q354 128 312 82 Z" fill="#991b1b"/>
+<path d="M310 92 A37 37 0 0 0 310 164 Q334 128 310 92 Z" fill="#fff" stroke="#7f1d1d" stroke-width="2"/>
+<text x="300" y="132" font-size="11" text-anchor="middle" fill="#1e293b">gerçek</text>
+<path d="M522 82 A47 47 0 1 1 522 174 Q564 128 522 82 Z" fill="#991b1b"/>
+<path d="M520 92 A37 37 0 0 0 520 164 Q544 128 520 92 Z" fill="#fff" stroke="#7f1d1d" stroke-width="2"/>
+<text x="510" y="132" font-size="11" text-anchor="middle" fill="#1e293b">gerçek</text>
+<path d="M321 121 L334 121 L334 135 L321 135 Z" fill="#fff"/>
+<path d="M318 129 L344 129" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="580" cy="114" r="4" fill="#fff" stroke="#991b1b" stroke-width="2"/>
+<circle cx="583" cy="130" r="4" fill="#fff" stroke="#991b1b" stroke-width="2"/>
+<circle cx="580" cy="146" r="4" fill="#fff" stroke="#991b1b" stroke-width="2"/>
+<rect x="20" y="200" width="180" height="72" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="110" y="220" font-size="11.5" text-anchor="middle" fill="#1e293b">sarı: adventisya</text><text x="110" y="238" font-size="11.5" text-anchor="middle" fill="#1e293b">pembe: medya</text><text x="110" y="256" font-size="11.5" text-anchor="middle" fill="#1e293b">içteki çizgi: intima</text>
+<rect x="230" y="200" width="180" height="72" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="320" y="220" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">intima yırtılır</text><text x="320" y="238" font-size="11.5" text-anchor="middle" fill="#7f1d1d">kan medyaya girer</text><text x="320" y="256" font-size="11.5" text-anchor="middle" fill="#7f1d1d">yalancı lümen + flep</text>
+<rect x="440" y="200" width="180" height="72" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="530" y="220" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">vasa vasorum kanar</text><text x="530" y="238" font-size="11.5" text-anchor="middle" fill="#7f1d1d">duvar içi hematom</text><text x="530" y="256" font-size="11.5" text-anchor="middle" fill="#7f1d1d">intimada yırtık yok</text>
+<path d="M320 272 L320 294" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M530 272 L530 312 L502 312" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="140" y="296" width="360" height="32" rx="8" fill="#7f1d1d"/><text x="320" y="316" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">gerçek lümen dıştan basılır → iskemi, MI</text>
+<rect x="20" y="344" width="290" height="54" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="165" y="364" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">Stabil hasta: konservatif izlem</text><text x="165" y="382" font-size="11.5" text-anchor="middle" fill="#064e3b">1–3 ayda &gt; %95 kendiliğinden iyileşir</text>
+<rect x="330" y="344" width="290" height="54" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="475" y="364" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">Tel, balon, stent hematomu ilerletebilir</text><text x="475" y="382" font-size="11.5" text-anchor="middle" fill="#78350f">yalnız süren iskemi, şok, sol ana koronerde</text>
+</svg>
