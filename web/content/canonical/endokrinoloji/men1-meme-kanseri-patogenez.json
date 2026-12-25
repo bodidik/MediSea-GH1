@@ -1,8 +1,16 @@
 {
   "title": "MEN1 Meme Kanseri Patogenezi: Two-Hit, LOH ve Menin-ER-α Mekanizması",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Scarpa A, Chang DK, Nones K, et al. Whole-genome landscape of pancreatic neuroendocrine tumours. Nature 2017;543(7643):65–71",
+        "yil": 2017,
+        "url": "https://doi.org/10.1038/nature21063",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "men1",
-    "updatedAt": "11 Ağu 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "MEN1", "Meme Kanseri", "LOH", "Menin", "Östrojen Reseptörü", "Epigenetik", "Two-Hit"],
     "parent": "men1-meme-kanseri-tarama",
     "order": 1
@@ -22,7 +30,7 @@
     },
     {
       "heading": "BRCA1/2 ile İlişki: Bağımsız Patogenetik Mekanizma",
-      "html": "<p>MEN1 zeminindeki meme kanseri, BRCA1/2 mutasyonlarına bağlı kalıtsal meme-over kanseri sendromlarından (HBOC) <strong>tamamen bağımsız</strong> bir patogenetik mekanizmaya sahiptir. Mevcut klinik verilerde MEN1 ile BRCA1/2 arasında doğrudan bir ilişki gösterilmemiştir.</p><p class=\"mt-2\"><strong>Sporadik pNET Bağlamında Bir Uyarı:</strong> İlk etapta sporadik pNET tanısı alan hastaların yaklaşık %17'sinde germline BRCA2, CHEK2, MUTYH, VHL veya MEN1 mutasyonları saptanabilmektedir. Ancak bu bulgu, klinik MEN1 sendromu tanısı almış hastaların meme kanseri patogenezinde BRCA mutasyonlarının rol oynadığı anlamına gelmez. Genetik panellerde CHEK2 gibi genlerin meme kanseri riskiyle ilişkisi bilinmekle birlikte, MEN1 zeminindeki meme karsinogenezinin birincil moleküler sürücüsü <strong>doğrudan MEN1 gen inaktivasyonu ve menin kaybıdır</strong>.</p>"
+      "html": "<p>MEN1 zeminindeki meme kanseri, BRCA1/2 mutasyonlarına bağlı kalıtsal meme-over kanseri sendromlarından (HBOC) <strong>tamamen bağımsız</strong> bir patogenetik mekanizmaya sahiptir. Mevcut klinik verilerde MEN1 ile BRCA1/2 arasında doğrudan bir ilişki gösterilmemiştir.</p><p class=\"mt-2\"><strong>Sporadik pNET Bağlamında Bir Uyarı:</strong> İlk etapta sporadik pNET tanısı alan hastaların yaklaşık %17'sinde germline BRCA2, CHEK2, MUTYH, VHL veya MEN1 mutasyonları saptanabilmektedir (Scarpa 2017). Ancak bu bulgu, klinik MEN1 sendromu tanısı almış hastaların meme kanseri patogenezinde BRCA mutasyonlarının rol oynadığı anlamına gelmez. Genetik panellerde CHEK2 gibi genlerin meme kanseri riskiyle ilişkisi bilinmekle birlikte, MEN1 zeminindeki meme karsinogenezinin birincil moleküler sürücüsü <strong>doğrudan MEN1 gen inaktivasyonu ve menin kaybıdır</strong>.</p>"
     },
     {
       "heading": "Patogenez Özeti ve Klinik Yansıması",

@@ -1,8 +1,16 @@
 {
   "title": "Menin Proteini: Son Dönem Moleküler ve Klinik Gelişmeler",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Thevenon J, Bourredjem A, Faivre L, et al. Higher risk of death among MEN1 patients with mutations in the JunD interacting domain: a Groupe d'etude des Tumeurs Endocrines (GTE) cohort study. Hum Mol Genet 2013;22(10):1940–1948",
+        "yil": 2013,
+        "url": "https://doi.org/10.1093/hmg/ddt039",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "men1",
-    "updatedAt": "11 Ağu 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "MEN1", "Menin", "Epigenetik", "JunD", "DHODH", "Leflunomid", "LUMEN1", "Sentetik Ölümcüllük", "Osteoporoz"],
     "parent": "men1-sendromu",
     "order": 5
@@ -14,7 +22,7 @@
     },
     {
       "heading": "JunD Etkileşimi ve Klinik Risk Stratifikasyonu",
-      "html": "<p>Menin, AP-1 transkripsiyon faktörü JunD ile doğrudan etkileşerek onun proliferatif ve transformasyon aktivitesini mSin3A–HDAC ko-represör kompleksini promoter bölgelerine çağırarak baskılar.</p><p class=\"mt-2\"><strong>Mortaliteyi Belirleyen Mutasyon Alanı (Fransız GTE Kohort):</strong> JunD etkileşim alanını (<em>Loss of Interaction – LOI</em>) bozan patojenik varyantlar:</p><ul class=\"mb-4\"><li>Genel ölüm riski: <strong>Adjusted HR 1.88</strong></li><li>Timik NET ve GEP-NET kaynaklı kanser ölümü: <strong>Adjusted HR 2.34</strong></li></ul><p><strong>Yeni Varyant — c.1078del (2025):</strong> Kodon 360'ta saptanan heterozigot delesyon <strong>c.1078del (p.Ile360Serfs*8)</strong>, menin proteininin C-terminal JunD etkileşim alanını kesen bir truncation mutasyonudur. JunD represyon yeteneğinin tamamen ortadan kalkması, agresif timik karsinoid gelişimiyle doğrudan ilişkilendirilmiştir.</p>"
+      "html": "<p>Menin, AP-1 transkripsiyon faktörü JunD ile doğrudan etkileşerek onun proliferatif ve transformasyon aktivitesini mSin3A–HDAC ko-represör kompleksini promoter bölgelerine çağırarak baskılar.</p><p class=\"mt-2\"><strong>Mortaliteyi Belirleyen Mutasyon Alanı (Fransız GTE Kohort):</strong> JunD etkileşim alanını (<em>Loss of Interaction – LOI</em>) bozan patojenik varyantlar:</p><ul class=\"mb-4\"><li>Genel ölüm riski: <strong>Adjusted HR 1.88</strong></li><li>MEN1 spektrumundaki kanserlerden ölüm: <strong>Adjusted HR 2.34 (Thevenon 2013)</strong></li></ul><p><strong>Yeni Varyant — c.1078del (2025):</strong> Kodon 360'ta saptanan heterozigot delesyon <strong>c.1078del (p.Ile360Serfs*8)</strong>, menin proteininin C-terminal JunD etkileşim alanını kesen bir truncation mutasyonudur. JunD represyon yeteneğinin tamamen ortadan kalkması, agresif timik karsinoid gelişimiyle doğrudan ilişkilendirilmiştir.</p>"
     },
     {
       "heading": "Sentetik Ölümcüllük: DHODH İnhibisyonu ve LUMEN1 Çalışması",

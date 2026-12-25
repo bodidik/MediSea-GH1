@@ -1,8 +1,16 @@
 {
   "title": "İleri Okuma: IgA Spektrumunda MEST-C ve ISKDC Skorlamaları",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Trimarchi H, Barratt J, Cattran DC, et al. Oxford Classification of IgA nephropathy 2016: an update from the IgA Nephropathy Classification Working Group. Kidney Int 2017;91(5):1014–1021",
+        "yil": 2017,
+        "url": "https://doi.org/10.1016/j.kint.2017.02.003",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "iga-nefropatisi",
-    "updatedAt": "01 Nis 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "IgA Nefropatisi", "MEST-C", "ISKDC", "Böbrek Biyopsisi", "Kresentik GN"],
     "parent": "iga-nefropatisi-berger",
     "order": 5
@@ -10,7 +18,7 @@
   "sections": [
     {
       "heading": "🔬 Uzman Özeti: Oxford MEST-C Sınıflandırması",
-      "html": "<p class=\"text-sm font-medium leading-relaxed text-slate-700\">Oxford MEST-C sınıflandırması, 2009'da IgA nefropatisi (IgAN) için geliştirilmiş ve 2016'da kresentlerin (C) eklenmesiyle güncellenmiş uluslararası bir histopatolojik skorlama sistemidir. En büyük prognostik değeri; hastaların tanı anındaki klinik özelliklerinden (kan basıncı, proteinüri, GFR) <strong>bağımsız olarak</strong> Son Dönem Böbrek Yetmezliğine (SDBY) ilerleme riskini tek başına öngörebilmesidir.</p> "
+      "html": "<p class=\"text-sm font-medium leading-relaxed text-slate-700\">Oxford MEST-C sınıflandırması, 2009'da IgA nefropatisi (IgAN) için geliştirilmiş ve 2016'da kresentlerin (C) eklenmesiyle güncellenmiş uluslararası bir histopatolojik skorlama sistemidir (Trimarchi 2017). En büyük prognostik değeri; hastaların tanı anındaki klinik özelliklerinden (kan basıncı, proteinüri, GFR) <strong>bağımsız olarak</strong> Son Dönem Böbrek Yetmezliğine (SDBY) ilerleme riskini tek başına öngörebilmesidir.</p> "
     },
     {
       "heading": "1. MEST-C Lezyonlarının Spesifik Prognostik Değerleri",

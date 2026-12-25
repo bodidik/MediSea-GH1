@@ -1,8 +1,16 @@
 {
   "title": "TLS'de Farmakolojik Karşılaştırma: Rasburikaz vs Allopurinol",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Ko TM, Tsai CY, Chen SY, et al. Use of HLA-B*58:01 genotyping to prevent allopurinol induced severe cutaneous adverse reactions in Taiwan: national prospective cohort study. BMJ 2015;351:h4848",
+        "yil": 2015,
+        "url": "https://doi.org/10.1136/bmj.h4848",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "tumor-lizis",
-    "updatedAt": "11 May 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Farmakoloji", "Onkoloji", "Rasburikaz", "Allopurinol", "G6PD", "TLS"],
     "parent": "tumor-lizis-sendromu-kapsamli",
     "order": 3
@@ -18,7 +26,7 @@
     },
     {
       "heading": "⚠️ 3. Kontrendikasyonlar ve Hayatı Tehdit Eden Yan Etkiler",
-      "html": "<div class=\"space-y-4 mb-4\"><div class=\"bg-rose-900 border border-rose-700 p-4 rounded-xl shadow-xl text-white\"><h4 class=\"font-black text-rose-300 text-[11px] uppercase mb-2\">Rasburikaz ve G6PD Eksikliği (Kesin Kontrendikasyon)</h4><p class=\"text-[11px] text-rose-100 leading-relaxed mb-2\">Rasburikazın enzimatik reaksiyonu sırasında yan ürün olarak <strong>hidrojen peroksit</strong> açığa çıkar. G6PD eksikliği olanlarda hidrojen peroksit detoksifiye edilemeyeceği için şiddetli <strong>hemoliz ve methemoglobinemi</strong> gelişir.</p><p class=\"text-[11px] font-bold text-white bg-rose-800 p-2 rounded border border-rose-600\">Uygulama: G6PD eksikliği olanlarda (veya dışlanana kadar yatkın kökenlilerde) KESİNLİKLE KONTRENDİKEDİR. Hemoliz gelişirse ilaç derhal kalıcı olarak kesilir. (Ayrıca ardışık kullanımlarında anafilaksi riski artar).</p></div><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Allopurinol: Genetik Hipersensitivite ve Etkileşim</h4><ul class=\"text-[11px] text-indigo-800 space-y-2 list-disc list-inside ml-1\"><li><strong>SJS/TEN Riski:</strong> Han Çinlisi, Taylandlı veya Korelilerde sık görülen <strong>HLA-B*58:01</strong> allelini taşıyanlarda ölümcül kütanöz reaksiyonlara (Allopurinol Hipersensitivite Sendromu) yol açar. Alternatif olarak Febuksostat/Rasburikaz seçilmelidir.</li><li><strong>İlaç Etkileşimi:</strong> 6-merkaptopürin veya azatiyoprin (tiyopürinler) ile eş zamanlı kullanılacaksa, toksisiteyi önlemek için tiyopürin dozlarının <strong>normalin 1/3'ü veya 1/4'üne CİDDİ ŞEKİLDE AZALTILMASI</strong> zorunludur! (Rasburikazın böyle bir etkileşimi yoktur).</li></ul></div></div>"
+      "html": "<div class=\"space-y-4 mb-4\"><div class=\"bg-rose-900 border border-rose-700 p-4 rounded-xl shadow-xl text-white\"><h4 class=\"font-black text-rose-300 text-[11px] uppercase mb-2\">Rasburikaz ve G6PD Eksikliği (Kesin Kontrendikasyon)</h4><p class=\"text-[11px] text-rose-100 leading-relaxed mb-2\">Rasburikazın enzimatik reaksiyonu sırasında yan ürün olarak <strong>hidrojen peroksit</strong> açığa çıkar. G6PD eksikliği olanlarda hidrojen peroksit detoksifiye edilemeyeceği için şiddetli <strong>hemoliz ve methemoglobinemi</strong> gelişir.</p><p class=\"text-[11px] font-bold text-white bg-rose-800 p-2 rounded border border-rose-600\">Uygulama: G6PD eksikliği olanlarda (veya dışlanana kadar yatkın kökenlilerde) KESİNLİKLE KONTRENDİKEDİR. Hemoliz gelişirse ilaç derhal kalıcı olarak kesilir. (Ayrıca ardışık kullanımlarında anafilaksi riski artar).</p></div><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Allopurinol: Genetik Hipersensitivite ve Etkileşim</h4><ul class=\"text-[11px] text-indigo-800 space-y-2 list-disc list-inside ml-1\"><li><strong>SJS/TEN Riski:</strong> Han Çinlisi, Taylandlı veya Korelilerde sık görülen <strong>HLA-B*58:01</strong> allelini taşıyanlarda ölümcül kütanöz reaksiyonlara (Allopurinol Hipersensitivite Sendromu) yol açar (Ko 2015). Alternatif olarak Febuksostat/Rasburikaz seçilmelidir.</li><li><strong>İlaç Etkileşimi:</strong> 6-merkaptopürin veya azatiyoprin (tiyopürinler) ile eş zamanlı kullanılacaksa, toksisiteyi önlemek için tiyopürin dozlarının <strong>normalin 1/3'ü veya 1/4'üne CİDDİ ŞEKİLDE AZALTILMASI</strong> zorunludur! (Rasburikazın böyle bir etkileşimi yoktur).</li></ul></div></div>"
     },
     {
       "heading": "🧪 4. Laboratuvar Takibi ve Klinik Endikasyonlar",

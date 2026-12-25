@@ -319,6 +319,10 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 | İnkretin tedavileri ve pankreas kanseri | Shah ve ark.: DPP-4 inhibitörünün pankreas kanseri gelişimine etkisi olmadığı kanıtlandı | Shah 2020, Front Oncol (PMID 32296640): kanser hastalarında sağkalım çalışması; pankreas kanserinde sağkalım farkı yok (HR 1,07), gelişme riski ölçülmedi | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | AML tedavi algoritması | Azasitidin + venetoklaks tam remisyonu %18'den %65'e çıkarır | DiNardo 2020, N Engl J Med (VIALE-A, PMID 32786187): tam remisyon %17,9'dan %36,7'ye; bileşik tam remisyon %28,3'ten %66,4'e | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | IgA nefropatisi, yeni nesil B hücresi tedavileri | IGNAZ: felzartamab eGFR kaybını engelledi | Floege 2025, Kidney Int (PMID 40581166): eGFR azalması plaseboya göre daha küçük; böbrek fonksiyonunu koruma etkisi için ek kanıt gerekir | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| KOAH ve torasik epidural analjezi | Reentübasyon (%1,8/%2,6) ve uzamış ventilasyon (%0,9/%2,1) farkı genel anesteziye epidural eklenmesine bağlanıyordu | Hausman 2015, Anesth Analg (PMID 25526396): karşılaştırma genel anestezi yerine rejyonel anestezi (spinal, epidural, periferik blok). Epidural eklenmesinin pnömoni farkı van Lier 2011 (PMID 21796055) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Menin: moleküler gelişmeler | HR 2,34 timik NET ve GEP-NET kaynaklı kanser ölümü içindir | Thevenon 2013, Hum Mol Genet (PMID 23376981): HR 2,34 MEN1 spektrumundaki bütün kanserlerden ölüm için | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| SAMS'ta yeni nesil araçlar | GAUSS-3 ve ODYSSEY ALTERNATIVE: PCSK9 inhibitörleri kas yan etkisi yaratmaz | Nissen 2016 (PMID 27039291): kas yakınması %20,7'ye karşı ezetimib ile %28,8, fark anlamlı değil. Moriarty 2015 (PMID 26687696): atorvastatine göre HR 0,61 | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Bempedoik asit, ezetimib ve MACE | Ezetimib: 6 yılda KV ölüm, MI ve inmede ARR %2,2 | IMPROVE-IT, Cannon 2015 (PMID 26039521): birleşik sonlanım 7 yılda %32,7 ve %34,7, ARR %2,0; ortanca izlem 6 yıl | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 
 ### Değiştirilmeyen, kullanıcı kararı bekleyen bilgiler
 
@@ -326,8 +330,20 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 - ADPKD yenilikçi tedaviler: DIPAK-1'de böbrek hacmi artışı yıllık %3,55'e karşı %5,81 yazılı (KDIGO 2025 böyle aktarıyor, 120. hafta). Meijer 2018 özeti (PMID 30422235) %4,15'e karşı %5,56 veriyor; ölçüm zamanı farklı olabilir, değişmedi.
 - Delta anyon açığı: aynı 2,5 katsayısı burada da kullanılıyor (Feldman 2005 notu yukarıda); değişmedi.
 - Statin intoleransı: 2002 verisinin prospektüslerde “kara kutu uyarısı” olduğu yazılı; dayanağı bulunamadı, değişmedi.
+- Mineralokortikoid fazlalığı ayırıcı tanı|Normal UFF/UFE oranı 0,3–0,5|Palermo 1996 (PMID 8977758): sağlıklı kişilerde ortalama 0,54 ± 0,05; aralık UpToDate'ten, metin değiştirilmedi
+- Finerenon/ASI hiperkalemi|BrigHTN ve Target-HTN'de K ≥6,0 oranı %1,3–3,6; CONFIDENCE için "araştıran" ifadesi|Freeman 2023 (PMID 36342143) 2 hasta, Laffin 2023 (PMID 37690061) 6 hasta bildiriyor, oran özette yok. CONFIDENCE sonuçlandı: ikili tedavide UACR düşüşü tek ilaca göre %29–32 fazla (PMID 40470996)
+- KOAH, akciğer koruyucu ventilasyon|Normokapnik hastada hedef SpO₂ >%94|Echevarria 2021 (PMID 33243839): alevlenmede normokapnik hastada da %93 ve üzeri satürasyonda ölüm yüksek, hepsinde %88–92 öneriyor. Çalışma ventilasyondaki hastaları ayrı incelemiyor; metin değiştirilmedi
+- ET'de aspirin formülasyonu|ARES: enterik kaplıya dirençli hastalar düz aspirinle normale döndü|Rocca 2024 (PMID 38877813): ARES günde iki kez ile tek dozu karşılaştırıyor. Düz ve enterik kaplı farkını gösteren yayın Scavone 2020 (PMID 32717754) olabilir; metin değiştirilmedi
+- Tirzepatid ve semaglutid|SURPASS: 104 haftada HbA1c düşüşü %1,87–3,02, semaglutidden üstün|SURPASS-2, Frías 2021 (PMID 34170647): semaglutidle doğrudan karşılaştırma 40 hafta; 104 hafta başka SURPASS çalışmalarından geliyor olabilir, metin değiştirilmedi
 
 ### İstenecek tam metinler
 
 - Meijer 2018, JAMA 320:2010 (PMID 30422235): DIPAK-1'de 120. ve 132. hafta böbrek hacmi oranları için.
 - Granzow 2014, Ann Surg Oncol 21:1189 (PMID 24522988) ve aşamalı seriler: lenfödem sayfalarındaki %50–66 yaşam kalitesi artışının dayanağı için.
+- MEN1'de akromegali|DMSG: 8/8 hastada hormonal kontrol|de Laat 2015, J Clin Endocrinol Metab (PMID 26126205)
+- Pankreas kanseri, KRAS|RASolute 302: derece ≥3 toksisite %44 ve %58; karşılaştırma kolu gemsitabin + nab-paklitaksel|O'Reilly 2026, N Engl J Med (PMID 42223072): özet tüm nedenli derece ≥3 olayı %61,8 ve %69,6 veriyor, karşılaştırma kolunu yalnız "kemoterapi" diye anıyor
+- POD24'te bispesifik antikorlar|Mosunetuzumab: ORR %80,9, CR %59,6|Budde 2022, Lancet Oncol (PMID 35803286); Bartlett 2026, Am J Hematol (PMID 41862428)
+- SAMS'ta yeni nesil araçlar|SAMS-CI negatif öngörü değeri %91|Rosenson 2017 (PMID 28421332): özet yalnız gözlemciler arası uyumu (0,77) veriyor
+- Bempedoik asit, ezetimib ve MACE|SAMS hastalarında kombinasyonla LDL-K düşüşü %38|Ballantyne 2020 (PMID 31357887): plaseboya göre %38, ama hastalar en yüksek tolere edilen statini alıyordu
+- SF3B1 ve metastatik prolaktinoma|SF3B1 mutasyonlu prolaktinomaların %50'si metastatik|Li 2020 (PMID 32427851): özette metastaz oranı yok
+- PCSK9 inhibitörleri ve Lp(a)|MACE azalması ile ilişki yalnız Lp(a) ≥50 mg/dL iken anlamlı|Bittner 2020 (PMID 31948641) ve O'Donoghue 2019 (PMID 30586750): özetlerde bu eşik yok

@@ -1,8 +1,16 @@
 {
   "title": "POD24 Yüksek Riskli Foliküler Lenfoma Tedavi Algoritması",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Morschhauser F, Dahiya S, Palomba ML, et al. Lisocabtagene maraleucel in follicular lymphoma: the phase 2 TRANSCEND FL study. Nat Med 2024;30(8):2199–2207",
+        "yil": 2024,
+        "url": "https://doi.org/10.1038/s41591-024-02986-9",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "folikuler-lenfoma",
-    "updatedAt": "11 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "NHL", "Foliküler Lenfoma", "POD24", "İleri Okuma", "Tedavi"],
     "parent": "folikuler-lenfoma",
     "order": 2
@@ -18,7 +26,7 @@
     },
     {
       "heading": "Hücresel Tedaviler ve Konsolidasyon",
-      "html": "<p><strong>CAR-T Hücre Tedavisi:</strong> POD24 hastalarında en güçlü ve hedeflenen tedavi araçlarından biridir. <em>Lisokabtagen maraleusel (liso-cel)</em>, TRANSCEND-FL çalışmasında POD24 hastalarında 2. basamakta kullanıldığında %96 ORR (tamamı CR) gibi çarpıcı bir yanıt oranı göstermiştir. <em>Aksikabtagen siloleusel (axi-cel)</em> ve <em>tisagenlekleusel (tisa-cel)</em> de çoklu nüks veya ilk seriye dirençli FL'de FDA/EMA onaylıdır ve ikinci basamak tedaviden sadece kısmi yanıt (PR) alınan veya nüks eden uygun hastalarda konsolidasyon amaçlı veya kurtarma tedavisi olarak standart hale gelmiştir.</p><p><strong>Otolog Kök Hücre Nakli (ASCT):</strong> Geçmiş yıllarda kemoduyarlı erken nükslerde sağkalım avantajı sağladığı düşünülmekle birlikte, bu verilerin histolojik transformasyonlu hastaları da içermesi nedeniyle netliği tartışmalıdır. Günümüzde hedefe yönelik yeni ajanların ve CAR-T hücre tedavilerinin yaygınlaşmasıyla birlikte ASCT'nin FL'deki rolü ve kullanımı giderek azalmaktadır.</p>"
+      "html": "<p><strong>CAR-T Hücre Tedavisi:</strong> POD24 hastalarında en güçlü ve hedeflenen tedavi araçlarından biridir. <em>Lisokabtagen maraleusel (liso-cel)</em>, TRANSCEND-FL çalışmasında POD24 hastalarında 2. basamakta kullanıldığında %96 ORR (tamamı CR) gibi çarpıcı bir yanıt oranı göstermiştir (Morschhauser 2024). <em>Aksikabtagen siloleusel (axi-cel)</em> ve <em>tisagenlekleusel (tisa-cel)</em> de çoklu nüks veya ilk seriye dirençli FL'de FDA/EMA onaylıdır ve ikinci basamak tedaviden sadece kısmi yanıt (PR) alınan veya nüks eden uygun hastalarda konsolidasyon amaçlı veya kurtarma tedavisi olarak standart hale gelmiştir.</p><p><strong>Otolog Kök Hücre Nakli (ASCT):</strong> Geçmiş yıllarda kemoduyarlı erken nükslerde sağkalım avantajı sağladığı düşünülmekle birlikte, bu verilerin histolojik transformasyonlu hastaları da içermesi nedeniyle netliği tartışmalıdır. Günümüzde hedefe yönelik yeni ajanların ve CAR-T hücre tedavilerinin yaygınlaşmasıyla birlikte ASCT'nin FL'deki rolü ve kullanımı giderek azalmaktadır.</p>"
     },
     {
       "heading": "Yeni Nesil Hedefe Yönelik Ajanlar",

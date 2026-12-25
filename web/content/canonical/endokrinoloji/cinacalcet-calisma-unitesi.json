@@ -1,8 +1,16 @@
 {
   "title": "Cinacalcet (Kalsimimetik): Çalışma Ünitesi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Chertow GM, Block GA, Correa-Rotter R, et al. Effect of cinacalcet on cardiovascular disease in patients undergoing dialysis. N Engl J Med 2012;367(26):2482–2494",
+        "yil": 2012,
+        "url": "https://doi.org/10.1056/NEJMoa1205624",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "hiperparatiroidi",
-    "updatedAt": "03 May 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Farmakoloji", "Endokrinoloji", "Cinacalcet", "Kalsimimetik", "Hiperparatiroidi", "EVOLVE"],
     "parent": "kbh-dvitamini-ve-kalsimimetikler",
     "order": 1
@@ -26,7 +34,7 @@
     },
     {
       "heading": "5. Spot Bilgi: EVOLVE Çalışması",
-      "html": "<div class=\"bg-slate-900 border border-slate-700 p-5 rounded-2xl shadow-xl text-white mb-4\"><h4 class=\"font-black text-emerald-400 text-[12px] uppercase tracking-widest mb-3 flex items-center gap-2\">📊 EVOLVE Çalışması Paradoksu</h4><p class=\"text-[11.5px] text-slate-200 leading-relaxed mb-3\">Diyaliz hastalarında cinacalcet kullanımının incelendiği EVOLVE çalışmasında, genel popülasyonda mortalite veya kardiyovasküler olaylarda anlamlı azalma gösterilememiştir.</p><div class=\"bg-slate-800 p-3 rounded-xl border border-slate-600\"><strong class=\"text-[11px] text-amber-300 uppercase block mb-1\">Yaş Alt Grubu Farkı (&ge; 65 Yaş)</strong><p class=\"text-[11px] text-slate-300 leading-relaxed\">Ancak <strong>&ge; 65 yaş</strong> alt grupta majör kardiyovasküler olay, mortalite ve kemik kırığı riskini <strong>anlamlı ölçüde azalttığı</strong> saptanmıştır.</p></div></div>"
+      "html": "<div class=\"bg-slate-900 border border-slate-700 p-5 rounded-2xl shadow-xl text-white mb-4\"><h4 class=\"font-black text-emerald-400 text-[12px] uppercase tracking-widest mb-3 flex items-center gap-2\">📊 EVOLVE Çalışması Paradoksu</h4><p class=\"text-[11.5px] text-slate-200 leading-relaxed mb-3\">Diyaliz hastalarında cinacalcet kullanımının incelendiği EVOLVE çalışmasında, genel popülasyonda mortalite veya kardiyovasküler olaylarda anlamlı azalma gösterilememiştir (Chertow 2012).</p><div class=\"bg-slate-800 p-3 rounded-xl border border-slate-600\"><strong class=\"text-[11px] text-amber-300 uppercase block mb-1\">Yaş Alt Grubu Farkı (&ge; 65 Yaş)</strong><p class=\"text-[11px] text-slate-300 leading-relaxed\">Ancak <strong>&ge; 65 yaş</strong> alt grupta majör kardiyovasküler olay, mortalite ve kemik kırığı riskini <strong>anlamlı ölçüde azalttığı</strong> saptanmıştır.</p></div></div>"
     }
   ]
 }

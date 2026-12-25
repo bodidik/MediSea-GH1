@@ -1,8 +1,16 @@
 {
   "title": "Mineralokortikoid Reseptör Regülasyonu",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Quinkler M, Stewart PM. Hypertension and the cortisol-cortisone shuttle. J Clin Endocrinol Metab 2003;88(6):2384–2392",
+        "yil": 2003,
+        "url": "https://doi.org/10.1210/jc.2003-030138",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "aldosteron",
-    "updatedAt": "03 Nis 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Fizyoloji", "MR", "Rac1", "S843", "11β-HSD2", "Liddle", "Hipertansiyon"],
     "parent": "aldosteron-mekanizmalari",
     "order": 10
@@ -22,7 +30,7 @@
     },
     {
       "heading": "3. Pre-Reseptör Düzeyinde Koruma ve 11β-HSD2",
-      "html": "<div class=\"bg-amber-50 border-l-4 border-amber-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-xs uppercase mb-1\">Görünür Mineralokortikoid Fazlalığı (AME)</h4><p class=\"text-xs text-amber-800 leading-relaxed\">Böbrekteki <strong>11β-HSD2</strong> enzimi, kortizolü inaktif kortizona çevirerek MR'yi korur. <strong>Meyan kökü (licorice)</strong> tüketimi veya genetik defektler bu enzimi inhibe ettiğinde, MR kortizol tarafından sürekli işgal edilir. Bu patolojik aktivasyon, 'Görünür Up-regülasyon' yaratarak şiddetli hipertansiyona yol açar.</p></div> "
+      "html": "<div class=\"bg-amber-50 border-l-4 border-amber-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-xs uppercase mb-1\">Görünür Mineralokortikoid Fazlalığı (AME)</h4><p class=\"text-xs text-amber-800 leading-relaxed\">Böbrekteki <strong>11β-HSD2</strong> enzimi, kortizolü inaktif kortizona çevirerek MR'yi korur (Quinkler 2003). <strong>Meyan kökü (licorice)</strong> tüketimi veya genetik defektler bu enzimi inhibe ettiğinde, MR kortizol tarafından sürekli işgal edilir. Bu patolojik aktivasyon, 'Görünür Up-regülasyon' yaratarak şiddetli hipertansiyona yol açar.</p></div> "
     },
     {
       "heading": "4. Şaperonlar ve Kritik Mutasyonlar (S810L)",

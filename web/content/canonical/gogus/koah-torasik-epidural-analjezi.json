@@ -1,8 +1,22 @@
 {
   "title": "KOAH'ta Torasik Epidural Analjezi ve Solunum Mekaniği",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Hausman MS Jr, Jewell ES, Engoren M. Regional versus general anesthesia in surgical patients with chronic obstructive pulmonary disease: does avoiding general anesthesia reduce the risk of postoperative complications? Anesth Analg 2015;120(6):1405–1412",
+        "yil": 2015,
+        "url": "https://doi.org/10.1213/ANE.0000000000000574",
+        "tur": "makale"
+      },
+      {
+        "ad": "van Lier F, van der Geest PJ, Hoeks SE, et al. Epidural analgesia is associated with improved health outcomes of surgical patients with chronic obstructive pulmonary disease. Anesthesiology 2011;115(2):315–321",
+        "yil": 2011,
+        "url": "https://doi.org/10.1097/ALN.0b013e318224cc5c",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "koah",
-    "updatedAt": "8 Eki 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Göğüs Hastalıkları",
       "KOAH",
@@ -29,7 +43,7 @@
     },
     {
       "heading": "3. Kanıta Dayalı Postoperatif Klinik Sonuçlar",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Büyük cerrahi veri tabanları (Surgical Care Improvement Project vb.) ve eğilim skoru (propensity) eşleştirmeli kohort analizleri doğrultusunda, genel anesteziye ek olarak epidural analjezi uygulanan KOAH olgularında şu avantajlar gösterilmiştir:</p><ol class=\"list-decimal pl-5 space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Postoperatif Pnömoni Sıklığında Azalma:</strong> Yalnızca genel anestezi ve sistemik opioid alanlara kıyasla pnömoni gelişme riski belirgin şekilde düşüktür (%2.3'e karşı %3.3 veya %11'e karşı %16).</li><li><strong>Plansız Reentübasyon Oranında Düşüş:</strong> Erken ekstübasyonu ve solunumsal uyumu kolaylaştırarak plansız reentübasyon sıklığını azaltır (%1.8'e karşı %2.6).</li><li><strong>Uzamış Mekanik Ventilasyon (&gt; 48 Saat) Riskinde Düşüş:</strong> Postoperatif yoğun bakımda kalışı ve uzamış ventilatör bağımlılığını belirgin ölçüde geriletir (%0.9'a karşı %2.1).</li><li><strong>Mortalite Avantajı:</strong> Majör abdominal ve torasik cerrahilerde ameliyat sonrası 30 günlük mortalite oranlarında anlamlı düşüş sağlar.</li></ol>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Büyük cerrahi veri tabanları (Surgical Care Improvement Project vb.) ve eğilim skoru (propensity) eşleştirmeli kohort analizleri doğrultusunda, KOAH olgularında genel anestezi yerine rejyonel anestezi (spinal, epidural ya da periferik sinir bloğu) uygulanması şu farklarla ilişkilidir (Hausman 2015); genel anesteziye epidural analjezi eklenmesi için gösterilen fark pnömonidedir (%11'e karşı %16; van Lier 2011):</p><ol class=\"list-decimal pl-5 space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Postoperatif Pnömoni Sıklığında Azalma:</strong> Yalnızca genel anestezi ve sistemik opioid alanlara kıyasla pnömoni gelişme riski belirgin şekilde düşüktür (%2.3'e karşı %3.3 veya %11'e karşı %16) (Hausman 2015; van Lier 2011).</li><li><strong>Plansız Reentübasyon Oranında Düşüş:</strong> Erken ekstübasyonu ve solunumsal uyumu kolaylaştırarak plansız reentübasyon sıklığını azaltır (%1.8'e karşı %2.6) (Hausman 2015).</li><li><strong>Uzamış Mekanik Ventilasyon (&gt; 48 Saat) Riskinde Düşüş:</strong> Postoperatif yoğun bakımda kalışı ve uzamış ventilatör bağımlılığını belirgin ölçüde geriletir (%0.9'a karşı %2.1) (Hausman 2015).</li><li><strong>Mortalite Avantajı:</strong> Majör abdominal ve torasik cerrahilerde ameliyat sonrası 30 günlük mortalite oranlarında anlamlı düşüş sağlar.</li></ol>"
     }
   ]
 }

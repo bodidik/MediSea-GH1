@@ -1,8 +1,22 @@
 {
   "title": "t(14;18) Translokasyonunun Rolü",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Okosun J, Bödör C, Wang J, et al. Integrated genomic analysis identifies recurrent mutations and evolution patterns driving the initiation and progression of follicular lymphoma. Nat Genet 2014;46(2):176–181",
+        "yil": 2014,
+        "url": "https://doi.org/10.1038/ng.2856",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rowley JD. Chromosome studies in the non-Hodgkin's lymphomas: the role of the 14;18 translocation. J Clin Oncol 1988;6(5):919–925",
+        "yil": 1988,
+        "url": "https://doi.org/10.1200/JCO.1988.6.5.919",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "folikuler-lenfoma",
-    "updatedAt": "11 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "NHL", "Foliküler Lenfoma", "t(14;18)", "İleri Okuma", "Genetik"],
     "parent": "folikuler-lenfoma",
     "order": 1
@@ -10,7 +24,7 @@
   "sections": [
     {
       "heading": "1. Kemik İliği Evresi ve Genetik Temel",
-      "html": "<p><strong>t(14;18)(q32;q21) translokasyonu</strong>, klasik FL vakalarının yaklaşık %85-90'ında saptanan ve patogenezi başlatan bir olaydır. B hücre gelişiminin erken dönemlerinde, kemik iliğindeki pre-B veya pro-B hücre evresinde gerçekleşir. Bu olay, RAG1 ve RAG2 enzimlerinin aracılık ettiği V(D)J rekombinasyonu sırasındaki bir DNA onarım hatası sonucunda meydana gelir. Sonuç olarak, kromozom 18q21'deki <em>BCL2</em> geni, kromozom 14q32'deki immünoglobulin ağır zincir (IGH) geninin güçlü promotör/enhancer elementlerinin kontrolü altına girer.</p>"
+      "html": "<p><strong>t(14;18)(q32;q21) translokasyonu</strong>, klasik FL vakalarının yaklaşık %85-90'ında saptanan ve patogenezi başlatan bir olaydır (Rowley 1988). B hücre gelişiminin erken dönemlerinde, kemik iliğindeki pre-B veya pro-B hücre evresinde gerçekleşir. Bu olay, RAG1 ve RAG2 enzimlerinin aracılık ettiği V(D)J rekombinasyonu sırasındaki bir DNA onarım hatası sonucunda meydana gelir. Sonuç olarak, kromozom 18q21'deki <em>BCL2</em> geni, kromozom 14q32'deki immünoglobulin ağır zincir (IGH) geninin güçlü promotör/enhancer elementlerinin kontrolü altına girer.</p>"
     },
     {
       "heading": "2. BCL2 Aşırı Ekspresyonu ve Apoptoz Direnci",
@@ -22,7 +36,7 @@
     },
     {
       "heading": "4. Yeterlilik Durumu ve İkincil Vuruşlar",
-      "html": "<p>t(14;18) translokasyonu ve BCL2 aşırı ekspresyonu FL gelişimi için gereklidir ancak tek başına yeterli değildir. Nitekim, sağlıklı yetişkinlerin periferik kanında veya lenfoid dokularında çok düşük seviyelerde t(14;18) taşıyan B hücreleri (FL-benzeri hücreler) tespit edilebilir ve bu kişilerin neredeyse hiçbiri lenfoma geliştirmez. Gerçek lenfomagenezin tamamlanması için <strong>KMT2D, CREBBP, EZH2, EP300</strong> gibi kromatin modifiye edici ve epigenetik regülatör genleri hedef alan, hücrenin terminal diferansiyasyonunu bozan ikincil (sürücü) mutasyonların da kazanılması şarttır.</p>"
+      "html": "<p>t(14;18) translokasyonu ve BCL2 aşırı ekspresyonu FL gelişimi için gereklidir ancak tek başına yeterli değildir. Nitekim, sağlıklı yetişkinlerin periferik kanında veya lenfoid dokularında çok düşük seviyelerde t(14;18) taşıyan B hücreleri (FL-benzeri hücreler) tespit edilebilir ve bu kişilerin neredeyse hiçbiri lenfoma geliştirmez. Gerçek lenfomagenezin tamamlanması için <strong>KMT2D, CREBBP, EZH2, EP300</strong> gibi kromatin modifiye edici ve epigenetik regülatör genleri hedef alan, hücrenin terminal diferansiyasyonunu bozan ikincil (sürücü) mutasyonların da kazanılması şarttır (Okosun 2014).</p>"
     }
   ]
 }

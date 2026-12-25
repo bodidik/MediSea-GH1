@@ -1,6 +1,14 @@
 {
   "title": "Aldosteronun Nefrondaki Etkileri ve Sinyal Yolakları",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Quinkler M, Stewart PM. Hypertension and the cortisol-cortisone shuttle. J Clin Endocrinol Metab 2003;88(6):2384–2392",
+        "yil": 2003,
+        "url": "https://doi.org/10.1210/jc.2003-030138",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "aldosteron",
     "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Fizyoloji", "Aldosteron", "ENaC", "SGK1", "11β-HSD2", "Potasyum"],
@@ -14,7 +22,7 @@
     },
     {
       "heading": "1. Reseptör Seçiciliği ve 11β-HSD2 Enziminin Koruyucu Rolü",
-      "html": "<div class=\"bg-rose-50 border-2 border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-sm uppercase mb-2\">Kortizol İstilasına Karşı Koruma: 11β-HSD2</h4><p class=\"text-sm text-rose-800 leading-relaxed\">Aldosteron, sitoplazmadaki yüksek afiniteli <strong>mineralokortikoid reseptörüne (MR)</strong> bağlanır. Normalde kanda kortizol seviyesi aldosterondan 100-1000 kat yüksektir ve MR'a afinitesi eşdeğerdir. ASDN hücrelerinde seçiciliği sağlayan temel mekanizma, <strong>11β-hidroksisteroid dehidrogenaz tip 2 (11β-HSD2)</strong> enzimidir. Bu enzim, kortizolü MR'a bağlanamayan <em>inaktif kortizona</em> dönüştürerek reseptörü yalnızca aldosteronun aktivasyonuna açık hale getirir.</p></div><figure class=\"my-6\"><a href=\"/images/nefroloji/aldosteron-11bhsd2-mr-seciciligi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/aldosteron-11bhsd2-mr-seciciligi.svg\" width=\"640\" height=\"358\" loading=\"lazy\" alt=\"Kanda kortizol aldosterondan 100–1000 kat fazladır. Hücrede 11β-HSD2 kortizolü inaktif kortizona çevirir, reseptör yalnız aldosterona açık kalır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. 11β-HSD2: kortizolü reseptörden uzak tutan enzim (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<div class=\"bg-rose-50 border-2 border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-sm uppercase mb-2\">Kortizol İstilasına Karşı Koruma: 11β-HSD2</h4><p class=\"text-sm text-rose-800 leading-relaxed\">Aldosteron, sitoplazmadaki yüksek afiniteli <strong>mineralokortikoid reseptörüne (MR)</strong> bağlanır. Normalde kanda kortizol seviyesi aldosterondan 100-1000 kat yüksektir ve MR'a afinitesi eşdeğerdir. ASDN hücrelerinde seçiciliği sağlayan temel mekanizma, <strong>11β-hidroksisteroid dehidrogenaz tip 2 (11β-HSD2)</strong> enzimidir (Quinkler 2003). Bu enzim, kortizolü MR'a bağlanamayan <em>inaktif kortizona</em> dönüştürerek reseptörü yalnızca aldosteronun aktivasyonuna açık hale getirir.</p></div><figure class=\"my-6\"><a href=\"/images/nefroloji/aldosteron-11bhsd2-mr-seciciligi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/aldosteron-11bhsd2-mr-seciciligi.svg\" width=\"640\" height=\"358\" loading=\"lazy\" alt=\"Kanda kortizol aldosterondan 100–1000 kat fazladır. Hücrede 11β-HSD2 kortizolü inaktif kortizona çevirir, reseptör yalnız aldosterona açık kalır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. 11β-HSD2: kortizolü reseptörden uzak tutan enzim (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Genomik Etkiler: Erken ve Geç Faz Transkripsiyonel Yanıtlar",

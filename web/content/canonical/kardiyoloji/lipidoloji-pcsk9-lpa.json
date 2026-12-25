@@ -1,8 +1,22 @@
 {
   "title": "PCSK9 İnhibitörleri ve Lipoprotein(a) [Lp(a)]",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Bittner VA, Szarek M, Aylward PE, et al. Effect of Alirocumab on Lipoprotein(a) and Cardiovascular Risk After Acute Coronary Syndrome. J Am Coll Cardiol 2020;75(2):133–144",
+        "yil": 2020,
+        "url": "https://doi.org/10.1016/j.jacc.2019.10.057",
+        "tur": "makale"
+      },
+      {
+        "ad": "O'Donoghue ML, Fazio S, Giugliano RP, et al. Lipoprotein(a), PCSK9 Inhibition, and Cardiovascular Risk. Circulation 2019;139(12):1483–1492",
+        "yil": 2019,
+        "url": "https://doi.org/10.1161/CIRCULATIONAHA.118.037184",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "lipidoloji",
-    "updatedAt": "27 Nis 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Lipidoloji", "PCSK9 İnhibitörleri", "Lp(a)", "FOURIER", "ODYSSEY", "MACE"],
     "parent": "pcsk9-inhibitorleri",
     "order": 32
@@ -18,7 +32,7 @@
     },
     {
       "heading": "2. CVOT Verileri: FOURIER ve ODYSSEY Analizleri",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">PCSK9 inhibitörleri ile elde edilen Lp(a) düşüşünün, MACE azalmasına doğrudan katkısı büyük klinik çalışmalarla (CVOT) gösterilmiştir:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Klinik Fayda Korelasyonu</h4><p class=\"text-[11px] text-slate-600 leading-relaxed\">FOURIER (Evolocumab) ve ODYSSEY (Alirocumab) analizleri, <strong>bazal Lp(a) seviyesi yüksek olan hastaların</strong> PCSK9 inhibitörlerinden en yüksek klinik faydayı (MACE azalması) gördüğünü kanıtlamıştır.</p></div></div><div><div class=\"bg-rose-50 border border-rose-100 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Spot Bilgi: Etkinlik Eşiği</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">LDL-C düşüşünden bağımsız olarak, sadece Lp(a) azalması ile MACE azalması arasındaki korelasyon; yalnızca başlangıç Lp(a) seviyesi <strong>≥50 mg/dL (125 nmol/L)</strong> olan hastalarda anlamlıdır.</p></div></div></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">PCSK9 inhibitörleri ile elde edilen Lp(a) düşüşünün, MACE azalmasına doğrudan katkısı büyük klinik çalışmalarla (CVOT) gösterilmiştir:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Klinik Fayda Korelasyonu</h4><p class=\"text-[11px] text-slate-600 leading-relaxed\">FOURIER (Evolocumab) ve ODYSSEY (Alirocumab) analizleri, <strong>bazal Lp(a) seviyesi yüksek olan hastaların</strong> PCSK9 inhibitörlerinden en yüksek klinik faydayı (MACE azalması) gördüğünü kanıtlamıştır (O'Donoghue 2019; Bittner 2020).</p></div></div><div><div class=\"bg-rose-50 border border-rose-100 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Spot Bilgi: Etkinlik Eşiği</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">LDL-C düşüşünden bağımsız olarak, sadece Lp(a) azalması ile MACE azalması arasındaki korelasyon; yalnızca başlangıç Lp(a) seviyesi <strong>≥50 mg/dL (125 nmol/L)</strong> olan hastalarda anlamlıdır.</p></div></div></div>"
     },
     {
       "heading": "3. Klinik Kılavuzlar ve Uzman Yaklaşımı (2026)",

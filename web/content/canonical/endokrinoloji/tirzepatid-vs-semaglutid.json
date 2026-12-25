@@ -1,8 +1,22 @@
 {
   "title": "Tirzepatid ve Semaglutid Karşılaştırması: Obezite ve T2DM Yönetimi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Frías JP, Davies MJ, Rosenstock J, et al. Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes. N Engl J Med 2021;385(6):503–515",
+        "yil": 2021,
+        "url": "https://doi.org/10.1056/NEJMoa2107519",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wen J, Syed B, Nadora D, et al. Tirzepatide Versus Semaglutide on Weight Loss in Type 2 Diabetes Patients: A Systematic Review and Meta-Analysis of Direct Comparative Studies. Endocrinol Diabetes Metab 2025;8(3):e70045",
+        "yil": 2025,
+        "url": "https://doi.org/10.1002/edm2.70045",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "tirzepatid",
-    "updatedAt": "09 Jun 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Obezite", "T2DM", "Tirzepatid", "Semaglutid", "Twincretin"],
     "parent": "tirzepatid-genel-profil",
     "order": 17
@@ -14,11 +28,11 @@
     },
     {
       "heading": "⚖️ 2. Kilo Kaybı ve Obezite Yönetimindeki Üstünlük",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Güncel meta-analizler ve başa baş (head-to-head) çalışmalar, tirzepatidin semaglutide kıyasla istatistiksel ve klinik olarak daha üstün bir kilo kaybı profili sunduğunu kanıtlamıştır.</p><div class=\"bg-slate-100 border border-slate-300 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2 flex items-center gap-2\">SURMOUNT Çalışmaları ve Meta-Analiz Verileri</h4><ul class=\"text-[11px] text-slate-700 space-y-2 list-disc list-inside ml-1 mb-2\"><li><strong>Ortalama Ağırlık Değişimi:</strong> Tirzepatid kullananlarda <strong>% -11.4</strong> iken, semaglutid kullananlarda <strong>% -7.3</strong> olarak saptanmıştır (Fark: -4.84 kg).</li><li><strong>Agresif Hedefler:</strong> Tirzepatid alan hastaların vücut ağırlıklarında %20 ve üzerinde (&ge;%20) azalma hedefine ulaşma oranı belirgin derecede daha yüksektir.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Güncel meta-analizler ve başa baş (head-to-head) çalışmalar, tirzepatidin semaglutide kıyasla istatistiksel ve klinik olarak daha üstün bir kilo kaybı profili sunduğunu kanıtlamıştır.</p><div class=\"bg-slate-100 border border-slate-300 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2 flex items-center gap-2\">SURMOUNT Çalışmaları ve Meta-Analiz Verileri</h4><ul class=\"text-[11px] text-slate-700 space-y-2 list-disc list-inside ml-1 mb-2\"><li><strong>Ortalama Ağırlık Değişimi:</strong> Tirzepatid kullananlarda <strong>% -11.4</strong> iken, semaglutid kullananlarda <strong>% -7.3</strong> olarak saptanmıştır (Fark: -4.84 kg) (Wen 2025).</li><li><strong>Agresif Hedefler:</strong> Tirzepatid alan hastaların vücut ağırlıklarında %20 ve üzerinde (&ge;%20) azalma hedefine ulaşma oranı belirgin derecede daha yüksektir.</li></ul></div>"
     },
     {
       "heading": "🩸 3. Tip 2 Diabetes Mellitus ve Glisemik Kontrol",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">SURPASS Klinik Çalışma Programı</h4><p class=\"text-[11px] text-amber-800 leading-relaxed mb-2\">Tirzepatid (5, 10 ve 15 mg dozlarında) ile semaglutid (1 mg) doğrudan karşılaştırılmıştır. Tirzepatid tedavisi, 104 haftalık süreçlerde <strong>HbA1c seviyelerinde %1.87 ila %3.02 arasında güçlü düşüşler sağlayarak</strong>, glisemik regülasyon açısından semaglutide (1 mg) göre de daha üstün bir etkinlik sergilemiştir.</p></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">SURPASS Klinik Çalışma Programı</h4><p class=\"text-[11px] text-amber-800 leading-relaxed mb-2\">Tirzepatid (5, 10 ve 15 mg dozlarında) ile semaglutid (1 mg) doğrudan karşılaştırılmıştır. Tirzepatid tedavisi, 104 haftalık süreçlerde <strong>HbA1c seviyelerinde %1.87 ila %3.02 arasında güçlü düşüşler sağlayarak</strong>, glisemik regülasyon açısından semaglutide (1 mg) göre de daha üstün bir etkinlik sergilemiştir (Frías 2021).</p></div>"
     },
     {
       "heading": "🤢 4. Yan Etki, Tolerabilite ve Anesteziyolojik Uyarı",

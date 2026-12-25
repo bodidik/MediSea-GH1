@@ -1,7 +1,21 @@
 {
   "title": "Diüretik Direnci: Erken Tanı ve Basamaklı Yönetim",
   "meta": {
-    "updatedAt": "10 Eki 2026",
+    "kaynaklar": [
+      {
+        "ad": "Chawla LS, Davison DL, Brasha-Mitchell E, et al. Development and standardization of a furosemide stress test to predict the severity of acute kidney injury. Crit Care 2013;17(5):R207",
+        "yil": 2013,
+        "url": "https://doi.org/10.1186/cc13015",
+        "tur": "makale"
+      },
+      {
+        "ad": "Trullàs JC, Morales-Rull JL, Casado J, et al. Combining loop with thiazide diuretics for decompensated heart failure: the CLOROTIC trial. Eur Heart J 2023;44(5):411–421",
+        "yil": 2023,
+        "url": "https://doi.org/10.1093/eurheartj/ehac689",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Kardiyoloji", "Diüretikler", "Diüretik Direnci", "Spot İdrar Sodyumu", "Kardiyorenal Sendrom", "Akut Kalp Yetersizliği"],
     "parent": "diuretikler",
     "order": 3,
@@ -14,7 +28,7 @@
     },
     {
       "heading": "1. Erken Tanı Araçları",
-      "html": "<ul class=\"list-disc pl-5 space-y-2 text-sm leading-relaxed text-slate-700\"><li><strong>Spot idrar sodyumu:</strong> IV kıvrım diüretiğinden yaklaşık 2 saat sonra alınan spot idrar sodyumunun <strong>&lt;50–70 mmol/L</strong> olması natriüretik yanıtın yetersiz olduğunu, böbreğin sodyum tutmayı sürdürdüğünü gösterir.</li><li><strong>İdrar debisi:</strong> İlk 6 saatte saatlik idrar <strong>&lt;100–150 mL</strong> yetersiz yanıt kabul edilir.</li><li><strong>Furosemid stres testi:</strong> Akut böbrek hasarında tübüler rezervi sınamak için geliştirildi (diüretik naif hastada 1,0 mg/kg, önceden kıvrım diüretiği alanlarda 1,5 mg/kg IV). 2 saatte <strong>&lt;200 mL</strong> idrar, hasarın ilerleyeceğini öngörür. ADKY'deki diüretik direnci için tasarlanmış bir test değildir.</li><li><strong>Risk skorları:</strong> Yatış anındaki klinik ve laboratuvar değişkenlerinden diüretik direncini öngören skorlar geliştirildi (ör. BAN-ADHF); spot idrar sodyumunun yerini almazlar.</li></ul>"
+      "html": "<ul class=\"list-disc pl-5 space-y-2 text-sm leading-relaxed text-slate-700\"><li><strong>Spot idrar sodyumu:</strong> IV kıvrım diüretiğinden yaklaşık 2 saat sonra alınan spot idrar sodyumunun <strong>&lt;50–70 mmol/L</strong> olması natriüretik yanıtın yetersiz olduğunu, böbreğin sodyum tutmayı sürdürdüğünü gösterir.</li><li><strong>İdrar debisi:</strong> İlk 6 saatte saatlik idrar <strong>&lt;100–150 mL</strong> yetersiz yanıt kabul edilir.</li><li><strong>Furosemid stres testi:</strong> Akut böbrek hasarında tübüler rezervi sınamak için geliştirildi (diüretik naif hastada 1,0 mg/kg, önceden kıvrım diüretiği alanlarda 1,5 mg/kg IV). 2 saatte <strong>&lt;200 mL</strong> idrar, hasarın ilerleyeceğini öngörür (Chawla 2013). ADKY'deki diüretik direnci için tasarlanmış bir test değildir.</li><li><strong>Risk skorları:</strong> Yatış anındaki klinik ve laboratuvar değişkenlerinden diüretik direncini öngören skorlar geliştirildi (ör. BAN-ADHF); spot idrar sodyumunun yerini almazlar.</li></ul>"
     },
     {
       "heading": "2. Basamaklı Akış",
@@ -26,7 +40,7 @@
     },
     {
       "heading": "4. İzlem",
-      "html": "<ul class=\"list-disc pl-5 space-y-2 text-sm leading-relaxed text-slate-700\"><li><strong>Kreatinin:</strong> İki kombinasyon da kreatinini daha sık yükseltir (ADVOR %40,5 ve %18,9; CLOROTIC %46,5 ve %17,2). Dekonjesyon sürüyor ve hasta hemodinamik olarak stabilse bu artış tek başına kesme sebebi değildir; ADVOR'da 3. ayda kreatinin farkı kalmadı.</li><li><strong>Potasyum ve sodyum:</strong> Günlük ölçülür; tiyazid eklenen hastada daha sık.</li><li><strong>Bikarbonat:</strong> Asetazolamid alan hastada asidoz derinleşirse kesilir; ADVOR'da süre 3 gündü.</li><li><strong>Dekonjesyonu tamamlamak:</strong> Taburculukta kalan konjesyon kötü sonlanımla ilişkilidir; kreatinin yükselmesinden korkup dekonjesyonu yarım bırakmamak gerekir.</li></ul>"
+      "html": "<ul class=\"list-disc pl-5 space-y-2 text-sm leading-relaxed text-slate-700\"><li><strong>Kreatinin:</strong> İki kombinasyon da kreatinini daha sık yükseltir (ADVOR %40,5 ve %18,9; CLOROTIC %46,5 ve %17,2 (Trullàs 2023)). Dekonjesyon sürüyor ve hasta hemodinamik olarak stabilse bu artış tek başına kesme sebebi değildir; ADVOR'da 3. ayda kreatinin farkı kalmadı.</li><li><strong>Potasyum ve sodyum:</strong> Günlük ölçülür; tiyazid eklenen hastada daha sık.</li><li><strong>Bikarbonat:</strong> Asetazolamid alan hastada asidoz derinleşirse kesilir; ADVOR'da süre 3 gündü.</li><li><strong>Dekonjesyonu tamamlamak:</strong> Taburculukta kalan konjesyon kötü sonlanımla ilişkilidir; kreatinin yükselmesinden korkup dekonjesyonu yarım bırakmamak gerekir.</li></ul>"
     }
   ]
 }

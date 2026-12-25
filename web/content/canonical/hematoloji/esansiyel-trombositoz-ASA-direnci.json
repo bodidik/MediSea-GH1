@@ -1,8 +1,16 @@
 {
   "title": "ET'de Antiplatelet Optimizasyonu: Aspirin BID Stratejisi ve Farmakodinamik",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Rocca B, Tosetto A, Petrucci G, et al. Long-term pharmacodynamic and clinical effects of twice- versus once-daily low-dose aspirin in essential thrombocythemia: The ARES trial. Am J Hematol 2024;99(8):1462–1474",
+        "yil": 2024,
+        "url": "https://doi.org/10.1002/ajh.27418",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "esansiyel-trombositemi",
-    "updatedAt": "19 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "ET", "Aspirin Direnci", "ARES Çalışması", "COX-1", "TxA2"],
     "parent": "esansiyel-trombositoz",
     "order": 13
@@ -14,7 +22,7 @@
     },
     {
       "heading": "2. BID (Günde İki Kez) Dozlamanın Bilimsel Temeli",
-      "html": "<p><strong>ARES (Aspirin Regimens in Essential Thrombocythemia)</strong> çalışması, tek doz aspirinin 24 saatlik TxA2 inhibisyonu sağlamada yetersiz kaldığını kanıtlamıştır. Günde iki kez dozlama, gün içinde dolaşıma katılan genç trombositlerin de asetillenmesini sağlayarak trombosit aktivasyonunu kesintisiz baskılar.</p>"
+      "html": "<p><strong>ARES (Aspirin Regimens in Essential Thrombocythemia)</strong> çalışması, tek doz aspirinin 24 saatlik TxA2 inhibisyonu sağlamada yetersiz kaldığını kanıtlamıştır (Rocca 2024). Günde iki kez dozlama, gün içinde dolaşıma katılan genç trombositlerin de asetillenmesini sağlayarak trombosit aktivasyonunu kesintisiz baskılar.</p>"
     },
     {
       "heading": "3. Klinik Uygulama ve Doz Optimizasyonu",

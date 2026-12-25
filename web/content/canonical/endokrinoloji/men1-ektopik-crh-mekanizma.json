@@ -1,8 +1,16 @@
 {
   "title": "MEN1'de Ektopik CRH: Mekanizma, IPSS Yanılgısı ve Gereksiz Hipofiz Cerrahisi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Vergès B, Boureille F, Goudet P, et al. Pituitary disease in MEN type 1 (MEN1): data from the France-Belgium MEN1 multicenter study. J Clin Endocrinol Metab 2002;87(2):457–465",
+        "yil": 2002,
+        "url": "https://doi.org/10.1210/jcem.87.2.8145",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "men1",
-    "updatedAt": "10 Ağu 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "MEN1", "CRH", "IPSS", "Cushing", "Transsfenoidal", "Kortikotrop"],
     "parent": "men1-ektopik-cushing-sendromu",
     "order": 1
@@ -22,7 +30,7 @@
     },
     {
       "heading": "3. Pitüiter İnsidentaloma Tuzağı: Neden Özellikle MEN1'de Tehlikeli?",
-      "html": "<p>MEN1 hastalarında hipofiz adenomlarının (PitNET) yaşam boyu prevalansı <strong>%42</strong> iken, gerçek ACTH salgılayan corticotroph adenom oranı yalnızca <strong>%4.4</strong>'tür. Cushing hastalığının genel MEN1 popülasyonundaki prevalansı ise <strong>%1.9</strong> gibi düşük bir düzeyde kalır.</p><p>Bu demografik gerçek, kritik bir çıkarım yaratır: ACTH-bağımlı CS ile başvuran bir MEN1 hastasında hipofiz MRG'de görülen bir mikroadenom <strong>istatistiksel olarak büyük olasılıkla bir insidentalomadır</strong>. Ancak ektopik CRH'ın yarattığı yalancı IPSS gradyanı ve yalancı pozitif dinamik test sonuçları, bu insidentalomayı Cushing kaynağı gibi gösterir — ve gereksiz hipofiz cerrahisine zemin hazırlar.</p>"
+      "html": "<p>MEN1 hastalarında hipofiz adenomlarının (PitNET) yaşam boyu prevalansı <strong>%42</strong> iken, gerçek ACTH salgılayan corticotroph adenom oranı yalnızca <strong>%4.4</strong>'tür (Vergès 2002). Cushing hastalığının genel MEN1 popülasyonundaki prevalansı ise <strong>%1.9</strong> gibi düşük bir düzeyde kalır.</p><p>Bu demografik gerçek, kritik bir çıkarım yaratır: ACTH-bağımlı CS ile başvuran bir MEN1 hastasında hipofiz MRG'de görülen bir mikroadenom <strong>istatistiksel olarak büyük olasılıkla bir insidentalomadır</strong>. Ancak ektopik CRH'ın yarattığı yalancı IPSS gradyanı ve yalancı pozitif dinamik test sonuçları, bu insidentalomayı Cushing kaynağı gibi gösterir — ve gereksiz hipofiz cerrahisine zemin hazırlar.</p>"
     },
     {
       "heading": "Çözüm Stratejisi: Anatominin Biyokimyadan Önce Gelmesi",

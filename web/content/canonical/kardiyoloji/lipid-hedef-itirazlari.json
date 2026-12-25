@@ -1,8 +1,22 @@
 {
   "title": "Agresif LDL Hedeflerine Yönelik Akademik İtirazlar",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Cannon CP, Blazing MA, Giugliano RP, et al. Ezetimibe Added to Statin Therapy after Acute Coronary Syndromes. N Engl J Med 2015;372(25):2387–2397",
+        "yil": 2015,
+        "url": "https://doi.org/10.1056/NEJMoa1410489",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hong SJ, Lee YJ, Lee SJ, et al. Treat-to-Target or High-Intensity Statin in Patients With Coronary Artery Disease: A Randomized Clinical Trial. JAMA 2023;329(13):1078–1087",
+        "yil": 2023,
+        "url": "https://doi.org/10.1001/jama.2023.2487",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "lipidoloji",
-    "updatedAt": "21 May 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Kardiyoloji", "Lipidoloji", "LDL Hedefleri", "LODESTAR", "Mortalite Paradoksu"],
     "parent": "lipidoloji-guncel-kilavuz",
     "order": 25
@@ -14,7 +28,7 @@
     },
     {
       "heading": "📉 2. \"Hedefe Yönelik Tedavi\" (Treat-to-Target) Kriterlerinin Eleştirisi",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kılavuzların belirlediği spesifik sayısal alt sınırların (örneğin &lt;55 mg/dL veya &lt;70 mg/dL) mutlak bir gereklilik olup olmadığı akademik çevrelerde yoğun bir tartışma konusudur.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">&lt;55 mg/dL Hedefinin Sorgulanması</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">Amerikan (ACC/AHA) &lt;70, Avrupa (ESC/EAS) &lt;55 mg/dL hedefi koymaktadır. Ancak eleştirmenler, <strong>&lt;55 mg/dL alt sınırının temel olarak tek bir çalışmaya (IMPROVE-IT) dayandığını</strong> vurgular. Geniş çaplı meta-analizler, bu denli düşük hedeflerin mortalitede anlamlı bir ek fayda sağlamadığını göstererek itiraz etmektedir.</p></div></div><div><div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">LODESTAR Çalışması</h4><p class=\"text-[11px] text-emerald-800 leading-relaxed\">4400 hastalık <strong>LODESTAR çalışması</strong>, spesifik bir sayısal LDL hedefine ulaşmaya çalışmak (\"treat-to-target\") ile <em>sadece yüksek yoğunluklu statin verme stratejisinin</em> klinik sonuçlar (ölüm, MI, inme) açısından birbirine benzer olduğunu göstermiş, agresif polifarmasiyi eleştirenlere dayanak olmuştur.</p></div></div></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kılavuzların belirlediği spesifik sayısal alt sınırların (örneğin &lt;55 mg/dL veya &lt;70 mg/dL) mutlak bir gereklilik olup olmadığı akademik çevrelerde yoğun bir tartışma konusudur.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">&lt;55 mg/dL Hedefinin Sorgulanması</h4><p class=\"text-[11px] text-rose-800 leading-relaxed\">Amerikan (ACC/AHA) &lt;70, Avrupa (ESC/EAS) &lt;55 mg/dL hedefi koymaktadır. Ancak eleştirmenler, <strong>&lt;55 mg/dL alt sınırının temel olarak tek bir çalışmaya (IMPROVE-IT) dayandığını</strong> vurgular (Cannon 2015). Geniş çaplı meta-analizler, bu denli düşük hedeflerin mortalitede anlamlı bir ek fayda sağlamadığını göstererek itiraz etmektedir.</p></div></div><div><div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">LODESTAR Çalışması</h4><p class=\"text-[11px] text-emerald-800 leading-relaxed\">4400 hastalık <strong>LODESTAR çalışması</strong>, spesifik bir sayısal LDL hedefine ulaşmaya çalışmak (\"treat-to-target\") ile <em>sadece yüksek yoğunluklu statin verme stratejisinin</em> klinik sonuçlar (ölüm, MI, inme) açısından birbirine benzer olduğunu göstermiş, agresif polifarmasiyi eleştirenlere dayanak olmuştur (Hong 2023).</p></div></div></div>"
     },
     {
       "heading": "📊 3. Epidemiyolojik Verilerde \"U-Şekilli\" Eğri ve Mortalite Paradoksu",

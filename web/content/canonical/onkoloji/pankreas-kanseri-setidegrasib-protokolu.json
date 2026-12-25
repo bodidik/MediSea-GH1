@@ -1,8 +1,22 @@
 {
   "title": "Pankreas Duktal Adenokarsinomunda (PDAC) KRAS G12D Hedefli Tedavi ve Setidegrasib Protokolü",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Murphy SJ, Hart SN, Lima JF, et al. Genetic alterations associated with progression from pancreatic intraepithelial neoplasia to invasive pancreatic tumor. Gastroenterology 2013;145(5):1098–1109.e1",
+        "yil": 2013,
+        "url": "https://doi.org/10.1053/j.gastro.2013.07.049",
+        "tur": "makale"
+      },
+      {
+        "ad": "Park W, Kasi A, Spira AI, et al. Setidegrasib in Advanced Non-Small-Cell Lung Cancer and Pancreatic Cancer. N Engl J Med 2026;394(14):1409–1420",
+        "yil": 2026,
+        "url": "https://doi.org/10.1056/NEJMoa2600752",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "pankreas-kanseri",
-    "updatedAt": "12 Haz 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Onkoloji", "Gastroenteroloji", "KRAS G12D", "Setidegrasib", "NEJM", "Klinik Çalışma"],
     "parent": "pankreas-kanseri-kras-mutasyonu",
     "order": 1
@@ -10,7 +24,7 @@
   "sections": [
     {
       "heading": "🧬 KRAS G12D Mutasyon Onkofiziolojisi ve Setidegrasib Klinik Tanımı",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Pankreas duktal adenokarsinomu (PDAC) olgularının &percnt;90&apos;ından fazlasında, invaziv karsinoma ilerleyen patogenezin en erken aşamalardan itibaren KRAS onkogen mutasyonları izlenmektedir. Bu mutasyon spektrumu içerisinde en yüksek insidansa sahip varyant <strong>KRAS G12D</strong> mutasyonudur. Geçmişte onkolojik tedaviler açısından hedeflenemez moleküller olarak kabul edilen KRAS proteinleri, yeni nesil küçük moleküllü inhibitörlerin geliştirilmesiyle birlikte aktif olarak hedeflenebilen önemli terapötik alanlardan biri haline gelmiştir.</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1\">Setidegrasib Ajan Tanımı</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Setidegrasib, pankreas kanserinde klinik olarak en sık saptanan KRAS G12D varyantını spesifik olarak bloke etmek amacıyla geliştirilmiş hedefe yönelik bir inhibitördür. Güncel onkoloji kılavuzlarına ve literatür verilerine göre setidegrasib, standart başlangıç tedavilerine progresyon göstermiş (tedaviye dirençli/refrakter) metastatik pankreas kanseri hastalarının yönetiminde henüz araştırma aşamasında (investigasyonel) olan bir ajan olarak sınıflandırılmaktadır.</p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Pankreas duktal adenokarsinomu (PDAC) olgularının &percnt;90&apos;ından fazlasında, invaziv karsinoma ilerleyen patogenezin en erken aşamalardan itibaren KRAS onkogen mutasyonları izlenmektedir (Murphy 2013). Bu mutasyon spektrumu içerisinde en yüksek insidansa sahip varyant <strong>KRAS G12D</strong> mutasyonudur (Park 2026). Geçmişte onkolojik tedaviler açısından hedeflenemez moleküller olarak kabul edilen KRAS proteinleri, yeni nesil küçük moleküllü inhibitörlerin geliştirilmesiyle birlikte aktif olarak hedeflenebilen önemli terapötik alanlardan biri haline gelmiştir.</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1\">Setidegrasib Ajan Tanımı</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Setidegrasib, pankreas kanserinde klinik olarak en sık saptanan KRAS G12D varyantını spesifik olarak bloke etmek amacıyla geliştirilmiş hedefe yönelik bir inhibitördür (Park 2026). Güncel onkoloji kılavuzlarına ve literatür verilerine göre setidegrasib, standart başlangıç tedavilerine progresyon göstermiş (tedaviye dirençli/refrakter) metastatik pankreas kanseri hastalarının yönetiminde henüz araştırma aşamasında (investigasyonel) olan bir ajan olarak sınıflandırılmaktadır.</p></div>"
     },
     {
       "heading": "🔬 2026 NEJM Literatür Verileri ve Klinik Denemeler",

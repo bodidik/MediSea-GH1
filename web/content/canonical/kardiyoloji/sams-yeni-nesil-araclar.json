@@ -1,8 +1,28 @@
 {
   "title": "SAMS: Umut Vadeden Tanı ve Tedaviler",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Moriarty PM, Thompson PD, Cannon CP, et al. Efficacy and safety of alirocumab vs ezetimibe in statin-intolerant patients, with a statin rechallenge arm: The ODYSSEY ALTERNATIVE randomized trial. J Clin Lipidol 2015;9(6):758–769",
+        "yil": 2015,
+        "url": "https://doi.org/10.1016/j.jacl.2015.08.006",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nissen SE, Lincoff AM, Brennan D, et al. Bempedoic Acid and Cardiovascular Outcomes in Statin-Intolerant Patients. N Engl J Med 2023;388(15):1353–1364",
+        "yil": 2023,
+        "url": "https://doi.org/10.1056/NEJMoa2215024",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nissen SE, Stroes E, Dent-Acosta RE, et al. Efficacy and Tolerability of Evolocumab vs Ezetimibe in Patients With Muscle-Related Statin Intolerance: The GAUSS-3 Randomized Clinical Trial. JAMA 2016;315(15):1580–1590",
+        "yil": 2016,
+        "url": "https://doi.org/10.1001/jama.2016.3608",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "lipidoloji",
-    "updatedAt": "03 Nis 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Farmakoloji", "Lipidoloji", "SAMS", "Farmakogenomik", "Bempedoik Asit", "Inclisiran", "IMNM"],
     "parent": "lipidoloji-statin-miyopatisi-sams",
     "order": 13
@@ -22,7 +42,7 @@
     },
     {
       "heading": "3. SAMS'de Yeni ve Güçlü Tedavi Alternatifleri",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Gerçek statin intoleransında kardiyovasküler olayları (MACE) önlemek adına kas toksisitesi olmayan güçlü ajanlara geçilir:</p><div class=\"space-y-4\"><div class=\"bg-white border-l-4 border-amber-500 p-4 shadow-sm rounded-r-xl\"><h4 class=\"font-black text-amber-900 text-[12px] uppercase mb-1\">1. Bempedoik Asit (En Spesifik Ajan)</h4><p class=\"text-xs text-amber-800 leading-relaxed mb-2\">Bir ön ilaç (prodrug) olan bempedoik asit, aktif formuna yalnızca karaciğerdeki <strong>ACSVL1 enzimi</strong> aracılığıyla dönüşür. <strong>İskelet kaslarında bu aktive edici enzim BULUNMADIĞINDAN kas toksisitesi YARATMAZ.</strong> (CLEAR Outcomes çalışması ile ASCVD riskini düşürdüğü kanıtlanmıştır).</p></div><div class=\"bg-white border-l-4 border-teal-500 p-4 shadow-sm rounded-r-xl\"><h4 class=\"font-black text-teal-900 text-[12px] uppercase mb-1\">2. PCSK9 İnhibitörleri (Alirocumab, Evolocumab)</h4><p class=\"text-xs text-teal-800 leading-relaxed\">GAUSS-3 ve ODYSSEY ALTERNATIVE çalışmalarında, PCSK9 inhibitörlerinin kas yan etkisi yaratmaksızın dramatik LDL-K düşüşü sağladığı ispatlanmıştır.</p></div><div class=\"bg-white border-l-4 border-purple-500 p-4 shadow-sm rounded-r-xl\"><h4 class=\"font-black text-purple-900 text-[12px] uppercase mb-1\">3. Inclisiran (RNAi Teknolojisi)</h4><p class=\"text-xs text-purple-800 leading-relaxed\">Hücre içi PCSK9 mRNA'sını <strong>RNA interferans (RNAi)</strong> yoluyla katalitik olarak yıkan bu ilaç, <strong>yılda sadece 2 kez (6 ayda bir)</strong> uygulanma rahatlığı sunan heyecan verici yeni bir seçenektir.</p></div></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Gerçek statin intoleransında kardiyovasküler olayları (MACE) önlemek adına kas toksisitesi olmayan güçlü ajanlara geçilir:</p><div class=\"space-y-4\"><div class=\"bg-white border-l-4 border-amber-500 p-4 shadow-sm rounded-r-xl\"><h4 class=\"font-black text-amber-900 text-[12px] uppercase mb-1\">1. Bempedoik Asit (En Spesifik Ajan)</h4><p class=\"text-xs text-amber-800 leading-relaxed mb-2\">Bir ön ilaç (prodrug) olan bempedoik asit, aktif formuna yalnızca karaciğerdeki <strong>ACSVL1 enzimi</strong> aracılığıyla dönüşür. <strong>İskelet kaslarında bu aktive edici enzim BULUNMADIĞINDAN kas toksisitesi YARATMAZ.</strong> (CLEAR Outcomes çalışması ile ASCVD riskini düşürdüğü kanıtlanmıştır (Nissen 2023)).</p></div><div class=\"bg-white border-l-4 border-teal-500 p-4 shadow-sm rounded-r-xl\"><h4 class=\"font-black text-teal-900 text-[12px] uppercase mb-1\">2. PCSK9 İnhibitörleri (Alirocumab, Evolocumab)</h4><p class=\"text-xs text-teal-800 leading-relaxed\">Statin intoleransı olan hastalarda evolocumab LDL-K'yi yaklaşık %53 (GAUSS-3), alirocumab %45 (ODYSSEY ALTERNATIVE) düşürdü; ezetimib ile düşüş %15-17 idi. Kas yakınması yine de görüldü: GAUSS-3'te %20,7'ye karşı ezetimib ile %28,8 (fark anlamlı değil); ODYSSEY ALTERNATIVE'de atorvastatine göre daha seyrekti (HR 0,61) (Nissen 2016; Moriarty 2015).</p></div><div class=\"bg-white border-l-4 border-purple-500 p-4 shadow-sm rounded-r-xl\"><h4 class=\"font-black text-purple-900 text-[12px] uppercase mb-1\">3. Inclisiran (RNAi Teknolojisi)</h4><p class=\"text-xs text-purple-800 leading-relaxed\">Hücre içi PCSK9 mRNA'sını <strong>RNA interferans (RNAi)</strong> yoluyla katalitik olarak yıkan bu ilaç, <strong>yılda sadece 2 kez (6 ayda bir)</strong> uygulanma rahatlığı sunan heyecan verici yeni bir seçenektir.</p></div></div>"
     },
     {
       "heading": "4. Adjuvanlar, Stratejiler ve Tartışmalı Seçenekler",

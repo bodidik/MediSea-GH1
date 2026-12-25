@@ -1,8 +1,34 @@
 {
   "title": "Finerenon ve ASI Tedavisinde Hiperkalemi: SGLT2 İnhibitörü Kombinasyonu",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Agarwal R, Green JB, Heerspink HJL, et al. Finerenone with Empagliflozin in Chronic Kidney Disease and Type 2 Diabetes. N Engl J Med 2025;393(6):533–543",
+        "yil": 2025,
+        "url": "https://doi.org/10.1056/NEJMoa2410659",
+        "tur": "makale"
+      },
+      {
+        "ad": "Agarwal R, Joseph A, Anker SD, et al. Hyperkalemia Risk with Finerenone: Results from the FIDELIO-DKD Trial. J Am Soc Nephrol 2022;33(1):225–237",
+        "yil": 2022,
+        "url": "https://doi.org/10.1681/ASN.2021070942",
+        "tur": "makale"
+      },
+      {
+        "ad": "Freeman MW, Halvorsen YD, Marshall W, et al. Phase 2 Trial of Baxdrostat for Treatment-Resistant Hypertension. N Engl J Med 2023;388(5):395–405",
+        "yil": 2023,
+        "url": "https://doi.org/10.1056/NEJMoa2213169",
+        "tur": "makale"
+      },
+      {
+        "ad": "Laffin LJ, Rodman D, Luther JM, et al. Aldosterone Synthase Inhibition With Lorundrostat for Uncontrolled Hypertension: The Target-HTN Randomized Clinical Trial. JAMA 2023;330(12):1140–1150",
+        "yil": 2023,
+        "url": "https://doi.org/10.1001/jama.2023.16029",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "aldosteron",
-    "updatedAt": "27 Eyl 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Nefroloji",
       "Hiperkalemi",
@@ -23,7 +49,7 @@
     },
     {
       "heading": "1. Finerenon ve ASI Tedavilerinde Potasyum Dengesi ve Hiperkalemi Riski",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Finerenon (ns-MRA):</strong> Mineralokortikoid reseptörünü (MR) seçici olarak bloke ederek apikal epitel sodyum kanallarının (ENaC) ve bazolateral Na<sup>+</sup>/K<sup>+</sup>-ATPase pompalarının ekspresyonunu baskılar. Bu durum sodyum emilimini azaltırken idrara potasyum sekresyonunu durdurur. FIDELIO-DKD, FIGARO-DKD ve FINEARTS-HF gibi büyük Faz III klinik çalışmalarda finerenonun plaseboya kıyasla hiperkalemi insidansını belirgin şekilde artırdığı gösterilmiştir. Ancak non-steroidal yapısı ve dengeli doku dağılımı sayesinde bu risk, geleneksel steroidal MRA'lara (spironolakton) kıyasla klinik olarak daha yönetilebilirdir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Aldosteron Sentaz İnhibitörleri (ASI - Vicadrostat, Baxdrostat, Lorundrostat):</strong> CYP11B2 enzimini baskılayarak doğrudan adrenal aldosteron üretimini ve plazma düzeylerini düşürür. Dolaşımdaki aldosteronun azalması, toplayıcı kanallardaki sodyum emilimini ve potasyum atılımını durdurarak doza bağımlı potasyum yükselmesine ve hiperkalemiye yol açar. BrigHTN ve Target-HTN çalışmalarında ağır hiperkalemi (≥ 6.0 mmol/L) insidansı düşük oranlarda (%1.3 - 3.6) bildirilmiştir.</li></ul></div>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Finerenon (ns-MRA):</strong> Mineralokortikoid reseptörünü (MR) seçici olarak bloke ederek apikal epitel sodyum kanallarının (ENaC) ve bazolateral Na<sup>+</sup>/K<sup>+</sup>-ATPase pompalarının ekspresyonunu baskılar. Bu durum sodyum emilimini azaltırken idrara potasyum sekresyonunu durdurur. FIDELIO-DKD, FIGARO-DKD ve FINEARTS-HF gibi büyük Faz III klinik çalışmalarda finerenonun plaseboya kıyasla hiperkalemi insidansını belirgin şekilde artırdığı gösterilmiştir (Agarwal 2022). Ancak non-steroidal yapısı ve dengeli doku dağılımı sayesinde bu risk, geleneksel steroidal MRA'lara (spironolakton) kıyasla klinik olarak daha yönetilebilirdir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Aldosteron Sentaz İnhibitörleri (ASI - Vicadrostat, Baxdrostat, Lorundrostat):</strong> CYP11B2 enzimini baskılayarak doğrudan adrenal aldosteron üretimini ve plazma düzeylerini düşürür. Dolaşımdaki aldosteronun azalması, toplayıcı kanallardaki sodyum emilimini ve potasyum atılımını durdurarak doza bağımlı potasyum yükselmesine ve hiperkalemiye yol açar. BrigHTN ve Target-HTN çalışmalarında ağır hiperkalemi (≥ 6.0 mmol/L) insidansı düşük oranlarda (%1.3 - 3.6) bildirilmiştir (Freeman 2023; Laffin 2023).</li></ul></div>"
     },
     {
       "heading": "2. SGLT2 İnhibitörlerinin Anti-Hiperkalemik Etkisi ve Kombinasyon Sinerjisi",
@@ -31,7 +57,7 @@
     },
     {
       "heading": "3. Öne Çıkan Güncel Klinik Araştırmalar",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bu kombinasyon stratejileri güncel kanıta dayalı tıbbın en yoğun araştırılan alanlarından biridir:</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>EASi-KIDNEY Çalışması (NCT06531824):</strong> Oxford Population Health ve Boehringer Ingelheim ortaklığında yürütülen bu uluslararası Faz III çalışmasında, yaklaşık 11.000 kronik böbrek hastası dahil edilmektedir. Çalışma, standart tedavi ve empagliflozin zeminine eklenen ASI vicadrostat (BI 690517) tedavisinin böbrek hastalığı progresyonu, kalp yetmezliği hastaneye yatışları ve kardiyovasküler ölümler üzerindeki uzun dönem sonuçlarını değerlendirmektedir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>CONFIDENCE Çalışması:</strong> Tip 2 diyabetli ve KBH'lı hastalarda empagliflozin + finerenon ikili kombinasyonunun, tek başlarına kullanımlarına kıyasla albüminüri (UACR) azalması ve hiperkalemi güvenliği üzerindeki sinerjik etkilerini araştıran kapsamlı bir Faz III çalışmasıdır.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>DAPAFINE ve MIRACLE Çalışmaları:</strong> Dapagliflozin ile finerenon veya balcinrenone (MR modülatörü) kombinasyonlarının KBH ve kalp yetmezliği hastalarındaki ilave renal ve potasyum düzenleyici etkilerini inceleyen diğer önemli klinik araştırmalardır.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bu kombinasyon stratejileri güncel kanıta dayalı tıbbın en yoğun araştırılan alanlarından biridir:</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>EASi-KIDNEY Çalışması (NCT06531824):</strong> Oxford Population Health ve Boehringer Ingelheim ortaklığında yürütülen bu uluslararası Faz III çalışmasında, yaklaşık 11.000 kronik böbrek hastası dahil edilmektedir. Çalışma, standart tedavi ve empagliflozin zeminine eklenen ASI vicadrostat (BI 690517) tedavisinin böbrek hastalığı progresyonu, kalp yetmezliği hastaneye yatışları ve kardiyovasküler ölümler üzerindeki uzun dönem sonuçlarını değerlendirmektedir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>CONFIDENCE Çalışması:</strong> Tip 2 diyabetli ve KBH'lı hastalarda empagliflozin + finerenon ikili kombinasyonunun, tek başlarına kullanımlarına kıyasla albüminüri (UACR) azalması ve hiperkalemi güvenliği üzerindeki sinerjik etkilerini araştıran kapsamlı bir Faz III çalışmasıdır (Agarwal 2025).</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>DAPAFINE ve MIRACLE Çalışmaları:</strong> Dapagliflozin ile finerenon veya balcinrenone (MR modülatörü) kombinasyonlarının KBH ve kalp yetmezliği hastalarındaki ilave renal ve potasyum düzenleyici etkilerini inceleyen diğer önemli klinik araştırmalardır.</li></ul></div>"
     },
     {
       "heading": "Özet",

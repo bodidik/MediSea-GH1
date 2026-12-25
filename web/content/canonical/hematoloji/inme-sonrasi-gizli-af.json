@@ -1,8 +1,52 @@
 {
   "title": "İnme Sonrası Gizli Atriyal Fibrilasyon: Saptama ve Antikoagülasyon Yönetimi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Bernstein RA, Kamel H, Granger CB, et al. Effect of Long-term Continuous Cardiac Monitoring vs Usual Care on Detection of Atrial Fibrillation in Patients With Stroke Attributed to Large- or Small-Vessel Disease: The STROKE-AF Randomized Clinical Trial. JAMA 2021;325(21):2169–2177",
+        "yil": 2021,
+        "url": "https://doi.org/10.1001/jama.2021.6470",
+        "tur": "makale"
+      },
+      {
+        "ad": "Buck BH, Hill MD, Quinn FR, et al. Effect of Implantable vs Prolonged External Electrocardiographic Monitoring on Atrial Fibrillation Detection in Patients With Ischemic Stroke: The PER DIEM Randomized Clinical Trial. JAMA 2021;325(21):2160–2168",
+        "yil": 2021,
+        "url": "https://doi.org/10.1001/jama.2021.6128",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dehbi HM, Fischer U, Åsberg S, et al. Collaboration on the optimal timing of anticoagulation after ischaemic stroke and atrial fibrillation: a systematic review and prospective individual participant data meta-analysis of randomised controlled trials (CATALYST). Lancet 2025;406(10498):43–51",
+        "yil": 2025,
+        "url": "https://doi.org/10.1016/S0140-6736(25)00439-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gladstone DJ, Spring M, Dorian P, et al. Atrial fibrillation in patients with cryptogenic stroke. N Engl J Med 2014;370(26):2467–2477",
+        "yil": 2014,
+        "url": "https://doi.org/10.1056/NEJMoa1311376",
+        "tur": "makale"
+      },
+      {
+        "ad": "Kaura A, Sztriha L, Chan FK, et al. Early prolonged ambulatory cardiac monitoring in stroke (EPACS): an open-label randomised controlled trial. Eur J Med Res 2019;24(1):25",
+        "yil": 2019,
+        "url": "https://doi.org/10.1186/s40001-019-0383-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sanna T, Diener HC, Passman RS, et al. Cryptogenic stroke and underlying atrial fibrillation. N Engl J Med 2014;370(26):2478–2486",
+        "yil": 2014,
+        "url": "https://doi.org/10.1056/NEJMoa1313600",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wachter R, Gröschel K, Gelbrich G, et al. Holter-electrocardiogram-monitoring in patients with acute ischaemic stroke (Find-AF(RANDOMISED)): an open-label randomised controlled trial. Lancet Neurol 2017;16(4):282–290",
+        "yil": 2017,
+        "url": "https://doi.org/10.1016/S1474-4422(17)30002-9",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "antikoagulasyon",
-    "updatedAt": "06 Eyl 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Hematoloji",
       "Antikoagülasyon",
@@ -24,11 +68,11 @@
     },
     {
       "heading": "📈 2. Akut Dönem Sonrası Ritim Takibi: Tarama Süresi ve Cihaz Seçimi",
-      "html": "<p>İnme geçiren bir hastada, inmenin etiyolojisini aydınlatmak amacıyla çok yönlü bir değerlendirme yapılmalıdır. <strong>Kriptojenik inme</strong> veya <strong>Belirlenemeyen Kaynaklı Embolik İnme (ESUS)</strong> tanısı alan hastalarda gizli (occult/covert) paroksismal AF sıklığı oldukça yüksektir.</p><p>Geleneksel 24-48 saatlik Holter monitörizasyonu, paroksismal ve asemptomatik AF ataklarını yakalamada sıklıkla yetersiz kalır. Ritim takibinde <strong>süre uzatıldıkça AF saptama olasılığı doğrusal olarak artar.</strong></p><ul class=\"mb-4\"><li><strong>İlk akut değerlendirme (kılavuz önerisi):</strong> Güncel kılavuzlar, bilinen AF'si olmayan akut iskemik inme veya GİA hastalarında <strong>ilk 24 saat boyunca kısa dönem EKG kaydı</strong>, ardından <strong>en az 72 saat boyunca kesintisiz EKG monitörizasyonu (telemetri)</strong> yapılmasını önermektedir (Sınıf 1 öneri).</li><li><strong>Uzatılmış eksternal monitörizasyon (wearable / patch monitor):</strong> Taburculuk sonrası dönemde paroksismal AF şüphesi devam eden hastalarda <strong>14 ila 30 günlük</strong> sürekli eksternal yama (patch) monitörleri veya mobil kardiyak ayaktan telemetri (MCOT) sistemleri kullanılmalıdır. <strong>EMBRACE</strong> (30 günlük monitör vs. 24 saatlik Holter), <strong>Find-AF</strong> (10 günlük vs. 24 saatlik Holter) ve <strong>EPACS</strong> (14 günlük vs. 24 saatlik Holter) randomize çalışmaları, uzatılmış eksternal takibin AF saptama oranını anlamlı derecede artırdığını göstermiştir.</li></ul><p><strong>Kimde uzatılmış takip?</strong> Her hastaya 30 günlük monitör takılamayacağı için, uzatılmış izlemden en çok fayda görecek hastaları seçmek üzere valide edilmiş öngörü skorları kullanılır. <strong>CHASE-LESS</strong>, 2025 ACC uzlaşı belgesinde bu amaçla öne çıkarılan modeldir:</p><div class=\"mt-2\"><a href=\"/topics/hematoloji/chase-less-skoru\" class=\"block p-5 bg-slate-50 border border-slate-200 rounded-2xl text-slate-700 font-bold hover:bg-blue-50 hover:border-blue-300 hover:text-blue-800 transition-all\">Ayrıntı: CHASE-LESS skoru — parametreler, negatif puan paradoksu ve diğer skorlarla karşılaştırma <span class=\"float-right text-slate-300\">→</span></a></div>"
+      "html": "<p>İnme geçiren bir hastada, inmenin etiyolojisini aydınlatmak amacıyla çok yönlü bir değerlendirme yapılmalıdır. <strong>Kriptojenik inme</strong> veya <strong>Belirlenemeyen Kaynaklı Embolik İnme (ESUS)</strong> tanısı alan hastalarda gizli (occult/covert) paroksismal AF sıklığı oldukça yüksektir.</p><p>Geleneksel 24-48 saatlik Holter monitörizasyonu, paroksismal ve asemptomatik AF ataklarını yakalamada sıklıkla yetersiz kalır. Ritim takibinde <strong>süre uzatıldıkça AF saptama olasılığı doğrusal olarak artar.</strong></p><ul class=\"mb-4\"><li><strong>İlk akut değerlendirme (kılavuz önerisi):</strong> Güncel kılavuzlar, bilinen AF'si olmayan akut iskemik inme veya GİA hastalarında <strong>ilk 24 saat boyunca kısa dönem EKG kaydı</strong>, ardından <strong>en az 72 saat boyunca kesintisiz EKG monitörizasyonu (telemetri)</strong> yapılmasını önermektedir (Sınıf 1 öneri).</li><li><strong>Uzatılmış eksternal monitörizasyon (wearable / patch monitor):</strong> Taburculuk sonrası dönemde paroksismal AF şüphesi devam eden hastalarda <strong>14 ila 30 günlük</strong> sürekli eksternal yama (patch) monitörleri veya mobil kardiyak ayaktan telemetri (MCOT) sistemleri kullanılmalıdır. <strong>EMBRACE</strong> (30 günlük monitör vs. 24 saatlik Holter) (Gladstone 2014), <strong>Find-AF</strong> (10 günlük vs. 24 saatlik Holter) ve <strong>EPACS</strong> (14 günlük vs. 24 saatlik Holter) randomize çalışmaları, uzatılmış eksternal takibin AF saptama oranını anlamlı derecede artırdığını göstermiştir (Wachter 2017; Kaura 2019).</li></ul><p><strong>Kimde uzatılmış takip?</strong> Her hastaya 30 günlük monitör takılamayacağı için, uzatılmış izlemden en çok fayda görecek hastaları seçmek üzere valide edilmiş öngörü skorları kullanılır. <strong>CHASE-LESS</strong>, 2025 ACC uzlaşı belgesinde bu amaçla öne çıkarılan modeldir:</p><div class=\"mt-2\"><a href=\"/topics/hematoloji/chase-less-skoru\" class=\"block p-5 bg-slate-50 border border-slate-200 rounded-2xl text-slate-700 font-bold hover:bg-blue-50 hover:border-blue-300 hover:text-blue-800 transition-all\">Ayrıntı: CHASE-LESS skoru — parametreler, negatif puan paradoksu ve diğer skorlarla karşılaştırma <span class=\"float-right text-slate-300\">→</span></a></div>"
     },
     {
       "heading": "🔁 3. İmplante Edilebilir Kardiyak Monitörler (ICM / Loop Recorder)",
-      "html": "<p>Eksternal takiplere rağmen kaynağı bulunamayan kriptojenik inme hastalarında uzun dönem sürekli izleme için altın standart <strong>implante edilebilir kardiyak monitörlerdir (ICM).</strong></p><ul class=\"mb-4\"><li><strong>CRYSTAL-AF:</strong> Kriptojenik inme hastalarında ICM kullanımının standart tedaviye kıyasla AF saptama oranını <strong>6. ayda %8.9'a karşı %1.4</strong>, <strong>12. ayda %12.4'e karşı %2.0</strong> ve <strong>36. ayda %30.0'a karşı %3.0</strong> düzeyine çıkardığını göstermiştir.</li><li><strong>STROKE-AF:</strong> Büyük arter aterosklerozu veya küçük damar hastalığına bağlı inme geçiren (yani kardiyoembolik dışı kabul edilen) hastalarda dahi 12 aylık ICM takibinde <strong>%12.1 oranında</strong> gizli AF saptanmıştır. Bu durum, patofizyolojilerin bir arada bulunabileceğini göstermektedir.</li><li><strong>PER DIEM:</strong> İnme sonrası 12. ayda yapılan kıyaslamada ICM'lerin eksternal döngü kaydedicilere (loop recorder) üstünlük sağladığını (<strong>%15.3'e karşı %4.7</strong>) doğrulamıştır.</li></ul>"
+      "html": "<p>Eksternal takiplere rağmen kaynağı bulunamayan kriptojenik inme hastalarında uzun dönem sürekli izleme için altın standart <strong>implante edilebilir kardiyak monitörlerdir (ICM).</strong></p><ul class=\"mb-4\"><li><strong>CRYSTAL-AF:</strong> Kriptojenik inme hastalarında ICM kullanımının standart tedaviye kıyasla AF saptama oranını <strong>6. ayda %8.9'a karşı %1.4</strong>, <strong>12. ayda %12.4'e karşı %2.0</strong> ve <strong>36. ayda %30.0'a karşı %3.0</strong> düzeyine çıkardığını göstermiştir (Sanna 2014).</li><li><strong>STROKE-AF:</strong> Büyük arter aterosklerozu veya küçük damar hastalığına bağlı inme geçiren (yani kardiyoembolik dışı kabul edilen) hastalarda dahi 12 aylık ICM takibinde <strong>%12.1 oranında</strong> gizli AF saptanmıştır (Bernstein 2021). Bu durum, patofizyolojilerin bir arada bulunabileceğini göstermektedir.</li><li><strong>PER DIEM:</strong> İnme sonrası 12. ayda yapılan kıyaslamada ICM'lerin eksternal döngü kaydedicilere (loop recorder) üstünlük sağladığını (<strong>%15.3'e karşı %4.7</strong>) doğrulamıştır (Buck 2021).</li></ul>"
     },
     {
       "heading": "⏱️ 4. Antikoagülasyona Başlama Zamanlaması: Genel İlke",
@@ -36,7 +80,7 @@
     },
     {
       "heading": "📏 5. İnfarkt Boyutuna Göre Zamanlama Protokolü",
-      "html": "<ul class=\"mb-4\"><li><strong>Geçici iskemik atak (GİA):</strong> Hemorajik risk olmadığından oral antikoagülasyon (OAC) <strong>hemen (ilk 24 saat içinde)</strong> başlanabilir.</li><li><strong>Hafif-orta dereceli infarkt:</strong> Medikal olarak stabil, kanama komplikasyonu olmayan hastalarda antikoagülan tedavi inmeden <strong>24 ila 96 saat (1-4 gün) sonra</strong> güvenle başlanabilir. DOAC'ların etkisi hızlı başladığından bazı klinisyenler DOAC başlangıcını bu aralığın <strong>48-96 saatlik</strong> kısmına kaydırmayı tercih eder.</li><li><strong>Geniş infarkt, kontrolsüz hipertansiyon veya hemorajik transformasyon:</strong> (persistan sistolik <strong>≥ 185 mmHg</strong> veya diyastolik <strong>≥ 110 mmHg</strong>) Bu hastalarda OAC tedavisi <strong>en az 4 ila 7 gün</strong> (bazı durumlarda klinik tablonun ağırlığına göre 12-14 güne kadar) ertelenmelidir. Tedaviye başlamadan önce mutlaka beyin BT veya MRG görüntülemesi tekrarlanarak <strong>hemorajik transformasyonun olmadığı teyit edilmelidir.</strong></li></ul><p><strong>CATALYST meta-analizi:</strong> START, TIMING, ELAN ve OPTIMAS randomize çalışmalarını havuzlayan CATALYST meta-analiz verilerine göre, inme sonrası <strong>erken DOAC başlanması (≤ 4 gün)</strong>, geç başlanmasına (≥ 5 gün) kıyasla 30 günlük iskemik inme, semptomatik intraserebral kanama veya sınıflandırılamayan inme kompozit sonlanım noktasını anlamlı derecede azaltmıştır (<strong>%2.1'e karşı %3.0</strong>). Dolayısıyla hafif-orta iskemik olaylarda DOAC'ların ilk 4 gün içinde başlanması güvenli ve etkilidir.</p><p><strong>Bekleme sürecinde aspirin köprüsü:</strong> Antikoagülasyonun <strong>48 saatten fazla gecikeceği</strong> durumlarda, kanama komplikasyonu yoksa hastayı korumak amacıyla hemen <strong>aspirin monoterapisi</strong> başlanır: <strong>300-325 mg yükleme</strong>, ardından <strong>50-100 mg/gün.</strong> Antikoagülan tedaviye geçildiği an aspirin derhal kesilir.</p>"
+      "html": "<ul class=\"mb-4\"><li><strong>Geçici iskemik atak (GİA):</strong> Hemorajik risk olmadığından oral antikoagülasyon (OAC) <strong>hemen (ilk 24 saat içinde)</strong> başlanabilir.</li><li><strong>Hafif-orta dereceli infarkt:</strong> Medikal olarak stabil, kanama komplikasyonu olmayan hastalarda antikoagülan tedavi inmeden <strong>24 ila 96 saat (1-4 gün) sonra</strong> güvenle başlanabilir. DOAC'ların etkisi hızlı başladığından bazı klinisyenler DOAC başlangıcını bu aralığın <strong>48-96 saatlik</strong> kısmına kaydırmayı tercih eder.</li><li><strong>Geniş infarkt, kontrolsüz hipertansiyon veya hemorajik transformasyon:</strong> (persistan sistolik <strong>≥ 185 mmHg</strong> veya diyastolik <strong>≥ 110 mmHg</strong>) Bu hastalarda OAC tedavisi <strong>en az 4 ila 7 gün</strong> (bazı durumlarda klinik tablonun ağırlığına göre 12-14 güne kadar) ertelenmelidir. Tedaviye başlamadan önce mutlaka beyin BT veya MRG görüntülemesi tekrarlanarak <strong>hemorajik transformasyonun olmadığı teyit edilmelidir.</strong></li></ul><p><strong>CATALYST meta-analizi:</strong> START, TIMING, ELAN ve OPTIMAS randomize çalışmalarını havuzlayan CATALYST meta-analiz verilerine göre, inme sonrası <strong>erken DOAC başlanması (≤ 4 gün)</strong>, geç başlanmasına (≥ 5 gün) kıyasla 30 günlük iskemik inme, semptomatik intraserebral kanama veya sınıflandırılamayan inme kompozit sonlanım noktasını anlamlı derecede azaltmıştır (<strong>%2.1'e karşı %3.0</strong>) (Dehbi 2025). Dolayısıyla hafif-orta iskemik olaylarda DOAC'ların ilk 4 gün içinde başlanması güvenli ve etkilidir.</p><p><strong>Bekleme sürecinde aspirin köprüsü:</strong> Antikoagülasyonun <strong>48 saatten fazla gecikeceği</strong> durumlarda, kanama komplikasyonu yoksa hastayı korumak amacıyla hemen <strong>aspirin monoterapisi</strong> başlanır: <strong>300-325 mg yükleme</strong>, ardından <strong>50-100 mg/gün.</strong> Antikoagülan tedaviye geçildiği an aspirin derhal kesilir.</p>"
     },
     {
       "heading": "📟 6. Cihazla İlişkili (Subklinik) AF'de Antikoagülasyon Eşikleri",

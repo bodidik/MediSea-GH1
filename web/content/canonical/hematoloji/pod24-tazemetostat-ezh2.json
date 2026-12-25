@@ -1,8 +1,16 @@
 {
   "title": "Tazemetostat'ın EZH2 Mutasyonlu POD24 Hastalarındaki Etkinliği",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Morschhauser F, Tilly H, Chaidos A, et al. Tazemetostat for patients with relapsed or refractory follicular lymphoma: an open-label, single-arm, multicentre, phase 2 trial. Lancet Oncol 2020;21(11):1433–1442",
+        "yil": 2020,
+        "url": "https://doi.org/10.1016/S1470-2045(20)30441-1",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "folikuler-lenfoma",
-    "updatedAt": "11 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "NHL", "Foliküler Lenfoma", "Tazemetostat", "EZH2", "POD24"],
     "parent": "folikuler-lenfoma",
     "order": 4
@@ -14,7 +22,7 @@
     },
     {
       "heading": "EZH2 Mutant R/R Kohort Etkinlik Verileri",
-      "html": "<ul class=\"mb-4\"><li><strong>Genel Yanıt Oranı (ORR):</strong> %69</li><li><strong>Tam Yanıt (CR):</strong> %13</li><li><strong>Kısmi Yanıt (PR):</strong> %56</li><li><strong>Medyan Progresyonsuz Sağkalım (PFS):</strong> 13.8 ay (~14 ay)</li><li><strong>Medyan Yanıt Süresi (DOR):</strong> 11 ay</li></ul><p><strong>Yabanıl Tip (Wild-Type) ile Karşılaştırma:</strong> <em>Tazemetostat</em>, EZH2 yabanıl tip hastalarda sadece %35 ORR ve %4 CR sağlarken, EZH2 mutasyonlu grupta bu oranların belirgin şekilde yüksek olması <strong>hedefe yönelik tedavinin (precision medicine)</strong> önemini net bir şekilde vurgulamaktadır.</p>"
+      "html": "<ul class=\"mb-4\"><li><strong>Genel Yanıt Oranı (ORR):</strong> %69</li><li><strong>Tam Yanıt (CR):</strong> %13</li><li><strong>Kısmi Yanıt (PR):</strong> %56</li><li><strong>Medyan Progresyonsuz Sağkalım (PFS):</strong> 13.8 ay (~14 ay)</li><li><strong>Medyan Yanıt Süresi (DOR):</strong> 11 ay</li></ul><p><strong>Yabanıl Tip (Wild-Type) ile Karşılaştırma:</strong> <em>Tazemetostat</em>, EZH2 yabanıl tip hastalarda sadece %35 ORR ve %4 CR sağlarken (Morschhauser 2020), EZH2 mutasyonlu grupta bu oranların belirgin şekilde yüksek olması <strong>hedefe yönelik tedavinin (precision medicine)</strong> önemini net bir şekilde vurgulamaktadır.</p>"
     },
     {
       "heading": "POD24 Hastalarının Yönetimindeki Yeri",

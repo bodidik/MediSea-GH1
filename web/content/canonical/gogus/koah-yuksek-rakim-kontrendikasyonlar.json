@@ -1,8 +1,16 @@
 {
   "title": "KOAH'ta 2500 m Üzeri Seyahat: Kontrendikasyonlar",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Bauer M, Müller J, Schneider SR, et al. Hypoxia-altitude simulation test to predict altitude-related adverse health effects in COPD patients. ERJ Open Res 2023;9(2)",
+        "yil": 2023,
+        "url": "https://doi.org/10.1183/23120541.00488-2022",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "koah",
-    "updatedAt": "8 Eki 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Göğüs Hastalıkları",
       "KOAH",
@@ -24,7 +32,7 @@
     },
     {
       "heading": "2. Göreceli Kontrendikasyonlar ve İleri Risk Grupları",
-      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Ekstrem Rakım (&gt; 3100 m / 10.200 ft) Seyahati:</strong> Stabil ve hafif-orta KOAH olgularında (FEV₁ &gt; %30–40, normoksik/normokapnik) 2500–3100 metre aralığına dikkatli seyahat düşünülebilirse de, 3100 metrenin üzerindeki yükseklikler yüksek advers olay (şiddetli hipoksemi, AMS, akut alevlenme) sıklığı nedeniyle tüm KOAH hastalarında önerilmez.</li><li><strong>Sık Alevlenme ve Yakın Zamanda Hastaneye Yatış Öyküsü:</strong> Son 1 yılda sık KOAH alevlenmesi (ECOPD) geçiren, yakın zamanda solunumsal enfeksiyon veya hastaneye yatış öyküsü olan olgular irtifadaki soğuk/kuru hava irritasyonundan olumsuz etkilenir.</li><li><strong>Ağır Kırılganlık (Frailty) ve İleri Yaş Komorbiditeleri:</strong> Ağır kardiyovasküler hastalık, böbrek yetmezliği, belirgin kaşeksi veya evde mekanik ventilatör/NIV desteği ihtiyacı olan hastalarda yüksek irtifa seyahati yüksek risk taşır.</li></ul>"
+      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Ekstrem Rakım (&gt; 3100 m / 10.200 ft) Seyahati:</strong> Stabil ve hafif-orta KOAH olgularında (FEV₁ &gt; %30–40, normoksik/normokapnik) 2500–3100 metre aralığına dikkatli seyahat düşünülebilirse de, 3100 metrenin üzerindeki yükseklikler yüksek advers olay (şiddetli hipoksemi, AMS, akut alevlenme) sıklığı nedeniyle tüm KOAH hastalarında önerilmez (Bauer 2023).</li><li><strong>Sık Alevlenme ve Yakın Zamanda Hastaneye Yatış Öyküsü:</strong> Son 1 yılda sık KOAH alevlenmesi (ECOPD) geçiren, yakın zamanda solunumsal enfeksiyon veya hastaneye yatış öyküsü olan olgular irtifadaki soğuk/kuru hava irritasyonundan olumsuz etkilenir.</li><li><strong>Ağır Kırılganlık (Frailty) ve İleri Yaş Komorbiditeleri:</strong> Ağır kardiyovasküler hastalık, böbrek yetmezliği, belirgin kaşeksi veya evde mekanik ventilatör/NIV desteği ihtiyacı olan hastalarda yüksek irtifa seyahati yüksek risk taşır.</li></ul>"
     },
     {
       "heading": "3. Farmakolojik Kontrendikasyon: Asetazolamid (Diamox) Uyarısı",
