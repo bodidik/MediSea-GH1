@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Vücut kalsiyumunun dağılımı ve düşük albüminin toplam kalsiyuma etkisi</title>
+<desc id="d">Solda kemik: vücut kalsiyumunun yüzde 99’u hidroksiapatit olarak kemiktedir. Ortada normal plazma sütunu: yüzde 50 iyonize ve etkin, yüzde 40 albümine bağlı, yüzde 10 sitrat ve fosfatla kompleks. Sağda albümin düşük sütun: albümine bağlı kısım küçülür, toplam kalsiyum düşer, iyonize kısım aynı kalır. Bu yüzden düzeltilmiş kalsiyum hesaplanır: ölçülen kalsiyum artı 0,8 çarpı 4,0 eksi albümin.</desc>
+<rect width="640" height="360" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Albümin düşünce toplam kalsiyum düşer, etkin kısım kalır</text>
+<text x="95" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">Kemik</text>
+<path d="M66 92 C52 70 86 66 94 84 C104 66 138 72 124 94 L114 122 L114 200 L126 228 C138 250 104 254 94 238 C86 254 52 250 64 228 L76 200 L76 122 Z" fill="#f5f5f4" stroke="#78716c" stroke-width="2" stroke-linejoin="round"/>
+<text x="95" y="166" font-size="14" font-weight="800" text-anchor="middle" fill="#1e293b">%99</text>
+<text x="95" y="274" font-size="11.5" text-anchor="middle" fill="#1e293b">hidroksiapatit</text>
+<text x="280" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Normal plazma</text>
+<text x="450" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Albümin düşük</text>
+<rect x="240" y="80" width="80" height="20" fill="#ddd6fe" stroke="#7c3aed"/>
+<rect x="240" y="100" width="80" height="80" fill="#fde68a" stroke="#d97706"/>
+<rect x="240" y="180" width="80" height="100" fill="#86efac" stroke="#059669"/>
+<text x="280" y="94" font-size="11" text-anchor="middle" fill="#4c1d95">kompleks</text>
+<text x="280" y="144" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">%40</text>
+<text x="280" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">iyonize</text>
+<text x="280" y="242" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">%50</text>
+<rect x="410" y="120" width="80" height="20" fill="#ddd6fe" stroke="#7c3aed"/>
+<rect x="410" y="140" width="80" height="40" fill="#fde68a" stroke="#d97706"/>
+<rect x="410" y="180" width="80" height="100" fill="#86efac" stroke="#059669"/>
+<text x="450" y="134" font-size="11" text-anchor="middle" fill="#4c1d95">kompleks</text>
+<text x="450" y="164" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">↓</text>
+<text x="450" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">iyonize</text>
+<text x="450" y="242" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">aynı</text>
+<path d="M322 180 L408 180 M322 280 L408 280" fill="none" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M322 80 L496 80" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M530 82 L530 116" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#o)"/>
+<text x="540" y="96" font-size="11.5" font-weight="800" fill="#7f1d1d">toplam</text>
+<text x="540" y="112" font-size="11.5" font-weight="800" fill="#7f1d1d">düşer</text>
+<text x="508" y="226" font-size="11.5" font-weight="800" fill="#064e3b">etkin kısım</text>
+<text x="508" y="242" font-size="11.5" font-weight="800" fill="#064e3b">değişmez</text>
+<text x="184" y="136" font-size="11.5" fill="#78350f">albümine</text>
+<text x="184" y="152" font-size="11.5" fill="#78350f">bağlı</text>
+<rect x="20" y="296" width="600" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="316" font-size="12.5" font-weight="800" fill="#1e3a8a">Düzeltilmiş kalsiyum</text><text x="32" y="335" font-size="11.5" fill="#1e3a8a">ölçülen Ca + 0,8 × (4,0 − albümin)</text>
+</svg>

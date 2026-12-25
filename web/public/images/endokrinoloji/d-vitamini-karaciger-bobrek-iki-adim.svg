@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">D vitamininin karaciğerde ve böbrekte iki basamakta etkinleşmesi</title>
+<desc id="d">Soldan sağa: D vitamini karaciğerde 25-hidroksilasyonla 25(OH)D’ye, yani kalsidiole çevrilir; bu ana depo formudur. Böbrekte 1-alfa hidroksilasyonla 1,25(OH)2D, yani kalsitriol oluşur; bu basamağı PTH hızlandırır. Kalsitriol bağırsaktan kalsiyum ve fosfor emilimini artırır.</desc>
+<rect width="640" height="320" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">D vitamini iki organda etkinleşir</text>
+<rect x="20" y="120" width="100" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="140" font-size="12.5" font-weight="800" fill="#1e293b">D vitamini</text>
+<path d="M120 136 L146 136" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M150 128 C154 102 220 100 252 118 C240 138 206 142 190 160 C166 166 148 150 150 128 Z" fill="#fdba74" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+<text x="200" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">karaciğer</text>
+<text x="200" y="206" font-size="11.5" text-anchor="middle" fill="#1e293b">25-hidroksilasyon</text>
+<path d="M256 136 L284 136" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="288" y="112" width="116" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="300" y="132" font-size="12.5" font-weight="800" fill="#78350f">25(OH)D</text><text x="300" y="151" font-size="11.5" fill="#78350f">ana depo</text>
+<path d="M404 136 L428 136" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M476 104 C438 98 430 176 474 172 C490 166 484 150 468 142 C466 134 488 128 476 104 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="2" stroke-linejoin="round"/>
+<text x="462" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">böbrek</text>
+<text x="462" y="206" font-size="11.5" text-anchor="middle" fill="#1e293b">1α-hidroksilasyon</text>
+<path d="M492 136 L514 136" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="518" y="112" width="104" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="530" y="132" font-size="12.5" font-weight="800" fill="#064e3b">Kalsitriol</text><text x="530" y="151" font-size="11.5" fill="#064e3b">etkin form</text>
+<rect x="422" y="56" width="80" height="26" rx="8" fill="#4c1d95"/><text x="462" y="73" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">PTH</text>
+<path d="M462 82 L462 98" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#o)"/>
+<text x="508" y="74" font-size="11.5" fill="#4c1d95">hızlandırır</text>
+<path d="M570 164 L570 232" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M330 240 C360 226 390 254 420 240 C450 226 480 254 510 240 C540 228 580 246 616 238 L616 272 C580 280 540 262 510 274 C480 288 450 260 420 274 C390 288 360 260 330 274 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+<text x="450" y="262" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">bağırsak</text>
+<circle cx="540" cy="250" r="4" fill="#2563eb" stroke="none" stroke-width="1.5"/><circle cx="560" cy="256" r="4" fill="#2563eb" stroke="none" stroke-width="1.5"/><circle cx="580" cy="250" r="4" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="400" y="306" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">kalsiyum ve fosfor emilimi ↑</text>
+<rect x="20" y="232" width="280" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="252" font-size="12.5" font-weight="800" fill="#1e3a8a">İki form, iki görev</text><text x="32" y="271" font-size="11.5" fill="#1e3a8a">25(OH)D: vücudun deposu</text><text x="32" y="289" font-size="11.5" fill="#1e3a8a">kalsitriol: emilimi sağlar</text>
+</svg>
