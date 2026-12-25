@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" width="640" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
 <title id="t">FLT3 mutasyonlu AML’de gilteritinib ve direnç</title>
-<desc id="d">Blast zarında FLT3 reseptörü. ITD mutasyonu zar yakınında, TKD mutasyonu kinaz bölgesindedir; ikisi de reseptörü sürekli açık tutar. Gilteritinib kinazı durdurur, ITD ve TKD mutasyonlarının ikisine de etkilidir; blast çoğalması durur, hücre ölür ya da olgunlaşır. Hızlı olgunlaşma diferansiyasyon sendromuna yol açabilir. Dirençte NRAS ya da KRAS mutasyonu taşıyan klon öne çıkar ve sinyal FLT3 basamağını atlar; nükste genetik inceleme yinelenir.</desc>
+<desc id="d">Blast zarında FLT3 reseptörü. ITD ve TKD mutasyonları işaretlidir; ikisi de reseptörü sürekli açık tutar. Gilteritinib kinazı durdurur, ITD ve TKD mutasyonlarının ikisine de etkilidir; blast çoğalması durur, hücre ölür ya da olgunlaşır. Hızlı olgunlaşma diferansiyasyon sendromuna yol açabilir. Dirençte NRAS ya da KRAS mutasyonu taşıyan klon öne çıkar ve sinyal FLT3 basamağını atlar; nükste genetik inceleme yinelenir.</desc>
 <rect width="640" height="446" fill="#fff"/>
 <defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
 <text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">FLT3 sinyali, gilteritinib ve kaçış yolu</text>
@@ -11,7 +11,7 @@
 <rect x="90" y="136" width="40" height="44" rx="6" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
 <path d="M110 84 V104 M110 128 V136" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" />
 <text x="136" y="62" font-size="11.5" font-weight="800" fill="#4c1d95">FLT3 reseptörü</text>
-<text x="136" y="121" font-size="11" fill="#1e293b">ITD (zar yakını)</text>
+<text x="136" y="121" font-size="11" fill="#1e293b">ITD (dizi yinelenmesi)</text>
 <text x="136" y="146" font-size="11" fill="#1e293b">TKD (kinaz bölgesi)</text>
 <text x="136" y="159" font-size="11" fill="#1e293b">D835, I836</text>
 <rect x="28" y="200" width="164" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="110" y="220" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">RAS yolu ve diğerleri</text>
