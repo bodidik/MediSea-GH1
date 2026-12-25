@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" width="640" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Santral hipotiroidide levotiroksin adrenal krizi nasıl tetikler</title>
+<desc id="d">Levotiroksin metabolizmayı hızlandırır, kortizolün yıkımı ve gereksinimi artar. Sağlıklı kişide hipofiz ACTH artırır, böbrek üstü bezi kortizol üretimini yükseltir ve açık kapanır. ACTH eksikliğinde bu yanıt yoktur, kortizol tükenir ve adrenal kriz gelişir. Sıra: önce kısa ACTH testi ya da sabah kortizolü, eksiklik varsa hidrokortizon, sonra ya da birlikte levotiroksin. Miksödem komasında test beklenmez, damar yoluyla hidrokortizon ve levotiroksin birlikte verilir.</desc>
+<rect width="640" height="446" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Önce kortizol, sonra levotiroksin</text>
+<rect x="20" y="44" width="160" height="40" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="100" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">levotiroksin</text>
+<path d="M180 64 L208 64" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="210" y="44" width="170" height="40" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="295" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">metabolizma hızlanır</text>
+<path d="M380 64 L408 64" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="410" y="44" width="210" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="515" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">kortizol yıkımı, gereksinimi ↑</text>
+<rect x="20" y="100" width="290" height="156" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="34" y="121" font-size="12.5" font-weight="800" fill="#064e3b">Hipofiz sağlam</text>
+<circle cx="68" cy="156" r="22" fill="#fff" stroke="#059669" stroke-width="2"/>
+<text x="68" y="160" font-size="11" text-anchor="middle" fill="#1e293b">hipofiz</text>
+<path d="M44 228 Q68 192 92 228 Z" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="68" y="246" font-size="11" text-anchor="middle" fill="#1e293b">böbrek üstü</text>
+<path d="M68 178 L68 206" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="78" y="194" font-size="11" font-weight="800" fill="#064e3b">ACTH ↑</text>
+<text x="228" y="144" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kortizol</text>
+<rect x="170" y="156" width="34" height="76" rx="3" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="252" y="156" width="34" height="76" rx="3" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="171" y="184" width="32" height="47" fill="#f59e0b"/>
+<rect x="253" y="164" width="32" height="67" fill="#f59e0b"/>
+<path d="M208 196 L248 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="187" y="247" font-size="11" text-anchor="middle" fill="#1e293b">önce</text>
+<text x="269" y="247" font-size="11" text-anchor="middle" fill="#1e293b">LT4 sonrası</text>
+<rect x="330" y="100" width="290" height="156" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="344" y="121" font-size="12.5" font-weight="800" fill="#7f1d1d">ACTH eksikliği de var</text>
+<circle cx="378" cy="156" r="22" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+<text x="378" y="160" font-size="11" text-anchor="middle" fill="#1e293b">hipofiz</text>
+<path d="M354 228 Q378 192 402 228 Z" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="378" y="246" font-size="11" text-anchor="middle" fill="#1e293b">böbrek üstü</text>
+<path d="M378 178 L378 206" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="388" y="194" font-size="11" font-weight="800" fill="#7f1d1d">ACTH yok</text>
+<text x="538" y="144" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kortizol</text>
+<rect x="480" y="156" width="34" height="76" rx="3" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="562" y="156" width="34" height="76" rx="3" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="481" y="206" width="32" height="25" fill="#f59e0b"/>
+<rect x="563" y="226" width="32" height="5" fill="#f59e0b"/>
+<path d="M518 196 L558 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="497" y="247" font-size="11" text-anchor="middle" fill="#1e293b">önce</text>
+<text x="579" y="247" font-size="11" text-anchor="middle" fill="#1e293b">LT4 sonrası</text>
+<rect x="20" y="272" width="180" height="80" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="292" font-size="12.5" font-weight="800" fill="#4c1d95">1. Test et</text><text x="32" y="311" font-size="11.5" fill="#4c1d95">kısa ACTH testi ya da</text><text x="32" y="329" font-size="11.5" fill="#4c1d95">08:00 kortizolü</text>
+<path d="M200 312 L228 312" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="230" y="272" width="180" height="80" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="242" y="292" font-size="12.5" font-weight="800" fill="#78350f">2. Eksikse önce</text><text x="242" y="311" font-size="11.5" font-weight="800" fill="#78350f">hidrokortizon</text><text x="242" y="329" font-size="11.5" fill="#78350f">(ya da LT4 ile birlikte)</text>
+<path d="M410 312 L438 312" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="440" y="272" width="180" height="80" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="452" y="292" font-size="12.5" font-weight="800" fill="#064e3b">3. Sonra</text><text x="452" y="311" font-size="11.5" font-weight="800" fill="#064e3b">levotiroksin</text>
+<rect x="20" y="368" width="600" height="62" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="388" font-size="12.5" font-weight="800" fill="#7f1d1d">Miksödem koması: test beklenmez</text><text x="32" y="407" font-size="11.5" font-weight="800" fill="#7f1d1d">İV levotiroksin + İV hidrokortizon (6 saatte bir 50 mg), adrenal yetmezlik dışlanana dek</text>
+</svg>

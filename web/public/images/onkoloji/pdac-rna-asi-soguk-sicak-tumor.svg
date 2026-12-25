@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pankreas kanserinde RNA neoantijen aşısının tasarlanan etkisi</title>
+<desc id="d">Üstte basamaklar: mutant KRAS dizisini taşıyan RNA aşısı antijen sunan hücreye girer, neoantijen sunulur, CD8 T hücresi uyarılıp çoğalır. Altta iki tümör: soğuk tümörde yoğun stroma T hücrelerini dışarıda tutar ve kontrol noktası inhibitörü tek başına etkisizdir; aşıyla hedeflenen sıcak tümörde T hücreleri stromayı geçip tümör hücresini öldürür. Bu, tedavinin amacıdır.</desc>
+<rect width="640" height="430" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">RNA aşısının amacı: soğuk tümöre T hücresi sokmak</text>
+<rect x="20" y="44" width="130" height="62" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="64" font-size="12.5" font-weight="800" fill="#1e3a8a">RNA aşısı</text><text x="32" y="83" font-size="11.5" font-weight="800" fill="#1e3a8a">mutant KRAS</text>
+<path d="M150 75 L174 75" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="176" y="44" width="140" height="62" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="188" y="64" font-size="12.5" font-weight="800" fill="#4c1d95">Sunan hücre</text><text x="188" y="83" font-size="11.5" font-weight="800" fill="#4c1d95">neoantijeni sunar</text>
+<path d="M316 75 L340 75" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="342" y="44" width="130" height="62" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="354" y="64" font-size="12.5" font-weight="800" fill="#064e3b">CD8⁺ T hücresi</text><text x="354" y="83" font-size="11.5" font-weight="800" fill="#064e3b">uyarılır, çoğalır</text>
+<path d="M472 75 L496 75" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="498" y="44" width="122" height="62" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="510" y="64" font-size="12.5" font-weight="800" fill="#064e3b">Bellek</text><text x="510" y="83" font-size="11.5" font-weight="800" fill="#064e3b">uzun ömürlü</text>
+<rect x="20" y="122" width="290" height="190" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="34" y="143" font-size="12.5" font-weight="800" fill="#1e3a8a">Soğuk tümör (aşısız)</text>
+<circle cx="143" cy="208" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="183" cy="202" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="165" cy="234" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="197" cy="236" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="133" cy="238" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<path d="M107 222 a58 46 0 1 1 116 0 a58 46 0 1 1 -116 0" fill="none" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" />
+<path d="M100 222 a65 52 0 1 1 130 0 a65 52 0 1 1 -130 0" fill="none" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" />
+<path d="M93 222 a72 58 0 1 1 144 0 a72 58 0 1 1 -144 0" fill="none" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="58" cy="190" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="52" cy="232" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="276" cy="190" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="282" cy="234" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="66" cy="270" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="266" cy="272" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<text x="165" y="303" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">stroma T hücresini dışarıda tutar</text>
+<rect x="330" y="122" width="290" height="190" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="344" y="143" font-size="12.5" font-weight="800" fill="#7f1d1d">Sıcak tümör (amaçlanan)</text>
+<circle cx="453" cy="208" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="493" cy="202" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="475" cy="234" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="507" cy="236" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<circle cx="443" cy="238" r="13" fill="#d6b4a0" stroke="#7c2d12" stroke-width="2"/>
+<path d="M417 222 a58 46 0 1 1 116 0 a58 46 0 1 1 -116 0" fill="none" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="14 12"/>
+<path d="M410 222 a65 52 0 1 1 130 0 a65 52 0 1 1 -130 0" fill="none" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="14 12"/>
+<path d="M403 222 a72 58 0 1 1 144 0 a72 58 0 1 1 -144 0" fill="none" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="14 12"/>
+<circle cx="422" cy="196" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="438" cy="246" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="516" cy="192" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="526" cy="244" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="476" cy="254" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<circle cx="490" cy="216" r="8" fill="#22c55e" stroke="#166534" stroke-width="2"/>
+<text x="475" y="303" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">T hücresi içeride, tümörü öldürür</text>
+<path d="M311 217 L329 217" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="320" y="332" font-size="11" text-anchor="middle" fill="#1e293b">yeşil: CD8⁺ T hücresi · kahverengi halka: stroma</text>
+<rect x="20" y="346" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="366" font-size="12.5" font-weight="800" fill="#1e293b">Kontrol noktası inhibitörü tek başına</text><text x="32" y="385" font-size="11.5" font-weight="800" fill="#1e293b">T hücresi içeride olmadığı için etkisiz</text>
+<rect x="330" y="346" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="366" font-size="12.5" font-weight="800" fill="#78350f">Dikkat</text><text x="342" y="385" font-size="11.5" font-weight="800" fill="#78350f">bu bir tedavi hedefidir;</text><text x="342" y="403" font-size="11.5" fill="#78350f">şema klinik sonucu göstermez</text>
+</svg>
