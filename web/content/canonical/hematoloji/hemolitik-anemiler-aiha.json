@@ -1,7 +1,7 @@
 {
   "title": "Otoimmün Hemolitik Anemiler (AİHA)",
   "meta": {
-    "updatedAt": "14 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "Anemi", "Hemolitik Anemi", "AİHA", "Coombs Testi", "Sıcak Antikor", "Soğuk Antikor"],
     "parent": "hemolitik-anemiler-genel-bakis",
     "order": 42
@@ -17,7 +17,7 @@
     },
     {
       "heading": "Soğuk Tip AİHA (IgM Aracılı Hemoliz)",
-      "html": "<p><strong>Patofizyoloji:</strong> Devasa bir molekül olan IgM, soğuk ekstremitelerde (eller, ayaklar, burun, kulak) eritrositlere bağlanarak onların kümeleşmesine (aglütinasyon) neden olur. IgM komplemanı (C3b) çok güçlü bir şekilde aktive eder. Hücreler merkezi dolaşıma (37°C'ye) döndüğünde IgM eritrositten ayrılır, ancak kompleman (C3b/C3d) hücre zarında asılı kalır. Bu kompleman kaplı hücreler karaciğerdeki Kupffer hücreleri tarafından yıkılır (<strong>Karaciğerde Ekstravasküler Hemoliz</strong>) veya Membran Atak Kompleksi (MAC) oluşumuyla damar içinde parçalanır (İntravasküler Hemoliz).</p><p><strong>Etiyoloji:</strong> İdiyopatik (klonal B hücreli lenfoproliferatif hastalık/Waldenström) veya sekonder olabilir. Sekonder nedenlerin en klasikleri <strong>Mycoplasma pneumoniae</strong> ve <strong>Epstein-Barr Virüsü (EBV / İnfeksiyöz Mononükleoz)</strong> enfeksiyonlarıdır.</p><p><strong>Klinik ve Laboratuvar:</strong> Soğuğa maruziyetle tetiklenen akrosiyanoz (parmak uçlarında morarma) ve livedo retikülaris saptanır. Periferik yaymada eritrositlerin rulo formasyonu dışında düzensiz kümeler oluşturduğu <strong>aglütinasyon</strong> saptanır.</p>"
+      "html": "<p><strong>Patofizyoloji:</strong> Devasa bir molekül olan IgM, soğuk ekstremitelerde (eller, ayaklar, burun, kulak) eritrositlere bağlanarak onların kümeleşmesine (aglütinasyon) neden olur. IgM komplemanı (C3b) çok güçlü bir şekilde aktive eder. Hücreler merkezi dolaşıma (37°C'ye) döndüğünde IgM eritrositten ayrılır, ancak kompleman (C3b/C3d) hücre zarında asılı kalır. Bu kompleman kaplı hücreler karaciğerdeki Kupffer hücreleri tarafından yıkılır (<strong>Karaciğerde Ekstravasküler Hemoliz</strong>) veya Membran Atak Kompleksi (MAC) oluşumuyla damar içinde parçalanır (İntravasküler Hemoliz).</p><p><strong>Etiyoloji:</strong> İdiyopatik (klonal B hücreli lenfoproliferatif hastalık/Waldenström) veya sekonder olabilir. Sekonder nedenlerin en klasikleri <strong>Mycoplasma pneumoniae</strong> ve <strong>Epstein-Barr Virüsü (EBV / İnfeksiyöz Mononükleoz)</strong> enfeksiyonlarıdır.</p><p><strong>Klinik ve Laboratuvar:</strong> Soğuğa maruziyetle tetiklenen akrosiyanoz (parmak uçlarında morarma) ve livedo retikülaris saptanır. Periferik yaymada eritrositlerin rulo formasyonu dışında düzensiz kümeler oluşturduğu <strong>aglütinasyon</strong> saptanır.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/aiha-sicak-soguk-yikim-yolu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/aiha-sicak-soguk-yikim-yolu.svg\" width=\"640\" height=\"476\" loading=\"lazy\" alt=\"Sıcak tipte IgG kaplı eritrosit dalakta yıkılır ve Coombs IgG pozitiftir. Soğuk tipte IgM ayrılır, kompleman kalır; yıkım karaciğerde ve damar içindedir, Coombs yalnız C3d pozitiftir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Sıcak ve soğuk tip: antikor, yıkım yeri ve Coombs neden farklı? (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Tanı: Direkt Antiglobulin Testi (DAT / Coombs)",
