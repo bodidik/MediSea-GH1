@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Alt özofagus sfinkterinin gevşemesi, asit kaçağı ve tedavi yerleri</title>
+<desc id="d">İki mide çizimi yan yana. Solda alt özofagus sfinkteri kapalı, asit midede kalır. Sağda sfinkter geçici ve uygunsuz gevşer, asit özofagusa kaçar; göğüste yanma ve regürjitasyon yapar. Çikolata, kahve, alkol ve sigara sfinkter basıncını düşürür. Altta tedavi yerleri: yaşam tarzı, proton pompa inhibitörü ve mide üst kısmını özofagus etrafına saran Nissen fundoplikasyonu.</desc>
+<rect width="640" height="350" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Reflü nerede başlar, tedavi neyi hedefler?</text>
+<path d="M90 62 L90 124 C86 140 60 128 54 158 C50 214 120 236 182 206 L176 186 C150 196 124 180 118 124 L118 62Z" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+<path d="M56 172 C60 218 124 230 179 203 L176 188 C156 194 138 188 128 172Z" fill="#fde047" stroke="#ca8a04"/>
+<rect x="87" y="118" width="34" height="16" rx="6" fill="#7c3aed"/>
+<path d="M400 62 L400 124 C396 140 370 128 364 158 C360 214 430 236 492 206 L486 186 C460 196 434 180 428 124 L428 62Z" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+<path d="M366 172 C370 218 434 230 489 203 L486 188 C466 194 448 188 438 172Z" fill="#fde047" stroke="#ca8a04"/>
+<rect x="390" y="118" width="9" height="16" rx="3" fill="#7c3aed"/><rect x="429" y="118" width="9" height="16" rx="3" fill="#7c3aed"/>
+<path d="M414 170 L414 74" fill="none" stroke="#ca8a04" stroke-width="2" marker-end="url(#o)"/>
+<text x="150" y="74" font-size="13" font-weight="800" fill="#064e3b">Normal</text>
+<text x="150" y="130" font-size="11.5" font-weight="800" fill="#4c1d95">AÖS kapalı</text>
+<text x="196" y="190" font-size="11.5" fill="#1e293b">asit midede kalır</text>
+<text x="460" y="74" font-size="13" font-weight="800" fill="#7f1d1d">Reflü</text>
+<text x="460" y="92" font-size="11.5" fill="#1e293b">yanma, regürjitasyon</text>
+<text x="460" y="130" font-size="11.5" font-weight="800" fill="#4c1d95">AÖS gevşer</text>
+<text x="506" y="190" font-size="11.5" fill="#1e293b">asit yukarı kaçar</text>
+<rect x="20" y="250" width="190" height="86" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="270" font-size="12.5" font-weight="800" fill="#064e3b">Tetikleyiciyi azalt</text><text x="32" y="289" font-size="11.5" fill="#064e3b">çikolata, kahve, alkol, sigara</text><text x="32" y="307" font-size="11.5" fill="#064e3b">AÖS basıncını düşürür</text><text x="32" y="325" font-size="11.5" fill="#064e3b">yatak başı ↑, kilo ↓</text>
+<rect x="225" y="250" width="190" height="86" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="237" y="270" font-size="12.5" font-weight="800" fill="#1e3a8a">Asidi azalt</text><text x="237" y="289" font-size="11.5" fill="#1e3a8a">PPI: en etkili ajan</text><text x="237" y="307" font-size="11.5" fill="#1e3a8a">8 hafta (alarm</text><text x="237" y="325" font-size="11.5" fill="#1e3a8a">semptomu yoksa)</text>
+<rect x="430" y="250" width="190" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="442" y="270" font-size="12.5" font-weight="800" fill="#4c1d95">Bariyeri kur</text><text x="442" y="289" font-size="11.5" fill="#4c1d95">Nissen: mide üst kısmı</text><text x="442" y="307" font-size="11.5" fill="#4c1d95">özofagusa sarılır</text>
+</svg>
