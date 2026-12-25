@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 314" width="640" height="314" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Beta-globin mutasyonundan HbS polimerine ve kalıcı orak hücreye</title>
+<desc id="d">Beta-globin zincirinin 6. konumunda hidrofilik glutamik asit yerine hidrofobik valin gelir ve HbS oluşur. Oksijenli ortamda eritrosit yuvarlaktır. Oksijensizlik, asidoz, dehidratasyon ya da enfeksiyonda HbS molekülleri hidrofobik bağlarla polimerleşir ve hücre oraklaşır. Başlangıçta oksijenlenince geri döner; yinelenen ataklar zarı hasarlar ve hücre kalıcı orak kalır. HbF polimere katılmaz; hidroksiüre HbF’yi artırarak oraklaşmayı azaltır.</desc>
+<rect width="640" height="314" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">HbS polimerleşmesi eritrositi nasıl oraklaştırır?</text>
+<rect x="20" y="50" width="290" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="70" font-size="12.5" font-weight="800" fill="#1e293b">β-globin, 6. konum</text><text x="32" y="89" font-size="11.5" fill="#1e293b">normalde glutamik asit (hidrofilik)</text>
+<path d="M310 75 L328 75" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="50" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="70" font-size="12.5" font-weight="800" fill="#7f1d1d">HbS</text><text x="342" y="89" font-size="11.5" fill="#7f1d1d">valin (hidrofobik)</text>
+<circle cx="90" cy="176" r="26" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="90" cy="176" r="11" fill="#fecaca"/>
+<text x="90" y="222" font-size="11.5" text-anchor="middle" fill="#1e293b">oksijenli HbS</text>
+<path d="M126 164 L266 164" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M266 188 L126 188" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="196" y="132" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">O₂ ↓, asidoz,</text>
+<text x="196" y="150" font-size="11" text-anchor="middle" fill="#7f1d1d">dehidratasyon, enfeksiyon</text>
+<text x="196" y="206" font-size="11.5" text-anchor="middle" fill="#064e3b">O₂ ↑: geri döner</text>
+<path d="M282.6 157 Q320 211.4 357.4 157 Q320 180.8 282.6 157z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<path d="M296 176 L344 176 M306 183 L334 183" fill="none" stroke="#7f1d1d" stroke-width="2"/>
+<text x="320" y="222" font-size="11.5" text-anchor="middle" fill="#1e293b">polimer (taktoid)</text>
+<path d="M372 176 L486 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="429" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">yinelenen atak</text>
+<text x="429" y="166" font-size="11.5" text-anchor="middle" fill="#1e293b">zar hasarı</text>
+<path d="M507.6 157 Q545 211.4 582.4 157 Q545 180.8 507.6 157z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<text x="545" y="222" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">kalıcı orak hücre</text>
+<path d="M320 246 L320 232" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="248" width="600" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="268" font-size="12.5" font-weight="800" fill="#064e3b">HbF polimere katılmaz</text><text x="32" y="287" font-size="11.5" fill="#064e3b">hidroksiüre γ-globin yapımını artırır → HbF ↑ → oraklaşma ve kriz sıklığı ↓</text>
+</svg>

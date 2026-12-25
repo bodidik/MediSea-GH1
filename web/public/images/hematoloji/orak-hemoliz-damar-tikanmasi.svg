@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 402" width="640" height="402" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Orak hücrenin hemoliz ve mikrodamar tıkanması yoluyla yaptığı hasar</title>
+<desc id="d">Solda hemoliz kolu: orak eritrositin ömrü yaklaşık 20 güne iner, kronik hemolitik anemi gelişir; parvovirus B19 eritroid öncülleri baskılarsa aplastik kriz ortaya çıkar. Sağda tıkanma kolu: rijit hücreler mikrodamarı tıkar, doku iskemisi gelişir; kemikte ağrılı kriz ve avasküler nekroz, akciğerde akut göğüs sendromu, dalakta yinelenen enfarktla otosplenektomi ve kapsüllü bakteri sepsisi, böbrekte papilla nekrozu, beyinde inme görülür.</desc>
+<rect width="640" height="402" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Oraklaşmanın iki sonucu: yıkım ve tıkanma</text>
+<path d="M287 47 Q320 95 353 47 Q320 68 287 47z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<text x="320" y="92" font-size="11.5" text-anchor="middle" fill="#1e293b">rijit orak hücre</text>
+<path d="M280 68 L206 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M360 68 L434 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="106" width="220" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="126" font-size="12.5" font-weight="800" fill="#78350f">Hemoliz</text><text x="32" y="145" font-size="11.5" fill="#78350f">ömür 120 → yaklaşık 20 gün</text>
+<path d="M130 156 L130 180" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="180" width="220" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="200" font-size="12.5" font-weight="800" fill="#78350f">Kronik hemolitik anemi</text><text x="32" y="219" font-size="11.5" fill="#78350f">retikülosit ↑</text>
+<path d="M130 230 L130 254" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="254" width="220" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="274" font-size="12.5" font-weight="800" fill="#7f1d1d">Aplastik kriz</text><text x="32" y="293" font-size="11.5" fill="#7f1d1d">parvovirus B19 öncülleri</text><text x="32" y="311" font-size="11.5" fill="#7f1d1d">baskılar: retikülosit ↓</text>
+<rect x="270" y="106" width="350" height="50" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<path d="M312.4 114 Q330 139.6 347.6 114 Q330 125.2 312.4 114z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<path d="M344.4 130 Q362 155.6 379.6 130 Q362 141.2 344.4 130z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<path d="M374.4 112 Q392 137.6 409.6 112 Q392 123.2 374.4 112z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<path d="M402.4 130 Q420 155.6 437.6 130 Q420 141.2 402.4 130z" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="284" cy="128" r="8" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="284" cy="128" r="3" fill="#fecaca"/>
+<circle cx="304" cy="128" r="8" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/><circle cx="304" cy="128" r="3" fill="#fecaca"/>
+<text x="450" y="124" font-size="11.5" font-weight="800" fill="#7f1d1d">mikrodamar tıkanır</text>
+<text x="450" y="142" font-size="11.5" fill="#7f1d1d">→ doku iskemisi</text>
+<path d="M445 156 L445 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="270" y="178" width="170" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="282" y="198" font-size="12.5" font-weight="800" fill="#7f1d1d">Kemik</text><text x="282" y="217" font-size="11.5" fill="#7f1d1d">ağrılı kriz</text><text x="282" y="235" font-size="11.5" fill="#7f1d1d">avasküler nekroz</text>
+<rect x="450" y="178" width="170" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="462" y="198" font-size="12.5" font-weight="800" fill="#7f1d1d">Akciğer</text><text x="462" y="217" font-size="11.5" fill="#7f1d1d">akut göğüs</text><text x="462" y="235" font-size="11.5" fill="#7f1d1d">sendromu</text>
+<rect x="270" y="254" width="170" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="282" y="274" font-size="12.5" font-weight="800" fill="#7f1d1d">Böbrek</text><text x="282" y="293" font-size="11.5" fill="#7f1d1d">papilla nekrozu</text><text x="282" y="311" font-size="11.5" fill="#7f1d1d">hipostenüri</text>
+<rect x="450" y="254" width="170" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="462" y="274" font-size="12.5" font-weight="800" fill="#7f1d1d">Beyin</text><text x="462" y="293" font-size="11.5" fill="#7f1d1d">çocukta iskemik,</text><text x="462" y="311" font-size="11.5" fill="#7f1d1d">erişkinde hemorajik</text>
+<rect x="20" y="336" width="600" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="356" font-size="12.5" font-weight="800" fill="#4c1d95">Dalak: yinelenen enfarkt → otosplenektomi</text><text x="32" y="375" font-size="11.5" fill="#4c1d95">Howell-Jolly cisimcikleri; kapsüllü bakterilerle ağır sepsis riski → aşı ve penisilin profilaksisi</text>
+</svg>
