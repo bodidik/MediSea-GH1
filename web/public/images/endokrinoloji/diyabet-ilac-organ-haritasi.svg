@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 362" width="640" height="362" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Diyabet ilaçlarının etki ettiği organlar</title>
+<desc id="d">Dört organ. Karaciğerde metformin AMPK üzerinden glukoz üretimini azaltır. Böbrekte SGLT-2 inhibitörü proksimal tübülde glukoz geri emilimini engeller, glukoz idrarla atılır. Pankreasta GLP-1 reseptör agonistleri ve tirzepatid glukoza bağlı insülin salınımını artırır ve glukagonu baskılar; sülfonilüre de insülin salgılatır. Midede GLP-1 reseptör agonistleri boşalmayı yavaşlatır.</desc>
+<rect width="640" height="362" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Diyabet ilaçları farklı organlardan etki eder</text>
+<rect x="20" y="48" width="290" height="112" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<path d="M32 90 C36 64 102 62 134 80 C122 100 88 104 72 122 C48 128 30 112 32 90 Z" fill="#fdba74" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+<text x="82" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">karaciğer</text>
+<text x="146" y="76" font-size="12.5" font-weight="800" fill="#064e3b">Metformin</text>
+<text x="146" y="96" font-size="11.5" fill="#1e293b">AMPK etkinleşir</text>
+<text x="146" y="114" font-size="11.5" fill="#1e293b">glukoz üretimi ↓</text>
+<text x="146" y="132" font-size="11.5" fill="#1e293b">insülin duyarlılığı ↑</text>
+<rect x="330" y="48" width="290" height="112" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<path d="M406 64 C368 58 360 136 404 132 C420 126 414 110 398 102 C396 94 418 88 406 64 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="2" stroke-linejoin="round"/>
+<text x="392" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">böbrek</text>
+<text x="456" y="76" font-size="12.5" font-weight="800" fill="#064e3b">SGLT-2 inhibitörü</text>
+<text x="456" y="96" font-size="11.5" fill="#1e293b">glukoz geri emilmez</text>
+<text x="456" y="114" font-size="11.5" fill="#1e293b">idrarla glukoz ve Na atılır</text>
+<rect x="20" y="172" width="290" height="112" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<path d="M34 212 C38 194 60 200 68 210 C88 200 118 198 132 206 C126 222 88 224 68 230 C56 246 32 240 34 212 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/>
+<text x="82" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">pankreas</text>
+<text x="146" y="200" font-size="12.5" font-weight="800" fill="#064e3b">GLP-1 RA, tirzepatid</text>
+<text x="146" y="220" font-size="11.5" fill="#1e293b">glukoza bağlı insülin ↑</text>
+<text x="146" y="238" font-size="11.5" fill="#1e293b">glukagon ↓</text>
+<text x="146" y="256" font-size="11.5" fill="#1e293b">sülfonilüre: insülin ↑</text>
+<rect x="330" y="172" width="290" height="112" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<path d="M382 182 L394 182 L396 198 C428 184 436 228 408 244 C388 254 362 248 354 236 L360 226 C378 230 384 212 382 182 Z" fill="#fbcfe8" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+<text x="392" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">mide</text>
+<text x="456" y="200" font-size="12.5" font-weight="800" fill="#064e3b">GLP-1 RA</text>
+<text x="456" y="220" font-size="11.5" fill="#1e293b">mide boşalması yavaşlar</text>
+<text x="456" y="238" font-size="11.5" fill="#1e293b">tokluk artar, kilo azalır</text>
+<rect x="20" y="298" width="190" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="318" font-size="12.5" font-weight="800" fill="#1e3a8a">Damar hastalığı önde</text><text x="32" y="337" font-size="11.5" fill="#1e3a8a">GLP-1 RA ya da SGLT-2i</text>
+<rect x="224" y="298" width="192" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="236" y="318" font-size="12.5" font-weight="800" fill="#1e3a8a">Kalp ya da böbrek</text><text x="236" y="337" font-size="11.5" fill="#1e3a8a">SGLT-2i ilk tercih</text>
+<rect x="430" y="298" width="190" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="442" y="318" font-size="12.5" font-weight="800" fill="#1e3a8a">Hedef kilo kaybı</text><text x="442" y="337" font-size="11.5" fill="#1e3a8a">tirzepatid, semaglutid</text>
+</svg>

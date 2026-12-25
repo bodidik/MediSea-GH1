@@ -1,7 +1,7 @@
 {
   "title": "Diyabet Farmakoterapisi: OAD ve Yeni Nesil Ajanlar",
   "meta": {
-    "updatedAt": "16 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Metformin", "SGLT-2i", "GLP-1Ra", "Tirzepatid", "ADA 2026"],
     "parent": "diabetes-mellitus-ana",
     "order": 5
@@ -13,11 +13,11 @@
     },
     {
       "heading": "1. Birinci Basamak: Metformin (Biguanid)",
-      "html": "<p>Kontrendikasyon yoksa hala çoğu hasta için ilk tercihtir. <strong>Etki Mekanizması:</strong> AMPK aktivasyonu üzerinden hepatik glukoz üretimini azaltır ve insülin duyarlılığını artırır.</p><ul class=\"mb-4\"><li><strong>Avantajlar:</strong> Hipoglisemi yapmaz, kilo aldırmaz, ucuzdur.</li><li><strong>Kritik Yan Etki:</strong> B12 eksikliği ve Laktik Asidoz (GFR < 30 ise kontrendikedir).</li></ul>"
+      "html": "<p>Kontrendikasyon yoksa hala çoğu hasta için ilk tercihtir. <strong>Etki Mekanizması:</strong> AMPK aktivasyonu üzerinden hepatik glukoz üretimini azaltır ve insülin duyarlılığını artırır.</p><ul class=\"mb-4\"><li><strong>Avantajlar:</strong> Hipoglisemi yapmaz, kilo aldırmaz, ucuzdur.</li><li><strong>Kritik Yan Etki:</strong> B12 eksikliği ve Laktik Asidoz (GFR < 30 ise kontrendikedir).</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/diyabet-ilac-organ-haritasi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/diyabet-ilac-organ-haritasi.svg\" width=\"640\" height=\"362\" loading=\"lazy\" alt=\"Metformin karaciğerde glukoz üretimini, SGLT-2 inhibitörü böbrekte geri emilimi azaltır; GLP-1 agonisti ve tirzepatid pankreas ve mideye etki eder.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Diyabet ilaçları farklı organlardan etki eder (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. SGLT-2 İnhitibörleri (Gliflozinler): Böbrek ve Kalp Kalkanı",
-      "html": "<p>Proksimal tübülde glukoz geri emilimini engellerler. <strong>Mekanizma:</strong> Glukozüri ve natriürez sağlayarak hem şekeri hem tansiyonu düşürürler.</p><ul class=\"mb-4\"><li><strong>Endikasyon:</strong> Kalp yetersizliği (HFrEF/HFpEF) ve Kronik Böbrek Yetmezliği (KBY) olan hastalarda HbA1c'den bağımsız olarak <strong>ilk tercih</strong> haline gelmiştir.</li><li><strong>Yan Etkiler:</strong> Genital mikotik enfeksiyonlar ve nadir görülen 'Öglisemik DKA'.</li></ul>"
+      "html": "<p>Proksimal tübülde glukoz geri emilimini engellerler. <strong>Mekanizma:</strong> Glukozüri ve natriürez sağlayarak hem şekeri hem tansiyonu düşürürler.</p><ul class=\"mb-4\"><li><strong>Endikasyon:</strong> Kalp yetersizliği (HFrEF/HFpEF) ve Kronik Böbrek Yetmezliği (KBY) olan hastalarda HbA1c'den bağımsız olarak <strong>ilk tercih</strong> haline gelmiştir.</li><li><strong>Yan Etkiler:</strong> Genital mikotik enfeksiyonlar ve nadir görülen 'Öglisemik DKA'.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/sglt2-nefron-mekanizma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/sglt2-nefron-mekanizma.svg\" width=\"640\" height=\"860\" loading=\"lazy\" alt=\"SGLT2 inhibitörü proksimal tübülde glukoz ve sodyum geri emilimini engeller; glukozüri ve natriürez olur, glomerüler hiperfiltrasyon azalır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. SGLT2 inhibitörü nefronda ne yapar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "3. GLP-1 Reseptör Agonistleri: Tokluk ve Kilo Kaybı",
@@ -29,7 +29,7 @@
     },
     {
       "heading": "5. Klasik Ajanlar: Sülfonilüreler ve DPP-4 İnhibitörleri",
-      "html": "<ul class=\"mb-4\"><li><strong>Sülfonilüreler (Glimepirid/Gliklazid):</strong> Güçlüdür ama hipoglisemi ve kilo alımı riski yüksektir.</li><li><strong>DPP-4i (Gliptinler):</strong> Kilo nötrdür, yan etkileri azdır ama KVH koruyucu özellikleri yoktur.</li></ul>"
+      "html": "<ul class=\"mb-4\"><li><strong>Sülfonilüreler (Glimepirid/Gliklazid):</strong> Güçlüdür ama hipoglisemi ve kilo alımı riski yüksektir.</li><li><strong>DPP-4i (Gliptinler):</strong> Kilo nötrdür, yan etkileri azdır ama KVH koruyucu özellikleri yoktur.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/sulfonilure-glp1-glukoza-bagli-insulin.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/sulfonilure-glp1-glukoza-bagli-insulin.svg\" width=\"640\" height=\"330\" loading=\"lazy\" alt=\"Sülfonilüre insülini kan glukozu düşükken de artırır ve hipoglisemi yapabilir; GLP-1 agonisti yalnız glukoz yüksekken artırır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 3. Sülfonilüre düşük şekerde de insülin salgılatır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "ADA 2026 Tedavi Algoritması Özeti",
