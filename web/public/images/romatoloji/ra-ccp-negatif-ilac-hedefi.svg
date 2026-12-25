@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 376" width="640" height="376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Anti-CCP negatif romatoid artritte biyolojik ilaç hedefleri</title>
+<desc id="d">Solda B hücresi: rituksimab CD20’yi hedefler ve B hücresini tüketir; yanıt RF ya da anti-CCP pozitif hastada yüksek, seronegatif hastada düşüktür. Sağda eklemdeki sinovya hücresi: TNF-alfa inhibitörleri sitokini, tosilizumab IL-6 reseptörünü, JAK inhibitörleri hücre içi iletiyi keser. csDMARD’a dirençli anti-CCP negatif hastada bu üç hedef önceliklidir.</desc>
+<rect width="640" height="376" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">B hücresi hedefi neden arkada kalır?</text>
+<text x="145" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">B hücresi yolu</text>
+<circle cx="150" cy="130" r="40" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="150" y="134" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">B hücresi</text>
+<rect x="143" y="80" width="14" height="14" fill="#7c3aed" stroke="none"/>
+<text x="164" y="88" font-size="11.5" font-weight="800" fill="#4c1d95">CD20</text>
+<rect x="20" y="72" width="92" height="26" rx="8" fill="#064e3b"/><text x="66" y="89" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">rituksimab</text>
+<path d="M112 85 L138 86" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M150 170 L150 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="30" y="200" width="240" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="42" y="220" font-size="12.5" font-weight="800" fill="#1e293b">RF ve anti-CCP kaynağı</text><text x="42" y="239" font-size="11.5" fill="#1e293b">seronegatif hastada bu antikor yok</text>
+<rect x="30" y="264" width="240" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="42" y="284" font-size="12.5" font-weight="800" fill="#7f1d1d">Seronegatifte yanıt düşük</text>
+<path d="M296 48 L296 300" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="465" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Sitokin yolu</text>
+<rect x="320" y="132" width="300" height="164" rx="24" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="336" y="284" font-size="11.5" font-weight="800" fill="#78350f">sinovya hücresi</text>
+<circle cx="380" cy="92" r="10" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="380" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">TNF-α</text>
+<rect x="374" y="122" width="12" height="22" fill="#b91c1c" stroke="none"/>
+<path d="M380 103 L380 120" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="530" cy="92" r="10" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="530" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">IL-6</text>
+<rect x="524" y="122" width="12" height="22" fill="#1d4ed8" stroke="none"/>
+<path d="M530 103 L530 120" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="398" y="94" width="92" height="26" rx="8" fill="#064e3b"/><text x="444" y="111" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">anti-TNF</text>
+<path d="M398 106 L388 100" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="548" y="126" width="68" height="26" rx="8" fill="#064e3b"/><text x="582" y="143" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">anti-IL6R</text>
+<path d="M530 146 L494 184" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="420" y="186" width="80" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="432" y="206" font-size="12.5" font-weight="800" fill="#78350f">JAK</text>
+<rect x="320" y="190" width="74" height="26" rx="8" fill="#064e3b"/><text x="357" y="207" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">JAK inh.</text>
+<path d="M394 203 L416 203" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M460 218 L460 240" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="460" y="258" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">inflamasyon geni</text>
+<rect x="20" y="312" width="600" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="332" font-size="12.5" font-weight="800" fill="#064e3b">csDMARD’a dirençli, anti-CCP negatif hasta</text><text x="32" y="351" font-size="11.5" fill="#064e3b">Öncelik: TNF-α inhibitörü, IL-6 reseptör blokörü ya da JAK inhibitörü</text>
+</svg>
