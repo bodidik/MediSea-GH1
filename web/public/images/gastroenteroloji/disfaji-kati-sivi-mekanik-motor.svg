@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 442" width="640" height="442" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Mekanik ve motor özofageal disfajinin ayrımı</title>
+<desc id="d">Solda mekanik darlık: lümen daralmıştır; katı lokma takılır, sıvı geçer. İlerleyici ve kilo kaybı varsa kanser ya da peptik darlık, aralıklıysa Schatzki halkası düşünülür. Darlık arttıkça sıvı da takılır. Sağda motor bozukluk: lümen açıktır ama kas itemez ya da sfinkter gevşemez; katı da sıvı da birikir. İlerleyiciyse akalazya ya da skleroderma, aralıklıysa diffüz özofageal spazm düşünülür.</desc>
+<rect width="640" height="442" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Yalnız katı takılıyorsa darlık, ikisi de takılıyorsa hareket</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Mekanik: lümen dar</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Motor: hareket bozuk</text>
+<path d="M320 48 L320 250" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M130 72 L130 130 C130 146 154 150 154 164 C154 178 130 182 130 196 L130 240 L200 240 L200 196 C200 182 176 178 176 164 C176 150 200 146 200 130 L200 72 Z" fill="#fce7f3" stroke="#9d174d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="143" y="104" width="44" height="34" rx="8" fill="#a16207" stroke="#713f12" stroke-width="2"/>
+<circle cx="165" cy="160" r="5" fill="#38bdf8" stroke="none" stroke-width="1.5"/><circle cx="165" cy="176" r="5" fill="#38bdf8" stroke="none" stroke-width="1.5"/><circle cx="163" cy="194" r="5" fill="#38bdf8" stroke="none" stroke-width="1.5"/><circle cx="167" cy="212" r="5" fill="#38bdf8" stroke="none" stroke-width="1.5"/><circle cx="165" cy="228" r="5" fill="#38bdf8" stroke="none" stroke-width="1.5"/>
+<text x="212" y="126" font-size="11.5" font-weight="800" fill="#7f1d1d">katı takılır</text>
+<text x="212" y="206" font-size="11.5" font-weight="800" fill="#064e3b">sıvı geçer</text>
+<text x="54" y="168" font-size="11.5" font-weight="800" fill="#78350f">darlık</text>
+<path d="M100 164 L146 164" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M436 72 C420 120 420 180 440 206 C458 218 464 224 465 240 L485 240 C486 224 492 218 510 206 C530 180 530 120 514 72 Z" fill="#fce7f3" stroke="#9d174d" stroke-width="2" stroke-linejoin="round"/>
+<path d="M428 140 C424 170 428 190 442 204 C458 214 464 216 475 216 C486 216 492 214 508 204 C522 190 526 170 522 140 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="446" y="150" width="34" height="26" rx="7" fill="#a16207" stroke="#713f12" stroke-width="2"/>
+<rect x="484" y="172" width="24" height="20" rx="6" fill="#a16207" stroke="#713f12" stroke-width="2"/>
+<text x="540" y="150" font-size="11.5" font-weight="800" fill="#7f1d1d">katı ve sıvı</text>
+<text x="540" y="166" font-size="11.5" font-weight="800" fill="#7f1d1d">birikir</text>
+<text x="346" y="124" font-size="11.5" font-weight="800" fill="#1e3a8a">kas itemez</text>
+<text x="346" y="226" font-size="11.5" font-weight="800" fill="#1e3a8a">sfinkter</text>
+<text x="346" y="242" font-size="11.5" font-weight="800" fill="#1e3a8a">gevşemez</text>
+<path d="M404 232 L456 232" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="258" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="278" font-size="12.5" font-weight="800" fill="#7f1d1d">İlerleyici</text><text x="32" y="297" font-size="11.5" fill="#7f1d1d">kilo kaybı varsa kanser; peptik darlık</text>
+<rect x="330" y="258" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="278" font-size="12.5" font-weight="800" fill="#7f1d1d">İlerleyici</text><text x="342" y="297" font-size="11.5" fill="#7f1d1d">akalazya, skleroderma</text>
+<rect x="20" y="318" width="290" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="338" font-size="12.5" font-weight="800" fill="#1e293b">Aralıklı</text><text x="32" y="357" font-size="11.5" fill="#1e293b">Schatzki halkası</text>
+<rect x="330" y="318" width="290" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="342" y="338" font-size="12.5" font-weight="800" fill="#1e293b">Aralıklı</text><text x="342" y="357" font-size="11.5" fill="#1e293b">diffüz özofageal spazm</text>
+<rect x="20" y="378" width="600" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="398" font-size="12.5" font-weight="800" fill="#1e3a8a">Önce endoskopi</text><text x="32" y="417" font-size="11.5" fill="#1e3a8a">Yapısal neden yoksa manometri. Zenker şüphesinde endoskopi ilk tetkik değildir.</text>
+</svg>
