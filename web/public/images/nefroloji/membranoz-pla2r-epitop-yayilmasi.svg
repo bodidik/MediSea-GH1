@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" width="640" height="368" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">PLA2R molekülünde CysR bölgesinden CTLD bölgelerine epitop yayılması</title>
+<desc id="d">PLA2R molekülü iki kez çizilidir. Başlangıçta antikorlar yalnız N-terminal uçtaki sisteinden zengin CysR bölgesine bağlanır. İlerledikçe yanıt iç kısımdaki C-tipi lektin domainlerine (CTLD) yayılır. Yayılma daha agresif seyir, düşük remisyon oranı ve tedaviye dirençle güçlü biçimde ilişkilidir. Domain sayısı ölçekli değildir.</desc>
+<rect width="640" height="368" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Epitop yayılması: antikor yanıtı PLA2R boyunca genişler</text>
+<text x="20" y="60" font-size="13" font-weight="800" fill="#1e3a8a">Başlangıç: antikor yalnız N-terminal uçta</text>
+<path d="M60 126 L560 126" fill="none" stroke="#64748b" stroke-width="4"/>
+<rect x="40" y="106" width="90" height="40" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="85" y="130" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CysR</text>
+<rect x="180" y="108" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="212" y="130" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<rect x="270" y="108" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="302" y="130" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<rect x="360" y="108" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="392" y="130" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<rect x="450" y="108" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="482" y="130" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<text x="566" y="130" font-size="11.5" font-weight="800" fill="#1e293b">zar</text>
+<path d="M85 76 L85 88 M85 88 L77 100 M85 88 L93 100" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M320 152 L320 180" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="20" y="200" font-size="13" font-weight="800" fill="#7f1d1d">İlerledikçe: iç domainlere yayılır</text>
+<path d="M60 266 L560 266" fill="none" stroke="#64748b" stroke-width="4"/>
+<rect x="40" y="246" width="90" height="40" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="85" y="270" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CysR</text>
+<rect x="180" y="248" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="212" y="270" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<rect x="270" y="248" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="302" y="270" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<rect x="360" y="248" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="392" y="270" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<rect x="450" y="248" width="64" height="36" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="482" y="270" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">CTLD</text>
+<text x="566" y="270" font-size="11.5" font-weight="800" fill="#1e293b">zar</text>
+<path d="M85 216 L85 228 M85 228 L77 240 M85 228 L93 240" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M212 216 L212 228 M212 228 L204 240 M212 228 L220 240" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M302 216 L302 228 M302 228 L294 240 M302 228 L310 240" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<path d="M392 216 L392 228 M392 228 L384 240 M392 228 L400 240" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<rect x="20" y="302" width="600" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="322" font-size="12.5" font-weight="800" fill="#7f1d1d">Klinik ilişki</text><text x="32" y="341" font-size="11.5" fill="#7f1d1d">daha agresif seyir · düşük remisyon oranı · tedaviye direnç</text>
+</svg>
