@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 418" width="640" height="418" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Havayolu basıncı-zaman eğrisinde Ppeak, Pplat, PEEP ve sürücü basınç</title>
+<desc id="d">Yatay eksen zaman, düşey eksen havayolu basıncıdır. Basınç PEEP düzeyinden tepe basınca çıkar. İnspiratuar duraklatmada akım durur ve basınç platoya iner. Tepe ile plato arasındaki fark havayolu direncini, plato ile PEEP arasındaki fark sürücü basıncı gösterir. Plato alveoler basıncı temsil eder. Hedef: plato en çok 28–30, sürücü basınç en çok 15 cmH2O. KOAH’ta direnç yüksek olduğu için tepe basınç 35–45 cmH2O olabilir ama büyük kısmı alveole yansımaz. Eğri şematiktir.</desc>
+<rect width="640" height="418" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tepe, plato ve sürücü basınç aynı solukta</text>
+<path d="M60 300 L470 300" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M60 300 L60 54" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="400" y="320" font-size="11.5" font-weight="800" fill="#1e293b">zaman →</text>
+<text x="70" y="62" font-size="11.5" font-weight="800" fill="#1e293b">havayolu basıncı</text>
+<path d="M66 256 L110 256 L118 214 L200 90 L212 160 L320 160 C332 232 350 254 392 256 L450 256" fill="none" stroke="#2563eb" stroke-width="4"/>
+<path d="M200 90 L470 90" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M320 160 L470 160" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M66 256 L470 256" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="270" y="150" font-size="11.5" text-anchor="middle" fill="#1e293b">duraklatma</text>
+<text x="476" y="94" font-size="11.5" font-weight="800" fill="#7f1d1d">Ppeak</text>
+<text x="476" y="164" font-size="11.5" font-weight="800" fill="#1e3a8a">Pplat = alveoler basınç</text>
+<text x="476" y="260" font-size="11.5" font-weight="800" fill="#1e293b">PEEP</text>
+<path d="M430 94 L430 156" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="476" y="122" font-size="11.5" fill="#7f1d1d">havayolu direnci</text>
+<path d="M430 164 L430 252" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<text x="476" y="204" font-size="11.5" font-weight="800" fill="#4c1d95">sürücü basınç</text>
+<text x="476" y="220" font-size="11.5" fill="#4c1d95">DP = Pplat − PEEP</text>
+<rect x="20" y="336" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="356" font-size="12.5" font-weight="800" fill="#7f1d1d">KOAH’ta Ppeak 35–45 olabilir</text><text x="32" y="375" font-size="11.5" fill="#7f1d1d">direnç, mukus, bronkospazm; büyük</text><text x="32" y="393" font-size="11.5" fill="#7f1d1d">kısmı alveole yansımaz</text>
+<rect x="330" y="336" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="356" font-size="12.5" font-weight="800" fill="#064e3b">Koruyucu hedef (cmH₂O)</text><text x="342" y="375" font-size="11.5" fill="#064e3b">Pplat ≤ 28–30</text><text x="342" y="393" font-size="11.5" fill="#064e3b">DP ≤ 15</text>
+</svg>
