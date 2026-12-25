@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 358" width="640" height="358" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">MEN1’de prolaktin ve büyüme hormonu birlikte salan tümörde dopamin agonisti tuzağı</title>
+<desc id="d">Tek hipofiz tümöründen iki hormon salınır: prolaktin ve büyüme hormonu. Dopamin agonisti prolaktin kolunu durdurur, büyüme hormonu ve IGF-1 kolu sürer. Yalnız prolaktine bakılırsa akromegali kaçar; bu yüzden prolaktin ile IGF-1 birlikte ölçülür. Büyüme hormonu kolunda tedavi cerrahi ve somatostatin analoğudur.</desc>
+<rect width="640" height="358" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Prolaktin düzeldi, ama büyüme hormonu sürüyor</text>
+<path d="M111 84 L129 84 L127 116 L113 116 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/><ellipse cx="120" cy="168" rx="86" ry="58" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<circle cx="120" cy="176" r="42" fill="#ddd6fe" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="120" y="172" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">PRL + GH</text>
+<text x="120" y="188" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">tümörü</text>
+<text x="120" y="246" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">hipofiz</text>
+<path d="M162 158 L312 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="196" cy="160" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/><circle cx="212" cy="154" r="5" fill="#7c3aed" stroke="none" stroke-width="1.5"/>
+<path d="M162 196 L312 218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="196" cy="218" r="5" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="212" cy="220" r="5" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<rect x="318" y="76" width="140" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="330" y="96" font-size="12.5" font-weight="800" fill="#4c1d95">Prolaktin</text><text x="330" y="115" font-size="11.5" fill="#4c1d95">normale döner</text>
+<rect x="318" y="196" width="140" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="330" y="216" font-size="12.5" font-weight="800" fill="#7f1d1d">GH → IGF-1 ↑</text><text x="330" y="235" font-size="11.5" fill="#7f1d1d">yüksek kalır</text>
+<rect x="178" y="56" width="120" height="28" rx="8" fill="#064e3b"/><text x="238" y="74" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">kabergolin</text>
+<path d="M236 84 L236 126" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M458 102 L494 102" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M458 222 L494 222" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="498" y="76" width="122" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="510" y="96" font-size="12.5" font-weight="800" fill="#064e3b">Sanılan</text><text x="510" y="115" font-size="11.5" fill="#064e3b">tedavi tamam</text>
+<rect x="498" y="196" width="122" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="510" y="216" font-size="12.5" font-weight="800" fill="#7f1d1d">Gerçek</text><text x="510" y="235" font-size="11.5" fill="#7f1d1d">akromegali sürer</text>
+<rect x="20" y="274" width="190" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="294" font-size="12.5" font-weight="800" fill="#1e3a8a">Her taramada ikisi</text><text x="32" y="313" font-size="11.5" fill="#1e3a8a">prolaktin + IGF-1</text><text x="32" y="331" font-size="11.5" fill="#1e3a8a">yılda bir</text>
+<rect x="225" y="274" width="190" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="237" y="294" font-size="12.5" font-weight="800" fill="#1e293b">MR</text><text x="237" y="313" font-size="11.5" fill="#1e293b">3 yılda bir</text><text x="237" y="331" font-size="11.5" fill="#1e293b">kan normal olsa da</text>
+<rect x="430" y="274" width="190" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="442" y="294" font-size="12.5" font-weight="800" fill="#78350f">GH kolunun tedavisi</text><text x="442" y="313" font-size="11.5" fill="#78350f">cerrahi</text><text x="442" y="331" font-size="11.5" fill="#78350f">oktreotid, lanreotid</text>
+</svg>
