@@ -1,7 +1,7 @@
 {
   "title": "İleri Evre Lenfödemde Kombine Tedavi Stratejileri ve Multimodal Yaklaşımlar",
   "meta": {
-    "updatedAt": "26 Eyl 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Genel Dahiliye",
       "Lenfödem",
@@ -16,6 +16,12 @@
     "parent": "lenfodem",
     "order": 2,
     "kaynaklar": [
+      {
+        "ad": "Torrisi JS, Joseph WJ, Ghanta S, et al. Lymphaticovenous bypass decreases pathologic skin changes in upper extremity breast cancer-related lymphedema. Lymphat Res Biol 2015;13(1):46–53",
+        "yil": 2015,
+        "url": "https://doi.org/10.1089/lrb.2014.0022",
+        "tur": "makale"
+      },
       {
         "ad": "Executive Committee of the International Society of Lymphology. The Diagnosis and Treatment of Peripheral Lymphedema: 2020 Consensus Document of the International Society of Lymphology. Lymphology 2020;53(1)",
         "yil": 2020,
@@ -107,7 +113,7 @@
     },
     {
       "heading": "Kombine Tedavilerin Biyolojik, İmmünolojik ve Klinik Çıktıları",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">1. <strong>İnflamatuar ve Profibrotik Mikroçevrenin Baskılanması:</strong> Fizyolojik mikrocerrahi ve KDT kombinasyonu, dokudaki CD4+ T hücre infiltrasyonunu, epidermal hiperkeratozu, Tip I kolajen depozisyonunu ve profibrotik <strong>TGF-β1</strong> ekspresyonunu geriletir. Ayrıca doku sıvısında anti-inflamatuar bir sitokin olan <strong>IL-10</strong> üretimini artırır ve T-hücre reseptör çeşitliliğini restore eder.</li><li class=\"bg-slate-50 p-2 rounded\">2. <strong>Rekürren Selülit / Lenfanjit Ataklarında Belirgin Azalma:</strong> İleri evre lenfödemsel dokuda bozulan lokal bağışıklık, tekrarlayan selülit ataklarına yol açar. Kombine tedaviler (özellikle SAPL + VLNT/LVA) hastaların yıllık selülit atağı sıklığını dramatik şekilde düşürür (yılda ortalama 1.9–2 atağın altı veya %80–98 enfeksiyonsuzluk oranı).</li><li class=\"bg-slate-50 p-2 rounded\">3. <strong>Volümetrik Redüksiyon ve Yaşam Kalitesi (QoL):</strong> Geniş ölçekli meta-analizler ve klinik seriler; fizyolojik ve redüktif kombine cerrahilerin fazla ekstremite hacminde <strong>bacakta %87, kolda %111 oranında azalma</strong> sağladığını (ekstremitenin kontralateral tarafla tam eşitlenmesi veya hafif küçük hale gelmesi) ve LYMQOL / DASH gibi ölçeklerle ölçülen yaşam kalitesi parametrelerinde %50–66'lık belirgin iyileşme sağladığını göstermektedir.</li></ul></div>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">1. <strong>İnflamatuar ve Profibrotik Mikroçevrenin Baskılanması:</strong> Fizyolojik mikrocerrahi ve KDT kombinasyonu, dokudaki CD4+ T hücre infiltrasyonunu, epidermal hiperkeratozu, Tip I kolajen depozisyonunu ve profibrotik <strong>TGF-β1</strong> ekspresyonunu geriletir (Torrisi 2015). Ayrıca doku sıvısında anti-inflamatuar bir sitokin olan <strong>IL-10</strong> üretimini artırır ve T-hücre reseptör çeşitliliğini restore eder.</li><li class=\"bg-slate-50 p-2 rounded\">2. <strong>Rekürren Selülit / Lenfanjit Ataklarında Belirgin Azalma:</strong> İleri evre lenfödemsel dokuda bozulan lokal bağışıklık, tekrarlayan selülit ataklarına yol açar. Kombine tedaviler (özellikle SAPL + VLNT/LVA) hastaların yıllık selülit atağı sıklığını dramatik şekilde düşürür (yılda ortalama 1.9–2 atağın altı veya %80–98 enfeksiyonsuzluk oranı).</li><li class=\"bg-slate-50 p-2 rounded\">3. <strong>Volümetrik Redüksiyon ve Yaşam Kalitesi (QoL):</strong> Bir seride tek başına SAPL fazla ekstremite hacmini <strong>bacakta %87, kolda %111 azalttı</strong> (ekstremitenin kontralateral tarafla eşitlenmesi veya hafif küçük hale gelmesi) (Granzow 2014). Geniş ölçekli meta-analizler ve klinik seriler, fizyolojik ve redüktif kombine cerrahilerin LYMQOL / DASH gibi ölçeklerle ölçülen yaşam kalitesi parametrelerinde %50–66'lık belirgin iyileşme sağladığını göstermektedir.</li></ul></div>"
     },
     {
       "heading": "Klinik Algoritma Önerisi",

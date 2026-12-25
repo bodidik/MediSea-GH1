@@ -1,7 +1,7 @@
 {
   "title": "Paratiroid Karsinomunda Aşırı Tanı: Histolojik Tuzaklar ve Taklitçiler",
   "meta": {
-    "updatedAt": "27 Eyl 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Endokrinoloji",
       "Paratiroid Karsinomu",
@@ -14,6 +14,18 @@
     "parent": "hiperparatiroidizm",
     "order": 1,
     "kaynaklar": [
+      {
+        "ad": "Erickson LA, Mete O. Immunohistochemistry in Diagnostic Parathyroid Pathology. Endocr Pathol 2018;29(2):113–129",
+        "yil": 2018,
+        "url": "https://doi.org/10.1007/s12022-018-9527-6",
+        "tur": "makale"
+      },
+      {
+        "ad": "Schulte JJ, Pease G, Taxy JB, et al. Distinguishing Parathyromatosis, Atypical Parathyroid Adenomas, and Parathyroid Carcinomas Utilizing Histologic and Clinical Features. Head Neck Pathol 2021;15(3):727–736",
+        "yil": 2021,
+        "url": "https://doi.org/10.1007/s12105-020-01281-6",
+        "tur": "makale"
+      },
       {
         "ad": "Juhlin CC, Mete O. Avoiding overdiagnosis of parathyroid carcinoma. Virchows Arch 2026;488(1):159-171",
         "yil": 2026,
@@ -59,7 +71,7 @@
     },
     {
       "heading": "5. Paratiromatozis (Parathyromatosis)",
-      "html": "<ul class=\"list-disc pl-5 space-y-1.5 text-[11.5px] leading-relaxed text-slate-700 mb-3\"><li>Tuzak: Geçirilmiş cerrahi, kistik kapsül rüptürü veya İİAB sonrası paratiroid doku odaklarının çevre boyun/mediyasten yumuşak dokusuna dökülmesi ve ekilmesidir (seeding).</li><li>Yanıltıcı Görünüm: Fibröz stroma veya yağ dokusu içine gömülü multipl paratiroid adacıkları, karsinomun lokal nüksü veya invaziv odakları sanılabilir.</li><li>Ayırıcı Tanı: Paratiromatozis odakları iyi sınırlıdır (expansile/circumscribed growth); belirgin hücresel atipi, nükleer anaplazi, artmış/atipik mitoz veya desmoplazik doku reaksiyonu içermez.</li></ul>"
+      "html": "<ul class=\"list-disc pl-5 space-y-1.5 text-[11.5px] leading-relaxed text-slate-700 mb-3\"><li>Tuzak: Geçirilmiş cerrahi, kistik kapsül rüptürü veya İİAB sonrası paratiroid doku odaklarının çevre boyun/mediyasten yumuşak dokusuna dökülmesi ve ekilmesidir (seeding).</li><li>Yanıltıcı Görünüm: Fibröz stroma veya yağ dokusu içine gömülü multipl paratiroid adacıkları, karsinomun lokal nüksü veya invaziv odakları sanılabilir.</li><li>Ayırıcı Tanı: Paratiromatozis odakları iyi sınırlıdır (expansile/circumscribed growth); belirgin hücresel atipi, nükleer anaplazi, artmış/atipik mitoz veya desmoplazik doku reaksiyonu içermez (Schulte 2021).</li></ul>"
     },
     {
       "heading": "6. Sekonder/Tersiyer Hiperparatiroidizmde Reaktif Doku Değişiklikleri",
@@ -71,7 +83,7 @@
     },
     {
       "heading": "8. Spesifik Olmayan Şüpheli Histolojik Bulgular (Atipik Paratiroid Tümör)",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Geniş fibröz bantlar, koagülatif tümör nekrozu, makronükleol varlığı, artmış mitotik aktivite (&gt;5 mitoz/10 mm²) ve atipik mitotik figürler karsinom şüphesini belirgin şekilde artırsa da, kesin invazyon bulguları (angioinvazyon, lenfatik, perinöral veya organ invazyonu/metastaz) eşlik etmiyorsa karsinom tanısı konulmamalıdır.</p>\n<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bu vakalar WHO 2022 sınıflamasına göre Atipik Paratiroid Tümör (Atypical Parathyroid Tumor) olarak adlandırılmalı ve immünohistokimyasal biomarker paneli (parafibromin kaybı, Ki-67 &gt;%5, PGP9.5 pozitifliği, APC kaybı) ile desteklenmelidir.</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Geniş fibröz bantlar, koagülatif tümör nekrozu, makronükleol varlığı, artmış mitotik aktivite (&gt;5 mitoz/10 mm²) ve atipik mitotik figürler karsinom şüphesini belirgin şekilde artırsa da, kesin invazyon bulguları (angioinvazyon, lenfatik, perinöral veya organ invazyonu/metastaz) eşlik etmiyorsa karsinom tanısı konulmamalıdır.</p>\n<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Bu vakalar WHO 2022 sınıflamasına göre Atipik Paratiroid Tümör (Atypical Parathyroid Tumor) olarak adlandırılmalı ve immünohistokimyasal biomarker paneli (parafibromin kaybı, Ki-67 &gt;%5, PGP9.5 pozitifliği, APC kaybı) ile desteklenmelidir (Erickson 2018).</p>"
     }
   ]
 }

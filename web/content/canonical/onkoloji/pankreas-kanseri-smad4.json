@@ -2,7 +2,7 @@
   "title": "Pankreas Duktal Adenokarsinomunda SMAD4 (DPC4) Gen İnaktivasyonu",
   "meta": {
     "kaynakca": "pankreas-kanseri",
-    "updatedAt": "8 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Onkoloji",
       "Gastroenteroloji",
@@ -14,6 +14,30 @@
     "parent": "pankreas-kanseri-ana-sayfa",
     "order": 8,
     "kaynaklar": [
+      {
+        "ad": "Biankin AV, Waddell N, Kassahn KS, et al. Pancreatic cancer genomes reveal aberrations in axon guidance pathway genes. Nature 2012;491(7424):399–405",
+        "yil": 2012,
+        "url": "https://doi.org/10.1038/nature11547",
+        "tur": "makale"
+      },
+      {
+        "ad": "Goggins M, Shekher M, Turnacioglu K, et al. Genetic alterations of the transforming growth factor beta receptor genes in pancreatic and biliary adenocarcinomas. Cancer Res 1998;58(23):5329–5332",
+        "yil": 1998,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9850059/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hahn SA, Schutte M, Hoque AT, et al. DPC4, a candidate tumor suppressor gene at human chromosome 18q21.1. Science 1996;271(5247):350–353",
+        "yil": 1996,
+        "url": "https://doi.org/10.1126/science.271.5247.350",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wilentz RE, Su GH, Dai JL, et al. Immunohistochemical labeling for dpc4 mirrors genetic status in pancreatic adenocarcinomas : a new marker of DPC4 inactivation. Am J Pathol 2000;156(1):37–43",
+        "yil": 2000,
+        "url": "https://doi.org/10.1016/S0002-9440(10)64703-7",
+        "tur": "makale"
+      },
       {
         "ad": "Iacobuzio-Donahue CA, Fu B, Yachida S, ve ark. DPC4 Gene Status of the Primary Carcinoma Correlates With Patterns of Failure in Patients With Pancreatic Cancer. J Clin Oncol 2009;27(11):1806-1813",
         "yil": 2009,
@@ -29,15 +53,15 @@
     },
     {
       "heading": "Biyoloji ve Sıklık",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">18q kromozomundaki SMAD4 (eski adıyla DPC4), TGF-β reseptörlerinden çekirdeğe sinyal iletir. Yolağın önemi SMAD3, TGFBR1 ve TGFBR2 mutasyonlarıyla da desteklenir (Şekil 1).</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Tümörlerin yaklaşık %50'sinde inaktif: %30 homozigot delesyon, %20 intragenik somatik varyant ile ikinci allel kaybı (UpToDate). Cecil %50'nin üzerinde verir.</li><li class=\"bg-slate-50 p-2 rounded\">• Yüksek dereceli PanIN (PanIN-3) ya da invaziv aşamada ortaya çıkan geç bir olaydır; KRAS'tan sonra gelir.</li><li class=\"bg-slate-50 p-2 rounded\">• Müsinöz kistlerde kist sıvısındaki SMAD4 mutasyonunun yüksek derece displazi ya da PDAC için özgüllüğü yüksek bulunmuştur (Sleisenger: %98).</li><li class=\"bg-slate-50 p-2 rounded\">• Ailesel olgularda değişiklikler sporadik tümöre benzer görünür.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">18q kromozomundaki SMAD4 (eski adıyla DPC4), TGF-β reseptörlerinden çekirdeğe sinyal iletir (Hahn 1996). Yolağın önemi SMAD3, TGFBR1 ve TGFBR2 mutasyonlarıyla da desteklenir (Şekil 1) (Biankin 2012; Goggins 1998).</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• Tümörlerin yaklaşık %50'sinde inaktif: %30 homozigot delesyon, %20 intragenik somatik varyant ile ikinci allel kaybı (UpToDate). Cecil %50'nin üzerinde verir.</li><li class=\"bg-slate-50 p-2 rounded\">• Yüksek dereceli PanIN (PanIN-3) ya da invaziv aşamada ortaya çıkan geç bir olaydır; KRAS'tan sonra gelir.</li><li class=\"bg-slate-50 p-2 rounded\">• Müsinöz kistlerde kist sıvısındaki SMAD4 mutasyonunun yüksek derece displazi ya da PDAC için özgüllüğü yüksek bulunmuştur (Sleisenger: %98).</li><li class=\"bg-slate-50 p-2 rounded\">• Ailesel olgularda değişiklikler sporadik tümöre benzer görünür.</li></ul></div>"
     },
     {
       "heading": "Saptama ve Patolojideki Rolü",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• SMAD4 proteini için immünohistokimya gen durumuyla güçlü korelasyon gösterir.</li><li class=\"bg-slate-50 p-2 rounded\">• Tanısal kullanım: yorumu zor biyopsilerde yardımcıdır, bilinmeyen primerli metastatik adenokarsinomda pankreas kökenini düşündürür.</li><li class=\"bg-slate-50 p-2 rounded\">• Örnek: SMAD4 kayıplı pankreas kanseri olan bir hastada akciğerde SMAD4'ü korunmuş adenokarsinom ayrı bir primerdir.</li><li class=\"bg-slate-50 p-2 rounded\">• Protein kaybı tek başına tanı koydurmaz; morfoloji ve klinikle birlikte değerlendirilir.</li></ul></div>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• SMAD4 proteini için immünohistokimya gen durumuyla güçlü korelasyon gösterir (Wilentz 2000).</li><li class=\"bg-slate-50 p-2 rounded\">• Tanısal kullanım: yorumu zor biyopsilerde yardımcıdır, bilinmeyen primerli metastatik adenokarsinomda pankreas kökenini düşündürür.</li><li class=\"bg-slate-50 p-2 rounded\">• Örnek: SMAD4 kayıplı pankreas kanseri olan bir hastada akciğerde SMAD4'ü korunmuş adenokarsinom ayrı bir primerdir.</li><li class=\"bg-slate-50 p-2 rounded\">• Protein kaybı tek başına tanı koydurmaz; morfoloji ve klinikle birlikte değerlendirilir.</li></ul></div>"
     },
     {
       "heading": "Nüks Paterni ve Prognoz",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Dayanak veriler Şekil 2'de.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Hızlı otopsi serisi (76 hasta):</strong> hastaların %30'u lokal yıkıcı, %70'i yaygın metastatik hastalıkla ölmüştür. Bu ayrım başlangıç evresi, tedavi öyküsü ya da histolojiden bağımsızdır; Dpc4 durumu yaygın metastazla ilişkilidir (P=0,007).</li><li class=\"bg-slate-50 p-2 rounded\">• Rezeke edilen tümörlerde nüksün yalnızca %15'i tümör yatağıyla sınırlıdır (Sleisenger, aynı seriye atıfla).</li><li class=\"bg-slate-50 p-2 rounded\">• UpToDate kaybın \"bazı uzak metastazlarda artış ve kötü prognozla\" ilişkili olduğunu belirtir. Cecil de kötü prognoz bildirir.</li><li class=\"bg-slate-50 p-2 rounded\">• Otopsi serisi hayatını kaybetmiş hastaları inceler; rezeksiyon sonrası yönetime doğrudan aktarılamaz.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Dayanak veriler Şekil 2'de.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Hızlı otopsi serisi (76 hasta):</strong> hastaların %30'u lokal yıkıcı, %70'i yaygın metastatik hastalıkla ölmüştür (Iacobuzio-Donahue 2009). Bu ayrım başlangıç evresi, tedavi öyküsü ya da histolojiden bağımsızdır; Dpc4 durumu yaygın metastazla ilişkilidir (P=0,007).</li><li class=\"bg-slate-50 p-2 rounded\">• Rezeke edilen tümörlerde nüksün yalnızca %15'i tümör yatağıyla sınırlıdır (Sleisenger, aynı seriye atıfla).</li><li class=\"bg-slate-50 p-2 rounded\">• UpToDate kaybın \"bazı uzak metastazlarda artış ve kötü prognozla\" ilişkili olduğunu belirtir. Cecil de kötü prognoz bildirir.</li><li class=\"bg-slate-50 p-2 rounded\">• Otopsi serisi hayatını kaybetmiş hastaları inceler; rezeksiyon sonrası yönetime doğrudan aktarılamaz.</li></ul></div>"
     },
     {
       "heading": "Tedavi Kararı: Bilinen ve Varsayılan",

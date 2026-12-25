@@ -309,7 +309,23 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 | Metabolik asidoz | BICAR-ICU: hafif/orta asidemide ağır böbrek hasarı varsa bikarbonat diyaliz ihtiyacını ve 28 günlük ölümü azaltır | Jaber 2018 (PMID 29910040): çalışma şiddetli asidemide; ana sonuçta fark yok, 28 günlük sağkalım yalnız AKIN 2–3 alt grubunda daha iyi. Jung 2025, BICARICU-2 (PMID 41159812): bu grupta ölüm farkı yok (%62,1 ve %61,7), diyaliz daha az (%35 ve %50) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | Kanser ilişkili tromboz | CLOT ve CATCH: LMWH nüksü warfarinden anlamlı daha çok önler | CLOT, Lee 2003 (PMID 12853587): anlamlı. CATCH, Lee 2015 (PMID 26284719): nüks bileşik ölçütünde anlamlı azalma yok; majör dışı kanama daha az | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | Kanser ilişkili tromboz | AVERT ve CASSINI: DOAC VTE riskini anlamlı düşürür | AVERT, Carrier 2019 (PMID 30511879): anlamlı. CASSINI, Khorana 2019 (PMID 30786186): 180 günde anlamlı değil; ilaç alınan dönemde daha az | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Aşamalı lenfödem cerrahisi | Aşamalı SAPL + VLNT ile fazla hacim bacakta %87, kolda %111 azalır | Granzow 2014, Ann Surg Oncol (PMID 24522988): bu oranlar yalnız SAPL yapılan 10 hastaya ait | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| İleri evre lenfödemde kombine tedavi | Kombine cerrahi fazla hacmi bacakta %87, kolda %111 azaltır | Granzow 2014, Ann Surg Oncol (PMID 24522988): bu oranlar yalnız SAPL yapılan 10 hastaya ait | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Yaşlıda subklinik hipertiroidi | TSH <0,1 ile AF riskinde 3 kat artış: ≥65 yaş | Sawin 1994, N Engl J Med (PMID 7935681): ≥60 yaş, göreli risk 3,1 | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Erkek osteoporozu ve testosteron | Kırık artışı görülen 5204 hastalık çalışmanın adı “Testosterone Trials” | Snyder 2024, N Engl J Med (PMID 38231621): çalışma TRAVERSE; sayılar aynı (91'e karşı 64, HR 1,43) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Statin intoleransı | GAUSS-3 ve ODYSSEY ALTERNATIVE: PCSK9 inhibitörü statine göre kas yan etkisini dramatik azaltır; kas yakınması yaratmaz, tolerans plaseboya eşdeğer, LDL %45–64 düşer | GAUSS-3, Nissen 2016 (PMID 27039291): karşılaştırma ezetimible; kas yakınması %20,7'ye karşı %28,8, fark anlamlı değil; LDL yaklaşık %53–55 düştü. ODYSSEY ALTERNATIVE, Moriarty 2015 (PMID 26687696): atorvastatine göre kas olayı HR 0,61; LDL %45 düştü | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Statin intoleransı | 2002 Danimarka çalışması: polinöropati riski 14 kat | Gaist 2002 (PMID 12011277): tüm olgularda 3,7; yalnız kesin tanılı 35 olguda 14,2 | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Statin intoleransı | 2017 çalışması dev kohort, tüm nüfus verisi | Svendsen 2017 (PMID 28370351): vaka-kontrol, 370 olgu ve 7400 kontrol | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| İnkretin tedavileri ve pankreas kanseri | Shah ve ark.: DPP-4 inhibitörünün pankreas kanseri gelişimine etkisi olmadığı kanıtlandı | Shah 2020, Front Oncol (PMID 32296640): kanser hastalarında sağkalım çalışması; pankreas kanserinde sağkalım farkı yok (HR 1,07), gelişme riski ölçülmedi | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 
 ### Değiştirilmeyen, kullanıcı kararı bekleyen bilgiler
 
 - Metabolik asidoz: albümin düzeltmesi 2,5 katsayısıyla yazılı. Feldman 2005 (PMID 16310513) 2,3 buluyor ve iki katsayının benzer sonuç verdiğini söylüyor; değişmedi.
+- ADPKD yenilikçi tedaviler: DIPAK-1'de böbrek hacmi artışı yıllık %3,55'e karşı %5,81 yazılı (KDIGO 2025 böyle aktarıyor, 120. hafta). Meijer 2018 özeti (PMID 30422235) %4,15'e karşı %5,56 veriyor; ölçüm zamanı farklı olabilir, değişmedi.
+- Delta anyon açığı: aynı 2,5 katsayısı burada da kullanılıyor (Feldman 2005 notu yukarıda); değişmedi.
+- Statin intoleransı: 2002 verisinin prospektüslerde “kara kutu uyarısı” olduğu yazılı; dayanağı bulunamadı, değişmedi.
+
+### İstenecek tam metinler
+
+- Meijer 2018, JAMA 320:2010 (PMID 30422235): DIPAK-1'de 120. ve 132. hafta böbrek hacmi oranları için.
+- Granzow 2014, Ann Surg Oncol 21:1189 (PMID 24522988) ve aşamalı seriler: lenfödem sayfalarındaki %50–66 yaşam kalitesi artışının dayanağı için.
