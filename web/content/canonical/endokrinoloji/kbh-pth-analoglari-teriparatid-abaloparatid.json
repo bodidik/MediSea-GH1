@@ -1,8 +1,16 @@
 {
   "title": "ABD Tedavisinde Teriparatid ve Abaloparatid (PTH Analogları)",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Yamamoto J, Nakazawa D, Nishio S, et al. Impact of Weekly Teriparatide on the Bone and Mineral Metabolism in Hemodialysis Patients With Relatively Low Serum Parathyroid Hormone: A Pilot Study. Ther Apher Dial 2020;24(2):146–153",
+        "yil": 2020,
+        "url": "https://doi.org/10.1111/1744-9987.12867",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "hiperparatiroidi",
-    "updatedAt": "02 May 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "Endokrinoloji", "Adinamik Kemik Hastalığı", "Teriparatid", "Abaloparatid", "PTH Analogları", "Osteoporoz"],
     "parent": "kbh-adinamizm-vaskuler-kalsifikasyon",
     "order": 3
@@ -18,7 +26,7 @@
     },
     {
       "heading": "2. Abaloparatid vs. Teriparatid (Hiperkalsemi Riski)",
-      "html": "<div class=\"bg-white border border-slate-200 p-5 rounded-xl shadow-sm mb-4\"><div class=\"space-y-4\"><div class=\"border-b border-slate-100 pb-3\"><strong class=\"text-[12px] text-slate-800 block mb-1\">Teriparatid</strong><p class=\"text-[11.5px] text-slate-600 leading-relaxed\">Klasik PTH analoğudur. Tedavi sırasında hiperkalsemi, hiperkalsiüri ve hiperürisemi riski taşır.</p></div><div><strong class=\"text-[12px] text-indigo-700 block mb-1 flex items-center gap-2\">Abaloparatid</strong><p class=\"text-[11.5px] text-slate-700 leading-relaxed\">PTH1 reseptörünün daha anabolik olan <strong>\"RG\" konformasyonuna</strong> selektif olarak bağlanır. Bu sayede daha geçici bir cAMP yanıtı oluşturur ve kemik yıkımını daha az uyararak, hiperkalsemi riskini teriparatide kıyasla <strong>belirgin şekilde düşürür.</strong></p></div></div></div>"
+      "html": "<div class=\"bg-white border border-slate-200 p-5 rounded-xl shadow-sm mb-4\"><div class=\"space-y-4\"><div class=\"border-b border-slate-100 pb-3\"><strong class=\"text-[12px] text-slate-800 block mb-1\">Teriparatid</strong><p class=\"text-[11.5px] text-slate-600 leading-relaxed\">Klasik PTH analoğudur. Tedavi sırasında hiperkalsemi, hiperkalsiüri ve hiperürisemi riski taşır.</p></div><div><strong class=\"text-[12px] text-indigo-700 block mb-1 flex items-center gap-2\">Abaloparatid</strong><p class=\"text-[11.5px] text-slate-700 leading-relaxed\">PTH1 reseptörünün daha anabolik olan <strong>\"RG\" konformasyonuna</strong> selektif olarak bağlanır. Bu sayede daha geçici bir cAMP yanıtı oluşturur ve kemik yıkımını daha az uyararak, hiperkalsemi riskini teriparatide kıyasla <strong>belirgin şekilde düşürür.</strong></p></div></div></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/pth1r-rg-teriparatid-abaloparatid.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/pth1r-rg-teriparatid-abaloparatid.svg\" width=\"640\" height=\"474\" loading=\"lazy\" alt=\"Abaloparatid PTH1 reseptöründe kısa, teriparatid daha uzun cAMP sinyali verir; kısa sinyalde hiperkalsemi azdır. Diyaliz hastasında iğne seanstan sonra yapılır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Aynı reseptör, farklı süre: abaloparatid ve teriparatid (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "3. Doz, Birikim ve Diyaliz (Hipotansiyon Tuzağı)",

@@ -7,6 +7,12 @@
         "yil": 2012,
         "url": "https://doi.org/10.1056/NEJMoa1205624",
         "tur": "makale"
+      },
+      {
+        "ad": "Parfrey PS, Drüeke TB, Block GA, et al. The Effects of Cinacalcet in Older and Younger Patients on Hemodialysis: The Evaluation of Cinacalcet HCl Therapy to Lower Cardiovascular Events (EVOLVE) Trial. Clin J Am Soc Nephrol 2015;10(5):791–799",
+        "yil": 2015,
+        "url": "https://doi.org/10.2215/CJN.07730814",
+        "tur": "makale"
       }
     ],
     "kaynakca": "hiperparatiroidi",
@@ -18,7 +24,7 @@
   "sections": [
     {
       "heading": "1. Etki Mekanizması ve Temel Özellikler",
-      "html": "<div class=\"space-y-4 mb-4\"><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Moleküler Mekanizma</h4><p class=\"text-[11.5px] text-slate-700 leading-relaxed mb-2\">Paratiroid bezindeki kalsiyum sensör reseptörünün (CaSR) transmembran alanındaki <strong>Glu837</strong> amino asidine bağlanarak reseptörün ekstraselüler kalsiyuma duyarlılığını artıran <strong>pozitif allosterik modülatördür.</strong></p><p class=\"text-[11px] font-bold text-indigo-900 bg-indigo-50 p-2 rounded border border-indigo-200\">Biyokimyasal Etki: PTH salınımını doğrudan baskılar; serum kalsiyum, fosfor ve FGF23 düzeylerini düşürür.</p></div><div class=\"bg-amber-50 border-l-4 border-amber-500 p-4 shadow-sm\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-1 flex items-center gap-2\">⚠️ Kemik ve Böbrek Etkisi (Tuzak Spot)</h4><p class=\"text-[11.5px] text-amber-800 leading-relaxed\">Cinacalcet kemik mineral yoğunluğunu (BMD) <strong>düzeltmez</strong> ve idrarla kalsiyum atılımını (hiperkalsiüriyi) <strong>azaltmaz.</strong></p></div></div>"
+      "html": "<div class=\"space-y-4 mb-4\"><div class=\"bg-white border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Moleküler Mekanizma</h4><p class=\"text-[11.5px] text-slate-700 leading-relaxed mb-2\">Paratiroid bezindeki kalsiyum sensör reseptörünün (CaSR) transmembran alanındaki <strong>Glu837</strong> amino asidine bağlanarak reseptörün ekstraselüler kalsiyuma duyarlılığını artıran <strong>pozitif allosterik modülatördür.</strong></p><p class=\"text-[11px] font-bold text-indigo-900 bg-indigo-50 p-2 rounded border border-indigo-200\">Biyokimyasal Etki: PTH salınımını doğrudan baskılar; serum kalsiyum, fosfor ve FGF23 düzeylerini düşürür.</p></div><div class=\"bg-amber-50 border-l-4 border-amber-500 p-4 shadow-sm\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-1 flex items-center gap-2\">⚠️ Kemik ve Böbrek Etkisi (Tuzak Spot)</h4><p class=\"text-[11.5px] text-amber-800 leading-relaxed\">Cinacalcet kemik mineral yoğunluğunu (BMD) <strong>düzeltmez</strong> ve idrarla kalsiyum atılımını (hiperkalsiüriyi) <strong>azaltmaz.</strong></p></div></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/cinacalcet-casr-pth-egrisi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/cinacalcet-casr-pth-egrisi.svg\" width=\"640\" height=\"470\" loading=\"lazy\" alt=\"Cinacalcet kalsiyum sensör reseptörünün zar içi kısmına bağlanır, kalsiyum–PTH eğrisini sola kaydırır: aynı kalsiyumda daha az PTH salgılanır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Cinacalcet reseptörü kalsiyuma daha duyarlı yapar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Temel Endikasyonlar",

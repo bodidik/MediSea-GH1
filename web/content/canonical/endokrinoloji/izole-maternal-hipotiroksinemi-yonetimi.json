@@ -1,8 +1,16 @@
 {
   "title": "İzole Maternal Hipotiroksinemi: Yönetim ve İyot Desteği",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Casey BM, Thom EA, Peaceman AM, et al. Treatment of Subclinical Hypothyroidism or Hypothyroxinemia in Pregnancy. N Engl J Med 2017;376(9):815–825",
+        "yil": 2017,
+        "url": "https://doi.org/10.1056/NEJMoa1606205",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "gebelik-tiroid",
-    "updatedAt": "07 May 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Kadın Doğum", "Hipotiroksinemi", "İyot", "Levotiroksin", "İleri Okuma"],
     "parent": "gebelikte-hipotiroidizm-yonetimi",
     "order": 2
@@ -10,7 +18,7 @@
   "sections": [
     {
       "heading": "🔬 1. Tanım ve Güncel Kılavuz Yaklaşımı",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">İzole maternal hipotiroksinemi, maternal serbest T4 (sT4) konsantrasyonunun gebelik referans aralığının <strong>alt %2,5 ila %5'lik diliminde</strong> yer alması ve buna tamamen normal bir tiroid uyarıcı hormon (TSH) düzeyinin eşlik etmesi durumudur. Gebelikte nispeten sık karşılaşılır.</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-1 flex items-center gap-2\">Kritik Kılavuz Kararı (ATA ve TEMD)</h4><p class=\"text-[11.5px] text-rose-800 leading-relaxed\">Güncel tıbbi kılavuzlar ve otoriteler, izole maternal hipotiroksinemi saptanan gebe kadınlarda rutin sentetik tiroid hormonu (levotiroksin - LT4) replasman tedavisi başlanmasını <strong>ÖNERMEMEKTEDİR.</strong></p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">İzole maternal hipotiroksinemi, maternal serbest T4 (sT4) konsantrasyonunun gebelik referans aralığının <strong>alt %2,5 ila %5'lik diliminde</strong> yer alması ve buna tamamen normal bir tiroid uyarıcı hormon (TSH) düzeyinin eşlik etmesi durumudur. Gebelikte nispeten sık karşılaşılır.</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-1 flex items-center gap-2\">Kritik Kılavuz Kararı (ATA ve TEMD)</h4><p class=\"text-[11.5px] text-rose-800 leading-relaxed\">Güncel tıbbi kılavuzlar ve otoriteler, izole maternal hipotiroksinemi saptanan gebe kadınlarda rutin sentetik tiroid hormonu (levotiroksin - LT4) replasman tedavisi başlanmasını <strong>ÖNERMEMEKTEDİR.</strong></p></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/maternal-hipotiroksinemi-iyot-st4.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/maternal-hipotiroksinemi-iyot-st4.svg\" width=\"640\" height=\"452\" loading=\"lazy\" alt=\"İzole hipotiroksinemide TSH normal, serbest T4 en alt %2,5–5 dilimindedir. Levotiroksin çocuğun zekâ puanını değiştirmez; iyot desteği verilir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. TSH normal, sT4 düşük: hormon değil iyot (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "📊 2. Bilimsel Gerekçeler (Neden LT4 Önerilmez?)",
