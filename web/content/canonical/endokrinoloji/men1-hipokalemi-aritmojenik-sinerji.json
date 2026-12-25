@@ -2,7 +2,7 @@
   "title": "MEN1'de Hipokalemi ve Aritmojenik Sinerji: Potasyum 4.5–5.0 mmol/L Kuralı",
   "meta": {
     "kaynakca": "men1",
-    "updatedAt": "27 Eki 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "MEN1", "Hipokalemi", "QTc", "Ventriküler Fibrilasyon", "Osilodrostat", "hERG"],
     "parent": "men1-osilodrostat-yan-etkiler",
     "order": 2
@@ -18,7 +18,7 @@
     },
     {
       "heading": "Osilodrostat Bağlamında Aynı Risk: Çift Mekanizma",
-      "html": "<p>Osilodrostat tedavisinde hipokalemi riski iki ayrı mekanizmayla potansiyelize olur:</p><ul class=\"mb-4\"><li><strong>DOC Birikimi (Mineralokortikoid Yolu):</strong> CYP11B1 blokajı → ACTH ↑ → 11-deoksikortikosteron (DOC) birikimi → renal K⁺ atılımı ↑ → hipokalemi.</li><li><strong>QT Uzaması:</strong> Osilodrostatın yan etkileri arasında QT uzaması bildirilmiştir (TEMD Hipofiz 2022); mekanizması kaynaklarda tanımlanmaz.</li></ul><p>Bu iki mekanizma <strong>sinerjik</strong> biçimde birleştiğinde — DOC kaynaklı hipokalemi + osilodrostatın QT uzatıcı etkisi — ventriküler aritmi riski artar. İnsülinoma olgusunda görülen VF tablosu, bu sinerjinin klinik sonucunu somutlaştıran bir örnektir.</p>"
+      "html": "<p>Osilodrostat tedavisinde hipokalemi riski iki ayrı mekanizmayla potansiyelize olur:</p><ul class=\"mb-4\"><li><strong>DOC Birikimi (Mineralokortikoid Yolu):</strong> CYP11B1 blokajı → ACTH ↑ → 11-deoksikortikosteron (DOC) birikimi → renal K⁺ atılımı ↑ → hipokalemi.</li><li><strong>QT Uzaması:</strong> Osilodrostatın yan etkileri arasında QT uzaması bildirilmiştir (TEMD Hipofiz 2022); mekanizması kaynaklarda tanımlanmaz.</li></ul><p>Bu iki mekanizma <strong>sinerjik</strong> biçimde birleştiğinde — DOC kaynaklı hipokalemi + osilodrostatın QT uzatıcı etkisi — ventriküler aritmi riski artar. İnsülinoma olgusunda görülen VF tablosu, bu sinerjinin klinik sonucunu somutlaştıran bir örnektir.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/men1-hipokalemi-qt-vf-iki-yol.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/men1-hipokalemi-qt-vf-iki-yol.svg\" width=\"640\" height=\"446\" loading=\"lazy\" alt=\"İnsülinomada adrenalin ve glukoz, osilodrostatta DOC potasyumu düşürür; hERG kanalı bozulur, aksiyon potansiyeli uzar ve ventriküler fibrilasyon gelişebilir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. İki yol, tek son: düşük potasyum, uzun QT, VF (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Pratik Yönetim Kuralları",

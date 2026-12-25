@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" width="640" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Finerenon, aldosteron sentaz inhibitörü ve SGLT2 inhibitörünün potasyuma etkisi</title>
+<desc id="d">Nefron şeması: proksimal tübülde SGLT2 inhibitörü sodyum ve glukozun geri emilimini engeller, distale daha çok sodyum ve sıvı gider. Toplayıcı kanal hücresinde aldosteron MR yi uyarır, ENaC sodyumu alır, potasyum idrara çıkar. ASI böbrek üstü bezinde aldosteron yapımını, finerenon MR yi durdurur; potasyum kanda kalır. Artan distal akış potasyum atılımını destekler. FIDELITY de hiperkalemi SGLT2 inhibitörü kullananda yüzde 10,3, kullanmayanda yüzde 14,3 tür.</desc>
+<rect width="640" height="446" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">MRA ve ASI potasyumu tutar, SGLT2 inhibitörü attırır</text>
+<rect x="20" y="44" width="176" height="196" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="108" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">Proksimal tübül</text>
+<rect x="46" y="82" width="124" height="34" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="108" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">SGLT2 taşıyıcısı</text>
+<rect x="38" y="144" width="140" height="34" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="108" y="164" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">SGLT2 inhibitörü</text>
+<path d="M108 144 L108 120" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="108" y="202" font-size="11" text-anchor="middle" fill="#1e293b">Na⁺ ve glukoz</text>
+<text x="108" y="218" font-size="11" text-anchor="middle" fill="#1e293b">tübülde kalır</text>
+<path d="M196 210 L246 210" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="221" y="186" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">Na⁺,</text>
+<text x="221" y="200" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">sıvı ↑</text>
+<rect x="248" y="176" width="372" height="64" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="262" y="196" font-size="11" font-weight="800" fill="#713f12">idrar (toplayıcı kanal)</text>
+<text x="262" y="224" font-size="11" fill="#1e293b">akış ve Na⁺ artınca K⁺ atılımı artar</text>
+<rect x="248" y="44" width="372" height="124" rx="14" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<text x="262" y="62" font-size="11.5" font-weight="800" fill="#1e293b">Toplayıcı kanal hücresi</text>
+<rect x="262" y="82" width="92" height="34" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="308" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">aldosteron</text>
+<path d="M354 99 L388 99" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="390" y="82" width="56" height="34" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="418" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">MR</text>
+<path d="M446 99 L474 99" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="476" y="82" width="130" height="34" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="541" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">ENaC ve pompa</text>
+<rect x="262" y="130" width="92" height="32" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="308" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">ASI</text>
+<path d="M308 130 L308 120" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="372" y="130" width="92" height="32" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="418" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">finerenon</text>
+<path d="M418 130 L418 120" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M570 116 L570 206" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+<text x="586" y="224" font-size="11.5" font-weight="800" text-anchor="middle" fill="#92400e">K⁺</text>
+<text x="510" y="146" font-size="11" text-anchor="middle" fill="#1e293b">idrara K⁺</text>
+<rect x="20" y="256" width="290" height="74" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="276" font-size="12.5" font-weight="800" fill="#7f1d1d">MRA ya da ASI tek başına</text><text x="32" y="295" font-size="11.5" font-weight="800" fill="#7f1d1d">K⁺ atılımı azalır → hiperkalemi</text><text x="32" y="313" font-size="11.5" fill="#7f1d1d">ASI’de ≥6,0 mmol/L: %1,3–3,6</text>
+<rect x="330" y="256" width="290" height="74" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="276" font-size="12.5" font-weight="800" fill="#064e3b">SGLT2 inhibitörü eklenince</text><text x="342" y="295" font-size="11.5" font-weight="800" fill="#064e3b">K⁺ atılımı desteklenir, risk azalır</text><text x="342" y="313" font-size="11.5" fill="#064e3b">sıfırlanmaz: potasyum izlemi sürer</text>
+<text x="20" y="358" font-size="12.5" font-weight="800" fill="#1e293b">Finerenon alanlarda hiperkalemi (FIDELITY)</text>
+<text x="20" y="384" font-size="11.5" fill="#1e293b">SGLT2i kullanmayan</text>
+<rect x="142" y="371" width="215" height="17" rx="4" fill="#dc2626"/>
+<text x="365" y="384" font-size="11.5" font-weight="800" fill="#1e293b">%14,3</text>
+<text x="20" y="410" font-size="11.5" fill="#1e293b">SGLT2i kullanan</text>
+<rect x="142" y="397" width="155" height="17" rx="4" fill="#059669"/>
+<text x="305" y="410" font-size="11.5" font-weight="800" fill="#1e293b">%10,3</text>
+<rect x="430" y="356" width="190" height="72" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="525" y="376" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">alt grup karşılaştırması:</text><text x="525" y="394" font-size="11.5" text-anchor="middle" fill="#1e293b">SGLT2i rastgele</text><text x="525" y="412" font-size="11.5" text-anchor="middle" fill="#1e293b">verilmemişti</text>
+</svg>

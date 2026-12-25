@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İdame ve de novo DNA metilasyonu, folat döngüsü ve Graves bulgusu</title>
+<desc id="d">Folat döngüsünde MTHFR ve MTRR metil grubunu sağlar, SAM enzimlere taşır. Solda DNMT1: DNA kopyalanınca eski iplikteki metil işaretleri yeni ipliğe kopyalanır. Sağda DNMT3A ve DNMT3B: hiç metili olmayan DNA ya yeni metil ekler. Arakawa 2012 de DNMT1 GG genotipi dirençli Graves te yüzde 19, remisyonda yüzde 2,1 bulunmuştur; DNMT3A ve DNMT3B varyantları ilişkisizdir. Klinikte test olarak yeri yoktur.</desc>
+<rect width="640" height="450" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">DNMT1 deseni kopyalar, DNMT3A/B yeni desen kurar</text>
+<rect x="20" y="44" width="150" height="44" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="95" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">folat döngüsü</text><text x="95" y="82" font-size="11.5" text-anchor="middle" fill="#1e293b">MTHFR, MTRR</text>
+<path d="M170 66 L246 66" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="248" y="44" width="144" height="44" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="320" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">SAM</text><text x="320" y="82" font-size="11.5" text-anchor="middle" fill="#78350f">metil (CH₃) taşır</text>
+<path d="M280 88 L200 108" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M360 88 L440 108" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="110" width="290" height="136" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="34" y="131" font-size="12.5" font-weight="800" fill="#1e3a8a">DNMT1: kopyalar (idame)</text>
+<path d="M34 166 h112" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+<circle cx="56" cy="166" r="7" fill="#f59e0b" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="90" cy="166" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="124" cy="166" r="7" fill="#f59e0b" stroke="#7f1d1d" stroke-width="1.5"/>
+<path d="M34 196 h112" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linecap="round" />
+<circle cx="56" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="90" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="124" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<path d="M184 166 h112" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+<circle cx="206" cy="166" r="7" fill="#f59e0b" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="240" cy="166" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="274" cy="166" r="7" fill="#f59e0b" stroke="#7f1d1d" stroke-width="1.5"/>
+<path d="M184 196 h112" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linecap="round" />
+<circle cx="206" cy="196" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="240" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="274" cy="196" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<path d="M150 181 L180 181" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="90" y="232" font-size="11" text-anchor="middle" fill="#1e293b">yeni iplik metilsiz</text>
+<text x="240" y="232" font-size="11" text-anchor="middle" fill="#1e293b">desen aynen kopyalandı</text>
+<rect x="330" y="110" width="290" height="136" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="344" y="131" font-size="12.5" font-weight="800" fill="#4c1d95">DNMT3A, DNMT3B: yeni kurar</text>
+<path d="M344 166 h112" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+<circle cx="366" cy="166" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="400" cy="166" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="434" cy="166" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<path d="M344 196 h112" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+<circle cx="366" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="400" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="434" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<path d="M494 166 h112" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+<circle cx="516" cy="166" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="550" cy="166" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="584" cy="166" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<path d="M494 196 h112" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" />
+<circle cx="516" cy="196" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="550" cy="196" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="584" cy="196" r="5" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<path d="M460 181 L490 181" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="400" y="232" font-size="11" text-anchor="middle" fill="#1e293b">metilsiz DNA</text>
+<text x="550" y="232" font-size="11" text-anchor="middle" fill="#1e293b">yeni metil deseni</text>
+<text x="20" y="274" font-size="12.5" font-weight="800" fill="#1e293b">DNMT1 GG genotipi kimde? (Arakawa 2012)</text>
+<text x="20" y="300" font-size="11.5" fill="#1e293b">dirençli Graves (79)</text>
+<rect x="146" y="287" width="114" height="17" rx="4" fill="#dc2626"/>
+<text x="268" y="300" font-size="11.5" font-weight="800" fill="#1e293b">%19,0</text>
+<text x="20" y="326" font-size="11.5" fill="#1e293b">remisyonda (47)</text>
+<rect x="146" y="313" width="13" height="17" rx="4" fill="#059669"/>
+<text x="167" y="326" font-size="11.5" font-weight="800" fill="#1e293b">%2,1</text>
+<rect x="330" y="264" width="290" height="72" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="284" font-size="12.5" font-weight="800" fill="#064e3b">DNMT3A ve DNMT3B varyantları</text><text x="342" y="303" font-size="11.5" font-weight="800" fill="#064e3b">ne hastalıkla ne seyirle ilişkili</text><text x="342" y="321" font-size="11.5" fill="#064e3b">başlıktaki enzimlerden sinyal çıkmadı</text>
+<rect x="20" y="352" width="600" height="82" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="372" font-size="12.5" font-weight="800" fill="#1e293b">Nasıl okunmalı?</text><text x="32" y="391" font-size="11.5" font-weight="800" fill="#1e293b">GG → daha az metilasyon → IL-1β, TGF-β ↑ → direnç: ikinci adım sınanmamış bir hipotez</text><text x="32" y="409" font-size="11.5" fill="#1e293b">Tek küçük Japon çalışması; dirençli hastada metilasyon ölçülmedi</text><text x="32" y="427" font-size="11.5" font-weight="800" fill="#1e293b">Klinikte genotip testinin yeri yok</text>
+</svg>
