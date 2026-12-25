@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Atriyal fibrilasyondan renal infarkta tromboemboli</title>
+<desc id="d">Atriyal fibrilasyonda sol atriyumda oluşan pıhtı aorttan renal artere gider ve bir dalı tıkar. O dalın beslediği kama biçimli parankim alanı nekroza uğrar. Hücre ölümü LDH’yi, iskemik alandan salınan renin kan basıncını yükseltir.</desc>
+<rect width="640" height="310" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kalpten kopan pıhtı, böbrekte kama</text>
+<path d="M70 86 C40 64 14 96 34 130 C48 156 76 170 92 186 C108 170 138 152 146 124 C154 92 116 64 92 88 C86 80 78 82 70 86 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="118" cy="104" r="9" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<text x="90" y="130" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">AF</text>
+<text x="90" y="212" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">sol atriyumda pıhtı</text>
+<rect x="196" y="56" width="26" height="150" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="209" y="224" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">aort</text>
+<path d="M150 104 L192 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="222" y="122" width="88" height="14" fill="#fca5a5" stroke="#b91c1c"/>
+<circle cx="209" cy="112" r="7" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<path transform="translate(310 130) scale(1.55)" d="M10 -52 C48 -52 60 -22 60 0 C60 22 48 52 10 52 C-12 52 -16 32 -4 16 C2 8 2 -8 -4 -16 C-16 -32 -12 -52 10 -52 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2"/>
+<path d="M336 122 L396 92 C404 108 405 132 402 148 Z" fill="#1e293b"/>
+<path d="M306 128 L336 124 M306 130 L336 160 M320 126 L340 92" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<circle cx="332" cy="124" r="7" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<text x="350" y="224" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kama biçimli infarkt</text>
+<path d="M412 112 L440 86" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M412 130 L440 140" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M412 150 L440 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="442" y="56" width="178" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="454" y="76" font-size="12.5" font-weight="800" fill="#7f1d1d">Hücre ölür</text><text x="454" y="95" font-size="11.5" fill="#7f1d1d">LDH belirgin ↑</text>
+<rect x="442" y="116" width="178" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="454" y="136" font-size="12.5" font-weight="800" fill="#7f1d1d">Renin salınır</text><text x="454" y="155" font-size="11.5" fill="#7f1d1d">ani hipertansiyon</text>
+<rect x="442" y="176" width="178" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="454" y="196" font-size="12.5" font-weight="800" fill="#78350f">Yan ağrısı</text><text x="454" y="215" font-size="11.5" fill="#78350f">taş sanılabilir</text>
+<rect x="20" y="244" width="290" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="264" font-size="12.5" font-weight="800" fill="#1e3a8a">Hemen İV heparin</text><text x="32" y="283" font-size="11.5" fill="#1e3a8a">ardından uzun süreli antikoagülan</text>
+<rect x="330" y="244" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="264" font-size="12.5" font-weight="800" fill="#064e3b">Erken ya da iki taraflıysa</text><text x="342" y="283" font-size="11.5" fill="#064e3b">tromboliz ya da embolektomi (&lt; 6–12 saat)</text>
+</svg>
