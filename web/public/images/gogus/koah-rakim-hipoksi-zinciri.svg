@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" width="640" height="398" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Yüksek rakımda ventilasyon yanıtı: sağlıklı kişi ve KOAH</title>
+<desc id="d">Barometrik basınç düşünce solunan havanın ve alveolün oksijen basıncı düşer. Sağlıklı kişide periferik kemoreseptör uyarılır, dakika ventilasyonu artar ve hipoksemi sınırlanır. KOAH’ta kemoreseptör yanıtı ve mekanik kapasite azalmıştır, ventilasyon yeterince artamaz; solunum sıklığı artınca ekspirasyon süresi kısalır ve hava hapsi büyür. V/Q uyumsuzluğu ve düşük difüzyon kapasitesi de eklenir. Efor ve uyku hipoksemiyi derinleştirir. 1500–2500 metrenin üstünde SpO2 yüzde 80–85’in altına inebilir.</desc>
+<rect width="640" height="398" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Rakımda sağlıklı kişi ile KOAH hastasının hipoksiye yanıtı</text>
+<path d="M20 118 L110 58 L150 84 L210 48 L300 118z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="160" y="106" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">rakım ↑ → barometrik basınç ↓</text>
+<path d="M302 92 L338 92" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="340" y="66" width="280" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="352" y="86" font-size="12.5" font-weight="800" fill="#78350f">Solunan havada ve alveolde PO₂ ↓</text><text x="352" y="105" font-size="11.5" fill="#78350f">hipobarik hipoksi</text>
+<path d="M480 116 L480 130 L165 130 L165 152" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M480 130 L480 152" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="154" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="174" font-size="12.5" font-weight="800" fill="#064e3b">Sağlıklı kişi</text><text x="32" y="193" font-size="11.5" fill="#064e3b">kemoreseptör uyarılır (HVR)</text>
+<path d="M165 204 L165 228" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="228" width="290" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="248" font-size="12.5" font-weight="800" fill="#064e3b">Dakika ventilasyonu ↑</text>
+<path d="M165 260 L165 284" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="284" width="290" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="304" font-size="12.5" font-weight="800" fill="#064e3b">Hipoksemi sınırlanır</text>
+<rect x="330" y="154" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="174" font-size="12.5" font-weight="800" fill="#7f1d1d">KOAH</text><text x="342" y="193" font-size="11.5" fill="#7f1d1d">HVR azalmış, solunum kası yorgun</text><text x="342" y="211" font-size="11.5" fill="#7f1d1d">V/Q uyumsuz, DLCO düşük</text>
+<path d="M475 222 L475 242" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="242" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="262" font-size="12.5" font-weight="800" fill="#7f1d1d">Solunum sıklığı ↑, ekspirasyon kısalır</text><text x="342" y="281" font-size="11.5" fill="#7f1d1d">hava hapsi artar, ventilasyon yetmez</text>
+<path d="M475 292 L475 312" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="312" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="332" font-size="12.5" font-weight="800" fill="#7f1d1d">Belirgin hipoksemi</text><text x="342" y="351" font-size="11.5" fill="#7f1d1d">1500–2500 m üstünde SpO₂ &lt; %80–85</text><text x="342" y="369" font-size="11.5" fill="#7f1d1d">olabilir; efor ve uykuda derinleşir</text>
+</svg>
