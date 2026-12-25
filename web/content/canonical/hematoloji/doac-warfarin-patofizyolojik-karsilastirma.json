@@ -3,7 +3,7 @@
   "meta": {
     "kaynakca": "antikoagulasyon",
     "nisan": "tegmen",
-    "updatedAt": "10 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Hematoloji",
       "Antikoagülasyon",
@@ -16,6 +16,12 @@
     "parent": "antikoagulasyon-stratejileri",
     "order": 6,
     "kaynaklar": [
+      {
+        "ad": "Stanifer JW, Pokorney SD, Chertow GM, et al. Apixaban Versus Warfarin in Patients With Atrial Fibrillation and Advanced Chronic Kidney Disease. Circulation 2020;141(17):1384–1392",
+        "yil": 2020,
+        "url": "https://doi.org/10.1161/CIRCULATIONAHA.119.044059",
+        "tur": "makale"
+      },
       {
         "ad": "Zhang H, Liu F, Lu X. Efficacy and safety of different oral anticoagulants for stroke prevention in older patients with atrial fibrillation: A network meta-analysis. Medicine 2024;103(42):e39937",
         "yil": 2024,
@@ -53,7 +59,7 @@
     },
     {
       "heading": "6. Özet Karar Algoritması",
-      "html": "<ul class=\"mb-4\"><li><strong>Mekanik kalp kapağı, orta-ağır romatizmal mitral stenoz ya da yüksek riskli (üçlü pozitif) APS var mı?</strong> → Evet: warfarin (INR izlemiyle).</li><li><strong>Yoksa (çoğu AF ve VTE):</strong> → DOAC tercih edilir; intrakraniyal kanama avantajı belirgindir.</li><li><strong>Gİ kanama riski yüksek AF hastası:</strong> → apiksaban ya da dabigatran makul (gözlemsel veri).</li><li><strong>CrCl 25–30 mL/dk altı:</strong> → genellikle apiksaban; bazı hastalarda warfarin.</li><li><strong>Maliyet ya da günde iki doza uyum sorunu (tek dozlu DOAC'ı da tolere edemiyorsa):</strong> → warfarin makul.</li></ul>"
+      "html": "<ul class=\"mb-4\"><li><strong>Mekanik kalp kapağı, orta-ağır romatizmal mitral stenoz ya da yüksek riskli (üçlü pozitif) APS var mı?</strong> → Evet: warfarin (INR izlemiyle).</li><li><strong>Yoksa (çoğu AF ve VTE):</strong> → DOAC tercih edilir; intrakraniyal kanama avantajı belirgindir.</li><li><strong>Gİ kanama riski yüksek AF hastası:</strong> → apiksaban ya da dabigatran makul (gözlemsel veri).</li><li><strong>CrCl 25–30 mL/dk altı:</strong> → genellikle apiksaban; bazı hastalarda warfarin (Stanifer 2020).</li><li><strong>Maliyet ya da günde iki doza uyum sorunu (tek dozlu DOAC'ı da tolere edemiyorsa):</strong> → warfarin makul.</li></ul>"
     },
     {
       "heading": "Çalışma Tablosu: Kanıtın Ağırlığı",
@@ -61,7 +67,7 @@
     },
     {
       "heading": "Okurken Dikkat: Rakamların Arkası",
-      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Önceki sürümdeki şu alt grup verileri bu sayfanın kaynaklarında bulunamadığı için çıkarıldı:</strong> 19.000 iskemik inmeli hastanın meta-analizi (OR 0,85, 0,57, 0,88), diyabetik AF (HR 0,80, 0,49, 0,37), siroz (RR 0,73, 0,62), SVT'de rivaroksaban (%1,5 ve %4,0), REWARF-STEMI ve sol ventrikül trombüsü (%80,8 ve %70,5), COMBINE AF ve PROACT Xa. Kaynakları eklenirse geri girer.</li><li><strong>Kaynaksız mekanizma iddiaları da çıkarıldı:</strong> warfarinin küçük damar hastalığında bazal membranı bozduğu, DOAC'ın beyinde doku faktörü/FVIIa tıkacını koruduğu, idarusizumabın \"350 kat\" afinitesi, PPİ'nin antikoagülana bağlı üst Gİ kanamayı azalttığı.</li><li><strong>\"Biyoprotez kapakta DOAC güvenle kullanılır\"</strong> ifadesi daraltıldı: UpToDate'in önerileri implantasyon sonrası ilk 3–6 ayı kapsamaz.</li><li><strong>Engelbertz ve ARISTOPHANES gözlemseldir;</strong> karıştırıcılar dışlanamaz.</li><li><strong>SVT verisi Elsevier ilaç bilgisinden alındı;</strong> o kaynağın künyesi doğrulanabilir değildir, bu yüzden kaynakçada yer almaz.</li></ul>"
+      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700 mb-4\"><li><strong>Önceki sürümdeki şu alt grup verileri bu sayfanın kaynaklarında bulunamadığı için çıkarıldı:</strong> 19.000 iskemik inmeli hastanın meta-analizi (OR 0,85, 0,57, 0,88), diyabetik AF (HR 0,80, 0,49, 0,37), siroz (RR 0,73, 0,62), SVT'de rivaroksaban (%1,5 ve %4,0), REWARF-STEMI ve sol ventrikül trombüsü (%80,8 ve %70,5), COMBINE AF ve PROACT Xa. Kaynakları eklenirse geri girer.</li><li><strong>Kaynaksız mekanizma iddiaları da çıkarıldı:</strong> warfarinin küçük damar hastalığında bazal membranı bozduğu, DOAC'ın beyinde doku faktörü/FVIIa tıkacını koruduğu, idarusizumabın \"350 kat\" afinitesi, PPİ'nin antikoagülana bağlı üst Gİ kanamayı azalttığı.</li><li><strong>\"Biyoprotez kapakta DOAC güvenle kullanılır\"</strong> ifadesi daraltıldı: UpToDate'in önerileri implantasyon sonrası ilk 3–6 ayı kapsamaz.</li><li><strong>Engelbertz ve ARISTOPHANES gözlemseldir;</strong> karıştırıcılar dışlanamaz.</li><li><strong>SVT verisi Elsevier ilaç bilgisinden alındı;</strong> o kaynağın künyesi doğrulanabilir değildir, bu yüzden kaynakçada yer almaz.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate adı, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul>"
     },
     {
       "heading": "Kılavuzlar Arası Fark",
