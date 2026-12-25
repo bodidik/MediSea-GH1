@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" width="640" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">FLT3 mutasyonlu AML’de gilteritinib ve direnç</title>
+<desc id="d">Blast zarında FLT3 reseptörü. ITD mutasyonu zar yakınında, TKD mutasyonu kinaz bölgesindedir; ikisi de reseptörü sürekli açık tutar. Gilteritinib kinazı durdurur, ITD ve TKD mutasyonlarının ikisine de etkilidir; blast çoğalması durur, hücre ölür ya da olgunlaşır. Hızlı olgunlaşma diferansiyasyon sendromuna yol açabilir. Dirençte NRAS ya da KRAS mutasyonu taşıyan klon öne çıkar ve sinyal FLT3 basamağını atlar; nükste genetik inceleme yinelenir.</desc>
+<rect width="640" height="446" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">FLT3 sinyali, gilteritinib ve kaçış yolu</text>
+<rect x="20" y="96" width="380" height="218" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text text-anchor="end" x="386" y="116" font-size="11.5" font-weight="800" fill="#1e3a8a">lösemik blast</text>
+<path d="M110 50 V84" fill="none" stroke="#7c3aed" stroke-width="12" stroke-linecap="round" />
+<rect x="96" y="104" width="28" height="24" rx="4" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+<rect x="90" y="136" width="40" height="44" rx="6" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<path d="M110 84 V104 M110 128 V136" fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round" />
+<text x="136" y="62" font-size="11.5" font-weight="800" fill="#4c1d95">FLT3 reseptörü</text>
+<text x="136" y="121" font-size="11" fill="#1e293b">ITD (zar yakını)</text>
+<text x="136" y="146" font-size="11" fill="#1e293b">TKD (kinaz bölgesi)</text>
+<text x="136" y="159" font-size="11" fill="#1e293b">D835, I836</text>
+<rect x="28" y="200" width="164" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="110" y="220" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">RAS yolu ve diğerleri</text>
+<path d="M110 180 L110 198" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M110 232 L110 256" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="28" y="258" width="164" height="42" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="110" y="278" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">çoğalma ↑, apoptoz ↓</text>
+<rect x="260" y="138" width="126" height="40" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="323" y="158" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">gilteritinib</text>
+<path d="M260 174 L134 174" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="236" y="216" width="150" height="72" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="248" y="236" font-size="12.5" font-weight="800" fill="#78350f">Kaçış</text><text x="248" y="255" font-size="11.5" font-weight="800" fill="#78350f">NRAS / KRAS</text><text x="248" y="273" font-size="11.5" fill="#78350f">mutasyonlu klon</text>
+<path d="M236 236 L194 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="416" y="44" width="204" height="128" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="428" y="64" font-size="12.5" font-weight="800" fill="#064e3b">İlaç tutunca</text><text x="428" y="83" font-size="11.5" fill="#064e3b">blast ölür ya da olgunlaşır</text><text x="428" y="101" font-size="11.5" font-weight="800" fill="#064e3b">sağkalım 9,3 / 5,6 ay</text><text x="428" y="119" font-size="11.5" fill="#064e3b">(kemoterapiye karşı,</text><text x="428" y="137" font-size="11.5" fill="#064e3b">ADMIRAL; HR 0,64)</text><text x="428" y="155" font-size="11.5" fill="#064e3b">120 mg/gün, tek ajan</text>
+<rect x="416" y="186" width="204" height="128" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="428" y="206" font-size="12.5" font-weight="800" fill="#7f1d1d">Hızlı olgunlaşmanın bedeli</text><text x="428" y="225" font-size="11.5" font-weight="800" fill="#7f1d1d">diferansiyasyon sendromu</text><text x="428" y="243" font-size="11.5" fill="#7f1d1d">ateş, dispne, ödem,</text><text x="428" y="261" font-size="11.5" fill="#7f1d1d">efüzyon, böbrek hasarı</text><text x="428" y="279" font-size="11.5" font-weight="800" fill="#7f1d1d">hemen deksametazon</text>
+<rect x="20" y="330" width="290" height="100" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="350" font-size="12.5" font-weight="800" fill="#1e293b">İzle</text><text x="32" y="369" font-size="11.5" fill="#1e293b">EKG: QTc uzar; K⁺ ve Mg²⁺ düzelt</text><text x="32" y="387" font-size="11.5" fill="#1e293b">bilinç değişikliği, nöbet: PRES düşün</text><text x="32" y="405" font-size="11.5" fill="#1e293b">karaciğer testleri, pankreatit</text>
+<rect x="330" y="330" width="290" height="100" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="350" font-size="12.5" font-weight="800" fill="#78350f">Nüks ya da direnç</text><text x="342" y="369" font-size="11.5" font-weight="800" fill="#78350f">genetik incelemeyi yinele</text><text x="342" y="387" font-size="11.5" fill="#78350f">NRAS / KRAS ya da FLT3’ü</text><text x="342" y="405" font-size="11.5" fill="#78350f">atlayan başka bir yol</text>
+</svg>

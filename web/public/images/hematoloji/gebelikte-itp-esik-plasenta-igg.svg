@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" width="640" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Gebelikte immün trombositopenide plasentadan IgG geçişi ve trombosit eşikleri</title>
+<desc id="d">Üstte anne, plasenta ve fetüs. Annenin antitrombosit IgG antikoru plasentayı geçer ve fetüs trombositini yıkar; bebeklerin yaklaşık dörtte birinde trombositopeni olur, yüzde 1–2 kadarında kanama görülür. Annenin sayısı bebeğin sayısını göstermez; kordon kanı ve 2–5. gün sayımı yapılır. Altta eşik çizgisi, bin/mikrolitre: kanama ve girişim yoksa 20–30 yeterli, doğum için en az 50, nöraksiyel anestezi için 70–80.</desc>
+<rect width="640" height="446" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Anneden bebeğe geçen antikor ve annede güvenli sayılar</text>
+<rect x="20" y="44" width="230" height="130" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="34" y="64" font-size="12.5" font-weight="800" fill="#7f1d1d">Anne</text>
+<rect x="270" y="44" width="60" height="130" rx="8" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/>
+<text x="300" y="64" font-size="11" font-weight="800" text-anchor="middle" fill="#831843">plasenta</text>
+<rect x="350" y="44" width="270" height="130" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="364" y="64" font-size="12.5" font-weight="800" fill="#1e3a8a">Fetüs</text>
+<g transform="translate(60 100) rotate(0)"><path d="M0 10 V0 L-7 -8 M0 0 L7 -8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" /></g>
+<g transform="translate(110 92) rotate(0)"><path d="M0 10 V0 L-7 -8 M0 0 L7 -8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" /></g>
+<g transform="translate(80 140) rotate(0)"><path d="M0 10 V0 L-7 -8 M0 0 L7 -8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" /></g>
+<g transform="translate(140 132) rotate(0)"><path d="M0 10 V0 L-7 -8 M0 0 L7 -8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" /></g>
+<path d="M166 112 L392 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="210" y="104" font-size="11" font-weight="800" text-anchor="middle" fill="#0f766e">IgG geçer</text>
+<g transform="translate(410 108) rotate(90)"><path d="M0 10 V0 L-7 -8 M0 0 L7 -8" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" /></g>
+<ellipse cx="440" cy="106" rx="11" ry="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="470" cy="126" rx="11" ry="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="446" cy="140" rx="11" ry="7" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="492" y="104" font-size="11" font-weight="800" fill="#1e293b">trombosit yıkılır</text>
+<text x="492" y="122" font-size="11" fill="#1e293b">~1/4 bebekte düşük</text>
+<text x="492" y="138" font-size="11" fill="#1e293b">%1–2 kanama</text>
+<text x="96" y="166" font-size="11" text-anchor="middle" fill="#1e293b">(yeşil Y: IgG)</text>
+<rect x="20" y="188" width="600" height="54" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="320" y="208" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">Annenin sayısı bebeğinkini göstermez; splenektomi bebeği korumaz</text><text x="320" y="226" font-size="11.5" text-anchor="middle" fill="#78350f">kordon kanında say, 2–5. günde yinele (dip değer o aralıkta)</text>
+<text x="20" y="268" font-size="12.5" font-weight="800" fill="#1e293b">Annede trombosit (× 10⁹/L)</text>
+<rect x="40" y="282" width="108" height="24" fill="#fca5a5" stroke="#334155"/>
+<rect x="148" y="282" width="162" height="24" fill="#fde68a" stroke="#334155"/>
+<rect x="310" y="282" width="108" height="24" fill="#bbf7d0" stroke="#334155"/>
+<rect x="418" y="282" width="162" height="24" fill="#6ee7b7" stroke="#334155"/>
+<path d="M40 306 V312" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+<text x="40" y="325" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">0</text>
+<path d="M148 306 V312" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+<text x="148" y="325" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">20</text>
+<path d="M202 306 V312" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+<text x="202" y="325" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">30</text>
+<path d="M310 306 V312" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+<text x="310" y="325" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">50</text>
+<path d="M418 306 V312" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+<text x="418" y="325" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">70</text>
+<path d="M472 306 V312" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+<text x="472" y="325" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">80</text>
+<path d="M580 306 V312" fill="none" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+<text x="580" y="325" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">100</text>
+<text x="94" y="298" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">tedavi</text>
+<text x="229" y="298" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">kanama yoksa izle</text>
+<text x="364" y="298" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">doğum (≥ 50)</text>
+<text x="499.00000000000006" y="298" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">nöraksiyel (≥ 70–80)</text>
+<rect x="20" y="342" width="290" height="90" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="362" font-size="12.5" font-weight="800" fill="#064e3b">Sayıyı yükselt</text><text x="32" y="381" font-size="11.5" font-weight="800" fill="#064e3b">prednizon, düşük dozla başla</text><text x="32" y="399" font-size="11.5" fill="#064e3b">hızlı gerekiyorsa IVIg</text><text x="32" y="417" font-size="11.5" fill="#064e3b">yanıt yoksa azatiyoprin, siklosporin</text>
+<rect x="330" y="342" width="290" height="90" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="362" font-size="12.5" font-weight="800" fill="#7f1d1d">Kullanma</text><text x="342" y="381" font-size="11.5" font-weight="800" fill="#7f1d1d">mikofenolat, vinka alkaloidi</text><text x="342" y="399" font-size="11.5" fill="#7f1d1d">transfüzyon: yalnız aktif kanamada</text><text x="342" y="417" font-size="11.5" fill="#7f1d1d">&lt; 50 iken nöraksiyel girişim</text>
+</svg>
