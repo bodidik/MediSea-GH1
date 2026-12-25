@@ -8,21 +8,21 @@
       "id": "s1",
       "metin": "Candida auris ile kolonize bir hastada, mikrobiyolojik özellikler diğer Candida türlerinden belirgin şekilde farklı bulunuyor. Kültür örnekleri mukozal yüzeylerden değil, deriden alınarak pozitif sonuç veriyor ve immünolojik incelemede nötrofillerin patojene karşı saldırgan davranış sergilemediği gözleniyor.\n\nBu bulgular C. auris'in hangi eşsiz patogenez özellikleriyle uyumludur?",
       "secenekler": {
-        "A": "C. auris, diğer Candida türlerinin aksine mukozal yüzeylerden ziyade deride kalıcı kolonizasyon yeteneğine sahiptir (Scf1 ve Als4112 adezinleri aracılığıyla); ayrıca nötrofil toplanmasında bozulma ile karakterizedir — C. albicans'ın aksine nötrofiller C. auris'e saldırmaktan kaçınır.",
+        "A": "C. auris, diğer Candida türlerinin aksine mukozal yüzeylerden ziyade deride kalıcı kolonizasyon yeteneğine sahiptir (Scf1 ve Als4112 adezinleri aracılığıyla); ayrıca nötrofil fagositozuna ve öldürülmesine belirgin direnç gösterir ve enfeksiyon bölgesine nötrofil toplanması C. albicans'a kıyasla azalmıştır.",
         "B": "C. auris, tüm Candida türleri gibi öncelikle mukozal yüzeylerde kolonize olur; deri kolonizasyonu tesadüfi bir bulgudur.",
-        "C": "Nötrofillerin C. auris'e saldırmaktan kaçınması, yalnızca in vitro bir laboratuvar artefaktıdır, in vivo klinik önemi yoktur.",
+        "C": "Nötrofil yanıtındaki bu bozukluk yalnızca in vitro bir laboratuvar artefaktıdır, in vivo klinik önemi yoktur.",
         "D": "Scf1 ve Als4112 adezinleri, C. auris'in yalnızca kan dolaşımında tutunmasını sağlar, deri epiteliyle ilişkisi yoktur.",
         "E": "C. auris'in deri tropizmi, konak immün sisteminden tamamen bağımsız, pasif bir kolonizasyon sürecidir."
       },
       "dogru": "A",
-      "aciklama_kisa": "C. auris, diğer Candida'lardan farklı olarak deride (mukozal değil) kalıcı kolonizasyon yapar (Scf1/Als4112 adezinleri) ve nötrofiller ona saldırmaktan kaçınır — bu, eşsiz bir immün kaçış ve doku tropizmi profilidir.",
-      "aciklama_detay": "C. auris, diğer Candida türlerinin aksine mukozal yüzeylerden ziyade deride kalıcı kolonizasyon yeteneğine sahip, eşsiz bir patojendir. C. auris, deri epitel hücrelerine ve hücre dışı matrikse tutunmayı sağlayan Scf1 ve Als4112 gibi spesifik adezinler üretir — bu, onun deriye özgü tropizminin moleküler temelidir. Ayrıca C. auris enfeksiyonu, nötrofil toplanmasında bozulma ve makrofaj yanıtlarında anormallik ile karakterizedir; C. albicans'ın aksine nötrofiller C. auris'e saldırmaktan kaçınır. Bu immün kaçış mekanizması, C. auris'in neden bu kadar kalıcı deri kolonizasyonu yapabildiğini ve hastane ortamlarında bu kadar zor eradike edilebildiğini açıklar — bu özellikler onu enfeksiyon kontrolü açısından da özellikle zorlu bir patojen haline getirir.",
+      "aciklama_kisa": "C. auris, diğer Candida'lardan farklı olarak deride (mukozal değil) kalıcı kolonizasyon yapar (Scf1/Als4112 adezinleri) ve nötrofil tanıma, fagositoz ve öldürülmesine direnç gösterir; nötrofil toplanması azalmıştır — eşsiz bir immün kaçış ve doku tropizmi profili.",
+      "aciklama_detay": "C. auris (yeni adlandırmayla Candidozyma auris), diğer Candida türlerinin aksine mukozal yüzeylerden ziyade deride kalıcı kolonizasyon yapan eşsiz bir patojendir. İnsersiyonel mutantlarla yapılan genetik tarama, Scf1 ve Als4112 adezinlerinin C. auris'in deriye tutunmasını sağladığını göstermiştir; bu iki gen soy-özgüldür ve diğer Candida türlerinde hiç bulunmaz (yalnızca yakın akraba C. haemuli kompleksinin birkaç üyesinde ortologları vardır). Scf1 ayrıca biyofilm oluşumu için de gereklidir. İmmünolojik tarafta C. auris, C. albicans'ın aksine nötrofil fagositozuna ve öldürülmesine belirgin direnç gösterir; insan nötrofillerinde fagositoz ve nötrofil hücre dışı tuzak (NET) oluşumu azalır, zebra balığı ve fare modellerinde enfeksiyon bölgesine nötrofil toplanması C. albicans'a göre anlamlı derecede düşüktür. Bu kaçışın moleküler temeli hücre duvarı mannozilasyonudur: PMR1 ve VAN1 silinince mannan azalır, beta-glukan ve kitin açığa çıkar ve mutant suşlar nötrofiller tarafından daha iyi tanınıp öldürülür. Önemli bir ayrıntı: nötrofil toplanması azalmış olsa da farede antikorla nötrofil tüketimi deri fungal yükünü ARTIRMIŞTIR — yani nötrofiller savunmaya hâlâ katkı verir, yalnızca işlevleri baskılanmıştır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Deri tropizmi (Scf1/Als4112) + nötrofil kaçınma, C. auris'in eşsiz patogenez özellikleridir.",
+        "A": "DOGRU — Deri tropizmi (Scf1/Als4112) + nötrofil fagositozuna direnç ve azalmış nötrofil toplanması, C. auris'in eşsiz patogenez özellikleridir.",
         "B": "YANLIS — C. auris'in deri kolonizasyonu tesadüfi değil, spesifik adezinlerle (Scf1, Als4112) desteklenen bir eşsiz tropizm özelliğidir.",
-        "C": "YANLIS — Bu bulgu klinik olarak anlamlıdır; C. auris'in immün sistemden kaçışının ve kalıcı kolonizasyonunun temelini oluşturur.",
+        "C": "YANLIS — Bu bulgu in vivo modellerde de gösterilmiştir (zebra balığı ve fare); kalıcı deri kolonizasyonunun temelini oluşturur.",
         "D": "YANLIS — Bu adezinler spesifik olarak DERİ epitel hücrelerine ve hücre dışı matrikse tutunmayı sağlar, kan dolaşımıyla sınırlı değildir.",
-        "E": "YANLIS — Deri tropizmi tam olarak konak immün yanıtındaki spesifik defektlerle (nötrofil kaçınma, IFN-γ paradoksu) ilişkilidir, immün sistemden bağımsız değildir."
+        "E": "YANLIS — Deri tropizmi konak immün yanıtındaki spesifik değişikliklerle (nötrofil tanımasından kaçış, IL-1Ra aracılı baskılanma, aşırı IFN-gama yanıtı) ilişkilidir, immün sistemden bağımsız değildir."
       },
       "etiketler": [
         "Candida auris",
@@ -32,7 +32,12 @@
         "Moleküler Patogenez"
       ],
       "zorluk": "orta",
-      "kaynak": "Horton et al. mBio 2020; Jackson et al. J Fungi 2019"
+      "kaynak": "Balakumar A, Thangamani S. Fungal adhesins in Candidozyma auris confer unique fitness for skin colonization. mBio 2026;17(4) (mbio.03805-25); Thangamani S, Balakumar A, Datta A, Bryak G, Lionakis MS. Host-Candida auris interactions in the skin. PLoS Pathog 2026;22(3):e1014075",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Balakumar A, Thangamani S. Fungal adhesins in Candidozyma auris confer unique fitness for skin colonization. mBio 2026;17(4) (mbio.03805-25); Thangamani S, Balakumar A, Datta A, Bryak G, Lionakis MS. Host-Candida auris interactions in the skin. PLoS Pathog 2026;22(3):e1014075",
+        "yontem": "Scf1 ve Als4112 adezinlerinin deri kolonizasyonundaki rolü mBio 2026 perspektif yazısından birebir doğrulandı (insersiyonel mutant taraması, genlerin soy-özgüllüğü, biyofilm bağlantısı). Nötrofil bölümü PLoS Pathog 2026 derlemesinden düzeltildi: kayıt 'nötrofiller saldırmaktan kaçınır' demiyor, fagositoz ve öldürülmeye DİRENÇ ile azalmış nötrofil TOPLANMASI diyor; mekanizma hücre duvarı mannozilasyonu (PMR1/VAN1) ve nötrofil tüketimi fungal yükü artırdığı için nötrofiller savunmaya katkı veriyor. Antropomorfik 'kaçınma' ifadesi hem şıktan hem açıklamalardan çıkarıldı. Kayıtta bulunmayan Horton mBio 2020 ve Jackson J Fungi 2019 künyeleri, fiilen okunan iki kayıtla değiştirildi."
+      }
     },
     {
       "id": "s2",
@@ -46,13 +51,13 @@
       },
       "dogru": "B",
       "aciklama_kisa": "C. auris'te IFN-γ paradoksal olarak ZARARLIDIR: epitel bariyerine hasar verip derin doku yayılımını kolaylaştırır ve koruyucu IL-17/Th17 yanıtını baskılar — genel fungal immünite prensibinin bir istisnası.",
-      "aciklama_detay": "Genellikle koruyucu olduğu düşünülen IFN-γ, C. auris deri enfeksiyonlarında zararlı bir rol oynar. Aşırı IFN-γ üretimi, epitel bariyerine doğrudan hasar vererek mantarın derinin derin tabakalarına yayılmasına ve kronik kolonizasyona zemin hazırlar. Aynı zamanda koruyucu IL-17 (Th17) yanıtlarını baskılar — IL-17/Th17 yolağı, mukokutanöz kandidiyaziste kritik bir koruyucu immün mekanizma olarak bilinir (örn. IL-17 yolağı defektleri kronik mukokutanöz kandidiyazise yatkınlık yaratır). C. auris'te IFN-γ'nın bu yolağı baskılaması, hem doğrudan doku hasarı hem de dolaylı olarak koruyucu immünitenin zayıflatılması yoluyla enfeksiyonun kronikleşmesine katkıda bulunur. Bu, 'IFN-γ her zaman fungal enfeksiyonlarda korumacıdır' şeklindeki genel varsayımın C. auris özelinde geçerli olmadığını gösteren önemli bir immünolojik istisnadır ve dikkat çekici bir 'paradoks' konseptidir.",
+      "aciklama_detay": "Genellikle koruyucu olduğu düşünülen IFN-gama, C. auris deri enfeksiyonlarında zararlı bir rol oynar. Kayıt bu etkiyi 'patojenik güçlendirici' diye tanımlıyor: aşırı IFN-gama epitel bariyerini DOĞRUDAN hasarlar, Th17 yanıtlarını baskılar ve deride kronik C. auris enfeksiyonunu kolaylaştırır. Doğrudan epitel hasarı IL-17 eksikliği zemininde de gösterildiği için, IFN-gama'nın zararlı etkisi IL-17 üzerinden dolaylı etkisinden AYRIŞTIRILMIŞTIR — yani iki mekanizma birlikte işler. Aynı paradigma daha önce APECED sendromunda (AIRE geninde işlev kaybı) tanımlanmıştı: kronik ve aşırı IFN-gama kaynaklı mukozal inflamasyon, oral epitel bariyerinin bütünlüğünü bozarak kronik mukokutanöz kandidiyazise zemin hazırlar. Hücresel düzeyde IFN-gama'yı uyaran sinyallerin başlıca kaynağı IL-12 üreten inflamatuvar makrofajlar ve monositten köken alan dendritik hücrelerdir; C. auris'in yapısal olarak farklı dış mannan tabakası adaptif yanıtı tip-1 kutuplaşmaya kaydırır (mannozilasyon kusurlu pmr1 delta mutantında Th1 azalır, Th17 artar). Kayıt, tip-1 sitokin yolağının seçici baskılanmasının (IFN-gama ya da IL-12 blokajı) yeni bir tedavi yaklaşımı olabileceğini söylüyor.",
       "secenekAciklamalari": {
         "A": "YANLIS — C. auris'e özgü olarak IFN-γ zararlıdır; bu, genel fungal immünite kuralının bir istisnasıdır.",
-        "B": "DOGRU — Aşırı IFN-γ → epitel hasarı + derin doku yayılımı + IL-17/Th17 baskılanması = paradoksal zararlı etki.",
+        "B": "DOGRU — Aşırı IFN-gama: doğrudan epitel hasarı + Th17/IL-17 baskılanması + kronik kolonizasyon; kayıt bunu 'patojenik güçlendirici' olarak adlandırıyor.",
         "C": "YANLIS — IFN-γ, C. auris enfeksiyonunda nötr değil, aktif olarak zararlı bir immünolojik role sahiptir.",
         "D": "YANLIS — IFN-γ IL-17 yanıtını GÜÇLENDİRMEZ, BASKILAR; ayrıca epitel bariyerine doğrudan hasar verir.",
-        "E": "YANLIS — Bu paradoks spesifik olarak C. auris için tanımlanmıştır, C. albicans'la sınırlı değildir; tam tersine C. auris'e özgü bir bulgudur."
+        "E": "YANLIS — Bu paradoks C. auris deri enfeksiyonu için tanımlanmıştır; benzeri daha önce yalnızca APECED sendromunda gösterilmişti, C. albicans'ın olağan seyrinde değil."
       },
       "etiketler": [
         "IFN-γ Paradoksu",
@@ -62,7 +67,12 @@
         "Epitel Bariyeri"
       ],
       "zorluk": "zor",
-      "kaynak": "Bruno et al. Nat Microbiol 2020; Kumar et al. J Immunol 2021"
+      "kaynak": "Thangamani S, Balakumar A, Datta A, Bryak G, Lionakis MS. Host-Candida auris interactions in the skin. PLoS Pathog 2026;22(3):e1014075",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Thangamani S, Balakumar A, Datta A, Bryak G, Lionakis MS. Host-Candida auris interactions in the skin. PLoS Pathog 2026;22(3):e1014075",
+        "yontem": "İddianın üç bileşeni de PLoS Pathog 2026 derlemesinden birebir doğrulandı: aşırı IFN-gama epitel bariyerini doğrudan hasarlıyor, Th17 yanıtını baskılıyor ve kronik C. auris deri enfeksiyonunu kolaylaştırıyor. Kaydın ek ayrıntıları eklendi: etkinin IL-17'den ayrıştırıldığı deney, APECED paralelliği, IL-12/Th1 kaynağı ve pmr1 delta mutantındaki Th1/Th17 kayması. Kayıtta bulunmayan Bruno Nat Microbiol 2020 ve Kumar J Immunol 2021 künyeleri, fiilen okunan kayıtla değiştirildi."
+      }
     },
     {
       "id": "s3",
@@ -71,48 +81,53 @@
         "A": "BDG testi tüm Candida türlerinde eşit duyarlılığa sahiptir; negatif sonuç kandidemiyi kesin olarak dışlar.",
         "B": "Negatif BDG sonucu, hastanın mutlaka bakteriyel bir enfeksiyonu olduğunu gösterir.",
         "C": "BDG testi yalnızca Aspergillus enfeksiyonlarında kullanılır, Candida türleri için hiçbir tanısal değeri yoktur.",
-        "D": "C. glabrata, C. parapsilosis ve C. auris gibi türlerde hücre duvarındaki kalın mannoprotein tabakası BDG'yi maskeleyebilir ve testin sensitivitesini düşürebilir (%51-63 seviyelerine kadar); bu nedenle negatif BDG, özellikle bu türler şüphelenildiğinde kandidemiyi güvenle dışlamaz.",
+        "D": "BDG duyarlılığı Candida türüne göre belirgin değişir: C. parapsilosis'te bildirilen duyarlılık 80 pg/mL eşiğinde %61-63'tür (C. albicans'ta %82,9, C. krusei'de %76, N. glabratus'ta yaklaşık %74, C. auris'te %40-60); bu nedenle negatif BDG, özellikle bu düşük duyarlılıklı türler şüphelenildiğinde kandidemiyi güvenle dışlamaz.",
         "E": "C. parapsilosis, BDG testinde en yüksek duyarlılığı gösteren Candida türüdür, bu nedenle negatif sonuç güvenilirdir."
       },
       "dogru": "D",
-      "aciklama_kisa": "C. glabrata, C. parapsilosis ve C. auris'te hücre duvarı mannoprotein tabakası BDG'yi maskeler, sensitivite %51-63'e düşer. Bu türler şüphelenildiğinde negatif BDG kandidemiyi güvenle dışlamaz.",
-      "aciklama_detay": "(1,3)-Beta-D-Glukan (BDG) fungal hücre duvarı polisakkaritidir ve duyarlılığı patojene göre değişir. C. albicans'ta yüksek titrelerde salınırken, C. glabrata, C. parapsilosis ve C. auris gibi türlerde hücre duvarındaki kalın mannoprotein tabakası BDG'yi maskeleyebilir ve testin sensitivitesini düşürebilir (%51-63 seviyelerine kadar). Bu, klinik pratikte önemli bir tuzaktır: eğer klinisyen bu tür-spesifik duyarlılık farkını bilmezse, C. parapsilosis gibi bir türle enfekte bir hastada negatif BDG sonucunu yanlışlıkla 'kandidemi yok' şeklinde yorumlayabilir ve tanıyı gözden kaçırabilir. Bu nedenle klinik şüphe yüksekse (bu vakada olduğu gibi), negatif BDG tek başına kandidemiyi dışlamak için yeterli değildir; kan kültürü sonucu beklenmeli ve gerekirse diğer tanısal yöntemler (T2Candida gibi) devreye sokulmalıdır.",
+      "aciklama_kisa": "BDG duyarlılığı türe göre değişir: C. parapsilosis %61-63, C. auris %40-60, N. glabratus yaklaşık %74, C. albicans %82,9. Düşük duyarlılıklı bir tür şüphelenildiğinde negatif BDG kandidemiyi güvenle dışlamaz.",
+      "aciklama_detay": "(1,3)-Beta-D-Glukan (BDG) fungal hücre duvarı polisakkaritidir ve serum duyarlılığı patojen türüne göre belirgin biçimde değişir. Kaydın tür tür verdiği değerler (80 pg/mL eşiği, meta-analiz verileri): C. albicans %82,9 — dış mannoprotein tabakası antijeni maskelese de yüksek titrede BDG salınır; N. glabratus (C. glabrata) yaklaşık %74 — hücre duvarında glukan oranı düşük, mannoprotein oranı yüksektir ve mannoproteinler BDG'yi maskeler; C. krusei (P. kudriavzevii) %76 — mannanı düşük olduğundan alttaki glukan açıkta kalır; C. tropicalis yaklaşık %70; C. parapsilosis %61-63; C. auris %40-60. Burada sık yapılan bir hata vardır: C. parapsilosis'in düşük duyarlılığı mannoprotein maskelemesinden DEĞİLDİR — kayıt bu türün C. albicans'a göre DAHA AZ mannoprotein ifade ettiğini ve BDG ile kitini DAHA FAZLA yüzeyde sunduğunu, düşük duyarlılığın dolaşımdaki BDG derişiminin düşüklüğünden (hücre duvarından salınımın azlığından) kaynaklandığını söylüyor. Mannoprotein maskelemesi asıl olarak N. glabratus, C. tropicalis ve C. auris için geçerlidir; C. auris'te kalın dış mannoprotein tabakası ve karmaşık glukan ağı klasik BDG 'sıyrılmasını' engeller, medyan düzeyler 50-60 pg/mL dolayında kalır. Klinik sonuç: şüphe yüksekken negatif BDG tek başına kandidemiyi dışlamaz; kan kültürü beklenmeli, PCR gibi moleküler yöntemler eklenmeli (BDG ile birlikte duyarlılık %90'a çıkar) ve seri BDG ölçümü düşünülmelidir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — BDG duyarlılığı türe göre BELİRGİN FARKLILIK gösterir; tüm türlerde eşit değildir, negatif sonuç kesin dışlama sağlamaz.",
+        "A": "YANLIS — BDG duyarlılığı türe göre BELİRGİN FARKLILIK gösterir (%40-60 ile %82,9 arasında); negatif sonuç kesin dışlama sağlamaz.",
         "B": "YANLIS — Negatif BDG bakteriyel enfeksiyonu doğrudan göstermez; yalnızca (düşük duyarlılıkla) fungal enfeksiyon olasılığını azaltabilir.",
         "C": "YANLIS — BDG, Candida dahil birçok mantar türünde (Aspergillus, Pneumocystis vb.) kullanılan geniş kapsamlı bir pan-fungal belirteçtir.",
-        "D": "DOGRU — Mannoprotein maskeleme etkisi, C. glabrata/parapsilosis/auris'te BDG sensitivitesini düşürür (%51-63); negatif sonuç güvenilir dışlama sağlamaz.",
-        "E": "YANLIS — Tam tersine, C. parapsilosis BDG testinde DÜŞÜK duyarlılık gösteren türlerden biridir (mannoprotein maskeleme nedeniyle)."
+        "D": "DOGRU — Tür bazlı duyarlılık farkı: C. parapsilosis %61-63, C. auris %40-60; negatif sonuç güvenilir dışlama sağlamaz.",
+        "E": "YANLIS — Tam tersine, C. parapsilosis BDG testinde en DÜŞÜK duyarlılık gösteren türlerden biridir (%61-63); nedeni maskeleme değil, dolaşıma salınan BDG miktarının azlığıdır."
       },
       "etiketler": [
         "BDG",
         "Beta-D-Glukan",
         "C. parapsilosis",
-        "Mannoprotein Maskeleme",
+        "Tür Bazlı Duyarlılık",
         "Tanı Testi Sınırlılıkları"
       ],
       "zorluk": "zor",
-      "kaynak": "Karageorgopoulos et al. Clin Infect Dis 2011; Lamoth et al. Clin Infect Dis 2018"
+      "kaynak": "Dynamics of 1,3-beta-D-Glucan in Invasive Candidiasis. Antibodies 2026;15:28 (10.3390/antib15020028)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Dynamics of 1,3-beta-D-Glucan in Invasive Candidiasis. Antibodies 2026;15:28 (10.3390/antib15020028)",
+        "yontem": "Soru hem SAYI hem MEKANİZMA yönünden kayıtla çelişiyordu. Kayıtta '%51-63' diye bir aralık yok; tür tür verilen değerler C. albicans %82,9, N. glabratus yaklaşık %74, C. krusei %76, C. tropicalis yaklaşık %70, C. parapsilosis %61-63, C. auris %40-60. Daha önemlisi mekanizma tersti: kayıt C. parapsilosis'in C. albicans'a göre DAHA AZ mannoprotein ifade ettiğini ve BDG'yi DAHA FAZLA yüzeyde sunduğunu söylüyor; düşük duyarlılığın nedeni mannoprotein maskelemesi değil, dolaşıma salınan BDG azlığı. Mannoprotein maskelemesi N. glabratus, C. tropicalis ve C. auris için geçerli. Şık metni, kısa ve detay açıklamalar kaydın kendi sayılarıyla yeniden yazıldı; doğru harf (D) değişmedi. Kayıtta bulunmayan Karageorgopoulos 2011 ve Lamoth 2018 künyeleri okunan kayıtla değiştirildi."
+      }
     },
     {
       "id": "s4",
-      "metin": "Uzamış nötropenik bir hastada kan kültürü ve konvansiyonel PCR testleri negatif kalmasına rağmen invaziv fungal enfeksiyon şüphesi devam ediyor. Özellikle Aspergillus-dışı bir küf (Mukorales) enfeksiyonundan şüpheleniliyor.\n\nBu klinik senaryoda konvansiyonel yöntemlerden daha yüksek tanısal değer sunabilecek yöntem hangisidir?",
+      "metin": "Uzamış nötropenik bir hastada kan kültürü ve hedefe yönelik PCR testleri (Aspergillus ve Mucorales dahil) negatif kalmasına rağmen invaziv fungal enfeksiyon şüphesi devam ediyor. Özellikle Aspergillus-dışı bir küf (Mukorales) enfeksiyonundan şüpheleniliyor.\n\nBu klinik senaryoda ek tanısal değer sunabilecek yöntem ve onun sınırlılıkları hangi seçenekte doğru verilmiştir?",
       "secenekler": {
-        "A": "Plazma hücresiz DNA (cfDNA) temelli metagenomik yeni nesil dizileme (mNGS, örn. Karius testi); kanda dolaşan fungal DNA fragmanlarını tespit ederek, kültür ve PCR negatif kaldığında, özellikle Mukorales gibi Aspergillus-dışı küflerin saptanmasında konvansiyonel yöntemlerden daha yüksek tanısal değer sunar.",
+        "A": "Plazma hücresiz DNA (cfDNA) temelli metagenomik yeni nesil dizileme (mNGS, örn. Karius testi); hedef gözetmeden kanda dolaşan fungal DNA fragmanlarını saptar ve Aspergillus-dışı invaziv fungal hastalıkta görece daha duyarlıdır, ancak invaziv küf enfeksiyonunda duyarlılığı yalnızca %44-51'dir (tanıdan sonraki 3 gün içinde alınan örneklerde %61) ve bu nedenle tek başına dışlayıcı bir test değildir.",
         "B": "Standart galaktomannan testi tekrarlanmalıdır; Mukorales enfeksiyonlarında en yüksek duyarlılığa sahip testtir.",
         "C": "T2Candida testi, Mukorales enfeksiyonlarını saptamada altın standarttır.",
         "D": "Bu klinik senaryoda ek bir tanısal test yapılmasının hiçbir faydası yoktur, ampirik tedaviye güvenilmelidir.",
         "E": "(1,3)-Beta-D-Glukan testi, Mukorales enfeksiyonlarında yüksek duyarlılıkla pozitif çıkar ve tanı koydurucudur."
       },
       "dogru": "A",
-      "aciklama_kisa": "Plazma cfDNA/mNGS (Karius testi gibi), kültür/PCR negatif kalan durumlarda, özellikle Mukorales gibi Aspergillus-dışı küflerin saptanmasında konvansiyonel yöntemlerden üstün tanısal değer sunar.",
-      "aciklama_detay": "Plazma Hücresiz DNA (cfDNA) ve mNGS: Karius testi gibi plazma metagenomik yeni nesil dizileme (mNGS) platformları, kanda dolaşan fungal DNA fragmanlarını tespit eder. Geleneksel kültür ve PCR'nin negatif olduğu durumlarda, özellikle Aspergillus dışı küflerin (örn. Mukorales) saptanmasında konvansiyonel yöntemlerden daha yüksek tanısal değer sunar. Bu teknoloji, kültürde üretilmesi zor veya yavaş olan, ya da standart PCR panellerinde hedeflenmeyen nadir/atipik fungal patojenleri saptayabilme avantajına sahiptir — kan örneğinden doğrudan, kültüre gerek kalmadan geniş bir mikrobiyal DNA havuzunu tarayarak çalışır. Bu, özellikle Mukorales gibi galaktomannan ve BDG testlerinde tipik olarak NEGATİF kalan (bu belirteçleri salgılamayan) küf enfeksiyonlarının tanısında büyük klinik değer taşır.",
+      "aciklama_kisa": "Plazma cfDNA/mNGS (Karius testi), hedef gözetmeden tarar ve Aspergillus-dışı küflerde görece daha duyarlıdır; ancak invaziv küf enfeksiyonunda duyarlılık %44-51 (3 gün içinde %61), özgüllük %95-96,6'dır — dışlayıcı test değildir.",
+      "aciklama_detay": "Plazma hücresiz DNA (cfDNA) temelli metagenomik yeni nesil dizileme (mNGS), a priori şüphe gerektirmeden 1250'den fazla patojeni kan örneğinden saptayabilir; Karius testi bu platformun klinikte kullanılan örneğidir. Gerçek başarımı ölçülmüştür ve iddia edildiği kadar yüksek değildir: pnömonili 114 hematopoetik kök hücre nakli alıcısında yapılan retrospektif çalışmada kanıtlanmış/olası invaziv küf enfeksiyonu olan 75 hastanın yalnızca 38'inde küf saptanmış (duyarlılık %51, %95 GA %39-62); örnek tanıdan sonraki 3 gün içinde alındığında duyarlılık %61'e çıkmış, özgüllük %95 (%82-100) bulunmuştur. Hematolojik malignitede yapılan başka bir değerlendirmede duyarlılık %44, özgüllük %96,6'dır ve Aspergillus-DIŞI invaziv fungal hastalıkta duyarlılığın daha yüksek olduğu bildirilmiştir — vakadaki Mukorales şüphesinde testin göreli üstünlüğü tam olarak budur. Buna karşılık kayıt açıkça şunu söylüyor: lokalize enfeksiyonda duyarlılık düşüktür, bazı sonuçların klinik anlamı belirsizdir (küçük DNA fragmanları), sonuç süresi uzundur (53 saat), maliyet yüksektir (örnek başına 2000 doların üzerinde) ve BAL gibi steril olmayan örneklerde kullanılamaz. Dahası, rutin testlerin (BAL kültürü, galaktomannan, PCR) negatif olduğu bağışıklığı baskılanmış hastada plazma cfDNA dizilemesinin rolü kaydın ifadesiyle BELİRSİZDİR. Mukormikoz şüphesinde kayıtların desteklediği hedefli yol serum ya da BAL Mucorales qPCR'ıdır: BAL'da kültürden belirgin daha duyarlı bulunmuş (374 hastada qPCR 24 pozitif, bunların yalnızca 2'sinde kültür pozitif) ve MODIMUCOR çalışmasında serumda haftada iki kez ölçüm prospektif olarak değerlendirilmiştir.",
       "secenekAciklamalari": {
-        "A": "DOGRU — Plazma cfDNA/mNGS, kültür/PCR negatifken Mukorales dahil Aspergillus-dışı küfleri saptamada üstündür.",
-        "B": "YANLIS — Galaktomannan esas olarak Aspergillus'a özgüdür; Mukorales enfeksiyonlarında GM tipik olarak NEGATİF kalır, yüksek duyarlılık göstermez.",
+        "A": "DOGRU — Hedef gözetmeyen tarama ve Aspergillus-dışı hastalıkta göreli üstünlük gerçektir; duyarlılığın %44-51 olması ve dışlayıcı olmaması da kaydın kendi ölçümüdür.",
+        "B": "YANLIS — Galaktomannan Aspergillus hücre duvarı polisakkaritine özgüdür; Mukorales bu belirteci salgılamaz, en yüksek duyarlılığa sahip test olamaz.",
         "C": "YANLIS — T2Candida yalnızca Candida türlerini (5 major grup) saptar, Mukorales gibi küflerle ilgili bir kullanımı yoktur.",
         "D": "YANLIS — Bu klinik senaryoda ileri tanısal testler (cfDNA/mNGS gibi) tam olarak faydalı olabilecek, tanıyı netleştirebilecek araçlardır.",
-        "E": "YANLIS — Mukorales takımında BDG SAPTANMAZ (metinde açıkça belirtildiği gibi); bu test Mukorales tanısında kullanışlı değildir."
+        "E": "YANLIS — Mukorales BDG salmaz; bu testin mukormikozda tanı koydurucu pozitifliği beklenmez. Mukormikozda hedefli yol Mucorales qPCR'dır (BAL ya da serum)."
       },
       "etiketler": [
         "cfDNA",
@@ -122,27 +137,32 @@
         "İleri Tanı Yöntemleri"
       ],
       "zorluk": "zor",
-      "kaynak": "Hong et al. Clin Infect Dis 2021 (Karius plasma mNGS); Armstrong et al. J Clin Microbiol 2019"
+      "kaynak": "Friedman DZP, Schwartz IS. Emerging Diagnostics and Therapeutics for Invasive Fungal Infections. Infect Dis Clin North Am 2023;37(3):593-616; Invasive Aspergillosis in the Current Era. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000029)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Friedman DZP, Schwartz IS. Emerging Diagnostics and Therapeutics for Invasive Fungal Infections. Infect Dis Clin North Am 2023;37(3):593-616; Invasive Aspergillosis in the Current Era. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000029)",
+        "yontem": "Sorunun çekirdek iddiası ('mNGS konvansiyonel yöntemlerden daha yüksek tanısal değer sunar') kayıtla DOĞRUDAN çelişiyordu. Kayıt Karius cfDNA dizilemesinin invaziv küf enfeksiyonunda duyarlılığını %51 (3 gün içinde %61), hematolojik malignitede %44 ölçüyor ve 'rutin testlerin negatif olduğu hastada rolü belirsizdir', 'tek başına dışlayıcı test değildir' diyor. Kaydın desteklediği tek üstünlük Aspergillus-dışı hastalıkta göreli daha yüksek duyarlılık. Soru kökü ve A şıkkı bu ölçümlerle yeniden yazıldı, sayılar kayıttan alındı. Ayrıca kökteki 'konvansiyonel PCR' ifadesi, kayıtta mukormikoz için hedefli serum/BAL Mucorales qPCR bulunduğu (MODIMUCOR) için açıkça 'Aspergillus ve Mucorales dahil hedefe yönelik PCR' yapıldı. Doğru harf (A) değişmedi. Kayıtta bulunmayan Hong 2021 ve Armstrong 2019 künyeleri okunan kayıtlarla değiştirildi."
+      }
     },
     {
       "id": "s5",
-      "metin": "Flukonazol dirençli bir Aspergillus fumigatus izolatının moleküler analizinde cyp51A geninde promotör bölge mutasyonu (TR34/L98H) saptanıyor. Hastanın hiç azol grubu antifungal kullanmadığı, ancak kırsal bir bölgede tarımla uğraştığı öğreniliyor.\n\nBu direnç paterninin epidemiyolojik kaynağı ve önemi nedir?",
+      "metin": "Vorikonazol dirençli bir Aspergillus fumigatus izolatının moleküler analizinde cyp51A/ERG11 promotör bölgesinde tandem tekrar mutasyonu (TR34/L98H) saptanıyor. Hastanın hiç azol grubu antifungal kullanmadığı, ancak kırsal bir bölgede tarımla uğraştığı öğreniliyor.\n\nBu direnç paterninin epidemiyolojik kaynağı ve önemi nedir?",
       "secenekler": {
         "A": "Bu mutasyon yalnızca hastane ortamında uzun süreli azol maruziyeti sonucu gelişir, çevresel bir kaynağı olamaz.",
-        "B": "A. fumigatus'ta çevresel fungisitlerin tarımsal kullanımına bağlı olarak gelişen cyp51A promotör mutasyonları (TR34/L98H ve TR46/Y121F/T289A) global bir sağlık krizidir; hasta hiç azol kullanmamış olsa dahi çevreden (tarımsal alan) TR34/L98H taşıyan dirençli suşla enfekte/kolonize olabilir.",
+        "B": "A. fumigatus'ta tarımsal azol fungisit kullanımına bağlı olarak çevrede gelişen cyp51A/ERG11 promotör mutasyonları (TR34/L98H ve TR46/Y121F/T289A) küresel bir sorundur; hasta hiç azol kullanmamış olsa dahi çevreden (tarımsal alan) TR34/L98H taşıyan dirençli suşla enfekte/kolonize olabilir.",
         "C": "TR34/L98H mutasyonu yalnızca laboratuvar ortamında görülen teorik bir bulgudur, klinik izolatlarda saptanmaz.",
         "D": "Bu direnç paterni yalnızca ekinokandin sınıfı ilaçlara karşı geçerlidir, azollerle ilgisi yoktur.",
         "E": "Tarımsal fungisit kullanımı ile insan Aspergillus enfeksiyonlarındaki azol direnci arasında hiçbir epidemiyolojik bağlantı gösterilmemiştir."
       },
       "dogru": "B",
-      "aciklama_kisa": "TR34/L98H ve TR46/Y121F/T289A cyp51A promotör mutasyonları, tarımsal fungisit kullanımına bağlı ÇEVRESEL kaynaklıdır — hasta hiç azol kullanmasa dahi çevreden dirençli suşla enfekte olabilir; bu global bir kriz olarak tanımlanır.",
-      "aciklama_detay": "Azoller (hedef: Lanosterol 14-α-demetilaz / ERG11) direnç mekanizmalarında sıklıkla ERG11 mutasyonları (örn. Y132F, K143R) veya CDR1/MDR1 gibi efluks pompalarının upregülasyonu rol oynar. Ancak A. fumigatus'ta özel ve epidemiyolojik olarak önemli bir mekanizma vardır: çevresel fungisitlerin (tarımda kullanılan azol grubu fungisitler) tarımsal kullanımına bağlı olarak gelişen cyp51A promotör mutasyonları (TR34/L98H ve TR46/Y121F/T289A) global bir krizdir. Bu mutasyonlar, hastane/klinik ortamındaki azol maruziyetinden BAĞIMSIZ olarak, çevredeki (toprak, bitki artıkları) A. fumigatus popülasyonlarında tarımsal fungisit baskısı altında gelişir. Bu nedenle, hiç azol kullanmamış bir hasta bile çevreden (örn. tarımsal alanlarda solunum yoluyla) bu önceden dirençli hale gelmiş suşla enfekte veya kolonize olabilir — bu, 'de novo çevresel direnç' kavramının klinik bir örneğidir ve azol dirençli aspergillozun neden bazı azol-naif hastalarda da görülebildiğini açıklar.",
+      "aciklama_kisa": "TR34/L98H ve TR46/Y121F/T289A promotör mutasyonları tarımsal azol fungisit kullanımına bağlı ÇEVRESEL kaynaklıdır — hasta hiç azol kullanmasa dahi çevreden dirençli suşla enfekte olabilir; Hollanda ve batı Avrupa'da direnç oranı %25'in üzerindedir.",
+      "aciklama_detay": "Azollerin hedefi lanosterol 14-alfa-demetilazdır (ERG11/Cyp51); direnç mekanizmaları arasında ERG11 nokta mutasyonları ve efluks pompalarının (CDR1/MDR1) artışı sayılır. A. fumigatus'ta ise epidemiyolojik olarak ayrı bir mekanizma öne çıkar: tarımda kullanılan azol grubu fungisitlerin baskısı altında, ERG11/cyp51A promotör bölgesinde tandem tekrar taşıyan mutasyonlar çevredeki mantar popülasyonunda gelişir. En sık görüleni TR34/L98H (34 baz çiftlik tandem tekrar + 98. konumda lösin yerine histidin) olup ERG11'in aşırı ifadesine ve pan-azol direncine yol açar; daha seyrek olan TR46/Y121F/T289A ise vorikonazol ve izavukonazole yüksek düzey direnç, posakonazole yüksek MİK verir. Kayıtların verdiği ölçümler: Hollanda ve batı Avrupa'da azol direnci oranı %25'in üzerinde bildirilmiş ve artmış tedavi başarısızlığı ile mortaliteye eşlik etmiştir; Hollanda'da TR34/L98H taşıyan klon 2012-2016 arasında izolatların yıllık %7'sinde saptanmıştır. Her iki mutasyon ABD'de de gösterilmiştir ve kapalı ortamlarla çevresel örneklerde bulunmuştur. Klinik sonuç: hastane içi azol maruziyeti olmayan, hiç azol kullanmamış bir hasta da bu önceden dirençli suşla enfekte olabilir; bu nedenle azol direnci açısından yüksek riskli hastalar (yakın zamanda azol maruziyeti olanlar ya da direnç oranı %10'un üzerinde olan bölgelerde yaşayanlar) için tedavi seçimi farklılaşır. Not: A. fumigatus flukonazole zaten doğal olarak dirençlidir — flukonazolün küflere etkinliği yoktur — bu nedenle bu mutasyonlar küf-etkin azoller (vorikonazol, itrakonazol, posakonazol, izavukonazol) üzerinden değerlendirilir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Bu spesifik mutasyon paterni (TR34/L98H) tam olarak ÇEVRESEL/tarımsal kaynaklıdır, hastane azol maruziyetinden bağımsız gelişebilir.",
         "B": "DOGRU — TR34/L98H/TR46 mutasyonları tarımsal fungisit kullanımına bağlı çevresel kaynaklıdır, azol-naif hastalarda da görülebilir.",
         "C": "YANLIS — Bu mutasyonlar klinik izolatlarda yaygın olarak saptanmış, gerçek ve önemli bir direnç mekanizmasıdır.",
         "D": "YANLIS — Bu mutasyon azol hedefi (cyp51A/ERG11 promotör bölgesi) ile ilgilidir, ekinokandin direnciyle (FKS genleri) ilgisi yoktur.",
-        "E": "YANLIS — Bu bağlantı iyi belgelenmiş, tanınmış bir epidemiyolojik ilişkidir ve 'global bir kriz' olarak nitelendirilmektedir."
+        "E": "YANLIS — Bu bağlantı iyi belgelenmiştir: tarımsal fungisit maruziyetiyle ilişkili çoklu dirençli A. fumigatus izolatları bildirilmiş, Hollanda'da direnç %25'in üzerine çıkmıştır."
       },
       "etiketler": [
         "cyp51A Mutasyonu",
@@ -152,24 +172,29 @@
         "Aspergillus fumigatus"
       ],
       "zorluk": "zor",
-      "kaynak": "Verweij et al. Lancet Infect Dis 2016; Chowdhary et al. PLoS Pathog 2013"
+      "kaynak": "UpToDate, Treatment and prevention of invasive aspergillosis (erisim 23 Haziran 2026); Current Antifungals and the Developing Pipeline. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000017)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "UpToDate, Treatment and prevention of invasive aspergillosis (erisim 23 Haziran 2026); Current Antifungals and the Developing Pipeline. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000017); Fungal infections (ClinicalKey kitap bolumu, erisim 2026) — 'Fluconazole lacks activity against molds'",
+        "yontem": "Direnç mekanizmasının çevresel kaynaklı olduğu iddiası iki kayıttan doğrulandı (tarımsal azol fungisit baskısı, TR34/L98H ve TR46/Y121F/T289A, ERG11 aşırı ifadesi). Ancak soru KÖKÜ hatalıydı: 'Flukonazol dirençli bir A. fumigatus izolatı' deniyordu; kayıt açıkça 'Fluconazole lacks activity against molds' diyor, yani A. fumigatus flukonazole zaten doğal dirençlidir ve TR34/L98H pan-azol direnci üzerinden anlam kazanır. Kök 'Vorikonazol dirençli' olarak düzeltildi ve bu ayrım açıklamaya yazıldı. Ayrıca belgesiz 'global sağlık krizi' nitelemesi, kaydın kendi ölçülmüş sayılarıyla değiştirildi: Hollanda/batı Avrupa'da %25'in üzerinde direnç, TR34/L98H klonu 2012-2016'da yıllık %7. Kayıtta bulunmayan Verweij 2016 ve Chowdhary 2013 künyeleri okunan kayıtlarla değiştirildi."
+      }
     },
     {
       "id": "s6",
       "metin": "FKS mutasyonuna bağlı ekinokandine dirençli bir Candida suşuyla enfekte olan hasta, standart ekinokandin tedavisine yanıt vermiyor.\n\nBu hastada, aynı hedef enzimi (glukan sentaz) inhibe etmesine rağmen farklı bağlanma bölgesi sayesinde etkinlik gösterebilecek yeni nesil ajan hangisidir?",
       "secenekler": {
-        "A": "İbrexafungerp; triterpenoid sınıfı, oral formu bulunan bir ajandır. Ekinokandinlerle aynı enzimi (glukan sentaz) inhibe etse de bağlanma yeri farklıdır, bu nedenle FKS mutasyonlu ekinokandine dirençli Candida suşlarına ve C. auris'e karşı aktiftir.",
+        "A": "İbrexafungerp; enfumafungin türevi triterpenoid sınıfı, oral formu bulunan bir ajandır. Glukan sentazı ekinokandinlerle aynı enzim üzerinden inhibe eder, ancak bağlanma bölgesi ekinokandinlerinkiyle yalnızca KISMEN örtüştüğü için FKS mutasyonlu ekinokandine dirençli Candida suşlarının birçoğuna ve C. auris'e karşı etkinliğini korur.",
         "B": "Rezafungin; klasik bir ekinokandin olduğundan FKS mutasyonlu suşlara karşı da etkisizdir, farklı bağlanma yeri yoktur.",
         "C": "Olorofim; glukan sentazı hedef alır ve FKS mutasyonlu suşlara etkilidir.",
         "D": "Fosmanogepix, FKS mutasyonlu suşlara karşı glukan sentaz üzerinden etki gösteren bir diğer ekinokandin türevidir.",
         "E": "Oteseconazole, glukan sentaz inhibitörü olup FKS mutasyonlu suşlara özel etkinlik gösterir."
       },
       "dogru": "A",
-      "aciklama_kisa": "İbrexafungerp, triterpenoid sınıfı oral bir ajan olup glukan sentazı FARKLI bir bağlanma bölgesinden inhibe eder — bu sayede FKS mutasyonlu ekinokandine dirençli suşlara ve C. auris'e karşı aktiftir.",
-      "aciklama_detay": "İbrexafungerp, triterpenoid sınıfı, oral formu bulunan yeni bir antifungal ajandır. Ekinokandinlerle aynı enzimi (Glukan sentaz) inhibe etse de bağlanma yeri farklıdır. Bu farklı bağlanma bölgesi, FKS1/FKS2 genlerindeki 'hot spot' mutasyonlarının (klasik ekinokandin direncinin moleküler temeli) ibrexafungerp'in etkinliğini bozmaması anlamına gelir — çünkü mutasyon klasik ekinokandin bağlanma bölgesini etkilerken, ibrexafungerp farklı bir konformasyonel etkileşimle enzimi inhibe eder. Bu nedenle ibrexafungerp, FKS mutasyonlu ekinokandine dirençli Candida suşlarına ve ayrıca doğal olarak azol/ekinokandin çoklu direnç gösterebilen C. auris'e karşı aktiftir — bu, dirençli enfeksiyonların yönetiminde önemli bir terapötik boşluğu doldurur.",
+      "aciklama_kisa": "İbrexafungerp, enfumafungin türevi triterpenoid sınıfı oral bir ajandır; glukan sentazdaki bağlanma bölgesi ekinokandinlerinkiyle KISMEN örtüştüğü için FKS mutasyonlu suşların birçoğuna (36 izolatın %75'i) ve C. auris'e karşı etkinliğini korur — tam çapraz direnç yoktur, ama bazı FKS mutasyonları onun MİK'ini de yükseltir.",
+      "aciklama_detay": "İbrexafungerp, doğal ürün enfumafungin (bir terpenoid) türevi, yarı sentetik, ilk sınıf temsilcisi bir glukan sentaz inhibitörüdür; ekinokandinlerden YAPISAL olarak farklıdır ve oral biyoyararlanımı oral kullanıma izin verir (FDA onayı vulvovajinal kandidiyazis için; IV formu henüz klinik kullanımda değil). Mekanizması ekinokandinlere benzer — 1,3-beta-D-glukan sentazın nonkompetitif inhibisyonu — ama kayıtların vurguladığı asıl nokta şudur: ibrexafungerp'in bağlanma bölgesi ekinokandinlerinkiyle YALNIZCA KISMEN ÖRTÜŞÜR. Bunun iki yönlü sonucu vardır. Olumlu yönü: FKS1/FKS2 'hot spot' mutasyonu taşıyan ekinokandine dirençli suşların birçoğunda etkinlik korunur; Pfaller ve arkadaşlarının FKS mutasyonlu 36 Candida izolatında yaptığı çalışmada izolatların %83,3'ü bir ya da daha fazla ekinokandine karşı yabanıl tip dışı iken %75'i ibrexafungerp'e duyarlı kalmıştır. Olumsuz yönü: hedef örtüşmesi nedeniyle bazı mutasyonlar HER İKİ ilacın MİK'ini birden yükseltir; örneğin C. glabrata'da FKS2 Phe659del ibrexafungerp MİK50'sini 121 kattan fazla, mikafungin MİK50'sini 44 kat artırır (C. albicans'ta FKS1 HS1 F641S, C. glabrata'da FKS2 HS1 F658del/F659S/F659del, E655A ve W715L de bildirilmiştir). Yani 'FKS mutasyonu ibrexafungerp'i hiç etkilemez' demek yanlıştır; doğru ifade sınırlı çapraz dirençtir. Spektrum olarak ibrexafungerp Candida türlerine (C. auris dahil) ve azol-duyarlı/dirençli Aspergillus'a etkilidir, Mucorales ve Fusarium'a etkisizdir; oral formu ekinokandin sonrası basamak-inme tedavisi için uygundur ve mikafunginkine benzer antibiyofilm etkinliği vardır.",
       "secenekAciklamalari": {
-        "A": "DOGRU — İbrexafungerp farklı bağlanma bölgesiyle FKS mutasyonlu suşlara ve C. auris'e etkilidir.",
-        "B": "YANLIS — Rezafungin klasik bir ekinokandindir ve FKS mutasyonlarından ETKİLENİR (aynı bağlanma bölgesi); farklı bağlanma yeri özelliği ibrexafungerp'e aittir.",
+        "A": "DOGRU — Kısmen örtüşen bağlanma bölgesi sayesinde FKS mutasyonlu suşların birçoğunda (%75) ve C. auris'te etkinlik korunur.",
+        "B": "YANLIS — Rezafungin klasik bir ekinokandindir ve FKS mutasyonlarından tam olarak ETKİLENİR; kısmen farklı bağlanma bölgesi özelliği ibrexafungerp'e aittir.",
         "C": "YANLIS — Olorofim, glukan sentazı değil, dihidroorotat dehidrogenazı (primidin sentezi) hedefler; farklı bir mekanizmadır ve mayalara/Mukorales'e etkisizdir.",
         "D": "YANLIS — Fosmanogepix bir ekinokandin türevi değildir; Gwt1 enzimini (GPI ankor biyosentezi) hedefler, glukan sentazla ilgisi yoktur.",
         "E": "YANLIS — Oteseconazole bir tetrazol/azol sınıfı ajandır ve ergosterol biyosentezini (glukan sentaz değil) inhibe eder."
@@ -182,27 +207,32 @@
         "Triterpenoid"
       ],
       "zorluk": "orta",
-      "kaynak": "Wring et al. Antimicrob Agents Chemother 2019; Ghannoum et al. Antimicrob Agents Chemother 2020"
+      "kaynak": "Antifungal Drugs: Echinocandins and Other Beta-D-Glucan Inhibitors. ClinicalKey kitap bolumu (B9780323934992000426), erisim 2026; Zubovskaia A, Vazquez JA. The Upcoming Antifungal Drugs in Clinical Development for the Treatment of Invasive Candidiasis. Infect Drug Resist 2026;19; Friedman DZP, Schwartz IS. Emerging Diagnostics and Therapeutics for Invasive Fungal Infections. Infect Dis Clin North Am 2023;37(3):593-616",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Antifungal Drugs: Echinocandins and Other Beta-D-Glucan Inhibitors. ClinicalKey kitap bolumu (B9780323934992000426), erisim 2026; Zubovskaia A, Vazquez JA. The Upcoming Antifungal Drugs in Clinical Development for the Treatment of Invasive Candidiasis. Infect Drug Resist 2026;19; Friedman DZP, Schwartz IS. Emerging Diagnostics and Therapeutics for Invasive Fungal Infections. Infect Dis Clin North Am 2023;37(3):593-616",
+        "yontem": "Soru ibrexafungerp'in bağlanma yerinin 'FARKLI' olduğunu ve FKS mutasyonunun etkinliğini 'bozmadığını' söylüyordu; üç kayıt da bunu düzeltiyor. ClinicalKey ekinokandin bölümü 'ibrexafungerp binding site only partially overlaps with that of the echinocandins' ve 'point mutations in Candida FKS genes CAN confer ibrexafungerp and echinocandin resistance, but the drug retains activity against SOME echinocandin-resistant mutant strains' diyor. Infect Drug Resist 2026 derlemesi sayıları veriyor: Pfaller serisinde FKS mutasyonlu 36 izolatın %75'i ibrexafungerp'e duyarlı; buna karşılık C. glabrata FKS2 Phe659del ibrexafungerp MİK50'sini 121 kattan fazla yükseltiyor. Şık metni, kısa ve detay açıklama 'kısmen örtüşen bağlanma bölgesi + sınırlı çapraz direnç' olarak yeniden yazıldı; doğru harf (A) değişmedi. Kayıtta bulunmayan Wring 2019 ve Ghannoum 2020 künyeleri okunan kayıtlarla değiştirildi."
+      }
     },
     {
       "id": "s7",
       "metin": "Kandidemi sonrası protez kalp kapağı olan bir hastada Candida endokarditi gelişiyor.\n\nBu hastanın tedavi yönetiminde en kritik, tek başına antifungal tedaviyle telafi edilemeyecek adım ve tedavi süresi hakkında en doğru yaklaşım hangisidir?",
       "secenekler": {
         "A": "Yalnızca uzun süreli yüksek doz antifungal tedavi yeterlidir, cerrahi girişime gerek yoktur.",
-        "B": "İnfekte kapağın cerrahi rezeksiyonu (değişimi) mutlaka gereklidir; antifungal olarak yüksek doz ekinokandin veya L-AmB ± Flusitozin ile başlanmalı, kültür negatifliği sonrası duyarlıysa yüksek doz oral flukonazole geçilerek protez kapak varlığında ÖMÜR BOYU supresif tedavi verilmelidir.",
+        "B": "İnfekte kapağın cerrahi rezeksiyonu (kapak değişimi) antifungal tedaviyle birlikte önerilir; antifungal olarak lipozomal amfoterisin B (3-5 mg/kg/gün) ± flusitozin (25 mg/kg günde dört kez) ya da yüksek doz ekinokandin (kaspofungin 150 mg/gün, mikafungin 150 mg/gün, anidulafungin 200 mg/gün) ile başlanmalı, kültür negatifliği ve kapak cerrahisi sonrası duyarlıysa oral flukonazole (400-800 mg/gün) geçilerek protez kapak varlığında ÖMÜR BOYU supresif tedavi verilmelidir.",
         "C": "Cerrahi girişim yalnızca antifungal tedaviye 6 aydan uzun yanıtsızlık durumunda düşünülmelidir.",
         "D": "Protez kapak endokarditi tedavisi tamamlandıktan sonra (6 hafta) supresif tedaviye gerek yoktur, tedavi kesilebilir.",
         "E": "Bu hastada tek başına oral flukonazol ile başlangıç tedavisi yeterlidir, IV tedaviye gerek yoktur."
       },
       "dogru": "B",
-      "aciklama_kisa": "Candida endokarditinde cerrahi rezeksiyon (kapak değişimi) ZORUNLUDUR. Protez kapak varlığında tedavi süresi ÖMÜR BOYU supresif tedaviye kadar uzayabilir (doğal kapakta 6 hafta yeterli olabilirken).",
-      "aciklama_detay": "Candida endokarditinde tedavide mutlaka infekte kapağın/cihazın veya tromboze venin cerrahi rezeksiyonu gereklidir — bu, biyofilm içindeki organizmaların antifungal penetrasyonuna dirençli olması ve embolik komplikasyon riski nedeniyle vazgeçilmez bir adımdır, yalnızca ilaç tedavisiyle telafi edilemez. Antifungal olarak yüksek doz ekinokandin (örn. kaspofungin 150 mg/gün) veya Lipozomal Amfoterisin B (L-AmB) ± Flusitozin ile başlanmalı, kültür negatifliğinden sonra duyarlı ise yüksek doz oral flukonazole geçilerek toplam 6 hafta VEYA protez kapak varsa ÖMÜR BOYU supresif tedavi verilmelidir. Protez kapaklı hastalarda, yeniden enfeksiyon riski ve kalıcı yabancı cisim varlığı nedeniyle standart 6 haftalık tedavi süresi yeterli değildir; bu hastalar kronik/ömür boyu düşük doz oral azol supresyonuna alınmalıdır.",
+      "aciklama_kisa": "Candida endokarditinde kılavuzlar antifungal tedaviye kapak değişimini eklemeyi önerir. Doğal kapakta cerrahi sonrası en az 6 hafta yeterli olabilirken, protez kapak varlığında tedavi ÖMÜR BOYU oral azol supresyonuna uzar.",
+      "aciklama_detay": "Candida endokarditinde 2016 IDSA kandidiyazis ve 2015 AHA infektif endokardit kılavuzları, hem doğal hem protez kapak tutulumunda antifungal tedavi ile kapak değişimini birlikte önerir; gerekçe biyofilm içindeki organizmaların antifungal penetrasyonuna dirençli olması ve embolik komplikasyon riskidir. Kaynak içi fark: aynı kayıt, cerrahi ile tıbbi tedavi arasında mortalite farkı göstermeyen serileri de aktarıyor — 1965-1995 derlemesinde mortalite yalnız antifungal alanlarda %59, kombine tedavide %42 iken, 2000-2010 arasındaki 70 vakalık ICE serisinde hastane içi mortalite %38'e karşı %34, bir yıllık mortalite %66'ya karşı %62 bulunmuş; Fransız-İspanyol serisinde de fark yok (yazarlar en ağır hastaların cerrahiye alınamayacak kadar kırılgan sayıldığını belirtiyor). Yani cerrahi önerilir, ama 'tek başına antifungalle mortalite aynıdır' diyen veriler de kayıttadır. Başlangıç antifungali: lipozomal amfoterisin B 3-5 mg/kg/gün IV (gerekirse flusitozin 25 mg/kg günde dört kez eklenerek; serum düzeyi izlenip tepe değer 75 mcg/mL altında tutulmalı) ya da artırılmış dozda ekinokandin (kaspofungin 150 mg, mikafungin 150 mg, anidulafungin 200 mg/gün) — ekinokandinler sistemik antifungaller arasında biyofilme gömülü Candida'ya etkili olmalarıyla ayrılır. Basamak-inme: klinik olarak stabil, kanı temizlenmiş ve duyarlı izolatı olan hastada cerrahiden sonra oral azole geçilir (flukonazole duyarlıysa 400-800 mg/gün; değilse vorikonazol 200-300 mg günde iki kez ya da gecikmeli salımlı posakonazol 300 mg/gün) ve cerrahiden sonra EN AZ altı hafta sürdürülür; perivalvüler apse gibi komplikasyonu olanlarda yüksek nüks oranı nedeniyle birçok klinisyen süreyi uzatır. Cerrahi uygulanamayan hastalarda ve PROTEZ KAPAK endokarditinde başlangıç tedavisinin ardından oral azolle ömür boyu supresyon önerilir.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Cerrahi rezeksiyon MUTLAKA gereklidir; yalnızca antifungal tedavi biyofilm/protez varlığında yetersiz kalır.",
-        "B": "DOGRU — Cerrahi rezeksiyon zorunlu + protez kapakta ömür boyu supresif tedavi.",
-        "C": "YANLIS — Cerrahi, tedaviye yanıtsızlık beklenmeden, tanı konulduğunda erken planlanmalıdır; 6 ay bekleme yaklaşımı yanlış ve tehlikelidir.",
+        "A": "YANLIS — Kılavuzlar antifungal tedaviye kapak değişimini eklemeyi önerir; biyofilm ve protez varlığında yalnız ilaç tedavisi yetersiz kabul edilir.",
+        "B": "DOGRU — Antifungal + kapak değişimi önerilir; protez kapakta ömür boyu supresif tedavi gerekir.",
+        "C": "YANLIS — Cerrahi, tanı konulduğunda planlanır; tedaviye yanıtsızlık için altı ay beklemek kayıtlarda hiçbir karşılığı olmayan, tehlikeli bir yaklaşımdır.",
         "D": "YANLIS — Protez kapak varlığında tedavi 6 haftayla sınırlı değildir; ÖMÜR BOYU supresif tedavi gerekir.",
-        "E": "YANLIS — Başlangıç tedavisi IV (yüksek doz ekinokandin veya L-AmB ± Flusitozin) olmalıdır; oral flukonazole geçiş yalnızca kültür negatifliği ve duyarlılık sonrası, stabilizasyon sağlandıktan sonra yapılır."
+        "E": "YANLIS — Başlangıç tedavisi IV'dür (L-AmB 3-5 mg/kg ± flusitozin ya da yüksek doz ekinokandin); oral flukonazole geçiş ancak kültür negatifliği, kapak cerrahisi ve duyarlılık sonrası yapılır."
       },
       "etiketler": [
         "Candida Endokarditi",
@@ -212,7 +242,12 @@
         "Kaspofungin"
       ],
       "zorluk": "orta",
-      "kaynak": "Pappas et al. Clin Infect Dis 2016 (IDSA Candidiasis Guideline)"
+      "kaynak": "UpToDate, Candida endocarditis and suppurative thrombophlebitis (erisim 23 Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "UpToDate, Candida endocarditis and suppurative thrombophlebitis (erisim 23 Haziran 2026)",
+        "yontem": "Tedavi iskeleti kayıttan birebir doğrulandı: kapak değişimi + L-AmB 3-5 mg/kg ± flusitozin 25 mg/kg qid ya da yüksek doz ekinokandin (kaspofungin 150, mikafungin 150, anidulafungin 200 mg), ardından duyarlıysa oral azole geçiş ve protez kapakta ömür boyu supresyon. İki düzeltme yapıldı. Birincisi: soru cerrahiyi 'MUTLAKA gereklidir, vazgeçilmezdir' diye sunuyordu; kayıt 'öneriyoruz' diyor ve hemen ardından mortalite farkı göstermeyen serileri aktarıyor (ICE 70 vaka: hastane içi %38'e karşı %34). Bu kaynak içi fark açıklamaya adıyla yazıldı. İkincisi: basamak-inme dozu kayıttan eklendi (flukonazol 400-800 mg/gün) ve sürenin 'cerrahiden SONRA en az altı hafta' olduğu belirtildi. Doğru harf (B) değişmedi."
+      }
     },
     {
       "id": "s8",
@@ -220,18 +255,18 @@
       "secenekler": {
         "A": "Ekinokandinler Candida menenjitinde ilk seçenektir, bu yaklaşım tamamen doğrudur.",
         "B": "Bu hastada tek başına yüksek doz oral flukonazol ile başlangıç tedavisi yeterlidir.",
-        "C": "Ekinokandinlerin makromoleküler yapıları nedeniyle BOS penetrasyonları zayıftır ve Candida menenjitinde KULLANILMAMALIDIR; primer tedavi L-AmB (3-5 mg/kg) + Flusitozin (25 mg/kg qid) kombinasyonu ile yapılmalı, ardından stabil hastalarda flukonazole geçilmelidir.",
+        "C": "Ekinokandinler BOS'ta Candida menenjitini tedavi edecek yeterli konsantrasyona ulaşmaz ve Candida menenjitinde KULLANILMAMALIDIR; primer tedavi lipozomal amfoterisin B (5 mg/kg/gün) ± flusitozin (25 mg/kg günde dört kez) ile yapılmalı, yanıt alındıktan sonra flukonazole (400-800 mg/gün) geçilmelidir.",
         "D": "Ekinokandinlerin BOS penetrasyonu mükemmeldir, ancak Candida menenjitinde etkisiz olmalarının nedeni farklı bir mekanizmadır.",
         "E": "Vorikonazol, Candida menenjitinde altın standart ilk basamak tedavidir."
       },
       "dogru": "C",
-      "aciklama_kisa": "Ekinokandinler makromoleküler yapıları nedeniyle BOS'a zayıf penetre olur ve Candida menenjitinde kullanılmamalıdır. Doğru rejim: L-AmB (3-5 mg/kg) + Flusitozin (25 mg/kg qid), stabilizasyon sonrası flukonazole geçiş.",
-      "aciklama_detay": "Candida menenjitinde, ekinokandinlerin makromoleküler yapıları nedeniyle BOS penetrasyonları zayıftır ve kullanılmamalıdır. Ekinokandinler büyük, lipofilik olmayan moleküllerdir ve kan-beyin bariyerini/kan-BOS bariyerini etkin şekilde geçemezler; bu nedenle sistemik olarak etkili olsalar da SSS enfeksiyonlarında terapötik BOS konsantrasyonlarına ulaşamazlar. Primer tedavi L-AmB (3-5 mg/kg) + Flusitozin (25 mg/kg qid) kombinasyonu ile yapılmalı, ardından stabil hastalarda flukonazole geçilmelidir. Bu kombinasyon (Amfoterisin B'nin fungisidal etkisi + Flusitozin'in BOS'a iyi penetrasyonu ve sinerjistik etkisi), SSS Candida enfeksiyonlarının standart indüksiyon tedavisidir — bu prensip, kriptokoksik menenjitteki klasik L-AmB+Flusitozin indüksiyonuna da benzerdir.",
+      "aciklama_kisa": "Ekinokandinler BOS'ta yeterli konsantrasyona ulaşmaz ve Candida menenjitinde kullanılmamalıdır. Kayıttaki rejim: L-AmB 5 mg/kg/gün ± flusitozin 25 mg/kg günde dört kez, yanıt sonrası flukonazol 400-800 mg/gün.",
+      "aciklama_detay": "Kaspofungin ve diğer ekinokandinler Candida menenjitini tedavi edecek yeterli BOS konsantrasyonlarına ulaşmaz; kayıt bunu net bir cümleyle söylüyor ve 'ekinokandinler SSS kandidiyazisinde kullanılmamalıdır' diyor. Destekleyici gözlem: Candida endokarditi nedeniyle kaspofungin alan bir hastada tedavi altında yeni serebral apseler geliştiği bildirilmiştir. Anidulafungin ve mikafunginle yapılan deneysel hayvan çalışmalarında SSS Candida enfeksiyonunda etkinlik gösterilmiştir, ancak kullanılan dozlar insanda önerilenlerin çok üzerindedir. Molekül büyüklüğü bu sınırlılığın bilinen açıklamasıdır — ekinokandinler 1200 g/mol üzerinde moleküllerdir ve kayıtlardaki penetrasyon tablosunda hepsinin BOS penetrasyonu düşük (+/-) olarak işaretlenmiştir. Yetişkinde önerilen rejim: lipozomal amfoterisin B 5 mg/kg IV günde bir, gerekirse flusitozin 25 mg/kg oral günde dört kez eklenerek birkaç hafta; yanıt alındıktan ve BOS profili düzeldikten sonra flukonazole duyarlı suşta oral flukonazol 400-800 mg (6-12 mg/kg) günde bir ile basamak-inme yapılır. Tedavi; tüm belirti ve bulgular, BOS anormallikleri ve radyolojik bulgular düzelene dek sürer (haftalar-aylar alabilir) ve enfekte intraventriküler cihazlar daima çıkarılır. Aynı mantık kriptokoksik menenjitteki klasik L-AmB + flusitozin indüksiyonuna benzer: amfoterisinin fungisidal etkisi, flusitozinin iyi BOS penetrasyonu ile birleşir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Ekinokandinler tam tersine BOS penetrasyonu zayıf olduğundan Candida menenjitinde KULLANILMAMALIDIR.",
-        "B": "YANLIS — Başlangıç tedavisi tek başına flukonazol değil, L-AmB+Flusitozin kombinasyon indüksiyonudur; flukonazole geçiş yalnızca stabilizasyon SONRASI yapılır.",
-        "C": "DOGRU — Ekinokandin BOS penetrasyonu zayıf → kullanılmaz; doğru rejim L-AmB+Flusitozin, sonra flukonazol.",
-        "D": "YANLIS — Ekinokandinlerin BOS penetrasyonu ZAYIFTIR (mükemmel değil); etkisizliklerinin nedeni tam olarak bu zayıf penetrasyondur.",
+        "B": "YANLIS — Başlangıç tedavisi tek başına flukonazol değil, L-AmB (5 mg/kg) ± flusitozin indüksiyonudur; flukonazole geçiş yalnızca yanıt SONRASI yapılır.",
+        "C": "DOGRU — Ekinokandin BOS'ta yeterli konsantrasyona ulaşmaz, kullanılmaz; doğru rejim L-AmB 5 mg/kg ± flusitozin, sonra flukonazol.",
+        "D": "YANLIS — Ekinokandinlerin BOS penetrasyonu DÜŞÜKTÜR (mükemmel değil); etkisizliklerinin nedeni tam olarak budur.",
         "E": "YANLIS — Altın standart ilk basamak L-AmB+Flusitozin kombinasyonudur, vorikonazol değil (vorikonazol Candida menenjitinde birincil tedavi olarak tanımlanmamıştır)."
       },
       "etiketler": [
@@ -242,7 +277,12 @@
         "SSS Fungal Enfeksiyon"
       ],
       "zorluk": "orta",
-      "kaynak": "Pappas et al. Clin Infect Dis 2016 (IDSA Candidiasis Guideline)"
+      "kaynak": "UpToDate, Candida infections of the central nervous system, Topic 2453 Version 29.0 (erisim 23 Haziran 2026); Current Antifungals and the Developing Pipeline. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000017)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "UpToDate, Candida infections of the central nervous system, Topic 2453 Version 29.0 (erisim 23 Haziran 2026); Current Antifungals and the Developing Pipeline. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000017)",
+        "yontem": "Ekinokandinlerin Candida menenjitinde kullanılmaması kayıttan birebir doğrulandı ('do not achieve adequate CSF concentrations', 'should not be used for CNS candidiasis'), destekleyici vaka bildirimi ve hayvan çalışması ayrıntısı eklendi. DOZ DÜZELTİLDİ: soru L-AmB'yi '3-5 mg/kg' diye veriyordu; bu endokardit dozudur. SSS kandidiyazisinde kaydın hem metni hem Tablo 1'i 5 mg/kg IV günde bir diyor. Basamak-inme dozu da kayıttan eklendi (flukonazol 400-800 mg). 'Makromoleküler yapı' ifadesi, kaydın kendi ifadesine ('yeterli BOS konsantrasyonuna ulaşmaz') çevrildi ve molekül ağırlığı/penetrasyon tablosu ikinci kayıttan desteklendi. Doğru harf (C) değişmedi."
+      }
     },
     {
       "id": "s9",
@@ -251,17 +291,17 @@
         "A": "İnvaziv aspergilloz; Aspergillus türleri kan kültüründe sıklıkla ürer ve tedavide ekinokandin monoterapisi yeterlidir.",
         "B": "Kandidemi ile ilişkili deri lezyonları; tedavi flukonazol monoterapisi ile yapılmalıdır.",
         "C": "Mukormikoz; bu hastalık grubunda kan kültürü pozitifliği tipiktir ve tedavide ekinokandin ilk seçenektir.",
-        "D": "İnvaziv fusariosis; Fusarium türleri in vivo sporülasyon yapabildikleri için kan kültürlerinde üreyebilir (çoğu küften farklı olarak). Karakteristik anjiyoinvaziv deri lezyonlarıyla uyumludur. Primer tedavide yüksek doz L-AmB (5 mg/kg) önerilir; ekinokandinlerin bu mantarlara karşı etkinliği YOKTUR.",
+        "D": "İnvaziv fusariosis; Fusarium türleri dokuda ve kanda sporülasyon yapabildikleri için kan kültürlerinde üreyebilir (çoğu küften farklı olarak). Karakteristik anjiyoinvaziv deri lezyonlarıyla uyumludur. Çok sayıda deri lezyonu olan ya da kritik hastada başlangıç tedavisi lipid formülasyonlu amfoterisin B ile vorikonazol KOMBİNASYONUDUR; ekinokandinlerin bu mantarlara karşı etkinliği yoktur.",
         "E": "Bu bulgular bakteriyel ektima gangrenozumla uyumludur, antifungal tedaviye gerek yoktur."
       },
       "dogru": "D",
-      "aciklama_kisa": "Fusarium, anjiyoinvaziv, santrali nekrotik deri lezyonları yapar VE in vivo sporülasyon yeteneği sayesinde (çoğu küften farklı olarak) kan kültüründe üreyebilir. Primer tedavi yüksek doz L-AmB; ekinokandinler ETKİSİZDİR.",
-      "aciklama_detay": "İnvaziv Fusariosis, özellikle ciddi nötropenik hastalarda veya T hücre yetmezliğinde, invaziv anjiyoinvazyon yapan, deride çok sayıda eritematöz, ağrılı ve santrali nekrotik papül/nodüller ile karakterize ölümcül bir enfeksiyondur. Fusarium türleri in vivo sporülasyon yapabildikleri için kan kültürlerinde üreyebilirler — bu, Fusarium'u diğer çoğu invaziv küf enfeksiyonundan (örn. Aspergillus, Mukorales, ki bunlar tipik olarak kan kültüründe ÜREMEZ) ayıran önemli ve sıkça vurgulanan bir mikrobiyolojik özelliktir. Primer tedavide L-AmB (5 mg/kg) yüksek dozda önerilir. Çok ağır vakalarda veya monoterapiye yanıtsızlıkta L-AmB + Vorikonazol kombinasyonuna başvurulur. Cerrahi debridman ve konak immünitesinin sağlanması (G-CSF/GM-CSF, immünsüpresyonun azaltılması) hayatta kalım için kritiktir. Ekinokandinlerin bu mantarlara karşı etkinliği yoktur — bu nedenle ekinokandin monoterapisi bu tabloda kesinlikle yanlış bir seçimdir.",
+      "aciklama_kisa": "Fusarium, anjiyoinvaziv, santrali nekrotik deri lezyonları yapar VE dokuda/kanda sporülasyon yeteneği sayesinde (çoğu küften farklı olarak) kan kültüründe üreyebilir. Çok sayıda deri lezyonu olan bağışıklığı baskılı hastada başlangıç tedavisi lipid AmB + vorikonazol kombinasyonudur; ekinokandinler ETKİSİZDİR.",
+      "aciklama_detay": "İnvaziv fusariosis, özellikle ağır nötropenik hastalarda ya da T hücre yetmezliğinde görülen, anjiyoinvaziv, deride çok sayıda eritematöz, ağrılı ve santrali nekrotik papül/nodülle seyreden ölümcül bir enfeksiyondur. Mikrobiyolojik imzası şudur: Fusarium türleri dokuda ve kanda sporülasyon yapabildikleri için yaygın fusariosiste kan kültürü pozitifliği SIKTIR ve aerop şişelerde fungemi sırasında 1-4 günde ürerler — Aspergillus ve Mukorales tipik olarak kan kültüründe üremez. Dokuda hem hif hem maya benzeri yapıların birlikte görülmesi fusariosis için oldukça yol göstericidir. Tedavi: kayıt, bağışıklığı baskılanmış ve KRİTİK HASTA ya da ÇOK SAYIDA DERİ LEZYONU olanlarda — yani bu vakadaki tabloda — başlangıç tedavisi olarak lipid formülasyonlu amfoterisin B ile IV vorikonazol KOMBİNASYONUNU öneriyor (monoterapi yerine); diğer hastalarda lipid formülasyonlu amfoterisin B monoterapisi önerilir. Amfoterisin dozu 3-5 mg/kg/gündür; böbrek işlevi normal olanlarda ve SSS tutulumunda 5 mg/kg kullanılır. İyileşen hastada (klinik stabil, ateşsiz, bulgular ve görüntüleme düzeliyor) tipik olarak en az bir haftalık başlangıç rejiminden sonra vorikonazol monoterapisine geçilir. Monoterapi alan hastada iki-üç gün sonra yeni lezyon çıkar ya da kan kültürü pozitif kalırsa ikinci bir ajan eklenir. Bağışıklığın onarılması sonucu belirleyen asıl etkendir: immünsüpresyon azaltılır, ANC 100'ün altında ve 10 günden uzun süren derin nötropenide G-CSF/GM-CSF ile birlikte (varsa) granülosit transfüzyonu verilir. Lokal invaziv hastalıkta erken cerrahi rezeksiyon, yaygın hastalıkta vaka bazında değerlendirme yapılır; tüm invaziv olgularda enfekte kateter ve yabancı cisimler çıkarılır. Ekinokandinlerin Fusarium'a etkinliği yoktur.",
       "secenekAciklamalari": {
         "A": "YANLIS — Aspergillus türleri TİPİK OLARAK kan kültüründe ÜREMEZ; bu bulgu Fusarium'a özgü bir ayırıcı özelliktir. Ayrıca ekinokandin monoterapisi Aspergillus'ta da tek başına yeterli değildir.",
         "B": "YANLIS — Bu klinik tablo (anjiyoinvaziv nekrotik lezyonlar + küf üremesi) kandidemiyle değil, invaziv küf enfeksiyonuyla (Fusarium) uyumludur.",
         "C": "YANLIS — Mukormikoz'da da kan kültürü pozitifliği TİPİK DEĞİLDİR; ayrıca ekinokandinler Mukorales'e de etkisizdir, ilk seçenek olamaz.",
-        "D": "DOGRU — Fusarium: anjiyoinvaziv nekrotik deri lezyonları + kan kültüründe üreme (sporülasyon) + L-AmB tedavisi, ekinokandin etkisiz.",
+        "D": "DOGRU — Fusarium: anjiyoinvaziv nekrotik deri lezyonları + sporülasyon sayesinde kan kültüründe üreme + lipid AmB ile vorikonazol kombinasyonu; ekinokandin etkisiz.",
         "E": "YANLIS — Bu bulgular ciddi bir fırsatçı fungal enfeksiyonla (Fusarium) uyumludur ve acil antifungal tedavi gerektirir, bakteriyel bir tanı ile açıklanamaz."
       },
       "etiketler": [
@@ -272,7 +312,12 @@
         "Nötropenik Hasta"
       ],
       "zorluk": "zor",
-      "kaynak": "Nucci & Anaissie Clin Microbiol Rev 2007; Pfaller & Diekema Clin Infect Dis 2007"
+      "kaynak": "UpToDate, Treatment and prevention of Fusarium infection (erisim 23 Haziran 2026); Diagnosis and Prevention of Invasive Fungal Infections in the Immunocompromised Host. Chest 2024 (ClinicalKey, S0012369224051407)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "UpToDate, Treatment and prevention of Fusarium infection (erisim 23 Haziran 2026); Diagnosis and Prevention of Invasive Fungal Infections in the Immunocompromised Host. Chest 2024 (ClinicalKey, S0012369224051407)",
+        "yontem": "Sporülasyon-kan kültürü bağlantısı Chest 2024 kaydından birebir doğrulandı ('disseminated fusariosis is associated with a high frequency of positive blood cultures secondary to the ability of the organism to sporulate in vivo', aerop şişede 1-4 gün). TEDAVİ SIRASI DÜZELTİLDİ: soru 'primer tedavi L-AmB monoterapisi, kombinasyon yalnız çok ağır vakada' diyordu; UpToDate kaydı tam da bu vakanın tanımı için (bağışıklığı baskılı + çok sayıda deri lezyonu ya da kritik hastalık) BAŞLANGIÇ tedavisi olarak lipid AmB + IV vorikonazol kombinasyonunu öneriyor, monoterapiyi diğer hastalara bırakıyor. Doz da düzeltildi: kayıt 3-5 mg/kg, böbrek işlevi normalse ya da SSS tutulumunda 5 mg/kg diyor ('yüksek doz 5 mg/kg' tek başına değil). Vorikonazol monoterapisine geçiş ölçütü ve immün onarım ayrıntısı kayıttan eklendi. Doğru harf (D) değişmedi. Kayıtta bulunmayan Nucci & Anaissie 2007 ve Pfaller & Diekema 2007 künyeleri okunan kayıtlarla değiştirildi."
+      }
     },
     {
       "id": "s10",
@@ -281,18 +326,18 @@
         "A": "Akciğer transplant alıcıları diğer SOT gruplarıyla aynı İFE riskini taşır, özel bir profilaksi stratejisi gerekmez.",
         "B": "Kistik fibrozis öyküsü, akciğer transplant sonrası İFE riskini AZALTAN koruyucu bir faktördür.",
         "C": "Akciğer transplant alıcılarında profilaksi için flukonazol yeterlidir, küf-etkin ajanlara gerek yoktur.",
-        "D": "İFE riski akciğer transplantında %1'in altındadır, rutin profilaksi maliyet-etkin değildir.",
-        "E": "Akciğer transplant alıcıları, hava yollarının dış ortama açık olması ve silier disfonksiyon nedeniyle İFE açısından en yüksek riskli gruptur (İFE sıklığı %3-42); kistik fibrozis, CMV enfeksiyonu veya hava yolu stentleri riski daha da artırır. Bu hastalarda vorikonazol veya izavukonazol ile üniversal veya hedeflenmiş küf profilaksisi standart uygulamadır."
+        "D": "Akciğer transplantında İFE riski ihmal edilebilir düzeydedir, rutin profilaksi maliyet-etkin değildir.",
+        "E": "Akciğer transplant alıcıları, bozuk silia işlevi, hava yolu iskemisi ve alveoler makrofaj disfonksiyonu nedeniyle bariyer savunması azaldığından İFE açısından diğer SOT alıcılarının üzerinde risk taşır; kistik fibrozis, küf kolonizasyonu, greft rejeksiyonu, CMV enfeksiyonu, hipogamaglobulinemi, primer greft disfonksiyonu ve hava yolu stenti riski daha da artırır. ABD'deki merkezlerin çoğu nakil sonrası 6 ay-1 yıl boyunca üniversal profilaksi uygular; en sık kullanılan rejim nebülize amfoterisin ± bir azoldür."
       },
       "dogru": "E",
-      "aciklama_kisa": "Akciğer transplant alıcıları hava yollarının dış ortama açık olması + silier disfonksiyon nedeniyle en yüksek riskli SOT grubudur (%3-42). Vorikonazol/izavukonazol ile küf-etkin profilaksi standarttır.",
-      "aciklama_detay": "Solid Organ Transplantasyonu (SOT) alıcıları arasında özellikle akciğer transplant alıcıları, hava yollarının dış ortama açık olması ve silier disfonksiyon nedeniyle İFE açısından en yüksek riskli gruptur (İFE sıklığı %3-42). Bu yüksek risk, akciğer greftinin sürekli olarak inhale edilen fungal sporlara (özellikle Aspergillus) doğrudan maruz kalması ve nakil sonrası bozulmuş mukosiliyer klirens mekanizmasının bu sporların etkin şekilde temizlenmesini engellemesinden kaynaklanır — diğer solid organ transplantlarında (böbrek, karaciğer gibi) greft dokusu doğrudan çevresel patojenlere bu şekilde maruz kalmaz. Kistik fibrozis, CMV enfeksiyonu veya hava yolu stentleri bu riski daha da artırır (kistik fibrozis hastalarında zaten bozulmuş mukosiliyer klirens ve kronik hava yolu kolonizasyonu mevcuttur). Bu nedenle akciğer transplant alıcılarında vorikonazol veya izavukonazol ile üniversal (tüm hastalara) veya hedeflenmiş (yüksek riskli alt gruplara) küf profilaksisi standart uygulamadır.",
+      "aciklama_kisa": "Akciğer transplant alıcılarında bariyer savunması bozuk silia, hava yolu iskemisi ve alveoler makrofaj disfonksiyonu nedeniyle azalmıştır; risk diğer SOT alıcılarının üzerindedir. ABD merkezlerinin çoğu 6 ay-1 yıl üniversal profilaksi uygular, en sık nebülize amfoterisin ± azol.",
+      "aciklama_detay": "Solid organ transplantı (SOT) alıcıları kronik kortikosteroide bağlı nötrofil işlev bozukluğunun yanı sıra T hücre lenfopenisi ve sitokin baskılanması nedeniyle İFE riski taşır; risk çoğu alıcıda ilk yıl içinde en yüksektir. Akciğer alıcılarında buna ek olarak bariyer savunmasının azalması vardır: bozuk silia işlevi, hava yolu iskemisi ve alveoler makrofaj disfonksiyonu — kayıt bunun riski 'diğer SOT alıcılarının üzerine çıkardığını' söylüyor. Akciğer alıcılarında İFE için başlıca risk etmenleri kistik fibrozis (alıcıda), küf kolonizasyonu, akut ve/veya kronik greft rejeksiyonu, CMV enfeksiyonu, hipogamaglobulinemi, primer greft disfonksiyonu ve hava yolu stentlenmesidir. Sayı okurken dikkat: SOT sonrası İFE sıklığı için bildirilen %3-42 aralığı TÜM solid organ nakillerini kapsar ve nakledilen organa ve merkezin epidemiyolojisine göre değişir; aynı kayıt sıklığın en yüksek akciğer VE KARACİĞER alıcılarında, en düşük kalp ve böbrek alıcılarında olduğunu belirtir. Kaynaklar arası fark: bir kayıt akciğer alıcısını diğer SOT gruplarının üzerinde konumlandırırken, diğeri en yüksek grubu 'akciğer ve karaciğer' diye birlikte verir — ikisi de kayıtta durmaktadır. Profilaksi: merkezler kendi epidemiyolojilerine göre protokol geliştirir ve üç strateji kullanılır (üniversal: herkese; hedeflenmiş: yalnız risk etmeni olanlara; preemptif: kolonizasyon ya da biyobelirteç pozitifleşenlere). Akciğer alıcılarında ABD merkezlerinin çoğu üniversal profilaksi uygular ve en sık kullanılan rejim nakil sonrası 6 ay ile 1 yıl boyunca nebülize amfoterisin ± bir azoldür; kayıtlar ayrıca lipid formülasyonlu amfoterisin B ve yeni kuşak azolleri (vorikonazol, posakonazol, izavukonazol) seçenek olarak sayar. Azollerin kalsinörin inhibitörü ve sirolimus metabolizması üzerindeki etkisi nedeniyle doz ayarı ve düzey izlemi şarttır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Akciğer transplant alıcıları diğer SOT gruplarından (böbrek, karaciğer vb.) belirgin şekilde DAHA YÜKSEK İFE riski taşır; özel profilaksi stratejisi gereklidir.",
+        "A": "YANLIS — Akciğer alıcıları bariyer savunmasındaki ek kusurlar nedeniyle diğer SOT gruplarının üzerinde risk taşır; profilaksi stratejisi gereklidir.",
         "B": "YANLIS — Kistik fibrozis öyküsü tam tersine İFE riskini ARTIRAN bir faktördür, koruyucu değildir.",
         "C": "YANLIS — Flukonazol küf-etkin DEĞİLDİR (yalnızca maya/Candida'ya etkilidir); akciğer transplantında asıl risk küf enfeksiyonlarıdır (Aspergillus), bu nedenle küf-etkin ajanlar (vorikonazol/izavukonazol) gereklidir.",
-        "D": "YANLIS — Bildirilen İFE sıklığı %3-42 gibi belirgin yüksek bir aralıktadır, %1'in altında değildir; rutin profilaksi standart ve gerekçelidir.",
-        "E": "DOGRU — Hava yolu açıklığı + silier disfonksiyon → en yüksek risk (%3-42); vorikonazol/izavukonazol standart profilaksi."
+        "D": "YANLIS — Akciğer alıcıları SOT içinde en yüksek sıklık grubundadır (karaciğer alıcılarıyla birlikte); kayıt bu gruba genel olarak profilaksi verildiğini belirtir.",
+        "E": "DOGRU — Bozuk silia + hava yolu iskemisi + alveoler makrofaj disfonksiyonu → diğer SOT gruplarının üzerinde risk; ABD'de çoğunlukla 6 ay-1 yıl üniversal profilaksi, en sık nebülize amfoterisin ± azol."
       },
       "etiketler": [
         "Akciğer Transplantasyonu",
@@ -302,7 +347,12 @@
         "İFE Risk Faktörleri"
       ],
       "zorluk": "orta",
-      "kaynak": "Husain & Camargo Am J Transplant 2019; Pappas et al. Clin Infect Dis 2016"
+      "kaynak": "Diagnosis and Prevention of Invasive Fungal Infections in the Immunocompromised Host. Chest 2024 (ClinicalKey, S0012369224051407); UpToDate, Prophylaxis of infections in solid organ transplantation (erisim 23 Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Diagnosis and Prevention of Invasive Fungal Infections in the Immunocompromised Host. Chest 2024 (ClinicalKey, S0012369224051407); UpToDate, Prophylaxis of infections in solid organ transplantation (erisim 23 Haziran 2026)",
+        "yontem": "SAYI YANLIŞ YERE BAĞLANMIŞTI: soru 'İFE sıklığı %3-42' aralığını akciğer transplantına özgüymüş gibi veriyordu; kayıt bu aralığı TÜM solid organ nakilleri için veriyor ve en yüksek sıklığı akciğer VE KARACİĞER alıcılarında, en düşüğü kalp ve böbrekte gösteriyor. Aralık doğru kapsamına taşındı, akciğer alıcısının konumu ise ikinci kaydın ifadesiyle ('diğer SOT alıcılarının üzerinde risk') verildi ve iki kayıt arasındaki bu fark açıklamaya adıyla yazıldı. Mekanizma kaydın kendi üçlüsüyle değiştirildi: bozuk silia, hava yolu iskemisi, alveoler makrofaj disfonksiyonu. Risk etmenleri listesi (kistik fibrozis, küf kolonizasyonu, rejeksiyon, CMV, hipogamaglobulinemi, primer greft disfonksiyonu, hava yolu stenti) kayıttan birebir alındı. PROFİLAKSİ AJANI DÜZELTİLDİ: soru 'vorikonazol veya izavukonazol standarttır' diyordu; kayıt ABD merkezlerinin çoğunun 6 ay-1 yıl nebülize amfoterisin ± azol kullandığını söylüyor, azoller seçeneklerden biri. Doğru harf (E) değişmedi. Kayıtta bulunmayan Husain & Camargo 2019 künyesi okunan kayıtlarla değiştirildi."
+      }
     },
     {
       "id": "s11",
@@ -315,11 +365,11 @@
         "E": "Üremeyi kateter kolonizasyonu kabul edip antifungali hemen kesmek"
       },
       "dogru": "C",
-      "aciklama_kisa": "Komplike olmayan kandidemide klinik olarak stabil, kültürü negatifleşmiş ve flukonazole duyarlı izolatı olan hastada 5–7. günde flukonazole geçilir; göz muayenesi yapılır ve tedavi ilk negatif kültürden sonra 14 gün sürer.",
-      "aciklama_detay": "IDSA 2016 kandidiyazis kılavuzuna göre kandidemide başlangıç tedavisi ekinokandindir. Klinik olarak stabil, izlem kültürleri negatifleşmiş ve izolatı flukonazole duyarlı hastada genellikle 5–7 gün içinde flukonazole geçiş önerilir. Metastatik odak yoksa tedavi süresi, kan kültürlerinin negatifleştiği ilk günden ve semptomların düzelmesinden itibaren 14 gündür. Nötropenik olmayan hastada Candida endoftalmitini dışlamak için ilk hafta içinde dilate fundus muayenesi yapılmalıdır; endoftalmit saptanırsa süre ve ilaç seçimi değişir. Santral kateterin erken çıkarılması kaynak kontrolünün temelidir. Candida kan kültüründe asla kontaminasyon ya da kolonizasyon sayılmaz.",
+      "aciklama_kisa": "Komplike olmayan kandidemide klinik olarak stabil, izlem kültürleri negatifleşmiş ve izolatı flukonazole duyarlı hastada beş gün sonra oral flukonazole geçilir; göz muayenesi yapılır ve tedavi ilk negatif kültürden itibaren en az 14 gün sürer.",
+      "aciklama_detay": "Kandidemide başlangıç tedavisi ekinokandindir (nötropenik olmayanda ekinokandin flukonazol ve amfoterisine tercih edilir; nötropenikte öncesinde azol kullanımına bağlı direnç riski nedeniyle azol başlangıçta kullanılmaz). Kayıt basamak-inme ölçütünü şöyle veriyor: klinik olarak stabil olan, izolatı flukonazole duyarlı olan ve izlem kan kültürleri negatifleşen hastalar genel olarak BEŞ GÜN sonra oral flukonazole geçirilebilir. Metastatik odak yoksa nötropenik olmayan hastada tedavi, kan kültürlerinin negatifleştiği günden itibaren EN AZ İKİ HAFTA sürer; metastatik odağı (göz, kemik, kalp, karaciğer, dalak) olanlarda süre uzar. Kandidemili her hastada, belirtisi olmasa da endoftalmit açısından göz muayenesi yapılır; nötropenik olmayan hastada en uygun zamanlama kan kültürü pozitifliğinden sonraki yedinci gün dolayıdır (bir başka kayıt 'tanıdan sonraki ilk hafta içinde' der) — göz belirtisi varsa muayene hemen yapılır, nötropenik hastada ise koroid ve vitreus bulguları nötropeni sırasında silik kaldığı için nötrofil düzelmesine ertelenir. Kan kültürleri her gün ya da gün aşırı tekrarlanarak temizlenme gösterilir; uygun antifungal ve kateter çıkarımına rağmen günlerce pozitif kalırsa endokardit ya da apse gibi metastatik odak aranır. Nötropenik olmayan hastada santral kateter mümkün olan en kısa sürede çıkarılır; ancak yalnız kateter çıkarımı, eşlik eden antifungal tedavi olmadan kandidemi yönetimi için asla yeterli değildir. Kan kültüründe Candida üremesi kontaminasyon ya da kolonizasyon sayılmaz.",
       "secenekAciklamalari": {
         "A": "YANLIS — 6 haftalık tedavi endokardit, osteomiyelit gibi komplike tutulumlar içindir; komplike olmayan kandidemide gereksizdir.",
-        "B": "YANLIS — 7 gün yetersizdir; süre ilk negatif kültürden itibaren 14 gündür ve göz muayenesi henüz yapılmamıştır.",
+        "B": "YANLIS — 7 gün yetersizdir; süre ilk negatif kültürden itibaren en az iki haftadır ve göz muayenesi henüz yapılmamıştır.",
         "C": "DOGRU — Stabil hastada duyarlı izolatla flukonazole geçiş, dilate fundus muayenesi ve ilk negatif kültürden sonra 14 gün.",
         "D": "YANLIS — Vorikonazol ancak C. krusei ya da vorikonazole duyarlı C. glabrata gibi özel durumlarda oral geçiş seçeneğidir; flukonazole duyarlı C. albicans'ta gereksiz etkileşim ve toksisite getirir.",
         "E": "YANLIS — Kan kültüründe Candida üremesi her zaman gerçek enfeksiyon kabul edilir ve tedavi edilir."
@@ -331,7 +381,12 @@
         "Candida Endoftalmiti"
       ],
       "zorluk": "orta",
-      "kaynak": "Pappas et al. Clin Infect Dis 2016 (IDSA Candidiasis Guideline)"
+      "kaynak": "UpToDate, Management of candidemia and invasive candidiasis in adults (erisim 23 Haziran 2026); Invasive Candidiasis. ClinicalKey Clinical Overview (67-s2.0-CL024), guncelleme 23 Eylul 2024",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "UpToDate, Management of candidemia and invasive candidiasis in adults (erisim 23 Haziran 2026); Invasive Candidiasis. ClinicalKey Clinical Overview (67-s2.0-CL024), guncelleme 23 Eylul 2024",
+        "yontem": "Üç ölçüt de kayıttan doğrulandı: basamak-inme için 'klinik stabil + flukonazole duyarlı izolat + negatif izlem kültürleri' ve süre olarak BEŞ GÜN; tedavi süresi 'kan kültürlerinin negatifleşmesinden sonra en az iki hafta'; kandidemili HER hastada göz muayenesi. Soru '5-7 gün' ve 'ilk hafta içinde' diyordu: UpToDate kaydı geçiş için 'after five days', göz muayenesi için 'nötropenik olmayanda yedinci gün dolayı' diyor; ClinicalKey Invasive Candidiasis ise 'tanıdan sonraki ilk hafta içinde' diyor. İfade kaydın sayılarına çekildi, iki kayıt arasındaki bu zamanlama farkı açıklamada adıyla anıldı. Ayrıca kaydın 'yalnız kateter çıkarımı asla yeterli değildir' ve nötropenik hastada göz muayenesinin ertelenmesi ayrıntıları eklendi. Doğru harf (C) değişmedi."
+      }
     },
     {
       "id": "s12",
@@ -344,14 +399,14 @@
         "E": "İzavukonazol"
       },
       "dogru": "E",
-      "aciklama_kisa": "Olası invaziv aspergillozda birinci basamak vorikonazol ya da izavukonazoldür; QTc uzamış hastada QT'yi kısaltan ve etkileşim yükü daha az olan izavukonazol tercih edilir.",
-      "aciklama_detay": "Halo işaretli nodül ve yüksek serum galaktomannan, nakil alıcısında olası invaziv aspergillozu düşündürür. IDSA 2016 kılavuzunda birinci basamak vorikonazoldür; SECURE çalışmasında izavukonazol vorikonazole göre daha az hepatobiliyer, göz ve deri yan etkisiyle eşdeğer (non-inferior) bulunmuştur ve birinci basamak alternatif kabul edilir. Vorikonazol QT uzaması yapar; bazal QTc'si 510 ms olan ve QT uzatan başka ilaçlar kullanan hastada torsades de pointes riski belirgindir. İzavukonazol ise QT'yi kısaltır (ailesel kısa QT sendromunda kontrendikedir) ve kalsinörin inhibitörleriyle etkileşimi daha öngörülebilirdir; yine de kalsinörin inhibitörü düzeyi izlenmelidir. Ekinokandinler invaziv aspergillozda birinci basamak monoterapi olarak önerilmez; flukonazolün küflere etkisi yoktur; amfoterisin B deoksikolat nefrotoksisitesi nedeniyle lipid formülasyonlarının gerisinde kalır.",
+      "aciklama_kisa": "Olası invaziv aspergillozda kayıt vorikonazolü tercih eder, izavukonazol ve posakonazolü yeğlenen alternatifler sayar; QTc'si uzamış hastada kayıt açıkça izavukonazolü tercih eder — izavukonazol QT'yi kısaltır (klinik önemi belirsiz) ve ailesel kısa QT sendromunda kontrendikedir.",
+      "aciklama_detay": "Halo işaretli nodül ve yüksek serum galaktomannan, nakil alıcısında olası invaziv aspergillozu düşündürür. Kayıt, azol direnci riski düşük ve hastalığı ağır olmayan hastalarda vorikonazolü tercih ediyor; vorikonazolü tolere edemeyen ya da belirli yan etkilerden kaçınması gereken hastalarda posakonazol ve izavukonazolü yeğlenen alternatifler olarak veriyor. Randomize çalışmalar bu iki ajanın vorikonazol kadar etkili ve daha iyi tolere edildiğini göstermiştir (izavukonazol için SECURE: Maertens JA ve ark., Lancet 2016;387:760-769; posakonazol için Maertens ve ark., Lancet 2021;397:499-509), ancak klinik deneyim daha sınırlıdır. Bu vakada belirleyici olan, kaydın adıyla verdiği şu kural: 'izavukonazol, QTc'si uzamış hastalarda ya da IV tedavi gereken fakat böbrek işlev bozukluğu olan hastalarda tercih edilir' (IV vorikonazolün nefrotoksik siklodekstrin taşıyıcısı yoktur). Vorikonazolün yan etkileri arasında uzamış QTc sayılır; izavukonazol ise QT aralığını KISALTIR — kayıt bu etkinin klinik öneminin belirsiz olduğunu belirtir ve ilacı ailesel kısa QT sendromunda kontrendike sayar. İzavukonazolün ilaç etkileşimleri vorikonazolünkinden daha az belirgin olabilir, yine de kalsinörin inhibitörü düzeyleri izlenmelidir. Diğer seçenekler: ekinokandinler Aspergillus'a fungistatiktir ve birinci basamak monoterapi değildir; flukonazolün küflere etkinliği yoktur; amfoterisin B deoksikolat yerine lipid formülasyonları kullanılır ve bunlar da yalnız azolleri tolere edemeyen hastalarda nefrotoksisite riskiyle birlikte seçenektir.",
       "secenekAciklamalari": {
         "A": "YANLIS — Normalde birinci basamaktır ancak QTc 510 ms ve QT uzatan eşlik eden ilaçlar varken aritmi riski daha düşük seçenek varken tercih edilmez.",
         "B": "YANLIS — Ekinokandinler invaziv aspergillozda birinci basamak monoterapi değildir; kurtarma ya da kombinasyonda kullanılır.",
         "C": "YANLIS — Flukonazolün Aspergillus ve diğer küflere etkinliği yoktur; hasta zaten flukonazol altında enfeksiyon geliştirmiştir.",
         "D": "YANLIS — Deoksikolat formu nefrotoksisitesi nedeniyle önerilmez; kalsinörin inhibitörü alan nakil hastasında böbrek riski daha da artar.",
-        "E": "DOGRU — Aspergillozda birinci basamak alternatif; QT'yi kısaltır ve bu hastanın aritmi riskine uygundur."
+        "E": "DOGRU — Kayıt, QTc'si uzamış hastada izavukonazolü açıkça tercih eder; izavukonazol QT'yi kısaltır ve etkileşim yükü vorikonazolünkinden daha az olabilir."
       },
       "etiketler": [
         "İnvaziv Aspergilloz",
@@ -360,7 +415,12 @@
         "Kök Hücre Nakli"
       ],
       "zorluk": "zor",
-      "kaynak": "Patterson et al. Clin Infect Dis 2016 (IDSA Aspergillosis Guideline); Maertens et al. Lancet 2016 (SECURE)"
+      "kaynak": "UpToDate, Treatment and prevention of invasive aspergillosis (erisim 23 Haziran 2026); Invasive Aspergillosis in the Current Era. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000029)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "UpToDate, Treatment and prevention of invasive aspergillosis (erisim 23 Haziran 2026); Invasive Aspergillosis in the Current Era. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000029)",
+        "yontem": "Sorunun kritik iddiası kayıtta birebir bulundu: 'isavuconazole is preferred for patients with a prolonged QTc', 'isavuconazole is associated with shortening of the QT interval (of unclear clinical significance) and is contraindicated in patients with familial short QT syndrome' ve 'drug interactions associated with isavuconazole may be less significant than those seen with voriconazole'. SECURE künyesi ikinci kaydın kaynakçasından doğrulandı (Maertens JA, Raad I, Marr KA ve ark., Lancet 2016;387(10020):760-769) ve açıklamaya tam künyeyle yazıldı; posakonazol çalışması da eklendi. Tek değişiklik: QT kısalmasının yanına kaydın kendi niteleyicisi ('klinik önemi belirsiz') kondu ve vorikonazolün 'nonsevere hastalıkta ve düşük direnç riskinde tercih edildiği' koşulu belirtildi. Doğru harf (E) değişmedi."
+      }
     },
     {
       "id": "s13",
@@ -374,7 +434,7 @@
       },
       "dogru": "D",
       "aciklama_kisa": "Ketoasidozlu diyabet hastasında nekrotik eskarla seyreden rinoorbital tablo ve septasız geniş hifler mukormikozdur; tedavi acil cerrahi debridman + yüksek doz lipozomal amfoterisin B + altta yatan hastalığın düzeltilmesidir.",
-      "aciklama_detay": "Rino-orbito-serebral mukormikoz, özellikle ketoasidozdaki diyabetiklerde hızla ilerleyen anjiyoinvaziv bir enfeksiyondur; nekrotik eskar, kemik erozyonu ve oftalmopleji tipiktir. Histopatolojide geniş, septasız ya da seyrek septalı, dik açıyla dallanan hifler tanı koydurur. ECMM/MSG 2019 küresel kılavuzuna göre birinci basamak tedavi yüksek doz lipozomal amfoterisin B'dir (5–10 mg/kg/gün); bununla birlikte erken ve gerekirse tekrarlanan cerrahi debridman sağkalım için belirleyicidir. Ketoasidoz ve hiperglisemi hızla düzeltilir, mümkünse immünsüpresyon azaltılır. Antifungal tedavinin gecikmesi mortaliteyi artırır; kültür sıklıkla negatif kalır, histopatoloji yeterlidir. Vorikonazol ve ekinokandinlerin Mucorales'e etkinliği yoktur; hatta vorikonazol profilaksisi altında mukormikoz gelişebilir. İzavukonazol ve posakonazol alternatif ya da idame seçenekleridir.",
+      "aciklama_detay": "Rino-orbito-serebral mukormikoz, özellikle ketoasidozdaki diyabetiklerde hızla ilerleyen anjiyoinvaziv bir enfeksiyondur; nekrotik eskar, kemik erozyonu ve oftalmopleji tipiktir. Kayıt, kontrolsüz diyabeti rinoserebral ve paranazal mukormikozun başlıca konak zemini olarak sayar (diyabetik ketoasidoz, immünsüpresyon, organ nakli, travmatik deri hasarı ve uzamış yoğun bakım yatışı başlıca risklerdir); akciğer ve yaygın hastalık daha çok hematolojik malignitede görülür. Histopatolojide geniş, az septalı, dik açıyla dallanan hifler tanı koydurur; kayıt tanının kültür ve biyopsinin histopatolojik incelemesiyle pekiştirilmesi gerektiğini, akciğer tutulumunda BT'deki 'ters halo' işaretinin yol gösterici olduğunu belirtir. Tedavi: kayıt cerrahinin tedavinin ayrılmaz parçası olduğunu ve mortaliteyi azalttığını söyler; antifungal olarak yüksek doz lipozomal amfoterisin B (tabloda 5-10 mg/kg/gün IV) ya da izavukonazol başlanması uygun görülür, yaygın hastalıkta izavukonazol ya da posakonazolün yüksek doz L-AmB ile kombinasyonu gerekebilir. Tablo alternatif olarak izavukonazol (2 gün 200 mg günde üç kez IV, sonra 200 mg/gün) ve posakonazolü (1. gün 300 mg günde iki kez IV, sonra 300 mg/gün) verir; profilakside posakonazol tablet kullanılır. Ketoasidoz ve hiperglisemi hızla düzeltilir, mümkünse immünsüpresyon azaltılır. Vorikonazol ve ekinokandinlerin Mucorales'e etkinliği yoktur — kayıtların spektrum tablosunda vorikonazol Mucorales'e karşı etkisiz, ekinokandinler etkisiz olarak işaretlidir. Tedavi ve tanı yönetimi, kayıtların da atıf verdiği ECMM/MSG küresel mukormikoz kılavuzunda ayrıntılıdır (Cornely OA ve ark., Lancet Infect Dis 2019;19:e405-e421).",
       "secenekAciklamalari": {
         "A": "YANLIS — Vorikonazolün Mucorales'e etkinliği yoktur; cerrahi de atlanmıştır.",
         "B": "YANLIS — Ekinokandinler Mucorales'e etkisizdir ve cerrahiyi ertelemek hastalığın hızla yayılmasına yol açar.",
@@ -389,27 +449,32 @@
         "Cerrahi Debridman"
       ],
       "zorluk": "orta",
-      "kaynak": "Cornely et al. Lancet Infect Dis 2019 (ECMM/MSG Global Mucormycosis Guideline)"
+      "kaynak": "Fungal infections. ClinicalKey kitap bolumu 118, Tablo 118.2-118.3 (B9780323759298001271), erisim 2026; Current Antifungals and the Developing Pipeline. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000017)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Fungal infections. ClinicalKey kitap bolumu 118, Tablo 118.2-118.3 (B9780323759298001271), erisim 2026; Current Antifungals and the Developing Pipeline. Infect Dis Clin North Am 2025 (ClinicalKey, S0891552025000017)",
+        "yontem": "Sorunun bütün sayısal ve yönetimsel iddiaları kayıtta doğrulandı: ClinicalKey Bölüm 118 Tablo 118.2 mukormikoz için hedefe yönelik tedaviyi 'L-AmB 5-10 mg/kg/gün IV', alternatifleri izavukonazol ve posakonazol olarak veriyor; aynı bölüm 'cerrahi tedavinin ayrılmaz parçasıdır, mortaliteyi azaltır' diyor ve ECMM/MSG 2019 küresel kılavuzuna atıf veriyor (künye kaydın kaynakçasından alındı). Risk zemini (diyabetik ketoasidoz, kontrolsüz diyabette rinoserebral tutulum) ve histopatolojinin tanı koydurucu olması da kayıtta. Vorikonazol ve ekinokandinlerin Mucorales'e etkisizliği ikinci kaydın spektrum tablosundan doğrulandı. Değiştirilen tek şey: kılavuz künyesi ve tablo dozları kaydın kendi sayılarıyla açık biçimde yazıldı. Doğru harf (D) değişmedi."
+      }
     },
     {
       "id": "s14",
-      "metin": "34 yaşında erkek; yeni tanı HIV enfeksiyonu (CD4 25/µL, antiretroviral tedavi almıyor), 2 haftadır giderek artan baş ağrısı ve bulanık görme ile başvuruyor.\n\nLomber ponksiyon:\nAçılış basıncı 34 cmH₂O\nBOS kriptokok antijeni pozitif, mürekkep boyamasında kapsüllü mayalar\n\nLipozomal amfoterisin B + flusitozin indüksiyonu başlanıyor. 2. günde baş ağrısı ve bulanık görme sürüyor; tekrarlanan ponksiyonda açılış basıncı 32 cmH₂O. Beyin BT'de kitle ya da hidrosefali yok.\n\nKafa içi basınç yönetiminde en uygun adım hangisidir?",
+      "metin": "34 yaşında erkek; yeni tanı HIV enfeksiyonu (CD4 25/µL, antiretroviral tedavi almıyor), 2 haftadır giderek artan baş ağrısı ve bulanık görme ile başvuruyor.\n\nLomber ponksiyon:\n• Açılış basıncı belirgin yüksek\n• BOS kriptokok antijeni pozitif, mürekkep boyamasında kapsüllü mayalar\n\nLipozomal amfoterisin B + flusitozin indüksiyonu başlanıyor. 2. günde baş ağrısı ve bulanık görme sürüyor; tekrarlanan ponksiyonda açılış basıncı hâlâ yüksek. Beyin BT'de kitle ya da hidrosefali yok.\n\nKafa içi basınç yönetiminde en uygun adım hangisidir?",
       "secenekler": {
         "A": "Asetazolamid başlamak",
         "B": "Deksametazon başlamak",
         "C": "Mannitol infüzyonu",
         "D": "Hemen ventriküloperitoneal şant takılması",
-        "E": "Açılış basıncı <20 cmH₂O'ya ya da yarısına inene dek günlük terapötik lomber ponksiyon"
+        "E": "Açılış basıncını %50 azaltacak kadar BOS boşaltmak ve basıncı normal aralıkta tutmak için ponksiyonu günlük tekrarlamak"
       },
       "dogru": "E",
-      "aciklama_kisa": "Kriptokok menenjitinde yüksek kafa içi basınç (≥25 cmH₂O ve semptom) tekrarlayan terapötik lomber ponksiyonla düşürülür; asetazolamid, kortikosteroid ve mannitol önerilmez.",
-      "aciklama_detay": "Kriptokok menenjitinde kafa içi basınç artışı erken mortalitenin ve görme kaybının başlıca nedenidir; mekanizma araknoid villuslarda BOS emiliminin kapsüler polisakkaritle engellenmesidir, bu yüzden hidrosefali olmadan da basınç yüksektir. IDSA 2010 kılavuzu ve DSÖ 2022 önerilerine göre açılış basıncı ≥25 cmH₂O olan ve semptomu süren hastada, basınç %50 azalana ya da <20 cmH₂O olana dek BOS boşaltılır ve bu işlem basınç ile semptomlar düzelene dek günlük tekrarlanır. Tekrarlanan ponksiyonlara rağmen yüksek basınç sürerse lomber dren ya da ventriküloperitoneal şant düşünülür. Asetazolamid ve mannitolün yararı gösterilmemiştir; deksametazon ise HIV ilişkili kriptokok menenjitinde daha kötü sonuçlarla ilişkili bulunmuştur. Antiretroviral tedavi, immün yeniden yapılanma sendromu riski nedeniyle antifungal başlangıcından 4–6 hafta sonraya ertelenir.",
+      "aciklama_kisa": "Kriptokok menenjitinde yüksek kafa içi basınç seri lomber ponksiyonla yönetilir: basıncı %50 azaltacak kadar BOS boşaltılır ve basınç normal aralıkta tutulacak biçimde ponksiyon günlük tekrarlanır; direnç varsa lomber dren ya da ventriküloperitoneal şant düşünülür.",
+      "aciklama_detay": "Kafa içi basınç (KİB) artışı kriptokok menenjitli hastaların yarısından fazlasında görülür ve bu enfeksiyonun morbidite ve mortalitesine belirgin katkı verir. Kayıtların verdiği yönetim şudur: süregelen KİB yüksekliği SERİ LOMBER PONKSİYONLARLA yönetilmelidir; gerekirse lomber dren yerleştirilmesi ya da ventriküloperitoneal şant gibi daha invaziv girişimler yapılır. Ponksiyonların sıklığı başlangıçtaki açılış basıncına ve belirtilere göre belirlenir: açılış basıncı yüksek olan hastada ponksiyon basıncı %50 azaltacak biçimde yapılır ve KİB'i normal aralıkta tutmak için GÜNLÜK tekrarlanır. Kaynaklar arası fark: bir kayıt süregelen kafa içi hipertansiyonu için seri lomber ponksiyon, asetazolamid ya da ventriküloperitoneal şantı birlikte sayarken, diğer kayıt yalnız seri ponksiyon, lomber dren ve şanttan söz eder; asetazolamidin yeri bu iki kayıt arasında ayrışmaktadır ve hiçbir kayıt onu ilk adım olarak önermez. Tercih sizin. HIV ilişkili SSS kriptokokozunda antiretroviral tedavinin immün yeniden yapılanma sendromundan kaçınmak için geciktirilmesi gerektiği kayıtta açıkça belirtilir. HIV pozitif hastada indüksiyon rejimi amfoterisin B deoksikolat 0,7-1 mg/kg/gün IV ya da L-AmB 3-6 mg/kg/gün IV ile flusitozin 100 mg/kg/gün oral kombinasyonu olarak 4-6 hafta, ardından konsolidasyonda flukonazol ya da itrakonazol 400 mg/gün 8 hafta, sonra CD4 200'ün üzerine çıkıp hastalık yoksa flukonazol 200 mg/gün idame biçimindedir. Serum ve BOS antijen titreleri tanıda ve prognozda değerlidir, ancak canlı ve cansız organizmayı ayırmadığından tedavi başladıktan sonra kararlar antijen sonucuna göre verilmemeli, kültüre bakılmalıdır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — Asetazolamidin yararı gösterilmemiş, asidoz ve elektrolit bozukluğu nedeniyle zararlı bulunmuştur.",
-        "B": "YANLIS — HIV ilişkili kriptokok menenjitinde deksametazon fungal klirensi yavaşlatır ve kötü sonuçlarla ilişkilidir; önerilmez.",
-        "C": "YANLIS — Mannitolün bu tabloda yeri yoktur; basınç artışının mekanizması emilim bozukluğudur.",
-        "D": "YANLIS — Şant, tekrarlanan terapötik ponksiyonlara rağmen basıncı kontrol edilemeyen hastalar içindir; ilk basamak değildir.",
-        "E": "DOGRU — Semptomatik yüksek basınçta günlük terapötik lomber ponksiyon, basınç <20 cmH₂O ya da %50 azalana dek."
+        "A": "YANLIS — Asetazolamid kayıtlarda ilk basamak değildir; bir kayıt onu yalnızca SÜREGELEN kafa içi hipertansiyonunda şant ve seri ponksiyonun yanında anar, diğeri hiç saymaz. İlk adım seri terapötik ponksiyondur.",
+        "B": "YANLIS — Elimizdeki kayıtlar yüksek kafa içi basıncını seri lomber ponksiyon, lomber dren ve şant üzerinden yönetir; kortikosteroid bir basınç düşürme adımı olarak yer almaz.",
+        "C": "YANLIS — Mannitol kayıtlardaki KİB yönetim basamakları arasında yer almaz; basınç BOS boşaltımıyla düşürülür.",
+        "D": "YANLIS — Şant (ya da lomber dren), seri terapötik ponksiyonlara rağmen basıncı kontrol edilemeyen hastalar içindir; ilk basamak değildir.",
+        "E": "DOGRU — Basıncı %50 azaltacak kadar BOS boşaltımı ve KİB'i normal aralıkta tutmak için günlük tekrarlanan terapötik lomber ponksiyon."
       },
       "etiketler": [
         "Kriptokok Menenjiti",
@@ -418,7 +483,12 @@
         "HIV"
       ],
       "zorluk": "orta",
-      "kaynak": "Perfect et al. Clin Infect Dis 2010 (IDSA Cryptococcal Disease Guideline); WHO 2022 Kriptokok Hastalığı Kılavuzu"
+      "kaynak": "Fungal infections. ClinicalKey kitap bolumu 118, Tablo 118.2-118.3 (B9780323759298001271), erisim 2026; Head and neck manifestations in the immunocompromised host. ClinicalKey kitap bolumu (B9780443269592000102 serisi), erisim 2026",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Fungal infections. ClinicalKey kitap bolumu 118, Tablo 118.2-118.3 (B9780323759298001271), erisim 2026; Head and neck manifestations in the immunocompromised host. ClinicalKey kitap bolumu (B9780443269592000102 serisi), erisim 2026",
+        "yontem": "Doğru yanıtın çekirdeği kayıttan doğrulandı: 'Persistent elevations in ICP should be managed by sequential lumbar punctures... lumbar puncture should be done to reduce the pressure 50% and performed daily to maintain the ICP in the normal range', gerekirse lomber dren ya da VP şant. Buna karşılık sorunun kayıtlarda KARŞILIĞI OLMAYAN dört iddiası çıkarıldı: (1) '≥25 cmH2O eşiği' ve 'hedef <20 cmH2O' sayıları hiçbir kayıtta yok — kayıt '%50 azaltma ve normal aralıkta tutma' diyor, soru kökündeki ve E şıkkındaki sayılar buna göre düzeltildi; (2) 'asetazolamid zararlı bulunmuştur' iddiası yok, üstelik bir kayıt asetazolamidi süregelen kafa içi hipertansiyonu için seri ponksiyon ve şantın yanında ANIYOR — bu kaynaklar arası fark olarak yazıldı ve 'Tercih sizin' notu kondu; (3) 'deksametazon HIV ilişkili kriptokok menenjitinde kötü sonuçlarla ilişkilidir' iddiası hiçbir kayıtta geçmiyor, B şıkkının gerekçesi kayıtların fiilen söylediğiyle sınırlandı; (4) 'araknoid villuslarda emilim engellenmesi' mekanizması ve 'antiretroviral tedavi 4-6 hafta ertelenir' sayısı kayıtta yok — kayıt yalnızca tedavinin IRIS nedeniyle geciktirilmesi gerektiğini söylüyor, sayı çıkarıldı. Doğru harf (E) değişmedi. Perfect 2010 IDSA ve DSÖ 2022 kılavuzları kayıt kümesinde doğrudan bulunmadığı için künye, bu önerileri aktaran okunan kayıtlara çevrildi; birincil kılavuz metinleri not dosyasına istenecek kaynak olarak yazıldı."
+      }
     },
     {
       "id": "s15",
@@ -431,14 +501,14 @@
         "E": "Flusitozin monoterapisi; temas izolasyonu"
       },
       "dogru": "C",
-      "aciklama_kisa": "C. auris kandidemisinde ampirik tedavi ekinokandindir; kateter çıkarılır, hasta temas izolasyonuna alınır ve çevre, kuaterner amonyum yerine C. auris'e etkinliği gösterilmiş (klor bazlı/sporisidal) ajanlarla dezenfekte edilir.",
-      "aciklama_detay": "C. auris izolatlarının büyük çoğunluğu flukonazole dirençlidir ve bir kısmı amfoterisin B'ye de dirençli olabilir; bu nedenle duyarlılık sonucu beklenirken ekinokandin başlanır. Kaynak kontrolü için santral kateter çıkarılır. Tedavi altında kültür pozitifliği 5 günden uzun sürerse ekinokandin direnci araştırılmalı, gerekirse lipozomal amfoterisin B'ye geçilmelidir. C. auris deride kalıcı kolonize olur, çevreye saçılır ve yüzeylerde haftalarca canlı kalır; bu yüzden tek kişilik oda ve temas izolasyonu gerekir. Yaygın kullanılan kuaterner amonyum bileşikleri yetersiz kalabildiğinden çevre dezenfeksiyonunda klor bazlı ya da C. auris'e etkinliği kanıtlanmış sporisidal ajanlar önerilir. Flusitozin monoterapisi hızla direnç geliştirdiği için kullanılmaz.",
+      "aciklama_kisa": "C. auris kandidemisinde duyarlılık gelene dek ampirik tedavi ekinokandindir; kateter çıkarılır, hasta tek kişilik odada temas izolasyonuna alınır ve çevre, kuaterner amonyum yerine klor bazlı ya da hidrojen peroksit esaslı ajanlarla dezenfekte edilir.",
+      "aciklama_detay": "C. auris'te ampirik tedavi ekinokandindir: kayıt 'C. auris izolatları birden fazla antifungal sınıfına, özellikle azollere sıklıkla dirençlidir; duyarlılık verisi gelene dek ampirik tedavide ekinokandinler birinci basamaktır' diyor. Direnç profilinin klad bağımlılığı ölçülmüştür: azol direnci klad I (Güney Asya) ve klad III (Afrika) izolatlarında endemik bölgelerde neredeyse evrenseldir (sıklıkla izolatların %90-95'inden fazlası), klad II, V ve VI'da flukonazol direnci daha düşüktür; amfoterisin B direnci bazı serilerde %30-40'a kadar çıkar (yine klad I, III ve IV'te daha sık); ekinokandin direnci genel olarak seyrektir (tipik olarak %5'in altında) ama tedavi baskısı altında, özellikle klad I salgınlarında ortaya çıkabilir — CDC verisine göre ekinokandine dirençli C. auris olgu sayısı 2021'de 2019-2020'ye göre üçe katlanmıştır. Kaynak kontrolü: biyofilm kateter gibi plastik yüzeylerde dirençli topluluklar oluşturduğundan, kolonize cihazın (santral venöz kateter, üriner kateter) tümüyle çıkarılması enfeksiyonun çözülmesi için çoğu kez gereklidir. Enfeksiyon kontrolü: C. auris hastane ortamında kuru ve nemli yüzeylerde haftalar-aylar boyunca canlı kalır (yatak korkulukları, şilteler, infüzyon pompaları, ventilatörler, termometreler, bilgisayar klavyeleri), deride kalıcı kolonize olur ve çevreye sürekli saçılır. Kayıttaki kılavuzlar arası ortak öneriler: enfeksiyon kontrol ekibine ve halk sağlığı otoritesine derhal bildirim; tercihen tek kişilik oda (yoksa özel personel ve ekipmanla kohortlama); tüm doğrudan hasta bakımında temas önlemleri (eldiven + önlük); alkol bazlı el antiseptiği tercih; günlük ve terminal temizlikte C. auris'e etkinliği gösterilmiş dezenfektanlar (klor bazlı ya da hidrojen peroksit) ve KUATERNER AMONYUM BİLEŞİKLERİNDEN KAÇINMA — bu bileşiklere duyarlılık azalmıştır ve standart temizlik organizmayı eradike etmekte başarısız kalabilir; mümkünse özel ekipman; temasların taranması (koltuk altı + kasık sürüntüsü); önlemlerin tüm yatış boyunca sürdürülmesi (kolonizasyon aylar-yıllar sürer, rutin temizlenme kültürü önerilmez); dekolonizasyon önerilmez, klorheksidin etkili değildir. Flusitozin monoterapisi, primer ve/veya edinsel direncin sık olması nedeniyle belirgin biçimde kısıtlıdır.",
       "secenekAciklamalari": {
-        "A": "YANLIS — C. auris izolatlarının çoğu flukonazole dirençlidir; ampirik tedavide kullanılmaz, standart önlemler de yayılımı önlemez.",
+        "A": "YANLIS — Azol direnci klad I ve III izolatlarında neredeyse evrenseldir (%90-95'in üzerinde); duyarlılık bilinmeden flukonazol ampirik seçenek olamaz, standart önlemler de yayılımı engellemez.",
         "B": "YANLIS — İlaç doğru ancak kateter kaynak kontrolü için çıkarılmalıdır ve kuaterner amonyum bileşikleri C. auris'e karşı yetersiz kalabilir.",
         "C": "DOGRU — Ekinokandin + kateterin çıkarılması + tek kişilik oda ve temas izolasyonu + etkinliği kanıtlanmış ajanlarla çevre dezenfeksiyonu.",
-        "D": "YANLIS — C. auris mukozadan çok deride kolonize olur ve çevreye saçılır; temas izolasyonu zorunludur. Azollere direnç de sıktır.",
-        "E": "YANLIS — Flusitozin monoterapisinde direnç hızla gelişir; tek başına kullanılmaz."
+        "D": "YANLIS — C. auris mukozadan çok deride kolonize olur ve çevreye saçılır; temas izolasyonu ve tek kişilik oda kılavuzların ortak önerisidir. Azol direnci de sıktır.",
+        "E": "YANLIS — Flusitozin monoterapisi primer ve edinsel direncin sıklığı nedeniyle belirgin biçimde kısıtlıdır; tek başına kullanılmaz."
       },
       "etiketler": [
         "Candida auris",
@@ -447,7 +517,12 @@
         "Çevre Dezenfeksiyonu"
       ],
       "zorluk": "orta",
-      "kaynak": "CDC Candida auris klinik ve enfeksiyon kontrol önerileri; Pappas et al. Clin Infect Dis 2016 (IDSA Candidiasis Guideline)"
+      "kaynak": "Salmanton-Garcia J ve ark. Candidozyma auris (formerly Candida auris). Clin Microbiol Infect 2026;32:374-381; Invasive Candidiasis. ClinicalKey Clinical Overview (67-s2.0-CL024), guncelleme 23 Eylul 2024; UpToDate, Pharmacology of flucytosine (5-FC) (erisim 23 Haziran 2026)",
+      "dogrulama": {
+        "tarih": "2026-12-25",
+        "kaynak": "Salmanton-Garcia J ve ark. Candidozyma auris (formerly Candida auris). Clin Microbiol Infect 2026;32:374-381; Invasive Candidiasis. ClinicalKey Clinical Overview (67-s2.0-CL024), guncelleme 23 Eylul 2024; UpToDate, Pharmacology of flucytosine (5-FC) (erisim 23 Haziran 2026); Ji J, Xu W, Chen Y. Tackling a global threat: a clinical scenario-based framework for preventing and managing Candidozyma auris infections. Front Cell Infect Microbiol 2026 (10.3389/fcimb.2026.1796121)",
+        "yontem": "Enfeksiyon kontrolü bölümü Clin Microbiol Infect 2026 derlemesinin Tablo 2'sinden birebir doğrulandı: tek kişilik oda, temas önlemleri, klor bazlı ya da hidrojen peroksit esaslı dezenfektan ve 'avoid quaternary ammonium compounds'. Ampirik ekinokandin tercihi ClinicalKey Invasive Candidiasis kaydından ('Echinocandins are first line for empiric therapy until susceptibility data are available'), flusitozin monoterapisinin kısıtlılığı UpToDate flusitozin farmakolojisinden, kateterin tümüyle çıkarılması gereği Front Cell Infect Microbiol 2026 çerçevesinden alındı. İki düzeltme: (1) soru 'izolatların büyük çoğunluğu flukonazole dirençlidir' diyordu — kayıt direncin KLAD bağımlı olduğunu ölçüyor (klad I ve III'te %90-95'in üzerinde, klad II/V/VI'da daha düşük; amfoterisin B %30-40'a kadar; ekinokandin %5'in altında ama tedavi baskısıyla artıyor, CDC verisine göre 2021'de üçe katlanmış), bu sayılar açıklamaya yazıldı; (2) 'tedavi altında kültür pozitifliği 5 günden uzun sürerse ekinokandin direnci araştırılmalı' cümlesi hiçbir kayıtta bulunamadı (5 gün eşiği yalnız YENİDOĞAN Candida endokarditi risk etmeni olarak geçiyor), çıkarıldı ve yerine kaydın kendi ifadesi kondu: ekinokandin direnci tedavi baskısı altında ortaya çıkabilir. Doğru harf (C) değişmedi. Kayıtta doğrudan bulunmayan CDC önerileri künyesi, aynı önerileri aktaran okunan kayıtlara çevrildi."
+      }
     }
   ]
 }
