@@ -1,6 +1,14 @@
 {
   "title": "Osilodrostat: Mineralokortikoid Yan Etkileri ve Yönetim Stratejisi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Taki Y, Kono T, Sakuma I, et al. Baxdrostat versus osilodrostat: steroid biosynthesis in human adrenocortical cells. Endocr Connect 2026;15(7)",
+        "yil": 2026,
+        "url": "https://doi.org/10.1530/EC-25-0807",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "men1",
     "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Osilodrostat", "DOC", "Hipokalemi", "Spironolakton", "Mineralokortikoid", "QTc"],
@@ -10,7 +18,7 @@
   "sections": [
     {
       "heading": "Patofizyoloji: DOC Birikiminin Mekanizması",
-      "html": "<p>CYP11B1 enziminin osilodrostat ile bloke edilmesi, kortizol sentezini durdururken negatif geri bildirim (feedback) mekanizmasıyla <strong>ACTH salgısını artırır</strong>. Enzim blokajının hemen gerisinde yer alan <strong>11-deoksikortikosteron (DOC)</strong> birikmeye başlar.</p><p>DOC, mineralokortikoid reseptörlerini (MR) doğrudan ve güçlü biçimde uyarır. Bu durum renal distal tübüllerden sodyum ve su geri emilimini artırırken potasyum ve hidrojen atılımını hızlandırarak üç sistemik sonuç doğurur:</p><ul class=\"mb-4\"><li><strong>Hipertansiyon</strong> (Na⁺ ve su retansiyonu)</li><li><strong>Periferik ödem</strong> (sıvı retansiyonu)</li><li><strong>Derin hipokalemi</strong> (K⁺ atılımı artışı)</li></ul><p class=\"text-sm text-slate-500 dark:text-slate-400\"><em>Not: Bu mekanizma genel endokrinoloji farmakolojisi bilgisi olup klinik uygulamada bağımsız olarak teyit edilmesi önerilir.</em></p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/osilodrostat-doc-mr-spironolakton.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/osilodrostat-doc-mr-spironolakton.svg\" width=\"640\" height=\"448\" loading=\"lazy\" alt=\"Osilodrostat CYP11B1’i durdurunca DOC birikip tansiyonu yükseltir, potasyumu düşürür; androjenler de artar. Spironolakton iki reseptörü birden kapatır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Osilodrostat: kortizol düşer, DOC birikir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p>CYP11B1 enziminin osilodrostat ile bloke edilmesi, kortizol sentezini durdururken negatif geri bildirim (feedback) mekanizmasıyla <strong>ACTH salgısını artırır</strong>. Enzimin iki öncülü birikir: kortizolün öncülü <strong>11-deoksikortizol</strong> ve kortikosteronun öncülü <strong>11-deoksikortikosteron (DOC)</strong>. İnsan adrenal korteks hücrelerinde osilodrostat DOC’yi yaklaşık 25 kat artırmış, androjenleri de yükseltmiştir (Taki 2026).</p><p>DOC, mineralokortikoid reseptörlerini (MR) doğrudan ve güçlü biçimde uyarır. Bu durum renal distal tübüllerden sodyum ve su geri emilimini artırırken potasyum ve hidrojen atılımını hızlandırarak üç sistemik sonuç doğurur:</p><ul class=\"mb-4\"><li><strong>Hipertansiyon</strong> (Na⁺ ve su retansiyonu)</li><li><strong>Periferik ödem</strong> (sıvı retansiyonu)</li><li><strong>Derin hipokalemi</strong> (K⁺ atılımı artışı)</li></ul><p class=\"text-sm text-slate-500 dark:text-slate-400\"><em>Not: Bu mekanizma genel endokrinoloji farmakolojisi bilgisi olup klinik uygulamada bağımsız olarak teyit edilmesi önerilir.</em></p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/osilodrostat-doc-mr-spironolakton.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/osilodrostat-doc-mr-spironolakton.svg\" width=\"640\" height=\"448\" loading=\"lazy\" alt=\"Osilodrostat CYP11B1’i durdurunca DOC birikip tansiyonu yükseltir, potasyumu düşürür; androjenler de artar. Spironolakton iki reseptörü birden kapatır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Osilodrostat: kortizol düşer, DOC birikir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "1. Agresif Potasyum Replasmanı ve Hedef Potasyum Düzeyi",

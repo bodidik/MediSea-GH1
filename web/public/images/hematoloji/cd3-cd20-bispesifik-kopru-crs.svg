@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Bispesifik antikorun etkisi ve yan etkilerinin zamanı</title>
-<desc id="d">Antikorun bir kolu T hücresindeki CD3 e, öteki kolu lenfoma hücresindeki CD20 ye bağlanır. Yakınlaşan T hücresi lenfoma hücresini öldürür, bu sırada sitokin salınır. Sitokin salınımı hastaların yaklaşık yarısında ilk 1–2 siklusta görülür, ağır olanı yüzde 5 ten azdır; doz basamaklı artırılır ve önce steroid verilir. Mosunetuzumab ile genel yanıt yüzde 80,9, tam yanıt yüzde 59,6; POD24 hastasında da benzerdir. Uzun dönemde B hücresi azalır, enfeksiyon riski artar.</desc>
+<desc id="d">Antikorun bir kolu T hücresindeki CD3 e, öteki kolu lenfoma hücresindeki CD20 ye bağlanır. Yakınlaşan T hücresi lenfoma hücresini öldürür, bu sırada sitokin salınır. Sitokin salınımı hastaların yaklaşık yarısında ilk 1–2 siklusta görülür, ağır olanı yüzde 5 ten azdır; doz basamaklı artırılır ve önce steroid verilir. Mosunetuzumab ile genel yanıt yüzde 80, tam yanıt yüzde 60; POD24 hastasında da benzerdir. Uzun dönemde B hücresi azalır, enfeksiyon riski artar.</desc>
 <rect width="640" height="440" fill="#fff"/>
 <defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
 <text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">CD3×CD20 antikoru: T hücresini lenfoma hücresine bağlar</text>
@@ -23,11 +23,11 @@
 <rect x="20" y="216" width="180" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="110" y="236" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">sitokin salınır (CRS)</text>
 <text x="226" y="226" font-size="11.5" font-weight="800" fill="#1e293b">Mosunetuzumab</text>
 <text x="226" y="246" font-size="11.5" fill="#1e293b">genel yanıt</text>
-<rect x="300" y="234" width="162" height="15" rx="4" fill="#059669"/>
-<text x="470" y="246" font-size="11.5" font-weight="800" fill="#1e293b">%80,9</text>
+<rect x="300" y="234" width="160" height="15" rx="4" fill="#059669"/>
+<text x="470" y="246" font-size="11.5" font-weight="800" fill="#1e293b">%80</text>
 <text x="226" y="268" font-size="11.5" fill="#1e293b">tam yanıt</text>
-<rect x="300" y="256" width="119" height="15" rx="4" fill="#34d399"/>
-<text x="427" y="268" font-size="11.5" font-weight="800" fill="#1e293b">%59,6</text>
+<rect x="300" y="256" width="120" height="15" rx="4" fill="#34d399"/>
+<text x="427" y="268" font-size="11.5" font-weight="800" fill="#1e293b">%60</text>
 <text x="516" y="246" font-size="11" fill="#1e293b">POD24’te de</text>
 <text x="516" y="260" font-size="11" fill="#1e293b">benzer</text>
 <rect x="20" y="288" width="290" height="82" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="308" font-size="12.5" font-weight="800" fill="#78350f">İlk 1–2 siklus: CRS</text><text x="32" y="327" font-size="11.5" font-weight="800" fill="#78350f">yaklaşık yarısında; ağırı &lt;%5</text><text x="32" y="345" font-size="11.5" fill="#78350f">basamaklı doz + önceden steroid</text><text x="32" y="363" font-size="11.5" fill="#78350f">ilerlerse tosilizumab, steroid</text>

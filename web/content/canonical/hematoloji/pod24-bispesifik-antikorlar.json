@@ -1,6 +1,20 @@
 {
   "title": "Bispesifik Antikorlar: POD24'te Yeri ve Yan Etkileri",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Budde LE, Sehn LH, Matasar M, et al. Safety and efficacy of mosunetuzumab, a bispecific antibody, in patients with relapsed or refractory follicular lymphoma: a single-arm, multicentre, phase 2 study. Lancet Oncol 2022;23(8):1055–1065",
+        "yil": 2022,
+        "url": "https://doi.org/10.1016/S1470-2045(22)00335-7",
+        "tur": "makale"
+      },
+      {
+        "ad": "Linton KM, Vitolo U, Jurczak W, et al. Epcoritamab monotherapy in patients with relapsed or refractory follicular lymphoma (EPCORE NHL-1): a phase 2 cohort of a single-arm, multicentre study. Lancet Haematol 2024;11(8):e593–e605",
+        "yil": 2024,
+        "url": "https://doi.org/10.1016/S2352-3026(24)00166-2",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "folikuler-lenfoma",
     "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "NHL", "Foliküler Lenfoma", "Bispesifik Antikorlar", "POD24", "İleri Okuma"],
@@ -10,7 +24,7 @@
   "sections": [
     {
       "heading": "POD24 Vakalarında Bispesifik Antikorların Yeri",
-      "html": "<p>CD3xCD20 bispesifik T-hücre yönlendirici antikorlar (BsAb) olan <em>mosunetuzumab</em>, <em>epcoritamab</em> ve <em>odronextamab</em>, relaps veya refrakter foliküler lenfoma (FL) tedavisinde önemli bir yere sahiptir. BsAb'ler, yüksek riskli alt gruplarda, özellikle ilk basamak tedaviden sonraki 24 ay içinde progresyon gösteren (<strong>POD24</strong>) hastalarda oldukça yüksek etkinlik göstermektedir.</p><p><em>Mosunetuzumab</em> ile yapılan çalışmalarda, POD24 durumu gibi yüksek risk faktörlerinden bağımsız olarak genel popülasyona benzer şekilde <strong>%80.9 oranında Genel Yanıt Oranı (ORR)</strong> ve <strong>%59.6 oranında Tam Yanıt (CR)</strong> sağlandığı gösterilmiştir. Benzer şekilde, <em>epcoritamab</em> da POD24 alt grubunda yanıt oranlarının genel hasta grubuyla benzer olduğunu kanıtlamıştır.</p><p>CAR-T hücre tedavilerine kıyasla <strong>'off-the-shelf' (hazır)</strong> olmaları, kişiselleştirilmiş üretim süresi gerektirmemeleri ve hızlıca başlanabilmeleri, POD24 gibi hastalığın agresif seyrettiği ve hızlı müdahale gerektiren durumlarda bu ajanları oldukça cazip kılmaktadır. Ayrıca hücresel tedavilere göre daha yönetilebilir bir toksisite profiline sahip olmaları, poliklinik şartlarında dahi uygulanabilmelerine olanak tanır.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/cd3-cd20-bispesifik-kopru-crs.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/cd3-cd20-bispesifik-kopru-crs.svg\" width=\"640\" height=\"440\" loading=\"lazy\" alt=\"Bispesifik antikor T hücresinin CD3’ünü lenfoma hücresinin CD20’sine bağlar; hücre ölür, sitokin salınır. Doz bu yüzden basamaklı artırılır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. CD3×CD20 antikoru: T hücresini lenfoma hücresine bağlar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p>CD3xCD20 bispesifik T-hücre yönlendirici antikorlar (BsAb) olan <em>mosunetuzumab</em>, <em>epcoritamab</em> ve <em>odronextamab</em>, relaps veya refrakter foliküler lenfoma (FL) tedavisinde önemli bir yere sahiptir. BsAb'ler, yüksek riskli alt gruplarda, özellikle ilk basamak tedaviden sonraki 24 ay içinde progresyon gösteren (<strong>POD24</strong>) hastalarda oldukça yüksek etkinlik göstermektedir.</p><p><em>Mosunetuzumab</em> ile yapılan çalışmalarda, POD24 durumu gibi yüksek risk faktörlerinden bağımsız olarak genel popülasyona benzer şekilde <strong>%80 Genel Yanıt Oranı (ORR)</strong> ve <strong>%60 Tam Yanıt (CR)</strong> sağlandığı gösterilmiştir (Budde 2022). Benzer şekilde, <em>epcoritamab</em> ile de genel yanıt %82, tam yanıt %62,5 bulunmuş, yanıt POD24 durumuna göre belirgin fark göstermemiştir (Linton 2024).</p><p>CAR-T hücre tedavilerine kıyasla <strong>'off-the-shelf' (hazır)</strong> olmaları, kişiselleştirilmiş üretim süresi gerektirmemeleri ve hızlıca başlanabilmeleri, POD24 gibi hastalığın agresif seyrettiği ve hızlı müdahale gerektiren durumlarda bu ajanları oldukça cazip kılmaktadır. Ayrıca hücresel tedavilere göre daha yönetilebilir bir toksisite profiline sahip olmaları, poliklinik şartlarında dahi uygulanabilmelerine olanak tanır.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/cd3-cd20-bispesifik-kopru-crs.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/cd3-cd20-bispesifik-kopru-crs.svg\" width=\"640\" height=\"440\" loading=\"lazy\" alt=\"Bispesifik antikor T hücresinin CD3’ünü lenfoma hücresinin CD20’sine bağlar; hücre ölür, sitokin salınır. Doz bu yüzden basamaklı artırılır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. CD3×CD20 antikoru: T hücresini lenfoma hücresine bağlar (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Yan Etki Yönetimi: Sitokin Salınım Sendromu (CRS)",
