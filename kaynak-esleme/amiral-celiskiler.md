@@ -258,7 +258,7 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - KHDAK: EBUS %73–85 için gösterilen Paone 2005 ve Steinfort 2011 periferik radial EBUS çalışmaları; yalnız Herth 2004 kullanıldı. EUS-FNA %87–97 özetlerde yok.
 - HCC: kanama %1,5–2,6 (Maharaj 1992, Piccinino 1986) ve HBV'de TERT <%10 özetlerde yok; GLOBOCAN ölüm sayısı IARC sayfası.
 - Akciğer kanseri: Kocher 2015 belirti yüzdeleri, NELSON aşırı tanı oranı ve 8–14 kat risk özetlerde yok.
-- IMPROVE-IT süresi: listede olmayan Ezetimib sayfası (`lipid-ezetimibe`) aynı sonucu ACC/AHA'ya göre “~%2 / 6 yıl” diye yazıyor. O sayfaya dokunulmadı; lipid tedavisi sayfasıyla aynı yapılıp yapılmayacağı kullanıcı kararı.
+- IMPROVE-IT süresi: listede olmayan Ezetimib sayfası (`lipid-ezetimibe`) aynı sonucu ACC/AHA'ya göre “~%2 / 6 yıl” diye yazıyordu. **Kullanıcı kararıyla 7 yıl yapıldı (25 Ara 2026)**, Cannon 2015 kaynaklara eklendi.
 - C. difficile: Nelson 2017 (%71, %61), Alsoubani 2024 (%2,4, %13,6), Cohen 2022 (24. haftada %21, %47), Minkoff 2023 (%77, %40) oranları özetlerde yok; özetler yalnız sonucun yönünü ya da göreli riski veriyor. Johnson 2021 kaydının özeti yok.
 - Linezolid: Conradie 2020 toksisite oranları (%81, %48), Kawasuji 2021 ve Xu 2023 için %14 ve %64, Gatti 2021 FDA bildirim sayıları (154, 369) özetlerden doğrulanamadı.
 - Bruselloz: Memish 2002 tanı oranları (%45, %79, %94, %97), Solís 2012 başarısızlık oranları (%6,7, %18,2) ve Pappas 2004 (%17, %43) özetlerde bu biçimde yok.
