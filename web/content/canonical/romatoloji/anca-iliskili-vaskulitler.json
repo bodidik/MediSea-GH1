@@ -1,7 +1,7 @@
 {
   "title": "ANCA İlişkili Vaskülitler (AAV)",
   "meta": {
-    "updatedAt": "16 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Romatoloji", "Vaskülit", "ANCA", "Wegener", "GPA", "MPA", "EGPA"],
     "parent": "vaskulit-sendromlari",
     "order": 5
@@ -21,11 +21,11 @@
     },
     {
       "heading": "3. Eozinofilik Granülomatoz Polianjiit (EGPA - Churg-Strauss)",
-      "html": "<p>Atopi, astım ve periferik eozinofili ile karakterize vaskülittir.</p><ul class=\"mb-4\"><li><strong>Evreleme:</strong> Önce alerjik rinit/astım başlar, sonra eozinofili gelişir ve finalde vaskülitik evre (mononöritis multipleks, purpura, kardiyak tutulum) başlar.</li><li><strong>Laboratuvar:</strong> ANCA pozitifliği değişkendir (%40-50 p-ANCA). ANCA pozitifliği daha çok renal tutulumla, ANCA negatifliği ise kardiyak tutulumla ilişkilidir.</li></ul>"
+      "html": "<p>Atopi, astım ve periferik eozinofili ile karakterize vaskülittir.</p><ul class=\"mb-4\"><li><strong>Evreleme:</strong> Önce alerjik rinit/astım başlar, sonra eozinofili gelişir ve finalde vaskülitik evre (mononöritis multipleks, purpura, kardiyak tutulum) başlar.</li><li><strong>Laboratuvar:</strong> ANCA pozitifliği değişkendir (%40-50 p-ANCA). ANCA pozitifliği daha çok renal tutulumla, ANCA negatifliği ise kardiyak tutulumla ilişkilidir.</li></ul><figure class=\"my-6\"><a href=\"/images/romatoloji/anca-uc-hastalik-organ-karsilastirma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/romatoloji/anca-uc-hastalik-organ-karsilastirma.svg\" width=\"640\" height=\"426\" loading=\"lazy\" alt=\"GPA’da granülom, üst solunum yolu ve PR3-ANCA; MPA’da granülomsuz böbrek ve akciğer tutulumu ve MPO-ANCA; EGPA’da astım ve eozinofili öne çıkar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Granülom, eozinofil ve ANCA üçünü ayırır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "4. Tedavi Protokolü: İndüksiyon ve İdame",
-      "html": "<p>Tedavi iki aşamalıdır:</p><ul class=\"mb-4\"><li><strong>Remisyon İndüksiyonu (Akut Faz):</strong> Yüksek doz Glukokortikoid + <strong>Siklofosfamid</strong> veya <strong>Rituksimab</strong>. <em>Plazmaferez:</em> Ağır renal yetmezlik veya diffüz alveoler hemoraji varlığında düşünülür.</li><li><strong>Remisyon İdamesi:</strong> Azatioprin, Metotreksat veya Rituksimab (genellikle 18-24 ay).</li><li><strong>Avacopan:</strong> Yeni nesil kompleman C5a reseptör antagonisti, steroid ihtiyacını azaltmak için indüksiyonda eklenebilir.</li></ul>"
+      "html": "<p>Tedavi iki aşamalıdır:</p><ul class=\"mb-4\"><li><strong>Remisyon İndüksiyonu (Akut Faz):</strong> Yüksek doz Glukokortikoid + <strong>Siklofosfamid</strong> veya <strong>Rituksimab</strong>. <em>Plazmaferez:</em> Ağır renal yetmezlik veya diffüz alveoler hemoraji varlığında düşünülür.</li><li><strong>Remisyon İdamesi:</strong> Azatioprin, Metotreksat veya Rituksimab (genellikle 18-24 ay).</li><li><strong>Avacopan:</strong> Yeni nesil kompleman C5a reseptör antagonisti, steroid ihtiyacını azaltmak için indüksiyonda eklenebilir.</li></ul><figure class=\"my-6\"><a href=\"/images/romatoloji/anca-notrofil-c5a-avakopan.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/romatoloji/anca-notrofil-c5a-avakopan.svg\" width=\"640\" height=\"390\" loading=\"lazy\" alt=\"ANCA ve C5a nötrofili etkinleştirir, nötrofil küçük damar duvarını yıkar. Rituksimab B hücresini, avakopan C5a reseptörünü hedefler.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Avakopan nötrofilin C5a kapısını kapatır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }

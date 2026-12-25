@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" width="640" height="426" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">GPA, MPA ve EGPA’nın organ, patoloji ve ANCA farkları</title>
+<desc id="d">Üç sütun. GPA: üst ve alt solunum yolu ile böbrek tutulur, granülom vardır, olguların yüzde 90’ında PR3-ANCA pozitiftir. MPA: böbrek ve akciğer kapillerleri tutulur, alveol kanaması olur, granülom yoktur, genellikle MPO-ANCA pozitiftir. EGPA: astım ve eozinofili önce gelir, ANCA yüzde 40–50 pozitiftir; ANCA pozitifse böbrek, negatifse kalp tutulumu öne çıkar. Üçünde de küçük damar duvarında immün kompleks birikimi yoktur ya da çok azdır.</desc>
+<rect width="640" height="426" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Granülom, eozinofil ve ANCA üçünü ayırır</text>
+<rect x="20" y="46" width="190" height="176" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="115" y="68" font-size="14" font-weight="800" text-anchor="middle" fill="#7f1d1d">GPA</text>
+<path d="M107 84 C95 100 97 108 111 108 L121 108 C123 98 117 92 117 84 Z" fill="#fca5a5" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M107 122 C69 122 65 170 69 176 C81 180 101 174 107 164 Z M123 122 C161 122 165 170 161 176 C149 180 129 174 123 164 Z" fill="#fca5a5" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="87" cy="152" r="8" fill="#fff" stroke="#7f1d1d" stroke-width="1.5"/><circle cx="145" cy="142" r="6" fill="#fff" stroke="#7f1d1d" stroke-width="1.5"/>
+<ellipse cx="95" cy="200" rx="8" ry="13" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="135" cy="200" rx="8" ry="13" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="225" y="46" width="190" height="176" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="320" y="68" font-size="14" font-weight="800" text-anchor="middle" fill="#1e3a8a">MPA</text>
+<path d="M312 84 C300 100 302 108 316 108 L326 108 C328 98 322 92 322 84 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M312 122 C274 122 270 170 274 176 C286 180 306 174 312 164 Z M328 122 C366 122 370 170 366 176 C354 180 334 174 328 164 Z" fill="#fca5a5" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="286" cy="160" r="4" fill="#b91c1c" stroke="none" stroke-width="1.5"/><circle cx="298" cy="146" r="4" fill="#b91c1c" stroke="none" stroke-width="1.5"/><circle cx="294" cy="166" r="4" fill="#b91c1c" stroke="none" stroke-width="1.5"/><circle cx="344" cy="150" r="4" fill="#b91c1c" stroke="none" stroke-width="1.5"/><circle cx="356" cy="162" r="4" fill="#b91c1c" stroke="none" stroke-width="1.5"/><circle cx="348" cy="170" r="4" fill="#b91c1c" stroke="none" stroke-width="1.5"/>
+<ellipse cx="300" cy="200" rx="8" ry="13" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="340" cy="200" rx="8" ry="13" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="430" y="46" width="190" height="176" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="525" y="68" font-size="14" font-weight="800" text-anchor="middle" fill="#78350f">EGPA</text>
+<path d="M517 84 C505 100 507 108 521 108 L531 108 C533 98 527 92 527 84 Z" fill="#fde68a" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M517 122 C479 122 475 170 479 176 C491 180 511 174 517 164 Z M533 122 C571 122 575 170 571 176 C559 180 539 174 533 164 Z" fill="#fde68a" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M491 160 C499 150 503 164 511 150 M559 160 C551 150 547 164 539 150" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<ellipse cx="505" cy="200" rx="8" ry="13" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+<ellipse cx="545" cy="200" rx="8" ry="13" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="20" y="232" width="190" height="86" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="252" font-size="12.5" font-weight="800" fill="#7f1d1d">Granülom var</text><text x="32" y="271" font-size="11.5" fill="#7f1d1d">burun, sinüs, kulak</text><text x="32" y="289" font-size="11.5" fill="#7f1d1d">akciğerde kavite</text><text x="32" y="307" font-size="11.5" fill="#7f1d1d">PR3-ANCA %90</text>
+<rect x="225" y="232" width="190" height="86" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="237" y="252" font-size="12.5" font-weight="800" fill="#1e3a8a">Granülom yok</text><text x="237" y="271" font-size="11.5" fill="#1e3a8a">böbrek: glomerülonefrit</text><text x="237" y="289" font-size="11.5" fill="#1e3a8a">akciğer: alveol kanaması</text><text x="237" y="307" font-size="11.5" fill="#1e3a8a">çoğunlukla MPO-ANCA</text>
+<rect x="430" y="232" width="190" height="86" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="442" y="252" font-size="12.5" font-weight="800" fill="#78350f">Eozinofili</text><text x="442" y="271" font-size="11.5" fill="#78350f">önce astım, rinit</text><text x="442" y="289" font-size="11.5" fill="#78350f">sonra vaskülit</text><text x="442" y="307" font-size="11.5" fill="#78350f">ANCA %40–50</text>
+<rect x="20" y="330" width="395" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="350" font-size="12.5" font-weight="800" fill="#1e293b">Ortak: pauci-immün</text><text x="32" y="369" font-size="11.5" fill="#1e293b">damar duvarında immün kompleks yok ya da çok az</text><text x="32" y="387" font-size="11.5" fill="#1e293b">sonuç: nekrotizan glomerülonefrit</text>
+<rect x="430" y="330" width="190" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="442" y="350" font-size="12.5" font-weight="800" fill="#1e293b">EGPA’da ANCA</text><text x="442" y="369" font-size="11.5" fill="#1e293b">pozitif: böbrek</text><text x="442" y="387" font-size="11.5" fill="#1e293b">negatif: kalp</text>
+<text x="20" y="414" font-size="11.5" fill="#1e293b">renkli organ: tutulan yer · beyaz daire: granülom, kavite · kırmızı nokta: kanama</text>
+</svg>
