@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 316" width="640" height="316" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Bilateral adrenalektomi sonrası Nelson sendromunun gelişmesi</title>
+<desc id="d">Solda ameliyattan önce: hipofizdeki ACTH adenomu küçüktür; adrenal bezlerden gelen kortizol hipofizi kısmen baskılar. Sağda ameliyattan sonra: yüksek kortizolün freni kalkar, adenom büyür ve ACTH artar. Buna Nelson sendromu denir; yıllık hipofiz MR ile izlenir.</desc>
+<rect width="640" height="316" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kortizol freni kalkınca hipofiz adenomu büyüyebilir</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Adrenaller varken</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Adrenaller çıkınca</text>
+<path d="M320 48 L320 240" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M153 72 L177 72 L175 96 L155 96 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="165" cy="122" rx="46" ry="28" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<circle cx="181" cy="124" r="10" fill="#a78bfa" stroke="#5b21b6" stroke-width="1.5"/>
+<text x="247" y="104" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">ACTH</text>
+<text x="247" y="120" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">adenomu</text>
+<rect x="65" y="206" width="130" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="77" y="226" font-size="12.5" font-weight="800" fill="#78350f">Kortizol</text>
+<path d="M115 206 L137 152" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="141" y="190" font-size="11.5" font-weight="800" fill="#064e3b">fren var</text>
+<path d="M213 146 L241 172" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#o)"/>
+<text x="249" y="186" font-size="11.5" font-weight="800" fill="#4c1d95">ACTH ↑</text>
+<path d="M463 72 L487 72 L485 96 L465 96 Z" fill="#fde68a" stroke="#a16207" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="475" cy="122" rx="58" ry="38" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<circle cx="487" cy="122" r="28" fill="#a78bfa" stroke="#5b21b6" stroke-width="1.5"/>
+<text x="571" y="104" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">ACTH</text>
+<text x="571" y="120" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">adenomu</text>
+<rect x="375" y="206" width="130" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="387" y="226" font-size="12.5" font-weight="800" fill="#1e293b">Kortizol yok</text>
+<path d="M425 206 L441 166" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/><path d="M426 179 L440 193 M440 179 L426 193" stroke="#dc2626" stroke-width="4"/>
+<text x="451" y="190" font-size="11.5" font-weight="800" fill="#7f1d1d">fren kalktı</text>
+<path d="M523 156 L551 172" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#o)"/>
+<text x="559" y="186" font-size="11.5" font-weight="800" fill="#4c1d95">ACTH ↑↑</text>
+<rect x="20" y="252" width="600" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="272" font-size="12.5" font-weight="800" fill="#1e3a8a">İzlem: yıllık hipofiz MR</text><text x="32" y="291" font-size="11.5" fill="#1e3a8a">Hastalık, hipofizde ACTH adenomu olanlarda söz konusudur.</text>
+</svg>
