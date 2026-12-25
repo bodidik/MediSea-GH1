@@ -1,7 +1,7 @@
 {
   "title": "Antimikrobiyal Tedavi ve Direnç Mekanizmaları",
   "meta": {
-    "updatedAt": "22 Kas 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Enfeksiyon",
       "Antibiyotik",
@@ -15,6 +15,24 @@
     "order": 8,
     "nisan": "tegmen",
     "kaynaklar": [
+      {
+        "ad": "Lawrence KR, Adra M, Gillman PK. Serotonin toxicity associated with the use of linezolid: a review of postmarketing data. Clin Infect Dis 2006;42(11):1578–1583",
+        "yil": 2006,
+        "url": "https://doi.org/10.1086/503839",
+        "tur": "makale"
+      },
+      {
+        "ad": "Stevens DL, Herr D, Lampiris H, et al. Linezolid versus vancomycin for the treatment of methicillin-resistant Staphylococcus aureus infections. Clin Infect Dis 2002;34(11):1481–1490",
+        "yil": 2002,
+        "url": "https://doi.org/10.1086/340353",
+        "tur": "makale"
+      },
+      {
+        "ad": "Taylor JJ, Wilson JW, Estes LL. Linezolid and serotonergic drug interactions: a retrospective survey. Clin Infect Dis 2006;43(2):180–187",
+        "yil": 2006,
+        "url": "https://doi.org/10.1086/504809",
+        "tur": "makale"
+      },
       {
         "ad": "Lu Z, McInnes RS, Allen F, Gadar K, van Schaik W. Resistance to last-resort antibiotics in enterococci. FEMS Microbiol Rev 2025;49:fuaf057",
         "yil": 2025,
@@ -84,7 +102,7 @@
     },
     {
       "heading": "4. Protein Sentezi: Oksazolidinonlar ve Yeni Tetrasiklinler",
-      "html": "<div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Linezolid ve tedizolid</h4><ul class=\"text-[11px] text-rose-900 space-y-1.5 list-disc pl-4\"><li>50S alt birime bağlanıp başlatma kompleksinin oluşmasını engeller. MRSA bakteriyemisinde 95 hastalık randomize denemede linezolid ve vankomisinin klinik iyileşmesi benzer (%56'ya karşı %50).</li><li><strong>Direnç:</strong> 23S rRNA'nın V. bölgesinde G2576U gibi mutasyonlar ya da aktarılabilir genler: <em>cfr</em> (önce hayvan kökenli stafilokokta bulundu), <em>optrA</em> ve <em>poxtA</em> (hedefi koruyan ABC-F proteinleri). Avrupa koleksiyonlarında linezolide dirençli enterokokta optrA ve poxtA, cfr'den sık; optrA daha çok <em>E. faecalis</em>'te, poxtA daha çok <em>E. faecium</em>'da (Lu 2025). Linezolide dirençli <em>S. aureus</em> salgınları kullanım kısıtlaması ve enfeksiyon kontrolüyle sona erdi.</li><li><strong>Güvenlik:</strong> uzun kullanımı trombositopeni, anemi, laktik asidoz, periferik nöropati ve göz toksisitesi sınırlar; geri dönüşlü monoamin oksidaz engellemesi nedeniyle seçici serotonin geri alım engelleyicileriyle serotonin sendromu yapabilir (UpToDate).</li></ul></div><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Yeni tetrasiklinler</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Tigesiklin, eravasiklin ve omadasiklin MRSA ve VRE dahil birçok Gram pozitife laboratuvarda etkilidir; karın içi dokularda (karaciğer, safra) düzeyleri iyidir.</li><li>Ancak serum düzeyi düşük ve idrarla atılımı zayıftır: bakteriyemide ve idrar yolu enfeksiyonunda <strong>ana ilaç olarak kullanılmazlar</strong> (UpToDate).</li><li>Doksisiklin ve minosiklinin enterokoka etkisi, yaygın tetrasiklin dışa atım pompası ve ribozom koruma genleri nedeniyle değişkendir.</li></ul></div>"
+      "html": "<div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Linezolid ve tedizolid</h4><ul class=\"text-[11px] text-rose-900 space-y-1.5 list-disc pl-4\"><li>50S alt birime bağlanıp başlatma kompleksinin oluşmasını engeller. MRSA bakteriyemisinde 95 hastalık randomize denemede linezolid ve vankomisinin klinik iyileşmesi benzer (%56'ya karşı %50) (Stevens 2002).</li><li><strong>Direnç:</strong> 23S rRNA'nın V. bölgesinde G2576U gibi mutasyonlar ya da aktarılabilir genler: <em>cfr</em> (önce hayvan kökenli stafilokokta bulundu), <em>optrA</em> ve <em>poxtA</em> (hedefi koruyan ABC-F proteinleri). Avrupa koleksiyonlarında linezolide dirençli enterokokta optrA ve poxtA, cfr'den sık; optrA daha çok <em>E. faecalis</em>'te, poxtA daha çok <em>E. faecium</em>'da (Lu 2025). Linezolide dirençli <em>S. aureus</em> salgınları kullanım kısıtlaması ve enfeksiyon kontrolüyle sona erdi.</li><li><strong>Güvenlik:</strong> uzun kullanımı trombositopeni, anemi, laktik asidoz, periferik nöropati ve göz toksisitesi sınırlar; geri dönüşlü monoamin oksidaz engellemesi nedeniyle seçici serotonin geri alım engelleyicileriyle serotonin sendromu yapabilir (Lawrence 2006; Taylor 2006).</li></ul></div><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Yeni tetrasiklinler</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Tigesiklin, eravasiklin ve omadasiklin MRSA ve VRE dahil birçok Gram pozitife laboratuvarda etkilidir; karın içi dokularda (karaciğer, safra) düzeyleri iyidir.</li><li>Ancak serum düzeyi düşük ve idrarla atılımı zayıftır: bakteriyemide ve idrar yolu enfeksiyonunda <strong>ana ilaç olarak kullanılmazlar</strong> (UpToDate).</li><li>Doksisiklin ve minosiklinin enterokoka etkisi, yaygın tetrasiklin dışa atım pompası ve ribozom koruma genleri nedeniyle değişkendir.</li></ul></div>"
     },
     {
       "heading": "5. Uzun Etkili Lipoglikopeptitlerle Ayaktan Tedavi",
@@ -96,7 +114,7 @@
     },
     {
       "heading": "Okurken Dikkat",
-      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Eski sürümde düzeltilenler</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>\"Dalbavansinde Child-Pugh A–C'de doz ayarı gerekmez\"</strong> yanlış: Child-Pugh B–C'de çalışılmadı, üretici ayar vermez, dikkatle kullanılır.</li><li><strong>\"AUC kılavuzluğu modern standarttır\"</strong> değil: yeğlenir, sonuç üstünlüğü gösterilmedi.</li><li><strong>\"Omadasiklin VRE ve MRSA'da ardışık tedavi alternatifi\"</strong> fazla iyimser: yeni tetrasiklinler düşük serum düzeyi ve zayıf idrar atılımı nedeniyle bakteriyemi ve idrar yolu enfeksiyonunda ana ilaç değildir.</li><li><strong>\"cfr A2503'ü metiller, PhLOPSA direnci\"</strong> ayrıntısı okunan kaynaklarda yok; çıkarıldı. Kaynak cfr, optrA ve poxtA'yı aktarılabilir genler olarak verir.</li><li><strong>\"Tahterevalli etkisi daptomisinin zar hedefine ulaşmasını kolaylaştırır\"</strong> kesin değil: kaynak beta-laktamın daptomisin bağlanmasını artırabileceğini laboratuvar verisi olarak verir ve klinik verinin gerektiğini vurgular.</li><li><strong>\"MRSA/VRE bakteriyemisinde 10–12 mg/kg\"</strong>: okunan kaynakta 10–12 mg/kg derin <strong>enterokok</strong> enfeksiyonu içindir; VISA'da birleşik tedavide 8–10 mg/kg.</li></ul></div>"
+      "html": "<div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Eski sürümde düzeltilenler</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li><strong>\"Dalbavansinde Child-Pugh A–C'de doz ayarı gerekmez\"</strong> yanlış: Child-Pugh B–C'de çalışılmadı, üretici ayar vermez, dikkatle kullanılır.</li><li><strong>\"AUC kılavuzluğu modern standarttır\"</strong> değil: yeğlenir, sonuç üstünlüğü gösterilmedi.</li><li><strong>\"Omadasiklin VRE ve MRSA'da ardışık tedavi alternatifi\"</strong> fazla iyimser: yeni tetrasiklinler düşük serum düzeyi ve zayıf idrar atılımı nedeniyle bakteriyemi ve idrar yolu enfeksiyonunda ana ilaç değildir.</li><li><strong>\"cfr A2503'ü metiller, PhLOPSA direnci\"</strong> ayrıntısı okunan kaynaklarda yok; çıkarıldı. Kaynak cfr, optrA ve poxtA'yı aktarılabilir genler olarak verir.</li><li><strong>\"Tahterevalli etkisi daptomisinin zar hedefine ulaşmasını kolaylaştırır\"</strong> kesin değil: kaynak beta-laktamın daptomisin bağlanmasını artırabileceğini laboratuvar verisi olarak verir ve klinik verinin gerektiğini vurgular.</li><li><strong>\"MRSA/VRE bakteriyemisinde 10–12 mg/kg\"</strong>: okunan kaynakta 10–12 mg/kg derin <strong>enterokok</strong> enfeksiyonu içindir; VISA'da birleşik tedavide 8–10 mg/kg.</li><li>Parantez içindeki yazar ve yıl, bilginin çıktığı özgün çalışmayı gösterir. UpToDate adı, o kaynağın kendi önerisini ya da özgün çalışma göstermediği cümleyi belirtir. Özgün çalışmalar bu sayfanın dayandığı kaynakların kaynakçasından alındı ve özetleriyle karşılaştırıldı.</li></ul></div>"
     },
     {
       "heading": "Kaynaklar Arası Fark",
