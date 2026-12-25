@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Bispesifik antikorun etkisi ve yan etkilerinin zamanı</title>
+<desc id="d">Antikorun bir kolu T hücresindeki CD3 e, öteki kolu lenfoma hücresindeki CD20 ye bağlanır. Yakınlaşan T hücresi lenfoma hücresini öldürür, bu sırada sitokin salınır. Sitokin salınımı hastaların yaklaşık yarısında ilk 1–2 siklusta görülür, ağır olanı yüzde 5 ten azdır; doz basamaklı artırılır ve önce steroid verilir. Mosunetuzumab ile genel yanıt yüzde 80,9, tam yanıt yüzde 59,6; POD24 hastasında da benzerdir. Uzun dönemde B hücresi azalır, enfeksiyon riski artar.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">CD3×CD20 antikoru: T hücresini lenfoma hücresine bağlar</text>
+<circle cx="110" cy="124" r="58" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+<text x="98" y="122" font-size="11.5" font-weight="800" text-anchor="middle" fill="#14532d">T hücresi</text>
+<rect x="160" y="116" width="26" height="14" rx="3" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<text x="192" y="104" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">CD3</text>
+<circle cx="394" cy="124" r="58" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<text x="406" y="118" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">lenfoma</text>
+<text x="406" y="134" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">hücresi</text>
+<rect x="318" y="116" width="26" height="14" rx="3" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="308" y="104" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">CD20</text>
+<path d="M190 123 L252 140" fill="none" stroke="#16a34a" stroke-width="7" stroke-linecap="round" />
+<path d="M314 123 L252 140" fill="none" stroke="#dc2626" stroke-width="7" stroke-linecap="round" />
+<path d="M252 140 V178" fill="none" stroke="#7c3aed" stroke-width="7" stroke-linecap="round" />
+<text x="252" y="198" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">bispesifik antikor</text>
+<path d="M454 124 L486 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="488" y="92" width="132" height="64" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="554" y="112" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">hücre ölür</text><text x="554" y="130" font-size="11.5" text-anchor="middle" fill="#064e3b">hazır ilaç: üretim</text><text x="554" y="148" font-size="11.5" text-anchor="middle" fill="#064e3b">beklenmez</text>
+<path d="M110 184 L110 214" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="216" width="180" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="110" y="236" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">sitokin salınır (CRS)</text>
+<text x="226" y="226" font-size="11.5" font-weight="800" fill="#1e293b">Mosunetuzumab</text>
+<text x="226" y="246" font-size="11.5" fill="#1e293b">genel yanıt</text>
+<rect x="300" y="234" width="162" height="15" rx="4" fill="#059669"/>
+<text x="470" y="246" font-size="11.5" font-weight="800" fill="#1e293b">%80,9</text>
+<text x="226" y="268" font-size="11.5" fill="#1e293b">tam yanıt</text>
+<rect x="300" y="256" width="119" height="15" rx="4" fill="#34d399"/>
+<text x="427" y="268" font-size="11.5" font-weight="800" fill="#1e293b">%59,6</text>
+<text x="516" y="246" font-size="11" fill="#1e293b">POD24’te de</text>
+<text x="516" y="260" font-size="11" fill="#1e293b">benzer</text>
+<rect x="20" y="288" width="290" height="82" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="308" font-size="12.5" font-weight="800" fill="#78350f">İlk 1–2 siklus: CRS</text><text x="32" y="327" font-size="11.5" font-weight="800" fill="#78350f">yaklaşık yarısında; ağırı &lt;%5</text><text x="32" y="345" font-size="11.5" fill="#78350f">basamaklı doz + önceden steroid</text><text x="32" y="363" font-size="11.5" fill="#78350f">ilerlerse tosilizumab, steroid</text>
+<rect x="330" y="288" width="290" height="82" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="308" font-size="12.5" font-weight="800" fill="#1e3a8a">Aylar içinde: enfeksiyon</text><text x="342" y="327" font-size="11.5" font-weight="800" fill="#1e3a8a">B hücresi azalır, IgG düşer, nötropeni</text><text x="342" y="345" font-size="11.5" fill="#1e3a8a">VZV (gerekirse PJP) koruması</text><text x="342" y="363" font-size="11.5" fill="#1e3a8a">IgG izlemi, gerekirse IVIG</text>
+<rect x="20" y="386" width="600" height="38" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="320" y="406" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Nörotoksisite (ICANS) CAR-T’den farklı olarak nadirdir, olan da çoğunlukla evre 1–2’dir</text>
+</svg>

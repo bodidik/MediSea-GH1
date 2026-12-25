@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 456" width="640" height="456" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">ADPKD kist hücresinde insülin, glukoz, AMPK ve metformin</title>
+<desc id="d">Kist epitel hücresi: insülin ve IGF-1 ERK ile mTORC1 yolunu uyarır, hücre çoğalır. Yüksek glukoz aerobik glikolizi besler, TMEM16A ve CFTR klor kanallarını artırır, kist boşluğuna klor ve su geçer. AMPK mTORC1 ve CFTR yi frenler; enerji fazlasında bu fren zayıflar, metformin onu çalıştırır. Bunlar deney verisidir. Hastada yıllık böbrek hacmi artışı normal kiloluda yüzde 6,1, fazla kiloluda 7,9, obezde 9,4 tür. Metformin iki faz 2 çalışmada böbrek hacmini ve eGFR yi anlamlı değiştirmemiştir.</desc>
+<rect width="640" height="456" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İnsülin direnci kist hücresini nasıl besleyebilir?</text>
+<rect x="150" y="44" width="330" height="210" rx="16" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<text x="315" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Kist epitel hücresi</text>
+<text x="76" y="62" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Kan</text>
+<rect x="482" y="44" width="138" height="210" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="551" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#075985">Kist boşluğu</text>
+<rect x="20" y="82" width="112" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="76" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">insülin, IGF-1 ↑</text>
+<path d="M132 102 L164 102" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="166" y="82" width="130" height="40" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="231" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">ERK, mTORC1</text>
+<path d="M296 102 L344 102" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="346" y="82" width="120" height="40" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="406" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">hücre çoğalır</text>
+<rect x="20" y="200" width="112" height="40" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="76" y="220" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">glukoz ↑</text>
+<path d="M132 220 L164 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="166" y="200" width="130" height="40" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="231" y="220" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">aerobik glikoliz</text>
+<path d="M132 206 C150 184 320 188 344 210" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="346" y="194" width="120" height="46" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="406" y="214" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">TMEM16A</text><text x="406" y="232" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">CFTR ↑</text>
+<path d="M466 216 L520 216" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="562" y="212" font-size="11.5" font-weight="800" text-anchor="middle" fill="#075985">Cl⁻, su</text>
+<text x="562" y="228" font-size="11" text-anchor="middle" fill="#1e293b">kist büyür</text>
+<rect x="196" y="140" width="84" height="34" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="238" y="160" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">AMPK</text>
+<path d="M238 140 L238 126" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M280 160 L376 190" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="140" width="112" height="34" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="76" y="160" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">metformin</text>
+<path d="M132 157 L194 157" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="400" y="158" font-size="11" font-weight="800" text-anchor="middle" fill="#065f46">AMPK: fren</text>
+<text x="20" y="280" font-size="12.5" font-weight="800" fill="#1e293b">Hastada: yıllık böbrek hacmi artışı (gözlemsel)</text>
+<text x="20" y="304" font-size="11.5" fill="#1e293b">normal kilolu</text>
+<rect x="112" y="291" width="109.8" height="17" rx="4" fill="#fcd34d"/>
+<text x="231.8" y="304" font-size="11.5" font-weight="800" fill="#1e293b">%6,1</text>
+<text x="20" y="328" font-size="11.5" fill="#1e293b">fazla kilolu</text>
+<rect x="112" y="315" width="142.20000000000002" height="17" rx="4" fill="#f59e0b"/>
+<text x="264.20000000000005" y="328" font-size="11.5" font-weight="800" fill="#1e293b">%7,9</text>
+<text x="20" y="352" font-size="11.5" fill="#1e293b">obez</text>
+<rect x="112" y="339" width="169.20000000000002" height="17" rx="4" fill="#b45309"/>
+<text x="291.20000000000005" y="352" font-size="11.5" font-weight="800" fill="#1e293b">%9,4</text>
+<rect x="340" y="270" width="280" height="92" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="352" y="290" font-size="12.5" font-weight="800" fill="#1e293b">Metformin hastada</text><text x="352" y="309" font-size="11.5" font-weight="800" fill="#1e293b">iki faz 2 çalışmada böbrek hacmi ve</text><text x="352" y="327" font-size="11.5" font-weight="800" fill="#1e293b">eGFR’de anlamlı fark yok</text><text x="352" y="345" font-size="11.5" fill="#1e293b">KDIGO 2025: bu amaçla önerilmez</text>
+<rect x="20" y="376" width="600" height="64" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="396" font-size="12.5" font-weight="800" fill="#7f1d1d">Üstteki hücre şeması deney verisidir</text><text x="32" y="415" font-size="11.5" font-weight="800" fill="#7f1d1d">Obezite daha hızlı büyümeyle ilişkilidir, neden olduğu kanıtlanmamıştır; eGFR ile ilişkisi tutarsız</text>
+</svg>

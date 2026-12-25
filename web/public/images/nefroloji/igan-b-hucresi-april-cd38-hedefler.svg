@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" width="640" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">IgA nefropatisinde B hücresi ve plazma hücresi hedefleri</title>
+<desc id="d">Üstte hücre dizisi: naif B hücresi BAFF ile yaşar ve CD20 taşır; APRIL ve TACI ile IgA ya sınıf değiştirir; uzun ömürlü plazma hücresi APRIL ve BCMA ile yaşar, CD38 taşır, CD20 taşımaz. Plazma hücresi galaktoz eksik IgA1 ve ona karşı antikor salgılar, immün kompleks oluşup glomerüle çöker. Rituksimab yalnız CD20 li hücreyi yok ettiği için başarısız olmuştur. Anti-APRIL sınıf değişimini ve plazma hücresini, TACI-Fc BAFF ile APRIL i birlikte, anti-CD38 plazma hücresini doğrudan hedefler.</desc>
+<rect width="640" height="446" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">IgA nefropatisi: hangi ilaç hücrenin hangi evresini vurur?</text>
+<circle cx="80" cy="100" r="40" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="80" y="98" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">naif B</text>
+<text x="80" y="112" font-size="11" text-anchor="middle" fill="#1e293b">CD20⁺</text>
+<path d="M120 100 L216 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="168" y="90" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">IgA’ya geçiş</text>
+<circle cx="258" cy="100" r="40" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<text x="258" y="98" font-size="11" font-weight="800" text-anchor="middle" fill="#4c1d95">plazmablast</text>
+<text x="258" y="112" font-size="11" text-anchor="middle" fill="#1e293b">CD20 az</text>
+<path d="M298 100 L366 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="412" cy="100" r="44" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+<text x="412" y="90" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">plazma</text>
+<text x="412" y="104" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">hücresi</text>
+<text x="412" y="119" font-size="11" text-anchor="middle" fill="#1e293b">CD38⁺ CD20⁻</text>
+<path d="M456 100 L484 100" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="486" y="62" width="134" height="78" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="553" y="82" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Gd-IgA1 + ona</text><text x="553" y="100" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">karşı antikor</text>
+<path d="M553 140 L553 166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="486" y="168" width="134" height="56" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="553" y="188" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">immün kompleks</text><text x="553" y="206" font-size="11.5" text-anchor="middle" fill="#7f1d1d">glomerülde çöker</text>
+<rect x="34" y="176" width="92" height="34" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="80" y="196" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">BAFF</text>
+<path d="M80 176 L80 142" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="222" y="176" width="92" height="34" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="268" y="196" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">APRIL</text>
+<path d="M236 176 L172 108" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M314 184 L386 140" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="390" y="176" font-size="11" text-anchor="middle" fill="#1e293b">yaşatır (BCMA)</text>
+<text x="152" y="152" font-size="11" text-anchor="middle" fill="#1e293b">TACI</text>
+<text x="20" y="246" font-size="12.5" font-weight="800" fill="#1e293b">İlaçlar nereyi durdurur?</text>
+<rect x="20" y="258" width="144" height="104" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="278" font-size="12.5" font-weight="800" fill="#1e293b">Rituksimab</text><text x="32" y="297" font-size="11.5" font-weight="800" fill="#1e293b">CD20⁺ B hücresi</text><text x="32" y="315" font-size="11.5" fill="#1e293b">plazma hücresi kalır</text><text x="32" y="333" font-size="11.5" fill="#1e293b">→ çalışmada başarısız</text>
+<rect x="172" y="258" width="144" height="104" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="184" y="278" font-size="12.5" font-weight="800" fill="#064e3b">Anti-APRIL</text><text x="184" y="297" font-size="11.5" font-weight="800" fill="#064e3b">APRIL</text><text x="184" y="315" font-size="11.5" fill="#064e3b">sibeprenlimab</text><text x="184" y="333" font-size="11.5" fill="#064e3b">zigakibart</text><text x="184" y="351" font-size="11.5" fill="#064e3b">IgG büyük ölçüde kalır</text>
+<rect x="324" y="258" width="144" height="104" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="336" y="278" font-size="12.5" font-weight="800" fill="#4c1d95">TACI-Fc tuzağı</text><text x="336" y="297" font-size="11.5" font-weight="800" fill="#4c1d95">BAFF + APRIL</text><text x="336" y="315" font-size="11.5" fill="#4c1d95">atacicept, telitacicept</text><text x="336" y="333" font-size="11.5" fill="#4c1d95">povetacicept</text><text x="336" y="351" font-size="11.5" fill="#4c1d95">IgG, IgM de düşer</text>
+<rect x="476" y="258" width="144" height="104" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="488" y="278" font-size="12.5" font-weight="800" fill="#78350f">Anti-CD38</text><text x="488" y="297" font-size="11.5" font-weight="800" fill="#78350f">plazma hücresi</text><text x="488" y="315" font-size="11.5" fill="#78350f">felzartamab</text><text x="488" y="333" font-size="11.5" fill="#78350f">mezagitamab</text><text x="488" y="351" font-size="11.5" fill="#78350f">hücreyi yok eder</text>
+<rect x="20" y="378" width="600" height="52" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="320" y="398" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">Ortak hedef: zincirin başı (1. ve 2. vuruş); böbrekteki hasar (4. vuruş) sonuçtur</text><text x="320" y="416" font-size="11.5" text-anchor="middle" fill="#1e3a8a">felzartamabın böbrek işlevini koruduğu için ek kanıt gerekir (Floege 2025)</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ektopik CRH salgısının petrozal sinüs örneklemesini yanıltması</title>
+<desc id="d">Timus ya da pankreastaki nöroendokrin tümör kana CRH verir. CRH hipofizdeki normal kortikotrop hücreleri sürekli uyarır, hiperplazi gelişir ve ACTH hipofizden çıkar. ACTH böbrek üstü bezinden kortizol salgılatır. Petrozal sinüste ACTH çevre kanından yüksektir: oran uyarı öncesi 2 nin, uyarı sonrası 3 ün üzerindedir. Test hipofizi gösterir, oysa kaynak tümördür. Sonuç gereksiz hipofiz ameliyatıdır; önce göğüs ve karın görüntülemesi ile Ga-68 DOTATATE PET yapılmalıdır.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Ektopik CRH: tümör başka yerde, suçlu görünen hipofiz</text>
+<rect x="20" y="60" width="160" height="84" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="80" font-size="12.5" font-weight="800" fill="#7f1d1d">Gerçek kaynak</text><text x="32" y="99" font-size="11.5" fill="#7f1d1d">timus ya da pankreas</text><text x="32" y="117" font-size="11.5" font-weight="800" fill="#7f1d1d">nöroendokrin tümörü</text>
+<circle cx="152" cy="78" r="12" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<path d="M180 104 L244 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="212" y="94" font-size="11.5" font-weight="800" text-anchor="middle" fill="#b91c1c">CRH</text>
+<rect x="246" y="44" width="170" height="132" rx="60" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="331" y="74" font-size="12.5" font-weight="800" text-anchor="middle" fill="#4c1d95">Hipofiz</text>
+<circle cx="286" cy="104" r="11" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="314" cy="98" r="11" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="342" cy="104" r="11" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="370" cy="98" r="11" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="300" cy="126" r="11" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="330" cy="124" r="11" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="360" cy="126" r="11" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="331" y="158" font-size="11" text-anchor="middle" fill="#1e293b">normal hücre, hiperplazi</text>
+<path d="M416 104 L474 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="445" y="94" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">ACTH</text>
+<rect x="476" y="70" width="144" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="548" y="90" font-size="12.5" font-weight="800" text-anchor="middle" fill="#78350f">Böbrek üstü bezi</text><text x="548" y="109" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">kortizol ↑</text>
+<path d="M331 176 L331 206" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="208" width="600" height="116" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="34" y="230" font-size="12.5" font-weight="800" fill="#1e293b">Petrozal sinüs örneklemesinde ACTH</text>
+<text x="34" y="258" font-size="11.5" fill="#1e293b">petrozal sinüs</text>
+<rect x="126" y="245" width="210" height="18" rx="4" fill="#7c3aed"/>
+<text x="34" y="288" font-size="11.5" fill="#1e293b">çevre kanı</text>
+<rect x="126" y="275" width="62" height="18" rx="4" fill="#a78bfa"/>
+<text x="34" y="314" font-size="11" fill="#1e293b">temsilî</text>
+<text x="360" y="252" font-size="11.5" font-weight="800" fill="#1e293b">oran &gt;2 (uyarı öncesi)</text>
+<text x="360" y="272" font-size="11.5" font-weight="800" fill="#1e293b">oran &gt;3 (uyarı sonrası)</text>
+<text x="360" y="298" font-size="12.5" font-weight="800" fill="#b91c1c">Test “hipofiz” der: YANLIŞ</text>
+<rect x="20" y="340" width="290" height="86" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="360" font-size="12.5" font-weight="800" fill="#7f1d1d">Tuzağın bedeli</text><text x="32" y="379" font-size="11.5" font-weight="800" fill="#7f1d1d">3 hastada gereksiz hipofiz ameliyatı</text><text x="32" y="397" font-size="11.5" fill="#7f1d1d">yüksek doz deksametazon ve desmopressin</text><text x="32" y="415" font-size="11.5" fill="#7f1d1d">testleri de yanıltır</text>
+<rect x="330" y="340" width="290" height="86" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="360" font-size="12.5" font-weight="800" fill="#064e3b">Doğru sıra</text><text x="342" y="379" font-size="11.5" font-weight="800" fill="#064e3b">önce göğüs ve karın BT/MR,</text><text x="342" y="397" font-size="11.5" font-weight="800" fill="#064e3b">⁶⁸Ga-DOTATATE PET/BT</text><text x="342" y="415" font-size="11.5" fill="#064e3b">hipofiz ameliyatı en son</text>
+</svg>
