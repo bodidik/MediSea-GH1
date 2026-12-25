@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 442" width="640" height="442" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kronik böbrek hastalığında fosfat, FGF-23, Klotho ve PTH</title>
+<desc id="d">Solda erken evre: fosfor yüküne yanıt olarak kemikten FGF-23 salınır, Klotho ile böbrekte fosfat atılımını artırır ve kalsitriol yapımını azaltır; PTH yükselir; kan fosfatı normal kalır. Sağda ileri evre: Klotho azalır, böbrek FGF-23 hormonuna direnç gösterir, fosfat atılamaz. PTH kemiği yıkar ve kana daha çok fosfat verir. Fosfat damar düz kas hücresini kemik benzeri hücreye dönüştürür; damar kireçlenir.</desc>
+<rect width="640" height="442" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">KBH’de fosfat: önce denge, sonra kısır döngü</text>
+<rect x="20" y="44" width="290" height="248" rx="12" fill="#fff" stroke="#059669" stroke-width="2"/>
+<text x="165" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#064e3b">Erken evre: dengeleme</text>
+<rect x="44" y="76" width="230" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="159" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">Fosfor yükü</text>
+<path d="M159 108 L159 121" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="44" y="122" width="230" height="32" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="159" y="142" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">Kemikten FGF-23 ↑</text>
+<path d="M159 154 L159 167" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="44" y="168" width="230" height="32" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="159" y="188" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">Klotho var: fosfat idrarla atılır</text>
+<path d="M159 200 L159 213" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="44" y="214" width="230" height="32" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="159" y="234" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kalsitriol ↓ → PTH ↑ (o da attırır)</text>
+<text x="165" y="278" font-size="12.5" font-weight="800" text-anchor="middle" fill="#064e3b">kan fosfatı normal</text>
+<rect x="330" y="44" width="290" height="248" rx="12" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+<text x="475" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">İleri evre: GFR &lt; 20–30</text>
+<rect x="354" y="76" width="230" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="469" y="96" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">Nefron az, Klotho ↓</text>
+<path d="M469 108 L469 121" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="354" y="122" width="230" height="32" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="469" y="142" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">FGF-23 çok yüksek ama direnç var</text>
+<path d="M469 154 L469 167" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="354" y="168" width="230" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="469" y="188" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Fosfat atılamaz, kanda birikir</text>
+<path d="M469 200 L469 213" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="354" y="214" width="230" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="469" y="234" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">PTH kemiği yıkar: kana Ca ve P</text>
+<text x="475" y="278" font-size="12.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">kan fosfatı ↑</text>
+<path d="M584 230 H604 V184 H586" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M475 292 L475 312" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="314" width="600" height="54" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="320" y="334" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Fosfat damar düz kas hücresine girer → hücre kemik hücresine benzer → damar kireçlenir</text><text x="320" y="352" font-size="11.5" text-anchor="middle" fill="#7f1d1d">kemikte renal osteodistrofi, kalpte sol ventrikül hipertrofisi (FGF-23)</text>
+<rect x="20" y="384" width="600" height="42" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="320" y="404" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">Kan fosfatı yükselmeden çok önce FGF-23 ve PTH yükselmiştir</text>
+</svg>

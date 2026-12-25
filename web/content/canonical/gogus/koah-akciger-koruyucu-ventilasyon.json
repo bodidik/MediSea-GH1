@@ -2,7 +2,7 @@
   "title": "Akciğer Koruyucu Ventilasyon Kriterleri (KOAH)",
   "meta": {
     "kaynakca": "koah",
-    "updatedAt": "8 Eki 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Göğüs Hastalıkları",
       "KOAH",
@@ -25,7 +25,7 @@
     },
     {
       "heading": "2. Dinamik Hiperinflasyon (Oto-PEEP) İzlemi ve Müdahalesi",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Mekanik ventilasyon esnasında tepe havayolu basıncında yükselme, ekshale edilen hacimde düşüş, akım-hacim halkalarında ekspiratuar akımın bir sonraki soluktan önce sıfıra ulaşmaması ve aniden gelişen hipotansiyon, oto-PEEP / breath-stacking varlığını gösterir.</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-xs uppercase mb-2 tracking-wider\">Diskonneksiyon testi</h4><p class=\"text-sm leading-relaxed mb-3 text-rose-900\">Oto-PEEP şüphesinde anestezi/ventilatör devresinin geçici olarak (&lt; 1 dakika) ayrılması (disconnection) hapsolan havanın tahliyesini sağlar. Venöz dönüşün rahatlamasıyla kan basıncının hızla düzelmesi hem tanısal hem de tedavi edicidir.</p></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Mekanik ventilasyon esnasında tepe havayolu basıncında yükselme, ekshale edilen hacimde düşüş, akım-hacim halkalarında ekspiratuar akımın bir sonraki soluktan önce sıfıra ulaşmaması ve aniden gelişen hipotansiyon, oto-PEEP / breath-stacking varlığını gösterir.</p><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-xs uppercase mb-2 tracking-wider\">Diskonneksiyon testi</h4><p class=\"text-sm leading-relaxed mb-3 text-rose-900\">Oto-PEEP şüphesinde anestezi/ventilatör devresinin geçici olarak (&lt; 1 dakika) ayrılması (disconnection) hapsolan havanın tahliyesini sağlar. Venöz dönüşün rahatlamasıyla kan basıncının hızla düzelmesi hem tanısal hem de tedavi edicidir.</p></div><figure class=\"my-6\"><a href=\"/images/gogus/koah-oto-peep-hacim-zaman.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/gogus/koah-oto-peep-hacim-zaman.svg\" width=\"640\" height=\"452\" loading=\"lazy\" alt=\"Sık solukta hava boşalmadan yenisi gelir ve akciğer hacmi basamak basamak artar; soluk seyreltilip ekspirasyon uzatılınca akciğer tabana kadar boşalır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Oto-PEEP: soluk boşalmadan yenisi gelir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }
