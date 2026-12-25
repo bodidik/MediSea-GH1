@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 388" width="640" height="388" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Denosumab kesilince osteoklastların geri dönmesi ve çıkış planı</title>
+<desc id="d">Solda denosumab varken antikor RANKL yi tutar, osteoklast azdır ve omur sağlamdır. Sağda bırakılınca antikor kalkar, osteoklastlar çoğalır, omurlar çöker. Altta çıkış planı: son dozdan 6 ay sonra zoledronik asit, 6 ay sonra CTX e göre gerekirse ikinci doz. Tek başına teriparatide geçmek kemik kaybını artırır.</desc>
+<rect width="640" height="388" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Denosumabı bırakmak frene basılı ayağı çekmek gibidir</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">İlaç varken</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">İlaç bırakılınca</text>
+<path d="M320 48 L320 216" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="30" y="72" width="104" height="26" rx="8" fill="#064e3b"/><text x="82" y="89" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">denosumab</text>
+<path d="M82 98 L82 118" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="94" y="116" font-size="11.5" font-weight="800" fill="#064e3b">RANKL’yi bağlar</text>
+<path d="M62 158 C56 126 108 126 102 158 L94 152 L86 160 L78 152 L70 160 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/><circle cx="75" cy="144" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/><circle cx="88" cy="142" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<text x="82" y="186" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">osteoklast az</text>
+<rect x="222" y="72" width="64" height="24" rx="5" fill="#e7e5e4" stroke="#57534e" stroke-width="2"/>
+<rect x="222" y="104" width="64" height="24" rx="5" fill="#e7e5e4" stroke="#57534e" stroke-width="2"/>
+<rect x="222" y="136" width="64" height="24" rx="5" fill="#e7e5e4" stroke="#57534e" stroke-width="2"/>
+<rect x="222" y="168" width="64" height="24" rx="5" fill="#e7e5e4" stroke="#57534e" stroke-width="2"/>
+<rect x="340" y="72" width="104" height="26" rx="8" fill="#1e293b"/><text x="392" y="89" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">antikor yok</text>
+<path d="M342 140 C336 108 388 108 382 140 L374 134 L366 142 L358 134 L350 142 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/><circle cx="355" cy="126" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/><circle cx="368" cy="124" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<path d="M392 144 C386 112 438 112 432 144 L424 138 L416 146 L408 138 L400 146 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/><circle cx="405" cy="130" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/><circle cx="418" cy="128" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<path d="M346 178 C340 146 392 146 386 178 L378 172 L370 180 L362 172 L354 180 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/><circle cx="359" cy="164" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/><circle cx="372" cy="162" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<path d="M398 182 C392 150 444 150 438 182 L430 176 L422 184 L414 176 L406 184 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/><circle cx="411" cy="168" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/><circle cx="424" cy="166" r="3.5" fill="#7f1d1d" stroke="none" stroke-width="1.5"/>
+<text x="392" y="206" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">osteoklast sekmesi</text>
+<path d="M446 146 L506 146" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="520" y="72" width="64" height="24" rx="5" fill="#e7e5e4" stroke="#57534e" stroke-width="2"/>
+<path d="M520 106 L584 118 L584 126 L520 126 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M520 132 L584 146 L584 154 L520 154 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>
+<rect x="520" y="160" width="64" height="24" rx="5" fill="#e7e5e4" stroke="#57534e" stroke-width="2"/>
+<text x="552" y="206" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">çok sayıda omur kırığı</text>
+<text x="20" y="240" font-size="13" font-weight="800" fill="#1e293b">Çıkış planı</text>
+<path d="M20 278 L622 278" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="264" width="112" height="28" rx="8" fill="#064e3b"/><text x="76" y="282" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">son denosumab</text>
+<rect x="200" y="264" width="150" height="28" rx="8" fill="#1e3a8a"/><text x="275" y="282" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">zoledronik asit</text>
+<rect x="424" y="264" width="150" height="28" rx="8" fill="#1e293b"/><text x="499" y="282" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">CTX’e bak</text>
+<text x="166" y="268" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">6 ay</text>
+<text x="387" y="268" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">6 ay</text>
+<rect x="20" y="304" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="324" font-size="12.5" font-weight="800" fill="#78350f">Tek doz yetmeyebilir</text><text x="32" y="343" font-size="11.5" fill="#78350f">özellikle 3 yıldan uzun kullananda</text><text x="32" y="361" font-size="11.5" fill="#78350f">CTX yüksekse ikinci doz düşünülür</text>
+<rect x="330" y="304" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="324" font-size="12.5" font-weight="800" fill="#7f1d1d">Tek başına teriparatide geçme</text><text x="342" y="343" font-size="11.5" fill="#7f1d1d">omurga ve kalçada kemik kaybı artar</text><text x="342" y="361" font-size="11.5" fill="#7f1d1d">geçilecekse denosumab birlikte sürer</text>
+</svg>
