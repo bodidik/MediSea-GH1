@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">D vitamini analogları ile kalsimimetiklerin PTH ve kalsiyum-fosfor üzerindeki etkisi</title>
+<desc id="d">Ortada paratiroid bezi vardır. Solda D vitamini analogları PTH salınımını baskılar ama bağırsaktan kalsiyum ve fosfor emilimini artırır; hiperkalsemi ve damar kalsifikasyonu riski doğar. Sağda kalsimimetikler CaSR’yi duyarlılaştırarak PTH salınımını doğrudan baskılar, bağırsak emilimini artırmaz; kalsiyum ve fosfor düşer, hipokalsemi riski doğar. İki yolda da PTH hedeften fazla baskılanırsa adinamik kemik hastalığı gelişebilir.</desc>
+<rect width="640" height="370" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">PTH’yi düşüren iki yol, kalsiyuma iki zıt etki</text>
+<ellipse cx="320" cy="94" rx="46" ry="32" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="320" y="88" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">paratiroid</text>
+<text x="320" y="106" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">PTH ↓</text>
+<rect x="20" y="60" width="215" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="80" font-size="12.5" font-weight="800" fill="#78350f">D vitamini analoğu</text><text x="32" y="99" font-size="11.5" fill="#78350f">kalsitriol, parikalsitol,</text><text x="32" y="117" font-size="11.5" fill="#78350f">alfakalsidol</text>
+<rect x="405" y="60" width="215" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="417" y="80" font-size="12.5" font-weight="800" fill="#1e3a8a">Kalsimimetik</text><text x="417" y="99" font-size="11.5" fill="#1e3a8a">CaSR’nin kalsiyuma</text><text x="417" y="117" font-size="11.5" fill="#1e3a8a">duyarlılığını artırır</text>
+<path d="M235 94 L268 94" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M405 94 L372 94" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M127 128 L127 148" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M512 128 L512 148" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="150" width="215" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="170" font-size="12.5" font-weight="800" fill="#7f1d1d">Bağırsak emilimi ↑</text><text x="32" y="189" font-size="11.5" fill="#7f1d1d">kalsiyum ↑ · fosfor ↑</text>
+<path d="M127.5 200 L127.5 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="220" width="215" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="240" font-size="12.5" font-weight="800" fill="#7f1d1d">Risk</text><text x="32" y="259" font-size="11.5" fill="#7f1d1d">hiperkalsemi</text><text x="32" y="277" font-size="11.5" fill="#7f1d1d">damar kalsifikasyonu</text>
+<rect x="405" y="150" width="215" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="417" y="170" font-size="12.5" font-weight="800" fill="#064e3b">Bağırsak emilimi artmaz</text><text x="417" y="189" font-size="11.5" fill="#064e3b">kalsiyum ↓ · fosfor ↓</text>
+<path d="M512.5 200 L512.5 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="405" y="220" width="215" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="417" y="240" font-size="12.5" font-weight="800" fill="#78350f">Risk</text><text x="417" y="259" font-size="11.5" fill="#78350f">hipokalsemi</text><text x="417" y="277" font-size="11.5" fill="#78350f">bulantı, kusma</text>
+<path d="M320 132 L320 218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="250" y="220" width="140" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="262" y="240" font-size="12.5" font-weight="800" fill="#1e293b">PTH fazla</text><text x="262" y="259" font-size="11.5" fill="#1e293b">baskılanırsa</text>
+<rect x="20" y="304" width="600" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="324" font-size="12.5" font-weight="800" fill="#4c1d95">Adinamik kemik hastalığı</text><text x="32" y="343" font-size="11.5" fill="#4c1d95">kemik döngüsü donar → BALP, intakt PINP ve PTH yakından izlenir</text>
+<path d="M320 270 L320 302" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+</svg>
