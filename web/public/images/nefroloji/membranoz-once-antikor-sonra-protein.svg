@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 364" width="640" height="364" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Membranöz nefropatide immünolojik ve klinik remisyonun zaman farkı</title>
+<desc id="d">Yatay eksen tedaviden sonraki süredir. Anti-PLA2R titresi önce düşer ve negatifleşir: immünolojik remisyon. Proteinüri aylar sonra geriler: klinik remisyon; aradaki fark bazen 12–24 aydır. Farkın nedeni podosit ve bazal membran onarımının zaman almasıdır. Altıncı ayda antikoru belirgin düşmüş ama proteinürisi süren hasta başarısız sayılmaz.</desc>
+<rect width="640" height="364" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Önce antikor düşer, protein sonra</text>
+<path d="M60 250 L60 56" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M60 250 L612 250" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="592" y="268" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">süre</text>
+<path d="M66 78 C110 80 130 200 190 232 C240 246 400 246 600 246" fill="none" stroke="#7c3aed" stroke-width="3.5"/>
+<path d="M66 84 C180 86 230 96 290 126 C380 172 440 220 600 234" fill="none" stroke="#d97706" stroke-width="3.5"/>
+<path d="M176 60 L176 250" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="176" y="267" font-size="11.5" text-anchor="middle" fill="#1e293b">6. ay</text>
+<text x="18" y="84" font-size="11" fill="#1e293b">yüksek</text>
+<text x="246" y="228" font-size="11.5" font-weight="800" fill="#4c1d95">anti-PLA2R</text>
+<text x="330" y="128" font-size="11.5" font-weight="800" fill="#78350f">proteinüri</text>
+<circle cx="176" cy="226" r="6" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<circle cx="176" cy="90" r="6" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+<text x="192" y="72" font-size="11.5" font-weight="800" fill="#1e293b">6. ayda: antikor düşük, protein hâlâ yüksek</text>
+<text x="192" y="88" font-size="11.5" font-weight="800" fill="#064e3b">→ başarısızlık değil</text>
+<path d="M232 240 L232 270 M556 232 L556 270" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M394 264 L552 264" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M394 264 L236 264" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="394" y="284" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">aylar, bazen 12–24 ay</text>
+<rect x="20" y="300" width="290" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="32" y="320" font-size="12.5" font-weight="800" fill="#4c1d95">İmmünolojik remisyon</text><text x="32" y="339" font-size="11.5" fill="#4c1d95">antikor yapımı durur, titre negatifleşir</text>
+<rect x="330" y="300" width="290" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="320" font-size="12.5" font-weight="800" fill="#78350f">Klinik remisyon</text><text x="342" y="339" font-size="11.5" fill="#78350f">süzgeç onarılır, protein kaçağı azalır</text>
+</svg>
