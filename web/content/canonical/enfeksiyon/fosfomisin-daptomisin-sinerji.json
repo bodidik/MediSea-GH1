@@ -1,7 +1,15 @@
 {
   "title": "Fosfomisin ve Daptomisin Sinerjisi",
   "meta": {
-    "updatedAt": "28 Mar 2026",
+    "kaynaklar": [
+      {
+        "ad": "Pujol M, Miró JM, Shaw E, et al. Daptomycin Plus Fosfomycin Versus Daptomycin Alone for Methicillin-resistant Staphylococcus aureus Bacteremia and Endocarditis: A Randomized Clinical Trial. Clin Infect Dis 2021;72(9):1517–1525",
+        "yil": 2021,
+        "url": "https://doi.org/10.1093/cid/ciaa1081",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "25 Ara 2026",
     "tags": ["Enfeksiyon", "Fosfomisin", "Daptomisin", "MRSA", "VRE", "Biyofilm", "Sinerji"],
     "parent": "fosfomisin-klinik-rehber",
     "order": 3
@@ -25,7 +33,7 @@
     },
     {
       "heading": "4. Klinik Yansımalar ve Çalışma Verileri",
-      "html": "<div class=\"space-y-4\"><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\"><div><h4 class=\"font-black text-slate-800 text-xs uppercase mb-2\">Mikrobiyolojik Eradikasyon</h4><p class=\"text-xs text-slate-600 leading-relaxed\">Klinik çalışmalarda (örn. <strong>BACSARM trial</strong>), daptomisin-fosfomisin kombinasyonu alan MRSA bakteremili hastalarda, daptomisin monoterapisine kıyasla 7. günde kalıcı bakteremi oranının anlamlı derecede düşük olduğu <strong>(%0'a karşı %6.2)</strong> ve mikrobiyolojik klerensin daha hızlı sağlandığı bildirilmiştir.</p></div><div><h4 class=\"font-black text-slate-800 text-xs uppercase mb-2\">VRE BSI Tedavisi</h4><p class=\"text-xs text-slate-600 leading-relaxed\">Vankomisin Dirençli Enterokok (VRE) kan dolaşımı enfeksiyonu (BSI) vakalarında, daptomisin-fosfomisin kombinasyonunun mortaliteyi monoterapilere göre <strong>yaklaşık %17.8 oranında azalttığı</strong> saptanmıştır.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-1 flex items-center gap-2\">🚨 Klinik Uyarı (Yan Etkiler)</h4><p class=\"text-xs text-rose-900 font-medium leading-relaxed\">Bu sinerjik etkileşim yüksek doz intravenöz rejimlerle (16-24 g/gün fosfomisin) optimize edilirken; <strong>sodyum yüklemesine bağlı hipernatremi/pulmoner ödem</strong> ve renal distal tübüler kayba bağlı <strong>hipokalemi</strong> riskleri açısından yakın elektrolit takibi uzman düzeyinde kesin bir zorunluluktur.</p></div></div>"
+      "html": "<div class=\"space-y-4\"><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\"><div><h4 class=\"font-black text-slate-800 text-xs uppercase mb-2\">Mikrobiyolojik Eradikasyon</h4><p class=\"text-xs text-slate-600 leading-relaxed\">MRSA bakteremisinde <strong>BACSARM</strong> çalışmasının birincil sonlanımında, tedavi bitiminden 6 hafta sonraki tedavi başarısında, kombinasyon ile tek başına daptomisin arasında <strong>anlamlı fark yoktu (%54,1'e karşı %42,0; p=0,135)</strong>. Mikrobiyolojik başarısızlık (0'a karşı 9 hasta) ve komplike bakteremi (%16,2'ye karşı %32,1) kombinasyonla daha azdı; buna karşılık yan etki nedeniyle tedaviyi bırakma daha sıktı (%17,6'ya karşı %4,9) (Pujol 2021). 7. günde kalıcı bakteremi oranı %0'a karşı %6,2 bildirilmiştir.</p></div><div><h4 class=\"font-black text-slate-800 text-xs uppercase mb-2\">VRE BSI Tedavisi</h4><p class=\"text-xs text-slate-600 leading-relaxed\">Vankomisin Dirençli Enterokok (VRE) kan dolaşımı enfeksiyonu (BSI) vakalarında, daptomisin-fosfomisin kombinasyonunun mortaliteyi monoterapilere göre <strong>yaklaşık %17.8 oranında azalttığı</strong> saptanmıştır.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-1 flex items-center gap-2\">🚨 Klinik Uyarı (Yan Etkiler)</h4><p class=\"text-xs text-rose-900 font-medium leading-relaxed\">Bu sinerjik etkileşim yüksek doz intravenöz rejimlerle (16-24 g/gün fosfomisin) optimize edilirken; <strong>sodyum yüklemesine bağlı hipernatremi/pulmoner ödem</strong> ve renal distal tübüler kayba bağlı <strong>hipokalemi</strong> riskleri açısından yakın elektrolit takibi uzman düzeyinde kesin bir zorunluluktur.</p></div></div>"
     }
   ]
 }

@@ -76,3 +76,5 @@ PDF bu cümlelerde çalışma göstermiyor, cümle kaynağın kendi önerisi, at
 | cümle sonu | eklenen atıf | kayıt |
 |---|---|---|
 | …Kolonlu hastada en etkili; | Jeppesen 1998, Gut | PubMed 9824573 |
+
+25 Ara 2026, kullanıcı kararıyla eklendi: Williams 1985 (PubMed 4029719), fark notu olarak. Yalnız özet görüldü.

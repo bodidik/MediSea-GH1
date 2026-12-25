@@ -11,3 +11,5 @@
 | …Tam İnsanlaştırılmış Tip II antikordur. | — | Klomjit 2020 | Membranous nephropathy_ Treatment and prognosis - UpToDate kaynakçası | PubMed 32311405 |
 
 Listede olmayan cümlelerde PDF çalışma göstermiyor, cümle kaynağın kendi önerisi ya da özet cümleyi desteklemedi.
+
+25 Ara 2026, kullanıcı kararıyla eklendi: EMPA-KIDNEY 2024 (PubMed 38061372). Yalnız özet görüldü.

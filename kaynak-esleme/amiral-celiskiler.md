@@ -187,7 +187,7 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı. Özetin açı
 - Sarkoidoz ayırıcı tanı: EBUS ya da EUS ile %80–90 tanı verimi UpToDate'in özeti; gösterdiği yayınlar ATS 2020 ve Crombag 2022. Atıf UpToDate olarak kaldı.
 - Refrakter çölyak: kladribin dozu sayfada 0,15 mg/kg/gün (ESsCD 2025 önerisi), Al-Toma 2006 özetinde 0,1 mg/kg/gün. **Kullanıcı kararı (24 Ara 2026): 0,15 kaldı, fark sayfaya not edildi.**
 - Refrakter çölyak: RCD-II 5 yıllık sağkalım %44–58; %58 Al-Toma 2007'de var. ESsCD'nin öteki atfı (Malamut 2013) EATL serisi, RCD-II sağkalımı vermiyor; kullanılmadı.
-- Kısa bağırsak: UpToDate mide hipersekresyonu için Williams 1985'e (PMID 4029719) atıf yapıyor, özet asit artışı olmadığını söylüyor. Atıf alınmadı, cümle UpToDate'te kaldı; **kullanıcı kararı bekliyor**.
+- Kısa bağırsak: UpToDate mide hipersekresyonu için Williams 1985'e (PMID 4029719) atıf yapıyor, özet asit artışı olmadığını söylüyor. Atıf alınmadı, cümle UpToDate'te kaldı; **kullanıcı kararıyla (25 Ara 2026) Williams 1985 fark notu olarak eklendi**.
 - Kısa bağırsak: loperamid ile kodeinin sinerjik olduğu cümlesinin atfı King 1982 (PMID 7044361) iki ilacı birbiriyle karşılaştırıyor, birlikte vermiyor. Atıf alınmadı.
 - Kısa bağırsak: sağkalım 5 yılda >%70. Messing 1999 %75 (kullanıldı); UpToDate'in gösterdiği Scolapio 1999 %60 ve Messing 1995 %62 diyor, bu ikisi bütün ev PN hastaları. Kullanılmadı.
 - Kısa bağırsak: Woolf 1987 (PMID 3792183) dengedeki hastada yağ kısıtlamanın ve sıvıyı yemekten ayırmanın gerekmediğini bildiriyor; ESPEN 2023 uç jejunostomide sıvıyı ayırır. Dray 2007'de taş için tek etken ağızdan alımın yokluğu. İkisi sayfaya eklenmedi.
@@ -328,23 +328,24 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 | ADPKD: kardiyovasküler bulgular | %55 LVH oranı, ileri evre KBH'li ama ADPKD'si olmayan hastalara ait | %55, böbrek verici adaylarının oranı; ADPKD'de %65 (Arjune 2023, PMID 36821607) | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | KOAH ve torasik epidural analjezi | Majör karın ve toraks cerrahisinde 30 günlük ölüm anlamlı düşer | van Lier 2011 (PMID 21796055): majör karın cerrahisinde epidural ile %5, epiduralsiz %9 (p=0,03). Hausman 2015 (PMID 25526396): rejyonel ve genel anestezide benzer | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | Aşamalı lenfödem cerrahisi (şema kutusu) | %87–111 azalma aşamalı tedavinin sonucu gösteriliyordu | Granzow 2014 (PMID 24522988): oranlar SAPL sonucudur | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| Fosfomisin ve daptomisin sinerjisi | BACSARM olumlu sonuç gibi yazılıydı | Pujol 2021 (PMID 32725216): birincil sonlanımda fark anlamlı değil (p=0,135); yan etkiyle bırakma daha sık | **düzeltildi (kullanıcı kararı, 25 Ara 2026)** |
+| Membranöz nefropati tedavisi | DAPA-CKD ve EMPA-KIDNEY yararı MN'de kanıtladı | EMPA-KIDNEY 2024 (PMID 38061372): sonuç glomerüler hastalıkların bütünü için | **düzeltildi (kullanıcı kararı, 25 Ara 2026)** |
+| Behçet hasar indeksleri | BODI çok daha güvenilir; BDI salt uzman görüşü | Hassan 2023 (PMID 37145347): BDI hasar artışına daha duyarlı. Gheita 2021 (PMID 34288457): 1252 hastada geliştirildi | **düzeltildi (kullanıcı kararı, 25 Ara 2026)** |
+| Tirzepatid ve semaglutid | 104 haftada HbA1c düşüşü %1,87–3,02 | Frías 2021 (PMID 34170647): 40 hafta; 2,01–2,30 puana karşı 1,86 | **düzeltildi (kullanıcı kararı, 25 Ara 2026)** |
+| Statin intoleransı | 2002 verisi prospektüslerde kara kutu uyarısı oldu | Dayanağı bulunamadı; ifade çıkarıldı | **düzeltildi (kullanıcı kararı, 25 Ara 2026)** |
+| Kısa bağırsak sendromu | Rezeksiyondan sonra mide asidi artar (UpToDate) | Williams 1985 (PMID 4029719): gastrin yüksek, asit artışı yok; fark notu eklendi | **düzeltildi (kullanıcı kararı, 25 Ara 2026)** |
 
 ### Değiştirilmeyen, kullanıcı kararı bekleyen bilgiler
 
 - Metabolik asidoz: albümin düzeltmesi 2,5 katsayısıyla yazılı. Feldman 2005 (PMID 16310513) 2,3 buluyor ve iki katsayının benzer sonuç verdiğini söylüyor; değişmedi.
 - ADPKD yenilikçi tedaviler: DIPAK-1'de böbrek hacmi artışı yıllık %3,55'e karşı %5,81 yazılı (KDIGO 2025 böyle aktarıyor, 120. hafta). Meijer 2018 özeti (PMID 30422235) %4,15'e karşı %5,56 veriyor; ölçüm zamanı farklı olabilir, değişmedi.
 - Delta anyon açığı: aynı 2,5 katsayısı burada da kullanılıyor (Feldman 2005 notu yukarıda); değişmedi.
-- Statin intoleransı: 2002 verisinin prospektüslerde “kara kutu uyarısı” olduğu yazılı; dayanağı bulunamadı, değişmedi.
 - Mineralokortikoid fazlalığı ayırıcı tanı|Normal UFF/UFE oranı 0,3–0,5|Palermo 1996 (PMID 8977758): sağlıklı kişilerde ortalama 0,54 ± 0,05; aralık UpToDate'ten, metin değiştirilmedi
 - Finerenon/ASI hiperkalemi|BrigHTN ve Target-HTN'de K ≥6,0 oranı %1,3–3,6; CONFIDENCE için "araştıran" ifadesi|Freeman 2023 (PMID 36342143) 2 hasta, Laffin 2023 (PMID 37690061) 6 hasta bildiriyor, oran özette yok. CONFIDENCE sonuçlandı: ikili tedavide UACR düşüşü tek ilaca göre %29–32 fazla (PMID 40470996)
 - KOAH, akciğer koruyucu ventilasyon|Normokapnik hastada hedef SpO₂ >%94|Echevarria 2021 (PMID 33243839): alevlenmede normokapnik hastada da %93 ve üzeri satürasyonda ölüm yüksek, hepsinde %88–92 öneriyor. Çalışma ventilasyondaki hastaları ayrı incelemiyor; metin değiştirilmedi
 - ET'de aspirin formülasyonu|ARES: enterik kaplıya dirençli hastalar düz aspirinle normale döndü|Rocca 2024 (PMID 38877813): ARES günde iki kez ile tek dozu karşılaştırıyor. Düz ve enterik kaplı farkını gösteren yayın Scavone 2020 (PMID 32717754) olabilir; metin değiştirilmedi
-- Tirzepatid ve semaglutid|SURPASS: 104 haftada HbA1c düşüşü %1,87–3,02, semaglutidden üstün|SURPASS-2, Frías 2021 (PMID 34170647): semaglutidle doğrudan karşılaştırma 40 hafta; 104 hafta başka SURPASS çalışmalarından geliyor olabilir, metin değiştirilmedi
-- **Behçet hasar indeksleri.** Sayfa BODI'yi BDI'dan "çok daha güvenilir" sayıyor ve BDI'nın salt uzman görüşüne dayandığını söylüyor. Gheita 2021 (PMID 34288457) BDI'yı 1252 hastada geliştirip sınadı; Hassan 2023 (PMID 37145347) BDI'yı hasar artışını saptamada daha duyarlı buldu.
-- **Membranöz nefropati tedavisi.** Sayfa DAPA-CKD ve EMPA-KIDNEY'in yararı membranöz nefropati hastalarında kanıtladığını yazıyor. EMPA-KIDNEY alt analizinin özeti (PMID 38061372) glomerüler hastalıkların bütünü için sonuç veriyor, membranöz nefropatiye özgü kanıt göstermiyor.
 - **Aprocitentan, KBH ve yaşlı.** Sayfadaki UACR düşüşü %28–31. PRECISION'ın yüksek riskli KBH analizinin özeti (Rossignol 2026, PMID 41363010) 4. haftada %47 (12,5 mg) ve %60 (25 mg) düşüş veriyor; hasta grubu farklı olduğu için sayı değiştirilmedi.
 - **Fosfomisin ve hipokalemi.** Sayfa CONTEPO çalışmasını düşük dozlu sayıyor. ZEUS çalışmasında (Kaye 2019, PMID 30861061) doz 8 saatte bir 6 g, yani günde 18 g.
-- **Fosfomisin ve daptomisin sinerjisi.** Sayfa BACSARM'ı olumlu sonuç olarak veriyor. Özette (Pujol 2021, PMID 32725216) birincil sonlanım farkı anlamlı değil (%54,1 ve %42,0; p=0,135), yan etki nedeniyle tedavi bırakma daha sık.
 
 ### İstenecek tam metinler
 

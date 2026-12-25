@@ -3,7 +3,7 @@
   "meta": {
     "nisan": "yuzbasi",
     "kaynakca": "kisa-bagirsak",
-    "updatedAt": "24 Ara 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Gastroenteroloji",
       "Nütrisyon",
@@ -222,6 +222,12 @@
         "tur": "makale"
       },
       {
+        "ad": "Williams NS, Evans P, King RF. Gastric acid secretion and gastrin production in the short bowel syndrome. Gut 1985;26(9):914–919",
+        "yil": 1985,
+        "url": "https://doi.org/10.1136/gut.26.9.914",
+        "tur": "makale"
+      },
+      {
         "ad": "Pironi L, Cuerda C, Jeppesen PB, et al. ESPEN guideline on chronic intestinal failure in adults – Update 2023. Clin Nutr 2023;42(10):1940-2021",
         "yil": 2023,
         "url": "https://doi.org/10.1016/j.clnu.2023.07.019",
@@ -265,7 +271,7 @@
     },
     {
       "heading": "Patofizyoloji: Adaptasyon Evreleri",
-      "html": "<p>Rezeksiyon (ameliyat) sonrası kalan bağırsak, hayatta kalabilmek için fizyolojik bir değişim (adaptasyon) sürecine girer:</p><ul class=\"mb-4\"><li><strong>1. Akut Evre (Hipersekresyon):</strong> Rezeksiyondan hemen sonra başlar ve genellikle <strong>3–4 hafta</strong> sürer (UpToDate); mide hipersekresyonu ise ameliyattan sonra 6–12 aya kadar uzayabilir. Mide asidi salgısı devasa boyutlara ulaşır (Hipergastrinemi). Masif sıvı ve elektrolit kaybı yaşanır. Hasta hemodinamik olarak dengelenince PN başlanır; enteral beslenme de durum dengelenir dengelenmez (nazogastrik ya da gastrostomiyle, sürekli infüzyonla) denenir, çünkü uyumu başlatan en güçlü uyaran lümendeki besindir (UpToDate). Asidi baskılamak için PPI ya da H2 bloker önce damar içinden verilir. Stoma ve dışkı kayıpları 1–2 saatte bir ölçülür ve beslenme solüsyonundan <em>ayrı</em> bir sıvıyla (serum fizyolojik, potasyum ve magnezyum eklenerek) yerine konur (UpToDate).</li><li><strong>2. Adaptasyon Evresi:</strong> 1-2 yıl sürer. Kalan bağırsaktaki villuslar hipertrofiye uğrar (büyür) ve emilim yüzeyi artar. Bu sürecin ana orkestra şefi <strong>GLP-2 (Glukagon-like peptide-2)</strong> hormonudur. GLP-2 ileum ve proksimal kolonun L hücrelerinden salınır; bu yüzden ileumu ve kolonu alınmış (uç jejunostomili) hastada uyum zayıf kalır ya da hiç olmaz. Uyum en çok ileumda olur (villus uzaması, çap ve uzunluk artışı); jejunumda daha çok işlevseldir (taşıyıcı ve enzim artışı). ESPEN 2023'e göre uyum tip 1'de bir, tip 2'de iki, tip 3'te üç yılda tamamlanır. Prostaglandin sentezini baskılayan ilaçlar (aspirin, NSAİİ, kortikosteroid) ve oktreotid uyumu engelleyebilir (Sukhotnik 2002; UpToDate).</li><li><strong>3. İdame Evresi:</strong> Maksimum adaptasyona ulaşılmıştır. Hasta ya enteral (ağızdan) beslenmeye otonomi kazanır ya da ömür boyu TPN'e (Kronik İntestinal Yetmezlik) bağımlı kalır.</li><li><strong>Zaman penceresi:</strong> Erişkinde KBS'ye bağlı intestinal yetmezlik ilk iki yılda hastaların yaklaşık %50'sinde tamamen geriler; son rezeksiyondan iki yıl sonra PN'den kurtulma olasılığı <strong>%6'nın altına</strong> düşer (Messing 1999).</li></ul>"
+      "html": "<p>Rezeksiyon (ameliyat) sonrası kalan bağırsak, hayatta kalabilmek için fizyolojik bir değişim (adaptasyon) sürecine girer:</p><ul class=\"mb-4\"><li><strong>1. Akut Evre (Hipersekresyon):</strong> Rezeksiyondan hemen sonra başlar ve genellikle <strong>3–4 hafta</strong> sürer (UpToDate); mide hipersekresyonu ise ameliyattan sonra 6–12 aya kadar uzayabilir. Mide asidi salgısı devasa boyutlara ulaşır (Hipergastrinemi) (UpToDate). <strong>Kaynaklar arası fark:</strong> geniş rezeksiyonlu 8 hastalık bir çalışmada gastrin yüksekti, ama asit salgısı sağlıklılardan fazla değildi (Williams 1985). Tercih sizin. Masif sıvı ve elektrolit kaybı yaşanır. Hasta hemodinamik olarak dengelenince PN başlanır; enteral beslenme de durum dengelenir dengelenmez (nazogastrik ya da gastrostomiyle, sürekli infüzyonla) denenir, çünkü uyumu başlatan en güçlü uyaran lümendeki besindir (UpToDate). Asidi baskılamak için PPI ya da H2 bloker önce damar içinden verilir. Stoma ve dışkı kayıpları 1–2 saatte bir ölçülür ve beslenme solüsyonundan <em>ayrı</em> bir sıvıyla (serum fizyolojik, potasyum ve magnezyum eklenerek) yerine konur (UpToDate).</li><li><strong>2. Adaptasyon Evresi:</strong> 1-2 yıl sürer. Kalan bağırsaktaki villuslar hipertrofiye uğrar (büyür) ve emilim yüzeyi artar. Bu sürecin ana orkestra şefi <strong>GLP-2 (Glukagon-like peptide-2)</strong> hormonudur. GLP-2 ileum ve proksimal kolonun L hücrelerinden salınır; bu yüzden ileumu ve kolonu alınmış (uç jejunostomili) hastada uyum zayıf kalır ya da hiç olmaz. Uyum en çok ileumda olur (villus uzaması, çap ve uzunluk artışı); jejunumda daha çok işlevseldir (taşıyıcı ve enzim artışı). ESPEN 2023'e göre uyum tip 1'de bir, tip 2'de iki, tip 3'te üç yılda tamamlanır. Prostaglandin sentezini baskılayan ilaçlar (aspirin, NSAİİ, kortikosteroid) ve oktreotid uyumu engelleyebilir (Sukhotnik 2002; UpToDate).</li><li><strong>3. İdame Evresi:</strong> Maksimum adaptasyona ulaşılmıştır. Hasta ya enteral (ağızdan) beslenmeye otonomi kazanır ya da ömür boyu TPN'e (Kronik İntestinal Yetmezlik) bağımlı kalır.</li><li><strong>Zaman penceresi:</strong> Erişkinde KBS'ye bağlı intestinal yetmezlik ilk iki yılda hastaların yaklaşık %50'sinde tamamen geriler; son rezeksiyondan iki yıl sonra PN'den kurtulma olasılığı <strong>%6'nın altına</strong> düşer (Messing 1999).</li></ul>"
     },
     {
       "heading": "KBS'ye Özgü Klinik Tuzaklar ve Komplikasyonlar",

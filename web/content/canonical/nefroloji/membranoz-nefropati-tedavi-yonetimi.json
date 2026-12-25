@@ -3,6 +3,12 @@
   "meta": {
     "kaynaklar": [
       {
+        "ad": "EMPA-KIDNEY Collaborative Group. Impact of primary kidney disease on the effects of empagliflozin in patients with chronic kidney disease: secondary analyses of the EMPA-KIDNEY trial. Lancet Diabetes Endocrinol 2024;12(1):51–60",
+        "yil": 2024,
+        "url": "https://doi.org/10.1016/S2213-8587(23)00322-4",
+        "tur": "makale"
+      },
+      {
         "ad": "Fernández-Juárez G, Rojas-Rivera J, Logt AV, et al. The STARMEN trial indicates that alternating treatment with corticosteroids and cyclophosphamide is superior to sequential treatment with tacrolimus and rituximab in primary membranous nephropathy. Kidney Int 2021;99(4):986–998",
         "yil": 2021,
         "url": "https://doi.org/10.1016/j.kint.2020.10.014",
@@ -29,7 +35,7 @@
   "sections": [
     {
       "heading": "1. Destekleyici Bakım ve SGLT2 İnhibitörlerinin Gelişimi",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">MN hastalarında immünsüpresyon ihtiyacından bağımsız olarak optimal destekleyici tedavi temeldir: Sistolik kan basıncı &lt;120 mmHg (standart ölçümle, KDIGO 2021), sodyum kısıtlaması (1.5-2 g/gün), dislipidemi yönetimi ve maksimum tolere edilebilir RAS inhibisyonu (ACEi/ARB).</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl h-full\"><h4 class=\"font-black text-blue-900 text-[10px] uppercase mb-1 tracking-wider\">SGLT2 İnhibitörleri (DAPA-CKD, EMPA-KIDNEY)</h4><p class=\"text-xs text-blue-800 leading-relaxed\">Bu dönüm noktası çalışmalar, dapagliflozin ve empagliflozinin MN hastalarında bazal <strong>diyabet varlığından bağımsız olarak</strong> proteinüriyi belirgin oranda azalttığını ve eGFR düşüşünü yavaşlattığını kanıtlamıştır.</p></div></div><div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 rounded-r-xl h-full\"><h4 class=\"font-black text-rose-900 text-[10px] uppercase mb-1 tracking-wider\">VTE Profilaksisi (Tromboembolizm)</h4><p class=\"text-xs text-rose-800 leading-relaxed\">MN, idrarla AT-III kaybına bağlı en yüksek tromboembolizm (RVT ve PE) riskine sahip glomerüler hastalıktır. Ciddi hipoalbüminemisi <strong>(&lt;2.0-2.5 g/dL)</strong> olan ve kanama riski düşük hastalara profilaktik DMAH/warfarin şiddetle önerilir.</p></div></div></div>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">MN hastalarında immünsüpresyon ihtiyacından bağımsız olarak optimal destekleyici tedavi temeldir: Sistolik kan basıncı &lt;120 mmHg (standart ölçümle, KDIGO 2021), sodyum kısıtlaması (1.5-2 g/gün), dislipidemi yönetimi ve maksimum tolere edilebilir RAS inhibisyonu (ACEi/ARB).</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl h-full\"><h4 class=\"font-black text-blue-900 text-[10px] uppercase mb-1 tracking-wider\">SGLT2 İnhibitörleri (DAPA-CKD, EMPA-KIDNEY)</h4><p class=\"text-xs text-blue-800 leading-relaxed\">Bu çalışmalar kronik böbrek hastalığının bütününde yapıldı; MN'ye özgü kanıt sınırlıdır. EMPA-KIDNEY'in ikincil analizinde empagliflozin böbrek hastalığının ilerlemesini <strong>diyabet varlığından bağımsız olarak</strong> yavaşlattı ve etki, 1669 glomerüler hastalıklı katılımcı dahil, altta yatan böbrek hastalığına göre anlamlı değişmedi (EMPA-KIDNEY 2024).</p></div></div><div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 rounded-r-xl h-full\"><h4 class=\"font-black text-rose-900 text-[10px] uppercase mb-1 tracking-wider\">VTE Profilaksisi (Tromboembolizm)</h4><p class=\"text-xs text-rose-800 leading-relaxed\">MN, idrarla AT-III kaybına bağlı en yüksek tromboembolizm (RVT ve PE) riskine sahip glomerüler hastalıktır. Ciddi hipoalbüminemisi <strong>(&lt;2.0-2.5 g/dL)</strong> olan ve kanama riski düşük hastalara profilaktik DMAH/warfarin şiddetle önerilir.</p></div></div></div>"
     },
     {
       "heading": "2. KDIGO 2021 Risk Stratifikasyonu ve İmmünsüpresyon",

@@ -12,3 +12,5 @@
 Listede olmayan cümlelerde PDF çalışma göstermiyor, cümle kaynağın kendi önerisi ya da özet cümleyi desteklemedi.
 
 Düzeltilen bilgiler `amiral-celiskiler.md` içinde, “Nişansız sayfalar” bölümünde.
+
+25 Ara 2026, kullanıcı kararıyla eklendi: Hassan 2023 (PubMed 37145347) ve Gheita 2021 (PubMed 34288457). Yalnız özet görüldü.
