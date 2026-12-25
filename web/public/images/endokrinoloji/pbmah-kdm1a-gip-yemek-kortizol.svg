@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" width="640" height="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">KDM1A mutasyonunda ektopik GIP reseptörü ve besine bağımlı kortizol salgısı</title>
+<desc id="d">Yemekten sonra ince bağırsak GIP salgılar. Normal adrenal hücrede GIP reseptörü yoktur; kortizolü yalnız ACTH uyarır. KDM1A işlevi kaybolunca adrenal hücrede ektopik GIP reseptörü belirir; her öğünde GIP hücreyi doğrudan uyarır, kortizol yükselir ve ACTH baskılanır. LH/hCG reseptörü de ektopik belirebilir.</desc>
+<rect width="640" height="386" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Yemek yenir, kortizol yükselir</text>
+<rect x="20" y="60" width="130" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="80" font-size="12.5" font-weight="800" fill="#78350f">Yemek</text>
+<path d="M85 92 L85 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M30 122 C70 104 100 140 140 122 L140 158 C100 176 70 140 30 158 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="2" stroke-linejoin="round"/>
+<text x="85" y="186" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">ince bağırsak</text>
+<path d="M142 140 L214 140" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="166" cy="126" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="184" cy="126" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="202" cy="126" r="5" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<text x="182" y="112" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">GIP</text>
+<rect x="220" y="56" width="190" height="176" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="315" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Normal adrenal hücre</text>
+<rect x="236" y="126" width="8" height="28" fill="#cbd5e1" stroke="none"/>
+<text x="252" y="136" font-size="11.5" fill="#1e293b">GIP reseptörü yok</text>
+<text x="252" y="152" font-size="11.5" fill="#1e293b">yemek etkisiz</text>
+<rect x="308" y="222" width="14" height="10" fill="#2563eb" stroke="none"/>
+<text x="315" y="214" font-size="11.5" text-anchor="middle" fill="#1e293b">ACTH reseptörü</text>
+<path d="M315 260 L315 236" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="315" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">ACTH</text>
+<text x="315" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kortizol: ACTH’ye bağlı</text>
+<rect x="430" y="56" width="190" height="176" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="525" y="78" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">KDM1A kaybı</text>
+<rect x="440" y="108" width="12" height="26" fill="#059669" stroke="none"/>
+<text x="458" y="116" font-size="11.5" font-weight="800" fill="#064e3b">ektopik</text>
+<text x="458" y="132" font-size="11.5" font-weight="800" fill="#064e3b">GIP reseptörü</text>
+<path d="M525 142 L525 166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="525" y="186" font-size="14" font-weight="800" text-anchor="middle" fill="#7f1d1d">kortizol ↑↑</text>
+<text x="525" y="206" font-size="11.5" text-anchor="middle" fill="#1e293b">her öğünden sonra</text>
+<text x="446" y="258" font-size="11.5" font-weight="800" fill="#1e3a8a">ACTH baskılanır</text>
+<path d="M85 196 L85 292 L426 292 L426 121" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M426 121 L438 121" fill="none" stroke="#15803d" stroke-width="2" marker-end="url(#o)"/>
+<text x="250" y="308" font-size="11.5" text-anchor="middle" fill="#064e3b">GIP kanla gelir</text>
+<rect x="20" y="322" width="600" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="342" font-size="12.5" font-weight="800" fill="#7f1d1d">KDM1A’da aile taraması</text><text x="32" y="361" font-size="11.5" fill="#7f1d1d">multipl miyelom, rektal kanser ve bronşiyal nöroendokrin tümör riski artmıştır</text>
+</svg>
