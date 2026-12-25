@@ -1,8 +1,22 @@
 {
   "title": "Aldosteron ve Böbrek Fizyolojisi",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Quinkler M, Stewart PM. Hypertension and the cortisol-cortisone shuttle. J Clin Endocrinol Metab 2003;88(6):2384–2392",
+        "yil": 2003,
+        "url": "https://doi.org/10.1210/jc.2003-030138",
+        "tur": "makale"
+      },
+      {
+        "ad": "Razzaghy-Azar M, Yau M, Khattab A, et al. Apparent mineralocorticoid excess and the long term treatment of genetic hypertension. J Steroid Biochem Mol Biol 2017;165(Pt A):145–150",
+        "yil": 2017,
+        "url": "https://doi.org/10.1016/j.jsbmb.2016.02.014",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "aldosteron",
-    "updatedAt": "27 Eyl 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Nefroloji",
       "Fizyoloji",
@@ -28,7 +42,7 @@
     },
     {
       "heading": "2. Pre-Reseptör Mekanizması ve 11β-HSD2 Enzimatik Koruması",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Aldosteron, sitoplazmada bulunan ve nükleer reseptör süper ailesinin bir üyesi olan Mineralokortikoid Reseptörüne (MR) bağlanır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Reseptör Promisküitesi:</strong> İn vitro koşullarda MR; aldosterona, kortizola ve kortikosterona eşit yüksek afinite gösterir. Plazmada serbest kortizol konsantrasyonu aldosterondan yaklaşık 100 ila 1000 kat daha yüksek olduğu için, epitelial MR'ların sürekli kortizol tarafından işgal edilme riski vardır.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>11β-HSD2 Kapı Nöbetçisi:</strong> Epitelial ASDN hücrelerinde ifade edilen 11β-hidroksisteroid dehidrogenaz tip 2 (11β-HSD2) enzimi, aktif kortizolü MR'a bağlanamayan inaktif kortizona dönüştürür. Böylece aldosteron, ortamda çok daha az bulunmasına rağmen spesifik olarak MR'a bağlanabilme imkanı bulur.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Klinik Patoloji:</strong> 11β-HSD2 enziminin genetik mutasyonu veya meyan kökü (glisirizik asit) gibi maddelerle farmakolojik inhibisyonu, kortizolün MR'ı aşırı aktive etmesine ve Görünür Mineralokortikoid Fazlalığı (AME) sendromuna (hipertansiyon, hipokalemi, metabolik alkaloz) yol açar.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Aldosteron, sitoplazmada bulunan ve nükleer reseptör süper ailesinin bir üyesi olan Mineralokortikoid Reseptörüne (MR) bağlanır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Reseptör Promisküitesi:</strong> İn vitro koşullarda MR; aldosterona, kortizola ve kortikosterona eşit yüksek afinite gösterir. Plazmada serbest kortizol konsantrasyonu aldosterondan yaklaşık 100 ila 1000 kat daha yüksek olduğu için, epitelial MR'ların sürekli kortizol tarafından işgal edilme riski vardır.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>11β-HSD2 Kapı Nöbetçisi:</strong> Epitelial ASDN hücrelerinde ifade edilen 11β-hidroksisteroid dehidrogenaz tip 2 (11β-HSD2) enzimi, aktif kortizolü MR'a bağlanamayan inaktif kortizona dönüştürür (Quinkler 2003). Böylece aldosteron, ortamda çok daha az bulunmasına rağmen spesifik olarak MR'a bağlanabilme imkanı bulur.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Klinik Patoloji:</strong> 11β-HSD2 enziminin genetik mutasyonu veya meyan kökü (glisirizik asit) gibi maddelerle farmakolojik inhibisyonu, kortizolün MR'ı aşırı aktive etmesine ve Görünür Mineralokortikoid Fazlalığı (AME) sendromuna (hipertansiyon, hipokalemi, metabolik alkaloz) yol açar (Razzaghy-Azar 2017).</li></ul></div>"
     },
     {
       "heading": "3. Hücresel ve Moleküler Sinyal Yolları",

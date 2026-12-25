@@ -1,8 +1,16 @@
 {
   "title": "Global Osteoporoz Kılavuzları Karşılaştırmalı Analizi: Avrupa, Amerika ve Türkiye (TEMD) Protokolleri",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Cummings SR, Ferrari S, Eastell R, et al. Vertebral Fractures After Discontinuation of Denosumab: A Post Hoc Analysis of the Randomized Placebo-Controlled FREEDOM Trial and Its Extension. J Bone Miner Res 2018;33(2):190–198",
+        "yil": 2018,
+        "url": "https://doi.org/10.1002/jbmr.3337",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "osteoporoz",
-    "updatedAt": "16 Haz 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Kılavuz Karşılaştırması", "TEMD", "FDA", "EMA", "FRAX"],
     "parent": "osteoporoz-ana-sayfa",
     "order": 13
@@ -18,7 +26,7 @@
     },
     {
       "heading": "🛑 3. Denosumab Tedavisinin Kesilmesi ve &quot;Çıkış Stratejisi&quot; (Exit Strategy)",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Denosumab tedavisinin kesilmesinin ardından yaşanacak &quot;rebound&quot; kemik kaybı ve multipl vertebral kırık riski tüm kılavuzlarca kabul edilmekte ve antiresorptif bir ajana (genellikle bisfosfonat) geçiş önerilmektedir.</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm h-full\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Avrupa Protokolü (NOGG Kılavuzu)</h4><p class=\"text-[11px] text-slate-700 leading-relaxed mb-2\">İngiltere NOGG kılavuzları, denosumab bırakıldığında hastaya tam 6 ay sonra zoledronik asit infüzyonu verilmesini ve serum CTX (kemik döngü belirteci) takibi yapılarak, CTX seviyeleri yükselirse veya CTX ölçülemiyorsa ek dozların planlanmasını net bir strateji olarak belirlemiştir.</p></div></div><div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm h-full\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Türkiye Protokolü (TEMD Kılavuzu)</h4><p class=\"text-[11px] text-slate-700 leading-relaxed mb-2\">TEMD kılavuzu, standart uygulama olarak son denosumab dozundan 6 ay sonra intravenöz zoledronik asit verilmesini desteklemekle birlikte, bu geçiş stratejisinin özellikle 3 yıldan uzun süre denosumab kullanmış hastalarda kemik kaybını durdumada tek dozla yetersiz kalabileceğini vurgular.</p><p class=\"text-[11px] font-bold text-red-900 bg-red-50 p-2.5 rounded border border-red-100\">TEMD Çift Doz Uyarısı: İlk zoledronik asit dozundan 6 ay sonra klinik ihtiyaca ve/veya belirlenemeyen kemik döngü belirteçlerine (CTX) göre ikinci bir zoledronik asit dozu verilmesinin faydalı olabileceği uyarısında bulunur.</p></div></div></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Denosumab tedavisinin kesilmesinin ardından yaşanacak &quot;rebound&quot; kemik kaybı ve multipl vertebral kırık riski tüm kılavuzlarca kabul edilmekte ve antiresorptif bir ajana (genellikle bisfosfonat) geçiş önerilmektedir (Cummings 2018).</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm h-full\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Avrupa Protokolü (NOGG Kılavuzu)</h4><p class=\"text-[11px] text-slate-700 leading-relaxed mb-2\">İngiltere NOGG kılavuzları, denosumab bırakıldığında hastaya tam 6 ay sonra zoledronik asit infüzyonu verilmesini ve serum CTX (kemik döngü belirteci) takibi yapılarak, CTX seviyeleri yükselirse veya CTX ölçülemiyorsa ek dozların planlanmasını net bir strateji olarak belirlemiştir.</p></div></div><div><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm h-full\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Türkiye Protokolü (TEMD Kılavuzu)</h4><p class=\"text-[11px] text-slate-700 leading-relaxed mb-2\">TEMD kılavuzu, standart uygulama olarak son denosumab dozundan 6 ay sonra intravenöz zoledronik asit verilmesini desteklemekle birlikte, bu geçiş stratejisinin özellikle 3 yıldan uzun süre denosumab kullanmış hastalarda kemik kaybını durdumada tek dozla yetersiz kalabileceğini vurgular.</p><p class=\"text-[11px] font-bold text-red-900 bg-red-50 p-2.5 rounded border border-red-100\">TEMD Çift Doz Uyarısı: İlk zoledronik asit dozundan 6 ay sonra klinik ihtiyaca ve/veya belirlenemeyen kemik döngü belirteçlerine (CTX) göre ikinci bir zoledronik asit dozu verilmesinin faydalı olabileceği uyarısında bulunur.</p></div></div></div>"
     },
     {
       "heading": "🧪 4. Romosozumabın Konumlandırılması ve Kardiyovasküler Filtreler",

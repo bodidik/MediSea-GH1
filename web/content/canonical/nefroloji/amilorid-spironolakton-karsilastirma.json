@@ -1,8 +1,16 @@
 {
   "title": "Amilorid ve Spironolakton: Karşılaştırmalı Farmakoloji",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Quinkler M, Stewart PM. Hypertension and the cortisol-cortisone shuttle. J Clin Endocrinol Metab 2003;88(6):2384–2392",
+        "yil": 2003,
+        "url": "https://doi.org/10.1210/jc.2003-030138",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "aldosteron",
-    "updatedAt": "27 Eyl 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": [
       "Nefroloji",
       "Farmakoloji",
@@ -38,7 +46,7 @@
     },
     {
       "heading": "4. Patofizyolojik ve Genetik Endikasyon Ayrımı",
-      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Liddle Sendromu:</strong> ENaC'nin β veya γ alt birimlerindeki PY motifi mutasyonları nedeniyle kanallar Nedd4-2 ile ubikuitinlenemez ve otonom olarak sürekli açık kalır. Liddle sendromunda aldosteron seviyeleri zaten baskılanmış olduğu için MR'ı bloke eden <strong>spironolakton tamamen etkisizdir</strong>. Buna karşın kanalı doğrudan tıkayan <strong>amilorid</strong> Liddle sendromunun spesifik ve hayat kurtarıcı tedavisidir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Görünür Mineralokortikoid Fazlalığı (AME) ve Meyan Kökü Tüketimi:</strong> Kortizolün 11β-HSD2 inaktivasyonundan kaçarak MR'ı aşırı uyarımı sonucu gelişir. Her iki ajan da (spironolakton MR blokajıyla, amilorid ise ENaC blokajıyla) tedavide kullanılabilir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Primer Hiperaldosteronizm:</strong> Birincil tıbbi tedavi seçeneği MR blokajı sağlayan <strong>spironolaktondur</strong>; amilorid ise yan etki veya tolere edememe durumlarında alternatif/ek tedavi olarak kullanılır.</li></ul></div>"
+      "html": "<div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Liddle Sendromu:</strong> ENaC'nin β veya γ alt birimlerindeki PY motifi mutasyonları nedeniyle kanallar Nedd4-2 ile ubikuitinlenemez ve otonom olarak sürekli açık kalır. Liddle sendromunda aldosteron seviyeleri zaten baskılanmış olduğu için MR'ı bloke eden <strong>spironolakton tamamen etkisizdir</strong>. Buna karşın kanalı doğrudan tıkayan <strong>amilorid</strong> Liddle sendromunun spesifik ve hayat kurtarıcı tedavisidir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Görünür Mineralokortikoid Fazlalığı (AME) ve Meyan Kökü Tüketimi:</strong> Kortizolün 11β-HSD2 inaktivasyonundan kaçarak MR'ı aşırı uyarımı sonucu gelişir (Quinkler 2003). Her iki ajan da (spironolakton MR blokajıyla, amilorid ise ENaC blokajıyla) tedavide kullanılabilir.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Primer Hiperaldosteronizm:</strong> Birincil tıbbi tedavi seçeneği MR blokajı sağlayan <strong>spironolaktondur</strong>; amilorid ise yan etki veya tolere edememe durumlarında alternatif/ek tedavi olarak kullanılır.</li></ul></div>"
     },
     {
       "heading": "5. Kimyasal Yapı, Farmakokinetik ve Yan Etki Profili",

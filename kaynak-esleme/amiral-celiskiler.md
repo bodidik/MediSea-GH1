@@ -317,6 +317,8 @@ Karşılaştırma özgün yayınların PubMed özetiyle yapıldı; tam metin oku
 | Statin intoleransı | 2002 Danimarka çalışması: polinöropati riski 14 kat | Gaist 2002 (PMID 12011277): tüm olgularda 3,7; yalnız kesin tanılı 35 olguda 14,2 | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | Statin intoleransı | 2017 çalışması dev kohort, tüm nüfus verisi | Svendsen 2017 (PMID 28370351): vaka-kontrol, 370 olgu ve 7400 kontrol | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 | İnkretin tedavileri ve pankreas kanseri | Shah ve ark.: DPP-4 inhibitörünün pankreas kanseri gelişimine etkisi olmadığı kanıtlandı | Shah 2020, Front Oncol (PMID 32296640): kanser hastalarında sağkalım çalışması; pankreas kanserinde sağkalım farkı yok (HR 1,07), gelişme riski ölçülmedi | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| AML tedavi algoritması | Azasitidin + venetoklaks tam remisyonu %18'den %65'e çıkarır | DiNardo 2020, N Engl J Med (VIALE-A, PMID 32786187): tam remisyon %17,9'dan %36,7'ye; bileşik tam remisyon %28,3'ten %66,4'e | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
+| IgA nefropatisi, yeni nesil B hücresi tedavileri | IGNAZ: felzartamab eGFR kaybını engelledi | Floege 2025, Kidney Int (PMID 40581166): eGFR azalması plaseboya göre daha küçük; böbrek fonksiyonunu koruma etkisi için ek kanıt gerekir | **düzeltildi (kullanıcı kuralı, 24 Ara 2026)** |
 
 ### Değiştirilmeyen, kullanıcı kararı bekleyen bilgiler
 

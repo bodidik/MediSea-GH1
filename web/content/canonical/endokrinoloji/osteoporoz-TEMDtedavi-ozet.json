@@ -1,8 +1,16 @@
 {
   "title": "TEMD-2025 Kılavuzu: Osteoporoz Yönetimi ve Medikal Tedavi Protokolleri",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Tang BM, Eslick GD, Nowson C, et al. Use of calcium or calcium in combination with vitamin D supplementation to prevent fractures and bone loss in people aged 50 years and older: a meta-analysis. Lancet 2007;370(9588):657–666",
+        "yil": 2007,
+        "url": "https://doi.org/10.1016/S0140-6736(07)61342-7",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "osteoporoz",
-    "updatedAt": "16 Haz 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "TEMD", "Osteoporoz", "Teriparatid", "Denosumab", "Bisfosfonatlar"],
     "parent": "osteoporoz-tedavisi",
     "order": 12
@@ -14,7 +22,7 @@
     },
     {
       "heading": "🥗 Nonfarmakolojik Yaklaşım ve Güçlü TEMD Yaşam Tarzı Önerileri",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tedaviye alınan tüm osteoporoz hastalarında genel iskelet sağlığını destekleyecek temel metabolik önlemler eş zamanlı devreye sokulmalıdır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4 text-[11px] text-slate-700\"><ul class=\"space-y-2 list-none font-medium\"><li>🟢 <strong>Mineral Homeostazı:</strong> Hastalara günlük 1000 - 1200 mg elementer kalsiyum alımı ve bağırsak emilim hızı optimizasyonu için günlük 800 - 1500 IU D vitamini desteği hedeflenerek optimal mineral dengesi kurulmalıdır.</li><li>🟢 <strong>Toksik Madde Eliminasyonu:</strong> Kemik iliği stromasına zararlı etkileri bilinen aktif sigara içiciliğinin mutlak bırakılması ve alkol tüketiminin strikt sınırlandırılması gereklidir.</li><li>🟢 <strong>Diyet Sınırları:</strong> Günlük sistemik kafein alımının kesinlikle <strong>200 mg&apos;ın altında</strong> tutulması kılavuz tarafından açıkça önerilmektedir.</li><li>🟢 <strong>Kinetik Aktivasyon:</strong> Hastanın kronolojik yaşına ve mevcut fonksiyonel kapasitesine tam uyarlanmış ağırlık taşıyıcı (weight-bearing) veya kas gücünü artırıcı rezistans egzersizlerinin rehabilitasyon programına dahil edilmesi güçlü TEMD önerileri arasındadır.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Tedaviye alınan tüm osteoporoz hastalarında genel iskelet sağlığını destekleyecek temel metabolik önlemler eş zamanlı devreye sokulmalıdır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-4 text-[11px] text-slate-700\"><ul class=\"space-y-2 list-none font-medium\"><li>🟢 <strong>Mineral Homeostazı:</strong> Hastalara günlük 1000 - 1200 mg elementer kalsiyum alımı ve bağırsak emilim hızı optimizasyonu için günlük 800 - 1500 IU D vitamini desteği hedeflenerek optimal mineral dengesi kurulmalıdır (Tang 2007).</li><li>🟢 <strong>Toksik Madde Eliminasyonu:</strong> Kemik iliği stromasına zararlı etkileri bilinen aktif sigara içiciliğinin mutlak bırakılması ve alkol tüketiminin strikt sınırlandırılması gereklidir.</li><li>🟢 <strong>Diyet Sınırları:</strong> Günlük sistemik kafein alımının kesinlikle <strong>200 mg&apos;ın altında</strong> tutulması kılavuz tarafından açıkça önerilmektedir.</li><li>🟢 <strong>Kinetik Aktivasyon:</strong> Hastanın kronolojik yaşına ve mevcut fonksiyonel kapasitesine tam uyarlanmış ağırlık taşıyıcı (weight-bearing) veya kas gücünü artırıcı rezistans egzersizlerinin rehabilitasyon programına dahil edilmesi güçlü TEMD önerileri arasındadır.</li></ul></div>"
     },
     {
       "heading": "💊 Birinci Basamak Tedavi Seçenekleri ve Yüksek Riskli Hasta Yönetimi",

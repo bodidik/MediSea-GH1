@@ -1,8 +1,16 @@
 {
   "title": "Diyet ve LDL-Kolesterol Düşürme",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Laffin LJ, Bruemmer D, Garcia M, et al. Comparative Effects of Low-Dose Rosuvastatin, Placebo, and Dietary Supplements on Lipids and Inflammatory Biomarkers. J Am Coll Cardiol 2023;81(1):1–12",
+        "yil": 2023,
+        "url": "https://doi.org/10.1016/j.jacc.2022.10.013",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "lipidoloji",
-    "updatedAt": "7 Eki 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Lipidoloji", "Diyet", "LDL-K", "Doymuş Yağ", "Portföy Diyeti", "Bitkisel Sterol", "Besin Takviyesi"],
     "parent": "lipidoloji-tedavi-ana",
     "order": 10
@@ -30,7 +38,7 @@
     },
     {
       "heading": "5. Kılavuz Yaklaşımları ve Reçetesiz Besin Takviyeleri (2026 ACC/AHA)",
-      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700\"><li><strong>Diyetisyen Danışmanlığı (RDN):</strong> Açlık trigliserit düzeyi <strong>≥150 mg/dL</strong> olan CKM sendromlu veya <strong>≥1000 mg/dL</strong> olan pankreatit riskli olgularda ve dirençli hiperkolesterolemide uzman diyetisyen danışmanlığı <strong>Sınıf 1 ve 2a</strong> düzeyinde önerilmektedir.</li></ul><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mt-4\"><h4 class=\"font-black text-rose-900 text-xs uppercase mb-2 tracking-wider\">Reçetesiz Takviyeler — Sınıf 3 (Faydasız)</h4><p class=\"text-sm text-rose-900 leading-relaxed mb-2\">2026 ACC/AHA Dislipidemi Kılavuzu, dislipidemik hastalarda LDL-K veya trigliserit düzeylerini düşürmek amacıyla reçetesiz satılan besin takviyelerinin (kırmızı maya pirinci/RYR, sarımsak, tahlil edilmemiş balık yağları, kurkumin/zerdeçal, tarçın) kullanımını <strong>Sınıf 3 (Faydasız / No Benefit)</strong> olarak tanımlamıştır.</p><p class=\"text-sm text-rose-900 leading-relaxed\"><strong>Gerekçe:</strong> Bu takviyelerin doza bağımlı biyoyararlanım tutarsızlıkları, uzun dönem güvenlik verisi eksikliği ve SPORT çalışmasında gösterildiği üzere düşük doz statin (rosuvastatin 5 mg: %37.9 LDL düşüşü) karşısında plaseboya üstünlük gösterememeleridir.</p></div>"
+      "html": "<ul class=\"space-y-3 text-sm leading-relaxed text-slate-700\"><li><strong>Diyetisyen Danışmanlığı (RDN):</strong> Açlık trigliserit düzeyi <strong>≥150 mg/dL</strong> olan CKM sendromlu veya <strong>≥1000 mg/dL</strong> olan pankreatit riskli olgularda ve dirençli hiperkolesterolemide uzman diyetisyen danışmanlığı <strong>Sınıf 1 ve 2a</strong> düzeyinde önerilmektedir.</li></ul><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 shadow-sm mt-4\"><h4 class=\"font-black text-rose-900 text-xs uppercase mb-2 tracking-wider\">Reçetesiz Takviyeler — Sınıf 3 (Faydasız)</h4><p class=\"text-sm text-rose-900 leading-relaxed mb-2\">2026 ACC/AHA Dislipidemi Kılavuzu, dislipidemik hastalarda LDL-K veya trigliserit düzeylerini düşürmek amacıyla reçetesiz satılan besin takviyelerinin (kırmızı maya pirinci/RYR, sarımsak, tahlil edilmemiş balık yağları, kurkumin/zerdeçal, tarçın) kullanımını <strong>Sınıf 3 (Faydasız / No Benefit)</strong> olarak tanımlamıştır.</p><p class=\"text-sm text-rose-900 leading-relaxed\"><strong>Gerekçe:</strong> Bu takviyelerin doza bağımlı biyoyararlanım tutarsızlıkları, uzun dönem güvenlik verisi eksikliği ve SPORT çalışmasında gösterildiği üzere düşük doz statin (rosuvastatin 5 mg: %37.9 LDL düşüşü) karşısında plaseboya üstünlük gösterememeleridir (Laffin 2023).</p></div>"
     },
     {
       "heading": "💡 Klinik Özet",
