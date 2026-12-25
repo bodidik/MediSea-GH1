@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 358" width="640" height="358" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Matür biyofilmde fosfomisinin daptomisin geçişini kolaylaştırması</title>
+<desc id="d">Solda tek başına daptomisin: ilaç matür biyofilmin üst katmanında kalır, dipteki metabolik olarak inaktif bakterilere ulaşamaz. Sağda kombinasyon: fosfomisin biyofilm yapısını bozar, açılan kanallardan daptomisin dip katmana iner. Altta fosfomisinin osteoblast içindeki S. aureus üzerinde de etkinliği olduğu, birlikte kullanımın protez eklem enfeksiyonunda klerensi hızlandırdığı yazılıdır.</desc>
+<rect width="640" height="358" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Fosfomisin yolu açar, daptomisin derine iner</text>
+<text x="165" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Tek başına daptomisin</text>
+<rect x="20" y="236" width="290" height="16" fill="#94a3b8"/>
+<text x="165" y="248" font-size="11" text-anchor="middle" fill="#0f172a">protez / doku yüzeyi</text>
+<text x="475" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Fosfomisin + daptomisin</text>
+<rect x="330" y="236" width="290" height="16" fill="#94a3b8"/>
+<text x="475" y="248" font-size="11" text-anchor="middle" fill="#0f172a">protez / doku yüzeyi</text>
+<path d="M24 236 C20 170 40 132 90 126 C130 116 170 132 210 122 C262 118 308 150 306 236 Z" fill="#fde68a" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="60" cy="166" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="96" cy="150" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M92 146 L100 154 M100 146 L92 154" stroke="#dc2626" stroke-width="4"/>
+<circle cx="132" cy="158" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="172" cy="150" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M168 146 L176 154 M176 146 L168 154" stroke="#dc2626" stroke-width="4"/>
+<circle cx="212" cy="150" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="252" cy="164" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M248 160 L256 168 M256 160 L248 168" stroke="#dc2626" stroke-width="4"/>
+<circle cx="50" cy="216" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="82" cy="206" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="116" cy="218" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="150" cy="204" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="184" cy="218" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="218" cy="206" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="252" cy="218" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="284" cy="208" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<path d="M70 90 L77 103 L63 103 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M110 82 L117 95 L103 95 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M150 96 L157 109 L143 109 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M190 84 L197 97 L183 97 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M232 90 L239 103 L225 103 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M90 124 L97 137 L83 137 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M196 124 L203 137 L189 137 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M150 116 L150 178" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="160" y="186" font-size="11.5" font-weight="800" fill="#7f1d1d">derine geçemez</text>
+<path d="M334 236 C332 180 346 142 384 134 L392 176 L408 236 Z M424 236 L416 170 L430 128 C450 124 470 124 484 130 L488 176 L496 236 Z M516 236 L508 168 L520 128 C570 122 616 160 616 236 Z" fill="#fde68a" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="366" cy="170" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M362 166 L370 174 M370 166 L362 174" stroke="#dc2626" stroke-width="4"/>
+<circle cx="454" cy="152" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M450 148 L458 156 M458 148 L450 156" stroke="#dc2626" stroke-width="4"/>
+<circle cx="556" cy="154" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M552 150 L560 158 M560 150 L552 158" stroke="#dc2626" stroke-width="4"/>
+<circle cx="356" cy="216" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M352 212 L360 220 M360 212 L352 220" stroke="#dc2626" stroke-width="4"/>
+<circle cx="384" cy="208" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M380 204 L388 212 M388 204 L380 212" stroke="#dc2626" stroke-width="4"/>
+<circle cx="446" cy="214" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M442 210 L450 218 M450 210 L442 218" stroke="#dc2626" stroke-width="4"/>
+<circle cx="472" cy="200" r="8" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+
+<circle cx="540" cy="212" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M536 208 L544 216 M544 208 L536 216" stroke="#dc2626" stroke-width="4"/>
+<circle cx="568" cy="204" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M564 200 L572 208 M572 200 L564 208" stroke="#dc2626" stroke-width="4"/>
+<circle cx="596" cy="218" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M592 214 L600 222 M600 214 L592 222" stroke="#dc2626" stroke-width="4"/>
+<rect x="347" y="89" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<rect x="395" y="115" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<rect x="435" y="91" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<rect x="495" y="115" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<rect x="535" y="87" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<rect x="587" y="99" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<rect x="399" y="145" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<rect x="495" y="147" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<path d="M376 80 L383 93 L369 93 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M470 78 L477 91 L463 91 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M566 76 L573 89 L559 89 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M414 178 L421 191 L407 191 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M415 210 L422 223 L408 223 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M505 182 L512 195 L498 195 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<path d="M508 212 L515 225 L501 225 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/>
+<g><path d="M40 268 L47 281 L33 281 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1" stroke-linejoin="round"/></g>
+<text x="54" y="280" font-size="11.5" fill="#1e293b">daptomisin</text>
+<rect x="145" y="271" width="10" height="10" fill="#10b981" stroke="#065f46"/>
+<text x="162" y="280" font-size="11.5" fill="#1e293b">fosfomisin</text>
+<circle cx="260" cy="276" r="7" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+<text x="272" y="280" font-size="11.5" fill="#1e293b">canlı bakteri</text>
+<circle cx="380" cy="276" r="7" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M376.5 272.5 L383.5 279.5 M383.5 272.5 L376.5 279.5" stroke="#dc2626" stroke-width="4"/>
+<text x="392" y="280" font-size="11.5" fill="#1e293b">ölen bakteri</text>
+<rect x="20" y="294" width="290" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="314" font-size="12.5" font-weight="800" fill="#78350f">Dipte: metabolik olarak inaktif bakteri</text><text x="32" y="333" font-size="11.5" fill="#78350f">daptomisin tek başına zor ulaşır</text>
+<rect x="330" y="294" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="314" font-size="12.5" font-weight="800" fill="#064e3b">Osteoblast içindeki S. aureus</text><text x="342" y="333" font-size="11.5" fill="#064e3b">fosfomisin burada da etkilidir</text>
+</svg>
