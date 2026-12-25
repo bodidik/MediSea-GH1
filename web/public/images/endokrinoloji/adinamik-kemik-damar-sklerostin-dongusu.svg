@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Adinamik kemik ile damar kalsifikasyonu arasındaki kısır döngü</title>
+<desc id="d">Solda adinamik kemik: osteoblast suskundur ve kemik kalsiyum ile fosforu bağlayamaz. Üstteki ok: kanda kalan kalsiyum ve fosfor damara gider. Sağda damar kesiti: düz kas hücresi osteoblast benzeri hücreye dönüşür ve duvar kalsifiye olur; bu hücreler sklerostin yapar. Alttaki ok: sklerostin kanla kemiğe döner, Wnt yolunu engeller ve kemik yapımını daha da azaltır. Kalsiyumlu fosfat bağlayıcı üst oku, bisfosfonat kemik baskısını artırır.</desc>
+<rect width="640" height="360" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kemik almadığı kalsiyumu damara yollar</text>
+<path d="M76 96 C58 72 98 64 108 86 C118 64 158 72 142 98 L130 128 L130 226 L144 254 C158 278 118 284 108 264 C98 284 58 278 74 254 L88 226 L88 128 Z" fill="#f5f5f4" stroke="#78716c" stroke-width="2" stroke-linejoin="round"/>
+<text x="109" y="56" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">Adinamik kemik</text>
+<text x="142" y="172" font-size="11.5" font-weight="800" fill="#7f1d1d">yapım</text>
+<text x="142" y="188" font-size="11.5" font-weight="800" fill="#7f1d1d">durmuş</text>
+<circle cx="520" cy="176" r="78" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<circle cx="520" cy="176" r="42" fill="#fff1f2" stroke="#b91c1c" stroke-width="1.5"/>
+<path d="M568.3815572471545 191.52120859954013 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>,<path d="M537.3570957044419 225.378467222199 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>,<path d="M491.4787914004599 227.3815572471545 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>,<path d="M457.621532777801 196.35709570444197 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>,<path d="M455.6184427528455 150.47879140045987 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>,<path d="M486.642904295558 116.62153277780101 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>,<path d="M532.52120859954 114.61844275284548 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>,<path d="M566.378467222199 145.642904295558 l10 -4 l8 6 l-4 8 l-10 1 Z" fill="#fafaf9" stroke="#57534e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="520" y="56" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">Damar duvarı</text>
+<text x="520" y="174" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">damar</text>
+<text x="520" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">boşluğu</text>
+<text x="520" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">düz kas → kemik benzeri hücre</text>
+<path d="M150 106 C230 76 360 76 440 122" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="230" cy="98" r="5" fill="#2563eb" stroke="none" stroke-width="1.5"/><circle cx="262" cy="92" r="5" fill="#2563eb" stroke="none" stroke-width="1.5"/><circle cx="294" cy="90" r="5" fill="#2563eb" stroke="none" stroke-width="1.5"/><circle cx="326" cy="91" r="5" fill="#2563eb" stroke="none" stroke-width="1.5"/><circle cx="358" cy="96" r="5" fill="#2563eb" stroke="none" stroke-width="1.5"/>
+<text x="296" y="120" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">bağlanamayan Ca ve fosfor</text>
+<text x="296" y="136" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">damara gider</text>
+<path d="M440 226 C360 276 240 276 150 240" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<circle cx="380" cy="254" r="5" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="340" cy="262" r="5" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="300" cy="265" r="5" fill="#dc2626" stroke="none" stroke-width="1.5"/><circle cx="260" cy="262" r="5" fill="#dc2626" stroke="none" stroke-width="1.5"/>
+<text x="296" y="216" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">sklerostin kemiğe döner</text>
+<text x="296" y="232" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Wnt yolunu kapatır</text>
+<rect x="20" y="296" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="316" font-size="12.5" font-weight="800" fill="#7f1d1d">Kalsiyumlu fosfat bağlayıcı: kaçın</text><text x="32" y="335" font-size="11.5" fill="#7f1d1d">damara giden yükü artırır</text>
+<rect x="330" y="296" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="316" font-size="12.5" font-weight="800" fill="#7f1d1d">Bisfosfonat: kaçın</text><text x="342" y="335" font-size="11.5" fill="#7f1d1d">kemik yapımını daha da baskılar</text>
+</svg>
