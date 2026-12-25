@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 382" width="640" height="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Safra taşının ampullayı tıkaması ve enzimlerin pankreas içinde aktifleşmesi</title>
+<desc id="d">Solda şema: safra kesesinden düşen taş ana safra kanalından geçip Ampulla Vateri’de takılır; pankreas kanalı da aynı yere açıldığı için tıkanır. Sağda sonuç zinciri: kanal basıncı artar, enzimler pankreas içinde erken aktifleşir, steril inflamasyon gelişir. Altta diğer nedenler: alkol, 1000 mg/dL üzerinde trigliserid ve ilaçlar.</desc>
+<rect width="640" height="382" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Safra taşı pankreası nasıl iltihaplandırır?</text>
+<path d="M236 60 C262 60 270 80 268 110 L268 250 C266 276 240 280 228 270 L228 90 C228 78 226 62 236 60Z" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<path d="M226 176 C190 150 120 158 60 186 C36 200 40 222 66 222 C130 226 190 236 226 222Z" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<path d="M76 204 C130 198 180 200 226 206" fill="none" stroke="#d97706" stroke-width="7"/>
+<path d="M196 66 C196 130 204 180 226 202" fill="none" stroke="#15803d" stroke-width="7"/>
+<ellipse cx="146" cy="92" rx="30" ry="17" fill="#86efac" stroke="#15803d" stroke-width="2"/>
+<path d="M174 92 L196 98" fill="none" stroke="#15803d" stroke-width="6"/>
+<circle cx="136" cy="92" r="6" fill="#78350f" stroke="#451a03" stroke-width="1.5"/>
+<circle cx="152" cy="96" r="5" fill="#78350f" stroke="#451a03" stroke-width="1.5"/>
+<circle cx="227" cy="204" r="9" fill="#78350f" stroke="#451a03" stroke-width="1.5"/>
+<text x="132" y="68" font-size="11.5" font-weight="800" text-anchor="middle" fill="#14532d">safra kesesi</text>
+<text x="110" y="246" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">pankreas</text>
+<text x="246" y="54" font-size="11.5" font-weight="800" text-anchor="middle" fill="#9a3412">duodenum</text>
+<text x="208" y="296" font-size="11.5" font-weight="800" text-anchor="middle" fill="#451a03">takılan taş (Ampulla Vateri)</text>
+<path d="M227 284 L227 216" fill="none" stroke="#451a03" stroke-width="1.5" stroke-dasharray="3 3"/>
+<rect x="340" y="56" width="280" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="352" y="76" font-size="12.5" font-weight="800" fill="#78350f">Pankreas kanalı tıkanır</text><text x="352" y="95" font-size="11.5" fill="#78350f">kanal basıncı ↑</text>
+<path d="M480 106 L480 130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="340" y="130" width="280" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="352" y="150" font-size="12.5" font-weight="800" fill="#7f1d1d">Enzimler erken aktifleşir</text><text x="352" y="169" font-size="11.5" fill="#7f1d1d">pankreasın içinde</text>
+<path d="M480 180 L480 204" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="340" y="204" width="280" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="352" y="224" font-size="12.5" font-weight="800" fill="#7f1d1d">Steril inflamasyon</text><text x="352" y="243" font-size="11.5" fill="#7f1d1d">epigastrik ağrı, sırta yayılır</text><text x="352" y="261" font-size="11.5" fill="#7f1d1d">amilaz ya da lipaz &gt; 3 kat</text>
+<rect x="20" y="316" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="336" font-size="12.5" font-weight="800" fill="#1e293b">Taş ve alkol yoksa</text><text x="32" y="355" font-size="11.5" fill="#1e293b">trigliserid (&gt; 1000 mg/dL) ve ilaç sorgulanır; taş ve alkol olguların %80’ini açıklar</text>
+</svg>
