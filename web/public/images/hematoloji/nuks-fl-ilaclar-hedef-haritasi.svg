@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Nüks foliküler lenfomada ilaçların lenfoma hücresindeki hedefleri</title>
+<desc id="d">Ortada foliküler lenfoma hücresi; yüzeyinde CD20, CD19 ve CD79b, içinde BTK vardır. Sol üstte T hücresi: bispesifik antikor bir ucuyla CD3’e, öteki ucuyla CD20’ye tutunup iki hücreyi birleştirir. Sol altta CAR-T hücresi CD19’u tanır. Sağda antikor-ilaç konjugatları CD19 ve CD79b’ye bağlanıp toksini içeri taşır. Zanubrutinib hücre içinde BTK’yi engeller, obinutuzumabla verilir.</desc>
+<rect width="640" height="430" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">EZH2 mutasyonu yoksa hedef hücrenin yüzeyidir</text>
+<circle cx="330" cy="196" r="84" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="336" cy="176" r="31" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="336" y="173" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">lenfoma</text>
+<text x="336" y="188" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">hücresi</text>
+<circle cx="96" cy="112" r="40" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="94" y="110" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">T hücresi</text>
+<rect x="129" y="117" width="26" height="10" rx="3" transform="rotate(14 142 122)" fill="#2563eb" stroke="#334155"/>
+<text x="138" y="106" font-size="11.5" font-weight="800" fill="#1e3a8a">CD3</text>
+<rect x="241" y="149" width="26" height="10" rx="3" transform="rotate(28 254 154)" fill="#dc2626" stroke="#334155"/>
+<text x="272" y="172" font-size="11.5" font-weight="800" fill="#7f1d1d">CD20</text>
+<path d="M156 124 L186 132 M242 148 L212 140 M186 132 L212 140 M199 136 L194 160" fill="none" stroke="#059669" stroke-width="5"/>
+<text x="226" y="76" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">bispesifik antikor</text>
+<text x="226" y="92" font-size="11" text-anchor="middle" fill="#1e293b">iki hücreyi birleştirir</text>
+<circle cx="96" cy="270" r="40" fill="#a7f3d0" stroke="#059669" stroke-width="1.5"/>
+<text x="92" y="274" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">CAR-T</text>
+<path d="M134 258 L200 244 M200 244 L212 232 M200 244 L214 250" fill="none" stroke="#059669" stroke-width="4"/>
+<rect x="241" y="229" width="26" height="10" rx="3" transform="rotate(-24 254 234)" fill="#d97706" stroke="#334155"/>
+<text x="270" y="240" font-size="11.5" font-weight="800" fill="#78350f">CD19</text>
+<text x="190" y="276" font-size="11.5" text-anchor="middle" fill="#1e293b">CD19’u tanır</text>
+<rect x="391" y="147" width="26" height="10" rx="3" transform="rotate(-32 404 152)" fill="#d97706" stroke="#334155"/>
+<text x="366" y="166" font-size="11.5" font-weight="800" fill="#78350f">CD19</text>
+<rect x="401" y="215" width="26" height="10" rx="3" transform="rotate(14 414 220)" fill="#0891b2" stroke="#334155"/>
+<text x="384" y="206" font-size="11" font-weight="800" fill="#155e75">CD79b</text>
+<rect x="454" y="56" width="166" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="466" y="76" font-size="12.5" font-weight="800" fill="#78350f">Antikor + toksin</text><text x="466" y="95" font-size="11.5" fill="#78350f">CD19: lonkastuksimab</text><text x="466" y="113" font-size="11.5" fill="#78350f">CD79b: polatuzumab</text>
+<path d="M480 128 L422 148" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M530 128 C526 170 480 204 432 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="326" y="226" width="56" height="24" rx="8" fill="#1e293b"/><text x="354" y="242" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">BTK</text>
+<rect x="454" y="232" width="166" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="466" y="252" font-size="12.5" font-weight="800" fill="#1e3a8a">BTK inhibitörü</text><text x="466" y="271" font-size="11.5" fill="#1e3a8a">zanubrutinib</text><text x="466" y="289" font-size="11.5" fill="#1e3a8a">+ obinutuzumab (CD20)</text>
+<path d="M454 262 L388 242" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="330" width="196" height="86" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="350" font-size="12.5" font-weight="800" fill="#064e3b">Bispesifik (CD3×CD20)</text><text x="32" y="369" font-size="11.5" fill="#064e3b">mosunetuzumab,</text><text x="32" y="387" font-size="11.5" fill="#064e3b">epkoritamab, odronekstamab</text><text x="32" y="405" font-size="11.5" font-weight="800" fill="#064e3b">yanıt yaklaşık %80</text>
+<rect x="222" y="330" width="196" height="86" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="234" y="350" font-size="12.5" font-weight="800" fill="#064e3b">CAR-T (anti-CD19)</text><text x="234" y="369" font-size="11.5" fill="#064e3b">en az iki basamak sonrası</text><text x="234" y="387" font-size="11.5" fill="#064e3b">ya da erken başarısızlık</text><text x="234" y="405" font-size="11.5" font-weight="800" fill="#064e3b">yanıt %90’ın üstünde</text>
+<rect x="424" y="330" width="196" height="86" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="436" y="350" font-size="12.5" font-weight="800" fill="#7f1d1d">Artık kullanılmaz</text><text x="436" y="369" font-size="11.5" fill="#7f1d1d">tazemetostat: çekildi</text><text x="436" y="387" font-size="11.5" fill="#7f1d1d">PI3K inhibitörleri: FL</text><text x="436" y="405" font-size="11.5" fill="#7f1d1d">endikasyonu geri çekildi</text>
+</svg>

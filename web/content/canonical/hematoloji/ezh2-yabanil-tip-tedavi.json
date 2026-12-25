@@ -21,7 +21,7 @@
       }
     ],
     "kaynakca": "folikuler-lenfoma",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Hematoloji", "NHL", "Foliküler Lenfoma", "EZH2 Wild-Type", "Bispesifik Antikorlar", "CAR-T", "PI3K"],
     "parent": "folikuler-lenfoma",
     "order": 7
@@ -33,7 +33,7 @@
     },
     {
       "heading": "İmmünoterapiler: Bispesifik Antikorlar ve CAR-T",
-      "html": "<p><strong>Bispesifik Antikorlar (BsAb):</strong> T-hücre yönlendirici (CD3xCD20 hedefli) bispesifik antikorlar olan <em>Mosunetuzumab, Epcoritamab</em> ve <em>Odronextamab</em>, EZH2 mutasyon durumundan bağımsız olarak çoklu nüks hastalarda oldukça etkilidir. Yaklaşık %80 Genel Yanıt Oranı (ORR) sunarlar. Hazır (off-the-shelf) bulunabilirlikleri ve üretim süresi gerektirmemeleri nedeniyle hücresel tedavilere alternatif veya köprüleyici güçlü seçeneklerdir.</p><p><strong>CAR-T Hücre Tedavileri:</strong> <em>Aksikabtagen siloleusel, Tisagenlekleusel</em> ve <em>Lisokabtagen maraleusel</em>, hücresel terapiye (anti-CD19) uygun, en az iki basamak tedavi almış veya erken kür başarısızlığı gösteren yüksek riskli EZH2 WT hastalar için %90'ları aşan ORR ile çok uzun süreli remisyon hedefleyen küratif potansiyelli seçeneklerdir.</p>"
+      "html": "<p><strong>Bispesifik Antikorlar (BsAb):</strong> T-hücre yönlendirici (CD3xCD20 hedefli) bispesifik antikorlar olan <em>Mosunetuzumab, Epcoritamab</em> ve <em>Odronextamab</em>, EZH2 mutasyon durumundan bağımsız olarak çoklu nüks hastalarda oldukça etkilidir. Yaklaşık %80 Genel Yanıt Oranı (ORR) sunarlar. Hazır (off-the-shelf) bulunabilirlikleri ve üretim süresi gerektirmemeleri nedeniyle hücresel tedavilere alternatif veya köprüleyici güçlü seçeneklerdir.</p><p><strong>CAR-T Hücre Tedavileri:</strong> <em>Aksikabtagen siloleusel, Tisagenlekleusel</em> ve <em>Lisokabtagen maraleusel</em>, hücresel terapiye (anti-CD19) uygun, en az iki basamak tedavi almış veya erken kür başarısızlığı gösteren yüksek riskli EZH2 WT hastalar için %90'ları aşan ORR ile çok uzun süreli remisyon hedefleyen küratif potansiyelli seçeneklerdir.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/nuks-fl-ilaclar-hedef-haritasi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/nuks-fl-ilaclar-hedef-haritasi.svg\" width=\"640\" height=\"430\" loading=\"lazy\" alt=\"Bispesifik antikor T hücresini CD20’ye bağlar, CAR-T CD19’u tanır, konjugatlar CD19 ya da CD79b’den toksin taşır, zanubrutinib BTK’yi durdurur.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. EZH2 mutasyonu yoksa hedef hücrenin yüzeyidir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Hedefe Yönelik Diğer Kombinasyonlar",
