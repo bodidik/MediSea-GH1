@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 338" width="640" height="338" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">IMNM sonrası statin dışı lipid ilaçlarının etki yerleri</title>
+<desc id="d">Solda bağırsak: ezetimib kolesterol emilimini azaltır. Ortada karaciğer: bempedoik asit ACSVL1 ile etkinleşip ATP sitrat liyazı durdurur; PCSK9 inhibitörü kandaki PCSK9’u bağlar ve LDL reseptörünü korur. Sağda iskelet kası: statin HMGCR’ye bağlanıp enzimi değiştirir ve antijenik uyarı doğurur; bempedoik asit kasta ACSVL1 olmadığı için etkinleşmez. Gemfibrozilden kas toksisitesi nedeniyle kaçınılır.</desc>
+<rect width="640" height="338" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Neden bu ilaçlar kasta HMGCR’yi değiştirmez?</text>
+<rect x="20" y="50" width="170" height="190" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="105" y="72" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Bağırsak</text>
+<rect x="45" y="88" width="120" height="28" rx="8" fill="#064e3b"/><text x="105" y="106" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">ezetimib</text>
+<path d="M105 116 L105 150" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="105" y="174" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">kolesterol emilimi ↓</text>
+<text x="105" y="204" font-size="11.5" text-anchor="middle" fill="#1e293b">HMGCR ile ilgisi yok</text>
+<rect x="210" y="50" width="200" height="190" rx="14" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+<text x="310" y="72" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Karaciğer</text>
+<rect x="232" y="84" width="156" height="26" rx="8" fill="#064e3b"/><text x="310" y="101" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">bempedoik asit</text>
+<path d="M310 110 L310 130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="310" y="146" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">ACSVL1 etkinleştirir</text>
+<path d="M310 152 L310 172" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="310" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">ATP sitrat liyaz ↓</text>
+<text x="310" y="212" font-size="11.5" text-anchor="middle" fill="#1e293b">kolesterol sentezi azalır</text>
+<text x="310" y="230" font-size="11" text-anchor="middle" fill="#1e293b">(HMGCR’nin yukarısında)</text>
+<rect x="430" y="50" width="190" height="190" rx="14" fill="#fdf2f8" stroke="#be185d" stroke-width="2"/>
+<text x="525" y="72" font-size="13" font-weight="800" text-anchor="middle" fill="#831843">İskelet kası</text>
+<rect x="440" y="84" width="62" height="26" rx="8" fill="#7f1d1d"/><text x="471" y="101" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">statin</text>
+<path d="M502 97 L524 97" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="528" y="81" width="82" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="540" y="101" font-size="12.5" font-weight="800" fill="#78350f">HMGCR</text>
+<text x="525" y="134" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">enzim biçim değiştirir</text>
+<text x="525" y="152" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">→ antijenik uyarı</text>
+<path d="M442 166 L608 166" fill="none" stroke="#f9a8d4" stroke-width="1.5"/>
+<text x="525" y="188" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">ACSVL1 yok:</text>
+<text x="525" y="206" font-size="11.5" text-anchor="middle" fill="#1e293b">bempedoik asit</text>
+<text x="525" y="222" font-size="11.5" text-anchor="middle" fill="#1e293b">burada etkinleşmez</text>
+<rect x="20" y="256" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="276" font-size="12.5" font-weight="800" fill="#064e3b">PCSK9 inhibitörü</text><text x="32" y="295" font-size="11.5" fill="#064e3b">PCSK9’u hedefler, LDL reseptörü korunur</text><text x="32" y="313" font-size="11.5" fill="#064e3b">HMG-CoA yoluna dokunmaz</text>
+<rect x="330" y="256" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="276" font-size="12.5" font-weight="800" fill="#7f1d1d">Kaçınılacaklar</text><text x="342" y="295" font-size="11.5" fill="#7f1d1d">statin: mutlak kontrendike</text><text x="342" y="313" font-size="11.5" fill="#7f1d1d">gemfibrozil: kendisi kasa toksik olabilir</text>
+</svg>
