@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 424" width="640" height="424" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Karbapenem dirençli Pseudomonasta fosfomisin ile seftazidim-avibaktamın ortak etkisi</title>
+<desc id="d">Pseudomonas hücre zarfının kesiti. Seftazidim dış zardan geçip periplazmadaki PBP’ye ulaşır; PDC beta-laktamazı onu parçalar. Avibaktam PDC’nin ağzını kapatır. Fosfomisin PBP-3’ü azaltır, PBP-3’ün uyardığı PDC yapımı düşer; avibaktama daha az enzim kalır. Fosfomisin sitoplazmada ayrıca duvar yapımının ilk basamağını, MurA’yı durdurur.</desc>
+<rect width="640" height="424" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Enzim hem kapatılır hem az yapılır</text>
+<rect x="20" y="84" width="600" height="18" fill="#fed7aa" stroke="#c2410c"/>
+<rect x="20" y="102" width="600" height="122" fill="#f0f9ff" stroke="none"/>
+<rect x="20" y="224" width="600" height="18" fill="#fed7aa" stroke="#c2410c"/>
+<rect x="20" y="242" width="600" height="88" fill="#fefce8" stroke="none"/>
+<text x="28" y="78" font-size="11.5" fill="#78350f">dış zar</text>
+<text x="28" y="120" font-size="11.5" fill="#1e3a8a">periplazma</text>
+<text x="28" y="322" font-size="11.5" fill="#78350f">sitoplazma</text>
+<rect x="186" y="78" width="22" height="30" fill="#fff" stroke="#c2410c"/>
+<circle cx="197" cy="58" r="13" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="216" y="62" font-size="11.5" font-weight="800" fill="#1e3a8a">seftazidim</text>
+<path d="M197 72 L197 186" fill="none" stroke="#2563eb" stroke-width="2" marker-end="url(#o)"/>
+<path d="M170 196 q27 -18 54 0 l0 36 l-54 0 Z" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+<text x="197" y="216" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">PBP</text>
+<text x="112" y="202" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">duvar kurulamaz</text>
+<circle cx="262" cy="130" r="13" fill="#60a5fa" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M352 104 A32 32 0 1 0 352 156 L330 130 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="314" y="134" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">PDC</text>
+<path d="M296 160 C280 176 272 168 264 148" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="278" y="196" font-size="11" text-anchor="middle" fill="#7f1d1d">PDC seftazidimi</text>
+<text x="278" y="210" font-size="11" text-anchor="middle" fill="#7f1d1d">parçalar</text>
+<path d="M342 130 L362 114 L372 130 L362 146 Z" fill="#34d399" stroke="#047857" stroke-width="2" stroke-linejoin="round"/>
+<text x="380" y="128" font-size="11.5" font-weight="800" fill="#064e3b">avibaktam enzimin</text>
+<text x="380" y="144" font-size="11.5" font-weight="800" fill="#064e3b">ağzını kapatır</text>
+<circle cx="560" cy="204" r="18" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/><text x="560" y="208" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">PBP-3</text>
+<path d="M538 200 C480 190 400 190 344 168" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<text x="462" y="210" font-size="11" text-anchor="middle" fill="#1e293b">PDC yapımını uyarır</text>
+<rect x="420" y="262" width="190" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="432" y="282" font-size="12.5" font-weight="800" fill="#1e3a8a">Fosfomisin</text><text x="432" y="301" font-size="11.5" fill="#1e3a8a">PBP-3’ü azaltır → PDC ↓</text>
+<path d="M560 260 L560 228" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M418 288 L320 288" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="236" y="270" width="80" height="36" rx="10" fill="#fde68a" stroke="#a16207" stroke-width="2"/>
+<text x="276" y="292" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">MurA</text>
+<rect x="20" y="344" width="290" height="68" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="364" font-size="12.5" font-weight="800" fill="#1e293b">Nerede düşünülür?</text><text x="32" y="383" font-size="11.5" fill="#1e293b">SSS enfeksiyonu, KPC’li kan enfeksiyonu</text><text x="32" y="401" font-size="11.5" fill="#1e293b">(kurtarma tedavisi)</text>
+<rect x="330" y="344" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="364" font-size="12.5" font-weight="800" fill="#7f1d1d">Fosfomisin tek başına verilmez</text><text x="342" y="383" font-size="11.5" fill="#7f1d1d">dirençli mutant seçilir;</text><text x="342" y="401" font-size="11.5" fill="#7f1d1d">hep kombinasyonun parçasıdır</text>
+</svg>

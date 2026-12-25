@@ -1,7 +1,7 @@
 {
   "title": "Fosfomisin ve Ceftazidime-Avibactam (CZA) Sinerjisi",
   "meta": {
-    "updatedAt": "28 Mar 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Enfeksiyon", "Fosfomisin", "CZA", "MDR", "Pseudomonas", "CRKP", "Salvage"],
     "parent": "fosfomisin-klinik-rehber",
     "order": 7
@@ -13,7 +13,7 @@
     },
     {
       "heading": "1. Karbapenem Dirençli Pseudomonas aeruginosa (CR-PA)",
-      "html": "<div class=\"bg-teal-50 border-l-4 border-teal-500 p-4 rounded-r-xl mb-3\"><p class=\"text-sm text-teal-900 leading-relaxed\">Kombinasyon, karbapenem dirençli <em>P. aeruginosa</em> (CR-PA) suşlarına karşı laboratuvar modellerinde ve klinik vakalarda yüksek etkinlik göstermektedir. Moleküler düzeyde fosfomisin, Pseudomonas kökenli sefalosporinaz (PDC) ekspresyonunu indükleyen <strong>PBP-3 proteinini aşağı regüle (downregulate) ederek</strong>, avibaktamın beta-laktamaz hidrolizini engelleme etkisini güçlendirir.</p></div> "
+      "html": "<div class=\"bg-teal-50 border-l-4 border-teal-500 p-4 rounded-r-xl mb-3\"><p class=\"text-sm text-teal-900 leading-relaxed\">Kombinasyon, karbapenem dirençli <em>P. aeruginosa</em> (CR-PA) suşlarına karşı laboratuvar modellerinde ve klinik vakalarda yüksek etkinlik göstermektedir. Moleküler düzeyde fosfomisin, Pseudomonas kökenli sefalosporinaz (PDC) ekspresyonunu indükleyen <strong>PBP-3 proteinini aşağı regüle (downregulate) ederek</strong>, avibaktamın beta-laktamaz hidrolizini engelleme etkisini güçlendirir.</p></div> <figure class=\"my-6\"><a href=\"/images/enfeksiyon/fosfomisin-cza-pdc-iki-yonlu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/fosfomisin-cza-pdc-iki-yonlu.svg\" width=\"640\" height=\"424\" loading=\"lazy\" alt=\"Avibaktam PDC enzimini kapatır, fosfomisin PBP-3 üzerinden PDC yapımını azaltır; seftazidim hedefine ulaşır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Enzim hem kapatılır hem az yapılır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. CRKP ve MBL Üreten Enterobacterales",
