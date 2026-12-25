@@ -2,7 +2,7 @@
   "title": "Modül 4: Dirençli SIADH ve Modern Farmakoterapi Seçenekleri",
   "meta": {
     "kaynakca": "siadh",
-    "updatedAt": "18 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Tedavi", "SIADH", "Tolvaptan", "Üre", "SGLT2 İnhibitörü", "Empagliflozin"],
     "parent": "siadh-sendromu",
     "order": 4
@@ -10,11 +10,11 @@
   "sections": [
     {
       "heading": "🧪 Vaptanlar: V2 Reseptör Antagonistleri",
-      "html": "<p>Vaptanlar (Tolvaptan, Conivaptan), AQP2 su kanallarını bloke ederek doğrudan <strong>Akuarez</strong> sağlar. Sodyumu yükseltmede çok güçlüdürler ancak <strong>aşırı hızlı düzeltme (overcorrection)</strong> riskini 5.7 kat artırırlar. Tolvaptan hepatotoksisite riski nedeniyle 30 günle sınırlanmalı ve sirozda kullanılmamalıdır.</p>"
+      "html": "<p>Vaptanlar (Tolvaptan, Conivaptan), AQP2 su kanallarını bloke ederek doğrudan <strong>Akuarez</strong> sağlar. Sodyumu yükseltmede çok güçlüdürler ancak <strong>aşırı hızlı düzeltme (overcorrection)</strong> riskini 5.7 kat artırırlar. Tolvaptan hepatotoksisite riski nedeniyle 30 günle sınırlanmalı ve sirozda kullanılmamalıdır.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/vaptan-mekanizma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/vaptan-mekanizma.svg\" width=\"640\" height=\"560\" loading=\"lazy\" alt=\"Vaptan toplayıcı kanalda AVP’nin V2 reseptörüne bağlanmasını engeller; akuaporin-2 zardan çekilir ve elektrolit kaybı olmadan su atılır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Vaptan V2 reseptörünü kapatır, su atılır (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🍬 Oral Üre Tedavisi: Güvenli Alternatif",
-      "html": "<p>Günlük 15-60 g dozda kullanılan Üre, ozmotik diürez yaratarak serbest su atılımını artırır. <strong>Kritik Avantaj:</strong> Preklinik çalışmalarda ODS gelişimine karşı koruyucu etkisi olduğu gösterilmiştir. En büyük kısıtlılığı hasta uyumunu bozan tadıdır.</p>"
+      "html": "<p>Günlük 15-60 g dozda kullanılan Üre, ozmotik diürez yaratarak serbest su atılımını artırır. <strong>Kritik Avantaj:</strong> Preklinik çalışmalarda ODS gelişimine karşı koruyucu etkisi olduğu gösterilmiştir. En büyük kısıtlılığı hasta uyumunu bozan tadıdır.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-tedavi-etki-yerleri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-tedavi-etki-yerleri.svg\" width=\"640\" height=\"420\" loading=\"lazy\" alt=\"Vaptan ve kıvrım diüretiği idrarı seyreltir; üre, tuz ve SGLT2 inhibitörü idrarla atılan solütü artırır. İkisi de su atılımını artırır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Su atılımını artırmanın iki yolu (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🌟 SGLT2 İnhibitörleri (Empagliflozin)",
