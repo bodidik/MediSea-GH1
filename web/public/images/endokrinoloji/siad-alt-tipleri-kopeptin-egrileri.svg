@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 314" width="640" height="314" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">SIADH alt tiplerinde plazma osmolalitesine göre AVP ya da kopeptin düzeyi</title>
+<desc id="d">Beş küçük grafik; yatay eksen plazma osmolalitesi, dikey eksen AVP ya da kopeptin, kesikli çizgi normal yanıttır. Tip 1: salınım osmolaliteden bağımsız ve düzensizdir. Tip 2: düşük osmolalitede bile baskılanmayan bir taban vardır. Tip 3, reset osmostat: çizgi sola kayar, eşik daha düşüktür. Tip 4, nefrojenik: AVP düşüktür, V2 reseptörü mutasyonla sürekli etkindir. Tip 5, barostat reset: osmolalite arttıkça kopeptin doğrusal düşer. Eğriler şematiktir.</desc>
+<rect width="640" height="314" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Beş alt tipte AVP osmolaliteye farklı yanıt verir</text>
+<text x="76" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Tip 1</text>
+<g transform="translate(26 74)"><path d="M4 0 L4 104 L104 104" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M6 98 L52 98 L100 20" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/><path d="M8 90 L20 40 L32 78 L46 26 L60 70 L74 34 L88 60 L98 22" fill="none" stroke="#dc2626" stroke-width="3"/></g>
+<text x="76" y="198" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">düzensiz</text>
+<text x="198" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Tip 2</text>
+<g transform="translate(148 74)"><path d="M4 0 L4 104 L104 104" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M6 98 L52 98 L100 20" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/><path d="M6 62 L52 62 L98 12" fill="none" stroke="#dc2626" stroke-width="3"/></g>
+<text x="198" y="198" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">taban yüksek</text>
+<text x="320" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Tip 3</text>
+<g transform="translate(270 74)"><path d="M4 0 L4 104 L104 104" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M6 98 L52 98 L100 20" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/><path d="M6 98 L22 98 L80 12" fill="none" stroke="#dc2626" stroke-width="3"/></g>
+<text x="320" y="198" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">eşik düşük</text>
+<text x="442" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Tip 4</text>
+<g transform="translate(392 74)"><path d="M4 0 L4 104 L104 104" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M6 98 L52 98 L100 20" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/><path d="M6 98 L98 96" fill="none" stroke="#dc2626" stroke-width="3"/></g>
+<text x="442" y="198" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">AVP düşük</text>
+<text x="564" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">Tip 5</text>
+<g transform="translate(514 74)"><path d="M4 0 L4 104 L104 104" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M6 98 L52 98 L100 20" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/><path d="M8 20 L98 88" fill="none" stroke="#dc2626" stroke-width="3"/></g>
+<text x="564" y="198" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">ters yön</text>
+<text x="20" y="222" font-size="11.5" fill="#1e293b">yatay: plazma osmolalitesi · dikey: AVP ya da kopeptin · kesikli: normal yanıt</text>
+<rect x="20" y="234" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="254" font-size="12.5" font-weight="800" fill="#78350f">Tip 3: reset osmostat</text><text x="32" y="273" font-size="11.5" fill="#78350f">eşik aşağı kurulur</text><text x="32" y="291" font-size="11.5" fill="#78350f">sıklıkla gebelik ve yaşlılık</text>
+<rect x="330" y="234" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="254" font-size="12.5" font-weight="800" fill="#1e3a8a">Tip 4: nefrojenik</text><text x="342" y="273" font-size="11.5" fill="#1e3a8a">AVP düşük, V2 reseptörü mutant</text><text x="342" y="291" font-size="11.5" fill="#1e3a8a">reseptör kendiliğinden etkin</text>
+</svg>

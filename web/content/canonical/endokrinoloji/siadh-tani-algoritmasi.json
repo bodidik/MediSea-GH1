@@ -2,7 +2,7 @@
   "title": "Modül 2: SIADH Tanı Kriterleri ve FE-Ürik Asit Analizi",
   "meta": {
     "kaynakca": "siadh",
-    "updatedAt": "18 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Tanı", "SIADH", "Schwartz-Bartter", "FE-UA", "Kopeptin", "Reset Osmostat"],
     "parent": "siadh-sendromu",
     "order": 2
@@ -10,7 +10,7 @@
   "sections": [
     {
       "heading": "🔍 Klasik Schwartz-Bartter Kriterleri",
-      "html": "<p>SIADH tanısı için şu temel taşların yerinde olması gerekir:</p><ul class=\"mb-4\"><li>Plazma Osmolalitesi < 275 mOsm/kg (Gerçek hiponatremi).</li><li>İdrar Osmolalitesi > 100 mOsm/kg (Uygunsuz konsantrasyon).</li><li><strong>Klinik Övolemi:</strong> Ödem, asit veya dehidratasyon bulgusu yok.</li><li>İdrar Sodyumu > 30 mmol/L (Normal tuz alımında).</li><li>⚠️ <em>Dışlama:</em> Hipotiroidi, Adrenal Yetmezlik ve Diüretik kullanımı mutlaka ekarte edilmelidir.</li></ul>"
+      "html": "<p>SIADH tanısı için şu temel taşların yerinde olması gerekir:</p><ul class=\"mb-4\"><li>Plazma Osmolalitesi < 275 mOsm/kg (Gerçek hiponatremi).</li><li>İdrar Osmolalitesi > 100 mOsm/kg (Uygunsuz konsantrasyon).</li><li><strong>Klinik Övolemi:</strong> Ödem, asit veya dehidratasyon bulgusu yok.</li><li>İdrar Sodyumu > 30 mmol/L (Normal tuz alımında).</li><li>⚠️ <em>Dışlama:</em> Hipotiroidi, Adrenal Yetmezlik ve Diüretik kullanımı mutlaka ekarte edilmelidir.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siadh-tani-akisi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siadh-tani-akisi.svg\" width=\"640\" height=\"600\" loading=\"lazy\" alt=\"Hipotonik hiponatremi, seyreltilemeyen idrar, övolemi ve idrar sodyumu 30 üstü gösterilir; adrenal yetmezlik, hipotiroidi ve diüretik dışlanır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. SIADH tanı akışı (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🧪 FE-Ürik Asit: Tanısal Anahtar",
@@ -18,7 +18,7 @@
     },
     {
       "heading": "🧬 SIADH Alt Tipleri ve Kopeptin Dinamiği",
-      "html": "<ul class=\"mb-4\"><li><strong>Tip 1:</strong> Osmolaliteden bağımsız kaotik AVP salınımı.</li><li><strong>Tip 2:</strong> Baskılanamayan bazal AVP sekresyonu.</li><li><strong>Tip 3 (Reset Osmostat):</strong> AVP salınım eşiği daha düşük bir osmolaliteye set edilmiştir (Sıklıkla gebelik ve yaşlılıkta).</li><li><strong>Tip 4 (Nefrojenik SIAD):</strong> AVP/Kopeptin düşük olsa da aktive edici V2 reseptör mutasyonu nedeniyle tablo oluşur.</li><li><strong>Tip 5 (Barostat Reset):</strong> Artan osmolalite ile kopeptinin lineer düşüşü izlenir.</li></ul>"
+      "html": "<ul class=\"mb-4\"><li><strong>Tip 1:</strong> Osmolaliteden bağımsız kaotik AVP salınımı.</li><li><strong>Tip 2:</strong> Baskılanamayan bazal AVP sekresyonu.</li><li><strong>Tip 3 (Reset Osmostat):</strong> AVP salınım eşiği daha düşük bir osmolaliteye set edilmiştir (Sıklıkla gebelik ve yaşlılıkta).</li><li><strong>Tip 4 (Nefrojenik SIAD):</strong> AVP/Kopeptin düşük olsa da aktive edici V2 reseptör mutasyonu nedeniyle tablo oluşur.</li><li><strong>Tip 5 (Barostat Reset):</strong> Artan osmolalite ile kopeptinin lineer düşüşü izlenir.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-alt-tipleri-kopeptin-egrileri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-alt-tipleri-kopeptin-egrileri.svg\" width=\"640\" height=\"314\" loading=\"lazy\" alt=\"Tip 1’de AVP düzensiz, tip 2’de tabanı yüksek, tip 3’te eşiği düşük, tip 4’te düzeyi düşük, tip 5’te osmolaliteyle ters yöndedir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Beş alt tipte AVP osmolaliteye farklı yanıt verir (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }
