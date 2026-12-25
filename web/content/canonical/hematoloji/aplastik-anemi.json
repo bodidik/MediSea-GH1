@@ -1,7 +1,7 @@
 {
   "title": "Aplastik Anemi",
   "meta": {
-    "updatedAt": "14 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Hematoloji", "Anemi", "Aplastik Anemi", "Pansitopeni", "Kemik İliği Yetmezliği", "ATG", "Eltrombopag"],
     "parent": "anemiler",
     "order": 40
@@ -9,7 +9,7 @@
   "sections": [
     {
       "heading": "Tanım ve Patofizyoloji",
-      "html": "<p><strong>Aplastik Anemi (AA)</strong>, hematopoietik kök hücrelerin (HSC) hasarlanması ve sayılarının dramatik şekilde azalması sonucu, kemik iliğinin kan hücrelerini üretememesi ve yağ dokusu ile yer değiştirmesi (hiposelüler ilik) ile karakterize, hayatı tehdit eden bir kemik iliği yetmezliği sendromudur.</p><p>Hastalığın temelinde <strong>immün aracılı bir yıkım</strong> yatar. Genetik veya çevresel bir tetikleyici, otoreaktif sitotoksik T hücrelerini (CD8+) aktive eder. Bu T hücreleri, Fas ligandı (FasL) ve İnterferon-gama (IFN-gama) / TNF-alfa gibi sitokinler salgılayarak kök hücrelerde apoptozu indükler. Sonuç olarak periferik kanda üç serinin de eksikliği (<strong>pansitopeni</strong>) gelişir.</p>"
+      "html": "<p><strong>Aplastik Anemi (AA)</strong>, hematopoietik kök hücrelerin (HSC) hasarlanması ve sayılarının dramatik şekilde azalması sonucu, kemik iliğinin kan hücrelerini üretememesi ve yağ dokusu ile yer değiştirmesi (hiposelüler ilik) ile karakterize, hayatı tehdit eden bir kemik iliği yetmezliği sendromudur.</p><p>Hastalığın temelinde <strong>immün aracılı bir yıkım</strong> yatar. Genetik veya çevresel bir tetikleyici, otoreaktif sitotoksik T hücrelerini (CD8+) aktive eder. Bu T hücreleri, Fas ligandı (FasL) ve İnterferon-gama (IFN-gama) / TNF-alfa gibi sitokinler salgılayarak kök hücrelerde apoptozu indükler. Sonuç olarak periferik kanda üç serinin de eksikliği (<strong>pansitopeni</strong>) gelişir.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/aplastik-anemi-immun-yikim.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/aplastik-anemi-immun-yikim.svg\" width=\"640\" height=\"408\" loading=\"lazy\" alt=\"CD8 T hücresi FasL, IFN-γ ve TNF-α ile kök hücreyi apoptoza götürür; ilik yağla dolar ve pansitopeni gelişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Aplastik anemi: T hücresi kök hücreyi yok eder (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Etiyoloji (Edinsel ve Kalıtsal Nedenler)",
