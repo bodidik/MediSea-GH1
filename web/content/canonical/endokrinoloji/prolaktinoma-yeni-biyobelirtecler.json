@@ -1,8 +1,28 @@
 {
   "title": "Prolaktinoma: Yeni Moleküler ve Genetik Biyobelirteçler",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Li C, Xie W, Rosenblum JS, et al. Somatic SF3B1 hotspot mutation in prolactinomas. Nat Commun 2020;11(1):2506",
+        "yil": 2020,
+        "url": "https://doi.org/10.1038/s41467-020-16052-8",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rai A, Barry S, Mangili F, et al. Prevalence of somatic SF3B1R625H mutation in lactotroph tumours from a multi-centric cohort: a digital PCR-based study. Eur J Endocrinol 2026;194(6):866–879",
+        "yil": 2026,
+        "url": "https://doi.org/10.1093/ejendo/lvag098",
+        "tur": "makale"
+      },
+      {
+        "ad": "Simon J, Perez-Rivas LG, Zhao Y, et al. Prevalence and clinical correlations of SF3B1 variants in lactotroph tumours. Eur J Endocrinol 2023;189(3):372–378",
+        "yil": 2023,
+        "url": "https://doi.org/10.1093/ejendo/lvad114",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "prolaktinoma",
-    "updatedAt": "28 Nis 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Endokrinoloji", "Prolaktinoma", "Biyobelirteç", "SF3B1", "miRNA", "Makroprolaktin", "PIT-1"],
     "parent": "hiperprolaktinemi-ve-prolaktinoma",
     "order": 2
@@ -18,7 +38,7 @@
     },
     {
       "heading": "2. Genetik Belirteç: SF3B1 Mutasyonu",
-      "html": "<div class=\"bg-rose-50 border-l-4 border-rose-500 p-5 rounded-r-2xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[12px] uppercase mb-2 flex items-center gap-2\">SF3B1 (Splicing factor 3 subunit B1)</h4><p class=\"text-xs text-rose-800 leading-relaxed\">Prolaktin salgılayan adenomlar için tanımlanmış <strong>spesifik bir genetik belirteçtir.</strong> Bu gende meydana gelen fonksiyon kazandırıcı somatik mutasyonlar, laktotrof hücre çoğalmasına ve aşırı prolaktin salgılanmasına neden olur.</p><ul class=\"text-[11px] text-rose-900 list-disc list-inside mt-2 space-y-1 ml-1\"><li>Özellikle <strong>erkeklerde</strong> daha sık görülmektedir.</li><li>Daha yüksek prolaktin seviyeleri ile seyreder.</li><li>Daha <strong>agresif/invaziv</strong> bir tümör davranışı ve kötü prognoz ile doğrudan ilişkilidir.</li></ul></div>"
+      "html": "<div class=\"bg-rose-50 border-l-4 border-rose-500 p-5 rounded-r-2xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[12px] uppercase mb-2 flex items-center gap-2\">SF3B1 (Splicing factor 3 subunit B1)</h4><p class=\"text-xs text-rose-800 leading-relaxed\">Prolaktin salgılayan adenomlar için tanımlanmış <strong>spesifik bir genetik belirteçtir.</strong> Bu gende meydana gelen fonksiyon kazandırıcı somatik mutasyonlar, ESRRG’nin yanlış kırpılmasına yol açarak prolaktin salgısını artırır (Li 2020). Sıklığı seriye göre %2,5 ile %19,8 arasında değişir (Simon 2023; Li 2020).</p><ul class=\"text-[11px] text-rose-900 list-disc list-inside mt-2 space-y-1 ml-1\"><li>Li 2020’de <strong>erkeklerde</strong> daha sık bulunmuştur.</li><li>Aynı seride prolaktin düzeyi daha yüksek, progresyonsuz sağkalım daha kısadır.</li><li>Simon 2023’te daha <strong>agresif</strong> tümör davranışı ve kötü sonuçla ilişkilidir.</li><li><strong>Kaynaklar arası fark:</strong> 127 olguluk seride (Rai 2026) kadın ve erkekte sıklık benzerdir; prolaktin düzeyi, invazyon, nüks ve dopamin agonistine dirençle ilişki bulunmamıştır. Tercih sizin.</li></ul></div>"
     },
     {
       "heading": "3. Transkripsiyon Faktörleri ve ER İzoformları",

@@ -3,6 +3,11 @@
   "meta": {
     "kaynaklar": [
       {
+        "ad": "FDA. FDA Alerts Health Care Providers and Patients about Increased Risk of New Blood Cancers with Tazverik (tazemetostat) Use; Sponsor to Voluntarily Withdraw Product from Market. 2026",
+        "yil": 2026,
+        "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerts-health-care-providers-and-patients-about-increased-risk-new-blood-cancers-tazverik"
+      },
+      {
         "ad": "Morschhauser F, Tilly H, Chaidos A, et al. Tazemetostat for patients with relapsed or refractory follicular lymphoma: an open-label, single-arm, multicentre, phase 2 trial. Lancet Oncol 2020;21(11):1433–1442",
         "yil": 2020,
         "url": "https://doi.org/10.1016/S1470-2045(20)30441-1",
@@ -35,8 +40,8 @@
       "html": "<p><strong>BTK İnhibitör Kombinasyonları:</strong> <em>İbrutinib</em> monoterapisi FL'de düşük yanıt oranlarına (%21-38) sahip olup önerilmezken; bir diğer BTK inhibitörü <em>Zanubrutinib</em>'in <em>Obinutuzumab</em> ile kombinasyonu (ROSEWOOD çalışması) en az iki seri sistemik tedavi almış R/R FL hastalarında etkinliğini kanıtlamıştır (Zinzani 2023) ve kılavuz onaylı bir hedefe yönelik seçenektir.</p><p><strong>Lenalidomid Tabanlı Rejimler:</strong> İmmünomodülatör ajan <em>Lenalidomid</em> ile <em>Rituksimab</em> kombinasyonu (R2) temel seçeneklerden biridir. Son dönemde etkinliği artırmak amacıyla R2 rejimine anti-CD19 monoklonal antikoru <em>Tafasitamab</em> veya bispesifik antikor <em>Epcoritamab</em>'ın eklenmesi de nüks vakalarda progresyonsuz sağkalımı (PFS) artıran güçlü stratejiler arasına girmiştir.</p><p><strong>Antikor-İlaç Konjugatları (ADC):</strong> Anti-CD19 hedefli <em>Loncastuximab tesirine</em> (rituksimab ile kombine) veya anti-CD79b hedefli <em>Polatuzumab vedotin</em>, çoklu nüks ve dirençli vakalarda (off-label veya dahil olunan çalışmalar kapsamında) yönetilebilir profilleriyle kullanılabilecek alternatiflerdir.</p>"
     },
     {
-      "heading": "Tazemetostat'ın EZH2 Yabanıl Tip (WT) Kullanımı",
-      "html": "<p><em>Tazemetostat</em> (EZH2 inhibitörü) öncelikli olarak EZH2 mutant kohortta konumlanmış olsa da, FDA tarafından 'tatmin edici alternatif bir tedavi seçeneği kalmayan' EZH2 yabanıl tip R/R FL hastaları için de onaylıdır. Mutant grupta %69 ORR ve 14 ay PFS elde edilirken, yabanıl tip grupta %35 ORR (sadece %4 Tam Yanıt) ve 11 ay PFS bildirilmiştir (Morschhauser 2020). Bu nedenle EZH2 WT olgularda ilk sıralarda tercih edilmese de frajil hastalarda toksisite/fayda oranı gözetilerek oral bir seçenek olarak denenebilir.</p>"
+      "heading": "Tazemetostat ve EZH2 Yabanıl Tip (WT): İlaç Piyasadan Çekildi",
+      "html": "<p><em>Tazemetostat</em> (EZH2 inhibitörü) öncelikli olarak EZH2 mutant kohortta konumlanmış olsa da, 2020’de 'tatmin edici alternatif bir tedavi seçeneği kalmayan' EZH2 yabanıl tip R/R FL hastaları için de FDA’dan hızlandırılmış onay almıştı. <strong>Üretici ilacı Mart 2026’da bütün endikasyonlarda piyasadan çekti:</strong> SYMPHONY-1 çalışmasında ilacı alan 318 hastanın 18’inde (%5,7) ikincil kan kanseri gelişti, kontrol kolunda hiç görülmedi (FDA 2026). Mutant grupta %69 ORR ve 14 ay PFS elde edilirken, yabanıl tip grupta %35 ORR (sadece %4 Tam Yanıt) ve 11 ay PFS bildirilmiştir (Morschhauser 2020). Bu veriler artık yalnızca tarihsel bilgidir; tazemetostat yeni hastaya başlanmaz, ilacı alan hastada hemen kesilir.</p>"
     },
     {
       "heading": "Klinik Uyarı: PI3K İnhibitörlerinin Durumu",
