@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="640" height="390" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">ICG lenfografisinde lineer, splash, stardust ve diffüz paternler</title>
+<desc id="d">Dört bacak çizimi. Lineer: kesintisiz parlak çizgiler, normal. Splash: kasık yakınında yelpaze gibi hafif dağılım, erken sızıntı. Stardust: noktasal yıldız kümesi görüntüsü, orta evre. Diffüz: çizgi yok, boya geniş alana yayılmış, ileri evre. Çizgi varken lenfovenöz anastomoz, çizgi kalmamışken lenf düğümü nakli düşünülür.</desc>
+<rect width="640" height="390" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Çizgiden lekeye: dört görüntü</text>
+<text x="95" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Lineer</text>
+<path d="M55 78 C57 140 69 160 71 190 C69 222 75 250 79 274 L77 292 L133 292 C131 280 113 280 109 270 C115 246 121 220 117 190 C121 160 135 140 135 78 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+<text x="95" y="312" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">normal</text>
+<text x="245" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Splash</text>
+<path d="M205 78 C207 140 219 160 221 190 C219 222 225 250 229 274 L227 292 L283 292 C281 280 263 280 259 270 C265 246 271 220 267 190 C271 160 285 140 285 78 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+<text x="245" y="312" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">erken sızıntı</text>
+<text x="395" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Stardust</text>
+<path d="M355 78 C357 140 369 160 371 190 C369 222 375 250 379 274 L377 292 L433 292 C431 280 413 280 409 270 C415 246 421 220 417 190 C421 160 435 140 435 78 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+<text x="395" y="312" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">orta evre</text>
+<text x="545" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Diffüz</text>
+<path d="M505 78 C507 140 519 160 521 190 C519 222 525 250 529 274 L527 292 L583 292 C581 280 563 280 559 270 C565 246 571 220 567 190 C571 160 585 140 585 78 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+<text x="545" y="312" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">ileri evre</text>
+<path d="M89 276 C85 230 83 190 81 84 M99 270 C103 230 99 190 103 84" fill="none" stroke="#4ade80" stroke-width="3"/>
+<path d="M239 276 C235 230 233 190 231 132 M249 270 C253 230 249 190 253 132" fill="none" stroke="#4ade80" stroke-width="3"/>
+<path d="M236.6 132 C231 118 222.6 106 217 100.4" fill="none" stroke="#4ade80" stroke-width="2.4"/>
+<path d="M240.2 132 C237 118 232.2 106 229 96.8" fill="none" stroke="#4ade80" stroke-width="2.4"/>
+<path d="M243.8 132 C243 118 241.8 106 241 93.2" fill="none" stroke="#4ade80" stroke-width="2.4"/>
+<path d="M247.4 132 C249 118 251.4 106 253 94.4" fill="none" stroke="#4ade80" stroke-width="2.4"/>
+<path d="M251 132 C255 118 261 106 265 98" fill="none" stroke="#4ade80" stroke-width="2.4"/>
+<path d="M389 276 C385 230 383 190 381 190 M399 270 C403 230 399 190 403 190" fill="none" stroke="#4ade80" stroke-width="3"/>
+<circle cx="361" cy="90" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="396.6626" cy="127" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="376.1504" cy="164" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="400.661" cy="105" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="375.8784" cy="142" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="400.661" cy="179" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="376.504" cy="120" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="404.4962" cy="157" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="378.0272" cy="98" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="409.229" cy="135" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="386.976" cy="172" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="414.85940000000005" cy="113" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="388.336" cy="150" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="421.3874" cy="91" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="390.5936" cy="128" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="414.125" cy="165" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="393.7488" cy="106" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="370.5098" cy="143" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="396.49600000000004" cy="180" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="370.2922" cy="121" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="399.488" cy="158" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="370.9722" cy="99" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="403.3776" cy="136" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="382.6682" cy="173" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="408.1648" cy="114" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="383.185" cy="151" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="413.8496" cy="92" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="384.5994" cy="129" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="409.3344" cy="166" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="386.91139999999996" cy="107" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="414.856" cy="144" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="392.4058" cy="181" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="421.2752" cy="122" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="394.5546" cy="159" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="363.99199999999996" cy="100" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="397.601" cy="137" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="378.43519999999995" cy="174" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="401.545" cy="115" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="378.10880000000003" cy="152" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="406.3866" cy="93" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="378.68" cy="130" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="404.6186" cy="167" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="380.1488" cy="108" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="409.297" cy="145" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="388.3904" cy="182" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<circle cx="414.873" cy="123" r="1.7" fill="#4ade80" stroke="none" stroke-width="1.5"/>
+<path d="M512 90 C530 84 566 86 576 100 C580 126 566 150 562 178 C566 214 558 240 552 262 C542 268 534 262 532 248 C526 214 530 186 524 160 C516 134 506 110 512 90 Z" fill="#4ade80" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<rect x="20" y="326" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="346" font-size="12.5" font-weight="800" fill="#064e3b">Çizgi var: çalışan damar var</text><text x="32" y="365" font-size="11.5" fill="#064e3b">lenfovenöz anastomoz (LVA) düşünülür</text>
+<rect x="330" y="326" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="346" font-size="12.5" font-weight="800" fill="#7f1d1d">Çizgi yok, yaygın boya</text><text x="342" y="365" font-size="11.5" fill="#7f1d1d">lenf düğümü nakli (VLNT) düşünülür</text>
+</svg>
