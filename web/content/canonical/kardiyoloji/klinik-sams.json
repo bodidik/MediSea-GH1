@@ -2,7 +2,7 @@
   "title": "SAMS Nasıl Tanırız? (Statin Miyopatisi)",
   "meta": {
     "kaynakca": "lipidoloji",
-    "updatedAt": "03 Nis 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Farmakoloji", "SAMS", "Miyopati", "Tanı Kriterleri", "SAMS-CI", "IMNM"],
     "parent": "lipidoloji-statin-miyopatisi-sams",
     "order": 1
@@ -30,7 +30,7 @@
     },
     {
       "heading": "5. Alarm Bulguları ve İmmün Aracılı Miyopati (IMNM)",
-      "html": "<div class=\"bg-rose-50 border border-rose-200 p-5 rounded-2xl shadow-sm\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-2 flex items-center gap-2\">Kritik Ayırıcı Tanı</h4><p class=\"text-xs text-rose-900 leading-relaxed mb-3\">Tipik SAMS'de kas biyopsisi <strong>gerekmez</strong>. Ancak ilacın kesilmesine rağmen semptomlar haftalarca düzelmez, kötüleşir ve aşırı yüksek CK değerleri izlenirse <strong>İmmün Aracılı Nekrotizan Miyopati (IMNM)</strong> akla gelmelidir.</p><ul class=\"space-y-2 text-xs text-rose-800 list-disc list-inside ml-2\"><li>Hastada <strong>Anti-HMGCR antikorları</strong> araştırılmalıdır.</li><li>Tanı için <strong>EMG, iskelet kası MRG ve kas biyopsisi</strong> gerekir.</li><li>Biyopside: Belirgin inflamasyon olmaksızın miyofiber nekrozu ve makrofaj infiltrasyonu görülür. İmmünsupresif tedavi şarttır.</li></ul></div>"
+      "html": "<div class=\"bg-rose-50 border border-rose-200 p-5 rounded-2xl shadow-sm\"><h4 class=\"font-black text-rose-800 text-xs uppercase mb-2 flex items-center gap-2\">Kritik Ayırıcı Tanı</h4><p class=\"text-xs text-rose-900 leading-relaxed mb-3\">Tipik SAMS'de kas biyopsisi <strong>gerekmez</strong>. Ancak ilacın kesilmesine rağmen semptomlar haftalarca düzelmez, kötüleşir ve aşırı yüksek CK değerleri izlenirse <strong>İmmün Aracılı Nekrotizan Miyopati (IMNM)</strong> akla gelmelidir.</p><ul class=\"space-y-2 text-xs text-rose-800 list-disc list-inside ml-2\"><li>Hastada <strong>Anti-HMGCR antikorları</strong> araştırılmalıdır.</li><li>Tanı için <strong>EMG, iskelet kası MRG ve kas biyopsisi</strong> gerekir.</li><li>Biyopside: Belirgin inflamasyon olmaksızın miyofiber nekrozu ve makrofaj infiltrasyonu görülür. İmmünsupresif tedavi şarttır.</li></ul></div><figure class=\"my-6\"><a href=\"/images/kardiyoloji/sams-proksimal-kas-imnm-ayrim.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/kardiyoloji/sams-proksimal-kas-imnm-ayrim.svg\" width=\"640\" height=\"462\" loading=\"lazy\" alt=\"Statine bağlı kas yakınması iki yanlı ve proksimaldir, ilaç kesilince söner. Kesilince düzelmez ve CK çok yüksekse immün nekrotizan miyopati düşünülür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Statini kes: kas düzeliyor mu, düzelmiyor mu? (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     }
   ]
 }

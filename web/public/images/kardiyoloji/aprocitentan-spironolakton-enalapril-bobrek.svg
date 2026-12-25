@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Enalaprile aprocitentan ya da spironolakton eklenmesinin hipertansif sıçanda basınca ve böbreğe etkisi</title>
+<desc id="d">Üstte tuz kısıtlı hipertansif sıçana enalapril verilir. İki kola ayrılır. Sol kolda aprocitentan damardaki ETA ve ETB reseptörlerini kapatır: basınç daha da düşer, üre ve kreatinin yükselmez. Sağ kolda spironolakton toplayıcı kanalda aldosteron reseptörünü kapatır: basınç düşer ama üre ve kreatinin yükselir. Altta uyarı: bu bir hayvan deneyidir, insanda aynı sonucu kanıtlamaz.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Enalaprile ne eklendi, böbrek ne yaptı? (sıçan deneyi)</text>
+<rect x="170" y="44" width="300" height="58" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="320" y="64" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Hipertansif sıçan, tuzu kısıtlı</text><text x="320" y="83" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">+ enalapril (anjiyotensin II azalır)</text>
+<path d="M230 102 L165 126" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M410 102 L475 126" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="128" width="290" height="214" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<rect x="330" y="128" width="290" height="214" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="34" y="150" font-size="13.5" font-weight="800" fill="#064e3b">+ aprocitentan</text>
+<text x="344" y="150" font-size="13.5" font-weight="800" fill="#7f1d1d">+ spironolakton</text>
+<circle cx="74" cy="206" r="34" fill="#fca5a5" stroke="#b91c1c" stroke-width="7"/>
+<circle cx="74" cy="206" r="21" fill="#ef4444"/>
+<text x="122" y="188" font-size="11" fill="#1e293b">damar düz kası</text>
+<text x="122" y="206" font-size="11.5" font-weight="800" fill="#1e293b">ETA ve ETB kapanır</text>
+<text x="122" y="224" font-size="11.5" font-weight="800" fill="#1e293b">damar gevşer</text>
+<rect x="360" y="172" width="20" height="68" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<rect x="400" y="172" width="20" height="68" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="390" y="254" font-size="11" text-anchor="middle" fill="#1e293b">toplayıcı kanal</text>
+<path d="M338 206 L357 206" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="432" y="188" font-size="11" fill="#1e293b">aldosteron</text>
+<text x="432" y="206" font-size="11.5" font-weight="800" fill="#1e293b">reseptörü kapanır</text>
+<text x="432" y="224" font-size="11.5" font-weight="800" fill="#1e293b">sodyum atılır</text>
+<text x="34" y="280" font-size="11.5" font-weight="800" fill="#1e293b">kan basıncı</text>
+<path d="M150 268 L150 286" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#o)"/>
+<text x="164" y="280" font-size="11.5" font-weight="800" fill="#064e3b">düşer</text>
+<text x="34" y="316" font-size="11.5" font-weight="800" fill="#1e293b">üre, kreatinin</text>
+<path d="M140 312 h20" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" />
+<text x="164" y="316" font-size="11.5" font-weight="800" fill="#064e3b">artmaz</text>
+<text x="344" y="280" font-size="11.5" font-weight="800" fill="#1e293b">kan basıncı</text>
+<path d="M460 268 L460 286" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#o)"/>
+<text x="474" y="280" font-size="11.5" font-weight="800" fill="#064e3b">düşer</text>
+<text x="344" y="316" font-size="11.5" font-weight="800" fill="#1e293b">üre, kreatinin</text>
+<path d="M460 322 L460 302" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<text x="474" y="316" font-size="11.5" font-weight="800" fill="#7f1d1d">yükselir (p&lt;0,0001)</text>
+<rect x="20" y="356" width="600" height="70" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="376" font-size="12.5" font-weight="800" fill="#78350f">Doğru oku</text><text x="32" y="395" font-size="11.5" font-weight="800" fill="#78350f">Bu bir hayvan deneyidir (Trensz 2019); insanda aynı sonucu kanıtlamaz</text><text x="32" y="413" font-size="11.5" fill="#78350f">Sonucu yalnız tuz kısıtlaması ve enalapril altındaki sıçan için geçerlidir</text>
+</svg>
