@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Primer aldosteronizmde böbrek ve kalpte aldosteron etkisi ile ilaçların kapsamı</title>
+<desc id="d">Yüksek aldosteron iki organı etkiler. Böbrekte ENaC üzerinden sodyum tutulur ve kan basıncı yükselir; bunu hem MRA hem ENaC inhibitörü engeller. Kalp ve damarda mineralokortikoid reseptörü NADPH oksidaz, PAI-1 ve TGF-beta üzerinden fibrozis yapar; bunu yalnız MRA engeller, amilorid etkilemez.</desc>
+<rect width="640" height="360" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kalpteki reseptörü yalnız MRA kapatır</text>
+<rect x="220" y="48" width="200" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="232" y="68" font-size="12.5" font-weight="800" fill="#78350f">Aldosteron ↑</text>
+<path d="M260 82 L164 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M380 82 L476 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M150 112 C116 104 96 134 104 164 C112 192 146 200 156 182 C164 168 144 160 146 146 C148 134 172 130 168 120 C164 113 156 113 150 112 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="2" stroke-linejoin="round"/>
+<text x="178" y="140" font-size="11.5" font-weight="800" fill="#1e293b">böbrek: ENaC açık</text>
+<text x="178" y="158" font-size="11.5" fill="#1e293b">Na⁺ ve su tutulur</text>
+<path d="M140 200 L140 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="224" width="270" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="244" font-size="12.5" font-weight="800" fill="#1e3a8a">Kan basıncı ↑</text>
+<path d="M420 190 C388 174 378 152 384 136 C390 118 412 116 420 134 C428 116 450 118 456 136 C462 152 452 174 420 190 Z" fill="#fda4af" stroke="#be123c" stroke-width="2" stroke-linejoin="round"/>
+<path d="M396 142 L410 156 M428 146 L444 140 M408 170 L430 164" fill="none" stroke="#78716c" stroke-width="3"/>
+<text x="470" y="132" font-size="11.5" font-weight="800" fill="#1e293b">kalp ve damar: MR</text>
+<text x="470" y="150" font-size="11.5" fill="#1e293b">NADPH oksidaz</text>
+<text x="470" y="168" font-size="11.5" fill="#1e293b">PAI-1, TGF-β</text>
+<path d="M420 196 L420 220" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="350" y="224" width="270" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="362" y="244" font-size="12.5" font-weight="800" fill="#7f1d1d">Kollajen birikir: fibrozis</text>
+<rect x="20" y="278" width="150" height="30" rx="8" fill="#064e3b"/><text x="95" y="297" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">MRA</text>
+<text x="182" y="298" font-size="11.5" font-weight="800" fill="#064e3b">✓ böbrek</text>
+<text x="420" y="298" font-size="11.5" font-weight="800" fill="#064e3b">✓ kalp ve damar</text>
+<rect x="20" y="316" width="150" height="30" rx="8" fill="#1e293b"/><text x="95" y="335" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">ENaC inhibitörü</text>
+<text x="182" y="336" font-size="11.5" font-weight="800" fill="#064e3b">✓ böbrek</text>
+<text x="420" y="336" font-size="11.5" font-weight="800" fill="#7f1d1d">✗ kalp ve damar açıkta kalır</text>
+</svg>

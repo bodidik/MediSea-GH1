@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" width="640" height="368" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">MRA ve ENaC inhibitörünün toplayıcı kanal hücresindeki etki yeri</title>
+<desc id="d">Toplayıcı kanal hücresi. Sağda, kan tarafından giren aldosteron mineralokortikoid reseptörüne bağlanır, SGK1 yapılır, SGK1 Nedd4-2’yi durdurur ve ENaC zarda kalır. MRA reseptörü bloke eder: SGK1 azalır, Nedd4-2 serbest kalır ve ENaC yıkılır; kanal sayısı azalır. Solda, lümende amilorid ve triamteren kanal gözeneğini doğrudan tıkar; kanal sayısı değişmez. İki yolda da sodyum girişi ve potasyum atılımı azalır.</desc>
+<rect width="640" height="368" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Biri kanalı tıkar, öteki kanalı azaltır</text>
+<text x="75" y="62" font-size="11.5" font-weight="800" text-anchor="middle" fill="#075985">Tübül lümeni</text>
+<rect x="150" y="50" width="380" height="220" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="340" y="72" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Toplayıcı kanal hücresi</text>
+<text x="580" y="62" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Kan</text>
+<rect x="138" y="106" width="24" height="8" fill="#7c3aed" stroke="none"/>
+<rect x="138" y="126" width="24" height="8" fill="#7c3aed" stroke="none"/>
+<rect x="138" y="156" width="24" height="8" fill="#7c3aed" stroke="none"/>
+<rect x="138" y="176" width="24" height="8" fill="#7c3aed" stroke="none"/>
+<path d="M60 120 L186 120" fill="none" stroke="#0284c7" stroke-width="2" marker-end="url(#o)"/>
+<text x="26" y="124" font-size="11.5" font-weight="800" fill="#0284c7">Na⁺</text>
+<text x="196" y="124" font-size="11.5" font-weight="800" fill="#4c1d95">ENaC</text>
+<circle cx="146" cy="170" r="8" fill="#059669" stroke="#064e3b" stroke-width="1.5"/>
+<rect x="18" y="186" width="112" height="40" rx="8" fill="#064e3b"/><text x="74" y="210" font-size="12" font-weight="800" text-anchor="middle" fill="#fff"></text>
+<text x="74" y="203" font-size="11.5" font-weight="800" text-anchor="middle" fill="#fff">amilorid</text>
+<text x="74" y="219" font-size="11.5" font-weight="800" text-anchor="middle" fill="#fff">triamteren</text>
+<path d="M112 186 L138 174" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#o)"/>
+<text x="172" y="174" font-size="11.5" font-weight="800" fill="#064e3b">gözenek tıkalı</text>
+<circle cx="580" cy="104" r="10" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+<text x="580" y="88" font-size="11" text-anchor="middle" fill="#1e293b">aldosteron</text>
+<path d="M568 104 L512 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="430" y="88" width="80" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="442" y="108" font-size="12.5" font-weight="800" fill="#1e3a8a">MR</text>
+<rect x="546" y="140" width="80" height="26" rx="8" fill="#064e3b"/><text x="586" y="157" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">MRA</text>
+<path d="M546 152 L508 124" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M470 122 L470 150" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="420" y="152" width="100" height="32" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="432" y="172" font-size="12.5" font-weight="800" fill="#78350f">SGK1</text>
+<path d="M418 168 L382 168" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="270" y="152" width="110" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="282" y="172" font-size="12.5" font-weight="800" fill="#7f1d1d">Nedd4-2</text>
+<path d="M270 182 L212 214" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="262" y="234" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">ENaC’yi yıkıma gönderir</text>
+<rect x="20" y="286" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="306" font-size="12.5" font-weight="800" fill="#064e3b">ENaC inhibitörü</text><text x="32" y="325" font-size="11.5" fill="#064e3b">gözeneği tıkar; kanal sayısı aynı</text><text x="32" y="343" font-size="11.5" fill="#064e3b">aldosterondan bağımsız çalışır</text>
+<rect x="330" y="286" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="306" font-size="12.5" font-weight="800" fill="#1e3a8a">MRA</text><text x="342" y="325" font-size="11.5" fill="#1e3a8a">SGK1 ↓ → Nedd4-2 serbest → ENaC ↓</text><text x="342" y="343" font-size="11.5" fill="#1e3a8a">kanalı tıkamaz, ömrünü kısaltır</text>
+</svg>
