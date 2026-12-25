@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 316" width="640" height="316" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Renal arter stenozunda anjiyotensin II’nin filtrasyonu koruması ve ACE inhibitörünün etkisi</title>
+<desc id="d">İki glomerül çizilidir. Solda darlık varken: afferent akım azdır, anjiyotensin II efferent arteriyolü daraltır, glomerül içi basınç ve filtrasyon korunur. Sağda ACE inhibitörü ya da ARB verilince: efferent arteriyol gevşer, glomerül içi basınç düşer, GFR azalır ve kreatinin yükselir. İki böbrek ya da tek böbrek etkilenmişse kreatinin yüzde 30’dan fazla artabilir.</desc>
+<rect width="640" height="316" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">İki taraflı darlıkta ACEi neden kreatinini yükseltir?</text>
+<rect x="20" y="46" width="290" height="190" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="165" y="68" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">Darlık, ilaç yok</text>
+<path d="M36 128 L130 128" fill="none" stroke="#ef4444" stroke-width="10"/>
+<path d="M200 128 L294 128" fill="none" stroke="#ef4444" stroke-width="8"/>
+<circle cx="165" cy="128" r="38" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="165" y="125" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">basınç</text>
+<text x="165" y="140" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">korunur</text>
+<text x="78" y="104" font-size="11.5" text-anchor="middle" fill="#1e293b">afferent: akım az</text>
+<text x="249" y="92" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">efferent</text>
+<text x="249" y="107" font-size="11.5" text-anchor="middle" fill="#1e293b">dar</text>
+<path d="M165 168 L165 196" fill="none" stroke="#064e3b" stroke-width="2" marker-end="url(#o)"/>
+<text x="165" y="216" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">GFR sürer</text>
+<text x="249" y="164" font-size="11.5" text-anchor="middle" fill="#1e293b">anjiyotensin II</text>
+<text x="249" y="180" font-size="11.5" text-anchor="middle" fill="#1e293b">daraltır</text>
+<rect x="330" y="46" width="290" height="190" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="475" y="68" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Darlık + ACEi / ARB</text>
+<path d="M346 128 L440 128" fill="none" stroke="#ef4444" stroke-width="10"/>
+<path d="M510 128 L604 128" fill="none" stroke="#ef4444" stroke-width="24"/>
+<circle cx="475" cy="128" r="38" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="475" y="125" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">basınç</text>
+<text x="475" y="140" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">düşer</text>
+<text x="388" y="104" font-size="11.5" text-anchor="middle" fill="#1e293b">afferent: akım az</text>
+<text x="559" y="92" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">efferent</text>
+<text x="559" y="107" font-size="11.5" text-anchor="middle" fill="#1e293b">gevşer</text>
+<path d="M475 168 L475 196" fill="none" stroke="#7f1d1d" stroke-width="2" marker-end="url(#o)"/>
+<text x="475" y="216" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">GFR ↓</text>
+<text x="559" y="164" font-size="11.5" text-anchor="middle" fill="#1e293b">anjiyotensin II</text>
+<text x="559" y="180" font-size="11.5" text-anchor="middle" fill="#1e293b">etkisi kalkar</text>
+<rect x="20" y="250" width="600" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="270" font-size="12.5" font-weight="800" fill="#7f1d1d">Uyarı işareti: ACEi/ARB sonrası kreatininde &gt; %30 ani artış</text><text x="32" y="289" font-size="11.5" fill="#7f1d1d">iki taraflı darlık ya da tek böbrekte darlık düşündürür; iki taraflı darlıkta ACEi kontrendikedir</text>
+</svg>
