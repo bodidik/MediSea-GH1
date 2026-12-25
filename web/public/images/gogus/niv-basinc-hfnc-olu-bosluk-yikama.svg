@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" width="640" height="384" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">NIV ile yüksek akışlı nazal oksijenin etki yeri</title>
+<desc id="d">İki baş ve akciğer çizimi. Solda NIV: maskeden gelen pozitif basınç akciğere kadar iletilir; IPAP tidal hacmi artırır ve diyaframın yükünü azaltır, EPAP alveolü açık tutar; karbondioksit etkin düşer. Sağda HFNC: burun kanülünden dakikada 10–60 litre ısıtılmış ve nemli gaz gelir, burun ve yutakta kalan karbondioksiti yıkar ve 2–4 santimetre su gibi düşük bir basınç oluşturur. pH 7,35’in altında ve PaCO2 45’in üstündeyse NIV; hafif hiperkapni, belirgin hipoksemi ya da maske toleranssızlığında HFNC kullanılır.</desc>
+<rect width="640" height="384" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">NIV soluğu büyütür, HFNC ölü boşluğu yıkar</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">NIV</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">HFNC</text>
+<path d="M320 48 L320 290" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M120 78 C144 58 194 66 194 104 C194 124 184 132 180 150 L144 150 L142 138 L122 138 L120 124 L110 116 L120 102 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+<path d="M122 112 C146 108 162 116 162 136 L162 184" fill="none" stroke="#bfdbfe" stroke-width="12"/>
+<path d="M162 184 L138 200 M162 184 L186 200" fill="none" stroke="#bfdbfe" stroke-width="8"/>
+<path d="M146 178 C106 172 90 250 98 262 C114 268 142 262 148 246 Z M178 178 C218 172 234 250 226 262 C210 268 182 262 176 246 Z" fill="#93c5fd" stroke="#1e3a8a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M94 276 C130 288 194 288 230 276" fill="none" stroke="#9a3412" stroke-width="4"/>
+<path d="M116 94 L92 104 L94 134 L124 138 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M46 118 L88 118" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="24" y="104" font-size="11.5" font-weight="800" fill="#1e3a8a">basınç</text>
+<text x="212" y="150" font-size="11.5" font-weight="800" fill="#1e3a8a">IPAP: soluk</text>
+<text x="212" y="166" font-size="11.5" font-weight="800" fill="#1e3a8a">büyür</text>
+<text x="20" y="204" font-size="11.5" font-weight="800" fill="#1e3a8a">EPAP:</text>
+<text x="20" y="220" font-size="11.5" font-weight="800" fill="#1e3a8a">alveol açık</text>
+<path d="M430 78 C454 58 504 66 504 104 C504 124 494 132 490 150 L454 150 L452 138 L432 138 L430 124 L420 116 L430 102 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+<path d="M432 112 C456 108 472 116 472 136 L472 184" fill="none" stroke="#a7f3d0" stroke-width="12"/>
+<path d="M472 184 L448 200 M472 184 L496 200" fill="none" stroke="#e2e8f0" stroke-width="8"/>
+<path d="M456 178 C416 172 400 250 408 262 C424 268 452 262 458 246 Z M488 178 C528 172 544 250 536 262 C520 268 492 262 486 246 Z" fill="#fbcfe8" stroke="#9d174d" stroke-width="2" stroke-linejoin="round"/>
+<path d="M404 276 C440 266 504 266 540 276" fill="none" stroke="#9a3412" stroke-width="4"/>
+<path d="M362 122 L430 116" fill="none" stroke="#059669" stroke-width="5"/>
+<text x="332" y="96" font-size="11.5" font-weight="800" fill="#064e3b">10–60 L/dk</text>
+<text x="332" y="112" font-size="11.5" font-weight="800" fill="#064e3b">nemli</text>
+<path d="M450 100 C438 86 414 84 396 70" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#o)"/>
+<text x="348" y="74" font-size="11.5" font-weight="800" fill="#1e293b">CO₂</text>
+<text x="512" y="120" font-size="11.5" font-weight="800" fill="#064e3b">yutakta kalan</text>
+<text x="512" y="136" font-size="11.5" font-weight="800" fill="#064e3b">CO₂ yıkanır</text>
+<text x="330" y="204" font-size="11.5" font-weight="800" fill="#064e3b">basınç az:</text>
+<text x="330" y="220" font-size="11.5" font-weight="800" fill="#064e3b">2–4 cmH₂O</text>
+<rect x="20" y="302" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="322" font-size="12.5" font-weight="800" fill="#1e3a8a">Önce NIV</text><text x="32" y="341" font-size="11.5" fill="#1e3a8a">pH &lt;7,35 ve PaCO₂ &gt;45 mmHg</text><text x="32" y="359" font-size="11.5" fill="#1e3a8a">ekstübasyon başarısızlığı riski yüksek</text>
+<rect x="330" y="302" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="322" font-size="12.5" font-weight="800" fill="#064e3b">HFNC uygun</text><text x="342" y="341" font-size="11.5" fill="#064e3b">pH ≥7,35, hafif hiperkapni</text><text x="342" y="359" font-size="11.5" fill="#064e3b">maskeyi tolere edemeyen, NIV araları</text>
+</svg>
