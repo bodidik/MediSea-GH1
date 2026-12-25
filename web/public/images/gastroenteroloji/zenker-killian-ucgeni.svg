@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 336" width="640" height="336" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Zenker divertikülünün Killian üçgeninden gelişmesi</title>
+<desc id="d">Yandan görünüm. Hipofarinksin arka duvarında, krikofaringeal kasın hemen üzerindeki zayıf alandan (Killian üçgeni) mukoza ve submukoza dışarı fıtıklaşır; kas tabakası keseye katılmadığı için yalancı divertiküldür. Kesede gıda birikir: ağız kokusu, regürjitasyon ve aspirasyon pnömonisi yapar.</desc>
+<rect width="640" height="336" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Zayıf alandan dışarı fıtıklaşan kese</text>
+<path d="M250 54 C252 110 270 140 280 178 L280 304 L318 304 L318 196 L326 178 C378 226 420 204 408 164 C398 132 352 130 330 150 C330 110 336 90 338 54 Z" fill="#fce7f3" stroke="#be185d" stroke-width="2" stroke-linejoin="round"/>
+<rect x="318" y="180" width="20" height="26" rx="5" fill="#b91c1c"/><rect x="260" y="180" width="20" height="26" rx="5" fill="#b91c1c"/>
+<rect x="280" y="210" width="0" height="0"/>
+<ellipse cx="366" cy="176" rx="9" ry="7" fill="#d97706"/>
+<ellipse cx="384" cy="168" rx="9" ry="7" fill="#d97706"/>
+<ellipse cx="374" cy="190" rx="9" ry="7" fill="#d97706"/>
+<ellipse cx="392" cy="184" rx="9" ry="7" fill="#d97706"/>
+<ellipse cx="360" cy="160" rx="9" ry="7" fill="#d97706"/>
+<path d="M294 64 L294 120" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M294 128 C298 150 316 160 344 166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="300" y="48" font-size="11.5" font-weight="800" text-anchor="middle" fill="#831843">hipofarinks</text>
+<text x="299" y="322" font-size="11.5" font-weight="800" text-anchor="middle" fill="#831843">özofagus</text>
+<rect x="20" y="62" width="200" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="82" font-size="12.5" font-weight="800" fill="#78350f">Killian üçgeni</text><text x="32" y="101" font-size="11.5" fill="#78350f">kasın hemen üzerindeki</text><text x="32" y="119" font-size="11.5" fill="#78350f">zayıf alan</text>
+<path d="M220 98 L328 150" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="20" y="176" width="200" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="196" font-size="12.5" font-weight="800" fill="#7f1d1d">Krikofaringeal kas</text>
+<path d="M220 192 L260 192" fill="none" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="440" y="62" width="180" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="452" y="82" font-size="12.5" font-weight="800" fill="#4c1d95">Yalancı divertikül</text><text x="452" y="101" font-size="11.5" fill="#4c1d95">mukoza + submukoza</text><text x="452" y="119" font-size="11.5" fill="#4c1d95">kas tabakası yok</text>
+<path d="M440 122 L406 148" fill="none" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="440" y="168" width="180" height="86" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="452" y="188" font-size="12.5" font-weight="800" fill="#7f1d1d">Kesede gıda birikir</text><text x="452" y="207" font-size="11.5" fill="#7f1d1d">• ağız kokusu (halitozis)</text><text x="452" y="225" font-size="11.5" fill="#7f1d1d">• regürjitasyon</text><text x="452" y="243" font-size="11.5" fill="#7f1d1d">• aspirasyon pnömonisi</text>
+<path d="M414 184 L438 190" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+</svg>
