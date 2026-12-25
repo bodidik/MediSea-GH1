@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 378" width="640" height="378" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Akut dekompanse kalp yetersizliğinde sodyumun kıvrım diüretiğinden kaçtığı iki segment ve ek ilaçlar</title>
+<desc id="d">Nefron çizimi. Kalp yetersizliğinde RAAS ve sempatik uyarı proksimal tübülde NHE3 ile sodyum tutulumunu artırır; kıvrım diüretiğinin etki ettiği çıkan kola az sodyum ulaşır. Asetazolamid (ADVOR) proksimal tübülü durdurur. Uzun kıvrım diüretiği kullanımında distal kıvrımlı tübül hipertrofiye olur ve NCC kaçan sodyumu yakalar. Hidroklorotiyazid (CLOROTIC) NCC’yi durdurur.</desc>
+<rect width="640" height="378" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kıvrım diüretiği tek başına neden yetmez?</text>
+<circle cx="56" cy="112" r="28" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+<circle cx="48" cy="106" r="12" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<circle cx="64" cy="118" r="12" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<path d="M84 112 L250 112 L250 262 C250 290 320 290 320 262 L320 112" fill="none" stroke="#fcd34d" stroke-width="22"/>
+<path d="M320 112 L520 112" fill="none" stroke="#f87171" stroke-width="30"/>
+<path d="M520 112 L560 112 L560 296" fill="none" stroke="#fcd34d" stroke-width="22"/>
+<path d="M320 250 L320 140" fill="none" stroke="#60a5fa" stroke-width="22"/>
+<circle cx="100" cy="112" r="6" fill="#1e293b" stroke="none" stroke-width="1.5"/>
+<circle cx="122" cy="112" r="6" fill="#1e293b" stroke="none" stroke-width="1.5"/>
+<circle cx="144" cy="112" r="6" fill="#1e293b" stroke="none" stroke-width="1.5"/>
+<path d="M172 104 L172 76" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#o)"/>
+<path d="M196 104 L196 76" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#o)"/>
+<path d="M220 104 L220 76" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#o)"/>
+<text x="170" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">NHE3: Na⁺ geri emilimi ↑</text>
+<path d="M370 100 L370 76" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#o)"/>
+<path d="M410 100 L410 76" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#o)"/>
+<path d="M450 100 L450 76" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#o)"/>
+<text x="420" y="64" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">hipertrofi, NCC ↑: kaçan Na⁺ yakalanır</text>
+<rect x="112" y="146" width="112" height="28" rx="8" fill="#064e3b"/><text x="168" y="164" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">asetazolamid</text>
+<path d="M168 146 L168 128" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="168" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">ADVOR (IV)</text>
+<rect x="376" y="146" width="132" height="28" rx="8" fill="#064e3b"/><text x="442" y="164" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">hidroklorotiyazid</text>
+<path d="M442 146 L442 132" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="442" y="190" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">CLOROTIC (oral)</text>
+<rect x="346" y="216" width="136" height="28" rx="8" fill="#1e3a8a"/><text x="414" y="234" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">kıvrım diüretiği</text>
+<path d="M346 230 L334 230" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="414" y="262" font-size="11.5" text-anchor="middle" fill="#1e293b">çıkan kol</text>
+<text x="20" y="226" font-size="11.5" font-weight="800" fill="#1e293b">RAAS, sempatik</text>
+<text x="20" y="242" font-size="11.5" fill="#1e293b">uyarı proksimal</text>
+<text x="20" y="258" font-size="11.5" fill="#1e293b">tutulumu artırır</text>
+<path d="M80 210 C96 180 96 150 104 130" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="20" y="312" width="290" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="332" font-size="12.5" font-weight="800" fill="#1e3a8a">Proksimal kaçış</text><text x="32" y="351" font-size="11.5" fill="#1e3a8a">kıvrıma az Na⁺ ulaşır</text>
+<rect x="330" y="312" width="290" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="332" font-size="12.5" font-weight="800" fill="#7f1d1d">Distal kaçış</text><text x="342" y="351" font-size="11.5" fill="#7f1d1d">kıvrımı geçen Na⁺ geri alınır</text>
+</svg>

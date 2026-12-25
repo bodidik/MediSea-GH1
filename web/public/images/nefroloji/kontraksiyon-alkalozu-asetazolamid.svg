@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kıvrım diüretiğine bağlı kontraksiyon alkalozu döngüsü ve asetazolamidin etkisi</title>
+<desc id="d">Döngü: kıvrım diüretiği metabolik alkaloz yapar, plazma bikarbonatı yükselir, proksimal tübülde sodyum bikarbonat tutulumu artar, sodyum geri kazanılır ve dekonjesyon zorlaşır; doz arttıkça döngü sürer. Asetazolamid karbonik anhidrazı durdurur, bikarbonat ve sodyum idrarla atılır. ADVOR’da başlangıç bikarbonatı 27 ve üzerinde olanlarda etki daha büyüktür. Tiyazid alkaloz eğilimini korur.</desc>
+<rect width="640" height="350" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Asetazolamid alkaloz döngüsünü kırar</text>
+<rect x="20" y="52" width="200" height="32" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="72" font-size="12.5" font-weight="800" fill="#1e3a8a">Kıvrım diüretiği</text>
+<path d="M220 68 L256 68" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="260" y="52" width="200" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="272" y="72" font-size="12.5" font-weight="800" fill="#7f1d1d">Metabolik alkaloz</text><text x="272" y="91" font-size="11.5" fill="#7f1d1d">HCO₃⁻ ↑</text>
+<path d="M360 102 L360 146" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="260" y="148" width="200" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="272" y="168" font-size="12.5" font-weight="800" fill="#7f1d1d">Proksimal NaHCO₃</text><text x="272" y="187" font-size="11.5" fill="#7f1d1d">tutulumu artar</text>
+<path d="M260 176 L224 176" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="148" width="200" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="168" font-size="12.5" font-weight="800" fill="#78350f">Na⁺ geri kazanılır</text><text x="32" y="187" font-size="11.5" fill="#78350f">dekonjesyon zorlaşır</text>
+<path d="M120 148 L120 88" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="120" y="122" font-size="11.5" text-anchor="middle" fill="#1e293b"></text>
+<text x="130" y="124" font-size="11.5" fill="#1e293b">doz artar</text>
+<rect x="490" y="154" width="128" height="30" rx="8" fill="#064e3b"/><text x="554" y="173" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">asetazolamid</text>
+<path d="M490 170 L468 170" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M554 184 L554 214" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="330" y="216" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="342" y="236" font-size="12.5" font-weight="800" fill="#064e3b">NaHCO₃ idrarla atılır</text><text x="342" y="255" font-size="11.5" fill="#064e3b">alkaloz düzelir, natriürez artar</text>
+<rect x="20" y="284" width="290" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="304" font-size="12.5" font-weight="800" fill="#064e3b">Bazal HCO₃⁻ ≥ 27: etki daha büyük</text><text x="32" y="323" font-size="11.5" fill="#064e3b">ADVOR alt grup: OR 2,39 ve 1,37</text>
+<rect x="330" y="284" width="290" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="342" y="304" font-size="12.5" font-weight="800" fill="#1e293b">Tiyazid (CLOROTIC)</text><text x="342" y="323" font-size="11.5" fill="#1e293b">alkaloz eğilimini korur, K⁺ izlenir</text>
+</svg>
