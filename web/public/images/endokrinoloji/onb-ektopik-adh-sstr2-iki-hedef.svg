@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 394" width="640" height="394" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Olfaktör nöroblastomun ADH salarak SIADH yapması ve SSTR2 üzerinden bulunup tedavi edilmesi</title>
+<desc id="d">Yandan baş kesiti: burun boşluğunun tavanında olfaktör nöroblastom. Tümör ADH salar, ADH böbreğin toplayıcı kanalında suyu geri emdirir ve sodyum seyrelerek düşer. Tümör yüzeyindeki SSTR2 iki işe yarar: galyum 68 DOTANOC bağlanınca PET-BT de görünür, lutesyum 177 DOTATATE bağlanınca ışınla vurulur. Cerrahi çıkarım hormon salınımını durdurur.</desc>
+<rect width="640" height="394" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Burun tavanındaki tümör böbreğe “su tut” der</text>
+<path d="M70 232 L70 204 C48 196 40 150 52 112 C66 66 120 50 164 62 C206 74 220 112 214 146 L228 176 L212 182 L212 200 C208 214 190 212 176 212 L170 232 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="118" cy="104" rx="56" ry="34" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/>
+<text x="114" y="108" font-size="11.5" font-weight="800" text-anchor="middle" fill="#9d174d">beyin</text>
+<path d="M150 154 L212 150 L222 174 L152 178 Z" fill="#fff" stroke="#9a3412" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="172" cy="150" r="13" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+<text x="106" y="170" font-size="11" text-anchor="middle" fill="#1e293b">burun boşluğu</text>
+<text x="234" y="130" font-size="11.5" font-weight="800" fill="#4c1d95">tümör (ONB)</text>
+<path d="M230 128 L186 146" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
+<path d="M230 158 L318 158" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="274" y="150" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">ADH ↑</text>
+<path d="M366 124 C328 118 320 196 364 192 C380 186 374 170 358 162 C356 154 378 148 366 124 Z" fill="#fca5a5" stroke="#991b1b" stroke-width="2" stroke-linejoin="round"/>
+<text x="352" y="212" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">su geri emilir</text>
+<path d="M384 158 L430 158" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="434" y="130" width="186" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="446" y="150" font-size="12.5" font-weight="800" fill="#7f1d1d">Hiponatremi</text><text x="446" y="169" font-size="11.5" fill="#7f1d1d">fazla su sodyumu seyreltir</text>
+<text x="300" y="76" font-size="11.5" font-weight="800" fill="#064e3b">Hücre yüzeyinde SSTR2 var:</text>
+<text x="300" y="94" font-size="11.5" fill="#064e3b">iki işe yarar (altta)</text>
+<rect x="20" y="248" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="268" font-size="12.5" font-weight="800" fill="#1e3a8a">⁶⁸Ga-DOTANOC: bul</text><text x="32" y="287" font-size="11.5" fill="#1e3a8a">PET-BT’de gizli odak parlar</text><text x="32" y="305" font-size="11.5" fill="#1e3a8a">akciğer temizse kafa tabanına bak</text>
+<rect x="330" y="248" width="290" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="342" y="268" font-size="12.5" font-weight="800" fill="#4c1d95">¹⁷⁷Lu-DOTATATE: vur</text><text x="342" y="287" font-size="11.5" fill="#4c1d95">nüks ya da metastazda</text><text x="342" y="305" font-size="11.5" fill="#4c1d95">ışını tümöre taşır</text>
+<rect x="20" y="330" width="600" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="350" font-size="12.5" font-weight="800" fill="#064e3b">Temel tedavi cerrahi</text><text x="32" y="369" font-size="11.5" fill="#064e3b">tümör çıkınca ADH salınımı durur, SIADH düzelir</text>
+</svg>
