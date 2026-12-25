@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" width="640" height="398" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Bempedoik asidin karaciğerde etkinleşmesi, kasta etkinleşmemesi</title>
+<desc id="d">Solda karaciğer hücresi: bempedoik asit ACSVL1 enzimiyle etkin biçime döner ve kolesterol yapımını durdurur. Sağda kas hücresi: ACSVL1 yoktur, ilaç etkisiz kalır ve kas zarar görmez. Altta statin dışı ilaçların çalışma yeri: ezetimib bağırsakta NPC1L1, PCSK9 inhibitörleri kanda PCSK9 proteini, inclisiran karaciğerde mRNA, safra asidi bağlayıcılar bağırsak lümeni.</desc>
+<rect width="640" height="398" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Bempedoik asit kasta neden uyur?</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Karaciğer hücresi</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Kas hücresi</text>
+<path d="M320 48 L320 216" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="72" width="290" height="136" rx="14" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<rect x="330" y="72" width="290" height="136" rx="50" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<path d="M366 84 L366 196" fill="none" stroke="#fca5a5" stroke-width="2"/><path d="M392 84 L392 196" fill="none" stroke="#fca5a5" stroke-width="2"/><path d="M418 84 L418 196" fill="none" stroke="#fca5a5" stroke-width="2"/><path d="M532 84 L532 196" fill="none" stroke="#fca5a5" stroke-width="2"/><path d="M558 84 L558 196" fill="none" stroke="#fca5a5" stroke-width="2"/><path d="M584 84 L584 196" fill="none" stroke="#fca5a5" stroke-width="2"/>
+<rect x="34" y="88" width="104" height="28" rx="8" fill="#1e293b"/><text x="86" y="106" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">bempedoik asit</text>
+<path d="M138 102 L204 102" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="170" y="94" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">ACSVL1</text>
+<rect x="208" y="88" width="90" height="28" rx="8" fill="#064e3b"/><text x="253" y="106" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">etkin biçim</text>
+<path d="M252 116 C252 142 138 128 138 158" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="40" y="170" font-size="11.5" font-weight="800" fill="#1e293b">sitrat</text>
+<path d="M80 166 L196 166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="204" y="170" font-size="11.5" font-weight="800" fill="#064e3b">kolesterol ↓</text>
+<rect x="423" y="88" width="104" height="28" rx="8" fill="#1e293b"/><text x="475" y="106" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">bempedoik asit</text>
+<path d="M475 116 L475 140" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M467 142 L483 158 M483 142 L467 158" stroke="#dc2626" stroke-width="4"/>
+<text x="475" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">ACSVL1 yok</text>
+<text x="475" y="194" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">ilaç etkisiz kalır</text>
+<text x="20" y="240" font-size="12.5" font-weight="800" fill="#1e293b">Öteki statin dışı ilaçlar da kasın dışında çalışır</text>
+<rect x="20" y="252" width="190" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="272" font-size="12.5" font-weight="800" fill="#1e3a8a">Ezetimib</text><text x="32" y="291" font-size="11.5" fill="#1e3a8a">bağırsakta NPC1L1</text><text x="32" y="309" font-size="11.5" fill="#1e3a8a">kolesterol emilimi ↓</text>
+<rect x="225" y="252" width="190" height="68" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="237" y="272" font-size="12.5" font-weight="800" fill="#4c1d95">PCSK9 inhibitörü</text><text x="237" y="291" font-size="11.5" fill="#4c1d95">kanda PCSK9’u tutar</text><text x="237" y="309" font-size="11.5" fill="#4c1d95">inclisiran: karaciğerde mRNA</text>
+<rect x="430" y="252" width="190" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="442" y="272" font-size="12.5" font-weight="800" fill="#78350f">Safra asidi bağlayıcı</text><text x="442" y="291" font-size="11.5" fill="#78350f">bağırsak lümeninde kalır</text><text x="442" y="309" font-size="11.5" fill="#78350f">kana geçmez</text>
+<rect x="20" y="334" width="600" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="354" font-size="12.5" font-weight="800" fill="#1e293b">Statin kesildikten sonra yakınma haftalar içinde geçmiyorsa</text><text x="32" y="373" font-size="11.5" fill="#1e293b">başka neden ara: hipotiroidi, D vitamini eksikliği, nöromüsküler hastalık</text>
+</svg>
