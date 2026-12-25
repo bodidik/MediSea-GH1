@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Sol renal ven trombozunda sol varikosel gelişimi</title>
+<desc id="d">Vena kava inferior ortada. Sağ testiküler ven doğrudan vena kavaya, sol testiküler ven sol renal vene dökülür. Sol renal vende trombüs olunca sol testiküler venin boşalması engellenir ve sol varikosel gelişir.</desc>
+<rect width="640" height="400" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Sol varikosel: testis veni nereye dökülür?</text>
+<rect x="252" y="56" width="34" height="244" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<text x="269" y="318" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">vena kava inferior</text>
+<g transform="translate(300 0) scale(-1 1)"><path transform="translate(130 120) scale(1)" d="M10 -52 C48 -52 60 -22 60 0 C60 22 48 52 10 52 C-12 52 -16 32 -4 16 C2 8 2 -8 -4 -16 C-16 -32 -12 -52 10 -52 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2"/></g>
+<path transform="translate(440 120) scale(1)" d="M10 -52 C48 -52 60 -22 60 0 C60 22 48 52 10 52 C-12 52 -16 32 -4 16 C2 8 2 -8 -4 -16 C-16 -32 -12 -52 10 -52 Z" fill="#fda4af" stroke="#9f1239" stroke-width="2"/>
+<rect x="176" y="112" width="76" height="16" fill="#93c5fd" stroke="#2563eb"/>
+<rect x="286" y="112" width="148" height="16" fill="#93c5fd" stroke="#2563eb"/>
+<rect x="312" y="113" width="46" height="14" rx="6" fill="#7f1d1d"/>
+<text x="335" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">trombüs</text>
+<path d="M392 128 C392 190 420 210 420 262" fill="none" stroke="#2563eb" stroke-width="9"/>
+<path d="M200 262 C200 220 226 206 252 190" fill="none" stroke="#2563eb" stroke-width="5"/>
+<path d="M420 214 C404 224 436 234 420 244 C404 252 436 262 420 270" fill="none" stroke="#1d4ed8" stroke-width="7"/>
+<ellipse cx="200" cy="276" rx="18" ry="24" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/><ellipse cx="420" cy="290" rx="18" ry="24" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/>
+<text x="110" y="60" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">sağ</text>
+<text x="470" y="56" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">sol</text>
+<text x="434" y="196" font-size="11.5" font-weight="800" fill="#1e3a8a">sol testiküler ven</text>
+<text x="434" y="212" font-size="11.5" fill="#1e293b">sol renal vene dökülür</text>
+<text x="450" y="256" font-size="11.5" font-weight="800" fill="#7f1d1d">ani varikosel</text>
+<text x="22" y="196" font-size="11.5" font-weight="800" fill="#1e3a8a">sağ testiküler ven</text>
+<text x="22" y="212" font-size="11.5" fill="#1e293b">doğrudan vena kavaya</text>
+<rect x="20" y="334" width="600" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="354" font-size="12.5" font-weight="800" fill="#78350f">İpucu</text><text x="32" y="373" font-size="11.5" fill="#78350f">erişkinde ani başlayan sol varikosel: sol renal veni görüntüle</text>
+</svg>

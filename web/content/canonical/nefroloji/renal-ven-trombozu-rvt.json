@@ -1,7 +1,7 @@
 {
   "title": "Renal Ven Trombozu (RVT)",
   "meta": {
-    "updatedAt": "16 Mar 2026",
+    "updatedAt": "25 Ara 2026",
     "tags": ["Nefroloji", "RVT", "Tromboz", "Nefrotik Sendrom", "Membranöz GN"],
     "parent": "renovaskuler-hastaliklar",
     "order": 3
@@ -9,7 +9,7 @@
   "sections": [
     {
       "heading": "Tanım ve Patofizyoloji: Hiperkoagülabilite Odağı",
-      "html": "<p>Renal Ven Trombozu (RVT), bir veya her iki renal vende pıhtı oluşumudur. En sık <strong>Nefrotik Sendrom</strong> zemininde gelişir. Böbrekten aşırı miktarda Antitrombin III, Protein C ve S kaybı olması, böbreği pıhtılaşmaya karşı savunmasız bırakır.</p><ul class=\"mb-4\"><li><strong>Membranöz Glomerülonefrit:</strong> RVT riskinin en yüksek olduğu nefrotik tablodur (%30-40 vakada görülür).</li><li><strong>Diğer Nedenler:</strong> Renal Hücreli Karsinom (venöz invazyon), dehidratasyon (bebeklerde), antifosfolipid sendromu ve oral kontraseptif kullanımı.</li></ul>"
+      "html": "<p>Renal Ven Trombozu (RVT), bir veya her iki renal vende pıhtı oluşumudur. En sık <strong>Nefrotik Sendrom</strong> zemininde gelişir. Böbrekten aşırı miktarda Antitrombin III, Protein C ve S kaybı olması, böbreği pıhtılaşmaya karşı savunmasız bırakır.</p><ul class=\"mb-4\"><li><strong>Membranöz Glomerülonefrit:</strong> RVT riskinin en yüksek olduğu nefrotik tablodur (%30-40 vakada görülür).</li><li><strong>Diğer Nedenler:</strong> Renal Hücreli Karsinom (venöz invazyon), dehidratasyon (bebeklerde), antifosfolipid sendromu ve oral kontraseptif kullanımı.</li></ul><figure class=\"my-6\"><a href=\"/images/nefroloji/nefrotik-antitrombin-kaybi-rvt.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/nefrotik-antitrombin-kaybi-rvt.svg\" width=\"640\" height=\"304\" loading=\"lazy\" alt=\"Nefrotik böbrekten antitrombin, protein C ve S kaçar; denge pıhtıya kayar ve renal vende trombüs oluşur.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Pıhtı frenleri idrarla kaybolur (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Klinik Prezantasyon: Akut vs. Kronik",
@@ -21,7 +21,7 @@
     },
     {
       "heading": "Komplikasyonlar ve Sol Testis Bağlantısı",
-      "html": "<p>RVT'nin en korkulan komplikasyonu Pulmoner Emboli'dir. Ayrıca sol taraflı RVT'de özel bir durum vardır:</p><ul class=\"mb-4\"><li><strong>Sol Varikosel:</strong> Sol testiküler ven, sol renal vene döküldüğü için, renal vendeki bir tıkanıklık sol tarafta ani gelişen varikosel (testis damarlarında genişleme) yapabilir.</li></ul>"
+      "html": "<p>RVT'nin en korkulan komplikasyonu Pulmoner Emboli'dir. Ayrıca sol taraflı RVT'de özel bir durum vardır:</p><ul class=\"mb-4\"><li><strong>Sol Varikosel:</strong> Sol testiküler ven, sol renal vene döküldüğü için, renal vendeki bir tıkanıklık sol tarafta ani gelişen varikosel (testis damarlarında genişleme) yapabilir.</li></ul><figure class=\"my-6\"><a href=\"/images/nefroloji/sol-renal-ven-varikosel.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/sol-renal-ven-varikosel.svg\" width=\"640\" height=\"400\" loading=\"lazy\" alt=\"Sol testiküler ven sol renal vene açıldığı için sol renal ven tıkanınca sol varikosel gelişir; sağ taraf doğrudan vena kavaya açılır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Sol varikosel: testis veni nereye dökülür? (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Tedavi: Antikoagülasyon Protokolü",
