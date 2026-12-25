@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 402" width="640" height="402" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Atriyal fibrilasyonda kasılma kaybının iki sonucu ve tedavi yerleri</title>
+<desc id="d">Atriyumdaki çok sayıda ektopik odak kaotik uyarı çıkarır, atriyum kasılamaz. Sol kol: kan sol atriyal apendikste göllenir, pıhtı oluşur, beyne gider ve iskemik inme yapar; oral antikoagülan pıhtı basamağını engeller. Sağ kol: ventriküle düzensiz ve hızlı ileti geçer, kardiyak debi düşer; beta-bloker, diltiazem ya da verapamil hızı yavaşlatır.</desc>
+<rect width="640" height="402" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">AF’de inmeye giden yol ve iki tedavi hedefi</text>
+<rect x="160" y="48" width="320" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="172" y="68" font-size="12.5" font-weight="800" fill="#7f1d1d">Atriyumda kaotik uyarı</text><text x="172" y="87" font-size="11.5" fill="#7f1d1d">çok sayıda ektopik odak → atriyum kasılamaz</text>
+<path d="M230 98 L140 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M410 98 L500 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="126" width="240" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="146" font-size="12.5" font-weight="800" fill="#78350f">Kan göllenir</text><text x="32" y="165" font-size="11.5" fill="#78350f">sol atriyal apendiks</text>
+<path d="M140 176 L140 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="196" width="240" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="216" font-size="12.5" font-weight="800" fill="#7f1d1d">Pıhtı oluşur</text>
+<path d="M140 228 L140 248" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="20" y="248" width="240" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="268" font-size="12.5" font-weight="800" fill="#7f1d1d">İskemik inme</text><text x="32" y="287" font-size="11.5" fill="#7f1d1d">pıhtı beyne gider</text>
+<rect x="380" y="126" width="240" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="392" y="146" font-size="12.5" font-weight="800" fill="#78350f">Ventriküle düzensiz ileti</text><text x="392" y="165" font-size="11.5" fill="#78350f">QRS araları tamamen düzensiz</text>
+<path d="M500 176 L500 196" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="380" y="196" width="240" height="32" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="392" y="216" font-size="12.5" font-weight="800" fill="#7f1d1d">Ventrikül hızı ↑</text>
+<path d="M500 228 L500 248" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="380" y="248" width="240" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="392" y="268" font-size="12.5" font-weight="800" fill="#7f1d1d">Kardiyak debi ↓</text><text x="392" y="287" font-size="11.5" fill="#7f1d1d">atriyum katkısı da yok</text>
+<rect x="20" y="322" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="342" font-size="12.5" font-weight="800" fill="#064e3b">İnme önleme</text><text x="32" y="361" font-size="11.5" fill="#064e3b">oral antikoagülan (DOAC, varfarin)</text><text x="32" y="379" font-size="11.5" fill="#064e3b">aspirin tek başına önlemez</text>
+<rect x="330" y="322" width="290" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="342" font-size="12.5" font-weight="800" fill="#1e3a8a">Hız kontrolü</text><text x="342" y="361" font-size="11.5" fill="#1e3a8a">beta-bloker</text><text x="342" y="379" font-size="11.5" fill="#1e3a8a">diltiazem ya da verapamil</text>
+<path d="M280 322 L280 212 L266 212" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M360 322 L360 212 L374 212" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+</svg>
