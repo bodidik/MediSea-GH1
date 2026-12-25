@@ -16,7 +16,7 @@
       }
     ],
     "kaynakca": "lipidoloji",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Lipidoloji", "PCSK9 İnhibitörleri", "Lp(a)", "FOURIER", "ODYSSEY", "MACE"],
     "parent": "pcsk9-inhibitorleri",
     "order": 32
@@ -28,7 +28,7 @@
     },
     {
       "heading": "1. Lp(a) Düşürücü Etkinin Farmakolojik Boyutu",
-      "html": "<div class=\"bg-indigo-50 border-l-4 border-indigo-500 p-5 rounded-r-2xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-xs uppercase mb-3 flex items-center gap-2\"><Activity size={16}/> Pleiotropik Düşüş Oranları</h4><p class=\"text-xs text-indigo-800 leading-relaxed mb-3\">PCSK9 inhibitörleri plazma Lp(a) seviyelerinde genel olarak <strong>%15 ila %30</strong> oranında bir düşüş sağlarlar.</p><ul class=\"text-xs text-indigo-900/80 space-y-2 list-disc list-inside ml-2\"><li><strong>Bazal Değer Etkisi:</strong> Başlangıç Lp(a) seviyesi aşırı yüksek olanlarda rölatif düşüş <strong>%15-20</strong> bandında kalarak daha kısıtlı olabilir.</li><li><strong>Klinik Önem:</strong> Günümüzde izole Lp(a) düşürücü spesifik bir ilaç (örn. pelacarsen) henüz rutin kullanımda olmadığından, bu düşüş 'rezidüel risk' yönetiminde kritiktir.</li></ul></div>"
+      "html": "<div class=\"bg-indigo-50 border-l-4 border-indigo-500 p-5 rounded-r-2xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-xs uppercase mb-3 flex items-center gap-2\"><Activity size={16}/> Pleiotropik Düşüş Oranları</h4><p class=\"text-xs text-indigo-800 leading-relaxed mb-3\">PCSK9 inhibitörleri plazma Lp(a) seviyelerinde genel olarak <strong>%15 ila %30</strong> oranında bir düşüş sağlarlar.</p><ul class=\"text-xs text-indigo-900/80 space-y-2 list-disc list-inside ml-2\"><li><strong>Bazal Değer Etkisi:</strong> Başlangıç Lp(a) seviyesi aşırı yüksek olanlarda rölatif düşüş <strong>%15-20</strong> bandında kalarak daha kısıtlı olabilir.</li><li><strong>Klinik Önem:</strong> Günümüzde izole Lp(a) düşürücü spesifik bir ilaç (örn. pelacarsen) henüz rutin kullanımda olmadığından, bu düşüş 'rezidüel risk' yönetiminde kritiktir.</li></ul></div><figure class=\"my-6\"><a href=\"/images/kardiyoloji/lpa-statin-pcsk9-etki-esik.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/kardiyoloji/lpa-statin-pcsk9-etki-esik.svg\" width=\"640\" height=\"384\" loading=\"lazy\" alt=\"Statinle Lp(a) değişmez ya da hafif artar; PCSK9 inhibitörüyle %15–30 düşer. Yarar başlangıcı 50 mg/dL ve üstünde olanda belirgindir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Statin Lp(a)’yı düşürmez, PCSK9 inhibitörü düşürür (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. CVOT Verileri: FOURIER ve ODYSSEY Analizleri",
