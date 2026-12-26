@@ -3,7 +3,7 @@
   "meta": {
     "nisan": "tegmen",
     "kaynakca": "linezolid",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Enfeksiyon",
       "Antibiyotikler",
@@ -74,6 +74,24 @@
         "yil": 2022,
         "url": "https://doi.org/10.1056/NEJMoa2119430",
         "tur": "makale"
+      },
+      {
+        "ad": "Ippolito JA, Kanyo ZF, Wang D, et al. Crystal structure of the oxazolidinone antibiotic linezolid bound to the 50S ribosomal subunit. J Med Chem 2008;51(12):3353-3356",
+        "yil": 2008,
+        "url": "https://doi.org/10.1021/jm800379d",
+        "tur": "makale"
+      },
+      {
+        "ad": "De Vriese AS, Coster RV, Smet J, et al. Linezolid-induced inhibition of mitochondrial protein synthesis. Clin Infect Dis 2006;42(8):1111-1117",
+        "yil": 2006,
+        "url": "https://doi.org/10.1086/501356",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wang Y, Lv Y, Cai J, et al. A novel gene, optrA, that confers transferable resistance to oxazolidinones and phenicols and its presence in Enterococcus faecalis and Enterococcus faecium of human and animal origin. J Antimicrob Chemother 2015;70(8):2182–2190",
+        "yil": 2015,
+        "url": "https://doi.org/10.1093/jac/dkv116",
+        "tur": "makale"
       }
     ]
   },
@@ -88,7 +106,7 @@
     },
     {
       "heading": "⚗️ 3. Laktik Asidoz ve Mitokondri Toksisitesi",
-      "html": "<div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Laktik asidoz</h4><ul class=\"text-[11px] text-rose-900 space-y-1.5 list-disc pl-4\"><li>Mekanizma: insan mitokondri 16S rRNA'sının bakteri 23S rRNA'sına benzerliği; mitokondri protein sentezi bozulur.</li><li><strong>1–16 haftada</strong> başlar; en çok uzun (40–50 günlük) tedavide, ama ilk haftada da görülebilir. FDA'ya 2011–2016'da 90, 2014–2020'de 154 olgu bildirildi (Santini 2017; Gatti 2021).</li><li>Belirtiler özgül değil: karın ağrısı, bulantı, kusma, halsizlik, düşük bikarbonat. Bu tablo serum laktatı ölçmeyi gerektirir.</li><li>Risk: ileri yaş, böbrek yetmezliği, linezolid maruziyetini artıran ilaç etkileşimleri; genetik yatkınlık da öne sürüldü (Mandell).</li><li>İlaç kesilir; ölüm <strong>%25–50</strong>. İyileşenlerde laktat 2–14 günde normale döner.</li></ul></div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Laktik asidoz, pankreatit ve hipoglisemi üçlüsü</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li>Makin 2026 olgusu: hemodiyalizdeki 59 yaşında kadın, ağızdan linezolidin 3. haftasında şiddetli epigastrik ağrı, bulantı ve kusmayla başvurdu: belirgin lipaz yüksekliği, yüksek anyon açıklı laktik asidoz ve göreli hipoglisemi. Taş, alkol, hipertrigliseridemi ve ilaç etkileşimi dışlandı; ilaç kesilip destek tedavisiyle tablo tümüyle düzeldi.</li><li>Aynı yazının literatür derlemesinde bildirilen olgularda ilacı kesmenin yanında <strong>tiamin desteği ve hemodiyaliz</strong> laktat düzeyini düşürmeye yardımcı oldu (olgu düzeyinde kanıt).</li><li>Bu üçlü nadirdir; bir risk grubu tanımlamaya yetecek veri yok. Tedavi altında açıklanamayan sindirim sistemi belirtisi ya da asidozda laktat ve lipaz birlikte istenir.</li></ul></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Mitokondri toksisitesiyle ilişkilendirilen diğer tablolar</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>Rabdomiyoliz ve ilaca bağlı karaciğer hasarı olgu sunumları (Mandell). Rabdomiyoliz belirtisinde (kas ağrısı, hassasiyet, güçsüzlük) ilaç kesilir (monograf).</li><li><strong>Hipoglisemi:</strong> insülin ya da oral antidiyabetik alan diyabetlilerde bildirildi; bu hastalarda kan şekeri yakın izlenir.</li></ul></div>"
+      "html": "<div class=\"bg-rose-50 border border-rose-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-rose-900 text-[11px] uppercase mb-2\">Laktik asidoz</h4><ul class=\"text-[11px] text-rose-900 space-y-1.5 list-disc pl-4\"><li>Mekanizma: insan mitokondri 16S rRNA'sının bakteri 23S rRNA'sına benzerliği; mitokondri protein sentezi bozulur.</li><li><strong>1–16 haftada</strong> başlar; en çok uzun (40–50 günlük) tedavide, ama ilk haftada da görülebilir. FDA'ya 2011–2016'da 90, 2014–2020'de 154 olgu bildirildi (Santini 2017; Gatti 2021).</li><li>Belirtiler özgül değil: karın ağrısı, bulantı, kusma, halsizlik, düşük bikarbonat. Bu tablo serum laktatı ölçmeyi gerektirir.</li><li>Risk: ileri yaş, böbrek yetmezliği, linezolid maruziyetini artıran ilaç etkileşimleri; genetik yatkınlık da öne sürüldü (Mandell).</li><li>İlaç kesilir; ölüm <strong>%25–50</strong>. İyileşenlerde laktat 2–14 günde normale döner.</li></ul></div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Laktik asidoz, pankreatit ve hipoglisemi üçlüsü</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li>Makin 2026 olgusu: hemodiyalizdeki 59 yaşında kadın, ağızdan linezolidin 3. haftasında şiddetli epigastrik ağrı, bulantı ve kusmayla başvurdu: belirgin lipaz yüksekliği, yüksek anyon açıklı laktik asidoz ve göreli hipoglisemi. Taş, alkol, hipertrigliseridemi ve ilaç etkileşimi dışlandı; ilaç kesilip destek tedavisiyle tablo tümüyle düzeldi.</li><li>Aynı yazının literatür derlemesinde bildirilen olgularda ilacı kesmenin yanında <strong>tiamin desteği ve hemodiyaliz</strong> laktat düzeyini düşürmeye yardımcı oldu (olgu düzeyinde kanıt).</li><li>Bu üçlü nadirdir; bir risk grubu tanımlamaya yetecek veri yok. Tedavi altında açıklanamayan sindirim sistemi belirtisi ya da asidozda laktat ve lipaz birlikte istenir.</li></ul></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Mitokondri toksisitesiyle ilişkilendirilen diğer tablolar</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>Rabdomiyoliz ve ilaca bağlı karaciğer hasarı olgu sunumları (Mandell). Rabdomiyoliz belirtisinde (kas ağrısı, hassasiyet, güçsüzlük) ilaç kesilir (monograf).</li><li><strong>Hipoglisemi:</strong> insülin ya da oral antidiyabetik alan diyabetlilerde bildirildi; bu hastalarda kan şekeri yakın izlenir.</li></ul></div><figure class=\"my-6\"><a href=\"/images/enfeksiyon/linezolid-50s-a-bolgesi-direnc-mitokondri.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/linezolid-50s-a-bolgesi-direnc-mitokondri.svg\" width=\"640\" height=\"426\" loading=\"lazy\" alt=\"Linezolid 50S alt biriminde A bölgesini kapatıp peptit uzamasını durdurur. Direnç aynı bölgenin değişmesi, metillenmesi ya da korunmasıyla olur. Mitokondri ribozomu benzediği için laktik asidoz gelişebilir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Linezolid ribozomun A bölgesini kapatır; mitokondri ribozomu da aynı kilide benzer (şematik; Ippolito 2008, De Vriese 2006, Wang 2015). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "💥 4. Serotonin Sendromu ve Adrenerjik Etkileşimler",

@@ -740,6 +740,19 @@
         "eslesen": "Asit Sıvısı Analizi"
       }
     ],
+    "gastroenteroloji/ascit-yonetimi": [
+      {
+        "slug": "hrs-aki",
+        "name": "Hepatorenal Sendrom (HRS-AKI)",
+        "eslesen": "Hepatorenal Sendrom"
+      },
+      {
+        "slug": "asit-analizi",
+        "name": "Asit Sıvısı Analizi",
+        "eslesen": "asit yönetim",
+        "kaynak": "kavram"
+      }
+    ],
     "gastroenteroloji/bagirsak-mikrobiyotasi": [
       {
         "slug": "metabolik-sendrom",
@@ -3821,14 +3834,6 @@
         "kaynak": "kavram"
       }
     ],
-    "gastroenteroloji/ascit-yonetimi": [
-      {
-        "slug": "asit-analizi",
-        "name": "Asit Sıvısı Analizi",
-        "eslesen": "asit yönetim",
-        "kaynak": "kavram"
-      }
-    ],
     "gastroenteroloji/bagirsak-hastaliklari": [
       {
         "slug": "harvey-bradshaw",
@@ -6165,6 +6170,11 @@
       {
         "yol": "onkoloji/hepatosellular-karsinom-kapsamli-klinik-rehber",
         "baslik": "Hepatosellüler Karsinom (HCC): Etiyoloji, Tanı, Evreleme ve Tedavi",
+        "eslesen": "Hepatorenal Sendrom"
+      },
+      {
+        "yol": "gastroenteroloji/ascit-yonetimi",
+        "baslik": "Asit Yönetimi ve Tıbbi Algoritmalar (AASLD/EASL Uyumlu)",
         "eslesen": "Hepatorenal Sendrom"
       },
       {
@@ -9544,7 +9554,7 @@
     "arac": 281,
     "araciOlanKonu": 366,
     "konusuOlanArac": 181,
-    "bag": 800,
+    "bag": 801,
     "kavramBag": 613
   }
 }

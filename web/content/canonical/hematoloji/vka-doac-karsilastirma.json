@@ -104,10 +104,46 @@
         "yil": 2024,
         "url": "https://doi.org/10.1016/j.jacc.2023.10.021",
         "tur": "makale"
+      },
+      {
+        "ad": "Rost S, Fregin A, Ivaskevicius V, et al. Mutations in VKORC1 cause warfarin resistance and multiple coagulation factor deficiency type 2. Nature 2004;427(6974):537-541",
+        "yil": 2004,
+        "url": "https://doi.org/10.1038/nature02214",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hirsh J, Dalen J, Anderson DR, et al. Oral anticoagulants: mechanism of action, clinical effectiveness, and optimal therapeutic range. Chest 2001;119(1 Suppl):8S-21S",
+        "yil": 2001,
+        "url": "https://doi.org/10.1378/chest.119.1_suppl.8s",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wienen W, Stassen JM, Priepke H, et al. In-vitro profile and ex-vivo anticoagulant activity of the direct thrombin inhibitor dabigatran and its orally active prodrug, dabigatran etexilate. Thromb Haemost 2007;98(1):155-162",
+        "yil": 2007,
+        "url": "https://doi.org/10.1160/TH07-03-0183",
+        "tur": "makale"
+      },
+      {
+        "ad": "Perzborn E, Strassburger J, Wilmen A, et al. In vitro and in vivo studies of the novel antithrombotic agent BAY 59-7939, an oral, direct Factor Xa inhibitor. J Thromb Haemost 2005;3(3):514-521",
+        "yil": 2005,
+        "url": "https://doi.org/10.1111/j.1538-7836.2005.01166.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wong PC, Crain EJ, Xin B, et al. Apixaban, an oral, direct and highly selective factor Xa inhibitor: in vitro, antithrombotic and antihemostatic studies. J Thromb Haemost 2008;6(5):820-829",
+        "yil": 2008,
+        "url": "https://doi.org/10.1111/j.1538-7836.2008.02939.x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Furugohri T, Isobe K, Honda Y, et al. DU-176b, a potent and orally active factor Xa inhibitor: in vitro and in vivo pharmacological profiles. J Thromb Haemost 2008;6(9):1542-1549",
+        "yil": 2008,
+        "url": "https://doi.org/10.1111/j.1538-7836.2008.03064.x",
+        "tur": "makale"
       }
     ],
     "nisan": "binbasi",
-    "updatedAt": "24 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Hematoloji",
       "Antikoagülasyon",
@@ -125,7 +161,7 @@
   "sections": [
     {
       "heading": "💊 1. Etki Mekanizmaları",
-      "html": "<p>Vitamin K antagonistleri (VKA; örn. warfarin) ve doğrudan etkili oral antikoagülanlar (DOAC; Faktör Xa inhibitörleri apiksaban, rivaroksaban, edoksaban; doğrudan trombin inhibitörü dabigatran) pıhtılaşma kaskadını farklı düzeylerde keser.</p><ul class=\"mb-4\"><li><strong>Warfarin (VKA):</strong> Karaciğerde vitamin K'ya bağımlı faktörlerin (II, VII, IX, X) ve antikoagülan proteinlerin (protein C ve S) işlevsel hâle gelmesi için gereken vitamin K epoksit redüktazı (VKORC1) inhibe eder. Dolaşımdaki faktörlerin tükenmesi zaman aldığından PT/INR uzasa bile tam antikoagülan etki ilk birkaç günde oluşmaz. Protein C ve S de baskılandığı için başlangıçta geçici bir prokoagülan dönem olabilir; protein C ya da S eksikliğinde bu, deri ve doku nekrozuna yol açabilir. Akut trombozda bu yüzden parenteral ajanla örtüşme yapılır.</li><li><strong>DOAC'lar:</strong> Tek bir hedefe doğrudan bağlanır. Apiksaban, rivaroksaban ve edoksaban serbest ve pıhtıya bağlı Faktör Xa'yı inhibe eder. Dabigatran eteksilat ön ilaçtır; aktif dabigatran serbest ve pıhtıya bağlı trombini (Faktör IIa) inhibe eder. Etki birkaç saat içinde başlar; AF'de DOAC başlarken heparin köprüsü kullanılmaz.</li></ul>"
+      "html": "<p>Vitamin K antagonistleri (VKA; örn. warfarin) ve doğrudan etkili oral antikoagülanlar (DOAC; Faktör Xa inhibitörleri apiksaban, rivaroksaban, edoksaban; doğrudan trombin inhibitörü dabigatran) pıhtılaşma kaskadını farklı düzeylerde keser.</p><ul class=\"mb-4\"><li><strong>Warfarin (VKA):</strong> Karaciğerde vitamin K'ya bağımlı faktörlerin (II, VII, IX, X) ve antikoagülan proteinlerin (protein C ve S) işlevsel hâle gelmesi için gereken vitamin K epoksit redüktazı (VKORC1) inhibe eder. Dolaşımdaki faktörlerin tükenmesi zaman aldığından PT/INR uzasa bile tam antikoagülan etki ilk birkaç günde oluşmaz. Protein C ve S de baskılandığı için başlangıçta geçici bir prokoagülan dönem olabilir; protein C ya da S eksikliğinde bu, deri ve doku nekrozuna yol açabilir. Akut trombozda bu yüzden parenteral ajanla örtüşme yapılır.</li><li><strong>DOAC'lar:</strong> Tek bir hedefe doğrudan bağlanır. Apiksaban, rivaroksaban ve edoksaban serbest ve pıhtıya bağlı Faktör Xa'yı inhibe eder. Dabigatran eteksilat ön ilaçtır; aktif dabigatran serbest ve pıhtıya bağlı trombini (Faktör IIa) inhibe eder. Etki birkaç saat içinde başlar; AF'de DOAC başlarken heparin köprüsü kullanılmaz.</li></ul><figure class=\"my-6\"><a href=\"/images/hematoloji/warfarin-doac-etki-yeri-k-vitamini-dongusu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/warfarin-doac-etki-yeri-k-vitamini-dongusu.svg\" width=\"640\" height=\"444\" loading=\"lazy\" alt=\"Warfarin karaciğerde VKORC1’i durdurur; K vitamini indirgenemez, faktör II, VII, IX, X ile protein C ve S işlevsiz kalır. Apiksaban, rivaroksaban ve edoksaban kanda faktör Xa’yı, dabigatran trombini doğrudan ve geri dönüşümlü tutar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Warfarin ile DOAC’ların etki yeri (şematik; Rost 2004, Hirsh 2001, Wienen 2007, Perzborn 2005, Wong 2008, Furugohri 2008). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "⚖️ 2. Farmakokinetik Karşılaştırma",
@@ -161,7 +197,7 @@
     },
     {
       "heading": "🔄 10. Geçiş (Switch) Protokolleri: Genel İlke",
-      "html": "<p>Amaç antikoagülasyonda boşluk bırakmamak ve iki ajanın üst üste binmesiyle aşırı antikoagülasyondan kaçınmaktır. Önerilerin kaynağı ilaç prospektüsleri ve ASH 2018 kılavuzudur; UpToDate bunları makul yaklaşımlar olarak sunar, bireysel tromboz ve kanama riskine göre karar verilir.</p><ul class=\"mb-4\"><li><strong>Warfarinden DOAC'a:</strong> Warfarin etkisinin kaybolması birkaç gün sürer; warfarin kesilir, INR eşiğin altına inince DOAC başlanır.</li><li><strong>DOAC'tan warfarine:</strong> Warfarin INR'yi erken uzatır ama tam etkiye birkaç günde ulaşır; bu yüzden <strong>örtüşme gerekir</strong>. Xa inhibitörleri ve dabigatran da INR'yi yükselttiği için INR bir sonraki DOAC dozundan hemen önce ölçülür.</li><li><strong>Yakın zamanda tromboembolisi olan ya da çok yüksek riskli hasta</strong> DOAC'tan warfarine geçerken kesintisiz antikoagülasyona daha çok ihtiyaç duyar.</li></ul><figure class=\"my-6\" data-hareketli><a href=\"/images/hematoloji/vka-doac-gecis.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/vka-doac-gecis.svg\" width=\"640\" height=\"640\" loading=\"lazy\" alt=\"Oral antikoagülanlar arasında geçiş. Warfarinden DOAC'a: warfarin kesilir, INR izlenir; dabigatran ve apiksaban INR 2'nin altında, edoksaban 2,5 ve altında, rivaroksaban 3'ün altında başlanır. DOAC'tan warfarine: dabigatranda böbrek işlevine göre 3, 2 ya da 1 gün örtüşme; apiksaban ve rivaroksabanda ya parenteral köprüyle warfarin ya da INR terapötik olana dek oral örtüşme; edoksabanda doz yarıya indirilip warfarin eklenir, INR iki gün en az 2 olunca edoksaban kesilir. DOAC'tan başka DOAC'a örtüşme yoktur, ikinci ilaç birincinin sıradaki doz saatinde başlanır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><button type=\"button\" data-sekil-oynat class=\"mt-3 mx-auto flex items-center gap-1.5 min-h-[44px] px-4 rounded-full border border-sky-200 bg-sky-50 text-sm font-bold text-sky-800 hover:bg-sky-100\"><span aria-hidden=\"true\">▶</span> Tekrar oynat</button><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Oral antikoagülanlar arasında geçiş. Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p>Amaç antikoagülasyonda boşluk bırakmamak ve iki ajanın üst üste binmesiyle aşırı antikoagülasyondan kaçınmaktır. Önerilerin kaynağı ilaç prospektüsleri ve ASH 2018 kılavuzudur; UpToDate bunları makul yaklaşımlar olarak sunar, bireysel tromboz ve kanama riskine göre karar verilir.</p><ul class=\"mb-4\"><li><strong>Warfarinden DOAC'a:</strong> Warfarin etkisinin kaybolması birkaç gün sürer; warfarin kesilir, INR eşiğin altına inince DOAC başlanır.</li><li><strong>DOAC'tan warfarine:</strong> Warfarin INR'yi erken uzatır ama tam etkiye birkaç günde ulaşır; bu yüzden <strong>örtüşme gerekir</strong>. Xa inhibitörleri ve dabigatran da INR'yi yükselttiği için INR bir sonraki DOAC dozundan hemen önce ölçülür.</li><li><strong>Yakın zamanda tromboembolisi olan ya da çok yüksek riskli hasta</strong> DOAC'tan warfarine geçerken kesintisiz antikoagülasyona daha çok ihtiyaç duyar.</li></ul><figure class=\"my-6\" data-hareketli><a href=\"/images/hematoloji/vka-doac-gecis.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/vka-doac-gecis.svg\" width=\"640\" height=\"640\" loading=\"lazy\" alt=\"Oral antikoagülanlar arasında geçiş. Warfarinden DOAC'a: warfarin kesilir, INR izlenir; dabigatran ve apiksaban INR 2'nin altında, edoksaban 2,5 ve altında, rivaroksaban 3'ün altında başlanır. DOAC'tan warfarine: dabigatranda böbrek işlevine göre 3, 2 ya da 1 gün örtüşme; apiksaban ve rivaroksabanda ya parenteral köprüyle warfarin ya da INR terapötik olana dek oral örtüşme; edoksabanda doz yarıya indirilip warfarin eklenir, INR iki gün en az 2 olunca edoksaban kesilir. DOAC'tan başka DOAC'a örtüşme yoktur, ikinci ilaç birincinin sıradaki doz saatinde başlanır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><button type=\"button\" data-sekil-oynat class=\"mt-3 mx-auto flex items-center gap-1.5 min-h-[44px] px-4 rounded-full border border-sky-200 bg-sky-50 text-sm font-bold text-sky-800 hover:bg-sky-100\"><span aria-hidden=\"true\">▶</span> Tekrar oynat</button><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Oral antikoagülanlar arasında geçiş. Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "➡️ 11. Warfarin'den DOAC'a Geçiş",

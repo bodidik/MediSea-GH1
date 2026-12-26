@@ -53,13 +53,13 @@ export default function AracDuzen({ children }: { children: ReactNode }) {
               </Link>
             </li>
             <li>
-              <Link href="/topics/gastroenteroloji/karaciger-hastaliklari" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Karaciğer ve Safra Yolu Hastalıkları
+              <Link href="/topics/gastroenteroloji/ascit-yonetimi" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Asit Yönetimi ve Tıbbi Algoritmalar (AASLD/EASL Uyumlu)
               </Link>
             </li>
             <li>
-              <Link href="/topics/gastroenteroloji/siroz-ve-komplikasyonlari" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
-                Siroz ve Komplikasyonları
+              <Link href="/topics/gastroenteroloji/karaciger-hastaliklari" className="block rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm font-bold text-slate-600 hover:border-blue-900/30 hover:text-blue-900 transition-colors">
+                Karaciğer ve Safra Yolu Hastalıkları
               </Link>
             </li>
           </ul>

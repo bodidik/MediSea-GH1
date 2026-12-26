@@ -1,7 +1,7 @@
 {
   "title": "Hiponatremi: Patofizyolojik Mekanizmalar, Etiyolojik Sınıflandırma, Tanısal Yaklaşım ve Tedavi Protokolleri",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Nefroloji",
       "Hiponatremi",
@@ -126,6 +126,30 @@
         "yil": 2024,
         "url": "https://doi.org/10.1080/1354750X.2024.2361074",
         "tur": "makale"
+      },
+      {
+        "ad": "Verbalis JG, Gullans SR. Hyponatremia causes large sustained reductions in brain content of multiple organic osmolytes in rats. Brain Res 1991;567(2):274-282",
+        "yil": 1991,
+        "url": "https://doi.org/10.1016/0006-8993(91)90806-7",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lien YH, Shapiro JI, Chan L. Study of brain electrolytes and organic osmolytes during correction of chronic hyponatremia. Implications for the pathogenesis of central pontine myelinolysis. J Clin Invest 1991;88(1):303-309",
+        "yil": 1991,
+        "url": "https://doi.org/10.1172/JCI115292",
+        "tur": "makale"
+      },
+      {
+        "ad": "Sterns RH. Disorders of plasma sodium: causes, consequences, and correction. N Engl J Med 2015;372(1):55–65",
+        "yil": 2015,
+        "url": "https://doi.org/10.1056/NEJMra1404489",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ochiai H, Uenishi E. Early Relowering of Serum Sodium Concentration Overcomes Disturbances in Consciousness during Hyponatremia Overcorrection and Prevents Osmotic Demyelination Syndrome. Intern Med 2018;57(16):2353–2357",
+        "yil": 2018,
+        "url": "https://doi.org/10.2169/internalmedicine.0299-17",
+        "tur": "makale"
       }
     ]
   },
@@ -136,7 +160,7 @@
     },
     {
       "heading": "1. Fizyolojik Temeller",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Edelman ilişkisi:</strong> serum [Na⁺] ≈ (değişebilir Na + değişebilir K) / toplam vücut suyu. Bu yüzden potasyum kaybı da serum sodyumunu düşürür, potasyum yerine konması yükseltir — düzeltme hızını hesaplarken akılda tutulur.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Osmolalite ↔ tonisite:</strong> ölçülen osmolalite üre ve (varsa) etanol gibi alkolleri de içerir; bunlar hücre zarından geçtiği için \"etkisiz\" osmoldür ve suyu hareket ettirmez. Bu yüzden ileri böbrek yetmezliğinde ya da alkol kullanım bozukluğunda ölçülen osmolalite normal ya da yüksekken gerçek hipotonik hiponatremi olabilir (UpToDate). Hesaplanan osmolalite = 2 × Na + glukoz/18 + BUN/2,8.</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Beyin uyumu (UpToDate, Brenner)</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Akut hiponatremide su beyin hücrelerine girer, beyin ödemi gelişir. Beyin önce inorganik iyonları, sonra organik osmolitleri hücre dışına atarak hacmini korumaya çalışır.</li><li>Uyum yaklaşık 48 saatte tamamlanır: <48 saat akut, ≥48 saat (ya da süre bilinmiyorsa) kronik kabul edilir.</li><li>Uyum sağlamış beyinde sodyum hızla yükseltilirse osmolitler aynı hızla geri alınamaz; hücreler büzülür ve <strong>osmotik demiyelinizasyon sendromu (ODS)</strong> gelişebilir. Belirtiler gecikerek (bir olguda 2 gün sonra koma) çıkabilir; bilinen etkin tedavisi yoktur, önlenmesi esastır.</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Edelman ilişkisi:</strong> serum [Na⁺] ≈ (değişebilir Na + değişebilir K) / toplam vücut suyu. Bu yüzden potasyum kaybı da serum sodyumunu düşürür, potasyum yerine konması yükseltir — düzeltme hızını hesaplarken akılda tutulur.</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Osmolalite ↔ tonisite:</strong> ölçülen osmolalite üre ve (varsa) etanol gibi alkolleri de içerir; bunlar hücre zarından geçtiği için \"etkisiz\" osmoldür ve suyu hareket ettirmez. Bu yüzden ileri böbrek yetmezliğinde ya da alkol kullanım bozukluğunda ölçülen osmolalite normal ya da yüksekken gerçek hipotonik hiponatremi olabilir (UpToDate). Hesaplanan osmolalite = 2 × Na + glukoz/18 + BUN/2,8.</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Beyin uyumu (UpToDate, Brenner)</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Akut hiponatremide su beyin hücrelerine girer, beyin ödemi gelişir. Beyin önce inorganik iyonları, sonra organik osmolitleri hücre dışına atarak hacmini korumaya çalışır.</li><li>Uyum yaklaşık 48 saatte tamamlanır: <48 saat akut, ≥48 saat (ya da süre bilinmiyorsa) kronik kabul edilir.</li><li>Uyum sağlamış beyinde sodyum hızla yükseltilirse osmolitler aynı hızla geri alınamaz; hücreler büzülür ve <strong>osmotik demiyelinizasyon sendromu (ODS)</strong> gelişebilir. Belirtiler gecikerek (bir olguda 2 gün sonra koma) çıkabilir; bilinen etkin tedavisi yoktur, önlenmesi esastır.</li></ul></div><figure class=\"my-6\"><a href=\"/images/endokrinoloji/siad-beyin-uyumu-ods.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/siad-beyin-uyumu-ods.svg\" width=\"640\" height=\"380\" loading=\"lazy\" alt=\"Normal beyin hücresi, akut hiponatremide su girip şişen hücre ve kronik hiponatremide önce elektrolit sonra organik ozmolit atarak hacmini koruyan hücre. Alt kutu: uyumlu hücrede hızlı düzeltme ozmotik demiyelinizasyona yol açar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Beynin hiponatremiye uyumu ve aşırı düzeltmenin bedeli (şematik; Verbalis ve Gullans 1991, Lien 1991, Sterns 2015, Ochiai 2018). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Hipotonik Olmayan Hiponatremi",
