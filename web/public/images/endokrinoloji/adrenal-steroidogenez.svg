@@ -30,8 +30,8 @@
 <rect x="12" y="150" width="200" height="590" rx="16" fill="#f0fdf4" stroke="#bbf7d0"/>
 <rect x="220" y="150" width="200" height="590" rx="16" fill="#eff6ff" stroke="#bfdbfe"/>
 <rect x="428" y="150" width="200" height="590" rx="16" fill="#faf5ff" stroke="#e9d5ff"/>
-<text x="112" y="172" font-size="13.5" font-weight="900" text-anchor="middle" fill="#166534">ZONA GLOMERULOSA</text>
-<text x="112" y="188" font-size="11" text-anchor="middle" fill="#166534">mineralokortikoid</text>
+
+
 <text x="320" y="172" font-size="13.5" font-weight="900" text-anchor="middle" fill="#1e40af">ZONA FASİKÜLATA</text>
 <text x="320" y="188" font-size="11" text-anchor="middle" fill="#1e40af">glukokortikoid</text>
 <text x="528" y="172" font-size="13.5" font-weight="900" text-anchor="middle" fill="#6b21a8">ZONA RETİKÜLARİS</text>
@@ -86,4 +86,6 @@
 <g class="a s13"><rect x="236" y="612" width="384" height="118" rx="12" fill="#fff7ed" stroke="#fdba74"/><text x="250" y="636" font-size="12.5" font-weight="900" fill="#9a3412">Neden üç ayrı ürün?</text><text x="250" y="658" font-size="11.5" fill="#7c2d12">• Glomerulosada CYP17A1 yok → kortizol, androjen yok</text><text x="250" y="678" font-size="11.5" fill="#7c2d12">• CYP11B2 yalnız glomerulosada → aldosteron orada</text><text x="250" y="698" font-size="11.5" fill="#7c2d12">• Retikülariste b5 yüksek → liyaz → DHEA</text><text x="250" y="718" font-size="11.5" fill="#7c2d12">• CYP11B1 ile CYP11B2 %95 homolog, promotor farklı</text></g>
 
 <text x="320" y="764" font-size="11" text-anchor="middle" fill="#64748b">Kaynak: Williams Textbook of Endocrinology, 15. baskı, Bölüm 13 (Şekil 13.4);</text><text x="320" y="782" font-size="11" text-anchor="middle" fill="#64748b">TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025, Bölüm 1</text>
+<text paint-order="stroke" stroke="#f0fdf4" stroke-width="6" stroke-linejoin="round" x="112" y="172" font-size="13.5" font-weight="900" text-anchor="middle" fill="#166534">ZONA GLOMERULOSA</text>
+<text paint-order="stroke" stroke="#f0fdf4" stroke-width="6" stroke-linejoin="round" x="112" y="188" font-size="11" text-anchor="middle" fill="#166534">mineralokortikoid</text>
 </svg>

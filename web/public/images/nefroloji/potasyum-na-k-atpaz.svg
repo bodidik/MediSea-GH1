@@ -83,18 +83,18 @@
 <rect x="20" y="290" width="600" height="210" rx="22" fill="#ecfdf5" stroke="#10b981" stroke-width="4"/>
 </g>
 
-<!-- 6. Pompa -->
-<g class="a g6">
-<ellipse cx="320" cy="290" rx="62" ry="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
-<text x="320" y="295" text-anchor="middle" font-size="13" font-weight="800" fill="#4c1d95">Na⁺/K⁺-ATPaz</text>
-</g>
-
 <!-- 7. K içeri, Na dışarı -->
 <g class="a g7">
 <path class="ciz" pathLength="1" d="M286 205 L286 372" fill="none" stroke="#c2410c" stroke-width="3" marker-end="url(#okTuruncu)"/>
 <text x="276" y="360" text-anchor="end" font-size="13" font-weight="800" fill="#c2410c">K⁺ içeri</text>
 <path class="ciz" pathLength="1" d="M354 372 L354 205" fill="none" stroke="#0369a1" stroke-width="3" marker-end="url(#okMavi)"/>
-<text x="372" y="222" font-size="13" font-weight="800" fill="#0369a1">Na⁺ dışarı</text>
+<text x="364" y="360" font-size="13" font-weight="800" fill="#0369a1">Na⁺ dışarı</text>
+</g>
+
+<!-- 6. Pompa -->
+<g class="a g6">
+<ellipse cx="320" cy="290" rx="62" ry="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="320" y="295" text-anchor="middle" font-size="13" font-weight="800" fill="#4c1d95">Na⁺/K⁺-ATPaz</text>
 </g>
 
 <!-- 8. Hücre etiketleri -->
