@@ -1721,3 +1721,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 24 Ara 2026 · Bölüm 7.1 esas kaynak düzeni
 
 30 maddelik liste 221 esas çalışma + 27 atıfsız kaynağa döndü, kaynakça s.434–441. MEN2A'da ameliyat sonrası hiperparatiroidi tablosu, Ga-68 trivehexinin hedefi, subtotal ameliyattan sonra yineleme, hepatik ven insülini eşiği, oktreotid alan hasta sayısı, çocukta Cushing hastalığı ve timektomiden sonra timus tümörü özgün yayına göre düzeltildi; 15 karşılaştırma satırı eklendi (s.433). Medüller tiroid kanseri eşikleri ATA 2015 tam metniyle karşılaştırıldı. Ayrıntı `kaynak-esleme/7.1.md` içinde.
+
+## 26 Ara 2026 · Bölüm 3.4 Primer aldosteronizm (yeni)
+
+33 sayfa: 26 konu sayfası, farklar, eşik ve dozlar, 5 kaynakça sayfası. 132 esas çalışma + 11 atıfsız kaynak; 21 şema, 5 tablo; 18 karşılaştırma satırı. İçindekilerde Kısım 4 ikinci sayfaya geçti. Ayrıntı `kaynak-esleme/3.4.md` içinde.

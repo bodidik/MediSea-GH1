@@ -74,3 +74,18 @@ Atıfsız yerler: Williams 32, TEMD 50, UpToDate 24. Yer listesi: `kaynak-esleme
 | Gillis JC ve ark. Drugs 1997;53(4):681–699 | LAR'ın 28. günde doruk, 49 gün baskılama; özet ~4 hafta diyor |
 | Katznelson L ve ark. J Clin Endocrinol Metab 2014;99(11):3933–3951 | kolonoskopi aralığı, ilaç izlem aralıkları, kanıt düzeyleri |
 | Pascual, Colao (Endocr Rev 2004), Molitch 1992 | klinik bulgu sıklıkları (%98 akral büyüme, %70 terleme); özetlerde yok |
+
+## 26 Ara 2026 · Bölüm 3.4 ve açık bölümler
+
+### Bölüm 3.4 · tam metni gereken makaleler
+
+| makale | hangi değer için |
+|---|---|
+| Adler GK ve ark. Endocrine Society kılavuzu 2025 (primer aldosteronizm) | olasılık gruplarının sayısal eşikleri ve doz önerileri; özette sayı yok, UpToDate'ten alındı |
+| Rossi GP ve ark. J Am Coll Cardiol 2006 (PAPY) | hipokalemi %50 ve %17; özette yok |
+| Ghose RP ve ark. Ann Intern Med 1999 ve orada anılan 699 hastalık spironolakton derlemesi | jinekomasti %6,9 ve %52 |
+| Rossi GP ve ark. 2007 (infüzyon ve kaptopril testleri) | infüzyonda 5 ve 10 ng/dL, kaptoprilde %30 eşiği |
+
+### Kısım 5 · Gonad
+
+Klasörlerde yalnız TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025 var; tek kaynakla bölüm yazılmaz. İstenen: Williams'ın erkek ve kadın üreme bölümleri; UpToDate erkek hipogonadizmi (tanı, tedavi), hipogonadotropik hipogonadizm ve Kallmann, Klinefelter, polikistik over sendromu (tanı, tedavi), primer over yetmezliği, menopoz hormon tedavisi, jinekomasti, hirsutizm; Endocrine Society testosteron kılavuzu 2018; Uluslararası PKOS kılavuzu 2023.
