@@ -1725,3 +1725,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 26 Ara 2026 · Bölüm 3.4 Primer aldosteronizm (yeni)
 
 33 sayfa: 26 konu sayfası, farklar, eşik ve dozlar, 5 kaynakça sayfası. 132 esas çalışma + 11 atıfsız kaynak; 21 şema, 5 tablo; 18 karşılaştırma satırı. İçindekilerde Kısım 4 ikinci sayfaya geçti. Ayrıntı `kaynak-esleme/3.4.md` içinde.
+
+## 26 Ara 2026 · Bölüm 2.5 Tiroid nodülü ve kanseri (yeni)
+
+42 sayfa (s.145–186): 35 konu sayfası, farklar, eşik ve dozlar, 5 kaynakça sayfası. 144 esas çalışma + 10 atıfsız kaynak; 25 şema, 10 tablo. ATA 2025 ve ETA 2023 açık erişim tam metinden okundu. Ayrıntı `kaynak-esleme/2.5.md` içinde.
