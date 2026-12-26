@@ -256,6 +256,11 @@ function AdimKarti({
                 style={{ width: '100%', height: 'auto', borderRadius: '8px', border: '0.5px solid #b8cfe8', background: '#fff' }} />
             </a>
             <figcaption style={{ fontSize: '13px', color: '#4a5a6a', marginTop: '.35rem' }}>
+              {/* Yalnız kaydığı genişlikte (globals.css, 639px): telefonda
+                  derivasyonların yarısı ekran dışında kalıyor. */}
+              {adim.gorsel.src.endsWith('.svg') && (
+                <strong className="block sm:hidden">Tüm derivasyonlar için yana kaydırın.</strong>
+              )}
               {adim.gorsel.aciklama ? adim.gorsel.aciklama + ' ' : ''}Büyütmek için görsele dokunun.
             </figcaption>
           </figure>
