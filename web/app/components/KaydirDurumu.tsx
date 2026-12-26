@@ -40,7 +40,8 @@
 
 import { useEffect } from 'react';
 
-const SECICI = '[data-tablo-kaydir], [data-kaydir-serit]';
+/** `figure > a`: telefonda yana kayan şemalar (globals.css, "TELEFONDA ŞEMA"). */
+const SECICI = '[data-tablo-kaydir], [data-kaydir-serit], figure > a';
 /** Kenar payı: alt piksel yuvarlamaları "sonda değiliz" dedirtmesin. */
 const PAY = 2;
 

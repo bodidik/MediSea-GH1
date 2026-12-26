@@ -14,6 +14,7 @@ import KaydirDurumu from "@/app/components/KaydirDurumu";
 import BasaDon from "@/app/components/BasaDon";
 import OkumaGezgini from "@/app/components/OkumaGezgini";
 import SekilOynat from "@/app/components/SekilOynat";
+import { sekilKaydir } from "@/app/lib/sekil";
 import RotaCizgisi from "@/app/components/RotaCizgisi";
 import { DalgaCizgisi, DumenSimgesi } from "@/app/components/DenizSusu";
 import { gorunurlukRozeti } from "@/app/lib/gorunurluk";
@@ -336,7 +337,7 @@ export default async function TopicDetailPage({
               // htmlKapat: kapatılmamış biçim etiketi kabın DIŞINA sızmasın
               // (gerekçe ve ölçüm lib/icerik-html.ts). Metni değiştirmez.
               kavsakBagla(
-                kisaltmaAc(htmlKapat(s.text || s.html || ""), gorulenKisaltmalar),
+                kisaltmaAc(sekilKaydir(htmlKapat(s.text || s.html || "")), gorulenKisaltmalar),
                 gorulenKavsaklar,
                 `${slug}/${topicSlug}`
               )

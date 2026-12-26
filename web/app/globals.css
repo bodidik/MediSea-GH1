@@ -993,6 +993,28 @@ html {
 }
 
 /* ---------------------------------------------------------------
+   TELEFONDA ŞEMA — küçültme, yana kaydır (26 Aralık 2026)
+
+   Şemalar 640 birim genişlikte çizili, yazıları çoğunlukla 11–12 birim.
+   Ölçüldü (canlı, 375px): şema 302px'e sığdırılıyor, yazı 5–6px'e
+   iniyordu. Şimdi görsel en az 576px basılır (yazı yaklaşık 10px) ve onu
+   saran bağlantı yana kayar; "devamı var" maskesini
+   tablolardaki gibi `KaydirDurumu` yazar.
+
+   Yalnız 640 birimlik SVG: fotoğraflar ve 420'lik küçük şemalar sığıyor.
+   Kâğıtta uygulanmaz.
+   --------------------------------------------------------------- */
+@media screen and (max-width: 639px) {
+  figure > a {
+    overflow-x: auto;
+  }
+  figure > a > img[src*='.svg'][width='640'],
+  figure > [data-kaydir-serit] > img[src*='.svg'][width='640'] {
+    min-width: 576px;
+  }
+}
+
+/* ---------------------------------------------------------------
    OKUMA ÖLÇÜSÜ BLOKTA, KAPTA DEĞİL — şema ve tablo serbest.
 
    Satır uzunluğu bir dönem SÜTUNA verilen `sm:max-w-[35rem]` ile
