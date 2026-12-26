@@ -1,7 +1,7 @@
 {
   "title": "Lenfödem",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Genel Dahiliye",
       "Lenfödem",
@@ -67,6 +67,24 @@
         "yil": 2022,
         "url": "https://pubmed.ncbi.nlm.nih.gov/37026036/",
         "tur": "makale"
+      },
+      {
+        "ad": "Avraham T, Zampell JC, Yan A, et al. Th2 differentiation is necessary for soft tissue fibrosis and lymphatic dysfunction resulting from lymphedema. FASEB J 2013;27(3):1114-1126",
+        "yil": 2013,
+        "url": "https://doi.org/10.1096/fj.12-222695",
+        "tur": "makale"
+      },
+      {
+        "ad": "Aschen S, Zampell JC, Elhadad S, et al. Regulation of adipogenesis by lymphatic fluid stasis: part II. Expression of adipose differentiation genes. Plast Reconstr Surg 2012;129(4):838-847",
+        "yil": 2012,
+        "url": "https://doi.org/10.1097/PRS.0b013e3182450b47",
+        "tur": "makale"
+      },
+      {
+        "ad": "Clavin NW, Avraham T, Fernandez J, et al. TGF-beta1 is a negative regulator of lymphatic regeneration during wound repair. Am J Physiol Heart Circ Physiol 2008;295(5):H2113-H2127",
+        "yil": 2008,
+        "url": "https://doi.org/10.1152/ajpheart.00879.2008",
+        "tur": "makale"
       }
     ]
   },
@@ -81,7 +99,7 @@
     },
     {
       "heading": "2. Patogenez",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Lenfödem basit bir sıvı birikimi değildir. Lenf stazı inflamasyonu başlatır; CD4+ T hücreleri (özellikle Th2) ve profibrotik sitokinler (TGF-β1, IL-4, IL-13) fibroblastları uyarır, kollajen birikir ve lenfatik toplayıcıların pompalama işlevi bozulur. Fibroz hem lenfödemin sonucu hem ilerlemesinin nedenidir (Kataru ve ark. 2019). Staz yağ dokusu farklılaşmasını da uyarır; ileri evrede ekstremite hacminin önemli kısmı yağ ve fibrozdur — bu yüzden ileri evrede bası tedavisi hacmi tam geri getiremez.</p><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Bu mekanizmaları hedefleyen ilaçlar araştırma aşamasındadır; UpToDate'e göre hiçbir ilacın yararı kesin gösterilmemiştir (bkz. Tedavi).</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Lenfödem basit bir sıvı birikimi değildir. Lenf stazı inflamasyonu başlatır; CD4+ T hücreleri (özellikle Th2) ve profibrotik sitokinler (TGF-β1, IL-4, IL-13) fibroblastları uyarır, kollajen birikir ve lenfatik toplayıcıların pompalama işlevi bozulur. Fibroz hem lenfödemin sonucu hem ilerlemesinin nedenidir (Kataru ve ark. 2019). Staz yağ dokusu farklılaşmasını da uyarır; ileri evrede ekstremite hacminin önemli kısmı yağ ve fibrozdur — bu yüzden ileri evrede bası tedavisi hacmi tam geri getiremez.</p><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Bu mekanizmaları hedefleyen ilaçlar araştırma aşamasındadır; UpToDate'e göre hiçbir ilacın yararı kesin gösterilmemiştir (bkz. Tedavi).</p><figure class=\"my-6\"><a href=\"/images/genel-dahiliye/lenf-stazi-fibroz-yag-iki-kol.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/genel-dahiliye/lenf-stazi-fibroz-yag-iki-kol.svg\" width=\"640\" height=\"414\" loading=\"lazy\" alt=\"Lenf stazı Th2 ve TGF-β1 ile fibrozis, PPAR-γ ile yağ birikimi yapar; sıvı ve katı bileşen ayrı cerrahi ister.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Duran lenf, sıvıdan katı dokuya döner (şematik; Avraham 2013, Clavin 2008, Aschen 2012). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "3. Klinik Bulgular ve Ayırıcı Tanı",

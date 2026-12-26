@@ -2,7 +2,7 @@
   "title": "Polisitemia Vera (PV) Kapsamlı Özeti",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "24 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Hematoloji",
       "MPN",
@@ -375,13 +375,37 @@
         "yil": 2023,
         "url": "https://www.nice.org.uk/guidance/ta921",
         "tur": "makale"
+      },
+      {
+        "ad": "James C, Ugo V, Le Couédic JP, et al. A unique clonal JAK2 mutation leading to constitutive signalling causes polycythaemia vera. Nature 2005;434(7037):1144-1148",
+        "yil": 2005,
+        "url": "https://doi.org/10.1038/nature03546",
+        "tur": "makale"
+      },
+      {
+        "ad": "Saharinen P, Takaluoma K, Silvennoinen O. Regulation of the Jak2 tyrosine kinase by its pseudokinase domain. Mol Cell Biol 2000;20(10):3387-3395",
+        "yil": 2000,
+        "url": "https://doi.org/10.1128/MCB.20.10.3387-3395.2000",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ginzburg YZ, Feola M, Zimran E, et al. Dysregulated iron metabolism in polycythemia vera: etiology and consequences. Leukemia 2018;32(10):2105-2116",
+        "yil": 2018,
+        "url": "https://doi.org/10.1038/s41375-018-0207-9",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nemeth E, Tuttle MS, Powelson J, et al. Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization. Science 2004;306(5704):2090-2093",
+        "yil": 2004,
+        "url": "https://doi.org/10.1126/science.1104742",
+        "tur": "makale"
       }
     ]
   },
   "sections": [
     {
       "heading": "🧬 1. Tanım ve Moleküler Temel",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Polisitemia vera (PV), BCR::ABL1 negatif kronik miyeloproliferatif neoplazilerden (MPN) biridir; eritroid hücrelerin aşırı, klonal çoğalmasıyla artmış eritrosit kitlesi ve buna eşlik eden lökositoz ya da trombositoz ile tanınır. Tromboz, miyelofibroza dönüşüm ve lösemiye dönüşüm riski taşır. Prognozu esansiyel trombositemiden kötü, primer miyelofibrozdan iyidir; sağkalım yıllarla, onlarca yılla ölçülür (UpToDate).</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">JAK2 mutasyonu</h4><ul class=\"text-[11px] text-indigo-900 space-y-2 list-disc list-inside ml-1\"><li>Duyarlı yöntemlerle hastaların %95–100'ünde JAK2 mutasyonu bulunur: %95–97'sinde ekzon 14'te V617F, kalanında ekzon 12 mutasyonu (Scott 2007, N Engl J Med; Wang 2008; Scott 2007, Br J Haematol). Conn's 2026: V617F yaklaşık %95, ekzon 12 yaklaşık %4. Ferri 2026: %97 ve %3.</li><li>V617F, JAK2'nin JH2 (psödokinaz) bölgesinde oturur. Bu bölge normalde JAK2'yi baskılar; eritropoietin reseptörüne bağlanınca baskı kalkar. Mutasyonda baskı yoktur ve tirozin kinaz sürekli etkindir (Conn's 2026).</li><li>V617F özgül değildir: esansiyel trombositemi ve primer miyelofibrozlu hastaların yaklaşık yarısında da bulunur (UpToDate'a göre %60–65). Normal kişilerde ve sekonder polisitemide bulunmaz; bu yüzden PV'yi sekonder polisitemiden ayırır.</li><li>Ekzon 12 mutasyonlu hastaların üçte ikisinde yalnız eritrositoz vardır; kemik iliğinde panmiyeloz genellikle yoktur. Tromboz, miyelofibroz, lösemi ve ölüm oranları V617F'li PV ile benzerdir (Scott 2011; Passamonti 2011).</li></ul></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>JAK2 dışı mutasyonlar:</strong> Birçok PV hastasında epigenetik düzenleyici (EZH2, TET2, ASXL1) ya da splaysozom (SF3B1, SRSF2, U2AF1) genlerinde mutasyon bulunur. Bunlar genellikle JAK2 ile birlikte bulunur ve fenotipi, prognozu değiştirebilir (Wang 2014; Makishima 2012; Zhang 2012). <strong>Sıra önemlidir:</strong> önce JAK2 V617F kazanan hastalar daha sık PV ile, daha genç yaşta ve daha sık trombozla başvurur; önce TET2 kazananlarda tablo farklıdır (Hoffman Hematology).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Ailesel yatkınlık:</strong> İsveç'teki 11.039 MPN hastasının birinci derece yakınlarında PV riski 5,7 kat arttı; görünüşte sporadik 458 hastada PV'lilerin %8,7'sinde ailede MPN vardı (Rumi 2007; Landgren 2008).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Polisitemia vera (PV), BCR::ABL1 negatif kronik miyeloproliferatif neoplazilerden (MPN) biridir; eritroid hücrelerin aşırı, klonal çoğalmasıyla artmış eritrosit kitlesi ve buna eşlik eden lökositoz ya da trombositoz ile tanınır. Tromboz, miyelofibroza dönüşüm ve lösemiye dönüşüm riski taşır. Prognozu esansiyel trombositemiden kötü, primer miyelofibrozdan iyidir; sağkalım yıllarla, onlarca yılla ölçülür (UpToDate).</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">JAK2 mutasyonu</h4><ul class=\"text-[11px] text-indigo-900 space-y-2 list-disc list-inside ml-1\"><li>Duyarlı yöntemlerle hastaların %95–100'ünde JAK2 mutasyonu bulunur: %95–97'sinde ekzon 14'te V617F, kalanında ekzon 12 mutasyonu (Scott 2007, N Engl J Med; Wang 2008; Scott 2007, Br J Haematol). Conn's 2026: V617F yaklaşık %95, ekzon 12 yaklaşık %4. Ferri 2026: %97 ve %3.</li><li>V617F, JAK2'nin JH2 (psödokinaz) bölgesinde oturur. Bu bölge normalde JAK2'yi baskılar; eritropoietin reseptörüne bağlanınca baskı kalkar. Mutasyonda baskı yoktur ve tirozin kinaz sürekli etkindir (Conn's 2026).</li><li>V617F özgül değildir: esansiyel trombositemi ve primer miyelofibrozlu hastaların yaklaşık yarısında da bulunur (UpToDate'a göre %60–65). Normal kişilerde ve sekonder polisitemide bulunmaz; bu yüzden PV'yi sekonder polisitemiden ayırır.</li><li>Ekzon 12 mutasyonlu hastaların üçte ikisinde yalnız eritrositoz vardır; kemik iliğinde panmiyeloz genellikle yoktur. Tromboz, miyelofibroz, lösemi ve ölüm oranları V617F'li PV ile benzerdir (Scott 2011; Passamonti 2011).</li></ul></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>JAK2 dışı mutasyonlar:</strong> Birçok PV hastasında epigenetik düzenleyici (EZH2, TET2, ASXL1) ya da splaysozom (SF3B1, SRSF2, U2AF1) genlerinde mutasyon bulunur. Bunlar genellikle JAK2 ile birlikte bulunur ve fenotipi, prognozu değiştirebilir (Wang 2014; Makishima 2012; Zhang 2012). <strong>Sıra önemlidir:</strong> önce JAK2 V617F kazanan hastalar daha sık PV ile, daha genç yaşta ve daha sık trombozla başvurur; önce TET2 kazananlarda tablo farklıdır (Hoffman Hematology).</p><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\"><strong>Ailesel yatkınlık:</strong> İsveç'teki 11.039 MPN hastasının birinci derece yakınlarında PV riski 5,7 kat arttı; görünüşte sporadik 458 hastada PV'lilerin %8,7'sinde ailede MPN vardı (Rumi 2007; Landgren 2008).</p><figure class=\"my-6\"><a href=\"/images/hematoloji/polisitemia-vera-jak2-freni-hepsidin-demir.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/polisitemia-vera-jak2-freni-hepsidin-demir.svg\" width=\"640\" height=\"474\" loading=\"lazy\" alt=\"Normalde JH2 bölgesi JAK2 kinazını frenler, eritropoietin bağlanınca fren kalkar. V617F’de fren bozuktur, kinaz hep açıktır ve öncü hücre çok az eritropoietinle çoğalır. Artmış eritropoez hepsidini düşürür, ferroportin açık kalır, demir eritropoeze akar; rusfertid ferroportini kapatır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Polisitemia verada JAK2 freni ve demir dengesi (şematik; James 2005, Saharinen 2000, Ginzburg 2018, Nemeth 2004). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "📊 2. Sıklık",

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 424" width="640" height="424" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Dev hücreli arteritte iltihabın damar duvarında adventisyadan lümene ilerleyişi</title>
+<desc id="d">Damar duvarı kesiti. CD4 T hücreleri vasa vasorumdan adventisyaya girer, TH1 ve TH17 yanıtı oluşur. TH1'in interferon gaması medyada makrofajı uyarır, makrofajlar dev hücre oluşturur, iç elastik lamina parçalanır, intima kalınlaşır ve lümen daralır. Yanda glukokortikoidin TH17'yi baskıladığı ama TH1'in sürdüğü, tosilizumabın IL-6 reseptörünü bağladığı ve sonuçta iskemi geliştiği yazılıdır.</desc>
+<rect width="640" height="424" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Dev hücreli arterit: iltihap duvara dıştan girer</text>
+<rect x="12" y="44" width="440" height="104" rx="4" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+<rect x="12" y="148" width="440" height="92" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="12" y="246" width="440" height="62" rx="4" fill="#fbcfe8" stroke="#be185d" stroke-width="1.5"/>
+<rect x="12" y="308" width="440" height="40" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="22" y="62" font-size="12" font-weight="800" fill="#713f12">adventisya</text>
+<text x="22" y="166" font-size="12" font-weight="800" fill="#7f1d1d">medya</text>
+<text x="22" y="264" font-size="12" font-weight="800" fill="#831843">intima</text>
+<circle cx="62" cy="104" r="20" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+<circle cx="62" cy="104" r="14" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="62" y="141" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">vasa vasorum</text>
+<path d="M86 104 L132 104" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<circle cx="160" cy="104" r="25" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="160" y="102" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">CD4⁺</text>
+<text x="160" y="115" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">T</text>
+<path d="M187 96 L236 78" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M187 112 L236 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="240" y="62" width="124" height="26" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="302" y="79" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">TH17: IL-17</text>
+<rect x="240" y="112" width="124" height="26" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="302" y="129" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">TH1: IFN-γ, IL-2</text>
+<path d="M302 140 L302 166" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="302" cy="188" rx="50" ry="18" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+<text x="302" y="192" font-size="12" font-weight="800" text-anchor="middle" fill="#7c2d12">makrofaj</text>
+<path d="M250 188 L200 188" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M88 188 q4 -26 48 -26 q56 0 58 26 q-2 28 -54 28 q-48 0 -52 -28z" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+<circle cx="104" cy="180" r="4" fill="#7c2d12" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="116" cy="172" r="4" fill="#7c2d12" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="130" cy="169" r="4" fill="#7c2d12" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="146" cy="169" r="4" fill="#7c2d12" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="160" cy="171" r="4" fill="#7c2d12" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="174" cy="178" r="4" fill="#7c2d12" stroke="#7c2d12" stroke-width="1.5"/>
+<text x="141" y="199" font-size="12" font-weight="800" text-anchor="middle" fill="#7c2d12">dev hücre</text>
+<path d="M12 243 q10 -8 20 0 t20 0 t20 0 M128 243 q10 -8 20 0 t20 0 M236 243 q10 -8 20 0 M330 243 q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#581c87" stroke-width="3.5"/>
+<text x="260" y="230" font-size="11" font-weight="700" fill="#4c1d95">iç elastik lamina parçalanır</text>
+<path d="M302 236 L302 262" fill="none" stroke="#be185d" stroke-width="2" marker-end="url(#o)"/>
+<text x="302" y="280" font-size="12" font-weight="800" text-anchor="middle" fill="#831843">hücreler çoğalır,</text>
+<text x="302" y="296" font-size="12" font-weight="800" text-anchor="middle" fill="#831843">intima kalınlaşır</text>
+<text x="232" y="332" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">lümen daralır, akım azalır</text>
+<rect x="464" y="44" width="164" height="92" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="546" y="62" font-size="12" font-weight="800" text-anchor="middle" fill="#1e293b">Antijenin izi</text>
+<text x="546" y="80" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">Aynı T hücresi klonu</text>
+<text x="546" y="94" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">ayrı odaklarda bulunur:</text>
+<text x="546" y="108" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">duvarda ortak bir</text>
+<text x="546" y="122" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">antijeni düşündürür</text>
+<rect x="464" y="144" width="164" height="78" rx="8" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="546" y="162" font-size="12" font-weight="800" text-anchor="middle" fill="#4c1d95">Glukokortikoid</text>
+<text x="546" y="180" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">TH17 yanıtı azalır,</text>
+<text x="546" y="194" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">TH1 yanıtı sürebilir</text>
+<text x="546" y="208" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">(Deng 2010)</text>
+<rect x="464" y="230" width="164" height="118" rx="8" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="546" y="248" font-size="12" font-weight="800" text-anchor="middle" fill="#4c1d95">Tosilizumab</text>
+<text x="546" y="266" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">IL-6 reseptörünü bağlar.</text>
+<text x="546" y="281" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">CRP ve ESR normale</text>
+<text x="546" y="296" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">döner; bu yüzden</text>
+<text x="546" y="311" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">hastalık izleminde</text>
+<text x="546" y="326" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">kullanılamaz</text>
+<path d="M232 350 L232 366" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<rect x="12" y="370" width="616" height="44" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="320" y="388" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">İskemi: optik sinirde görme kaybı, çenede kladikasyo, beyinde inme</text>
+<text x="320" y="405" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">Aort duvarı zayıflarsa geç dönemde anevrizma gelişebilir</text>
+</svg>

@@ -1,7 +1,7 @@
 {
   "title": "Polikistik Böbrek hastalığı (ADPKD)",
   "meta": {
-    "updatedAt": "24 Kas 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Nefroloji",
       "ADPKD",
@@ -37,6 +37,54 @@
         "yil": 2026,
         "url": "https://www.uptodate.com/contents/autosomal-dominant-polycystic-kidney-disease-adpkd-treatment",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Yamaguchi T, Wallace DP, Magenheimer BS, et al. Calcium restriction allows cAMP activation of the B-Raf/ERK pathway, switching cells to a cAMP-dependent growth-stimulated phenotype. J Biol Chem 2004;279(39):40419-40430",
+        "yil": 2004,
+        "url": "https://doi.org/10.1074/jbc.M405079200",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dere R, Wilson PD, Sandford RN, Walker CL. Carboxy terminal tail of polycystin-1 regulates localization of TSC2 to repress mTOR. PLoS One 2010;5(2):e9239",
+        "yil": 2010,
+        "url": "https://doi.org/10.1371/journal.pone.0009239",
+        "tur": "makale"
+      },
+      {
+        "ad": "Choi YH, Suzuki A, Hajarnis S, et al. Polycystin-2 and phosphodiesterase 4C are components of a ciliary A-kinase anchoring protein complex that is disrupted in cystic kidney diseases. Proc Natl Acad Sci U S A 2011;108(26):10679-10684",
+        "yil": 2011,
+        "url": "https://doi.org/10.1073/pnas.1016214108",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wang Q, Cobo-Stark P, Patel V, et al. Adenylyl cyclase 5 deficiency reduces renal cyclic AMP and cyst growth in an orthologous mouse model of polycystic kidney disease. Kidney Int 2018;93(2):403-415",
+        "yil": 2018,
+        "url": "https://doi.org/10.1016/j.kint.2017.08.005",
+        "tur": "makale"
+      },
+      {
+        "ad": "Rees S, Kittikulsuth W, Roos K, et al. Adenylyl cyclase 6 deficiency ameliorates polycystic kidney disease. J Am Soc Nephrol 2014;25(2):232-237",
+        "yil": 2014,
+        "url": "https://doi.org/10.1681/ASN.2013010077",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ye H, Wang X, Sussman CR, et al. Modulation of Polycystic Kidney Disease Severity by Phosphodiesterase 1 and 3 Subfamilies. J Am Soc Nephrol 2016;27(5):1312-1320",
+        "yil": 2016,
+        "url": "https://doi.org/10.1681/ASN.2015010057",
+        "tur": "makale"
+      },
+      {
+        "ad": "Davidow CJ, Maser RL, Rome LA, et al. The cystic fibrosis transmembrane conductance regulator mediates transepithelial fluid secretion by human autosomal dominant polycystic kidney disease epithelium in vitro. Kidney Int 1996;50(1):208-218",
+        "yil": 1996,
+        "url": "https://doi.org/10.1038/ki.1996.304",
+        "tur": "makale"
+      },
+      {
+        "ad": "Torres VE, Chapman AB, Devuyst O, et al. Tolvaptan in patients with autosomal dominant polycystic kidney disease. N Engl J Med 2012;367(25):2407-2418",
+        "yil": 2012,
+        "url": "https://doi.org/10.1056/NEJMoa1205511",
+        "tur": "makale"
       }
     ]
   },
@@ -47,7 +95,7 @@
     },
     {
       "heading": "1. Genetik",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">PKD1 ve PKD2, tanı konmuş ailelerin %90'ından fazlasını açıklar; az sayıda olgu IFT140, ALG5, ALG9, GANAB, DNAJB11 ve NEK8 varyantlarıyla ilişkilidir (UpToDate, Torres ve Bennett). PKD2'li hastalarda kist sayısı daha azdır ve hastalık daha yavaş ilerler: iki çalışmada son dönem böbrek hastalığına ortanca yaş PKD1'de 54, PKD2'de 74. PKD1'deki kesici (truncating) mutasyonlar yanlış anlamlı (missense) mutasyonlardan ağır seyreder. Hastaların %2'sinden azında PKD1 ile tüberoskleroz kompleksi-2 genini birlikte kapsayan delesyon vardır (bitişik gen sendromu, daha ağır kistik hastalık).</p><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">PKD1 ve PKD2 (ve DNAJB11) böbrek yetmezliği için belirgin risk taşır. Otozomal dominant polikistik karaciğer hastalığı (ADPLD) ayrı bir hastalıktır: karaciğer kistleri vardır ama böbrek kisti yoktur ya da azdır; PRKCSH ve SEC63 ile ilişkilidir (KDIGO 2025). Mekanizma: <a href=\"/topics/nefroloji/polikistik-bobrek-molekuler\" class=\"text-teal-700 underline font-semibold\">moleküler fizyopatoloji</a>.</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">PKD1 ve PKD2, tanı konmuş ailelerin %90'ından fazlasını açıklar; az sayıda olgu IFT140, ALG5, ALG9, GANAB, DNAJB11 ve NEK8 varyantlarıyla ilişkilidir (UpToDate, Torres ve Bennett). PKD2'li hastalarda kist sayısı daha azdır ve hastalık daha yavaş ilerler: iki çalışmada son dönem böbrek hastalığına ortanca yaş PKD1'de 54, PKD2'de 74. PKD1'deki kesici (truncating) mutasyonlar yanlış anlamlı (missense) mutasyonlardan ağır seyreder. Hastaların %2'sinden azında PKD1 ile tüberoskleroz kompleksi-2 genini birlikte kapsayan delesyon vardır (bitişik gen sendromu, daha ağır kistik hastalık).</p><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">PKD1 ve PKD2 (ve DNAJB11) böbrek yetmezliği için belirgin risk taşır. Otozomal dominant polikistik karaciğer hastalığı (ADPLD) ayrı bir hastalıktır: karaciğer kistleri vardır ama böbrek kisti yoktur ya da azdır; PRKCSH ve SEC63 ile ilişkilidir (KDIGO 2025). Mekanizma: <a href=\"/topics/nefroloji/polikistik-bobrek-molekuler\" class=\"text-teal-700 underline font-semibold\">moleküler fizyopatoloji</a>.</p><figure class=\"my-6\"><a href=\"/images/nefroloji/adpkd-kalsiyum-camp-kist-yolu.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/nefroloji/adpkd-kalsiyum-camp-kist-yolu.svg\" width=\"640\" height=\"520\" loading=\"lazy\" alt=\"Polikistin kaybı hücre içi kalsiyumu düşürür, cAMP artar; cAMP sıvı salgısını ve çoğalmayı, PC1 kaybı ise mTORC1’i artırarak kisti büyütür. Tolvaptan V2 reseptörünü bloke eder.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Polikistin kaybından kiste: düşük kalsiyum, yüksek cAMP (şematik; Choi 2011, Dere 2010, Davidow 1996). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Tanı",

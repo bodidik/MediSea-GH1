@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 444" width="640" height="444" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Warfarin ve doğrudan oral antikoagülanların pıhtılaşma sistemindeki etki yerleri</title>
+<desc id="d">Solda karaciğer hücresinde K vitamini döngüsü: indirgenmiş K vitamini faktör II, VII, IX, X ile protein C ve S'nin karboksilasyonunda kullanılıp epokside döner, VKORC1 onu geri indirger. Warfarin VKORC1'i durdurur. Sağda kanda faktör Xa protrombini trombine, trombin fibrinojeni fibrine çevirir. Apiksaban, rivaroksaban ve edoksaban Xa'yı; dabigatran serbest ve pıhtıya bağlı trombini tutar.</desc>
+<rect width="640" height="444" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Warfarin yapımı bozar, DOAC enzimi tutar</text>
+<rect x="12" y="42" width="300" height="306" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="162" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Karaciğer hücresi: faktör yapımı</text>
+<rect x="28" y="84" width="116" height="38" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="86" y="100" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">K vitamini</text>
+<text x="86" y="114" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">indirgenmiş</text>
+<rect x="180" y="84" width="116" height="38" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="238" y="100" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">K vitamini</text>
+<text x="238" y="114" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">epoksit</text>
+<path d="M146 94 L176 94" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M238 124 L238 158 L86 158 L86 126" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="122" y="146" width="80" height="24" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="162" y="162" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">VKORC1</text>
+<path d="M162 194 L162 177" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#i)"/>
+<rect x="122" y="196" width="80" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="162" y="210" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">warfarin</text>
+<text x="162" y="78" font-size="11" font-weight="700" text-anchor="middle" fill="#475569">karboksilasyon</text>
+<path d="M161 97 L161 132" stroke="none" fill="none"/>
+<path d="M50 124 L50 230" fill="none" stroke="#15803d" stroke-width="2" marker-end="url(#o)"/>
+<rect x="28" y="234" width="268" height="44" rx="8" fill="#fff" stroke="#15803d" stroke-width="1.5"/>
+<text x="162" y="252" font-size="13" font-weight="800" text-anchor="middle" fill="#14532d">işlevli faktör II, VII, IX, X</text>
+<text x="162" y="269" font-size="11" font-weight="700" text-anchor="middle" fill="#14532d">ve doğal frenler: protein C, protein S</text>
+<text x="162" y="300" font-size="11" font-weight="700" text-anchor="middle" fill="#78350f">Dolaşımdaki eski faktörler bitene dek</text>
+<text x="162" y="316" font-size="11" font-weight="700" text-anchor="middle" fill="#78350f">tam etki birkaç gün sürer; protein C ya da S</text>
+<text x="162" y="332" font-size="11" font-weight="700" text-anchor="middle" fill="#78350f">eksikse başlangıçta deri nekrozu görülebilir</text>
+<path d="M314 256 L334 256" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="338" y="42" width="290" height="306" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="483" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Kan: pıhtı oluşumu</text>
+<rect x="356" y="84" width="108" height="34" rx="8" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="410" y="105" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">faktör X</text>
+<path d="M410 120 L410 136" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="356" y="140" width="108" height="40" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="410" y="158" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">faktör Xa</text>
+<text x="410" y="173" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">protrombinaz</text>
+<path d="M410 182 L410 202" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="356" y="206" width="108" height="40" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="410" y="224" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">trombin (IIa)</text>
+<text x="410" y="239" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">protrombinden</text>
+<path d="M410 248 L410 268" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="356" y="272" width="108" height="30" rx="8" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+<text x="410" y="291" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">fibrin pıhtısı</text>
+<path d="M496 160 L472 160" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#i)"/>
+<rect x="500" y="126" width="116" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="558" y="140" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">apiksaban</text>
+<rect x="500" y="150" width="116" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="558" y="164" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">rivaroksaban</text>
+<rect x="500" y="174" width="116" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="558" y="188" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">edoksaban</text>
+<path d="M496 226 L472 226" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#i)"/>
+<rect x="500" y="216" width="116" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="558" y="230" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">dabigatran</text>
+<text x="558" y="252" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">serbest ve pıhtıya</text>
+<text x="558" y="266" font-size="11" font-weight="600" text-anchor="middle" fill="#4c1d95">bağlı trombini tutar</text>
+<text x="483" y="322" font-size="11" font-weight="700" text-anchor="middle" fill="#1e3a8a">Var olan enzime doğrudan ve geri dönüşümlü</text>
+<text x="483" y="338" font-size="11" font-weight="700" text-anchor="middle" fill="#1e3a8a">bağlanır: etki hızlı başlar, hızlı biter</text>
+<rect x="12" y="358" width="616" height="76" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="320" y="377" font-size="12" font-weight="800" text-anchor="middle" fill="#1e293b">Bu fark klinikte ne demek?</text>
+<text x="320" y="396" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">Warfarin: INR izlemi, diyetle K vitamini etkileşimi, akut trombozda parenteral ilaçla örtüşme</text>
+<text x="320" y="414" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">DOAC: sabit doz, rutin izlem yok; ağır böbrek yetersizliğinde veri az</text>
+</svg>
