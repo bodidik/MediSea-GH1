@@ -26,8 +26,8 @@
  *
  * RÜTBE TABANI (kullanıcı kuralı, 26 Ara 2026): rütbe "okunacak bir bazal
  * seviye yakalandı" demektir. Teğmen dahil HİÇBİR rütbe şu ikisi olmadan
- * verilmez: (1) kullanıcının getirdiği kaynak, (2) ana konuda ≥1000, alt
- * konuda ≥750 kelime metin. Şema metin sayılmaz. Betik kaynağın VARLIĞINI
+ * verilmez: (1) kullanıcının getirdiği kaynak, (2) ana konuda ≥1500, alt
+ * konuda ≥1000 kelime metin. Şema metin sayılmaz. Betik kaynağın VARLIĞINI
  * ölçer; kaynağı kimin getirdiğine rütbe verilirken elle bakılır.
  *
  * SINIRLAR (rapora da basılır):
@@ -63,8 +63,8 @@ const ESIK = {
   anaKapsam: 0.8,
   anaKelime: 3000,
   altKelime: 1500,
-  anaTaban: 1000,
-  altTaban: 750,
+  anaTaban: 1500,
+  altTaban: 1000,
   kaynaksizOran: 0.05,
   atifMinOlcum: 10,
   maddeMinKelime: 10,
