@@ -9,7 +9,7 @@
       "YENİ",
       "SINAV SPOTU"
     ],
-    "guncelleme": "2026-07"
+    "guncelleme": "2026-12"
   },
   "moduller": {
     "flashcard": true,
@@ -64,6 +64,11 @@
           ]
         }
       ]
+    },
+    {
+      "tip": "bilgi_kutusu",
+      "tur": "ek_bilgi",
+      "metin": "**Kaynaklar arası fark:** UpToDate VİP'i HKP'nin bir alt tipi sayar. IDSA/ATS 2016 kılavuzu ise HKP terimini mekanik ventilasyonla ilişkili olmayan pnömoniye ayırır; orada HKP ve VİP iki ayrı gruptur. Tercih sizin."
     },
     {
       "tip": "metin",

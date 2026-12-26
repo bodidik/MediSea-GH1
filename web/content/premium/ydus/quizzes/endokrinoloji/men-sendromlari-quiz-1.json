@@ -78,7 +78,7 @@
     },
     {
       "id": "s4",
-      "metin": "MEN1 mutasyon taşıyıcısı 42 yaşında asemptomatik kadın hasta rutin sürveyansa geliyor. Son mamografisi 3 yıl önce normal raporlanmış. Güncel 2025 uluslararası MEN1 Sürveyans Kılavuzlarına göre bu hastanın meme kanseri taraması için doğru yaklaşım hangisidir?",
+      "metin": "MEN1 mutasyon taşıyıcısı 42 yaşında asemptomatik kadın hasta rutin sürveyansa geliyor. Son mamografisi 3 yıl önce normal raporlanmış. 2025 MEN1 kılavuzu 40 yaş ve üzeri kadınlarda meme taraması önerir. Marburg MEN1 tarama programındaki aralığa göre bu hastanın meme kanseri taraması için doğru yaklaşım hangisidir?",
       "secenekler": {
         "A": "50 yaşına kadar tarama gerekmez; genel popülasyon tarama programı yeterlidir.",
         "B": "Her yıl mamografi çekilmelidir; 2 yıllık aralık yetersizdir.",
@@ -87,18 +87,18 @@
         "E": "BRCA taşıyıcılarındaki gibi profilaktik bilateral mastektomi önerilmelidir."
       },
       "dogru": "D",
-      "aciklama_kisa": "EJE 2025 MEN1 Sürveyans Kılavuzu: 40 yaşından itibaren her 2 yılda bir mamografi. Dens meme veya ailesel öyküde bireysel risk değerlendirmesiyle ek görüntüleme eklenir. Yıllık mamografi kümülatif radyasyon yükü nedeniyle tercih edilmez.",
-      "aciklama_detay": "Kadın MEN1 taşıyıcılarında meme kanseri riski genel popülasyona kıyasla 2–3 kat artmıştır; tümörler daha erken yaşlarda ortaya çıkar. GTE (Goudet 2024) + Marburg protokolü ve EJE 2025 MEN1 Sürveyans Kılavuzu 40 yaşından itibaren her 2 yılda bir mamografiyi standart kabul eder. Dens meme veya kalıtsal öyküde bireysel risk analizine göre ultrasonografi veya MRG eklenir. Paylaşılan karar verme esastır.",
+      "aciklama_kisa": "2025 MEN1 kılavuzu 40 yaş ve üzeri kadınlarda meme taraması önerir; 2 yılda bir mamografi aralığı Marburg tarama programındandır. Dens meme veya ailesel öyküde bireysel risk değerlendirmesiyle ek görüntüleme eklenir.",
+      "aciklama_detay": "Kadın MEN1 taşıyıcılarında meme kanseri riski genel popülasyona kıyasla 2–3 kat artmıştır; tümörler daha erken yaşlarda ortaya çıkar. Fransız GTE kılavuzu (Goudet 2024) 40 yaşından itibaren mamografi önerir; 2025 MEN1 kılavuzu 40 yaş ve üzeri kadınlarda meme taramasını ekler, kılavuzun incelemesinde (Papalou ve Korbonits, EJE 2025) aralık belirtilmez. Marburg tarama programında aralık 2 yıldır; jinekolojik muayene yıllıktır (Manoharan 2024). Dens meme veya kalıtsal öyküde bireysel risk analizine göre ultrasonografi veya MRG eklenir. Paylaşılan karar verme esastır.",
       "secenekAciklamalari": {
         "A": "YANLIS — Tarama 40 yaşından başlar.",
-        "B": "YANLIS — Kümülatif radyasyon yükü nedeniyle yıllık mamografi tercih edilmez.",
+        "B": "YANLIS — Marburg programında yıllık olan jinekolojik muayenedir; mamografi 2 yılda birdir.",
         "C": "YANLIS — Mamografi kontrendike değildir; protokolden çıkarılmaz.",
         "D": "DOGRU — Her 2 yılda bir mamografi; gerektiğinde ek görüntüleme.",
         "E": "YANLIS — MEN1 riski BRCA riski düzeyinde değildir; profilaktik mastektomi önerilmez."
       },
       "etiketler": ["MEN1", "Meme Kanseri", "Mamografi", "EJE 2025", "Sürveyans"],
       "zorluk": "orta",
-      "kaynak": "Goudet P et al. GTE 2024; EJE MEN1 Surveillance Guidelines 2025"
+      "kaynak": "Manoharan J et al. Dtsch Arztebl Int 2024;121:527-533; Papalou O, Korbonits M. Eur J Endocrinol 2025;193(6):R71-R82; Goudet P et al. GTE 2024"
     },
     {
       "id": "s5",
