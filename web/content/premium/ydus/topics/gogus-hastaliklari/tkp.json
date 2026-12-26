@@ -89,6 +89,14 @@
       "metin": "Patogenez — Alveoler Disbiyozis: Sağlıklı alt solunum yolları steril değildir; Prevotella, Veillonella ve Streptococcus içeren bir mikrobiyoma mevcuttur. Pnömoni genellikle nazofarenks patojenlerin mikroaspirasyon → konak savunması yetersizliği + yüksek inokulum/virülans üçlüsüyle gelişir. İnfluenza epitel bariyerini bozarak 'immünolojik boş niş' yaratır → S. pneumoniae veya S. aureus sekonder süperenfeksiyonu. S. pneumoniae: kalın polisakkarit kapsül (fagositozu engeller) + pnömolizin toksini (doku hasarı)."
     },
     {
+      "tip": "sekil",
+      "src": "/images/gogus/tkp-patogenez.svg",
+      "en": 640,
+      "boy": 580,
+      "alt": "Mikroorganizma akciğere çoğunlukla orofaringeal sekresyonların mikroaspirasyonuyla ulaşır. Alveoler makrofaj ilk nöbetçidir; patojen kapsül ve toksinlerle kaçarsa (pnömokokta pnömolizin, kompleman inhibisyonu) nötrofiller çağrılır ve IL-1β, IL-18 gibi sitokinler salınır. Yanıt yerel kalırsa konsolidasyon ve klinik pnömoni gelişir; düzensiz ve sistemikleşirse sepsis, septik şok ve ARDS gelişir. Hastalık bu yüzden hem enfeksiyöz hem immünolojiktir: antibiyotik patojeni, kortikosteroid gibi tedaviler konak yanıtını hedefler.",
+      "aciklama": "Patogenez: giriş yolundan yerel ya da sistemik yanıta."
+    },
+    {
       "tip": "metin",
       "baslik": "Klinik Bulgular",
       "satirlar": [

@@ -186,6 +186,14 @@
       "metin": "Denosumab Rebound Kemik Kaybı ★: Denosumab bırakıldığında kemik döngüsü HIZLA aktive olur, KMY'de dramatik kayıp ve multipl 'rebound' vertebral kompresyon kırığı riski ortaya çıkar. Denosumab kesildiğinde MUHAKKAK bir bisfosfonat ile geçiş stratejisi ('exit strategy' — örn. zoledronik asit infüzyonu) planlanmalıdır. Bu, denosumabı diğer antirezorptiflerden ayıran KRİTİK bir güvenlik farkıdır."
     },
     {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/denosumab-birakinca-osteoklast-sekmesi.svg",
+      "en": 640,
+      "boy": 388,
+      "alt": "Denosumab bırakılınca osteoklastlar hızla döner ve omur kırıkları olur; son dozdan 6 ay sonra zoledronik asit verilir.",
+      "aciklama": "Denosumabı bırakmak frene basılı ayağı çekmek gibidir (şematik)."
+    },
+    {
       "tip": "tablo",
       "baslik": "Anabolik ve Çift Etkili Ajanlar",
       "kolonlar": [
@@ -210,6 +218,14 @@
           ]
         }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/osteosit-rankl-sklerostin-ilac-yerleri.svg",
+      "en": 640,
+      "boy": 484,
+      "alt": "Osteosit RANKL ile yıkımı artırır, sklerostinle yapımı frenler; denosumab ve romosozumab bu iki hedefi tutar.",
+      "aciklama": "Osteosit iki düğmeyi yönetir: RANKL ve sklerostin (şematik)."
     },
     {
       "tip": "bilgi_kutusu",

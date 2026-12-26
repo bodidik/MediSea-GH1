@@ -72,6 +72,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/gogus/koah-kucuk-havayolu-uc-mekanizma.svg",
+      "en": 640,
+      "boy": 340,
+      "alt": "Sağlıklı bronşiyolü alveol septumları açık tutar. Amfizemde bu çekme kaybolur ve lümen kapanır; inflamasyonda duvar kalınlaşır, mukus lümeni tıkar.",
+      "aciklama": "Küçük havayolu ekspiryumda neden kapanır? (şematik)."
+    },
+    {
       "tip": "tablo",
       "baslik": "Stabil KOAH'ta Mortaliteyi Azalttığı Gösterilen Yaklaşımlar",
       "kolonlar": [
@@ -292,10 +300,26 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/gogus/ventilator-ppeak-pplat-dp.svg",
+      "en": 640,
+      "boy": 418,
+      "alt": "Tepe basınç direnç ile alveoler basıncı birlikte gösterir; duraklatmada ölçülen plato alveoler basınçtır; plato eksi PEEP sürücü basınçtır.",
+      "aciklama": "Tepe, plato ve sürücü basınç aynı solukta (şematik)."
+    },
+    {
       "tip": "bilgi_kutusu",
       "tur": "uyari",
       "baslik": "Anestezide akut hipotansiyon ve oto-PEEP",
       "metin": "Ventilatör devresi geçici olarak **ayrılır**; hapsolan havanın boşalmasıyla venöz dönüş düzelir ve hemodinami toparlanır."
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/gogus/oto-peep-hemodinamik-cokus.svg",
+      "en": 640,
+      "boy": 326,
+      "alt": "Soluk istiflenmesi oto-PEEP yapar, venöz dönüş ve kan basıncı düşer. Devre ayrılınca düzelirse dinamik hiperinflasyon, düzelmezse tansiyon pnömotoraks düşünülür.",
+      "aciklama": "Oto-PEEP kan basıncını neden düşürür? (şematik)."
     }
   ]
 }

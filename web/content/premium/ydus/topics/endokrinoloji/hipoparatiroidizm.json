@@ -90,6 +90,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/hipomagnezemi-pth-iki-kusur.svg",
+      "en": 640,
+      "boy": 346,
+      "alt": "Magnezyum ağır düşükken paratiroidden PTH az salınır ve kemikle böbrek PTH’ye az yanıt verir; kalsiyum ancak magnezyum düzelince yükselir.",
+      "aciklama": "Magnezyum düşükse PTH hem az salınır hem az işler (şematik)."
+    },
+    {
       "tip": "bilgi_kutusu",
       "tur": "uyari",
       "metin": "ADH — Moleküler Mekanizma: CaSR'de aktive edici mutasyon → reseptör set-pointi aşağı kayar → düşük serum kalsiyum 'normal' olarak algılanır → PTH baskılanır → hipokalsemi. AYRICA böbrekte CaSR sürekli aktif → idrar kalsiyum atılımı YÜKSEK (hiperkalsiüri) → Ca/Kalsitriol tedavisi verilirse nefrokalsinozis + böbrek taşı."
@@ -155,6 +163,14 @@
           "metin": "**Semptomlar:** Parestezi (perioral + el/ayak parmakları), Chvostek bulgusu (yüz siniri vurma → yüz kasları kasılır), Trousseau bulgusu (manşon ile karpal spazm), tetani, laringospazm, nöbetler. Uzun dönemde katarakt, bazal ganglia kalsifikasyonu, nöropsikiyatrik bulgular."
         }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/hipokalsemi-sinir-esigi-qt.svg",
+      "en": 640,
+      "boy": 392,
+      "alt": "Düşük kalsiyumda uyarılma eşiği dinlenim düzeyine yaklaşır; aynı uyarı aksiyon potansiyeli başlatır. EKG’de QT uzar.",
+      "aciklama": "Kalsiyum düşünce küçük uyarı bile siniri ateşler (şematik)."
     },
     {
       "tip": "bilgi_kutusu",

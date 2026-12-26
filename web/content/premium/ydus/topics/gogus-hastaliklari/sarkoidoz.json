@@ -34,6 +34,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/gogus/sarkoidoz-granulom-kaskadi.svg",
+      "en": 640,
+      "boy": 495,
+      "alt": "Genetik olarak yatkın bireyde tanımlanamamış bir antijen (mikrobiyal, çevresel ya da mesleki partikül) alveoler makrofaj ve dendritik hücrelerce HLA sınıf II ile CD4 T hücresine sunulur. Th1 ve Th17.1 yanıtı baskınlaşır, regülatör T hücre baskılaması yetersiz kalır. IFN-γ, TNF-α, IL-12 ve IL-2 makrofajları epiteloid ve çok çekirdekli dev hücrelere dönüştürür ve nekrotizan olmayan granülom oluşur; makrofajlarda mTORC1 aktivasyonu granülom oluşumunu sürdürür. Üç son vardır: çoğu hastada granülom kendiliğinden çözülür; yaklaşık dörtte birinde akciğer hastalığı ilerler ve fibroza gidebilir; aktive makrofajlar parathormondan bağımsız 1-alfa-hidroksilaz ile kalsitriol üreterek hiperkalsiüri ve hiperkalsemiye yol açar.",
+      "aciklama": "İmmünopatogenez: antijen sunumundan granülomun üç olası sonuna."
+    },
+    {
       "tip": "tablo",
       "baslik": "Genetik Yatkınlık — HLA Spotları",
       "kolonlar": ["HLA Alleli", "İlişki", "Klinik Önemi"],
@@ -120,6 +128,14 @@
       "tip": "bilgi_kutusu",
       "tur": "uyari",
       "metin": "Kritik Nokta — Kalsiyum Mekanizması: Granülomdaki makrofajlar **otonom 1-alfa-hidroksilaz** aktivitesiyle 25-OH D vitaminini aktif forma (1,25-(OH)₂ D — Kalsitriol) aşırı dönüştürür. Karakteristik profil: **PTH↓, 25-OH D↓, 1,25-(OH)₂ D↑, Hiperkalsiüri (%40)** ve hiperkalsemi (%2–20). Nefrokalsinozis ve kronik böbrek yetmezliği yapabilir."
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/gogus/sarkoidoz-kalsitriol-dongusu.svg",
+      "en": 640,
+      "boy": 529,
+      "alt": "Granülomdaki aktive makrofajlar 25-hidroksi D vitaminini 1-alfa-hidroksilaz ile aktif kalsitriole çevirir. Böbrekteki enzimin aksine bu ekstrarenal enzim normal geri bildirim baskılanmasına yanıt vermez; bu, 1983’te sarkoidozlu hastaların alveoler makrofaj kültürlerinde gösterildi. Kalsitriol barsaktan kalsiyum emilimini artırır (hastaların yarısına kadar), önce hiperkalsiüri (yaklaşık yüzde 40), böbreğin atım kapasitesi aşılınca hiperkalsemi (yüzde 2 ila 20) gelişir; parathormon baskılanır. Sonuç nefrokalsinoz, böbrek taşı ve ağır hiperkalsemide akut böbrek hasarıdır. Glukokortikoid granülomatöz inflamasyonu baskılayarak, ketokonazol 1-alfa-hidroksilazı inhibe ederek döngüyü keser; D vitamini takviyesi döngüye yakıt ekler, tiazid hiperkalsemide kalsiyum tutar.",
+      "aciklama": "Kalsitriol döngüsü ve tedavinin kestiği yerler."
     },
     {
       "tip": "tablo",

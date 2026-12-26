@@ -108,6 +108,14 @@
       "metin": "Epitop Yayılması — Kritik Nokta: Yalnızca CysR domainine sınırlı yanıt = daha iyi prognoz, spontan remisyon olasılığı daha yüksek. CTLD1/CTLD7'ye yayılmış yanıt = kötü prognoz + tedavi direnci öngörücüsü. Antikor epitop profili, tedavi kararında (izlem vs. erken immünsüpresyon) giderek daha fazla kullanılmaktadır."
     },
     {
+      "tip": "sekil",
+      "src": "/images/nefroloji/membranoz-pla2r-epitop-yayilmasi.svg",
+      "en": 640,
+      "boy": 368,
+      "alt": "Başlangıçta antikor yalnız CysR bölgesine bağlanır; ilerledikçe CTLD bölgelerine de yayılır. Yayılma agresif seyir, düşük remisyon ve dirençle ilişkilidir.",
+      "aciklama": "Epitop yayılması: antikor yanıtı PLA2R boyunca genişler (şematik)."
+    },
+    {
       "tip": "metin",
       "baslik": "Kompleman Aktivasyon Mekanizması",
       "satirlar": [
@@ -115,6 +123,14 @@
           "metin": "Dolaşımdaki IgG4 alt tipi otoantikorlar fizyolojik olarak klasik kompleman yolağını (C1q üzerinden) aktive etme yeteneğinden YOKSUNDUR. Ancak primer MN hastalarında IgG4 moleküllerinin Fc bölgesindeki **anormal glikozilasyon (galaktoz eksikliği)** profili, immün komplekslerin doğrudan Mannoz Bağlayıcı Lektin (MBL) ile etkileşime girmesini sağlar — bu da **Lektin yolağı** üzerinden C5b-9 (membran atak kompleksi, MAC) hasarını tetikler."
         }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/nefroloji/membranoz-podosit-hasar-zinciri.svg",
+      "en": 640,
+      "boy": 388,
+      "alt": "IgG4 otoantikorları podosit tabanındaki antijene bağlanır, lektin yolağıyla kompleman etkinleşir, C5b-9 podosit iskeletini bozar ve ağır proteinüri gelişir.",
+      "aciklama": "Primer membranöz nefropatide podosit hasarı (şematik)."
     },
     {
       "tip": "bilgi_kutusu",

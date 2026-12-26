@@ -47,6 +47,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/enfeksiyon/kandidemi-iki-giris-kapisi-organlar.svg",
+      "en": 640,
+      "boy": 410,
+      "alt": "Maya kateterdeki biyofilmden ya da hasarlı bağırsak mukozasından kana geçer, sonra göz, kalp, böbrek, karaciğer-dalak ve eklemlere yerleşebilir.",
+      "aciklama": "Mantar kana iki kapıdan girer: kateter ve bağırsak (şematik)."
+    },
+    {
       "tip": "tablo",
       "baslik": "Majör Risk Faktörleri",
       "kolonlar": ["Grup", "Örnekler"],
@@ -129,6 +137,14 @@
         { "hucreler": ["Ekinokandinler", "Glukan sentazı kodlayan FKS1 (C. glabrata'da FKS1/FKS2) sıcak nokta (HS1, HS2) nokta mutasyonları (C. auris'te S639F/Y)"] },
         { "hucreler": ["Flusitozin", "FCY1, FCY2, FUR1 işlev kaybı; tek başına kullanımda direnç hızla gelişir"] }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/enfeksiyon/ekinokandin-glukan-sentaz-fks-direnci.svg",
+      "en": 640,
+      "boy": 384,
+      "alt": "İlaçsız duvar sağlamdır; ekinokandin glukan sentazı durdurunca duvar incelir ve hücre parçalanır; FKS mutasyonunda enzim çalışmayı sürdürür.",
+      "aciklama": "Duvarı ören enzim durur; FKS değişirse ilaç tutunamaz (şematik)."
     },
     {
       "tip": "tablo",

@@ -66,7 +66,13 @@ export type IcerikBlok =
    * `sayfa` kılavuzun BASILI sayfa numarası; `fark` uluslararası kılavuzdan
    * ayrılan ya da Türkiye koşullarına özgü (onay, bulunabilirlik, yerel norm) maddeyi işaretler.
    */
-  | { tip: 'temd'; konu?: string; kaynak: string; maddeler: TemdMadde[]; notlar?: string[] };
+  | { tip: 'temd'; konu?: string; kaynak: string; maddeler: TemdMadde[]; notlar?: string[] }
+  /**
+   * Açık sayfalardaki mekanizma şemaları — SVG KOPYALANMAZ, aynı dosyaya bağlanır.
+   * `baslik` bilerek yok (temd ile aynı gerekçe): şekil İçindekiler'e girmez.
+   * `en`/`boy` SVG'nin viewBox'ı; yüklenirken sayfa zıplamasın diye.
+   */
+  | { tip: 'sekil'; src: string; en: number; boy: number; alt: string; aciklama: string };
 
 export type TemdMadde = { metin: string; sayfa?: string; kanit?: string; fark?: boolean };
 
@@ -394,6 +400,21 @@ function TemdKutusu({ blok }: { blok: Extract<IcerikBlok, { tip: 'temd' }> }) {
   );
 }
 
+function SekilBlok({ blok }: { blok: Extract<IcerikBlok, { tip: 'sekil' }> }) {
+  return (
+    <figure style={{ margin: '0.25rem 0 1.5rem', maxWidth: '36rem' }}>
+      <a href={blok.src} target="_blank" rel="noopener" style={{ display: 'block' }}>
+        {/* eslint-disable-next-line @next/next/no-img-element -- statik SVG, optimizasyon gerekmez */}
+        <img src={blok.src} width={blok.en} height={blok.boy} alt={blok.alt} loading="lazy"
+          style={{ display: 'block', width: '100%', height: 'auto', borderRadius: '8px', border: '0.5px solid #b8cfe8', background: '#fff' }} />
+      </a>
+      <figcaption style={{ fontSize: '14px', lineHeight: 1.5, color: '#4a5a6a', marginTop: '0.4rem' }}>
+        {blok.aciklama} Büyütmek için şekle dokunun.
+      </figcaption>
+    </figure>
+  );
+}
+
 /**
  * Bölüm başlıkları ve KARARLI kimlikleri — içindekiler ile render AYNI
  * kaynaktan besleniyor.
@@ -428,6 +449,7 @@ export default function IcerikRenderer({ bloklar }: { bloklar: IcerikBlok[] }) {
         if (blok.tip === 'tablo')        return <TabloBlok key={i} blok={blok} id={id} />;
         if (blok.tip === 'bilgi_kutusu') return <BilgiKutusu key={i} blok={blok} id={id} />;
         if (blok.tip === 'temd')         return <TemdKutusu key={i} blok={blok} />;
+        if (blok.tip === 'sekil')        return <SekilBlok key={i} blok={blok} />;
         return null;
       })}
     </>

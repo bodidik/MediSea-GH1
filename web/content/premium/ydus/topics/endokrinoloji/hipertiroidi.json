@@ -165,6 +165,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/hipertiroidi-neden-haritasi.svg",
+      "en": 640,
+      "boy": 400,
+      "alt": "Artmış yapım: Graves'te uyarıcı antikor, toksik nodülde TSH reseptöründe somatik aktive edici mutasyon, trofoblastik hastalıkta hCG, TSH adenomunda fazla TSH; radyoiyot tutulumu artmış ya da normal, antitiroid ilaç etkili. Yapım yok: tiroiditte folikül yıkımı ya da bez dışı hormon; radyoiyot tutulumu düşük, antitiroid ilaç işe yaramaz.",
+      "aciklama": "Tirotoksikozun nedenleri mekanizmaya göre: bez hormon yapıyor mu? (şematik)."
+    },
+    {
       "tip": "metin",
       "baslik": "Patofizyoloji ve Sistemik Organ Etkileri",
       "satirlar": [
@@ -496,6 +504,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/ait-iki-mekanizma.svg",
+      "en": 640,
+      "boy": 660,
+      "alt": "Amiodaronun ağırlığının yüzde 37'si iyottur; 200 mg'lık tablette 75 mg iyot vardır. Yağda birikir ve etkisi aylarca sürer; kalpte T4'ün T3'e dönüşümünü engeller. Tip 1'de iyot yükü otonom nodül ya da gizli Graves zemininde yeni hormon sentezini artırır (Jod-Basedow); Doppler'de vaskülarite artmıştır, başlangıç erkendir (ortanca 3,5 ay). Tip 2'de amiodaron ve metabolitleri foliküler hücreye doğrudan toksiktir; folikül yıkılır, depolanmış hormon dolaşıma sızar, yeni sentez yoktur; Doppler'de vaskülarite azalmıştır, başlangıç geçtir (ortanca 30 ay) ; 200 hastalık bir seride 38 hastada tirotoksikoz ilaç kesildikten ortalama 5,5 ay sonra başlamış, bunların 36'sı tip 2 çıkmıştır. Tedavi hedefi tip 1'de sentezi durdurmak (metimazol, gerekirse tiroidin iyot alımını azaltan perklorat), tip 2'de inflamasyonu söndürmektir (oral glukokortikoid). Mikst formda iki mekanizma birliktedir.",
+      "aciklama": "Tip 1 (iyot yükü) ve tip 2 (yıkıcı tiroidit) mekanizmaları, ipuçları ve tedavi hedefleri."
+    },
+    {
       "tip": "temd",
       "konu": "Amiodarona bağlı tirotoksikoz",
       "kaynak": "TEMD Tiroid Hastalıkları Tanı ve Tedavi Kılavuzu 2025",
@@ -721,6 +737,14 @@
           "metin": "Aşırı doz inorganik iyot, depolanmış hormonların salınımını hızla inhibe eder ve geçici olarak hormon sentezini durdurur (akut Wolff-Chaikoff etkisi)."
         }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/hipertiroidi-ilac-etki-yerleri.svg",
+      "en": 640,
+      "boy": 460,
+      "alt": "Tiroid hücresinde iyot organifikasyonu ve iyodotirozin birleşmesini metimazol ve PTU engeller; inorganik iyot salgıyı ve kanlanmayı azaltır; RAI doku nekrozu yapar. Dokuda T4'ten T3'e dönüşümü PTU, yüksek doz propranolol ve glukokortikoid azaltır. Beta bloker hedef dokudaki belirtileri azaltır.",
+      "aciklama": "Tiroid hormonunun yapım-salgı-dönüşüm zinciri ve tirotoksikoz ilaçlarının etki yerleri (şematik)."
     },
     {
       "tip": "temd",

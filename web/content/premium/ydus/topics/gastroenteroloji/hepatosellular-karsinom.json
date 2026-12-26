@@ -136,6 +136,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/onkoloji/hcc-cok-basamakli-karsinogenez.svg",
+      "en": 640,
+      "boy": 664,
+      "alt": "Sirotik karaciğerde hasar, nekroz ve rejenerasyon döngüsü somatik değişiklikleri biriktirir. Rejeneratif nodül ve düşük dereceli displastik nodülde retikülin çatısı ve portal alanlar korunur; düşük dereceli nodülün HCC ile güçlü ilişkisi gösterilmemiştir. Yüksek dereceli displastik nodül sirozda yüzde 11–40 sıklıkta görülür, çoğu 0,5–1,5 cm'dir, hücre plakaları kalınlaşır, retikülin odak olarak kaybolur ve eşleşmemiş arterler belirmeye başlar. Erken HCC 2 cm ve altında, kapsülsüzdür; ayırt edici özelliği stromal invazyondur ve tümör arterleri henüz yetersiz olduğundan sıklıkla hipovaskülerdir. İlerlemiş HCC kapsüllüdür, portal alanlar kaybolmuştur, mikrovasküler invazyon ve yaygın sinüzoidal kapillarizasyon (CD34) vardır ve kanlanma yüzde 90–100 arteriyeldir. TERT promotör mutasyonu yüzde 40–65 ile en sık ve en erken değişikliktir; TP53 (yüzde 25–40) ile CTNNB1 (yaklaşık yüzde 25) birbirini dışlar.",
+      "aciklama": "Çok basamaklı hepatokarsinogenez: nodülden ilerlemiş HCC'ye (şematik)."
+    },
+    {
       "tip": "tablo",
       "baslik": "Histolojik Alt Tipler ve İmmünohistokimya",
       "kolonlar": [
@@ -232,6 +240,14 @@
           "metin": "**LI-RADS (Liver Imaging Reporting and Data System):** Amerikan Radyoloji Koleji standardı. **LI-RADS 5 = kesin HCC**, biyopsi GEREKTİRMEZ. Atipik durumlarda (LR-M = muhtemelen malign, veya küçük LR-4 lezyonları) doku tanısı için biyopsi tercih edilebilir."
         }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/onkoloji/hcc-cift-kanlanma-aphe-washout.svg",
+      "en": 640,
+      "boy": 600,
+      "alt": "Normal karaciğer kanının yüzde 70–80'ini portal venden, yüzde 20–30'unu hepatik arterden alır; portal ven oksijenin yaklaşık yarısını taşır. HCC'de eşli portal alanlar kaybolur, eşleşmemiş tümör arterleri gelişir ve tümör kanlanması yüzde 90–100 arteriyel olur. Dinamik BT ya da MRG'de geç arteriyel fazda kontrast tümöre arterden ulaşır, parankim henüz portal kontrast almadığı için tümör parlak görünür (APHE). Portal venöz ve gecikmiş fazda parankim portal venden kontrast alarak pik yapar; tümörde portal kanlanma olmadığı ve anormal kapiller yatak kontrastı hızla temizlediği için tümör çevresine göre koyu kalır (washout). Gecikmiş fazda çevresel kapsül kontrastlanabilir.",
+      "aciklama": "Çift kanlanma değişimi ve dinamik fazlarda APHE ile washout (şematik)."
     },
     {
       "tip": "tablo",
@@ -374,6 +390,14 @@
           ]
         }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/onkoloji/hcc-immunoterapi-mekanizma.svg",
+      "en": 640,
+      "boy": 640,
+      "alt": "Lenf düğümünde T hücresinin uyarılması (priming) CTLA-4 ile frenlenir; anti-CTLA-4 antikorları (tremelimumab tek doz 300 mg, ipilimumab) bu freni kaldırarak priming'i artırır. Tümörde tümör hücresinin PD-L1'i T hücresinin PD-1'ine bağlanarak T hücresini susturur; anti-PD-L1 (atezolizumab, durvalumab) ya da anti-PD-1 (nivolumab, camrelizumab) bu bağlanmayı keser ve T hücresi tümörü öldürür. VEGF anjiyogenezi ve immün baskılayıcı mikroçevreyi sürdürür; bevacizumab VEGF'i bağlar, rivoceranib VEGFR2'yi bloke eder. Birinci basamak kombinasyonlar: atezolizumab + bevacizumab (IMbrave150, OS 19,2 ve 13,4 ay, HR 0,66), tremelimumab + durvalumab (HIMALAYA, HR 0,76), nivolumab + ipilimumab (CheckMate 9DW, HR 0,79), camrelizumab + rivoceranib (CARES-310, HR 0,64). Bevacizumab kanama riski nedeniyle son 6 ayda endoskopiyle varis taraması gerekir.",
+      "aciklama": "İmmünoterapi ve anti-VEGF tedavinin mekanizması (şematik)."
     },
     {
       "tip": "bilgi_kutusu",
