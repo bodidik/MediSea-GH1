@@ -1512,6 +1512,13 @@
         "kaynak": "kavram"
       }
     ],
+    "kardiyoloji/aprocitentan-kombinasyon-stratejileri": [
+      {
+        "slug": "egfr",
+        "name": "eGFR (CKD-EPI 2021)",
+        "eslesen": "eGFR"
+      }
+    ],
     "kardiyoloji/aritmiler-af-vt-vf": [
       {
         "slug": "chads-vasc",
@@ -5385,13 +5392,13 @@
         "eslesen": "eGFR (CKD-EPI 2021)"
       },
       {
-        "yol": "endokrinoloji/erkek-osteoporozu-ana-sayfa",
-        "baslik": "Erkek Osteoporozu",
+        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
+        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
         "eslesen": "eGFR"
       },
       {
-        "yol": "kardiyoloji/akut-kalp-yetersizligi-tani",
-        "baslik": "Akut Dekompanse Kalp Yetersizliğinde Tanı: Muayene, Biyobelirteç ve Görüntüleme",
+        "yol": "endokrinoloji/erkek-osteoporozu-ana-sayfa",
+        "baslik": "Erkek Osteoporozu",
         "eslesen": "eGFR"
       },
       {
@@ -9535,9 +9542,9 @@
   "olcum": {
     "konu": 499,
     "arac": 281,
-    "araciOlanKonu": 365,
+    "araciOlanKonu": 366,
     "konusuOlanArac": 181,
-    "bag": 799,
+    "bag": 800,
     "kavramBag": 613
   }
 }

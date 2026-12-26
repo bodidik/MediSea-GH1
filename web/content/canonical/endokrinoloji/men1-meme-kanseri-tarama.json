@@ -1,6 +1,20 @@
 {
   "title": "MEN1'de Meme Kanseri Riski ve Tarama Protokolü",
   "meta": {
+    "kaynaklar": [
+      {
+        "ad": "Dreijerink KM, Mulder KW, Winkler GS, et al. Menin links estrogen receptor activation to histone H3K4 trimethylation. Cancer Res 2006;66(9):4929–4935",
+        "yil": 2006,
+        "url": "https://doi.org/10.1158/0008-5472.CAN-05-4461",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dreijerink KMA, Groner AC, Vos ESM, et al. Enhancer-Mediated Oncogenic Function of the Menin Tumor Suppressor in Breast Cancer. Cell Rep 2017;18(10):2359–2372",
+        "yil": 2017,
+        "url": "https://doi.org/10.1016/j.celrep.2017.02.025",
+        "tur": "makale"
+      }
+    ],
     "kaynakca": "men1",
     "updatedAt": "26 Ara 2026",
     "tags": ["Endokrinoloji", "MEN1", "Meme Kanseri", "Tarama", "Sürveyans", "GTE", "Brandi 2025"],
@@ -14,7 +28,7 @@
     },
     {
       "heading": "Patofizyoloji: Menin Proteini ve Östrojen Yolakları",
-      "html": "<p>Meme kanserinin MEN1 tümör spektrumunun biyolojik olarak doğrudan bir parçası olup olmadığı tam netleşmemiştir. Ancak iki mekanizma öne çıkmaktadır:</p><ul class=\"mb-4\"><li><strong>Menin Proteinin Tümör Baskılayıcı Rolü:</strong> Menin, meme dokusunda tümör supresör işlevi görmekte; MEN11 mutasyonlarında bu işlevin kaybı meme epitelinin malign dönüşümüne zemin hazırlayabilmektedir.</li><li><strong>Östrojen Reseptör Yolakları ile Etkileşim:</strong> Menin'in östrojen reseptörü sinyalizasyonunu düzenleyen histon modifikasyon kompleksleriyle etkileşimi, bu artmış riskin arkasındaki olası moleküler mekanizmalar arasında sayılmaktadır.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/men1-meme-iki-darbe-menin-er.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/men1-meme-iki-darbe-menin-er.svg\" width=\"640\" height=\"474\" loading=\"lazy\" alt=\"Doğuştan bozuk MEN1 kopyasına memede ikinci kayıp eklenince menin yapılamaz ve bölünme freni kalkar; östrojen reseptörüyle ilişkisi hücre tipine göre değişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Menin kaybı memede: iki darbe ve östrojen yolu (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
+      "html": "<p>Meme kanserinin MEN1 tümör spektrumunun biyolojik olarak doğrudan bir parçası olup olmadığı tam netleşmemiştir. Ancak iki mekanizma öne çıkmaktadır:</p><ul class=\"mb-4\"><li><strong>Menin Proteinin Tümör Baskılayıcı Rolü:</strong> Normal meme hücresinde menin çoğalmayı frenler (Dreijerink 2017). MEN1 mutasyonlarında bu frenin kaybı meme epitelinin malign dönüşümüne zemin hazırlayabilir.</li><li><strong>Östrojen Reseptör Yolakları ile Etkileşim:</strong> Menin, östrojen reseptörü ER-α'nın baskılayıcısı değil koaktivatörüdür: histon metiltransferaz kompleksleriyle birlikte östrojen hedef genini açar (Dreijerink 2006). ER+ meme kanseri hücresinde çoğalma programını destekler (Dreijerink 2017). Bu yüzden artmış risk yalnız östrojen freninin kalkmasıyla açıklanamaz; mekanizma tam bilinmemektedir.</li></ul><figure class=\"my-6\"><a href=\"/images/endokrinoloji/men1-meme-iki-darbe-menin-er.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/men1-meme-iki-darbe-menin-er.svg\" width=\"640\" height=\"474\" loading=\"lazy\" alt=\"Doğuştan bozuk MEN1 kopyasına memede ikinci kayıp eklenince menin yapılamaz ve bölünme freni kalkar; östrojen reseptörüyle ilişkisi hücre tipine göre değişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Menin kaybı memede: iki darbe ve östrojen yolu (şematik). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "Kılavuzlardaki Paradigma Değişimi",
