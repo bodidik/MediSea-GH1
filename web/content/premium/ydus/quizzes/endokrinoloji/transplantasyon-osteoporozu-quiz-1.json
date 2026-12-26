@@ -36,23 +36,23 @@
     },
     {
       "id": "s2",
-      "metin": "Akciğer nakli planlanan bir hastada, bisfosfonat profilaksisinin zamanlaması ile ilgili hangi ifade DOĞRUDUR (diğer solid organ nakillerinden farkı nedir)?",
+      "metin": "Akciğer nakli planlanan bir hastada bisfosfonat profilaksisinin zamanlaması için hangi ifade DOĞRUDUR?",
       "secenekler": {
-        "A": "Akciğer nakli, diğer solid organ nakillerine kıyasla çok daha ağır ve dramatik kemik kaybı sergilediğinden, uluslararası kılavuzlar bu hasta grubunda profilaktik zoledronik asidin TRANSPLANTASYON GERÇEKLEŞMEDEN HEMEN ÖNCE (veya nakil civarında) başlanmasını önerir — diğer solid organ nakillerinde ise böbrek fonksiyonları stabilize olur olmaz (tipik olarak ilk ay içinde) başlanır.",
-        "B": "Akciğer naklinde bisfosfonat profilaksisi diğer organlardan DAHA GEÇ (nakil sonrası 6. ay) başlatılır çünkü akciğer dokusu daha az etkilenir.",
-        "C": "Tüm solid organ nakillerinde bisfosfonat profilaksisi tam olarak aynı zamanlamada, nakilden 1 yıl sonra başlar.",
-        "D": "Akciğer naklinde bisfosfonat profilaksisi hiçbir zaman önerilmez, kontrendikedir.",
-        "E": "Akciğer nakli hastalarında iskelet etkilenimi diğer solid organ nakillerinden daha hafiftir."
+        "A": "Kemik kaybı öteki organ nakillerinden daha belirgin olduğu için nakil öncesinde profilaktik zoledronik asit kullanılabilir (TEMD 2025); bu kesin bir öneri değildir. Öteki organlarda bisfosfonata genellikle böbrek işlevi oturunca, ilk ay içinde başlanır.",
+        "B": "Akciğer nakli kemiği daha az etkilediği için profilaksi nakilden 6 ay sonraya bırakılır.",
+        "C": "Bütün solid organ nakillerinde profilaksi nakilden 1 yıl sonra başlar.",
+        "D": "Akciğer naklinde bisfosfonat profilaksisi kontrendikedir.",
+        "E": "Akciğer naklinde kemik kaybı öteki solid organ nakillerinden daha hafiftir; profilaksi gerekmez."
       },
       "dogru": "A",
-      "aciklama_kisa": "Akciğer nakli, diğer solid organ nakillerinden çok daha ağır kemik kaybı sergiler; bu nedenle profilaktik zoledronik asit nakil gerçekleşmeden hemen önce (veya nakil civarında) başlanır — diğer organlarda ise böbrek fonksiyonları stabilize olur olmaz (ilk ay içinde) başlanır.",
-      "aciklama_detay": "Bu bilgi, kanonik metinde özellikle vurgulanan bir istisna kuralıdır.\n\nStandart Zamanlama (Çoğu Solid Organ Nakli): Böbrek fonksiyonları nakil sonrasında STABİLİZE OLUR OLMAZ (tipik olarak POST-OP İLK AY içerisinde) bisfosfonat tedavisine başlanmalıdır.\n\n⚠️ Akciğer Naklinde Profilaksi İstisnası: Solid organ nakillerinde bisfosfonat tedavisine GENEL KURAL OLARAK nakil sonrası böbrek fonksiyonları stabilize olunca (ilk 1 ay içinde) başlanır. ANCAK Akciğer Nakli (Lung Transplantation) BU KURALIN İSTİSNASIDIR. Akciğer nakli alıcılarında kortikosteroide bağlı iskelet yıkımı DİĞER ORGANLARA KIYASLA ÇOK DAHA DRAMATİK VE HIZLI seyrettiğinden, uluslararası kılavuzlar bisfosfonat (Zoledronik Asit) profilaksisinin TRANSPLANTASYON GERÇEKLEŞMEDEN HEMEN ÖNCE veya NAKİL ANINDA başlanmasını ABSOLUT OLARAK DİKTE EDER.\n\nBu istisnanın klinik gerekçesi, akciğer nakli hastalarının genellikle nakil öncesi kronik hastalıkları (KOAH, pulmoner fibrozis gibi) nedeniyle zaten daha sedanter, daha uzun süreli sistemik glukokortikoid kullanımına maruz kalmış ve genel olarak daha kırılgan bir iskelet profiline sahip olmalarıdır — bu, nakil sonrası eklenen agresif immünsüpresif rejimin (yüksek doz glukokortikoid + kalsinörin inhibitörü) etkisiyle birleştiğinde, akciğer naklini iskelet açısından EN YÜKSEK RİSKLİ solid organ nakli kategorisi haline getirir.\n\nBu bilgi ayrıca kanonik metinde bisfosfonat seçimi bağlamında da tekrarlanır: '🫁 Akciğer Nakli İstisnası: Akciğer nakli sonrasında iskelet sistemi, diğer tüm solid organ nakillerine kıyasla çok daha ağır etkilendiğinden ve dramatik düzeyde kemik kaybı sergilediğinden, uluslararası kılavuzlar bu hasta grubunda nakil öncesinde (veya nakil civarında) dahi doğrudan profilaktik zoledronik asit kullanılmasını absolut olarak önermektedir.'\n\nBu 'genel kural vs. istisna' yapısı (diğer organlarda post-op 1 ay bekleme, akciğerde pre-op/peri-op başlama), tipik bir istisna kuralıdır ve klinisyenin akciğer nakli olgularını diğer solid organ nakillerinden AYRI bir zamanlama protokolüyle değerlendirmesi gerektiğini vurgular.",
+      "aciklama_kisa": "Akciğer naklinde kemik kaybı daha belirgindir. TEMD 2025 bu yüzden nakil öncesinde profilaktik zoledronik asit kullanılabileceğini yazar; bu kesin bir öneri değildir. Genel kural, böbrek işlevi oturunca, çoğunlukla ilk ay içinde başlamaktır.",
+      "aciklama_detay": "Genel zamanlama: Kemik kaybı ve kırık riski nakilden sonraki ilk aylarda en yüksektir. Bisfosfonata böbrek işlevi oturunca, genellikle nakilden sonraki ilk ay içinde başlanır (UpToDate).\n\nAkciğer nakli: TEMD 2025, kemik kaybı öteki organ nakillerine göre daha belirgin olduğu için nakil öncesinde profilaktik zoledronik asit KULLANILABİLECEĞİNİ yazar.\n\nKanıtın gücü: Dayanak 60 hastalık geriye dönük bir seridir. Nakilden önceki ya da sonraki 6 ay içinde zoledronik asit alanlarda omurga KMY’si ortanca %8,1 artmış, bu sürede almayanlarda %1,2 azalmıştır (Ng 2021). Yazarlar üzerinde uzlaşılmış bir protokol olmadığını belirtir.\n\nKaynaklar arası fark: UpToDate akciğer naklinde de bisfosfonata nakilden sonra, böbrek işlevi oturunca başlar. TEMD nakil öncesini de seçenek sayar. Tercih sizin.",
       "secenekAciklamalari": {
-        "A": "DOĞRU — Akciğer nakli en ağır kemik kaybını sergiler; profilaktik zoledronik asit nakil öncesinde/civarında başlanır, diğer organlarda ise böbrek fonksiyonları stabilize olunca (ilk ay) başlanır.",
-        "B": "YANLIŞ — Kanonik metin tam tersini belirtir: akciğer nakli iskeleti DAHA AZ değil ÇOK DAHA AĞIR etkiler ve profilaksi DAHA GEÇ değil DAHA ERKEN (nakil öncesi/civarı) başlar.",
-        "C": "YANLIŞ — Kanonik metin standart zamanlamayı 'post-op ilk ay içinde' olarak tanımlar (1 yıl değil) ve akciğer naklinde bu bile daha erkene (nakil öncesi/civarı) çekilir; tüm organlarda aynı zamanlama olduğu iddiası yanlıştır.",
-        "D": "YANLIŞ — Kanonik metin akciğer naklinde profilaktik zoledronik asit kullanımını 'absolut olarak önermektedir' der; kontrendike olduğu iddiası doğrudan yanlıştır.",
-        "E": "YANLIŞ — Kanonik metin akciğer naklinde iskelet etkileniminin diğer solid organ nakillerine kıyasla ÇOK DAHA AĞIR olduğunu açıkça belirtir; 'daha hafif' iddiası tam tersini söylemektedir."
+        "A": "DOĞRU — TEMD 2025 nakil öncesi zoledronik asidi seçenek olarak yazar (“kullanılabilir”). Öteki organlarda böbrek işlevinin oturması beklenir.",
+        "B": "YANLIŞ — Akciğer naklinde kemik kaybı daha belirgindir. Kayıp ilk aylarda en hızlı olduğu için 6 ay beklemek hastayı korumasız bırakır.",
+        "C": "YANLIŞ — En hızlı kayıp ilk 3–6 aydadır. Bisfosfonata genellikle ilk ay içinde başlanır.",
+        "D": "YANLIŞ — Akciğer nakli bisfosfonat için kontrendikasyon değildir. Karar böbrek işlevine ve kalsiyum düzeyine göre verilir.",
+        "E": "YANLIŞ — TEMD 2025’e göre kemik kaybı akciğer naklinde öteki organlardan daha belirgindir."
       },
       "etiketler": [
         "endokrinoloji",
@@ -62,7 +62,7 @@
         "profilaksi zamanlaması"
       ],
       "zorluk": "zor",
-      "kaynak": "MediSea Kanonik İçerik — Endokrinoloji / Transplantasyon Sonrası Osteoporoz"
+      "kaynak": "TEMD Osteoporoz ve Metabolik Kemik Hastalıkları Kılavuzu 2025, Bölüm 9; Ng E ve ark. J Clin Densitom 2021;24:581–590; Shane E, Rosen HN. UpToDate (29 Oca 2025)"
     },
     {
       "id": "s3",
@@ -97,23 +97,23 @@
     },
     {
       "id": "s4",
-      "metin": "Bisfosfonat kullanımının kontrendike olduğu (GFR<30-35 mL/dk) bir kalp nakli hastasında, vertebral kompresyon kırıklarını azaltmak için kanıtlanmış olan ancak dar terapötik indeksi nedeniyle yakın takip gerektiren alternatif ajan hangisidir?",
+      "metin": "Bisfosfonatın kontrendike olduğu (GFR <30–35 mL/dk) bir kalp nakli hastasında, kalça kemik kaybını azalttığı gösterilen ancak kalsiyum izlemi gerektiren seçenek hangisidir?",
       "secenekler": {
         "A": "Bu senaryoda testosteron replasmanı (cinsiyetten bağımsız olarak tüm hastalara) birinci basamak tercih edilen ajandır.",
-        "B": "Kalsitriol (aktif D vitamini, örn. 0.5 mcg/gün) — kalsiyum takviyesiyle kombine edildiğinde, özellikle kalp nakli sonrasında vertebral kompresyon kırık oranlarını anlamlı azaltır; ancak dar terapötik indeksi nedeniyle serum/idrar kalsiyum takibi ile nefrolitiazis/hiperkalsemi riskine karşı yakın izlem gerektirir.",
-        "C": "Standart doz D3 vitamini (kolekalsiferol) tek başına, kalsitriol ile eşdeğer bir kırık azaltıcı etkinliğe sahiptir ve yakın izlem gerektirmez.",
+        "B": "Kalsitriol (örn. 0,5 mcg/gün): kalp naklinden sonra kalça kemik kaybını azaltır. Hiperkalsiüri ve hiperkalsemi yapabildiği için serum ve idrar kalsiyumu izlenir.",
+        "C": "Standart doz D3 vitamini (kolekalsiferol) tek başına kalsitriolle eşdeğerdir ve izlem gerektirmez.",
         "D": "Bu senaryoda hiçbir alternatif ajan yoktur, hasta tedavisiz izlenmelidir.",
-        "E": "Kalsitriol geniş bir terapötik indekse sahiptir, hiçbir laboratuvar takibi gerektirmez."
+        "E": "Kalsitriol hiperkalsemi yapmaz; laboratuvar izlemi gerektirmez."
       },
       "dogru": "B",
-      "aciklama_kisa": "Kalsitriol (0.5 mcg/gün), kalsiyumla kombine edildiğinde özellikle kalp nakli sonrası vertebral kompresyon kırıklarını anlamlı azaltır; ancak dar terapötik indeksi nedeniyle nefrolitiazis/hiperkalsemi riskine karşı yakın serum/idrar kalsiyum takibi gerektirir.",
-      "aciklama_detay": "Alternatif Terapiler ve Spesifik Klinik Senaryolar: Bisfosfonat grubu ilaçların ABSOLUT KONTRENDİKE olduğu (GFR<30-35 mL/dk) veya hastalar tarafından tolere edilemediği durumlarda ALTERNATİF metabolik yolaklar optimize edilmelidir:\n\nKalsitriol (Aktif D Vitamini): Kalsiyum takviyesiyle KOMBİNE edilerek uygulanan kalsitriol protokolünün (örn. günde 0.5 mcg), kemik kaybını YAVAŞLATTIĞI ve ÖZELLİKLE KALP TRANSPLANTASYONU SONRASINDA gelişen vertebral kompresyon kırık oranlarını ANLAMLI ÖLÇÜDE AZALTTIĞI gösterilmiştir.\n\n* Kısıtlılık: Bu yaklaşım DÜZENLİ SERUM/İDRAR KALSİYUM TAKİBİ gerektirdiğinden, NEFROLİTİAZİS, HİPERKALSİYÜRİ ve HİPERKALSEMİ gelişimi açısından DAHA ZAHMETLİDİR.\n\nKalsitriolün (kalsitriol = 1,25-dihidroksivitamin D3, D vitamininin AKTİF/hormonal formu) standart D3 vitamini (kolekalsiferol — inaktif, karaciğer/böbrekte iki basamaklı hidroksilasyon gerektiren prekürsör form) ile ÖNEMLİ bir farkı vardır: kalsitriol doğrudan aktif hormondur ve bağırsaktan kalsiyum emilimini çok daha GÜÇLÜ ve HIZLI şekilde artırır — bu güçlü etki, hem terapötik yararı (kemik koruması) hem de riski (hiperkalsemi, hiperkalsiüri, nefrolitiazis) beraberinde getirir. Bu nedenle kalsitriol 'DAR TERAPÖTİK İNDEKSE' sahiptir, standart D3 vitamininin (geniş güvenlik marjına sahip, rutin kullanımda yakın laboratuvar takibi gerektirmeyen) aksine.\n\nKlinik Spot Bilgi Özeti — Kalp Nakli Sonrası Kalsitriolün Yeri ve Klinik Takip Kısıtlılığı: 'Bisfosfonat kullanılamayan durumlarda kalsiyuma eklenen aktif D vitamini (Kalsitriol, 0.5 mcg/gün), özellikle kalp nakli hastalarında vertebral kompresyon kırıklarını azaltmada klinik olarak kanıtlanmıştır. Ancak bu ajanın DAR TERAPÖTİK İNDEKSİ nedeniyle tedavi altındaki hastaların 24 SAATLİK İDRAR KALSİYUMU ve SERUM KALSİYUM düzeyleri, NEFROKALSİNOZİS ve CİDDİ HİPERKALSEMİ riskine karşı YAKIN TAKİP EDİLMELİDİR.'\n\nBu vakada hasta (GFR<30-35 mL/dk, bisfosfonat kontrendike, kalp nakli sonrası) tam olarak kalsitriolün endike olduğu klinik senaryoyu temsil eder — ancak klinisyen, bu tedaviyi başlarken 'ücretsiz' bir alternatif olmadığını, kendine özgü ciddi bir izlem yükü (yakın kalsiyum takibi) getirdiğini bilmelidir.\n\nDiğer alternatifler (HRT, denosumab) de bu bölümde tanımlanmıştır ancak spesifik olarak 'kalp nakli sonrası vertebral kırık azaltma' kanıtı kalsitriole aittir; testosteron replasmanı ise cinsiyet-spesifik bir tedavidir (yalnızca hipogonadal erkeklerde), 'tüm hastalara cinsiyetten bağımsız' uygulanmaz.",
+      "aciklama_kisa": "Kalsitriol (0,5 mcg/gün) kalp naklinden sonra kalça kemik kaybını tedavisiz karşılaştırma grubuna göre azaltmıştır. Vertebra kırığında anlamlı fark gösterilememiştir. Hiperkalsiüri sık olduğundan kalsiyum izlemi gerekir (Shane 2004).",
+      "aciklama_detay": "Kalp naklinden sonraki ilk yılda 149 hasta alendronat (10 mg/gün) ya da kalsitriol (0,5 mcg/gün) almış, sonuçlar tedavi almayan 27 kişilik bir grupla karşılaştırılmıştır (Shane 2004).\n\nKalça (femur boynu) KMY’si: alendronatla %1,7, kalsitriolle %2,1, tedavisiz grupta %6,2 azalmıştır. İki ilaç da kalçayı tedavisiz gruba göre korumuştur.\n\nOmurga KMY’si: alendronatla %0,7, kalsitriolle %1,6, tedavisiz grupta %3,2 azalmıştır. Tedavisiz gruba göre fark yalnız alendronatta anlamlıdır.\n\nVertebra kırığı: kalsitriolde %3,6, alendronatta %6,8, tedavisiz grupta %13,6. Fark istatistiksel olarak anlamlı DEĞİLDİR; bu çalışma kalsitriolün kırığı azalttığını göstermez. İki D vitamini analoğu çalışmasını da içeren bir meta-analizde ise solid organ naklinden sonra kırığı olan hasta sayısı azalmıştır; olay sayısı azdır (Stein 2011, UpToDate aktarımı).\n\nGüvenlik: hiperkalsiüri kalsitriolde %27, alendronatta %7’dir. Bu nedenle serum ve idrar kalsiyumu izlenir.\n\nBisfosfonat verilemeyen hastada denosumab da düşünülebilir (TEMD 2025). İleri böbrek yetmezliğinde ağır hipokalsemi yapabilir; kesilince hızlı kemik kaybı görülebilir. Hipogonadizmi olan hastada hormon replasmanı ayrıca değerlendirilir.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Testosteron replasmanı kanonik metinde SEMPTOMATİK ERKEKLERDE (hipogonadizm bağlamında) tanımlanır, cinsiyetten bağımsız tüm hastalara uygulanan bir ajan değildir; bu vakadaki kalp nakli hastasının cinsiyeti belirtilmemiştir ve spesifik kanıt kalsitriole aittir.",
-        "B": "DOĞRU — Kalsitriol (0.5 mcg/gün), kalsiyumla kombine edildiğinde kalp nakli sonrası vertebral kompresyon kırıklarını azaltır; dar terapötik indeksi nedeniyle yakın kalsiyum takibi gerektirir.",
-        "C": "YANLIŞ — Kanonik metin spesifik olarak KALSİTRİOL'ün (aktif D vitamini) kanıtını tanımlar, standart D3 vitamininin eşdeğer etkinliğe sahip olduğuna dair bir bilgi yer almaz; ayrıca kalsitriolün 'dar terapötik indeksi' olduğu, yakın takip GEREKTİRDİĞİ açıkça belirtilir.",
-        "D": "YANLIŞ — Kanonik metin bu senaryo için (bisfosfonat kontrendike durumunda) kalsitriol, HRT ve denosumab gibi alternatif metabolik yolakları açıkça tanımlar; 'hiçbir alternatif yok' iddiası yanlıştır.",
-        "E": "YANLIŞ — Kanonik metin tam tersini belirtir: kalsitriol DAR terapötik indekse sahiptir ve nefrolitiazis/hiperkalsemi riski nedeniyle YAKIN takip gerektirir."
+        "A": "YANLIŞ — Testosteron yalnız hipogonadizmi olan erkekte replasman olarak düşünülür; herkese verilen bir ilaç değildir.",
+        "B": "DOĞRU — Kalça kemik kaybını azaltır. Kırıkta anlamlı fark gösterilememiştir. Hiperkalsiüri %27 olduğu için kalsiyum izlenir (Shane 2004).",
+        "C": "YANLIŞ — Kalsiyum ve D vitamini desteği herkese verilir, ama tek başına nakle bağlı kemik kaybını önlemez. Çalışmadaki ilaç aktif D vitaminidir (kalsitriol).",
+        "D": "YANLIŞ — Bisfosfonat verilemeyen hastada kalsitriol, denosumab ve hipogonadizm varsa hormon replasmanı seçenektir.",
+        "E": "YANLIŞ — Kalsitriolde hiperkalsiüri %27’dir; serum ve idrar kalsiyumu izlenir."
       },
       "etiketler": [
         "endokrinoloji",
@@ -123,7 +123,7 @@
         "böbrek yetmezliği"
       ],
       "zorluk": "orta",
-      "kaynak": "MediSea Kanonik İçerik — Endokrinoloji / Transplantasyon Sonrası Osteoporoz"
+      "kaynak": "Shane E ve ark. N Engl J Med 2004;350:767–776; TEMD Osteoporoz ve Metabolik Kemik Hastalıkları Kılavuzu 2025, Bölüm 9; Shane E, Rosen HN. UpToDate (29 Oca 2025)"
     },
     {
       "id": "s5",
@@ -277,23 +277,23 @@
     },
     {
       "id": "s10",
-      "metin": "Kalp nakli alıcılarında oral alendronat ile İV zoledronik asidin lomber omurga KMY üzerindeki etkinliği karşılaştırıldığında hangi ifade DOĞRUDUR?",
+      "metin": "Kalp nakli alıcılarında haftalık oral alendronat ile tek doz İV zoledronik asit (5 mg) karşılaştırıldığında birinci yılın sonundaki KMY için hangi ifade DOĞRUDUR?",
       "secenekler": {
         "A": "Kalp naklinde her iki ajan da lomber omurga KMY'sini eşit oranda artırır, aralarında fark yoktur.",
         "B": "Karaciğer naklinde olduğu gibi kalp naklinde de her iki ajan lomber KMY'de net artış sağlar, aralarında bölgesel bir fark yoktur.",
         "C": "İV zoledronik asit kalp naklinde lomber omurgada kemik kaybını durduramaz, oral alendronat bu bölgede üstündür.",
         "D": "Kalça KMY'de zoledronik asit alendronattan belirgin üstündür, ancak lomber omurgada iki ajan eşdeğerdir.",
-        "E": "Kalp nakli alıcılarında lomber omurgada oral alendronat kemik kaybını durduramayıp net düşüşe neden olurken, İV zoledronik asit başlangıca göre %1.6 oranında anlamlı KMY artışı sağlamıştır — zoledronik asit omurga düzeyinde net olarak alendronata üstündür. Kalça KMY'de ise ikisi de benzer koruyucu etkinlik gösterir."
+        "E": "Lomber omurga KMY’si alendronatla %3,0 azalmış, zoledronik asitle %1,6 artmıştır. Kalçada iki ilaç benzer biçimde korumuştur."
       },
       "dogru": "E",
-      "aciklama_kisa": "Kalp naklinde lomber omurgada oral alendronat kemik kaybını durduramayıp düşüşe yol açarken, İV zoledronik asit %1.6 anlamlı KMY artışı sağlamıştır — zoledronik asit omurga düzeyinde alendronata üstündür; kalça KMY'de ise ikisi benzer koruyucu etki gösterir.",
-      "aciklama_detay": "🏢 Solid Organ Nakillerinde KMY Değişim Dinamikleri: Klinik çalışmalarda İV zoledronik asit ile oral alendronatın karşılaştırıldığı başa baş veri setleri incelendiğinde, ORGAN TİPİNE ve ANATOMİK BÖLGEYE göre farklı sonuçlar saptanmıştır:\n\nKalp Nakli Alıcıları:\n- Kalça KMY: Oral alendronat ve İV zoledronik asit BENZER koruyucu etkinlik gösterir (kemik kaybını önlemede eşdeğer).\n- Lomber Omurga KMY: Oral alendronat yanıtı — Lomber KMY değerinde NET DÜŞÜŞ/KAYIP (yani alendronat bu bölgede kemik kaybını DURDURAMAMIŞTIR). İV Zoledronik asit yanıtı — Başlangıca göre %1.6 ORANINDA ANLAMLI KMY ARTIŞI (ÜSTÜNLÜK).\n\nKaraciğer Nakli Alıcıları: (Kontrast amaçlı) Kalça KMY: Benzer koruyucu bariyer. Lomber Omurga KMY: Her iki ajan da LOMBER KMY DEĞERİNDE NET ARTIŞ sağlar — yani karaciğer naklinde bu bölgesel fark GÖZLENMEZ, iki ajan da eşit derecede etkilidir.\n\nBu karşılaştırma, aynı iki ajanın (alendronat vs. zoledronik asit) FARKLI transplant tiplerinde FARKLI göreceli etkinlik sergileyebileceğini gösterir — kalp naklinde belirgin bir bölgesel (lomber omurga) üstünlük varken, karaciğer naklinde böyle bir fark yoktur. Bu, klinisyenin bisfosfonat seçimini yalnızca 'genel etkinlik' düşünerek değil, SPESİFİK TRANSPLANT TİPİNE göre bireyselleştirilmiş şekilde yapması gerektiğini gösterir.\n\nKlinik Spot Bilgi — Kalp Naklinde Bölgesel Kemik Koruma Ayrımı: 'Klinik vaka sorularında bisfosfonatların solid organ nakillerindeki anatomik etkinlik farkları çeldirici olarak kullanılabilir. Karaciğer naklinde her iki ajan da lomber KMY'yi artırırken; Kalp Nakli (Heart Transplantation) alıcılarında oral alendronat grubu lomber omurgada kemik kaybını durduramayıp düşüşe neden olurken, İV Zoledronik asit başlangıca göre %1.6 oranında net omurga densite artışı sağlamıştır. Kalp naklinde zoledronik asit omurga düzeyinde net olarak alendronata üstündür.'\n\nBu bilgi, genel bölümde tanımlanan 'İV zoledronik asit tedavisi genellikle oral ajanlara tercih edilmektedir' önerisinin altında yatan SPESİFİK klinik kanıtlardan biridir — yalnızca 'hasta uyumu kolaylığı' değil, SPESİFİK organ tiplerinde (kalp naklinde omurga gibi) belgelenmiş ÜSTÜN etkinlik de zoledronik asidi tercih edilir kılan bir faktördür.",
+      "aciklama_kisa": "Kalp naklinde lomber omurga KMY’si alendronatla %3,0 azalmış, zoledronik asitle %1,6 artmıştır; fark %4,2’dir. Kalçada iki ilaç benzerdir (Shane 2012).",
+      "aciklama_detay": "Randomize çalışmada 84 kalp ya da karaciğer nakli alıcısına nakilden yaklaşık 26 gün sonra tek doz 5 mg zoledronik asit ya da 12 ay boyunca haftada 70 mg alendronat başlanmıştır (Shane 2012).\n\nKalça: iki grupta da KMY korunmuştur.\n\nKalp naklinde lomber omurga: alendronatla %3,0 azalma, zoledronik asitle %1,6 artış. İki grup arasındaki fark %4,2’dir (%95 GA 2,1–6,3; p<0,001).\n\nKaraciğer naklinde lomber omurga: KMY iki ilaçla da benzer biçimde artmıştır.\n\nSınır: Üstünlük omurga KMY’sindedir. Zoledronik asidin nakil hastasında kırığı alendronattan daha çok azalttığı gösterilmiş değildir. UpToDate bir bisfosfonatı ötekine yeğletecek verinin az olduğunu yazar; kırık riski yüksek olanlarda ve haftalık ağızdan ilacın yük olduğu hastalarda İV zoledronik asidi yeğler.",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Kanonik metin lomber omurgada AÇIK BİR FARK tanımlar (alendronat düşüş, zoledronik asit %1.6 artış); 'eşit oranda' iddiası yanlıştır.",
-        "B": "YANLIŞ — Bu bölgesel fark KALP naklinde tanımlanmıştır (karaciğer naklinde değil); kanonik metin karaciğer nakli için 'her iki ajan lomber KMY'yi artırır' derken, kalp nakli için özellikle bir bölgesel ayrım tanımlar.",
-        "C": "YANLIŞ — Kanonik metin tam tersini belirtir: İV zoledronik asit kalp naklinde lomber omurgada %1.6 ARTIŞ sağlar (kemik kaybını durduran/tersine çeviren ajan zoledronik asittir), alendronat değil.",
-        "D": "YANLIŞ — Kalça KMY'de kanonik metin ikisini de 'benzer koruyucu etkinlik' olarak tanımlar (üstünlük yok); asıl fark LOMBER OMURGADA gözlenir, kalçada değil — bu şık farkın konumunu ters çevirmektedir.",
-        "E": "DOĞRU — Kalp naklinde lomber omurgada alendronat düşüşü durduramaz, zoledronik asit %1.6 artış sağlar (zoledronik asit üstün); kalça KMY'de ikisi benzer etkinlik gösterir."
+        "A": "YANLIŞ — Omurgada iki ilaç arasında %4,2 fark vardır; alendronatla KMY azalmıştır.",
+        "B": "YANLIŞ — İki ilaçla da artış karaciğer naklinde görülmüştür. Kalp naklinde alendronatla omurga KMY’si azalmıştır.",
+        "C": "YANLIŞ — Tersi doğrudur: omurgada KMY zoledronik asitle artmış, alendronatla azalmıştır.",
+        "D": "YANLIŞ — Yerler ters verilmiştir: kalçada iki ilaç benzerdir, fark lomber omurgadadır.",
+        "E": "DOĞRU — Fark lomber omurgadadır, kalçada iki ilaç benzerdir (Shane 2012)."
       },
       "etiketler": [
         "endokrinoloji",
@@ -304,27 +304,27 @@
         "lomber KMY"
       ],
       "zorluk": "zor",
-      "kaynak": "MediSea Kanonik İçerik — Endokrinoloji / Post-Transplantasyon Kemik Kaybında Bisfosfonat Seçimi"
+      "kaynak": "Shane E ve ark. J Clin Endocrinol Metab 2012;97:4481–4490; Shane E, Rosen HN. UpToDate (29 Oca 2025)"
     },
     {
       "id": "s11",
-      "metin": "Post-transplant bisfosfonat tedavisi (özellikle İV zoledronik asit) alan bir hastanın laboratuvar takibinde serum kreatinin 2.3 mg/dL'ye yükseliyor.\n\nBu bulgu ile ilgili klinik eylem hangi ifade DOĞRUDUR?",
+      "metin": "Böbrek nakli sonrası yılda bir 5 mg İV zoledronik asit alan hastanın yeni doz öncesinde serum kreatinini 2,3 mg/dL, kreatinin klirensi 28 mL/dk bulunuyor.\n\nBu hasta için en uygun yaklaşım hangisidir?",
       "secenekler": {
-        "A": "Kreatinin 2 mg/dL eşiği yalnızca teoriktir, klinik pratikte hiçbir doz modifikasyonu yapılmaz.",
-        "B": "Serum kreatinin 2 mg/dL üzerine çıktığında veya GFR %30 altına gerilediğinde, ilaç dozu acilen yarıya düşürülmeli veya bisfosfonat tamamen kesilerek denosumab ya da aktif D vitamini gibi alternatif metabolik yollara başvurulmalıdır.",
-        "C": "Kreatinin 2.3 mg/dL'ye yükselmesi klinik olarak önemsizdir, bisfosfonat aynı dozda devam ettirilebilir.",
-        "D": "Bu eşik yalnızca oral bisfosfonatlar için geçerlidir, İV formlarda kreatinin takibi gerekmez.",
-        "E": "Kreatinin yüksekliğinde tek eylem, ilaç dozunu iki katına çıkarmaktır."
+        "A": "Kreatinin eşiği yalnız kuramsaldır; doz planlandığı gibi verilir.",
+        "B": "5 mg zoledronik asit verilmez; böbrek işlevindeki bozulmanın nedeni araştırılır, kemik koruması için kalsitriol ya da denosumab gibi seçenekler değerlendirilir.",
+        "C": "Kreatinin yüksekliği önemsizdir; aynı doz daha hızlı infüzyonla verilir.",
+        "D": "Eşik yalnız oral bisfosfonatlar içindir; İV ilaçta kreatinin izlemi gerekmez.",
+        "E": "Zoledronik asit dozu iki katına çıkarılır."
       },
       "dogru": "B",
-      "aciklama_kisa": "Serum kreatinin 2 mg/dL üzerine çıkarsa veya GFR %30 altına gerilerse, İV bisfosfonat dozu acilen yarıya düşürülmeli veya tamamen kesilip denosumab/aktif D vitamini gibi alternatiflere geçilmelidir.",
-      "aciklama_detay": "🚨 Greft Güvenliği: Renal Monitorizasyon ve Hipokalsemi Bariyeri: Organ nakli hastalarında hangi bisfosfonat sınıfı tercih edilirse edilsin, tedavinin güvenliliği ve NEFROTOKSİK HASARLARIN ENGELLENMESİ açısından greft organ veya doğal böbrek fonksiyonları STRİKT bir şekilde izlenmelidir.\n\n🔥 1. Renal Güvenlik ve Doz Modifikasyon Eşikleri: İV bisfosfonat uygulamalarında hastanın kreatinin klirensi HER DOZ ÖNCESİ ABSOLUT TAKİP EDİLMELİDİR:\n- Serum kreatinin düzeyi 2 mg/dL ÜZERİNE ÇIKARSA,\n- VEYA hesaplanan GFR değeri %30 ALTINA GERİLERSE;\n\nKlinik Eylem: İLAÇ DOZU ACİLEN YARIYA DÜŞÜRÜLMELİ VEYA bisfosfonat grubu TAMAMEN KESİLEREK denosumab ya da aktif D vitamini gibi ALTERNATİF METABOLİK YOLLARA BAŞVURULMALIDIR.\n\nBu vakadaki hasta (kreatinin 2.3 mg/dL) tam olarak bu eşiğin (>2 mg/dL) ÜZERİNDEDİR, bu nedenle acil doz modifikasyonu VEYA ilacın tamamen kesilip alternatif ajana (denosumab veya kalsitriol) geçiş kararı verilmelidir.\n\nBu eşiklerin klinik önemi, bisfosfonatların (özellikle İV formların) renal yoldan atılması ve böbrek fonksiyon bozukluğunda birikerek AKUT TÜBÜLER NEKROZ gibi NEFROTOKSİK hasara yol açabilmesidir — bu, organ nakli hastalarında ÇİFTE bir tehlike oluşturur: (1) hastanın kendi doğal böbreği zaten (özellikle böbrek nakli olmayan diğer solid organ nakli hastalarında) hasar görebilir VEYA (2) böbrek nakli hastasında GREFT böbreğin kendisi bu nefrotoksisiteden zarar görebilir — bu nedenle 'greft güvenliği' terimi özellikle vurgulanır.\n\nKlinik Spot Bilgi — Greft Koruma: Bisfosfonat Kesim Sınırları (Nefroloji & Endokrin): 'Nakil sonrasında bisfosfonat kullanımında nefroloji ve endokrinoloji ortak kılavuz sınırları akut tubüler hasarı engellemek için ÇOK STRİKTİR. Doz modifikasyonu veya ilaç kesimini gerektiren absolut laboratuvar sınırları nettir: Serum kreatinin >2 mg/dL VEYA GFR<%30 olduğu ANDAN İTİBAREN mevcut İV bisfosfonat şeması YARIYA İNMELİ veya ALTERNATİF MODALİTELER PLANLANMALIDIR.'\n\nBu eşik değerleri (kreatinin>2 mg/dL, GFR<%30), bu bölümde tanımlanan diğer bir eşikle (bisfosfonatın ABSOLUT KONTRENDİKE olduğu GFR<30-35 mL/dk eşiği) YAKINDIR ama tam olarak AYNI DEĞİLDİR — GFR%30 eşiği DOZ AYARLAMASI/kesim kararını tetiklerken, GFR 30-35 mL/dk eşiği (ana bölümde tanımlanan) TAM KONTRENDİKASYON'u tanımlar; bu iki eşik BİRLİKTE değerlendirildiğinde, GFR düştükçe önce doz ayarlaması, sonra (daha da düştüğünde) tam kontrendikasyon/alternatif ajana geçiş şeklinde KADEMELİ bir yönetim algoritması ortaya çıkar.",
+      "aciklama_kisa": "5 mg zoledronik asit, kreatinin klirensi 35 mL/dk altındayken kontrendikedir (FDA etiketi). TEMD 2025 böbrek naklinde kreatinin 2 mg/dL üzerine çıkarsa ya da GFR 30’un altına inerse İV bisfosfonat dozunun yarıya indirilmesini yazar.",
+      "aciklama_detay": "Her zoledronik asit dozundan önce serum kreatinini ölçülür ve kreatinin klirensi hesaplanır.\n\nFDA etiketi: 5 mg zoledronik asit, kreatinin klirensi 35 mL/dk altındayken ve akut böbrek hasarında kontrendikedir. Böbrek işlevine göre doz azaltmayı destekleyen veri yoktur. İlaç akut böbrek hasarı yapabilir; risk önceden böbrek hastalığı olanda artar.\n\nUpToDate: kreatinin klirensi 35 mL/dk altında zoledronik asit ve alendronatı, 30 mL/dk altında risedronat ve ibandronatı önermez.\n\nKaynaklar arası fark: TEMD 2025, böbrek naklinde kreatinin 2 mg/dL üzerine çıkarsa ya da GFR 30’un altına inerse İV bisfosfonat dozunun yarıya indirilmesini yazar; ilacı kesmeyi söylemez. Bu hastada klirens 28 mL/dk olduğu için etikete göre zoledronik asit kontrendikedir. Şıklarda doz yarılama yoktur; soru iki yaklaşımı yarıştırmaz.\n\nSeçenekler: Kalsitriol, serum ve idrar kalsiyumu izlenerek verilebilir. Denosumab böbrekten atılmaz, ama ileri böbrek yetmezliğinde ağır hipokalsemi yapabilir; kesilince hızlı kemik kaybı görülebilir. Düşük kemik döngüsü olan hastada antirezorptif ilaç önerilmez (TEMD 2025).",
       "secenekAciklamalari": {
-        "A": "YANLIŞ — Kanonik metin bu eşikleri özellikle vurgular ve 'absolut laboratuvar sınırları' olarak tanımlar; teorik/uygulanmaz olduğu iddiası yanlıştır.",
-        "B": "DOĞRU — Kreatinin>2 mg/dL veya GFR<%30'da İV bisfosfonat dozu acilen yarıya düşürülmeli veya tamamen kesilip denosumab/aktif D vitamini gibi alternatiflere geçilmelidir.",
-        "C": "YANLIŞ — Kanonik metin bu eşiği (>2 mg/dL) 'absolut takip edilmelidir' ve doz modifikasyonu/kesim gerektiren bir eşik olarak tanımlar; önemsiz olduğu iddiası yanlıştır.",
-        "D": "YANLIŞ — Kanonik metin bu eşiği spesifik olarak 'İV bisfosfonat uygulamalarında' bağlamında tanımlar; yalnızca oral formlar için geçerli olduğu iddiası tam tersini söylemektedir.",
-        "E": "YANLIŞ — Kanonik metin dozun YARIYA DÜŞÜRÜLMESİNİ veya KESİLMESİNİ önerir, İKİYE KATLANMASINI değil; doz artırma bu klinik senaryoda tehlikeli ve yanlış bir eylemdir."
+        "A": "YANLIŞ — Klirens 35 mL/dk altındayken 5 mg zoledronik asit kontrendikedir.",
+        "B": "DOĞRU — Klirens 28 mL/dk’dır; ilaç verilmez, neden araştırılır ve başka seçenek değerlendirilir.",
+        "C": "YANLIŞ — İnfüzyon en az 15 dakikada verilir; hızlandırmak böbrek riskini artırır. Bu klirenste ilaç zaten verilmez.",
+        "D": "YANLIŞ — Kreatinin klirensi her İV zoledronik asit dozundan önce hesaplanır.",
+        "E": "YANLIŞ — Tek doz 5 mg’ı aşmamalıdır; doz artırmak böbrek hasarı riskini yükseltir."
       },
       "etiketler": [
         "endokrinoloji",
@@ -334,7 +334,7 @@
         "nefrotoksisite"
       ],
       "zorluk": "orta",
-      "kaynak": "MediSea Kanonik İçerik — Endokrinoloji / Post-Transplantasyon Kemik Kaybında Bisfosfonat Seçimi"
+      "kaynak": "Reclast (zoledronik asit) FDA etiketi, 3 Şub 2026; TEMD Osteoporoz ve Metabolik Kemik Hastalıkları Kılavuzu 2025, Bölüm 9; Rosen HN. Risks of bisphosphonate therapy. UpToDate (5 May 2026)"
     },
     {
       "id": "s12",
