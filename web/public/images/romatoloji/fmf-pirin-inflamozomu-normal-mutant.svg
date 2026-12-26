@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 446" width="640" height="446" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">FMF'de pirin inflamozomunun normal ve mutant hâli</title>
+<desc id="d">Solda normal durum: etkin RhoA, PKN1 ve PKN2 kinazlarını çalıştırır; pirin fosforillenir ve 14-3-3 proteini onu kapalı tutar. Bakteri toksini RhoA'yı kapatırsa pirin serbest kalır. Sağda FMF: mutant pirinin PKN ve 14-3-3 ile bağı zayıftır, tetik olmadan serbest kalır ve mikrotübüle gerek duymaz. Altta pirin, ASC ve prokaspaz-1 inflamozomu kurar; kaspaz-1 IL-1 beta ve IL-18'i olgunlaştırır, gasdermin D zarda delik açar. Sonuç ateş ve serozittir.</desc>
+<rect width="640" height="446" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Pirin alarmı: normalde kilitli, FMF'de kilit tutmuyor</text>
+<rect x="12" y="42" width="302" height="176" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="163" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#14532d">Normal: pirin kilitli</text>
+<rect x="26" y="78" width="72" height="30" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="62" y="97" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">RhoA açık</text>
+<path d="M100 93 L122 93" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="124" y="78" width="80" height="30" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="164" y="97" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">PKN1, PKN2</text>
+<path d="M206 93 L223 93" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="226" y="80" width="74" height="26" rx="13" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="263" y="97" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">pirin</text>
+<circle cx="238" cy="112" r="7" fill="#fde047" stroke="#a16207" stroke-width="1.5"/><text x="238" y="116" font-size="11" font-weight="800" text-anchor="middle" fill="#713f12">P</text>
+<circle cx="288" cy="112" r="7" fill="#fde047" stroke="#a16207" stroke-width="1.5"/><text x="288" y="116" font-size="11" font-weight="800" text-anchor="middle" fill="#713f12">P</text>
+<path d="M222 122 q41 34 82 0 l0 14 q-41 34 -82 0z" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="263" y="148" font-size="11" font-weight="800" text-anchor="middle" fill="#78350f">14-3-3</text>
+<text x="118" y="132" font-size="11" font-weight="600" text-anchor="middle" fill="#14532d">Fosforlu pirini 14-3-3</text>
+<text x="118" y="146" font-size="11" font-weight="600" text-anchor="middle" fill="#14532d">tutar, alarm çalmaz</text>
+<rect x="24" y="170" width="278" height="38" rx="6" fill="#fff" stroke="#86efac" stroke-width="1.5"/>
+<text x="163" y="186" font-size="11" font-weight="600" text-anchor="middle" fill="#14532d">Bakteri toksini RhoA'yı kapatırsa kilit açılır:</text>
+<text x="163" y="200" font-size="11" font-weight="600" text-anchor="middle" fill="#14532d">bu, gerçek enfeksiyona karşı savunmadır</text>
+<rect x="326" y="42" width="302" height="176" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="477" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">FMF: MEFV mutasyonu</text>
+<rect x="334" y="78" width="80" height="30" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="374" y="97" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">PKN1, PKN2</text>
+<path d="M414 93 L454 93" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M428 86 l12 14 M440 86 l-12 14" fill="none" stroke="#dc2626" stroke-width="3"/>
+<path d="M460 93 q0 -14 14 -14 h52 q14 0 14 14 l-10 8 l-8 -6 l-10 10 l-10 -8 l-8 6 h-20 q-14 0 -14 -10z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="499" y="92" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">pirin</text>
+<path d="M544 93 L560 93" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M562 84 q26 30 56 0 l0 14 q-28 30 -56 0z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="590" y="126" font-size="11" font-weight="800" text-anchor="middle" fill="#78350f">14-3-3</text>
+<text x="450" y="132" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">İki bağ da zayıf: pirin</text>
+<text x="450" y="146" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">tetik olmadan serbest</text>
+<rect x="338" y="170" width="278" height="38" rx="6" fill="#fff" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="477" y="186" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">Mutant pirin, inflamozomu kurmak için</text>
+<text x="477" y="200" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">mikrotübüle de gerek duymaz</text>
+<path d="M477 220 L477 240" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<path d="M163 220 L232 241" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#o)" stroke-dasharray="5 4"/>
+<text x="150" y="240" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">yalnız toksinle</text>
+<rect x="222" y="244" width="406" height="104" rx="8" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+<text x="330" y="262" font-size="12" font-weight="800" text-anchor="middle" fill="#7c2d12">Pirin inflamozomu</text>
+<g transform="translate(290 306) rotate(0)"><rect x="-5" y="-30" width="10" height="18" rx="4" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/></g>
+<g transform="translate(290 306) rotate(60)"><rect x="-5" y="-30" width="10" height="18" rx="4" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/></g>
+<g transform="translate(290 306) rotate(120)"><rect x="-5" y="-30" width="10" height="18" rx="4" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/></g>
+<g transform="translate(290 306) rotate(180)"><rect x="-5" y="-30" width="10" height="18" rx="4" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/></g>
+<g transform="translate(290 306) rotate(240)"><rect x="-5" y="-30" width="10" height="18" rx="4" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/></g>
+<g transform="translate(290 306) rotate(300)"><rect x="-5" y="-30" width="10" height="18" rx="4" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.2"/></g>
+<circle cx="290" cy="306" r="11" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+<text x="328" y="296" font-size="11" font-weight="700" fill="#7f1d1d">pirin</text>
+<text x="328" y="311" font-size="11" font-weight="700" fill="#7c2d12">+ ASC</text>
+<text x="328" y="326" font-size="11" font-weight="700" fill="#7c2d12">+ prokaspaz-1</text>
+<path d="M406 306 L430 306" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="434" y="290" width="78" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="473" y="310" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">kaspaz-1</text>
+<path d="M514 298 L534 282" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M514 314 L534 328" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="538" y="274" font-size="11" font-weight="800" fill="#7f1d1d">IL-1β ve IL-18</text>
+<text x="538" y="288" font-size="11" font-weight="800" fill="#7f1d1d">olgunlaşır</text>
+<text x="538" y="324" font-size="11" font-weight="800" fill="#7f1d1d">gasdermin D:</text>
+<text x="538" y="338" font-size="11" font-weight="800" fill="#7f1d1d">zarda delik</text>
+<rect x="24" y="262" width="178" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="113" y="276" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">Kolşisin: mikrotübülü bozar</text>
+<rect x="24" y="306" width="178" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="113" y="320" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">Anakinra, kanakinumab: IL-1</text>
+<rect x="12" y="360" width="616" height="74" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<rect x="28" y="374" width="172" height="46" rx="8" fill="#fff" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="114" y="393" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">Nötrofil akını:</text>
+<text x="114" y="408" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">ateş, peritonit, plörit, artrit</text>
+<path d="M204 397 L230 397" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="234" y="374" width="172" height="46" rx="8" fill="#fff" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="320" y="393" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">Karaciğer SAA yapar,</text>
+<text x="320" y="408" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">ataklar yineledikçe birikir</text>
+<path d="M410 397 L436 397" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="440" y="374" width="172" height="46" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="526" y="393" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">AA amiloidoz: proteinüri,</text>
+<text x="526" y="408" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">böbrek yetmezliği</text>
+</svg>

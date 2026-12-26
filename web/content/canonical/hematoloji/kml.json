@@ -2,7 +2,7 @@
   "title": "Kronik Miyeloid Lösemi (KML)",
   "meta": {
     "kaynakca": "kml",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Hematoloji",
       "MPN",
@@ -189,6 +189,36 @@
         "yil": 2024,
         "url": "https://www.uptodate.com/contents/chronic-myeloid-leukemia-blast-phase-diagnosis-and-treatment",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Cortez D, Kadlec L, Pendergast AM. Structural and signaling requirements for BCR-ABL-mediated transformation and inhibition of apoptosis. Mol Cell Biol 1995;15(10):5531–5541",
+        "yil": 1995,
+        "url": "https://doi.org/10.1128/MCB.15.10.5531",
+        "tur": "makale"
+      },
+      {
+        "ad": "de Groot RP, Raaijmakers JA, Lammers JW, et al. STAT5 activation by BCR-Abl contributes to transformation of K562 leukemia cells. Blood 1999;94(3):1108–1112",
+        "yil": 1999,
+        "url": "https://doi.org/10.1182/blood.V94.3.1108.415k07_1108_1112",
+        "tur": "makale"
+      },
+      {
+        "ad": "Skorski T, Bellacosa A, Nieborowska-Skorska M, et al. Transformation of hematopoietic cells by BCR/ABL requires activation of a PI-3k/Akt-dependent pathway. EMBO J 1997;16(20):6151–6161",
+        "yil": 1997,
+        "url": "https://doi.org/10.1093/emboj/16.20.6151",
+        "tur": "makale"
+      },
+      {
+        "ad": "Smith KM, Yacobi R, Van Etten RA. Autoinhibition of Bcr-Abl through its SH3 domain. Mol Cell 2003;12(1):27–37",
+        "yil": 2003,
+        "url": "https://doi.org/10.1016/S1097-2765(03)00274-0",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wylie AA, Schoepfer J, Jahnke W, et al. The allosteric inhibitor ABL001 enables dual targeting of BCR–ABL1. Nature 2017;543(7647):733–737",
+        "yil": 2017,
+        "url": "https://doi.org/10.1038/nature21702",
+        "tur": "makale"
       }
     ]
   },
@@ -199,7 +229,7 @@
     },
     {
       "heading": "1. Patogenez",
-      "html": "<div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">UpToDate (Van Etten-Atallah)</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Hastaların %90'dan fazlasında t(9;22) vardır ve kısalmış 22. kromozom (<strong>Philadelphia kromozomu</strong>) oluşur; bazılarında karmaşık translokasyon Ph'yi gizler, o zaman FISH ya da PCR füzyonu gösterir.</li><li>Kırılma noktasına göre e1a2, e13a2, e14a2 ya da e19a2 transkriptleri ve p190, p210, p230 proteinleri oluşur; <strong>KML'de çoğunlukla p210</strong>, Ph pozitif B-ALL'de daha çok p190.</li><li>Kronik evrede 9. türev kromozomda büyük delesyonlar %15–20 hastada bulunur ve daha hızlı ilerleme, daha kısa sağkalımla ilişkilidir Huntly 2001.</li></ul></div>"
+      "html": "<div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">UpToDate (Van Etten-Atallah)</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>Hastaların %90'dan fazlasında t(9;22) vardır ve kısalmış 22. kromozom (<strong>Philadelphia kromozomu</strong>) oluşur; bazılarında karmaşık translokasyon Ph'yi gizler, o zaman FISH ya da PCR füzyonu gösterir.</li><li>Kırılma noktasına göre e1a2, e13a2, e14a2 ya da e19a2 transkriptleri ve p190, p210, p230 proteinleri oluşur; <strong>KML'de çoğunlukla p210</strong>, Ph pozitif B-ALL'de daha çok p190.</li><li>Kronik evrede 9. türev kromozomda büyük delesyonlar %15–20 hastada bulunur ve daha hızlı ilerleme, daha kısa sağkalımla ilişkilidir Huntly 2001.</li></ul></div><figure class=\"my-6\"><a href=\"/images/hematoloji/kml-bcr-abl1-frensiz-kinaz-iki-cep.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/kml-bcr-abl1-frensiz-kinaz-iki-cep.svg\" width=\"640\" height=\"436\" loading=\"lazy\" alt=\"BCR ucu iki BCR::ABL1 proteinini birleştirir, kinaz sürekli açık kalır ve RAS-MAPK, PI3K-AKT, STAT5 yollarını çalıştırır. TKİ'ler ATP cebine, asiminib miristoil cebine bağlanır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. BCR::ABL1 neden hep açık ve ilaçlar nereye bağlanır (şematik; Cortez 1995, Smith 2003, Wylie 2017). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Klinik ve Laboratuvar",

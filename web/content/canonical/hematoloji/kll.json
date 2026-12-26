@@ -1,7 +1,7 @@
 {
   "title": "Kronik Lenfositik Lösemi (KLL)",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Hematoloji",
       "KLL",
@@ -199,6 +199,24 @@
         "yil": 2025,
         "url": "https://www.uptodate.com/contents/prevention-of-infections-in-patients-with-chronic-lymphocytic-leukemia",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Cimmino A, Calin GA, Fabbri M, et al. miR-15 and miR-16 induce apoptosis by targeting BCL2. Proc Natl Acad Sci U S A 2005;102(39):13944–13949",
+        "yil": 2005,
+        "url": "https://doi.org/10.1073/pnas.0506654102",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dühren-von Minden M, Übelhart R, Schneider D, et al. Chronic lymphocytic leukaemia is driven by antigen-independent cell-autonomous signalling. Nature 2012;489(7415):309–312",
+        "yil": 2012,
+        "url": "https://doi.org/10.1038/nature11309",
+        "tur": "makale"
+      },
+      {
+        "ad": "Herman SE, Gordon AL, Hertlein E, et al. Bruton tyrosine kinase represents a promising therapeutic target for treatment of chronic lymphocytic leukemia and is effectively targeted by PCI-32765. Blood 2011;117(23):6287–6296",
+        "yil": 2011,
+        "url": "https://doi.org/10.1182/blood-2011-01-328484",
+        "tur": "makale"
       }
     ]
   },
@@ -225,7 +243,7 @@
     },
     {
       "heading": "5. İlk Tedavi Seçimi",
-      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">UpToDate (Stilgenbauer-Barrientos, 2026)</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>Hastaların çoğu hedefe yönelik ilaçlarla tedavi edilmelidir: <strong>BTK inhibitörü</strong> ve/veya <strong>BCL2 inhibitörü</strong> (venetoklaks), CD20 antikoruyla ya da antikorsuz. FCR gibi kemoimmünoterapiyle uzun remisyon yalnız küçük bir azınlıkta (IGHV mutasyonlu) görülür.</li><li><strong>del(17p) ya da TP53 mutasyonu:</strong> çoğu hastada sürekli <strong>akalabrutinib ya da zanubrutinib</strong>; sürekli BTKİ bu grupta kemoimmünoterapiye göre sağkalımı uzatır.</li><li><strong>IGHV mutasyonlu, del(17p)/TP53 yok:</strong> sabit süreli <strong>venetoklaks + obinutuzumab</strong>, ya da ibrutinib + venetoklaks, ya da akalabrutinib + venetoklaks (± obinutuzumab); uzun tedavisiz dönem sağlar. Sürekli akalabrutinib ya da zanubrutinib makul seçenektir.</li><li><strong>IGHV mutasyonsuz:</strong> sabit süreli tedavi yerine sürekli BTKİ önerilir (2C); BTKİ içeren sabit süreli rejimler (ibrutinib + venetoklaks, akalabrutinib + venetoklaks) için kanıt artıyor.</li><li>BTKİ seçiminde akalabrutinib ve zanubrutinib, ibrutinib kadar etkili ve daha iyi tolere ediliyor; ikisi doğrudan karşılaştırılmadı.</li></ul></div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Venetoklaks</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li>Anti-apoptotik BCL2'yi bloke eder; hızlı hücre ölümüne bağlı <strong>tümör lizis sendromu</strong> riski nedeniyle doz kademeli artırılır ve önlem alınır.</li></ul></div>"
+      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">UpToDate (Stilgenbauer-Barrientos, 2026)</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>Hastaların çoğu hedefe yönelik ilaçlarla tedavi edilmelidir: <strong>BTK inhibitörü</strong> ve/veya <strong>BCL2 inhibitörü</strong> (venetoklaks), CD20 antikoruyla ya da antikorsuz. FCR gibi kemoimmünoterapiyle uzun remisyon yalnız küçük bir azınlıkta (IGHV mutasyonlu) görülür.</li><li><strong>del(17p) ya da TP53 mutasyonu:</strong> çoğu hastada sürekli <strong>akalabrutinib ya da zanubrutinib</strong>; sürekli BTKİ bu grupta kemoimmünoterapiye göre sağkalımı uzatır.</li><li><strong>IGHV mutasyonlu, del(17p)/TP53 yok:</strong> sabit süreli <strong>venetoklaks + obinutuzumab</strong>, ya da ibrutinib + venetoklaks, ya da akalabrutinib + venetoklaks (± obinutuzumab); uzun tedavisiz dönem sağlar. Sürekli akalabrutinib ya da zanubrutinib makul seçenektir.</li><li><strong>IGHV mutasyonsuz:</strong> sabit süreli tedavi yerine sürekli BTKİ önerilir (2C); BTKİ içeren sabit süreli rejimler (ibrutinib + venetoklaks, akalabrutinib + venetoklaks) için kanıt artıyor.</li><li>BTKİ seçiminde akalabrutinib ve zanubrutinib, ibrutinib kadar etkili ve daha iyi tolere ediliyor; ikisi doğrudan karşılaştırılmadı.</li></ul></div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Venetoklaks</h4><ul class=\"text-[11px] text-amber-900 space-y-1.5 list-disc pl-4\"><li>Anti-apoptotik BCL2'yi bloke eder; hızlı hücre ölümüne bağlı <strong>tümör lizis sendromu</strong> riski nedeniyle doz kademeli artırılır ve önlem alınır.</li></ul></div><figure class=\"my-6\"><a href=\"/images/hematoloji/kll-bcr-btk-bcl2-hayatta-kalma.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/kll-bcr-btk-bcl2-hayatta-kalma.svg\" width=\"640\" height=\"424\" loading=\"lazy\" alt=\"KLL hücresinde B hücre reseptörü sinyali BTK üzerinden sürer, del(13q14) ile miR-15 ve miR-16 azalınca BCL2 artar ve apoptoz engellenir. BTK inhibitörleri sinyali, venetoklaks BCL2'yi keser.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. KLL hücresini yaşatan iki yol ve ilaçların etki yeri (şematik; Cimmino 2005, Herman 2011, Dühren-von Minden 2012). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "6. Komplikasyonlar",

@@ -2,7 +2,7 @@
   "title": "İmmün Trombositopeni (İTP) Tedavi ve Klinik Yönetimi",
   "meta": {
     "kaynakca": "itp",
-    "updatedAt": "24 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Hematoloji",
       "İTP",
@@ -164,6 +164,24 @@
         "yil": 2025,
         "url": "https://doi.org/10.1111/ejh.14351",
         "tur": "makale"
+      },
+      {
+        "ad": "Audia S, Mahévas M, Samson M, et al. Pathogenesis of immune thrombocytopenia. Autoimmun Rev 2017;16(6):620–632",
+        "yil": 2017,
+        "url": "https://doi.org/10.1016/j.autrev.2017.04.012",
+        "tur": "makale"
+      },
+      {
+        "ad": "Li J, van der Wal DE, Zhu G, et al. Desialylation is a mechanism of Fc-independent platelet clearance and a therapeutic target in immune thrombocytopenia. Nat Commun 2015;6:7737",
+        "yil": 2015,
+        "url": "https://doi.org/10.1038/ncomms8737",
+        "tur": "makale"
+      },
+      {
+        "ad": "Petito E, Gresele P. Immune attack on megakaryocytes in immune thrombocytopenia. Res Pract Thromb Haemost 2024;8(1):102345",
+        "yil": 2024,
+        "url": "https://doi.org/10.1016/j.rpth.2024.102345",
+        "tur": "makale"
       }
     ]
   },
@@ -174,7 +192,7 @@
     },
     {
       "heading": "1. Tanım, Evreler ve İkincil İTP",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"İTP terimleri\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Terim</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tanım (UpToDate, uluslararası uzlaşı)</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Eşik</td><td class=\"border border-slate-200 p-2 align-top\">Trombosit &lt;100.000/µL; kanama kaygısı en çok &lt;20.000/µL'de</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yeni tanılı</td><td class=\"border border-slate-200 p-2 align-top\">Tanıdan sonra 3 aya kadar</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Süregen (persistan)</td><td class=\"border border-slate-200 p-2 align-top\">Tanıdan sonra 3–12 ay</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kronik</td><td class=\"border border-slate-200 p-2 align-top\">Tanıdan sonra 12 aydan uzun</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ağır İTP</td><td class=\"border border-slate-200 p-2 align-top\">Tedavi gerektirecek kadar kanama belirtisi olan İTP</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İkincil İTP</td><td class=\"border border-slate-200 p-2 align-top\">Başka bir duruma eşlik eden İTP; eşlik eden durum parantezle yazılır: \"ikincil İTP (lupus ilişkili)\"</td></tr></tbody></table></div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">İkincil İTP'yi düşündüren durumlar (UpToDate)</h4><ul class=\"text-[11px] text-sky-900 space-y-1.5 list-disc pl-4\"><li>Enfeksiyonlar: HIV, hepatit C, CMV, varisella-zoster (moleküler benzeşim) DiMaggio 2009; Wright 1996; Chiao 2009; Zhang 2009; <em>H. pylori</em> bazı olgularda katkıda bulunabilir.</li><li>Sistemik otoimmün hastalık (SLE gibi), lenfoproliferatif hastalık, ilaçlar — ilaca bağlı immün trombositopeni ayrı bir tablodur.</li><li>Çocuk İTP'si (özellikle &lt;10 yaş) ayrı bir hastalık gibidir: kendiliğinden düzelme daha olası, altta yatan hastalık ve kanama riski daha düşük.</li></ul></div>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"İTP terimleri\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Terim</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tanım (UpToDate, uluslararası uzlaşı)</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Eşik</td><td class=\"border border-slate-200 p-2 align-top\">Trombosit &lt;100.000/µL; kanama kaygısı en çok &lt;20.000/µL'de</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Yeni tanılı</td><td class=\"border border-slate-200 p-2 align-top\">Tanıdan sonra 3 aya kadar</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Süregen (persistan)</td><td class=\"border border-slate-200 p-2 align-top\">Tanıdan sonra 3–12 ay</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Kronik</td><td class=\"border border-slate-200 p-2 align-top\">Tanıdan sonra 12 aydan uzun</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ağır İTP</td><td class=\"border border-slate-200 p-2 align-top\">Tedavi gerektirecek kadar kanama belirtisi olan İTP</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İkincil İTP</td><td class=\"border border-slate-200 p-2 align-top\">Başka bir duruma eşlik eden İTP; eşlik eden durum parantezle yazılır: \"ikincil İTP (lupus ilişkili)\"</td></tr></tbody></table></div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">İkincil İTP'yi düşündüren durumlar (UpToDate)</h4><ul class=\"text-[11px] text-sky-900 space-y-1.5 list-disc pl-4\"><li>Enfeksiyonlar: HIV, hepatit C, CMV, varisella-zoster (moleküler benzeşim) DiMaggio 2009; Wright 1996; Chiao 2009; Zhang 2009; <em>H. pylori</em> bazı olgularda katkıda bulunabilir.</li><li>Sistemik otoimmün hastalık (SLE gibi), lenfoproliferatif hastalık, ilaçlar — ilaca bağlı immün trombositopeni ayrı bir tablodur.</li><li>Çocuk İTP'si (özellikle &lt;10 yaş) ayrı bir hastalık gibidir: kendiliğinden düzelme daha olası, altta yatan hastalık ve kanama riski daha düşük.</li></ul></div><figure class=\"my-6\"><a href=\"/images/hematoloji/itp-dort-yikim-yolu-megakaryosit.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/itp-dort-yikim-yolu-megakaryosit.svg\" width=\"640\" height=\"470\" loading=\"lazy\" alt=\"İTP'de otoantikorlu trombosit dalakta makrofaj, karaciğerde Ashwell-Morell reseptörü ve CD8 T hücresiyle yıkılır; kemik iliğinde megakaryosit de zarar görür, trombopoetin yeterince yükselmez.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. İTP'de antikor döngüsü, yıkım yolları ve yapım kusuru (şematik; Audia 2017, Li 2015, Petito 2024). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Klinik Tablo: Kanama, Yorgunluk, Tromboz",

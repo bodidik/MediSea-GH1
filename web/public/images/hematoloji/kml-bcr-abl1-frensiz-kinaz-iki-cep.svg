@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 436" width="640" height="436" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">KML'de BCR::ABL1 kinazının oluşması, sinyal yolları ve ilaçların bağlandığı iki cep</title>
+<desc id="d">Solda 9. ve 22. kromozomlar arasında parça değişimi: kısa Philadelphia kromozomunda BCR ile ABL1 yan yana gelir. Ortada normal ABL1 kendi SH3 ve SH2 bölgeleriyle kapalı tutulur; BCR::ABL1'de BCR ucu proteinleri bir araya getirir, kinazlar birbirini fosforiller ve sürekli açık kalır. Sağda kinazın iki cebi: ATP cebine imatinib, dasatinib, nilotinib, bosutinib ve ponatinib, miristoil cebine asiminib bağlanır. T315I mutasyonu ilk dördünü etkisiz kılar. Altta RAS-MAPK, PI3K-AKT ve STAT5 yolları çoğalmayı artırır, apoptozu azaltır.</desc>
+<rect width="640" height="436" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">BCR::ABL1: frensiz bir kinaz, ilaç için iki cep</text>
+<rect x="12" y="42" width="152" height="236" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="88" y="60" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">t(9;22)</text>
+<rect x="30" y="76" width="16" height="96" rx="7" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="30" y="144" width="16" height="28" rx="6" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="60" y="92" width="16" height="64" rx="7" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<rect x="60" y="112" width="16" height="12" rx="0" fill="#b45309" stroke="#b45309" stroke-width="1.5"/>
+<text x="38" y="190" font-size="11" font-weight="600" text-anchor="middle" fill="#1e293b">9</text>
+<text x="68" y="190" font-size="11" font-weight="600" text-anchor="middle" fill="#1e293b">22</text>
+<path d="M82 124 L98 124" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="106" y="76" width="16" height="108" rx="7" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="106" y="150" width="16" height="34" rx="6" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<rect x="136" y="92" width="16" height="42" rx="7" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<rect x="136" y="108" width="16" height="12" rx="0" fill="#b45309" stroke="#b45309" stroke-width="1.5"/>
+<rect x="136" y="120" width="16" height="18" rx="5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="114" y="201" font-size="11" font-weight="600" text-anchor="middle" fill="#1e293b">9+</text>
+<text x="144" y="154" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">Ph</text>
+<rect x="24" y="214" width="12" height="10" rx="2" fill="#b45309" stroke="#b45309" stroke-width="1.5"/>
+<text x="42" y="223" font-size="11" font-weight="800" fill="#78350f">BCR</text>
+<rect x="82" y="214" width="12" height="10" rx="2" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="100" y="223" font-size="11" font-weight="800" fill="#1e3a8a">ABL1</text>
+<text x="88" y="246" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">Kısa 22. kromozomda</text>
+<text x="88" y="260" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">iki gen birleşir</text>
+<rect x="174" y="42" width="216" height="88" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="282" y="60" font-size="12" font-weight="800" text-anchor="middle" fill="#14532d">Normal ABL1: kapalı</text>
+<ellipse cx="250" cy="94" rx="32" ry="19" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="250" y="98" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">kinaz</text>
+<path d="M286 80 q22 -8 24 14 q-2 22 -24 14 q8 -14 0 -28z" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<text x="318" y="90" font-size="11" font-weight="800" fill="#14532d">SH3, SH2</text>
+<text x="318" y="104" font-size="11" font-weight="600" fill="#14532d">freni</text>
+<text x="282" y="124" font-size="11" font-weight="600" text-anchor="middle" fill="#1e293b"></text>
+<rect x="174" y="138" width="216" height="140" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="282" y="156" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">BCR::ABL1: hep açık</text>
+<rect x="212" y="172" width="62" height="18" rx="9" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<rect x="290" y="172" width="62" height="18" rx="9" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<text x="243" y="185" font-size="11" font-weight="800" text-anchor="middle" fill="#78350f">BCR</text>
+<text x="321" y="185" font-size="11" font-weight="800" text-anchor="middle" fill="#78350f">BCR</text>
+<path d="M274 177 q8 -8 16 0 M274 185 q8 8 16 0" fill="none" stroke="#b45309" stroke-width="2"/>
+<ellipse cx="236" cy="212" rx="32" ry="17" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<ellipse cx="328" cy="212" rx="32" ry="17" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="236" y="216" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">kinaz</text>
+<text x="328" y="216" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">kinaz</text>
+<circle cx="200" cy="224" r="7" fill="#fde047" stroke="#a16207" stroke-width="1.5"/><text x="200" y="228" font-size="11" font-weight="800" text-anchor="middle" fill="#713f12">P</text>
+<circle cx="364" cy="224" r="7" fill="#fde047" stroke="#a16207" stroke-width="1.5"/><text x="364" y="228" font-size="11" font-weight="800" text-anchor="middle" fill="#713f12">P</text>
+<path d="M270 206 L292 206" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M294 218 L272 218" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="282" y="248" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">BCR ucu iki proteini birleştirir,</text>
+<text x="282" y="262" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">kinazlar birbirini fosforiller</text>
+<rect x="400" y="42" width="228" height="236" rx="8" fill="#faf5ff" stroke="#d8b4fe" stroke-width="1.5"/>
+<text x="514" y="60" font-size="12" font-weight="800" text-anchor="middle" fill="#4c1d95">İlaçlar kinazın neresine tutunur?</text>
+<g transform="translate(10 0)">
+<path d="M468 112 q46 -44 92 0 l0 0 q24 26 0 66 q-46 38 -92 0 q-24 -36 0 -66z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="514" y="146" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">kinaz</text>
+<path d="M496 91 l8 20 h20 l8 -20z" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="514" y="126" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">ATP cebi</text>
+<path d="M496 195 l8 -18 h20 l8 18z" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="514" y="170" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">miristoil cebi</text>
+<rect x="478" y="70" width="72" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="514" y="84" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">TKİ'ler</text>
+<rect x="474" y="194" width="80" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="514" y="208" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">asiminib</text>
+</g>
+<text x="408" y="98" font-size="11" font-weight="600" fill="#4c1d95">imatinib</text>
+<text x="408" y="112" font-size="11" font-weight="600" fill="#4c1d95">dasatinib</text>
+<text x="408" y="126" font-size="11" font-weight="600" fill="#4c1d95">nilotinib</text>
+<text x="408" y="140" font-size="11" font-weight="600" fill="#4c1d95">bosutinib</text>
+<text x="622" y="90" font-size="11" font-weight="600" text-anchor="end" fill="#4c1d95">ponatinib</text>
+<rect x="406" y="226" width="216" height="44" rx="6" fill="#fff" stroke="#d8b4fe" stroke-width="1.5"/>
+<text x="514" y="243" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">T315I: soldaki dört ilaç etkisiz;</text>
+<text x="514" y="259" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">ponatinib ya da asiminib</text>
+<path d="M282 280 L282 296" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="12" y="300" width="616" height="122" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<rect x="28" y="314" width="176" height="34" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="116" y="335" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">GRB2 → RAS → MAPK</text>
+<rect x="232" y="314" width="176" height="34" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="320" y="335" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">PI3K → AKT</text>
+<rect x="436" y="314" width="176" height="34" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="524" y="335" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">STAT5</text>
+<path d="M116 350 L200 376" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M320 350 L320 376" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M524 350 L440 376" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="130" y="380" width="380" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="320" y="400" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">çoğalma artar · apoptoz azalır · olgunlaşma bozulur</text>
+</svg>

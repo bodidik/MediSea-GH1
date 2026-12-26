@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 462" width="640" height="462" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Feokromositoma ve paragangliomada üç moleküler küme ve hormon tipi</title>
+<desc id="d">Küme 1: mitokondride süksinat dehidrogenaz bozulunca süksinat birikir, prolil hidroksilazı durdurur; HIF-alfa VHL ile yıkılamaz ve oksijen varken hipoksi yanıtı açılır. VHL kaybı aynı yere varır. Küme 2: RET, NF1, HRAS, TMEM127 ve MAX değişiklikleri MAPK ve mTOR kinaz yollarını açar. Küme 3: CSDE1 ve MAML3 değişiklikleri Wnt yolunu açar. Altta katekolamin zinciri: PNMT enzimi noradrenalini adrenaline çevirir; küme 1'de bu enzim çok düşüktür, tümör noradrenalin yapar, küme 2'de adrenalin yapar.</desc>
+<rect width="640" height="462" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">PPGL: üç gen kümesi, üç yol, farklı hormon</text>
+<rect x="12" y="42" width="250" height="282" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="137" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Küme 1 · yalancı hipoksi</text>
+<text x="137" y="78" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">SDHx, FH, VHL, EPAS1</text>
+<ellipse cx="84" cy="118" rx="60" ry="28" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/>
+<path d="M34 118 q10 -20 20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#c2410c" stroke-width="1.5"/>
+<rect x="46" y="106" width="76" height="22" rx="6" fill="#fff" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="84" y="121" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">SDH bozuk</text>
+<path d="M146 118 L164 118" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="168" y="103" width="82" height="30" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="209" y="122" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">süksinat ↑</text>
+<path d="M209 135 L209 158" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#i)"/>
+<rect x="150" y="164" width="100" height="30" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="200" y="183" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">prolil hidroksilaz</text>
+<text x="82" y="172" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">HIF-α normalde</text>
+<text x="82" y="186" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">VHL ile yıkılır</text>
+<path d="M200 196 L200 214" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="26" y="218" width="224" height="32" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="138" y="238" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">HIF-α yıkılmaz, birikir</text>
+<path d="M138 252 L138 266" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="138" y="282" font-size="11" font-weight="700" text-anchor="middle" fill="#1e3a8a">Oksijen varken hipoksi yanıtı:</text>
+<text x="138" y="297" font-size="11" font-weight="700" text-anchor="middle" fill="#1e3a8a">VEGF, yeni damar, çoğalma</text>
+<text x="138" y="315" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">VHL kaybı da aynı yere varır</text>
+<rect x="272" y="42" width="200" height="282" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="372" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Küme 2 · kinaz sinyali</text>
+<text x="372" y="78" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">RET, NF1, HRAS, TMEM127, MAX</text>
+<rect x="284" y="120" width="176" height="12" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+<rect x="338" y="96" width="12" height="56" rx="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="358" y="96" width="12" height="56" rx="5" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="378" y="108" font-size="12" font-weight="800" fill="#7f1d1d">RET</text>
+<text x="456" y="146" font-size="11" font-weight="600" text-anchor="end" fill="#78350f">hücre zarı</text>
+<path d="M354 154 L330 182" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M354 154 L410 182" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="284" y="186" width="84" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="326" y="206" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">MAPK</text>
+<rect x="376" y="186" width="84" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="418" y="206" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">mTOR</text>
+<path d="M326 220 L350 258" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M418 220 L394 258" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="372" y="282" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">Çoğalma ve yaşam</text>
+<text x="372" y="297" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">sinyali hep açık</text>
+<rect x="482" y="42" width="146" height="282" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="555" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#14532d">Küme 3 · Wnt</text>
+<text x="555" y="78" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">CSDE1, MAML3</text>
+<rect x="500" y="104" width="110" height="32" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="555" y="124" font-size="12" font-weight="800" text-anchor="middle" fill="#14532d">Wnt yolu açık</text>
+<path d="M555 138 L555 174" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<ellipse cx="555" cy="206" rx="54" ry="28" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="555" y="210" font-size="11" font-weight="800" text-anchor="middle" fill="#14532d">çekirdek</text>
+<text x="555" y="260" font-size="11" font-weight="700" text-anchor="middle" fill="#14532d">Çoğunlukla sporadik,</text>
+<text x="555" y="275" font-size="11" font-weight="700" text-anchor="middle" fill="#14532d">saldırgan seyir,</text>
+<text x="555" y="290" font-size="11" font-weight="700" text-anchor="middle" fill="#14532d">metastaz riski yüksek</text>
+<rect x="12" y="334" width="616" height="116" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="26" y="353" font-size="12.5" font-weight="800" fill="#0f172a">Hangi hormonu yapar?</text>
+<rect x="26" y="366" width="100" height="32" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="76" y="386" font-size="12" font-weight="800" text-anchor="middle" fill="#1e293b">dopamin</text>
+<path d="M128 382 L186 382" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="190" y="366" width="124" height="32" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="252" y="386" font-size="12" font-weight="800" text-anchor="middle" fill="#1e3a8a">noradrenalin</text>
+<path d="M316 382 L436 382" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="346" y="340" width="60" height="24" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="376" y="356" font-size="12" font-weight="800" text-anchor="middle" fill="#78350f">PNMT</text>
+<path d="M376 365 L376 379" stroke="#b45309" stroke-width="2"/>
+<rect x="440" y="366" width="124" height="32" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="502" y="386" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">adrenalin</text>
+<text x="210" y="418" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">Küme 1 burada durur: PNMT çok düşük</text>
+<text x="502" y="418" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">Küme 2: PNMT var</text>
+<text x="320" y="438" font-size="11" font-weight="600" text-anchor="middle" fill="#475569">Küme 3 iki tipten biri olabilir. PNMT'yi böbrek üstü bezindeki kortizol artırır.</text>
+</svg>
