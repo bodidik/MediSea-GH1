@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Gram negatif bakteride tigesiklinin hedefi ve üç direnç yolu</title>
+<desc id="d">Gram negatif bakteri kesiti: dış zar, periplazma, iç zar. Tigesiklin 30S alt birimine bağlanıp aminoasil-tRNA nın A bölgesine girişini kapatır. Direnç yolları: RND pompaları ilacı iki zarı aşarak dışarı atar; Tet(X) enzimi ilacı C11a konumunda hidroksilleyerek bozar; S10 ribozom proteini mutasyonu bağlanmayı azaltır.</desc>
+<rect width="640" height="420" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tigesikline direnç üç yerde olur: pompa, enzim, ribozom</text>
+<rect x="20" y="92" width="600" height="12" fill="#fde68a" stroke="#d97706"/>
+<rect x="20" y="104" width="600" height="34" fill="#f8fafc" stroke="none"/>
+<rect x="20" y="138" width="600" height="12" fill="#fde68a" stroke="#d97706"/>
+<rect x="20" y="150" width="600" height="176" fill="#f0fdf4" stroke="none"/>
+<text x="28" y="86" font-size="11" font-weight="800" fill="#78350f">dış zar</text>
+<text x="28" y="126" font-size="11" fill="#475569">periplazma</text>
+<text x="28" y="166" font-size="11" font-weight="800" fill="#78350f">iç zar</text>
+<path d="M307.5 64.0 L303.8 70.5 L296.3 70.5 L292.5 64.0 L296.3 57.5 L303.8 57.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M320.5 64.0 L316.8 70.5 L309.3 70.5 L305.5 64.0 L309.3 57.5 L316.8 57.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M333.5 64.0 L329.8 70.5 L322.3 70.5 L318.5 64.0 L322.3 57.5 L329.8 57.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M346.5 64.0 L342.8 70.5 L335.3 70.5 L331.5 64.0 L335.3 57.5 L342.8 57.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><circle cx="289" cy="69" r="4" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<text x="362" y="68" font-size="11.5" font-weight="800" fill="#7f1d1d">tigesiklin</text>
+<path d="M320 76 L320 196" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#o)"/>
+<path d="M100 158 L100 134 L112 120 L112 86 L132 86 L132 120 L144 134 L144 158 Z" fill="#c4b5fd" stroke="#6d28d9" stroke-width="2" stroke-linejoin="round"/>
+<path d="M107.5 186.0 L103.8 192.5 L96.3 192.5 L92.5 186.0 L96.3 179.5 L103.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M120.5 186.0 L116.8 192.5 L109.3 192.5 L105.5 186.0 L109.3 179.5 L116.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M133.5 186.0 L129.8 192.5 L122.3 192.5 L118.5 186.0 L122.3 179.5 L129.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M146.5 186.0 L142.8 192.5 L135.3 192.5 L131.5 186.0 L135.3 179.5 L142.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><circle cx="89" cy="191" r="4" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<path d="M122 174 L122 60" fill="none" stroke="#6d28d9" stroke-width="2" marker-end="url(#o)"/>
+<text x="122" y="214" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">1. RND pompası (ana yol)</text>
+<text x="122" y="232" font-size="11.5" text-anchor="middle" fill="#1e293b">AdeABC: Acinetobacter</text>
+<text x="122" y="248" font-size="11.5" text-anchor="middle" fill="#1e293b">AcrAB-TolC: Enterobacterales</text>
+<text x="122" y="264" font-size="11.5" text-anchor="middle" fill="#1e293b">tmexCD-toprJ: plazmitte</text>
+<text x="122" y="290" font-size="11" text-anchor="middle" fill="#475569">düzenleyici gen bozulunca</text>
+<text x="122" y="304" font-size="11" text-anchor="middle" fill="#475569">pompa sayısı artar</text>
+<path d="M226 160 L226 320" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M414 160 L414 320" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M250 224 C244 204 280 196 320 196 C362 196 396 206 390 224 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M256 232 L384 232 C386 262 356 272 320 272 C284 272 254 262 256 232 Z" fill="#c7d2fe" stroke="#4338ca" stroke-width="2" stroke-linejoin="round"/>
+<text x="276" y="216" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">50S</text>
+<text x="282" y="260" font-size="11" font-weight="800" text-anchor="middle" fill="#4c1d95">30S</text>
+<path d="M236 228 L404 228" fill="none" stroke="#d97706" stroke-width="4"/>
+<rect x="326" y="232" width="36" height="28" rx="5" fill="#fff" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="344" y="257" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">A</text>
+<path d="M334.5 238.0 L330.8 244.5 L323.3 244.5 L319.5 238.0 L323.3 231.5 L330.8 231.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M347.5 238.0 L343.8 244.5 L336.3 244.5 L332.5 238.0 L336.3 231.5 L343.8 231.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M360.5 238.0 L356.8 244.5 L349.3 244.5 L345.5 238.0 L349.3 231.5 L356.8 231.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M373.5 238.0 L369.8 244.5 L362.3 244.5 L358.5 238.0 L362.3 231.5 L369.8 231.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><circle cx="316" cy="243" r="4" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<text x="320" y="290" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">A bölgesi kapanır,</text>
+<text x="320" y="306" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">protein yapımı durur</text>
+<path d="M453.5 186.0 L449.8 192.5 L442.3 192.5 L438.5 186.0 L442.3 179.5 L449.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M466.5 186.0 L462.8 192.5 L455.3 192.5 L451.5 186.0 L455.3 179.5 L462.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M479.5 186.0 L475.8 192.5 L468.3 192.5 L464.5 186.0 L468.3 179.5 L475.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><path d="M492.5 186.0 L488.8 192.5 L481.3 192.5 L477.5 186.0 L481.3 179.5 L488.8 179.5 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><circle cx="435" cy="191" r="4" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<path d="M506 186 L540 186" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M567.5 186.0 L563.8 192.5 L556.3 192.5 L552.5 186.0 L556.3 179.5 L563.8 179.5 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/><path d="M580.5 186.0 L576.8 192.5 L569.3 192.5 L565.5 186.0 L569.3 179.5 L576.8 179.5 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/><path d="M593.5 186.0 L589.8 192.5 L582.3 192.5 L578.5 186.0 L582.3 179.5 L589.8 179.5 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/><path d="M606.5 186.0 L602.8 192.5 L595.3 192.5 L591.5 186.0 L595.3 179.5 L602.8 179.5 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round"/><circle cx="549" cy="191" r="4" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+<ellipse cx="523" cy="206" rx="24" ry="13" fill="#fdba74" stroke="#c2410c" stroke-width="2"/>
+<text x="523" y="210" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">Tet(X)</text>
+<text x="520" y="234" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">2. Enzim ilacı bozar</text>
+<text x="520" y="250" font-size="11.5" text-anchor="middle" fill="#1e293b">C11a’ya OH eklenir</text>
+<text x="520" y="276" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">3. S10 (rpsJ) mutasyonu</text>
+<text x="520" y="292" font-size="11.5" text-anchor="middle" fill="#1e293b">bağlanma azalır;</text>
+<text x="520" y="308" font-size="11.5" text-anchor="middle" fill="#1e293b">tek başına zayıf etki</text>
+<rect x="20" y="340" width="290" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="360" font-size="12.5" font-weight="800" fill="#064e3b">Eski tetrasiklinlerden farkı</text><text x="32" y="379" font-size="11.5" fill="#064e3b">9. konumdaki glisilamido grubu yabani</text><text x="32" y="397" font-size="11.5" fill="#064e3b">Tet(A) pompasını ve ribozom korumasını aşar</text>
+<rect x="330" y="340" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="360" font-size="12.5" font-weight="800" fill="#7f1d1d">Farkı silen değişimler</text><text x="342" y="379" font-size="11.5" fill="#7f1d1d">tet(X3) plazmidi: MİK 64 kat artar</text><text x="342" y="397" font-size="11.5" fill="#7f1d1d">mutasyonlu tet(A): MİK 4–8 kat</text>
+</svg>
