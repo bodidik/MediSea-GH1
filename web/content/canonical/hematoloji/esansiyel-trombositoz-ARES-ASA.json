@@ -1,6 +1,7 @@
 {
   "title": "ET'de Aspirin Formülasyonu: Plain vs. Enteric-Coated (EC) Farmakokinetiği",
   "meta": {
+    "kaynaklar": [{"ad":"Scavone M, Rizzo J, Femia EA, et al. Patients with Essential Thrombocythemia may be Poor Responders to Enteric-Coated Aspirin, but not to Plain Aspirin. Thromb Haemost 2020;120(10):1442–1453","yil":2020,"url":"https://doi.org/10.1055/s-0040-1714351","tur":"makale"}, {"ad":"Rocca B, Tosetto A, Betti S, et al. A randomized double-blind trial of 3 aspirin regimens to optimize antiplatelet therapy in essential thrombocythemia. Blood 2020;136(2):171–182","yil":2020,"url":"https://doi.org/10.1182/blood.2019004596","tur":"makale"}, {"ad":"Rocca B, Tosetto A, Petrucci G, et al. Long-term pharmacodynamic and clinical effects of twice- versus once-daily low-dose aspirin in essential thrombocythemia: The ARES trial. Am J Hematol 2024;99(8):1462–1474","yil":2024,"url":"https://doi.org/10.1002/ajh.27418","tur":"makale"}],
     "kaynakca": "esansiyel-trombositemi",
     "updatedAt": "26 Ara 2026",
     "tags": ["Hematoloji", "ET", "ARES Çalışması", "Plain Aspirin", "Yalancı Direnç", "Farmakokinetik"],
@@ -14,7 +15,7 @@
     },
     {
       "heading": "5. Düz (Plain) Aspirinin Farmakolojik Üstünlüğü",
-      "html": "<p>ARES çalışması verileri, EC formuna dirençli ET hastalarında düz aspirine geçildiğinde trombosit aktivasyon parametrelerinin hızla normale döndüğünü kanıtlamıştır. Düz aspirin:</p><ul class=\"mb-4\"><li>Bireyler arası ihmal edilebilir değişkenlikle hızlı emilim sağlar.</li><li>Sistolik ve diyastolik TxA2 baskılanmasını daha efektif gerçekleştirir.</li><li>Klinik sanılanın aksine, GI kanama veya ülser önlemede EC formuna göre anlamlı bir dezavantaj taşımaz.</li></ul>"
+      "html": "<p>Günde tek doz 100 mg EC aspirin alan 17 ET hastasının 6'sında serum TxB2 yüksek kaldı; 14 gün düz aspirinden sonra serum TxB2 bütün hastalarda düştü (Scavone 2020). ARES çalışması ise aspirinin formunu değil sıklığını karşılaştırdı: günde iki kez 100 mg, serum TxB2'yi tek dozdan belirgin daha iyi baskıladı (Rocca 2020, Rocca 2024). Düz aspirin:</p><ul class=\"mb-4\"><li>Bireyler arası ihmal edilebilir değişkenlikle hızlı emilim sağlar.</li><li>Serum TxB2 ile ölçülen TxA2 yapımını daha güvenilir baskılar; ancak ET'de dozdan 24 saat sonra serum TxB2 yine yüksek bulunabilir (Scavone 2020).</li><li>Klinik sanılanın aksine, GI kanama veya ülser önlemede EC formuna göre anlamlı bir dezavantaj taşımaz.</li></ul>"
     },
     {
       "heading": "6. Gastrointestinal Güvenlik Mitinin Çöküşü",
