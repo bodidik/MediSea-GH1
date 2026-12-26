@@ -5,8 +5,14 @@ import { useEffect, useState } from "react";
 /**
  * ROTA ÇİZGİSİ — konu sayfasında okuma ilerlemesi (27 Eylül 2026).
  *
- * Yapışkan başlığın hemen altında, haritadaki rota gibi kesikli ince bir
+ * Yapışkan başlığın alt kenarında, haritadaki rota gibi kesikli ince bir
  * çizgi; okunan kısım dolu çizgiye döner, ucunda küçük bir yelkenli ilerler.
+ *
+ * METNİN ÜZERİNDEN GEÇMEZ (26 Aralık 2026): şerit bütünüyle başlığın içinde
+ * durur (53–65px; başlıktaki düğmeler 54px'te bitiyor), yelkenli çizginin
+ * ÜSTÜNDE yüzer. `!mt-0` şart: sayfadaki `space-y-8` kabı sabit konumlu
+ * ögeye de 32px üst boşluk veriyor, çizgi 65 yerine 97px'te metni çiziyordu.
+ *
  * Süs ve yön duygusu: `aria-hidden`, tıklamayı almaz, baskıda basılmaz.
  * İlerleme okuma kabından (`[data-readable]`) ölçülür, sayfanın tamamından
  * değil — alttaki kaynaklar ve kenar çubuğu okunacak metin sayılmasın.
@@ -57,16 +63,16 @@ export default function RotaCizgisi({ hedef = "[data-readable]" }: { hedef?: str
     <div
       aria-hidden="true"
       data-rota-cizgisi
-      className="pointer-events-none fixed inset-x-0 top-[65px] z-40 h-4 print:hidden"
+      className="pointer-events-none fixed inset-x-0 top-[53px] z-50 !mt-0 h-3 print:hidden"
     >
       {/* rotanın tamamı — kesikli */}
-      <div className="absolute inset-x-0 top-0 h-px bg-[repeating-linear-gradient(90deg,rgba(14,116,144,0.28)_0_6px,transparent_6px_12px)]" />
+      <div className="absolute inset-x-0 bottom-0 h-px bg-[repeating-linear-gradient(90deg,rgba(14,116,144,0.28)_0_6px,transparent_6px_12px)]" />
       {/* okunan kısım */}
-      <div className="absolute left-0 top-0 h-[2px] rounded-r bg-sky-600/60" style={{ width: `${yuzde}%` }} />
+      <div className="absolute left-0 bottom-0 h-[2px] rounded-r bg-sky-600/60" style={{ width: `${yuzde}%` }} />
       {/* rotanın ucundaki yelkenli — kenardan taşmasın diye kendi genişliği kadar geri */}
       <svg
-        className="absolute top-[2px] h-3.5 w-4 text-blue-900/70"
-        style={{ left: `calc(${yuzde}% - ${(oran * 16).toFixed(1)}px)` }}
+        className="absolute bottom-px h-[11px] w-[13px] text-blue-900/70"
+        style={{ left: `calc(${yuzde}% - ${(oran * 13).toFixed(1)}px)` }}
         viewBox="0 0 16 14"
         fill="currentColor"
       >
