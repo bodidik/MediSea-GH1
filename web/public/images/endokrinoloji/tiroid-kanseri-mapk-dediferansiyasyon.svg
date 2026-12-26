@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 476" width="640" height="476" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Tiroid kanserinde MAPK yolundaki mutasyonlar, kanser tipleri ve farklılaşmanın kaybı</title>
+<desc id="d">Folikül hücresinde RET/PTC, RAS ve BRAF aynı MAPK yolunun ardışık basamaklarıdır; biri açık kalınca çoğalma sinyali sürer. BRAF mutasyonlu papiller kanserde iyot pompası NIS azalır. Papiller kanserde BRAF ve RET/PTC, foliküler kanserde RAS ve PAX8::PPARG görülür. TERT ve TP53 eklenince anaplastik kansere ilerler. Medüller kanser C hücresinden, RET nokta mutasyonuyla gelişir. Dabrafenib BRAF'ı, trametinib MEK'i engeller.</desc>
+<rect width="640" height="476" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Tiroid kanseri: aynı yolun farklı basamakları bozulur</text>
+<rect x="12" y="42" width="616" height="172" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="26" y="62" font-size="13" font-weight="800" fill="#0f172a">Folikül hücresinde MAPK yolu</text>
+<rect x="26" y="84" width="84" height="38" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="68" y="100" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">RET/PTC</text>
+<text x="68" y="114" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">füzyon</text>
+<path d="M112 103 L132 103" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="136" y="84" width="84" height="38" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="178" y="100" font-size="11" font-weight="800" text-anchor="middle" fill="#78350f">RAS</text>
+<text x="178" y="114" font-size="11" font-weight="800" text-anchor="middle" fill="#78350f">mutasyon</text>
+<path d="M222 103 L242 103" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="246" y="84" width="92" height="38" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="292" y="100" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">BRAF</text>
+<text x="292" y="114" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">V600E</text>
+<path d="M340 103 L360 103" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="364" y="84" width="62" height="38" rx="8" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<text x="395" y="107" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">MEK</text>
+<path d="M428 103 L448 103" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="452" y="84" width="62" height="38" rx="8" fill="#fff" stroke="#64748b" stroke-width="1.5"/>
+<text x="483" y="107" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">ERK</text>
+<path d="M516 103 L534 103" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="580" y="100" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">çoğalma</text>
+<text x="580" y="114" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">sürer</text>
+<path d="M292 142 L292 128" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#i)"/>
+<rect x="246" y="144" width="92" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="292" y="158" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">dabrafenib</text>
+<path d="M395 142 L395 128" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#i)"/>
+<rect x="349" y="144" width="92" height="20" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="395" y="158" font-size="11" font-weight="800" text-anchor="middle" fill="#581c87">trametinib</text>
+<text x="122" y="146" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">Biri açık kalırsa yol açık kalır;</text>
+<text x="122" y="160" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">aynı tümörde genellikle</text>
+<text x="122" y="174" font-size="11" font-weight="600" text-anchor="middle" fill="#334155">yalnız biri bulunur</text>
+<rect x="452" y="138" width="164" height="66" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="534" y="156" font-size="11" font-weight="700" text-anchor="middle" fill="#4c1d95">BRAF mutasyonunda</text>
+<text x="534" y="173" font-size="11" font-weight="700" text-anchor="middle" fill="#4c1d95">iyot pompası (NIS) azalır:</text>
+<text x="534" y="190" font-size="11" font-weight="700" text-anchor="middle" fill="#4c1d95">iyot tutulumu zayıflar</text>
+<text x="26" y="200" font-size="11" font-weight="600" fill="#475569">RAS, PI3K-AKT yolunu da çalıştırır</text>
+<path d="M106 216 L106 232" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M320 216 L320 232" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="12" y="236" width="198" height="106" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="111" y="256" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Papiller</text>
+<text x="111" y="276" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">BRAF V600E: en sık</text>
+<text x="111" y="293" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">RET/PTC: ışınlamayla ilişkili</text>
+<text x="111" y="310" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">MAPK çıkışı en yüksek</text>
+<text x="111" y="327" font-size="11" font-weight="600" text-anchor="middle" fill="#7f1d1d">(BRAF benzeri)</text>
+<rect x="221" y="236" width="198" height="106" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="320" y="256" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Foliküler</text>
+<text x="320" y="276" font-size="11" font-weight="600" text-anchor="middle" fill="#78350f">RAS mutasyonu</text>
+<text x="320" y="293" font-size="11" font-weight="600" text-anchor="middle" fill="#78350f">ya da PAX8::PPARG füzyonu</text>
+<text x="320" y="310" font-size="11" font-weight="600" text-anchor="middle" fill="#78350f">ikisi birlikte çok seyrek</text>
+<text x="320" y="327" font-size="11" font-weight="600" text-anchor="middle" fill="#78350f">(RAS benzeri)</text>
+<rect x="430" y="236" width="198" height="106" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="529" y="256" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Medüller</text>
+<text x="529" y="276" font-size="11" font-weight="600" text-anchor="middle" fill="#1e3a8a">folikülden değil, C hücresinden</text>
+<text x="529" y="293" font-size="11" font-weight="600" text-anchor="middle" fill="#1e3a8a">RET nokta mutasyonu</text>
+<text x="529" y="310" font-size="11" font-weight="600" text-anchor="middle" fill="#1e3a8a">kalıtsalı MEN2'de</text>
+<text x="529" y="327" font-size="11" font-weight="600" text-anchor="middle" fill="#1e3a8a">iyot tutmaz</text>
+<path d="M111 344 L190 370" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<path d="M320 344 L280 370" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#o)"/>
+<rect x="12" y="374" width="407" height="58" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="215" y="394" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Az diferansiye → anaplastik</text>
+<text x="215" y="416" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">TERT promotör ve TP53 mutasyonları eklenir, tiroid kimliği silinir</text>
+<rect x="430" y="374" width="198" height="58" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="529" y="394" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">Kalsitonin yapar;</text>
+<text x="529" y="412" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">radyoiyot ve TSH baskısı etkisiz</text>
+<rect x="12" y="440" width="616" height="28" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="320" y="458" font-size="11" font-weight="700" text-anchor="middle" fill="#1e293b">Belirsiz sitolojide (Bethesda III–IV) bu genlere bakmak gereksiz ameliyatı azaltabilir</text>
+</svg>

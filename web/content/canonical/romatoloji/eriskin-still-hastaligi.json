@@ -2,7 +2,7 @@
   "title": "Erişkin Still Hastalığı: Tanı, Tedavi ve Makrofaj Aktivasyon Sendromu",
   "meta": {
     "nisan": "yuzbasi",
-    "updatedAt": "24 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Romatoloji",
       "Still Hastalığı",
@@ -138,6 +138,24 @@
         "ad": "Kastner DL. The Systemic Autoinflammatory Diseases. Bölüm 240. Elsevier",
         "yil": 2026,
         "tur": "kitap"
+      },
+      {
+        "ad": "Feist E, Mitrovic S, Fautrel B. Mechanisms, biomarkers and targets for adult-onset Still's disease. Nat Rev Rheumatol 2018;14(10):603–618",
+        "yil": 2018,
+        "url": "https://doi.org/10.1038/s41584-018-0081-x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Hu Q, Shi H, Zeng T, et al. Increased neutrophil extracellular traps activate NLRP3 and inflammatory macrophages in adult-onset Still's disease. Arthritis Res Ther 2019;21(1):9",
+        "yil": 2019,
+        "url": "https://doi.org/10.1186/s13075-018-1800-z",
+        "tur": "makale"
+      },
+      {
+        "ad": "Shiga T, Nozaki Y, Tomita D, et al. Usefulness of interleukin-18 as a diagnostic biomarker to differentiate adult-onset Still's disease with/without macrophage activation syndrome from other secondary hemophagocytic lymphohistiocytosis in adults. Front Immunol 2021;12:750114",
+        "yil": 2021,
+        "url": "https://doi.org/10.3389/fimmu.2021.750114",
+        "tur": "makale"
       }
     ]
   },
@@ -152,7 +170,7 @@
     },
     {
       "heading": "🧬 3. Patogenez",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kesin neden bilinmiyor. Doğal bağışıklık hücrelerinin etkinleşmesiyle oluşan bir \"sitokin fırtınası\" düşünülür; enfeksiyon ya da genetik tetikleyiciler rol oynayabilir. Otoantikor ya da antijene özgü T ve B hücrelerinin sürdüğü otoimmün hastalıklardan bu yönüyle ayrılır (UpToDate). IL-1, IL-6 ve IL-18 aşırı üretimi, inflamazom düzensizliğine bağlı olabilir; bu yüzden bazı yazarlar Still'i ailesel olmayan (poligenik) otoinflamatuvar hastalıklar arasında sayar. Süreğen hastalıkta edinsel bağışıklığın da payı gösterilmiştir (EULAR/PReS 2024).</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Kesin neden bilinmiyor. Doğal bağışıklık hücrelerinin etkinleşmesiyle oluşan bir \"sitokin fırtınası\" düşünülür; enfeksiyon ya da genetik tetikleyiciler rol oynayabilir. Otoantikor ya da antijene özgü T ve B hücrelerinin sürdüğü otoimmün hastalıklardan bu yönüyle ayrılır (UpToDate). IL-1, IL-6 ve IL-18 aşırı üretimi, inflamazom düzensizliğine bağlı olabilir; bu yüzden bazı yazarlar Still'i ailesel olmayan (poligenik) otoinflamatuvar hastalıklar arasında sayar. Süreğen hastalıkta edinsel bağışıklığın da payı gösterilmiştir (EULAR/PReS 2024).</p><figure class=\"my-6\"><a href=\"/images/romatoloji/still-sitokin-firtinasi-mas.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/romatoloji/still-sitokin-firtinasi-mas.svg\" width=\"640\" height=\"474\" loading=\"lazy\" alt=\"Tetik, makrofaj ve nötrofilde NLRP3 inflamozomunu açar; IL-1 beta ve IL-18 olgunlaşır, IL-6 ve TNF artar. IL-18 çok yükselirse T hücresinden gelen interferon gama makrofajı kızıştırır ve MAS oluşur. İlaçların etki yeri gösterilir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Still hastalığında sitokin fırtınası ve MAS'a geçiş (şematik; Feist 2018, Hu 2019, Shiga 2021). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "🩺 4. Klinik Görünüm",

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Akut koroner sendromda plak yırtılması ve plak erozyonunun karşılaştırması</title>
+<desc id="d">Solda plak yırtılması: geniş nekrotik çekirdeğin üstündeki ince kılıf, makrofajların MMP enzimleriyle incelip yırtılır, doku faktörü kana değer ve damarı çoğu kez tam tıkayan pıhtı oluşur. Sağda plak erozyonu: kılıf sağlamdır, ama hyaluronandan zengin yüzeyde TLR2 ve nötrofil etkisiyle endotel dökülür ve pıhtı çoğu kez damarı kısmen tıkar. Tam tıkanma STEMI, kısmi tıkanma NSTE-AKS tablosu yapar.</desc>
+<rect width="640" height="470" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Koroner pıhtının iki kapısı: plak yırtılır ya da yüzeyi soyulur</text>
+<rect x="12" y="42" width="304" height="330" rx="8" fill="#fffafa" stroke="#fca5a5" stroke-width="1.5"/>
+<rect x="324" y="42" width="304" height="330" rx="8" fill="#fafcff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="164" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Plak yırtılması (en sık)</text>
+<text x="476" y="62" font-size="13" font-weight="800" text-anchor="middle" fill="#1e3a8a">Plak erozyonu</text>
+<rect x="24" y="74" width="280" height="14" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="24" y="88" width="280" height="92" fill="#fff1f2"/>
+<rect x="24" y="180" width="280" height="14" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="336" y="74" width="280" height="14" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="336" y="88" width="280" height="92" fill="#fff1f2"/>
+<rect x="336" y="180" width="280" height="14" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<path d="M50 180 C80 180 86 128 164 128 C242 128 248 180 278 180 z" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<ellipse cx="164" cy="162" rx="62" ry="16" fill="#a16207" stroke="#713f12" stroke-width="1.5"/>
+<text x="164" y="166" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">nekrotik çekirdek</text>
+<path d="M148 127 L156 147 L172 147 L180 128 z" fill="#a16207" stroke="#713f12" stroke-width="1.5"/>
+<path d="M122 126 q-8 -34 24 -36 q20 -4 42 2 q30 6 20 36 q-18 -4 -28 0 l-6 12 h-18 l-8 -13 q-14 -4 -26 -1z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="166" y="113" font-size="12" font-weight="800" text-anchor="middle" fill="#fff">pıhtı</text>
+<circle cx="106" cy="148" r="6" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="222" cy="148" r="6" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<circle cx="92" cy="160" r="6" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<path d="M362 180 C392 180 398 128 476 128 C554 128 560 180 590 180 z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M398 164 q12 -8 24 0 q-12 8 -24 0z" fill="#60a5fa" stroke="#1d4ed8"/>
+<path d="M434 158 q12 -8 24 0 q-12 8 -24 0z" fill="#60a5fa" stroke="#1d4ed8"/>
+<path d="M470 166 q12 -8 24 0 q-12 8 -24 0z" fill="#60a5fa" stroke="#1d4ed8"/>
+<path d="M506 158 q12 -8 24 0 q-12 8 -24 0z" fill="#60a5fa" stroke="#1d4ed8"/>
+<path d="M540 168 q12 -8 24 0 q-12 8 -24 0z" fill="#60a5fa" stroke="#1d4ed8"/>
+<ellipse cx="388" cy="162" rx="7" ry="4" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<ellipse cx="402" cy="149" rx="7" ry="4" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<ellipse cx="416" cy="139" rx="7" ry="4" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<ellipse cx="536" cy="139" rx="7" ry="4" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<ellipse cx="550" cy="149" rx="7" ry="4" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<ellipse cx="564" cy="162" rx="7" ry="4" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<path d="M440 128 q2 -20 26 -20 q34 -4 46 20 q-36 -6 -72 0z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="476" y="123" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">pıhtı</text>
+<circle cx="434" cy="116" r="6" fill="#fbcfe8" stroke="#be185d" stroke-width="1.5"/>
+<circle cx="522" cy="114" r="6" fill="#fbcfe8" stroke="#be185d" stroke-width="1.5"/>
+<text x="164" y="104" font-size="11" font-weight="600" text-anchor="middle" fill="#1e293b"></text>
+<circle cx="32" cy="210" r="5" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="42" y="214" font-size="11" font-weight="600" fill="#475569">makrofaj</text>
+<rect x="110" y="206" width="14" height="8" rx="2" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>
+<text x="130" y="214" font-size="11" font-weight="600" fill="#475569">ince kılıf (&lt;65 µm)</text>
+<ellipse cx="340" cy="210" rx="6" ry="4" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<text x="350" y="214" font-size="11" font-weight="600" fill="#475569">endotel</text>
+<circle cx="406" cy="210" r="5" fill="#fbcfe8" stroke="#be185d" stroke-width="1.5"/>
+<text x="415" y="214" font-size="11" font-weight="600" fill="#475569">nötrofil</text>
+<path d="M472 210 q10 -7 20 0 q-10 7 -20 0z" fill="#60a5fa" stroke="#1d4ed8"/>
+<text x="498" y="214" font-size="11" font-weight="600" fill="#475569">düz kas hücresi</text>
+<rect x="28" y="226" width="272" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="164" y="246" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">Makrofaj MMP'leri kolajeni yıkar, kılıf incelir</text>
+<path d="M164 260 L164 272" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="28" y="276" width="272" height="32" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="164" y="296" font-size="11" font-weight="700" text-anchor="middle" fill="#7f1d1d">Kılıf yırtılır, doku faktörü kana değer</text>
+<path d="M164 310 L164 322" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="28" y="326" width="272" height="34" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="164" y="347" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">Trombin hızla artar, pıhtı sıklıkla tam tıkar</text>
+<rect x="340" y="226" width="272" height="32" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="476" y="246" font-size="11" font-weight="700" text-anchor="middle" fill="#1e3a8a">Yüzeyde hyaluronan birikir, TLR2 uyarılır</text>
+<path d="M476 260 L476 272" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="340" y="276" width="272" height="32" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="476" y="296" font-size="11" font-weight="700" text-anchor="middle" fill="#1e3a8a">Nötrofil gelir, endotel ölür ve dökülür</text>
+<path d="M476 310 L476 322" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="340" y="326" width="272" height="34" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="476" y="347" font-size="11" font-weight="800" text-anchor="middle" fill="#1e3a8a">Kılıf sağlam, pıhtı sıklıkla kısmen tıkar</text>
+<path d="M164 374 L164 392" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M476 374 L476 392" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M300 366 L350 396" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#o)" stroke-dasharray="5 4"/>
+<path d="M340 366 L290 396" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#o)" stroke-dasharray="5 4"/>
+<rect x="12" y="398" width="304" height="60" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="164" y="423" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">Tam tıkanma: STEMI</text>
+<text x="164" y="441" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">duvarın tamamında iskemi</text>
+<rect x="324" y="398" width="304" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="476" y="423" font-size="12" font-weight="800" text-anchor="middle" fill="#78350f">Kısmi ya da gelip geçen: NSTE-AKS</text>
+<text x="476" y="441" font-size="12" font-weight="800" text-anchor="middle" fill="#78350f">endokard altında iskemi</text>
+</svg>

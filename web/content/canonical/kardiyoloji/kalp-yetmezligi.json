@@ -2,7 +2,7 @@
   "title": "Kalp Yetersizliği: Kapsamlı Tanı ve Yönetim",
   "meta": {
     "kaynakca": "kalp-yetersizligi",
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": [
       "Kardiyoloji",
       "Kalp Yetersizliği",
@@ -49,6 +49,24 @@
         "yil": 2026,
         "url": "https://shop.elsevier.com/books/braunwald-s-heart-disease-2-vol-set/bonow/978-0-443-24974-7",
         "tur": "kitap"
+      },
+      {
+        "ad": "Borlaug BA, Nishimura RA, Sorajja P, et al. Exercise hemodynamics enhance diagnosis of early heart failure with preserved ejection fraction. Circ Heart Fail 2010;3(5):588–595",
+        "yil": 2010,
+        "url": "https://doi.org/10.1161/circheartfailure.109.930701",
+        "tur": "makale"
+      },
+      {
+        "ad": "Obokata M, Reddy YNV, Pislaru SV, et al. Evidence supporting the existence of a distinct obese phenotype of heart failure with preserved ejection fraction. Circulation 2017;136(1):6–19",
+        "yil": 2017,
+        "url": "https://doi.org/10.1161/circulationaha.116.026807",
+        "tur": "makale"
+      },
+      {
+        "ad": "Paulus WJ, Tschöpe C. A novel paradigm for heart failure with preserved ejection fraction: comorbidities drive myocardial dysfunction and remodeling through coronary microvascular endothelial inflammation. J Am Coll Cardiol 2013;62(4):263–271",
+        "yil": 2013,
+        "url": "https://doi.org/10.1016/j.jacc.2013.02.092",
+        "tur": "makale"
       }
     ]
   },
@@ -75,7 +93,7 @@
     },
     {
       "heading": "5. HFpEF ve HFmrEF",
-      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Braunwald 13. baskı (Lam-Shah-Solomon)</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>Yakın zamana kadar tedavi ampirikti; temel diüretikle <strong>dekonjesyondu</strong>.</li><li><strong>SGLT2 inhibitörleri</strong> birçok çalışmada EF yelpazesinin tamamında, EF yükseldikçe azalmayan bir yarar gösterdi ve HFpEF'te de HFrEF'te de <strong>standart bakım</strong> sayılmalı (EMPEROR-Preserved, DELIVER).</li><li>HFmrEF'in, HFrEF'te yararlı RAAS blokajı ve sakubitril-valsartandan yararlanabileceğine dair kanıt var.</li><li>Obezite HFpEF'in önemli bir parçasıdır; tedavisi plana girmelidir. Semaglutid çalışmalarında obez HFpEF hastalarında kilo kaybı, yaşam kalitesi ve egzersiz kapasitesi düzeldi.</li></ul></div>"
+      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Braunwald 13. baskı (Lam-Shah-Solomon)</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li>Yakın zamana kadar tedavi ampirikti; temel diüretikle <strong>dekonjesyondu</strong>.</li><li><strong>SGLT2 inhibitörleri</strong> birçok çalışmada EF yelpazesinin tamamında, EF yükseldikçe azalmayan bir yarar gösterdi ve HFpEF'te de HFrEF'te de <strong>standart bakım</strong> sayılmalı (EMPEROR-Preserved, DELIVER).</li><li>HFmrEF'in, HFrEF'te yararlı RAAS blokajı ve sakubitril-valsartandan yararlanabileceğine dair kanıt var.</li><li>Obezite HFpEF'in önemli bir parçasıdır; tedavisi plana girmelidir. Semaglutid çalışmalarında obez HFpEF hastalarında kilo kaybı, yaşam kalitesi ve egzersiz kapasitesi düzeldi.</li></ul></div><figure class=\"my-6\"><a href=\"/images/kardiyoloji/hfpef-sert-ventrikul-egzersiz-basinc.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/kardiyoloji/hfpef-sert-ventrikul-egzersiz-basinc.svg\" width=\"640\" height=\"476\" loading=\"lazy\" alt=\"Obezite, diyabet ve hipertansiyonun yangısı küçük damarda nitrik oksidi azaltır, kalp kasında titin sertleşir. Dinlenirken basınç normal olabilir; egzersizde sert ventrikül dolamaz, PCWP 25 mmHg ve üstüne çıkar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. HFpEF: yangıdan sert ventriküle, egzersizde artan basınca (şematik; Paulus 2013, Borlaug 2010, Obokata 2017). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "6. Cihaz Tedavisi ve İleri KY",
