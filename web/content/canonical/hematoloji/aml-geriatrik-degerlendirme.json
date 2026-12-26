@@ -1,8 +1,9 @@
 {
   "title": "Yaşlı AML Hastalarında Kapsamlı Geriatrik Değerlendirme (KGD)",
   "meta": {
+    "kaynaklar": [{"ad":"Klepin HD, Geiger AM, Tooze JA, et al. Geriatric assessment predicts survival for older adults receiving induction chemotherapy for acute myelogenous leukemia. Blood 2013;121(21):4287–4294","yil":2013,"url":"https://doi.org/10.1182/blood-2012-12-471680","tur":"makale"}, {"ad":"Short Physical Performance Battery Protocol and Score Sheet (4 metre yürüme süresi puanları)","url":"https://www.sralab.org/sites/default/files/2018-03/SPPB-Score-Tool.pdf"}],
     "kaynakca": "aml",
-    "updatedAt": "29 May 2026",
+    "updatedAt": "26 Ara 2026",
     "tags": ["Hematoloji", "Geriatri", "AML", "Kırılganlık", "KGD"],
     "parent": "aml",
     "order": 1
@@ -14,7 +15,7 @@
     },
     {
       "heading": "🚶 2. Fonksiyonel Durum ve Fiziksel Performans",
-      "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Günlük Yaşam Aktiviteleri (ADL / IADL)</h4><p class=\"text-[11px] text-sky-800 leading-relaxed mb-2\">Hastanın beslenme/giyinme gibi temel ihtiyaçlarını (ADL) ve finans yönetimi/alışveriş gibi bağımsız yaşama becerilerini (IADL) değerlendirir.</p><p class=\"text-[11px] font-bold text-slate-900 bg-sky-200 p-2 rounded\">Klinik Önemi: IADL'deki bozulma, hastanın yaşı veya ECOG skorundan bağımsız olarak genel sağkalımı olumsuz etkiler.</p></div></div><div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Kısa Fiziksel Performans Bataryası (SPPB)</h4><p class=\"text-[11px] text-amber-800 leading-relaxed mb-2\">Yürüyüş hızı, denge testleri ve sandalyeden kalkma süresini içeren nesnel bir ölçümdür.</p><p class=\"text-[11px] font-bold text-slate-900 bg-amber-200 p-2 rounded\">Kritik Nokta: SPPB skorunun 9'un altında olması veya 4 metrelik yürüme hızının &lt;4.8 saniye olması fiziksel kırılganlığı gösterir; yoğun kemoterapi toksisitesiyle bağımsız ilişkilidir.</p></div></div></div>"
+      "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div><div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Günlük Yaşam Aktiviteleri (ADL / IADL)</h4><p class=\"text-[11px] text-sky-800 leading-relaxed mb-2\">Hastanın beslenme/giyinme gibi temel ihtiyaçlarını (ADL) ve finans yönetimi/alışveriş gibi bağımsız yaşama becerilerini (IADL) değerlendirir.</p><p class=\"text-[11px] font-bold text-slate-900 bg-sky-200 p-2 rounded\">Klinik Önemi: IADL'deki bozulma, hastanın yaşı veya ECOG skorundan bağımsız olarak genel sağkalımı olumsuz etkiler.</p></div></div><div><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm h-full\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Kısa Fiziksel Performans Bataryası (SPPB)</h4><p class=\"text-[11px] text-amber-800 leading-relaxed mb-2\">Yürüyüş hızı, denge testleri ve sandalyeden kalkma süresini içeren nesnel bir ölçümdür.</p><p class=\"text-[11px] font-bold text-slate-900 bg-amber-200 p-2 rounded\">Kritik Nokta: SPPB skorunun 9'un altında olması fiziksel işlev kaybını gösterir; yoğun indüksiyon planlanan 60 yaş ve üstü hastalarda daha kısa genel sağkalımla bağımsız ilişkilidir (Klepin 2013). 4 metreyi 4,82 saniyenin altında yürümek yürüme testinde tam puandır (4 puan); süre uzadıkça puan düşer.</p></div></div></div>"
     },
     {
       "heading": "🩺 3. Komorbidite ve Kognitif Fonksiyonlar",
