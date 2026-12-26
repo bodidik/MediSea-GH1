@@ -161,8 +161,8 @@
   <g class="a g2">
     <path class="a ciz" pathLength="1" d="M104,176 Q200,200 252,280" stroke="#dc2626" stroke-width="2.2" fill="none" marker-end="url(#tbar)"/>
   </g>
-  <text x="264" y="236" font-size="13.5" text-anchor="middle" fill="#78350f">ATP → cAMP</text>
-  <text class="a camp" x="264" y="258" font-size="16" font-weight="800" text-anchor="middle" fill="#dc2626">cAMP ↓</text>
+  <text x="275" y="236" font-size="13.5" text-anchor="middle" fill="#78350f">ATP → cAMP</text>
+  <text class="a camp" x="276" y="258" font-size="16" font-weight="800" text-anchor="middle" fill="#dc2626">cAMP ↓</text>
 
   <!-- VGCC -->
   <rect x="440" y="284" width="20" height="54" rx="6" fill="#a78bfa" stroke="#6d28d9"/>
@@ -175,8 +175,8 @@
   <!-- Ca girişi engelli -->
   <path d="M469,360 L469,240" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#okK)"/>
   <g class="a ca">
-    <circle cx="469" cy="372" r="9" fill="#ede9fe" stroke="#7c3aed"/>
-    <text x="469" y="376" font-size="9.5" font-weight="700" text-anchor="middle" fill="#5b21b6">Ca</text>
+    <circle cx="469" cy="372" r="10.5" fill="#ede9fe" stroke="#7c3aed"/>
+    <text x="469" y="376" font-size="11" font-weight="700" text-anchor="middle" fill="#5b21b6">Ca</text>
   </g>
   <g class="a engel merkez">
     <path d="M455,214 L483,242 M483,214 L455,242" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
@@ -223,8 +223,8 @@
   <!-- GIRK: kapalıyken iki yarı birbirine yaslı, açılınca ayrılır -->
   <rect class="a kapiSol" x="330" y="398" width="20" height="54" rx="6" fill="#86efac" stroke="#15803d"/>
   <rect class="a kapiSag" x="372" y="398" width="20" height="54" rx="6" fill="#86efac" stroke="#15803d"/>
-  <text x="361" y="476" font-size="15" font-weight="800" text-anchor="middle" fill="#14532d">GIRK</text>
-  <text x="361" y="494" font-size="12.5" text-anchor="middle" fill="#166534">K⁺ kanalı açılır</text>
+  <text x="402" y="464" font-size="15" font-weight="800" text-anchor="start" fill="#14532d">GIRK</text>
+  <text x="402" y="482" font-size="12.5" text-anchor="start" fill="#166534">K⁺ kanalı açılır</text>
   <g class="a g4">
     <path class="a ciz" pathLength="1" d="M167,522 Q290,520 350,500" stroke="#15803d" stroke-width="2.2" fill="none" marker-end="url(#ok)"/>
   </g>

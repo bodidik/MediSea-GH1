@@ -12,8 +12,8 @@
 <text x="565" y="66" text-anchor="middle" font-size="12.5" font-weight="800" fill="#7f1d1d">KAN</text>
 <text x="565" y="83" text-anchor="middle" font-size="11" fill="#7f1d1d">(interstisyum)</text>
 <rect x="140" y="44" width="360" height="380" rx="18" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
-<text x="148" y="62" font-size="10.5" fill="#475569">apikal zar</text>
-<text x="492" y="62" text-anchor="end" font-size="10.5" fill="#475569">bazolateral zar</text>
+<text x="148" y="62" font-size="11" fill="#475569">apikal zar</text>
+<text x="492" y="62" text-anchor="end" font-size="11" fill="#475569">bazolateral zar</text>
 <circle cx="565" cy="128" r="22" fill="#fbbf24" stroke="#b45309"/>
 <text x="565" y="133" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">AVP</text>
 <path d="M543 128 L506 128" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#o)"/>
@@ -30,22 +30,22 @@
 <rect x="320" y="288" width="130" height="36" rx="8" fill="#7c3aed"/><text x="385" y="311" text-anchor="middle" fill="#fff">PKA aktive</text>
 </g>
 <g fill="#bae6fd" stroke="#0284c7">
-<circle cx="250" cy="300" r="15"/><circle cx="215" cy="330" r="15"/><circle cx="262" cy="345" r="15"/>
+<circle cx="250" cy="300" r="19"/><circle cx="215" cy="330" r="19"/><circle cx="262" cy="345" r="19"/>
 </g>
-<g font-size="9" font-weight="800" fill="#0c4a6e" text-anchor="middle"><text x="250" y="303">AQP2</text><text x="215" y="333">AQP2</text><text x="262" y="348">AQP2</text></g>
-<text x="238" y="378" text-anchor="middle" font-size="11" fill="#334155">veziküllerde bekleyen AQP2</text>
+<g font-size="11" font-weight="800" fill="#0c4a6e" text-anchor="middle"><text x="250" y="304">AQP2</text><text x="215" y="334">AQP2</text><text x="262" y="349">AQP2</text></g>
+<text x="238" y="380" text-anchor="middle" font-size="11" fill="#334155">veziküllerde bekleyen AQP2</text>
 <path d="M320 306 L280 306" stroke="#334155" stroke-width="2" fill="none" marker-end="url(#o)"/>
 <path d="M226 286 C200 240 175 200 158 172" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="6 4" fill="none" marker-end="url(#s)"/>
-<text x="168" y="290" font-size="11.5" font-weight="700" fill="#0c4a6e" transform="rotate(-58 168 290)">translokasyon</text>
+<text x="208" y="242" font-size="11.5" font-weight="700" fill="#0c4a6e">translokasyon</text>
 <rect x="134" y="140" width="26" height="54" rx="6" fill="#0284c7"/>
-<text x="114" y="200" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0c4a6e">AQP2</text>
+<text x="109" y="205" text-anchor="middle" font-size="11" font-weight="800" fill="#0c4a6e">AQP2</text>
 <path d="M60 167 L130 167" stroke="#0284c7" stroke-width="3" fill="none" marker-end="url(#s)"/>
 <text x="75" y="158" text-anchor="middle" font-size="13" font-weight="800" fill="#0c4a6e">H₂O</text>
 <rect x="488" y="200" width="24" height="60" rx="6" fill="#38bdf8"/>
-<text x="470" y="282" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0c4a6e">AQP3/4</text>
+<text x="470" y="282" text-anchor="middle" font-size="11" font-weight="800" fill="#0c4a6e">AQP3/4</text>
 <path d="M170 218 L484 218" stroke="#0284c7" stroke-width="2" stroke-dasharray="3 5" fill="none"/>
 <path d="M514 218 L590 218" stroke="#0284c7" stroke-width="3" fill="none" marker-end="url(#s)"/>
-<text x="565" y="208" text-anchor="middle" font-size="13" font-weight="800" fill="#0c4a6e">H₂O</text>
+<text x="545" y="206" text-anchor="middle" font-size="13" font-weight="800" fill="#0c4a6e">H₂O</text>
 <rect x="150" y="392" width="340" height="26" rx="8" fill="#fef3c7" stroke="#d97706"/>
 <text x="320" y="410" text-anchor="middle" font-size="11.5" font-weight="700" fill="#78350f">ek etki: UT-A1 (üre) + ENaC → medüller ozmotik gradiyent ↑</text>
 <rect x="20" y="436" width="600" height="54" rx="12" fill="#0f172a"/>

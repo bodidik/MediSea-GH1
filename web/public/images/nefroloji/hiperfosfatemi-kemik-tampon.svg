@@ -83,7 +83,7 @@
 <circle cx="250" cy="332" r="34" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
 <text x="250" y="322" text-anchor="middle" font-size="11" font-weight="800" fill="#9a3412">matriks</text>
 <text x="250" y="336" text-anchor="middle" font-size="11" font-weight="800" fill="#9a3412">vezikülü</text>
-<text x="250" y="350" text-anchor="middle" font-size="10.5" fill="#9a3412">PiT-1</text>
+<text x="250" y="350" text-anchor="middle" font-size="11" fill="#9a3412">PiT-1</text>
 </g>
 
 <!-- 5. Vezikül içi tepkimeler -->
@@ -115,8 +115,8 @@
 
 <!-- 7b. Osteosit girdileri -->
 <g class="a g7">
-<rect x="372" y="176" width="112" height="128" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
-<text x="428" y="196" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">FGF-23'ü artıranlar</text>
+<rect x="364" y="176" width="124" height="128" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="426" y="196" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">FGF-23'ü artıranlar</text>
 <text x="384" y="218" font-size="11.5" fill="#4c1d95">1,25(OH)₂D (VDR)</text>
 <text x="384" y="238" font-size="11.5" fill="#4c1d95">PTH (PTHR)</text>
 <text x="384" y="258" font-size="11.5" fill="#4c1d95">FGF-23 + klotho</text>
@@ -167,16 +167,16 @@
 <rect x="20" y="708" width="600" height="62" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
 <text x="34" y="730" font-size="12" fill="#7c2d12"><tspan font-weight="800">Aynı denge iki yöne işler:</tspan> kemikte TNAP PPi'yi yıkıp mineralleşmeye izin verir;</text>
 <text x="34" y="748" font-size="12" fill="#7c2d12">farede ENPP1 eksikliğinde ya da fetuin-A/osteopontin eksikliği + yüksek fosfatla ektopik kalsifikasyon.</text>
-<text x="34" y="764" font-size="10.5" fill="#78716c">Kaynak: Campos ve Faul 2025; Mitchell 2026; Raju-Saxena 2025; Portales-Castillo 2023.</text>
+<text x="34" y="764" font-size="11" fill="#78716c">Kaynak: Campos ve Faul 2025; Mitchell 2026; Raju-Saxena 2025; Portales-Castillo 2023.</text>
 </g>
 
 <!-- Parçacıklar -->
-<g class="hareket" font-size="9.5" font-weight="800" text-anchor="middle">
+<g class="hareket" font-size="11" font-weight="800" text-anchor="middle">
 <g class="a p1" opacity="0"><circle cx="102" cy="112" r="9" fill="#f59e0b"/><text x="102" y="116" fill="#fff">Pi</text></g>
 <g class="a p2" opacity="0"><circle cx="142" cy="112" r="9" fill="#f59e0b"/><text x="142" y="116" fill="#fff">Pi</text></g>
 <g class="a p3" opacity="0"><circle cx="102" cy="112" r="9" fill="#f59e0b"/><text x="102" y="116" fill="#fff">Pi</text></g>
-<g class="a f1" opacity="0"><rect x="482" y="330" width="36" height="16" rx="8" fill="#8b5cf6"/><text x="500" y="342" fill="#fff">FGF23</text></g>
-<g class="a f2" opacity="0"><rect x="482" y="330" width="36" height="16" rx="8" fill="#8b5cf6"/><text x="500" y="342" fill="#fff">FGF23</text></g>
+<g class="a f1" opacity="0"><rect x="479" y="330" width="42" height="16" rx="8" fill="#8b5cf6"/><text x="500" y="342" fill="#fff">FGF23</text></g>
+<g class="a f2" opacity="0"><rect x="479" y="330" width="42" height="16" rx="8" fill="#8b5cf6"/><text x="500" y="342" fill="#fff">FGF23</text></g>
 </g>
 <!-- 13. Asit-baz tamponu (16–22 sn). Kaynak: Kamel, Schreiber, Halperin — Seldin and Giebisch's The Kidney 2026, bölüm 27. -->
 <g class="b h0">
@@ -189,11 +189,11 @@
 <text x="34" y="844" font-size="12.5" font-weight="800" fill="#1e3a8a">Böbrekte: titre edilebilir asit</text>
 <rect x="34" y="856" width="108" height="76" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
 <text x="88" y="874" text-anchor="middle" font-size="11" font-weight="800" fill="#1e3a8a">PCT hücresi</text>
-<text x="88" y="893" text-anchor="middle" font-size="10.5" fill="#1e3a8a">CO₂ + H₂O</text>
-<text x="88" y="909" text-anchor="middle" font-size="10.5" fill="#1e3a8a">→ H⁺ + HCO₃⁻</text>
-<text x="88" y="925" text-anchor="middle" font-size="10" fill="#1d4ed8">HCO₃⁻ kana döner</text>
+<text x="88" y="893" text-anchor="middle" font-size="11" fill="#1e3a8a">CO₂ + H₂O</text>
+<text x="88" y="909" text-anchor="middle" font-size="11" fill="#1e3a8a">→ H⁺ + HCO₃⁻</text>
+<text x="88" y="925" text-anchor="middle" font-size="11" fill="#1d4ed8">HCO₃⁻ kana döner</text>
 <rect x="166" y="856" width="134" height="76" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="233" y="872" text-anchor="middle" font-size="10.5" fill="#475569">tübül lümeni</text>
+<text x="233" y="872" text-anchor="middle" font-size="11" fill="#475569">tübül lümeni</text>
 <text x="233" y="895" text-anchor="middle" font-size="11.5" fill="#1e293b">HPO₄²⁻ + H⁺</text>
 <text x="233" y="915" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e293b">→ H₂PO₄⁻</text>
 <path d="M142 888 L164 888" stroke="#2563eb" stroke-width="2" marker-end="url(#ok)"/>
@@ -213,9 +213,9 @@
 <polygon points="370,882 377,878 384,882 384,890 377,894 370,890"/>
 <polygon points="352,892 359,888 366,892 366,900 359,904 352,900"/>
 </g>
-<text x="418" y="884" text-anchor="middle" font-size="10" fill="#44403c">hidroksi-</text>
-<text x="418" y="896" text-anchor="middle" font-size="10" fill="#44403c">apatit</text>
-<text x="396" y="922" text-anchor="middle" font-size="10.5" font-weight="800" fill="#44403c">CaCO₃</text>
+<text x="418" y="883" text-anchor="middle" font-size="11" fill="#44403c">hidroksi-</text>
+<text x="418" y="896" text-anchor="middle" font-size="11" fill="#44403c">apatit</text>
+<text x="396" y="922" text-anchor="middle" font-size="11" font-weight="800" fill="#44403c">CaCO₃</text>
 <path d="M512 870 L458 880" stroke="#b91c1c" stroke-width="2" marker-end="url(#okKirmizi)"/>
 <text x="516" y="874" font-size="11" font-weight="800" fill="#b91c1c">H⁺ tutulur</text>
 <path d="M458 912 L512 920" stroke="#047857" stroke-width="2" marker-end="url(#okYesil)"/>
@@ -231,12 +231,12 @@
 <rect x="20" y="1040" width="600" height="72" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
 <text x="34" y="1062" font-size="12" fill="#7f1d1d"><tspan font-weight="800">Kemiğin payı tartışmalı:</tspan> KBH asidozundaki denge sık olarak kemik</text>
 <text x="34" y="1080" font-size="12" fill="#7f1d1d">alkalisine bağlanır; Oh'a göre günde 12–19 mEq tamponlama bu depoyu birkaç yılda tüketirdi.</text>
-<text x="34" y="1102" font-size="10.5" fill="#78716c">Kaynak: Kamel, Schreiber, Halperin. Seldin and Giebisch's The Kidney, 2026, bölüm 27.</text>
+<text x="34" y="1102" font-size="11" fill="#78716c">Kaynak: Kamel, Schreiber, Halperin. Seldin and Giebisch's The Kidney, 2026, bölüm 27.</text>
 </g>
 
-<g class="hareket" font-size="9.5" font-weight="800" text-anchor="middle">
-<g class="b q1" opacity="0"><circle cx="120" cy="888" r="8" fill="#2563eb"/><text x="120" y="891.5" fill="#fff">H⁺</text></g>
-<g class="b q2" opacity="0"><circle cx="530" cy="868" r="8" fill="#dc2626"/><text x="530" y="871.5" fill="#fff">H⁺</text></g>
-<g class="b q3" opacity="0"><circle cx="440" cy="914" r="9" fill="#059669"/><text x="440" y="917.5" fill="#fff">Ca</text></g>
+<g class="hareket" font-size="11" font-weight="800" text-anchor="middle">
+<g class="b q1" opacity="0"><circle cx="120" cy="888" r="9.5" fill="#2563eb"/><text x="120" y="891.5" fill="#fff">H⁺</text></g>
+<g class="b q2" opacity="0"><circle cx="530" cy="868" r="9.5" fill="#dc2626"/><text x="530" y="871.5" fill="#fff">H⁺</text></g>
+<g class="b q3" opacity="0"><circle cx="440" cy="914" r="10" fill="#059669"/><text x="440" y="917.5" fill="#fff">Ca</text></g>
 </g>
 </svg>
