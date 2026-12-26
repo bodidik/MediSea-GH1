@@ -6,6 +6,7 @@ import { useSonucuGoster, useSoruKlavyesi, useGecisteBasaDon } from '@/app/lib/s
 import { useUser } from '@/app/(ydus)/context/UserContext';
 import { xpKimligi } from '@/app/lib/xp';
 import { premiumGunIsle } from '@/app/lib/premium-gun';
+import KaydirDurumu from '@/app/components/KaydirDurumu';
 
 /* ──────────────────── TYPES ──────────────────── */
 interface Adim {
@@ -245,9 +246,13 @@ function AdimKarti({
         <KlinikMetin metin={adim.klinik_bilgi} />
         {adim.gorsel && (
           <figure style={{ margin: '.9rem 0 0' }}>
+            {/* width=640: çizimler 640 birim; telefonda küçülmeyip yana kayması
+                bu niteliğe bağlı (globals.css, "TELEFONDA ŞEMA"). */}
+            <KaydirDurumu />
             <a href={adim.gorsel.src} target="_blank" rel="noopener" style={{ display: 'block' }}>
               {/* eslint-disable-next-line @next/next/no-img-element -- statik SVG, optimizasyon gerekmez */}
               <img src={adim.gorsel.src} alt={adim.gorsel.alt} loading="lazy"
+                width={adim.gorsel.src.endsWith('.svg') ? 640 : undefined}
                 style={{ width: '100%', height: 'auto', borderRadius: '8px', border: '0.5px solid #b8cfe8', background: '#fff' }} />
             </a>
             <figcaption style={{ fontSize: '13px', color: '#4a5a6a', marginTop: '.35rem' }}>
