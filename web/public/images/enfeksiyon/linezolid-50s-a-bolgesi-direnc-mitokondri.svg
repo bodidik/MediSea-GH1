@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 426" width="640" height="426" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Linezolidin 50S alt birimindeki yeri, direnç yolları ve mitokondri benzerliği</title>
+<desc id="d">Solda bakteri ribozomu: 50S ve 30S alt birimleri arasında mRNA geçer. Linezolid 50S de 23S rRNA nın peptidil transferaz merkezine, A bölgesinin yanına oturur; yeni amino asit eklenemez ve peptit uzamaz. Sağda direnç: 23S rRNA mutasyonu, cfr metillemesi, optrA ve poxtA koruma proteinleri, L3 ve L4 değişimi. Altta insan mitokondrisi: 16S rRNA benzer olduğu için laktik asidoz gelişebilir.</desc>
+<rect width="640" height="426" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Linezolid ribozomun A bölgesini kapatır; direnç de burada</text>
+<path d="M50 170 C40 90 100 58 178 60 C262 60 318 96 306 170 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M62 204 L296 204 C300 252 240 270 180 270 C116 270 58 252 62 204 Z" fill="#c7d2fe" stroke="#4338ca" stroke-width="2" stroke-linejoin="round"/>
+<path d="M20 187 L340 187" fill="none" stroke="#d97706" stroke-width="6"/>
+<text x="22" y="180" font-size="11" font-weight="800" fill="#78350f">mRNA</text>
+<text x="178" y="82" font-size="14" font-weight="800" text-anchor="middle" fill="#1e3a8a">50S</text>
+<text x="178" y="244" font-size="14" font-weight="800" text-anchor="middle" fill="#4c1d95">30S</text>
+<rect x="116" y="112" width="46" height="66" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<rect x="184" y="112" width="46" height="66" rx="8" fill="#fff" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="139" y="172" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">P</text>
+<text x="207" y="172" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">A</text>
+<circle cx="139" cy="136" r="7" fill="#6ee7b7" stroke="#047857" stroke-width="1.5"/><circle cx="130" cy="124" r="7" fill="#6ee7b7" stroke="#047857" stroke-width="1.5"/><circle cx="119" cy="114" r="7" fill="#6ee7b7" stroke="#047857" stroke-width="1.5"/><circle cx="106" cy="107" r="7" fill="#6ee7b7" stroke="#047857" stroke-width="1.5"/><circle cx="92" cy="104" r="7" fill="#6ee7b7" stroke="#047857" stroke-width="1.5"/><circle cx="78" cy="106" r="7" fill="#6ee7b7" stroke="#047857" stroke-width="1.5"/>
+<text x="58" y="130" font-size="11" font-weight="800" fill="#064e3b">peptit</text>
+<path d="M190 118 L224 118 L216 146 L198 146 Z" fill="#f87171" stroke="#991b1b" stroke-width="2" stroke-linejoin="round"/>
+<text x="236" y="130" font-size="11.5" font-weight="800" fill="#7f1d1d">linezolid</text>
+<circle cx="262" cy="222" r="8" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<path d="M256 214 C250 196 240 176 230 162" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<text x="178" y="290" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">yeni amino asit yerleşemez, uzama durur</text>
+<text x="360" y="58" font-size="13" font-weight="800" fill="#1e293b">Dirençte dört yol</text>
+<rect x="360" y="68" width="262" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="372" y="88" font-size="12.5" font-weight="800" fill="#7f1d1d">1. 23S rRNA mutasyonu (en sık)</text><text x="372" y="107" font-size="11.5" fill="#7f1d1d">G2576T; birkaç gen kopyasında gerekir</text>
+<rect x="360" y="126" width="262" height="50" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="372" y="146" font-size="12.5" font-weight="800" fill="#78350f">2. cfr</text><text x="372" y="165" font-size="11.5" fill="#78350f">23S rRNA’yı metiller; hareketli gen</text>
+<rect x="360" y="184" width="262" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="372" y="204" font-size="12.5" font-weight="800" fill="#4c1d95">3. optrA, poxtA</text><text x="372" y="223" font-size="11.5" fill="#4c1d95">ribozomu koruyan protein; plazmitle</text>
+<rect x="360" y="242" width="262" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="372" y="262" font-size="12.5" font-weight="800" fill="#1e293b">4. L3, L4 (belki L22)</text><text x="372" y="281" font-size="11.5" fill="#1e293b">ribozom proteini değişir</text>
+<ellipse cx="110" cy="356" rx="88" ry="38" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<path d="M40 356 q10 -26 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#c2410c" stroke-width="2"/>
+<text x="110" y="412" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">insan mitokondrisi</text>
+<path d="M202 356 L232 356" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<rect x="236" y="322" width="386" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="248" y="342" font-size="12.5" font-weight="800" fill="#7f1d1d">Aynı kilide benzeyen ribozom: laktik asidoz</text><text x="248" y="361" font-size="11.5" fill="#7f1d1d">Mitokondrinin 16S rRNA’sı bakterinin 23S rRNA’sına benzer.</text><text x="248" y="379" font-size="11.5" fill="#7f1d1d">En çok 40–50 günlük tedavide, ama ilk haftada da görülebilir.</text>
+</svg>
