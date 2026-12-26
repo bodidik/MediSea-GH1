@@ -24,6 +24,12 @@
  *  K5 Güncellik      updatedAt ≤365 gün VE en yeni kılavuz ≤6 yaşında.
  *  K6 Bağımsız doğrulama · K7 kullanıcı onayı — ÖLÇÜLMEDİ.
  *
+ * RÜTBE TABANI (kullanıcı kuralı, 26 Ara 2026): rütbe "okunacak bir bazal
+ * seviye yakalandı" demektir. Teğmen dahil HİÇBİR rütbe şu ikisi olmadan
+ * verilmez: (1) kullanıcının getirdiği kaynak, (2) ana konuda ≥1000, alt
+ * konuda ≥750 kelime metin. Şema metin sayılmaz. Betik kaynağın VARLIĞINI
+ * ölçer; kaynağı kimin getirdiğine rütbe verilirken elle bakılır.
+ *
  * SINIRLAR (rapora da basılır):
  *  - Kılavuz tanıma ADDAN yapılır (guideline, consensus, KDIGO, ESC…); adı
  *    kılavuz olduğunu söylemeyen kılavuz "özgün yayın" sayılır.
@@ -57,6 +63,8 @@ const ESIK = {
   anaKapsam: 0.8,
   anaKelime: 3000,
   altKelime: 1500,
+  anaTaban: 1000,
+  altTaban: 750,
   kaynaksizOran: 0.05,
   atifMinOlcum: 10,
   maddeMinKelime: 10,
@@ -290,6 +298,9 @@ function olc(kok, nisanSecim, simdi) {
       ? kapsam >= ESIK.anaKapsam && kelime >= ESIK.anaKelime
       : kelime >= ESIK.altKelime;
 
+    // rütbe tabanı
+    const tabanAlti = !toplam || kelime < (ana ? ESIK.anaTaban : ESIK.altTaban);
+
     // K3
     const belirtec = belirtecAl(kaynaklar);
     let olculen = 0;
@@ -333,6 +344,7 @@ function olc(kok, nisanSecim, simdi) {
       tip: ana ? "ana" : "alt",
       sablon: sablonAdi,
       kelime,
+      tabanAlti,
       kaynak: { ...say, toplam, aile },
       kilavuzYil,
       eksikKaynak,
@@ -485,12 +497,13 @@ function negatif() {
     yaz("fark-kilavuz", { updatedAt: bugunTr, kaynaklar: iyiKaynak }, bolumler(`<ul>${atifli(20)}</ul>`).map((s) => (/Fark/.test(s.heading) ? { ...s, heading: "Kılavuzlar Arası Fark" } : s)));
     yaz("fark-ikisi", { updatedAt: bugunTr, kaynaklar: iyiKaynak }, bolumler(`<ul>${atifli(20)}</ul>`).map((s) => (/Fark/.test(s.heading) ? { ...s, heading: "Kılavuzlar ve Kaynaklar Arası Fark" } : s)));
     yaz("kisa", { updatedAt: bugunTr, kaynaklar: iyiKaynak }, [{ heading: "Tanı", html: `<ul>${atifli(3)}</ul>` }]);
+    yaz("kaynaksiz-uzun", { updatedAt: bugunTr }, bolumler(`<ul>${atifli(20)}</ul>`));
     yaz("tegmen-sayfa", { nisan: "tegmen", updatedAt: bugunTr, kaynaklar: iyiKaynak }, bolumler(`<ul>${atifli(20)}</ul>`));
 
     const s = Object.fromEntries(olc(kok, "amiral", Date.now()).map((x) => [x.yol.split("/")[1], x]));
     const ki = s["kutu-icerik"];
     bekle(ki && ki.atif.olculen === 15 && ki.atif.kaynaksiz === 4, `kutu-icerik: içerik kutusu ölçülmeli, köşeli atıf tanınmalı (${ki && JSON.stringify(ki.atif)})`);
-    bekle(Object.keys(s).length === 9, `amiral sayısı 9 olmalı: ${Object.keys(s).length} (teğmen ayıklanmalı)`);
+    bekle(Object.keys(s).length === 10, `amiral sayısı 10 olmalı: ${Object.keys(s).length} (teğmen ayıklanmalı)`);
     const i = s.iyi;
     bekle(i && i.gecen === 5, `iyi 5/5 olmalı: ${i && JSON.stringify(i.kriter)} eksik=${i && i.eksikKaynak} baslik=${i && i.eksikBaslik}`);
     // 19 atıflı madde + Patofizyoloji'deki atıflı dolgu paragrafı = 20; kutudaki 8 ve Akılda'daki 20 atıfsız ölçülmemeli
@@ -503,6 +516,9 @@ function negatif() {
     bekle(s["fark-kilavuz"] && s["fark-kilavuz"].fark === true, "'Kılavuzlar Arası Fark' tanınmalı");
     bekle(s["fark-ikisi"] && s["fark-ikisi"].fark === true, "'Kılavuzlar ve Kaynaklar Arası Fark' tanınmalı");
     bekle(s.kisa && s.kisa.kriter.K3 === null && s.kisa.kriter.K2 === false, `kısa: K3 ölçülemedi, K2 düşmeli (${s.kisa && JSON.stringify(s.kisa.kriter)})`);
+    bekle(s.kisa && s.kisa.tabanAlti === true, "kısa sayfa rütbe tabanının altında sayılmalı");
+    bekle(s.iyi && s.iyi.tabanAlti === false, "iyi sayfa rütbe tabanının altında SAYILMAMALI");
+    bekle(s["kaynaksiz-uzun"] && s["kaynaksiz-uzun"].tabanAlti === true, "kaynaksız uzun sayfa rütbe tabanının altında sayılmalı");
     bekle(atifVarMi("Braunwald 13: kardiyojenik şokta laktat yükselir ve bu cümle uzundur", ["braunwald"]), "cümle başı 'Ad 13:' atıf sayılmalı");
     bekle(!atifVarMi("Braunwald okulunun yaklaşımı burada kaynak göstermeden anlatılıyor", ["braunwald"]), "numarasız ad geçişi atıf sayılmamalı");
     bekle(kaynakSinifla({ ad: "KDIGO 2024 Clinical Practice Guideline for CKD", tur: "makale" }) === "kilavuz", "KDIGO kılavuz sayılmalı");
@@ -537,6 +553,8 @@ if (argv.includes("--negatif")) {
   console.log(kr.join(" · "));
   console.log("eksik kaynak türü: " + Object.entries(eksik).map(([k, v]) => `${k} ${v}`).join(" · "));
   console.log("K6 bağımsız doğrulama · K7 kullanıcı onayı: ÖLÇÜLMEDİ");
+  const alt = sonuc.filter((x) => x.tabanAlti);
+  console.log(`rütbe tabanının altında: ${alt.length}` + alt.map((x) => `\n  ${x.yol} (${x.nisan}, ${x.kelime} kelime, ${x.kaynak.toplam} kaynak)`).join(""));
   const r = arg("--rapor");
   if (r) {
     fs.writeFileSync(r, markdown(sonuc, nisanSecim));
