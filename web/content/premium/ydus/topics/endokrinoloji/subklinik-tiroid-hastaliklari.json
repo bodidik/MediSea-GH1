@@ -67,7 +67,7 @@
           "sayfa": "96"
         },
         {
-          "metin": "**TSH ≥10 mU/L** olan tüm hastalar tedavi edilmelidir; **TSH 4,5–9,9 mU/L**'de karar semptom ve ek risk faktörlerine göre verilir (algoritmada 4,5–6,9 takip; 7–9,9 aralığında <65–70 yaşta semptom varsa LT4).",
+          "metin": "**TSH ≥10 mU/L** olan tüm hastalar tedavi edilmelidir; **TSH 4,5–9,9 mU/L**'de karar semptom ve ek risk faktörlerine göre verilir (algoritmada 7–9,9: 65–70 yaş altında LT4, üstünde semptom varsa LT4; 4,5–6,9: 65–70 yaş altında semptom varsa LT4, üstünde takip).",
           "sayfa": "98"
         },
         {
@@ -79,6 +79,14 @@
           "sayfa": "97"
         }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/endokrinoloji/subklinik-hipotiroidi-karar.svg",
+      "en": 640,
+      "boy": 520,
+      "alt": "TEMD 2025 subklinik hipotiroidi algoritması: TSH 10 ve üstünde LT4. TSH 7–9,9'da 65–70 yaş altında LT4, üstünde belirtiye göre karar. TSH 4,5–6,9'da 65–70 yaş üstünde izlem, altında belirtiye göre karar; belirti varsa LT4, yoksa izlem.",
+      "aciklama": "Subklinik hipotiroidide tedavi kararı (şematik; TEMD 2025)."
     },
     {
       "tip": "temd",
