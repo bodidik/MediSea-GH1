@@ -156,20 +156,20 @@
     },
     {
       "id": "s6",
-      "metin": "Karaciğer kitlesi biyopsisinde atipik skuamöz hücrelerin nestler halinde büyümesi, interselüler köprüleşmeler ve keratin incileri (keratin pearls) izleniyor; skuamöz diferansiyasyon histolojik olarak doğrulanıyor. PSCCL tanısını kesinleştirmek ve HCC ile metastatik akciğer/tiroid kökenli tümörleri dışlamak için immünhistokimya paneli isteniyor.\n\nBu ayırıcı tanı için beklenen İHK profili hangisidir?",
+      "metin": "Karaciğer kitlesi biyopsisinde atipik skuamöz hücrelerin nestler halinde büyümesi, interselüler köprüleşmeler ve keratin incileri (keratin pearls) izleniyor; skuamöz diferansiyasyon histolojik olarak doğrulanıyor. PSCCL tanısını desteklemek, HCC'yi dışlamak ve TTF-1 pozitif akciğer/tiroid tümörlerinden ayırmak için immünhistokimya paneli isteniyor.\n\nBu ayırıcı tanı için beklenen İHK profili hangisidir?",
       "secenekler": {
         "A": "P40/P63/CK5-6 negatif, HepPar-1/Arginaz-1 pozitif, TTF-1 pozitif.",
-        "B": "P40, P63 ve CK5/6 güçlü pozitif (skuamöz köken); CK19/CK7 sıklıkla pozitif (biliyer metaplazi kökeni); HepPar-1 ve Arginaz-1 negatif (HCC'yi ekarte eder); TTF-1 negatif (akciğer/tiroid kökenli metastazı dışlar).",
+        "B": "P40, P63 ve CK5/6 güçlü pozitif (skuamöz köken); CK19/CK7 sıklıkla pozitif (biliyer metaplazi kökeni); HepPar-1 ve Arginaz-1 negatif (HCC'yi ekarte eder); TTF-1 negatif (TTF-1 pozitif akciğer/tiroid tümörlerinden uzaklaştırır).",
         "C": "TTF-1 pozitifliği PSCCL tanısını doğrular ve akciğer kökenini destekler.",
         "D": "HepPar-1 ve Arginaz-1 pozitifliği PSCCL tanısı için gereklidir, bu belirteçlerin negatif olması tanıyı dışlar.",
         "E": "PSCCL'de hiçbir immünhistokimyasal belirteç tanısal değere sahip değildir, yalnızca H&E boyaması yeterlidir."
       },
       "dogru": "B",
-      "aciklama_kisa": "PSCCL İHK profili: P40/P63/CK5-6 GÜÇLÜ POZİTİF (skuamöz köken), CK19/CK7 sıklıkla pozitif (biliyer metaplazi), HepPar-1/Arginaz-1 NEGATİF (HCC dışlanır), TTF-1 NEGATİF (akciğer/tiroid metastazı dışlanır).",
-      "aciklama_detay": "İmmünhistokimya (İHK), PSCCL tanısının doğrulanması ve ayırıcı tanı için kritik öneme sahiptir. Tümör hücreleri P40, P63 ve CK5/6 (sitokeratin 5/6) gibi skuamöz epitel kökenini gösteren belirteçlerle GÜÇLÜ POZİTİF boyanır — bu, skuamöz diferansiyasyonu moleküler düzeyde doğrular. Biliyer epitel kökenini (metaplazi zeminini) destekleyen CK19 ve CK7 pozitifliği sıklıkla saptanır — bu, tümörün safra kanalı epitelinden köken aldığı hipotezini destekler. Ayırıcı tanı açısından iki kritik negatif belirteç grubu vardır: HepPar-1 ve Arginaz-1 NEGATİFTİR — bu, hepatoselüler karsinomu (HCC) ekarte ettirir (HCC'de bu belirteçler pozitif olurdu). TTF-1 de NEGATİFTİR — bu, akciğer veya tiroid kökenli metastatik bir skuamöz/adenoskuamöz karsinomu dışlar (bu tümörlerde TTF-1 sıklıkla pozitif olabilir). Bu kapsamlı negatif ve pozitif belirteç kombinasyonu, PSCCL tanısını hem doğrular hem de en önemli ayırıcı tanıları (HCC, akciğer/tiroid metastazı) dışlar.",
+      "aciklama_kisa": "PSCCL İHK profili: P40/P63/CK5-6 GÜÇLÜ POZİTİF (skuamöz köken), CK19/CK7 sıklıkla pozitif (biliyer metaplazi), HepPar-1/Arginaz-1 NEGATİF (HCC dışlanır), TTF-1 NEGATİF (TTF-1 pozitif akciğer/tiroid tümörlerinden uzaklaştırır; akciğer skuamöz metastazını dışlamaz).",
+      "aciklama_detay": "İmmünhistokimya (İHK), PSCCL tanısının doğrulanması ve ayırıcı tanı için kritik öneme sahiptir. Tümör hücreleri P40, P63 ve CK5/6 (sitokeratin 5/6) gibi skuamöz epitel kökenini gösteren belirteçlerle GÜÇLÜ POZİTİF boyanır — bu, skuamöz diferansiyasyonu moleküler düzeyde doğrular. Biliyer epitel kökenini (metaplazi zeminini) destekleyen CK19 ve CK7 pozitifliği sıklıkla saptanır — bu, tümörün safra kanalı epitelinden köken aldığı hipotezini destekler. Ayırıcı tanı açısından iki kritik negatif belirteç grubu vardır: HepPar-1 ve Arginaz-1 NEGATİFTİR — bu, hepatoselüler karsinomu (HCC) ekarte ettirir (HCC'de bu belirteçler pozitif olurdu). TTF-1 de NEGATİFTİR — bu, küçük hücreli akciğer ve tiroid kanseri metastazından uzaklaştırır. Ancak akciğerin skuamöz hücreli karsinomu da çoğunlukla TTF-1 negatiftir (pozitiflik Sterlacci 2012'de %3,4, Yaman 2015'te 23 olguda 0); bu nedenle TTF-1 negatifliği akciğer skuamöz metastazını DIŞLAMAZ. Bu belirteç kombinasyonu skuamöz tipi doğrular ve HCC'yi dışlar; skuamöz metastaz ancak klinik ve PET-BT ile ekstrahepatik primer aranarak dışlanır.",
       "secenekAciklamalari": {
         "A": "YANLIS — Tam tersi doğrudur: P40/P63/CK5-6 POZİTİF olmalı (skuamöz köken doğrulaması), HepPar-1/Arginaz-1/TTF-1 ise NEGATİF olmalıdır.",
-        "B": "DOGRU — Skuamöz belirteçler pozitif, biliyer belirteçler sıklıkla pozitif, HCC ve akciğer/tiroid belirteçleri negatif.",
+        "B": "DOGRU — Skuamöz belirteçler pozitif, biliyer belirteçler sıklıkla pozitif, HCC belirteçleri ve TTF-1 negatif.",
         "C": "YANLIS — TTF-1 pozitifliği PSCCL'yi değil, akciğer veya tiroid kökenli bir metastazı düşündürür; PSCCL'de TTF-1 NEGATİF olmalıdır.",
         "D": "YANLIS — HepPar-1/Arginaz-1 pozitifliği HCC'yi gösterir; PSCCL tanısı için bu belirteçlerin NEGATİF olması gerekir, pozitiflik tanıyı dışlar (HCC'yi düşündürür).",
         "E": "YANLIS — İmmünhistokimya, PSCCL tanısının doğrulanmasında ve HCC/metastaz ayırımında merkezi bir role sahiptir; yalnızca H&E yeterli değildir."
@@ -182,7 +182,7 @@
         "Ayırıcı Tanı İHK"
       ],
       "zorluk": "orta",
-      "kaynak": "Fanciullo et al. World J Gastrointest Oncol 2020; Xu et al. Diagn Pathol 2019"
+      "kaynak": "Fanciullo et al. World J Gastrointest Oncol 2020; Xu et al. Diagn Pathol 2019; Mao et al. Curr Med Imaging 2025; Sterlacci et al. Am J Clin Pathol 2012; Yaman et al. Turk Patoloji Derg 2015"
     },
     {
       "id": "s7",

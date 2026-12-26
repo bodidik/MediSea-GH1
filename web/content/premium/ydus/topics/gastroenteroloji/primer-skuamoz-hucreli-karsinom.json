@@ -10,7 +10,7 @@
       "YENİ",
       "NADİR"
     ],
-    "guncelleme": "2026-07"
+    "guncelleme": "2026-12"
   },
   "moduller": {
     "flashcard": false,
@@ -178,7 +178,7 @@
           "hucreler": [
             "TTF-1 ★",
             "NEGATİF",
-            "Akciğer veya tiroid kökenli METASTAZI DIŞLAR"
+            "Küçük hücreli akciğer ve tiroid kanseri metastazından uzaklaştırır (Mao 2025); akciğerin SKUAMÖZ karsinomunu DIŞLAMAZ, çünkü o da çoğunlukla TTF-1 negatiftir (pozitiflik %3,4, Sterlacci 2012; 0/23, Yaman 2015). Ekstrahepatik primer PET-BT ile aranır"
           ]
         },
         {
@@ -228,7 +228,7 @@
     {
       "tip": "bilgi_kutusu",
       "tur": "pratik",
-      "metin": "Pratik Özet — PSCCL 6 Altın Kural: (1) Karaciğerde skuamöz tümör saptanınca ÖNCE metastaz (akciğer/baş-boyun/özofagus/GİS) dışlanmalı — PET-BT esastır. (2) AFP genellikle NORMAL — HCC'den ayıran kritik laboratuvar bulgusu. (3) Patogenez: kronik kist/taş irritasyonu → biliyer epitelde skuamöz metaplazi → neoplastik transformasyon (Caroli hastalığı, hepatolitiazis eşlik edebilir). (4) İHK: P40/P63/CK5-6 POZİTİF + HepPar-1/Arginaz-1/TTF-1 NEGATİF = tanıyı doğrular ve HCC/metastazı dışlar. (5) Tek küratif şans cerrahi rezeksiyon (medyan sağkalım 17 ay vs palyatifte 5 ay). (6) MSI-H/yüksek TMB varlığında pembrolizumab gibi PD-1 inhibitörleri denenebilir."
+      "metin": "Pratik Özet — PSCCL 6 Altın Kural: (1) Karaciğerde skuamöz tümör saptanınca ÖNCE metastaz (akciğer/baş-boyun/özofagus/GİS) dışlanmalı — PET-BT esastır. (2) AFP genellikle NORMAL — HCC'den ayıran kritik laboratuvar bulgusu. (3) Patogenez: kronik kist/taş irritasyonu → biliyer epitelde skuamöz metaplazi → neoplastik transformasyon (Caroli hastalığı, hepatolitiazis eşlik edebilir). (4) İHK: P40/P63/CK5-6 POZİTİF + HepPar-1/Arginaz-1/TTF-1 NEGATİF = skuamöz tipi doğrular ve HCC'yi dışlar; skuamöz metastazı DIŞLAMAZ (akciğer skuamöz karsinomu da çoğunlukla TTF-1 negatiftir), bunun için PET-BT gerekir. (5) Tek küratif şans cerrahi rezeksiyon (medyan sağkalım 17 ay vs palyatifte 5 ay). (6) MSI-H/yüksek TMB varlığında pembrolizumab gibi PD-1 inhibitörleri denenebilir."
     }
   ]
 }
