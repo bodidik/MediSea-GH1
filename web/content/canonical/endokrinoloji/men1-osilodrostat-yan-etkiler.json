@@ -1,6 +1,12 @@
 {
   "title": "Osilodrostat: Yan Etki Profili ve Klinik Yönetim Protokolleri",
   "meta": {
+    "kaynaklar": [
+      {"ad":"Araujo-Castro M, García-Centeno R, Aller J, ve ark. Executive summary of the consensus document for the management of severe Cushing's syndrome: Consensus document of the Neuroendocrinology Focus Group of the Spanish Society of Endocrinology and Nutrition (SEEN). Endocrinol Diabetes Nutr 2025;72(10):501654","yil":2025,"url":"https://doi.org/10.1016/j.endinu.2025.501654","tur":"makale"},
+      {"ad":"Dormoy A, Haissaguerre M, Vitellius G, et al. Efficacy and Safety of Osilodrostat in Paraneoplastic Cushing Syndrome: A Real-World Multicenter Study in France. J Clin Endocrinol Metab 2023;108(6):1475–1487","yil":2023,"url":"https://doi.org/10.1210/clinem/dgac691","tur":"makale"},
+      {"ad":"Guignat L, Bertherat J. Medical Treatment of Cushing’s Syndrome. Endocrinol Metab 2025;40(1):26-38","yil":2025,"url":"https://doi.org/10.3803/enm.2024.501","tur":"makale"},
+      {"ad":"Nieman LK. Medical therapy of hypercortisolism (Cushing syndrome). UpToDate; son güncelleme 24 Eyl 2026","yil":2026,"url":"https://www.uptodate.com/contents/medical-therapy-of-hypercortisolism-cushing-syndrome","tur":"uptodate"}
+    ],
     "kaynakca": "men1",
     "updatedAt": "26 Ara 2026",
     "tags": ["Endokrinoloji", "Osilodrostat", "Cushing", "Hipokalemi", "QTc", "Steroidogenez", "Yan Etki"],
@@ -10,11 +16,11 @@
   "sections": [
     {
       "heading": "Farmakolojik Zemin: Neden Bu Yan Etkiler?",
-      "html": "<p>Osilodrostat, kortizol sentezinin son basamağını katalize eden <strong>11β-hidroksilaz (CYP11B1)</strong> enzimini güçlü ve seçici biçimde inhibe eder; aldosteron sentaz (CYP11B2) üzerinde ise daha zayıf inhibitör etkiye sahiptir. Bu çift mekanizmalı blokaj, aşağıda açıklanan kendine özgü yan etki profilini oluşturur.</p><p class=\"mt-2 text-sm text-slate-500 dark:text-slate-400\"><em>Not: Aşağıdaki yan etki ve yönetim bilgileri uluslararası literatür verileri doğrultusunda derlenmiştir; klinik uygulamada bağımsız olarak doğrulanması önerilir.</em></p>"
+      "html": "<p>Osilodrostat, kortizol sentezinin son basamağını katalize eden <strong>11β-hidroksilaz (CYP11B1)</strong> enzimini güçlü ve seçici biçimde inhibe eder; aldosteron sentaz (CYP11B2) üzerinde ise daha zayıf inhibitör etkiye sahiptir. Bu çift mekanizmalı blokaj, aşağıda açıklanan kendine özgü yan etki profilini oluşturur.</p><p><strong>Kaynaklar arası fark:</strong> İspanyol uzlaşı raporu CYP11B2 baskılanmasının daha az olduğunu yazıyor (Araujo-Castro 2025). UpToDate ve Guignat 2025 iki enzimin de baskılandığını söylüyor, aralarında derece belirtmiyor. Tercih sizin.</p><p class=\"mt-2 text-sm text-slate-500 dark:text-slate-400\"><em>Not: Aşağıdaki yan etki ve yönetim bilgileri uluslararası literatür verileri doğrultusunda derlenmiştir; klinik uygulamada bağımsız olarak doğrulanması önerilir.</em></p>"
     },
     {
       "heading": "1. Hipokortizolizm ve Adrenal Yetmezlik",
-      "html": "<p><strong>Mekanizma:</strong> CYP11B1'in güçlü inhibisyonu ile kortizol sentezinin aniden durması ve dolaşımdaki kortizolün kritik düzeylerin altına gerilemesi.</p><p><strong>Klinik Belirtiler:</strong> Aşırı yorgunluk, bulantı, kusma, iştahsızlık, hipotansiyon, hipoglisemi.</p><p><strong>Yönetim:</strong></p><ul class=\"mb-4\"><li><strong>Doz Titrasyonu:</strong> Düşük dozlarla başlanıp (örn. günde 2×1-2 mg) kortizol düzeylerine göre yavaşça artırılabilir.</li><li><strong>Block-and-Replace:</strong> Ağır ECS olgularında yüksek doz osilodrostat (60 mg/gün) ile endojen kortizol tamamen bloke edilirken eş zamanlı <strong>hidrokortizon replasmanı</strong> başlanır. Bu yaklaşım adrenal kriz riskini neredeyse sıfıra indirerek güvenli tedavi sürdürülmesini sağlar.</li></ul>"
+      "html": "<p><strong>Mekanizma:</strong> CYP11B1'in güçlü inhibisyonu ile kortizol sentezinin aniden durması ve dolaşımdaki kortizolün kritik düzeylerin altına gerilemesi.</p><p><strong>Klinik Belirtiler:</strong> Aşırı yorgunluk, bulantı, kusma, iştahsızlık, hipotansiyon, hipoglisemi.</p><p><strong>Yönetim:</strong></p><ul class=\"mb-4\"><li><strong>Doz Titrasyonu:</strong> Düşük dozlarla başlanıp (örn. günde 2×1-2 mg) kortizol düzeylerine göre yavaşça artırılabilir.</li><li><strong>Block-and-Replace:</strong> Ağır ECS’li, hastanede yatan hastada yüksek doz osilodrostat (günde 2 kez 15–30 mg) ile (Guignat 2025) endojen kortizol tamamen bloke edilirken eş zamanlı <strong>hidrokortizon replasmanı</strong> başlanır. Bu yaklaşım adrenal yetmezlik riskini azaltır, sıfırlamaz: ektopik ACTH’li seride 33 hastanın 8’inde ağır (derece 3–4) adrenal yetmezlik gelişmiştir (Dormoy 2023).</li></ul>"
     },
     {
       "heading": "2. Adrenal Prekürsör Birikimi ve Mineralokortikoid Fazlalığı",
