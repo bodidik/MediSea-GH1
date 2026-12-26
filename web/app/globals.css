@@ -1047,6 +1047,16 @@ html {
   .ms-olcu > .overflow-x-auto {
     max-width: none;
   }
+  /* Şema figürü bağlantı içinde <img> taşıyor, yukarıdaki muafiyete girmiyordu:
+     464px'e iniyor, yazısı 8px'e düşüyordu. 36rem = 576px, premium'daki
+     SekilBlok ile aynı. Şekil altı yazısı metindir, satır ölçüsünde kalır. */
+  .ms-olcu > figure {
+    max-width: 36rem;
+  }
+  .ms-olcu > figure > figcaption {
+    max-width: 29rem;
+    margin-inline: auto;
+  }
 }
 
 /* ─────────────────────────────────────────────────────────────────────
