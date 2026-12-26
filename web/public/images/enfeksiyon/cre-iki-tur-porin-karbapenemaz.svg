@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 444" width="640" height="444" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Karbapenemaz üretmeyen ve üreten Enterobacterales arasındaki fark</title>
+<desc id="d">İki bakteri kesiti. Solda porin kapısı mutasyonla daralmıştır; içeri sızan az sayıdaki karbapenemi ESBL ya da AmpC enzimi tutar. Sağda porin açıktır, karbapenem içeri girer ama karbapenemaz ilacı parçalar; geni plazmitle başka bakterilere geçer. Altta KPC, NDM ve OXA-48 enzim sınıfları.</desc>
+<rect width="640" height="444" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Karbapenem direncinin iki yolu: kapıyı kapat ya da ilacı parçala</text>
+<text x="165" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#78350f">Karbapenemaz üretmeyen</text>
+<text x="475" y="58" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">Karbapenemaz üreten</text>
+<path d="M320 46 L320 268" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="112" width="285" height="14" fill="#fde68a" stroke="#d97706"/>
+<rect x="20" y="126" width="285" height="110" fill="#f8fafc" stroke="none"/>
+<rect x="20" y="236" width="285" height="14" fill="#fde68a" stroke="#d97706"/>
+<rect x="335" y="112" width="285" height="14" fill="#fde68a" stroke="#d97706"/>
+<rect x="335" y="126" width="285" height="110" fill="#f8fafc" stroke="none"/>
+<rect x="335" y="236" width="285" height="14" fill="#fde68a" stroke="#d97706"/>
+<text x="26" y="108" font-size="11" font-weight="800" fill="#78350f">dış zar</text>
+<text x="26" y="264" font-size="11" font-weight="800" fill="#78350f">iç zar</text>
+<rect x="83" y="77" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="113" y="85" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="143" y="73" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="177" y="83" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="207" y="75" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="140" y="106" width="16" height="26" fill="#c4b5fd" stroke="#6d28d9"/>
+<rect x="160" y="106" width="16" height="26" fill="#c4b5fd" stroke="#6d28d9"/>
+<path d="M158 96 L158 138" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="184" y="146" font-size="11" font-weight="800" fill="#4c1d95">porin dar: giriş az</text>
+<rect x="151" y="145" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<ellipse cx="120" cy="184" rx="38" ry="15" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<text x="120" y="188" font-size="11" font-weight="800" text-anchor="middle" fill="#7f1d1d">ESBL / AmpC</text>
+<path d="M153 162 L138 170" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#o)"/>
+<text x="170" y="180" font-size="11.5" fill="#1e293b">sızan az ilacı</text>
+<text x="170" y="196" font-size="11.5" fill="#1e293b">enzim karşılar</text>
+<ellipse cx="230" cy="230" rx="22" ry="12" fill="#a7f3d0" stroke="#047857" stroke-width="2"/><text x="230" y="234" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">PBP</text>
+<ellipse cx="90" cy="230" rx="22" ry="12" fill="#a7f3d0" stroke="#047857" stroke-width="2"/><text x="90" y="234" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">PBP</text>
+<rect x="393" y="77" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="423" y="85" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="455" y="73" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="533" y="81" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/><rect x="563" y="73" width="14" height="14" rx="2" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+<rect x="440" y="106" width="14" height="26" fill="#c4b5fd" stroke="#6d28d9"/>
+<rect x="478" y="106" width="14" height="26" fill="#c4b5fd" stroke="#6d28d9"/>
+<path d="M466 88 L466 152" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#o)"/>
+<text x="500" y="146" font-size="11" font-weight="800" fill="#4c1d95">porin açık</text>
+<ellipse cx="466" cy="172" rx="48" ry="17" fill="#f87171" stroke="#7f1d1d" stroke-width="2"/>
+<text x="466" y="176" font-size="11" font-weight="800" text-anchor="middle" fill="#fff">karbapenemaz</text>
+<path d="M374 164 l9 0 l-3 6 l3 6 l-9 0 Z M387 164 l9 0 l0 12 l-9 0 l3 -6 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M366 190 l9 0 l-3 6 l3 6 l-9 0 Z M379 190 l9 0 l0 12 l-9 0 l3 -6 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M396 202 l9 0 l-3 6 l3 6 l-9 0 Z M409 202 l9 0 l0 12 l-9 0 l3 -6 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M442 200 l9 0 l-3 6 l3 6 l-9 0 Z M455 200 l9 0 l0 12 l-9 0 l3 -6 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="560" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">ilaç parçalanır</text>
+<ellipse cx="500" cy="230" rx="22" ry="12" fill="#a7f3d0" stroke="#047857" stroke-width="2"/><text x="500" y="234" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">PBP</text>
+<circle cx="576" cy="212" r="15" fill="none" stroke="#6d28d9" stroke-width="4"/>
+<text x="576" y="194" font-size="11.5" text-anchor="middle" fill="#1e293b"></text>
+<text x="498" y="264" font-size="11" font-weight="800" fill="#4c1d95">gen plazmitte: yayılır</text>
+<rect x="20" y="280" width="290" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="300" font-size="12.5" font-weight="800" fill="#78350f">ABD’de CRE’nin yaklaşık %70’i</text><text x="32" y="319" font-size="11.5" fill="#78350f">genellikle iki kusur birlikte</text><text x="32" y="337" font-size="11.5" fill="#78350f">ölüm riski karbapenemazlıdan düşük</text>
+<rect x="330" y="280" width="290" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="300" font-size="12.5" font-weight="800" fill="#7f1d1d">ABD’de CRE’nin yaklaşık %30’u</text><text x="342" y="319" font-size="11.5" fill="#7f1d1d">bakteriyemide ölüm 3–5 kat yüksek</text><text x="342" y="337" font-size="11.5" fill="#7f1d1d">duyarlı görünse de dirençli say</text>
+<rect x="20" y="364" width="190" height="68" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="384" font-size="12.5" font-weight="800" fill="#1e3a8a">KPC (A, serin)</text><text x="32" y="403" font-size="11.5" fill="#1e3a8a">ABD’de en sık</text><text x="32" y="421" font-size="11.5" fill="#1e3a8a">plazmitle türler arası</text>
+<rect x="225" y="364" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="237" y="384" font-size="12.5" font-weight="800" fill="#7f1d1d">NDM, VIM, IMP (B, çinko)</text><text x="237" y="403" font-size="11.5" fill="#7f1d1d">avibaktam, vaborbaktam,</text><text x="237" y="421" font-size="11.5" fill="#7f1d1d">relebaktam baskılamaz</text>
+<rect x="430" y="364" width="190" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="442" y="384" font-size="12.5" font-weight="800" fill="#064e3b">OXA-48 (D, serin)</text><text x="442" y="403" font-size="11.5" fill="#064e3b">ilk kez Türkiye’de;</text><text x="442" y="421" font-size="11.5" fill="#064e3b">Türkiye’de sık</text>
+</svg>
