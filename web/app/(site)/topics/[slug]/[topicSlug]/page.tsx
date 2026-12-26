@@ -632,7 +632,9 @@ export default async function TopicDetailPage({
               çekiliyor, ekrandaki metin miktarı yine 16px dönemininkinden
               fazla kalıyor. Serbest kalan sütun kenar çubuğuna geçti (4 → 5),
               yoksa ızgarada boşluk kalırdı. */}
-          <div className="lg:col-span-7 space-y-8">
+          {/* 1024–1279 (yatay tablet) 8/4, üstü 7/5: 7/5 orada okuma kabını 453px'e
+              indiriyor, şema yazısı 8px'e düşüyordu (ölçüldü). */}
+          <div className="lg:col-span-8 xl:col-span-7 space-y-8">
             {/* mt-0 — DOLGU NE DIYORSA O OLSUN. globals.css h1/h2/h3'e 24px
                 ust marj veriyor; o marj bu kutunun ICINE sizip py-2 ilanini
                 yalanliyordu. Olculdu (375px, canli, YEDI konuda da AYNI):
@@ -1052,7 +1054,7 @@ export default async function TopicDetailPage({
           </div>
 
           {/* --- SAĞ KOLON: DİNAMİK SİDEBAR --- */}
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-4 xl:col-span-5">
             
             <div className="sticky top-32 space-y-8">
               
