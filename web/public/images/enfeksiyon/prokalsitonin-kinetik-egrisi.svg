@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 394" width="640" height="394" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Prokalsitoninin uyarıdan sonraki saatlerde yükselişi, zirvesi ve düşüşü</title>
+<desc id="d">Yatay eksen uyarıdan sonraki saatler, dikey eksen göreli prokalsitonin düzeyidir. Yükseliş 2–4 saatte başlar, zirve 24–48 saattedir. Enfeksiyon kontrol altına alınınca düzey her 1–1,5 günde yarıya iner. Uyarı sürerse eğri düşmez, plato yapar. İlk saatlerdeki örnek yalancı negatif olabilir ve 6–24 saat sonra yinelenir.</desc>
+<rect width="640" height="394" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Prokalsitonin eğrisi: erken bakarsan kaçırır, düşüşü izle</text>
+<rect x="56" y="76" width="22.400000000000006" height="186" fill="#fee2e2" stroke="none"/>
+<rect x="190.4" y="76" width="134.4" height="186" fill="#fef3c7" stroke="none"/>
+<path d="M56 262 L56 60" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M56 262 L624 262" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="62" y="66" font-size="11" font-weight="800" fill="#1e293b">PCT (göreli)</text>
+<path d="M56 262 L56 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="56" y="280" font-size="11" text-anchor="middle" fill="#1e293b">0</text>
+<path d="M123.2 262 L123.2 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="123.2" y="280" font-size="11" text-anchor="middle" fill="#1e293b">12</text>
+<path d="M190.4 262 L190.4 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="190.4" y="280" font-size="11" text-anchor="middle" fill="#1e293b">24</text>
+<path d="M257.6 262 L257.6 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="257.6" y="280" font-size="11" text-anchor="middle" fill="#1e293b">36</text>
+<path d="M324.8 262 L324.8 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="324.8" y="280" font-size="11" text-anchor="middle" fill="#1e293b">48</text>
+<path d="M392 262 L392 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="392" y="280" font-size="11" text-anchor="middle" fill="#1e293b">60</text>
+<path d="M459.2 262 L459.2 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="459.2" y="280" font-size="11" text-anchor="middle" fill="#1e293b">72</text>
+<path d="M526.4 262 L526.4 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="526.4" y="280" font-size="11" text-anchor="middle" fill="#1e293b">84</text>
+<path d="M593.6 262 L593.6 267" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="593.6" y="280" font-size="11" text-anchor="middle" fill="#1e293b">96</text>
+<text x="340" y="298" font-size="11" text-anchor="middle" fill="#475569">uyarıdan sonra geçen saat</text>
+<path d="M56 258.7 C72.8 258.7 84 253.8 100.8 220.8 C134.4 146.5 190.4 97 257.6 97 L582.4 102" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M56 258.7 C72.8 258.7 84 253.8 100.8 220.8 C134.4 146.5 190.4 97 257.6 97 L257.6 97 L274.4 108 L291.2 118.4 L308 128 L324.8 137 L341.6 145.3 L358.4 153.1 L375.2 160.4 L392 167.2 L408.8 173.6 L425.6 179.5 L442.4 185 L459.2 190.2 L476 195 L492.8 199.5 L509.6 203.7 L526.4 207.6 L543.2 211.2 L560 214.6 L576.8 217.8 L593.6 220.8" fill="none" stroke="#059669" stroke-width="3.5"/>
+<circle cx="425.6" cy="179.5" r="5" fill="#fff" stroke="#059669" stroke-width="1.5"/>
+<circle cx="593.6" cy="220.8" r="5" fill="#fff" stroke="#059669" stroke-width="1.5"/>
+<text x="435.6" y="175.5" font-size="11.5" font-weight="800" fill="#064e3b">yarısı</text>
+<text x="547.6" y="208.8" font-size="11.5" font-weight="800" fill="#064e3b">dörtte biri</text>
+<path d="M257.6 179.5 L419.6 179.5" fill="none" stroke="#059669" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="341.6" y="195.5" font-size="11.5" font-weight="800" text-anchor="middle" fill="#064e3b">1–1,5 gün</text>
+<text x="257.6" y="90" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">zirve</text>
+<text x="392" y="90" font-size="11.5" font-weight="800" fill="#7f1d1d">uyarı sürüyor: plato</text>
+<text x="93.6" y="246" font-size="11" font-weight="800" fill="#7f1d1d">yükseliş 2–4. saatte başlar</text>
+<rect x="20" y="314" width="190" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="334" font-size="12.5" font-weight="800" fill="#7f1d1d">İlk saatlerde</text><text x="32" y="353" font-size="11.5" fill="#7f1d1d">yalancı negatif olabilir;</text><text x="32" y="371" font-size="11.5" fill="#7f1d1d">6–24 saat sonra yinele</text>
+<rect x="225" y="314" width="190" height="68" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="237" y="334" font-size="12.5" font-weight="800" fill="#064e3b">Düşüyorsa</text><text x="237" y="353" font-size="11.5" fill="#064e3b">tedaviye yanıt var;</text><text x="237" y="371" font-size="11.5" fill="#064e3b">seri ölçümün mantığı budur</text>
+<rect x="430" y="314" width="190" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="442" y="334" font-size="12.5" font-weight="800" fill="#78350f">Düşmüyorsa</text><text x="442" y="353" font-size="11.5" fill="#78350f">odak kontrolsüz, tanı yanlış</text><text x="442" y="371" font-size="11.5" fill="#78350f">ya da seyir kötü olabilir</text>
+</svg>
