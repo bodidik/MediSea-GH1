@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Nakil sonrası kemik kaybının mekanizması</title>
+<desc id="d">Kemik yüzeyinde solda yapan hücre osteoblast, sağda yıkan hücre osteoklast. Glukokortikoid osteoblast yapımını azaltır ve ölümünü artırır, kemik yapımı düşer. Siklosporin sıçanda kemik yıkımını ve döngüsünü artırır; insanda tek başına etkisi ayrılamaz. Takrolimusla kayıp daha az görünmüştür ama o grupta steroid dozu da düşüktür. Hastanın önceden zayıf kemiği kaybı büyütür.</desc>
+<rect width="640" height="450" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Nakil sonrası kemik iki yandan erir: yapım azalır, yıkım artar</text>
+<rect x="20" y="46" width="290" height="60" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="32" y="66" font-size="12.5" font-weight="800" fill="#7f1d1d">Glukokortikoid: baskın neden</text><text x="32" y="84" font-size="11.5" fill="#7f1d1d">osteoblast yapımı azalır, hücre ölümü artar</text>
+<rect x="330" y="46" width="290" height="60" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="342" y="66" font-size="12.5" font-weight="800" fill="#78350f">Siklosporin</text><text x="342" y="84" font-size="11.5" fill="#78350f">sıçanda yıkım ve döngü artar</text>
+<path d="M165 110 L165 142" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M475 110 L475 146" fill="none" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+<rect x="63" y="156" width="34" height="34" rx="6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<rect x="105" y="156" width="34" height="34" rx="6" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<rect x="147" y="156" width="34" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="189" y="156" width="34" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="231" y="156" width="34" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="100" y="148" font-size="11.5" font-weight="800" text-anchor="middle" fill="#14532d">osteoblast</text>
+<text x="222" y="148" font-size="11.5" text-anchor="middle" fill="#64748b">ölen hücre</text>
+<path d="M20 194 L380 194 C392 238 452 250 480 226 C500 250 560 244 570 194 L620 194 L620 270 L20 270 Z" fill="#fef3c7" stroke="#a16207" stroke-width="1.5"/>
+<path d="M392 188 C396 156 458 150 474 184 C480 212 462 226 432 226 C404 226 390 214 392 188 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+<circle cx="418" cy="184" r="7" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="436" cy="194" r="7" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="452" cy="182" r="7" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+<path d="M486 190 C490 164 546 160 560 188 C562 214 544 226 520 224 C496 222 484 212 486 190 Z" fill="#fdba74" stroke="#c2410c" stroke-width="1.5"/>
+<circle cx="508" cy="190" r="7" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="526" cy="198" r="7" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+<circle cx="542" cy="186" r="7" fill="#c2410c" stroke="#7c2d12" stroke-width="1.5"/>
+<text x="556" y="148" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7c2d12">osteoklast</text>
+<text x="190" y="238" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">kemik: yapım az</text>
+<text x="476" y="262" font-size="11.5" font-weight="800" text-anchor="middle" fill="#78350f">yıkım çukuru</text>
+<rect x="20" y="284" width="290" height="94" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="32" y="304" font-size="12.5" font-weight="800" fill="#1e293b">Nakilden önce de zayıf</text><text x="32" y="322" font-size="11.5" fill="#1e293b">D vitamini eksikliği, hipogonadizm,</text><text x="32" y="338" font-size="11.5" fill="#1e293b">sekonder hiperparatiroidi, hareketsizlik</text><text x="32" y="354" font-size="11.5" fill="#1e293b">→ kayıp düşük tabandan başlar</text>
+<rect x="330" y="284" width="290" height="94" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="342" y="304" font-size="12.5" font-weight="800" fill="#1e3a8a">Kanıtın sınırı</text><text x="342" y="322" font-size="11.5" fill="#1e3a8a">takrolimusla kayıp daha az göründü ama o</text><text x="342" y="338" font-size="11.5" fill="#1e3a8a">grupta steroid dozu da düşüktü (25 hasta);</text><text x="342" y="354" font-size="11.5" fill="#1e3a8a">insanda ilacın kendi etkisi ayrılamıyor</text>
+<text x="20" y="402" font-size="11" fill="#475569">Weinstein 1998 (fare ve insan dokusu); Movsowitz 1988 (sıçan); Monegal 2001 (karaciğer nakli)</text>
+<text x="20" y="420" font-size="11" fill="#475569">Kesik çizgili kare: kaybolan osteoblast</text>
+</svg>

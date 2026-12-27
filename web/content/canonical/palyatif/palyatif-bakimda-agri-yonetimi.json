@@ -2,7 +2,7 @@
   "title": "Palyatif Bakımda Ağrı Yönetimi",
   "meta": {
     "nisan": "tegmen",
-    "updatedAt": "26 Kas 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Palyatif Bakım",
       "Kanser Ağrısı",
@@ -69,6 +69,24 @@
         "yil": 2024,
         "url": "https://doi.org/10.21037/apm-22-1366",
         "tur": "makale"
+      },
+      {
+        "ad": "Gorman AL, Elliott KJ, Inturrisi CE. The d- and l-isomers of methadone bind to the non-competitive site on the N-methyl-D-aspartate (NMDA) receptor in rat forebrain and spinal cord. Neurosci Lett 1997;223(1):5-8",
+        "yil": 1997,
+        "url": "https://doi.org/10.1016/s0304-3940(97)13391-2",
+        "tur": "makale"
+      },
+      {
+        "ad": "Codd EE, Shank RP, Schupsky JJ, Raffa RB. Serotonin and norepinephrine uptake inhibiting activity of centrally acting analgesics: structural determinants and role in antinociception. J Pharmacol Exp Ther 1995;274(3):1263-1270",
+        "yil": 1995,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7562497/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Katchman AN, McGroary KA, Kilborn MJ, et al. Influence of opioid agonists on cardiac human ether-a-go-go-related gene K(+) currents. J Pharmacol Exp Ther 2002;303(2):688-694",
+        "yil": 2002,
+        "url": "https://doi.org/10.1124/jpet.102.038240",
+        "tur": "makale"
       }
     ]
   },
@@ -91,7 +109,7 @@
     },
     {
       "heading": "4. Opioid Rotasyonu",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">ASCO 2022 (öneri 7, güçlü): rotasyon; titrasyona dirençli ağrı, yönetilemeyen yan etkiler, lojistik ya da maliyet sorunları, uygulama yolu ya da emilim sorununda önerilir. MASCC 2025'e göre opioid alanların %20–44'ü dönüşüme ihtiyaç duyar; ağrı kontrolde ama yan etki dayanılmazsa önce %25–30 doz azaltma denenebilir.</p><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Metadon</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>ASCO 2022 (öneri 2.2): metadon deneyimi sınırlı hekim, metadon başlarken ya da metadona geçerken palyatif bakım ya da ağrı uzmanına danışmalıdır.</li><li>UpToDate: metadon güçlü bir NMDA inhibitörüdür ve monoamin (serotonin, noradrenalin) geri alımını da bloke eder. NCCN: yarı ömrü 15–120 saat arasında değişir.</li><li>Geçiş yöntemleri (üç günlük geçiş, dur-başla) ve dozlar rotasyon sayfasında.</li></ul></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Eşdeğer doz, otomatik indirim tartışması ve metadon dozları için <a href=\"/topics/palyatif/opioid-rotasyonu-ilkeleri\" class=\"text-indigo-700 underline\">Opioid Rotasyonu ve Eşdeğer Doz Hesaplamaları</a>; tolerans mekanizmaları için <a href=\"/topics/palyatif/opioid-toleransi-mekanizmalari\" class=\"text-indigo-700 underline\">Opioid Toleransı ve Çapraz Tolerans Mekanizmaları</a>; yetersiz analjezinin tolerans mı opioid kaynaklı hiperaljezi mi olduğunu ayırmak için <a href=\"/topics/palyatif/oih-ve-tolerans-ayirici-tani\" class=\"text-indigo-700 underline\">OIH ve Toleransın Ayırıcı Tanısı</a> sayfalarına bakın.</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">ASCO 2022 (öneri 7, güçlü): rotasyon; titrasyona dirençli ağrı, yönetilemeyen yan etkiler, lojistik ya da maliyet sorunları, uygulama yolu ya da emilim sorununda önerilir. MASCC 2025'e göre opioid alanların %20–44'ü dönüşüme ihtiyaç duyar; ağrı kontrolde ama yan etki dayanılmazsa önce %25–30 doz azaltma denenebilir.</p><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-slate-900 text-[11px] uppercase mb-2\">Metadon</h4><ul class=\"text-[11px] text-slate-900 space-y-1.5 list-disc pl-4\"><li>ASCO 2022 (öneri 2.2): metadon deneyimi sınırlı hekim, metadon başlarken ya da metadona geçerken palyatif bakım ya da ağrı uzmanına danışmalıdır.</li><li>UpToDate: metadon güçlü bir NMDA inhibitörüdür ve monoamin (serotonin, noradrenalin) geri alımını da bloke eder. NCCN: yarı ömrü 15–120 saat arasında değişir.</li><li>Geçiş yöntemleri (üç günlük geçiş, dur-başla) ve dozlar rotasyon sayfasında.</li></ul></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Eşdeğer doz, otomatik indirim tartışması ve metadon dozları için <a href=\"/topics/palyatif/opioid-rotasyonu-ilkeleri\" class=\"text-indigo-700 underline\">Opioid Rotasyonu ve Eşdeğer Doz Hesaplamaları</a>; tolerans mekanizmaları için <a href=\"/topics/palyatif/opioid-toleransi-mekanizmalari\" class=\"text-indigo-700 underline\">Opioid Toleransı ve Çapraz Tolerans Mekanizmaları</a>; yetersiz analjezinin tolerans mı opioid kaynaklı hiperaljezi mi olduğunu ayırmak için <a href=\"/topics/palyatif/oih-ve-tolerans-ayirici-tani\" class=\"text-indigo-700 underline\">OIH ve Toleransın Ayırıcı Tanısı</a> sayfalarına bakın.</p><figure class=\"my-6\"><a href=\"/images/palyatif/metadon-dort-hedef-agri-kalp.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/palyatif/metadon-dort-hedef-agri-kalp.svg\" width=\"640\" height=\"440\" loading=\"lazy\" alt=\"Metadon μ-opioid reseptörünü uyarır, NMDA reseptör kanalını tıkar, serotonin ve noradrenalin geri alımını engeller; üçü ağrıyı azaltabilir. Dördüncü hedef kalpteki hERG potasyum kanalıdır: tıkanınca QT aralığı uzar ve torsades de pointes riski doğar. d-izomer opioid değildir ama NMDA’yı tutar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Metadonun ağrı ve kalpteki dört hedefi (şematik; Gorman 1997, Codd 1995, Katchman 2002). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "5. Böbrek ve Karaciğer Yetmezliği",

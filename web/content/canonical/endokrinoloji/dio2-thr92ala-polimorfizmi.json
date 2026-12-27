@@ -1,7 +1,7 @@
 {
   "title": "DIO2 Thr92Ala Polimorfizmi: Doku T3'ü, LT4 Dozu ve Kombinasyon Tedavisi",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": ["Endokrinoloji", "Hipotiroidi", "Deiyodinaz", "DIO2", "Liotironin", "Farmakogenetik"],
     "parent": "hipotiroidi-hashimoto-miksoedem",
     "order": 6,
@@ -46,6 +46,30 @@
         "ad": "Akamizu T, Jonklaas J. Hypothyroidism and thyroiditis. In: Williams Textbook of Endocrinology, 15. baskı, Bölüm 11. Elsevier; 2024",
         "yil": 2024,
         "tur": "kitap"
+      },
+      {
+        "ad": "Werneck de Castro JP, Fonseca TL, Ueta CB, et al. Differences in hypothalamic type 2 deiodinase ubiquitination explain localized sensitivity to thyroxine. J Clin Invest 2015;125(2):769-781",
+        "yil": 2015,
+        "url": "https://doi.org/10.1172/JCI77588",
+        "tur": "makale"
+      },
+      {
+        "ad": "Steinsapir J, Harney J, Larsen PR. Type 2 iodothyronine deiodinase in rat pituitary tumor cells is inactivated in proteasomes. J Clin Invest 1998;102(11):1895-1899",
+        "yil": 1998,
+        "url": "https://doi.org/10.1172/JCI4672",
+        "tur": "makale"
+      },
+      {
+        "ad": "McAninch EA, Jo S, Preite NZ, et al. Prevalent polymorphism in thyroid hormone-activating enzyme leaves a genetic fingerprint that underlies associated clinical syndromes. J Clin Endocrinol Metab 2015;100(3):920-933",
+        "yil": 2015,
+        "url": "https://doi.org/10.1210/jc.2014-4092",
+        "tur": "makale"
+      },
+      {
+        "ad": "Jo S, Fonseca TL, Bocco BMLC, et al. Type 2 deiodinase polymorphism causes ER stress and hypothyroidism in the brain. J Clin Invest 2019;129(1):230-245",
+        "yil": 2019,
+        "url": "https://doi.org/10.1172/JCI123176",
+        "tur": "makale"
       }
     ]
   },
@@ -56,7 +80,7 @@
     },
     {
       "heading": "1. Enzim: D2 ne yapar, Thr92Ala neyi değiştirir?",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ön hormon T4'ü aktif T3'e çeviren iki enzim vardır: 5′-deiyodinaz tip 1 (D1) ve tip 2 (D2). İkisinin de aktif bölgesinde selenosistein bulunur (Williams). D2, <strong>yerel T3 üretimi</strong> için kritiktir; D2'si inaktive edilmiş kemirgenlerde beyin gibi D2'ye bağımlı dokularda T3 eksikliği gösterilmiştir. Hipofiz D2 yönünden zengindir; bu yüzden D2 etkinliğindeki göreli kusurlara diğer dokulardan daha duyarlı olabilir (ATA 2014).</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Varyantın kimliği</h4><ul class=\"text-[11.5px] text-indigo-900 leading-relaxed space-y-1 list-disc list-inside\"><li>92. kodonda treoninin alanine dönüşmesi (Thr92Ala), dbSNP kimliği <strong>rs225014</strong>.</li><li>Proteinin <strong>kararsızlık halkasında</strong> yer alır; toplumun yaklaşık <strong>%9–16'sı homozigottur</strong> (ATA 2014).</li></ul></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Dokuda düşük hız</h4><p class=\"text-[11px] text-amber-900 leading-relaxed\">Varyant açısından homozigot tip 2 diyabetli hastaların iskelet kası ve tiroid dokusu örneklerinde D2 enzim hızı düşük bulunmuştur (ATA 2014; Canani 2005). Williams da varyantı obezite, azalmış glukoz kullanımı ve iskelet kasında düşük D2 etkinliğiyle ilişkilendirir; obezite ve tip 2 diyabetin sık olduğu Meksika kökenli Amerikalılarda ve Pima yerlilerinde varyant daha sıktır.</p></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Hücrede fark yok</h4><p class=\"text-[11px] text-slate-700 leading-relaxed\">Thr92Ala biçimini geçici olarak ifade eden hücrelerde enzimin T4 ve rT3 için kinetik özellikleri normal varyantla benzerdir. Laboratuvar çalışmaları tutarlı bir işlev kaybı gösterememiştir. ATA 2014'e göre klinik ilişkiler ya varyantın henüz incelenmemiş bir işlevinden ya da genomda başka bir lokusla bağlantı dengesizliğinden kaynaklanıyor olabilir.</p></div></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Williams ayrıca varyantın D2 proteininin Golgi aygıtında daha uzun yaşamasıyla ve beyin korteksinde enflamasyon ve kronik hastalıkla ilişkili farklı bir gen ifadesi örüntüsüyle bağlantılı olduğunu aktarır.</p>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Ön hormon T4'ü aktif T3'e çeviren iki enzim vardır: 5′-deiyodinaz tip 1 (D1) ve tip 2 (D2). İkisinin de aktif bölgesinde selenosistein bulunur (Williams). D2, <strong>yerel T3 üretimi</strong> için kritiktir; D2'si inaktive edilmiş kemirgenlerde beyin gibi D2'ye bağımlı dokularda T3 eksikliği gösterilmiştir. Hipofiz D2 yönünden zengindir; bu yüzden D2 etkinliğindeki göreli kusurlara diğer dokulardan daha duyarlı olabilir (ATA 2014).</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Varyantın kimliği</h4><ul class=\"text-[11.5px] text-indigo-900 leading-relaxed space-y-1 list-disc list-inside\"><li>92. kodonda treoninin alanine dönüşmesi (Thr92Ala), dbSNP kimliği <strong>rs225014</strong>.</li><li>Proteinin <strong>kararsızlık halkasında</strong> yer alır; toplumun yaklaşık <strong>%9–16'sı homozigottur</strong> (ATA 2014).</li></ul></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 mb-4\"><div class=\"bg-amber-50 border border-amber-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-amber-900 text-[11px] uppercase mb-2\">Dokuda düşük hız</h4><p class=\"text-[11px] text-amber-900 leading-relaxed\">Varyant açısından homozigot tip 2 diyabetli hastaların iskelet kası ve tiroid dokusu örneklerinde D2 enzim hızı düşük bulunmuştur (ATA 2014; Canani 2005). Williams da varyantı obezite, azalmış glukoz kullanımı ve iskelet kasında düşük D2 etkinliğiyle ilişkilendirir; obezite ve tip 2 diyabetin sık olduğu Meksika kökenli Amerikalılarda ve Pima yerlilerinde varyant daha sıktır.</p></div><div class=\"bg-slate-50 border border-slate-200 p-4 rounded-xl shadow-sm\"><h4 class=\"font-black text-slate-800 text-[11px] uppercase mb-2\">Hücrede fark yok</h4><p class=\"text-[11px] text-slate-700 leading-relaxed\">Thr92Ala biçimini geçici olarak ifade eden hücrelerde enzimin T4 ve rT3 için kinetik özellikleri normal varyantla benzerdir. Laboratuvar çalışmaları tutarlı bir işlev kaybı gösterememiştir. ATA 2014'e göre klinik ilişkiler ya varyantın henüz incelenmemiş bir işlevinden ya da genomda başka bir lokusla bağlantı dengesizliğinden kaynaklanıyor olabilir.</p></div></div><p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Williams ayrıca varyantın D2 proteininin Golgi aygıtında daha uzun yaşamasıyla ve beyin korteksinde enflamasyon ve kronik hastalıkla ilişkili farklı bir gen ifadesi örüntüsüyle bağlantılı olduğunu aktarır.</p><figure class=\"my-6\"><a href=\"/images/endokrinoloji/d2-deiyodinaz-fazla-t4-doku-t3.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/endokrinoloji/d2-deiyodinaz-fazla-t4-doku-t3.svg\" width=\"640\" height=\"500\" loading=\"lazy\" alt=\"Üstte doku hücresi: D2 enzimi T4’ü etkin T3’e çevirir. T4 çok olunca D2 ubikuitinle işaretlenip proteazomda yıkılır, T3 üretimi düşer. Sıçanda bu fren hipotalamusta zayıf, öbür dokularda güçlüdür: TSH normalken dokuda T3 az kalabilir. Altta Thr92Ala varyantı: enzim Golgi’de birikir; farede beynin bazı bölgelerinde hipotiroidi görülmüş, insan beyin örneklerinde ise T3’e yanıt veren genlerde fark bulunmamıştır.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Fazla T4 dokuda T3 üretimini neden azaltabilir? (şematik; Steinsapir 1998, Werneck de Castro 2015, McAninch 2015, Jo 2019). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Serum: tiroid testleri neden normal görünür?",

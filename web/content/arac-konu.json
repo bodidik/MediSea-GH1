@@ -686,6 +686,31 @@
         "kaynak": "kavram"
       }
     ],
+    "gastroenteroloji/ascit-diuretik-tedavisi": [
+      {
+        "slug": "hrs-aki",
+        "name": "Hepatorenal Sendrom (HRS-AKI)",
+        "eslesen": "Hepatorenal Sendrom"
+      },
+      {
+        "slug": "asit-analizi",
+        "name": "Asit Sıvısı Analizi",
+        "eslesen": "sirotik asit",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "child-pugh",
+        "name": "Child-Pugh Sınıflaması",
+        "eslesen": "sirotik",
+        "kaynak": "kavram"
+      },
+      {
+        "slug": "meld-na",
+        "name": "MELD-Na Skoru",
+        "eslesen": "sirotik",
+        "kaynak": "kavram"
+      }
+    ],
     "gastroenteroloji/ascit-enfeksiyonu-antibiyotik-tedavisi": [
       {
         "slug": "child-pugh",
@@ -3814,26 +3839,6 @@
         "kaynak": "kavram"
       }
     ],
-    "gastroenteroloji/ascit-diuretik-tedavisi": [
-      {
-        "slug": "asit-analizi",
-        "name": "Asit Sıvısı Analizi",
-        "eslesen": "sirotik asit",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "child-pugh",
-        "name": "Child-Pugh Sınıflaması",
-        "eslesen": "sirotik",
-        "kaynak": "kavram"
-      },
-      {
-        "slug": "meld-na",
-        "name": "MELD-Na Skoru",
-        "eslesen": "sirotik",
-        "kaynak": "kavram"
-      }
-    ],
     "gastroenteroloji/bagirsak-hastaliklari": [
       {
         "slug": "harvey-bradshaw",
@@ -6154,22 +6159,20 @@
         "eslesen": "Diyabetik Ayak Enfeksiyonu"
       }
     ],
-    "qsofa": [
-      {
-        "yol": "gastroenteroloji/ascit-enfeksiyonu-antibiyotik-tedavisi",
-        "baslik": "Asit Sıvısı Enfeksiyonlarında Antibiyotik Tedavisi ve Profilaksi (SBP)",
-        "eslesen": "qSOFA"
-      }
-    ],
     "hrs-aki": [
       {
-        "yol": "gastroenteroloji/ascit-sıvısı",
-        "baslik": "Sirotik Asit: Patofizyoloji ve Dirençli Asit",
+        "yol": "gastroenteroloji/ascit-diuretik-tedavisi",
+        "baslik": "Sirotik Asitte Diüretik Tedavisi: Titrasyon, İzlem ve Komplikasyon Yönetimi",
         "eslesen": "Hepatorenal Sendrom"
       },
       {
         "yol": "onkoloji/hepatosellular-karsinom-kapsamli-klinik-rehber",
         "baslik": "Hepatosellüler Karsinom (HCC): Etiyoloji, Tanı, Evreleme ve Tedavi",
+        "eslesen": "Hepatorenal Sendrom"
+      },
+      {
+        "yol": "gastroenteroloji/ascit-sıvısı",
+        "baslik": "Sirotik Asit: Patofizyoloji ve Dirençli Asit",
         "eslesen": "Hepatorenal Sendrom"
       },
       {
@@ -6186,6 +6189,13 @@
         "yol": "gastroenteroloji/siroz-ve-komplikasyonlari",
         "baslik": "Siroz ve Komplikasyonları",
         "eslesen": "Hepatorenal Sendrom"
+      }
+    ],
+    "qsofa": [
+      {
+        "yol": "gastroenteroloji/ascit-enfeksiyonu-antibiyotik-tedavisi",
+        "baslik": "Asit Sıvısı Enfeksiyonlarında Antibiyotik Tedavisi ve Profilaksi (SBP)",
+        "eslesen": "qSOFA"
       }
     ],
     "asit-analizi": [
@@ -9554,7 +9564,7 @@
     "arac": 281,
     "araciOlanKonu": 366,
     "konusuOlanArac": 181,
-    "bag": 801,
+    "bag": 802,
     "kavramBag": 613
   }
 }

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Kritik hastada antibiyotik düzeyini değiştiren etkenler</title>
+<desc id="d">Üç kap karşılaştırılır. Olağan hastada ilaç hedef düzeydedir. Damar geçirgenliği arttığında ya da böbrek klirensi yükseldiğinde aynı doz daha geniş hacme yayılır ve hızla atılır, düzey düşer. Böbrek hasarında atılım azalır, düzey yükselir ve toksisite riski artar. Çözüm düzey ölçümüdür.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Kritik hastada aynı doz neden farklı düzey yapar?</text>
+<text x="110" y="62" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Olağan hasta</text>
+<text x="320" y="62" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">Geniş hacim, hızlı atılım</text>
+<text x="540" y="62" font-size="12.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">Böbrek hasarı</text>
+<rect x="60" y="80" width="100" height="120" rx="6" fill="#fff" stroke="#475569" stroke-width="1.5"/><rect x="62" y="130" width="96" height="68" fill="#86efac"/>
+<rect x="230" y="80" width="180" height="120" rx="6" fill="#fff" stroke="#475569" stroke-width="1.5"/><rect x="232" y="172" width="176" height="26" fill="#93c5fd"/>
+<rect x="490" y="80" width="100" height="120" rx="6" fill="#fff" stroke="#475569" stroke-width="1.5"/><rect x="492" y="94" width="96" height="104" fill="#fca5a5"/>
+<path d="M46 130 L604 130" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="420" y="124" font-size="11" fill="#14532d">hedef düzey</text>
+<path d="M110 202 L110 226" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="118" y="220" font-size="11.5" fill="#1e293b">atılım</text>
+<path d="M320 202 L320 224" stroke="#1d4ed8" stroke-width="8"/><path d="M308 222 L320 236 L332 222 z" fill="#1d4ed8"/>
+<text x="338" y="220" font-size="11.5" fill="#1e293b">atılım ↑</text>
+<path d="M540 202 L540 226" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#o)" stroke-dasharray="5 4"/>
+<text x="548" y="220" font-size="11.5" fill="#1e293b">atılım ↓</text>
+<rect x="20" y="246" width="290" height="110" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="266" font-size="12.5" font-weight="800" fill="#1e3a8a">Düzeyi düşürenler</text><text x="32" y="284" font-size="11.5" fill="#1e3a8a">sitokin → damar geçirgenliği ↑ → dağılım hacmi ↑</text><text x="32" y="300" font-size="11.5" fill="#1e3a8a">artmış böbrek klirensi</text><text x="32" y="316" font-size="11.5" fill="#1e3a8a">albümin düşük: serbest ilaç artar, dağılım ve</text><text x="32" y="332" font-size="11.5" fill="#1e3a8a">atılım hızlanır (proteine çok bağlananlarda)</text>
+<rect x="330" y="246" width="290" height="110" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="342" y="266" font-size="12.5" font-weight="800" fill="#7f1d1d">Düzeyi yükseltenler</text><text x="342" y="284" font-size="11.5" fill="#7f1d1d">akut böbrek hasarı</text><text x="342" y="300" font-size="11.5" fill="#7f1d1d">enflamasyon yıkım enzimlerini baskılar</text><text x="342" y="316" font-size="11.5" fill="#7f1d1d">→ birikim ve toksisite riski</text>
+<rect x="20" y="368" width="600" height="34" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="32" y="390" font-size="11.5" font-weight="800" fill="#1e293b">Diyaliz ve ECMO da düzeyi öngörülemez kılar: vankomisin ve linezolidde tahmin etme, düzey ölç.</text>
+<text x="20" y="426" font-size="11" fill="#475569">Udy 2010; Ulldemolins 2011; Abdul-Aziz 2020; Tanaka 2025</text>
+</svg>

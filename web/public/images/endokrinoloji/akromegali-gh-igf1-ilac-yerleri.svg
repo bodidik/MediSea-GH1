@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">GH ve IGF-1 ekseni ile akromegali ilaçlarının etki yerleri</title>
+<desc id="d">Hipofiz adenomu fazla GH salgılar; bir bölümünde GNAS mutasyonu hücreyi sürekli uyarır. GH karaciğerde IGF-1 yaptırır, ikisi dokuları etkiler. Oktreotid ve lanreotid adenomda somatostatin reseptörüne bağlanıp GH’yi azaltır, pegvisomant GH reseptörünü kapatıp IGF-1’i düşürür; bu yüzden pegvisomant IGF-1 ile izlenir.</desc>
+<rect width="640" height="480" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Akromegali: GH–IGF-1 zinciri ve ilaçların kestiği yer</text>
+<circle cx="110" cy="116" r="58" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="110" y="88" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">adenom</text>
+<text x="110" y="110" font-size="11" text-anchor="middle" fill="#1e293b">GNAS mutasyonu</text>
+<text x="110" y="126" font-size="11" text-anchor="middle" fill="#1e293b">→ cAMP sürekli</text>
+<text x="110" y="144" font-size="13" font-weight="800" text-anchor="middle" fill="#1e293b">GH ↑</text>
+<path d="M172 116 L262 116" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="216" y="106" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">GH</text>
+<path d="M284 84 C330 62 398 70 412 98 C416 130 372 164 326 160 C290 156 268 116 284 84 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/>
+<text x="346" y="108" font-size="13" font-weight="800" text-anchor="middle" fill="#7c2d12">karaciğer</text>
+<rect x="266" y="102" width="14" height="28" rx="4" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="346" y="128" font-size="11" text-anchor="middle" fill="#1e293b">GH reseptörü ←</text>
+<path d="M418 112 L486 112" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="450" y="102" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">IGF-1</text>
+<rect x="492" y="58" width="128" height="110" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="504" y="78" font-size="12.5" font-weight="800" fill="#78350f">Dokular</text><text x="504" y="96" font-size="11.5" fill="#78350f">el, ayak, yüz</text><text x="504" y="112" font-size="11.5" fill="#78350f">kalp, eklem</text><text x="504" y="128" font-size="11.5" fill="#78350f">kolon</text><text x="504" y="144" font-size="11.5" fill="#78350f">tiroid</text>
+<path d="M216 124 C240 210 460 220 540 174" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#o)" stroke-dasharray="5 4"/>
+<text x="446" y="226" font-size="11.5" text-anchor="middle" fill="#1e293b">GH’nin doğrudan etkisi: insülin direnci, lipoliz</text>
+<path d="M110 246 L110 180" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M272 246 L272 136" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="252" width="196" height="110" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="272" font-size="12.5" font-weight="800" fill="#064e3b">Oktreotid, lanreotid</text><text x="32" y="290" font-size="11.5" fill="#064e3b">adenomdaki somatostatin</text><text x="32" y="306" font-size="11.5" fill="#064e3b">reseptörüne (sst2) bağlanır</text><text x="32" y="322" font-size="11.5" fill="#064e3b">GH ve IGF-1 düşer,</text><text x="32" y="338" font-size="11.5" fill="#064e3b">tümör küçülebilir</text>
+<rect x="226" y="252" width="196" height="110" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="238" y="272" font-size="12.5" font-weight="800" fill="#1e3a8a">Pegvisomant</text><text x="238" y="290" font-size="11.5" fill="#1e3a8a">GH reseptörünü kapatır</text><text x="238" y="306" font-size="11.5" fill="#1e3a8a">IGF-1 düşer</text><text x="238" y="322" font-size="11.5" fill="#1e3a8a">GH ile değil IGF-1 ile</text><text x="238" y="338" font-size="11.5" fill="#1e3a8a">izlenir</text>
+<rect x="432" y="252" width="188" height="110" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/><text x="444" y="272" font-size="12.5" font-weight="800" fill="#1e293b">Kabergolin</text><text x="444" y="290" font-size="11.5" fill="#1e293b">etkisi sınırlı; prolaktin de</text><text x="444" y="306" font-size="11.5" fill="#1e293b">yüksekse daha etkili</text><text x="444" y="322" font-size="11.5" fill="#1e293b">çoğunlukla öbür</text><text x="444" y="338" font-size="11.5" fill="#1e293b">ilaçlara eklenir</text>
+<rect x="20" y="376" width="600" height="54" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="32" y="397" font-size="12.5" font-weight="800" fill="#78350f">Pegvisomantta adenom sürer</text>
+<text x="32" y="416" font-size="11.5" fill="#78350f">Tümör hastaların %6,8’inde büyür; kalıntı tümörü olan ve ışın almamış hasta MR ile izlenir (TEMD 2022).</text>
+<text x="20" y="460" font-size="11" fill="#475569">Landis 1989; Shimon 1997 (hücre); Trainer 2000; TEMD 2022</text>
+</svg>

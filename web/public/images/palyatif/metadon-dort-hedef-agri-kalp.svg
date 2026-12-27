@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Metadonun ağrı ve kalpteki hedefleri</title>
+<desc id="d">Metadon μ-opioid reseptörünü uyarır, NMDA reseptör kanalını tıkar, serotonin ve noradrenalin geri alımını engeller; üçü ağrıyı azaltabilir. Dördüncü hedef kalpteki hERG potasyum kanalıdır: tıkanınca QTc uzar ve torsades de pointes riski doğar. d-izomer opioid değildir ama NMDA’yı tutar.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Metadon tek reseptöre değil, dört hedefe dokunur</text>
+<rect x="110" y="42" width="330" height="46" rx="14" fill="#fed7aa" stroke="#c2410c" stroke-width="1.5"/>
+<text x="275" y="60" font-size="12.5" font-weight="800" text-anchor="middle" fill="#7c2d12">metadon (çoğunlukla l ve d izomer, 1:1)</text>
+<text x="275" y="78" font-size="11.5" text-anchor="middle" fill="#7c2d12">l-izomer opioiddir, d-izomer opioid değildir</text>
+<path d="M150 92 L102 136" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M248 92 L248 134" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M360 92 L392 136" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M430 92 L534 136" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="156" width="600" height="16" rx="0" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/>
+<rect x="70" y="142" width="50" height="44" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="95" y="169" font-size="15" font-weight="800" text-anchor="middle" fill="#1e3a8a">μ</text>
+<rect x="218" y="142" width="24" height="44" rx="5" fill="#99f6e4" stroke="#0f766e" stroke-width="1.5"/>
+<rect x="254" y="142" width="24" height="44" rx="5" fill="#99f6e4" stroke="#0f766e" stroke-width="1.5"/>
+<text x="248" y="202" font-size="11.5" font-weight="800" text-anchor="middle" fill="#134e4a">NMDA</text>
+<rect x="376" y="142" width="44" height="44" rx="20" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="398" y="202" font-size="11.5" font-weight="800" text-anchor="middle" fill="#14532d">geri alım pompası</text>
+<rect x="520" y="142" width="20" height="44" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="552" y="142" width="20" height="44" rx="5" fill="#fecaca" stroke="#dc2626" stroke-width="1.5"/>
+<text x="546" y="202" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">hERG (kalp)</text>
+<text x="95" y="202" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">opioid reseptörü</text>
+<rect x="20" y="220" width="144" height="94" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="240" font-size="12.5" font-weight="800" fill="#1e3a8a">Uyarır</text><text x="32" y="258" font-size="11.5" fill="#1e3a8a">ağrı iletisi</text><text x="32" y="274" font-size="11.5" fill="#1e3a8a">baskılanır;</text><text x="32" y="290" font-size="11.5" fill="#1e3a8a">solunum da yavaşlar</text>
+<rect x="172" y="220" width="144" height="94" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="184" y="240" font-size="12.5" font-weight="800" fill="#064e3b">Tıkar</text><text x="184" y="258" font-size="11.5" fill="#064e3b">uyarılmanın</text><text x="184" y="274" font-size="11.5" fill="#064e3b">artması frenlenir</text><text x="184" y="290" font-size="11.5" fill="#064e3b">(iki izomer de)</text>
+<rect x="324" y="220" width="144" height="94" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="336" y="240" font-size="12.5" font-weight="800" fill="#064e3b">Engeller</text><text x="336" y="258" font-size="11.5" fill="#064e3b">serotonin ve</text><text x="336" y="274" font-size="11.5" fill="#064e3b">noradrenalin</text><text x="336" y="290" font-size="11.5" fill="#064e3b">sinapsta kalır</text>
+<rect x="476" y="220" width="144" height="94" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/><text x="488" y="240" font-size="12.5" font-weight="800" fill="#7f1d1d">Tıkar</text><text x="488" y="258" font-size="11.5" fill="#7f1d1d">potasyum çıkışı</text><text x="488" y="274" font-size="11.5" fill="#7f1d1d">azalır: QTc uzar,</text><text x="488" y="290" font-size="11.5" fill="#7f1d1d">torsades riski</text>
+<text x="168" y="336" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">ağrı kolu</text>
+<text x="548" y="336" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">kalp kolu</text>
+<rect x="20" y="348" width="600" height="50" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="32" y="368" font-size="12.5" font-weight="800" fill="#1e293b">Neden önemli?</text>
+<text x="32" y="386" font-size="11.5" fill="#1e293b">Yüksek opioid almış hastada etkisi dönüşüm tablosunun öngördüğünden güçlü olabilir; EKG izlemi gerekir.</text>
+<text x="20" y="424" font-size="11" fill="#475569">Gorman 1997 (sıçan dokusu); Codd 1995 (deneysel); Katchman 2002 (hücre)</text>
+</svg>

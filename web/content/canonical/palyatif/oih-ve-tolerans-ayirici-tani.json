@@ -1,7 +1,7 @@
 {
   "title": "İleri Okuma: OIH ve Toleransın Ayırıcı Tanısı",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Algoloji",
       "Opioid",
@@ -57,6 +57,24 @@
         "yil": 2026,
         "url": "https://www.uptodate.com/contents/opioid-tapering-for-patients-with-chronic-pain",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Bohn LM, Gainetdinov RR, Lin FT, et al. Mu-opioid receptor desensitization by beta-arrestin-2 determines morphine tolerance but not dependence. Nature 2000;408(6813):720-723",
+        "yil": 2000,
+        "url": "https://doi.org/10.1038/35047086",
+        "tur": "makale"
+      },
+      {
+        "ad": "Trujillo KA, Akil H. Inhibition of morphine tolerance and dependence by the NMDA receptor antagonist MK-801. Science 1991;251(4989):85-87",
+        "yil": 1991,
+        "url": "https://doi.org/10.1126/science.1824728",
+        "tur": "makale"
+      },
+      {
+        "ad": "Mao J, Price DD, Mayer DJ. Thermal hyperalgesia in association with the development of morphine tolerance in rats: roles of excitatory amino acid receptors and protein kinase C. J Neurosci 1994;14(4):2301-2312",
+        "yil": 1994,
+        "url": "https://doi.org/10.1523/JNEUROSCI.14-04-02301.1994",
+        "tur": "makale"
       }
     ]
   },
@@ -83,7 +101,7 @@
     },
     {
       "heading": "5. Mekanizmalar Kısaca",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Mekanizmalar\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\"></th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tolerans</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">OIH</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Reseptör</td><td class=\"border border-slate-200 p-2 align-top\">Fosforilasyon ve β-arrestin bağlanması → reseptör hücre içine alınır; farmakolojik toleransın en önemli süreci (Lamberts 2013; Al-Hasani 2011)</td><td class=\"border border-slate-200 p-2 align-top\">μ dışı reseptör ve kanal etkinleşmesi (MASCC)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Omurilik ve beyin</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü toleransın gelişiminde rol oynar (Jojić)</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü hiperaljezi ve allodinide; santral sensitizasyon opioide duyarlılığı azaltır (Jojić)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İnflamasyon</td><td class=\"border border-slate-200 p-2 align-top\">—</td><td class=\"border border-slate-200 p-2 align-top\">Opioid maruziyetinden doğan nöroinflamasyon (MASCC)</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki tablo NMDA reseptörü ve santral sensitizasyon üzerinden kesişir: arka boynuz nöronlarının sensitizasyonu hiperaljeziyi, allodiniyi ve opioide görece yanıtsızlığı artırır (Jojić). Ayrıntı: <a href=\"/topics/palyatif/opioid-toleransi-mekanizmalari\" class=\"text-indigo-700 underline\">Opioid Toleransı Mekanizmaları</a>.</p>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Mekanizmalar\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\"></th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Tolerans</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">OIH</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Reseptör</td><td class=\"border border-slate-200 p-2 align-top\">Fosforilasyon ve β-arrestin bağlanması → reseptör hücre içine alınır; farmakolojik toleransın en önemli süreci (Lamberts 2013; Al-Hasani 2011)</td><td class=\"border border-slate-200 p-2 align-top\">μ dışı reseptör ve kanal etkinleşmesi (MASCC)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Omurilik ve beyin</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü toleransın gelişiminde rol oynar (Jojić)</td><td class=\"border border-slate-200 p-2 align-top\">NMDA reseptörü hiperaljezi ve allodinide; santral sensitizasyon opioide duyarlılığı azaltır (Jojić)</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İnflamasyon</td><td class=\"border border-slate-200 p-2 align-top\">—</td><td class=\"border border-slate-200 p-2 align-top\">Opioid maruziyetinden doğan nöroinflamasyon (MASCC)</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">İki tablo NMDA reseptörü ve santral sensitizasyon üzerinden kesişir: arka boynuz nöronlarının sensitizasyonu hiperaljeziyi, allodiniyi ve opioide görece yanıtsızlığı artırır (Jojić). Ayrıntı: <a href=\"/topics/palyatif/opioid-toleransi-mekanizmalari\" class=\"text-indigo-700 underline\">Opioid Toleransı Mekanizmaları</a>.</p><figure class=\"my-6\"><a href=\"/images/palyatif/opioid-tolerans-hiperaljezi-iki-yol.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/palyatif/opioid-tolerans-hiperaljezi-iki-yol.svg\" width=\"640\" height=\"470\" loading=\"lazy\" alt=\"Solda tolerans: μ reseptörü fosfatlanır, beta-arrestin bağlanır ve reseptör hücre içine alınır; aynı doz daha az etki eder. Sağda hiperaljezi: omurilikte NMDA reseptörü etkinleşir, nöron aşırı uyarılır, nöroinflamasyon eklenir; opioid arttıkça ağrı artabilir. NMDA reseptörü iki yolda da rol oynar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Tolerans ile hiperaljezinin iki ayrı yolu ve ortak noktası (şematik; Bohn 2000, Trujillo ve Akil 1991, Mao 1994, Lamberts 2013, Al-Hasani 2011). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "6. Yönetim",

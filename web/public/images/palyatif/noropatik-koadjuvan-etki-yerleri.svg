@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Nöropatik ağrıda koadjuvan ilaçların etki yerleri</title>
+<desc id="d">Ağrı yolu deriden omuriliğe ve beyne çizilir. Lidokain derideki sinir lifinde sodyum kanalını, gabapentin ve pregabalin omurilikteki sinir ucunda kalsiyum kanalının alfa2delta alt birimini, ketamin ve metadon karşı nöronda NMDA reseptörünü tutar. Duloksetin, venlafaksin ve amitriptilin beyinden inen yolda noradrenalini artırır.</desc>
+<rect width="640" height="500" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Her yardımcı ilaç ağrı yolunun başka bir durağında çalışır</text>
+<rect x="20" y="60" width="70" height="250" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="55" y="80" font-size="11.5" font-weight="800" text-anchor="middle" fill="#7c2d12">deri</text>
+<path d="M78 130 l-22 -14 M78 130 l-26 0 M78 130 l-22 14" fill="none" stroke="#b45309" stroke-width="3"/>
+<path d="M78 130 L262 130" fill="none" stroke="#f59e0b" stroke-width="9"/>
+<rect x="140" y="116" width="12" height="28" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<rect x="156" y="116" width="12" height="28" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="154" y="106" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e293b">Na⁺ kanalı</text>
+<path d="M188 130 L236 130" fill="none" stroke="#7c2d12" stroke-width="2" marker-end="url(#o)"/>
+<rect x="240" y="60" width="210" height="250" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="345" y="80" font-size="11.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">omurilik arka boynuzu</text>
+<path d="M258 126 C280 106 316 104 316 130 C316 156 280 156 258 134 Z" fill="#fcd34d" stroke="#b45309" stroke-width="1.5"/>
+<rect x="288" y="146" width="22" height="14" rx="3" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="284" y="176" font-size="11.5" font-weight="800" text-anchor="middle" fill="#4c1d95">Ca²⁺ (α2δ)</text>
+<circle cx="300" cy="122" r="3.5" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="306" cy="134" r="3.5" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="294" cy="132" r="3.5" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="326" cy="124" r="3" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<circle cx="330" cy="136" r="3" fill="#ef4444" stroke="#991b1b" stroke-width="1.5"/>
+<text x="308" y="99" font-size="11.5" text-anchor="middle" fill="#1e293b">glutamat</text>
+<path d="M344 104 C352 104 398 112 398 130 C398 148 352 158 344 158 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="338" y="122" width="12" height="20" rx="3" fill="#5eead4" stroke="#0f766e" stroke-width="1.5"/>
+<text x="376" y="99" font-size="11.5" font-weight="800" text-anchor="middle" fill="#134e4a">NMDA</text>
+<path d="M398 130 L486 130" fill="none" stroke="#60a5fa" stroke-width="7"/>
+<path d="M486 130 L506 130" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#o)"/>
+<rect x="510" y="60" width="110" height="250" rx="40" fill="#fdf2f8" stroke="#db2777" stroke-width="1.5"/>
+<text x="565" y="104" font-size="11.5" font-weight="800" text-anchor="middle" fill="#831843">beyin</text>
+<text x="565" y="134" font-size="11.5" text-anchor="middle" fill="#1e293b">ağrı algısı</text>
+<circle cx="565" cy="224" r="15" fill="#a5b4fc" stroke="#4338ca" stroke-width="1.5"/>
+<text x="565" y="256" font-size="11" text-anchor="middle" fill="#1e293b">locus coeruleus</text>
+<path d="M548 224 C480 250 400 240 356 168" fill="none" stroke="#4338ca" stroke-width="3" marker-end="url(#i)"/>
+<text x="396" y="270" font-size="11.5" font-weight="800" text-anchor="middle" fill="#312e81">inen fren</text>
+<text x="396" y="286" font-size="11.5" text-anchor="middle" fill="#312e81">(noradrenalin)</text>
+<rect x="20" y="328" width="140" height="94" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="348" font-size="12.5" font-weight="800" fill="#78350f">Lidokain</text><text x="32" y="366" font-size="11.5" fill="#78350f">sinyalin</text><text x="32" y="382" font-size="11.5" fill="#78350f">başlamasını ve</text><text x="32" y="398" font-size="11.5" fill="#78350f">iletimini durdurur</text>
+<rect x="168" y="328" width="148" height="94" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/><text x="180" y="348" font-size="12.5" font-weight="800" fill="#4c1d95">Gabapentin</text><text x="180" y="366" font-size="11.5" fill="#4c1d95">pregabalin:</text><text x="180" y="382" font-size="11.5" fill="#4c1d95">α2δ’ya bağlanır,</text><text x="180" y="398" font-size="11.5" fill="#4c1d95">verici salımı azalır</text>
+<rect x="324" y="328" width="140" height="94" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="336" y="348" font-size="12.5" font-weight="800" fill="#064e3b">Ketamin</text><text x="336" y="366" font-size="11.5" fill="#064e3b">metadon:</text><text x="336" y="382" font-size="11.5" fill="#064e3b">NMDA kanalını</text><text x="336" y="398" font-size="11.5" fill="#064e3b">tıkar</text>
+<rect x="472" y="328" width="148" height="94" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="484" y="348" font-size="12.5" font-weight="800" fill="#1e3a8a">Duloksetin</text><text x="484" y="366" font-size="11.5" fill="#1e3a8a">venlafaksin, TSA:</text><text x="484" y="382" font-size="11.5" fill="#1e3a8a">noradrenalin artar,</text><text x="484" y="398" font-size="11.5" fill="#1e3a8a">inen fren güçlenir</text>
+<text x="20" y="446" font-size="11.5" fill="#1e293b">Gabapentinoid opioidle birlikte solunumu baskılayabilir: yaşlıda ve akciğer hastasında dikkat (FDA 2020).</text>
+<text x="20" y="478" font-size="11" fill="#475569">Gee 1996; Field 2006 (fare); Anis 1983 (hayvan); Obata 2017</text>
+</svg>

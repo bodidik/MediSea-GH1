@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İnvaziv mantar enfeksiyonunda savunma hatları ve onları bozan durumlar</title>
+<desc id="d">Solunan spor önce makrofajla karşılaşır ve öldürülür. Kaçan spor hif yapar, hifi nötrofil yıkar. Hücre içinde kalan endemik mantar granülomla sınırlanır. Yüksek doz steroid ilk hattı, derin nötropeni ikinci hattı, TNF-alfa engelleyicisi üçüncü hattı bozar.</desc>
+<rect width="640" height="480" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Küf sporundan dokuya: üç savunma hattı, üç açık</text>
+<rect x="20" y="46" width="192" height="170" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="224" y="46" width="192" height="170" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="428" y="46" width="192" height="170" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="116" y="68" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e3a8a">1. Makrofaj: spor</text>
+<text x="320" y="68" font-size="12.5" font-weight="800" text-anchor="middle" fill="#7f1d1d">2. Nötrofil: hif</text>
+<text x="524" y="68" font-size="12.5" font-weight="800" text-anchor="middle" fill="#4c1d95">3. T hücresi: granülom</text>
+<circle cx="44" cy="104" r="7" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="40" cy="132" r="7" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="58" cy="154" r="7" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<path d="M66 128 L84 128" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M92 128 C84 98 118 84 142 92 C176 92 186 124 168 146 C150 170 104 168 92 128 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+<circle cx="122" cy="118" r="7" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="146" cy="134" r="7" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<text x="116" y="194" font-size="11.5" text-anchor="middle" fill="#1e293b">sporu yutar, öldürür</text>
+<path d="M244 158 L270 132 L306 122 M270 132 L276 98 M306 122 L330 96 M306 122 L336 134" fill="none" stroke="#15803d" stroke-width="6"/>
+<circle cx="356" cy="100" r="14" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/><circle cx="352" cy="98" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/><circle cx="361" cy="102" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="366" cy="134" r="14" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/><circle cx="362" cy="132" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/><circle cx="371" cy="136" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/>
+<circle cx="342" cy="158" r="14" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/><circle cx="338" cy="156" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/><circle cx="347" cy="160" r="4" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="320" y="194" font-size="11.5" text-anchor="middle" fill="#1e293b">hifi yıkar</text>
+<circle cx="570" cy="130" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="563.8371685740842" cy="150" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="547" cy="164.64101615137753" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="524" cy="170" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="501" cy="164.64101615137756" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="484.16283142591584" cy="150" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="478" cy="130" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="484.1628314259158" cy="110.00000000000001" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="501" cy="95.35898384862246" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="524" cy="90" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="547" cy="95.35898384862246" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="563.8371685740842" cy="109.99999999999999" r="9" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<circle cx="516" cy="126" r="7" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="534" cy="136" r="7" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+<text x="524" y="194" font-size="11.5" text-anchor="middle" fill="#1e293b">mantarı hapseder</text>
+<path d="M116 248 L116 220" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M320 248 L320 220" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<path d="M524 248 L524 220" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#i)"/>
+<rect x="20" y="254" width="192" height="110" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="274" font-size="12.5" font-weight="800" fill="#78350f">Yüksek doz steroid</text><text x="32" y="292" font-size="11.5" fill="#78350f">makrofaj sporu öldüremez;</text><text x="32" y="308" font-size="11.5" fill="#78350f">nötrofilin göçü ve</text><text x="32" y="324" font-size="11.5" fill="#78350f">fagositozu da bozulur</text><text x="32" y="340" font-size="11.5" fill="#78350f">(prednizon ≥20 mg, &gt;4 hafta)</text>
+<rect x="224" y="254" width="192" height="110" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="236" y="274" font-size="12.5" font-weight="800" fill="#78350f">Derin nötropeni</text><text x="236" y="292" font-size="11.5" fill="#78350f">nötrofil azaldıkça</text><text x="236" y="308" font-size="11.5" fill="#78350f">enfeksiyon artar; en riskli:</text><text x="236" y="324" font-size="11.5" fill="#78350f">akut lösemi, kök hücre</text><text x="236" y="340" font-size="11.5" fill="#78350f">nakli</text>
+<rect x="428" y="254" width="192" height="110" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="440" y="274" font-size="12.5" font-weight="800" fill="#78350f">TNF-α engelleyici</text><text x="440" y="292" font-size="11.5" fill="#78350f">granülom dağılır;</text><text x="440" y="308" font-size="11.5" fill="#78350f">histoplazma gibi gizli</text><text x="440" y="324" font-size="11.5" fill="#78350f">mantar yeniden canlanır</text>
+<rect x="20" y="378" width="600" height="50" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="32" y="398" font-size="12.5" font-weight="800" fill="#064e3b">Candida’nın yolu başka</text>
+<text x="32" y="416" font-size="11.5" fill="#064e3b">Kateterden ya da bağırsaktan kana geçer; karın cerrahisi ve geniş spektrumlu antibiyotik riski artırır.</text>
+<text x="20" y="456" font-size="11" fill="#475569">Schaffner 1982 (fare ve insan hücresi); Bodey 1966; Wallis 2004; Wahab 2025</text>
+</svg>

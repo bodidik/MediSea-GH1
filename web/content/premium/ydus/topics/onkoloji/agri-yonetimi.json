@@ -132,6 +132,14 @@
       ]
     },
     {
+      "tip": "sekil",
+      "src": "/images/palyatif/metadon-dort-hedef-agri-kalp.svg",
+      "en": 640,
+      "boy": 440,
+      "alt": "Metadon μ-opioid reseptörünü uyarır, NMDA reseptör kanalını tıkar, serotonin ve noradrenalin geri alımını engeller; üçü ağrıyı azaltabilir. Dördüncü hedef kalpteki hERG potasyum kanalıdır: tıkanınca QTc uzar ve torsades de pointes riski doğar. d-izomer opioid değildir ama NMDA’yı tutar.",
+      "aciklama": "Metadonun ağrı ve kalpteki dört hedefi (şematik; Gorman 1997, Codd 1995, Katchman 2002)"
+    },
+    {
       "tip": "tablo",
       "baslik": "3 Günlük Geçiş Yöntemi (3-Day Switch)",
       "kolonlar": ["Gün", "Eski opioid", "Metadon (hesaplanan günlük doz)"],
@@ -206,6 +214,14 @@
       "aciklama": "Mü-opioid reseptör sinyali: akut yanıtın presinaptik ve postsinaptik kolu (şematik). Kaynak: Ribeiro H ve ark. Drugs Aging 2026;43(9):817–836."
     },
     {
+      "tip": "sekil",
+      "src": "/images/palyatif/opioid-tolerans-hiperaljezi-iki-yol.svg",
+      "en": 640,
+      "boy": 470,
+      "alt": "Solda tolerans: μ reseptörü fosfatlanır, beta-arrestin bağlanır ve reseptör hücre içine alınır; aynı doz daha az etki eder. Sağda hiperaljezi: omurilikte NMDA reseptörü etkinleşir, nöron aşırı uyarılır, nöroinflamasyon eklenir; opioid arttıkça ağrı artabilir. NMDA reseptörü iki yolda da rol oynar.",
+      "aciklama": "Tolerans ile hiperaljezinin iki ayrı yolu ve ortak noktası (şematik; Bohn 2000, Trujillo ve Akil 1991, Mao 1994, Lamberts 2013, Al-Hasani 2011)"
+    },
+    {
       "tip": "tablo",
       "baslik": "6. Nöropatik Ağrıda Koanaljezikler",
       "kolonlar": ["Sınıf", "Mekanizma ve yeri"],
@@ -215,6 +231,14 @@
         { "renk": "sari", "hucreler": ["Trisiklik antidepresanlar (amitriptilin, nortriptilin)", "İnen inhibitör serotonin/noradrenalin yollarını güçlendirir. Yaşlılarda antikolinerjik yan etkiler ve kardiyotoksisite nedeniyle dikkatli kullanılır."] },
         { "hucreler": ["Kortikosteroidler (deksametazon)", "Tümöral sinir/pleksus basısı, kemik metastazı ve kapsül gerilmesine bağlı viseral ağrıda perinöral ödemi azaltan güçlü koanaljeziktir."] }
       ]
+    },
+    {
+      "tip": "sekil",
+      "src": "/images/palyatif/noropatik-koadjuvan-etki-yerleri.svg",
+      "en": 640,
+      "boy": 500,
+      "alt": "Ağrı yolu deriden omuriliğe ve beyne çizilir. Lidokain derideki sinir lifinde sodyum kanalını, gabapentin ve pregabalin omurilikteki sinir ucunda kalsiyum kanalının alfa2delta alt birimini, ketamin ve metadon karşı nöronda NMDA reseptörünü tutar. Duloksetin, venlafaksin ve amitriptilin beyinden inen yolda noradrenalini artırır.",
+      "aciklama": "Koadjuvan ilaçların ağrı yolundaki etki yerleri (şematik; Gee 1996, Field 2006, Anis 1983, Obata 2017)"
     },
     {
       "tip": "metin",

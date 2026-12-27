@@ -1,7 +1,7 @@
 {
   "title": "İnvaziv Mantar Enfeksiyonları",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Enfeksiyon Hastalıkları",
       "İnvaziv Mantar",
@@ -103,6 +103,24 @@
         "yil": 2025,
         "url": "https://www.uptodate.com/contents/antifungal-susceptibility-testing",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Bodey GP, Buckley M, Sathe YS, Freireich EJ. Quantitative relationships between circulating leukocytes and infection in patients with acute leukemia. Ann Intern Med 1966;64(2):328-340",
+        "yil": 1966,
+        "url": "https://doi.org/10.7326/0003-4819-64-2-328",
+        "tur": "makale"
+      },
+      {
+        "ad": "Schaffner A, Douglas H, Braude A. Selective protection against conidia by mononuclear and against mycelia by polymorphonuclear phagocytes in resistance to Aspergillus. Observations on these two lines of defense in vivo and in vitro with human and mouse phagocytes. J Clin Invest 1982;69(3):617-631",
+        "yil": 1982,
+        "url": "https://doi.org/10.1172/jci110489",
+        "tur": "makale"
+      },
+      {
+        "ad": "Wallis RS, Broder MS, Wong JY, et al. Granulomatous infectious diseases associated with tumor necrosis factor antagonists. Clin Infect Dis 2004;38(9):1261-1265",
+        "yil": 2004,
+        "url": "https://doi.org/10.1086/383317",
+        "tur": "makale"
       }
     ]
   },
@@ -113,7 +131,7 @@
     },
     {
       "heading": "1. Konak: Hangi Açık, Hangi Mantar",
-      "html": "<div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Bağışıklık açıkları (Wahab 2025)</h4><ul class=\"text-[11px] text-sky-900 space-y-1.5 list-disc pl-4\"><li><strong>Giriş yolları:</strong> solunum (<em>Cryptococcus</em>, küfler, <em>Pneumocystis</em>, endemik mantarlar), komensalin kana geçmesi (<em>Candida</em>) ya da gizli enfeksiyonun yeniden canlanması (<em>Histoplasma</em>, <em>Cryptococcus</em>).</li><li><strong>Nötropeni</strong> temel risk: nötrofiller mantar savunmasının merkezinde. En yüksek risk uzamış derin nötropenideki akut lösemi ve hematopoetik hücre nakli hastasıdır.</li><li><strong>Uzun steroid</strong> (4 haftadan uzun, günde ≥20 mg prednizon) nötrofil sayısını düşürmeden göçünü ve fagositozunu bozar.</li><li><strong>Solid organ nakli:</strong> steroid, T hücre azalması, kalsinörin engelleyicileri; risk ilk yılda en yüksek. Akciğer naklinde ek olarak bozuk silya, hava yolu iskemisi ve alveol makrofajı işlev bozukluğu.</li><li><strong>TNF-alfa engelleyicileri</strong> granülom oluşumunu bozar: endemik mantarlara yatkınlık.</li><li><strong>Kandidemi riski:</strong> santral kateter (özellikle parenteral beslenme), hemodiyaliz, kritik hastalık, yakın karın cerrahisi, geniş spektrumlu antibiyotik; karın organı nakli.</li></ul></div><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Bağ dokusu hastalığı (Xiong 2023, 26 çalışmalık meta-analiz)</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>İME riskini artıranlar: diyabet (OO 1,62), akciğer hastalığı (3,43), interstisyel akciğer hastalığı (4,06), böbrek hastalığı, glukokortikoid (4,15; özellikle orta-yüksek doz), azatiyoprin (1,50), kalsinörin engelleyicisi, mikofenolat (2,83), siklofosfamid (3,35), biyolojik ilaçlar (3,43) ve lenfopeni.</li><li>Hidroksiklorokin riski azalttı (OO 0,67).</li><li>26 çalışmanın 17'si yalnız <em>Pneumocystis</em> pnömonisini (PJP) inceledi; yani verinin çoğu PJP'ye ait.</li></ul></div>"
+      "html": "<div class=\"bg-sky-50 border border-sky-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-sky-900 text-[11px] uppercase mb-2\">Bağışıklık açıkları (Wahab 2025)</h4><ul class=\"text-[11px] text-sky-900 space-y-1.5 list-disc pl-4\"><li><strong>Giriş yolları:</strong> solunum (<em>Cryptococcus</em>, küfler, <em>Pneumocystis</em>, endemik mantarlar), komensalin kana geçmesi (<em>Candida</em>) ya da gizli enfeksiyonun yeniden canlanması (<em>Histoplasma</em>, <em>Cryptococcus</em>).</li><li><strong>Nötropeni</strong> temel risk: nötrofiller mantar savunmasının merkezinde. En yüksek risk uzamış derin nötropenideki akut lösemi ve hematopoetik hücre nakli hastasıdır.</li><li><strong>Uzun steroid</strong> (4 haftadan uzun, günde ≥20 mg prednizon) nötrofil sayısını düşürmeden göçünü ve fagositozunu bozar.</li><li><strong>Solid organ nakli:</strong> steroid, T hücre azalması, kalsinörin engelleyicileri; risk ilk yılda en yüksek. Akciğer naklinde ek olarak bozuk silya, hava yolu iskemisi ve alveol makrofajı işlev bozukluğu.</li><li><strong>TNF-alfa engelleyicileri</strong> granülom oluşumunu bozar: endemik mantarlara yatkınlık.</li><li><strong>Kandidemi riski:</strong> santral kateter (özellikle parenteral beslenme), hemodiyaliz, kritik hastalık, yakın karın cerrahisi, geniş spektrumlu antibiyotik; karın organı nakli.</li></ul></div><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-2\">Bağ dokusu hastalığı (Xiong 2023, 26 çalışmalık meta-analiz)</h4><ul class=\"text-[11px] text-indigo-900 space-y-1.5 list-disc pl-4\"><li>İME riskini artıranlar: diyabet (OO 1,62), akciğer hastalığı (3,43), interstisyel akciğer hastalığı (4,06), böbrek hastalığı, glukokortikoid (4,15; özellikle orta-yüksek doz), azatiyoprin (1,50), kalsinörin engelleyicisi, mikofenolat (2,83), siklofosfamid (3,35), biyolojik ilaçlar (3,43) ve lenfopeni.</li><li>Hidroksiklorokin riski azalttı (OO 0,67).</li><li>26 çalışmanın 17'si yalnız <em>Pneumocystis</em> pnömonisini (PJP) inceledi; yani verinin çoğu PJP'ye ait.</li></ul></div><figure class=\"my-6\"><a href=\"/images/enfeksiyon/invaziv-mantar-savunma-basamaklari.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/invaziv-mantar-savunma-basamaklari.svg\" width=\"640\" height=\"480\" loading=\"lazy\" alt=\"Solunan spor önce makrofajla karşılaşır ve öldürülür. Kaçan spor hif yapar, hifi nötrofil yıkar. Hücre içinde kalan endemik mantar granülomla sınırlanır. Yüksek doz steroid ilk hattı, derin nötropeni ikinci hattı, TNF-alfa engelleyicisi üçüncü hattı bozar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Mantara karşı üç savunma hattı ve onları bozan durumlar (şematik; Schaffner 1982, Bodey 1966, Wallis 2004, Wahab 2025). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "2. Etkenler ve Tablolar",
