@@ -2,7 +2,15 @@
   "title": "Kalsinörin İnhibitörü Alternatifi İmmünsüpresif Stratejiler",
   "meta": {
     "kaynakca": "osteoporoz",
-    "updatedAt": "26 Ara 2026",
+    "kaynaklar": [
+      {
+        "ad": "Monegal A, Navasa M, Guañabens N, et al. Bone mass and mineral metabolism in liver transplant patients treated with FK506 or cyclosporine A. Calcif Tissue Int 2001;68(2):83-86",
+        "yil": 2001,
+        "url": "https://doi.org/10.1007/BF02678145",
+        "tur": "makale"
+      }
+    ],
+    "updatedAt": "27 Ara 2026",
     "tags": ["Endokrinoloji", "İmmünoloji", "Transplantasyon", "Takrolimus", "Mikofenolat Mofetil", "mTOR İnhibitörleri"],
     "parent": "osteoporoz-postransplant-kalsinorin-inh",
     "order": 11
@@ -10,7 +18,7 @@
   "sections": [
     {
       "heading": "🔄 1. Kalsinörin İnhibitörleri Arası Rotasyon: Siklosporinden Takrolimusa Geçiş",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Solid organ ve hematopoetik kök hücre transplantasyonu alıcılarında greft sağkalımını korumak amacıyla sıklıkla kullanılan kalsinörin inhibitörleri (siklosporin ve takrolimus), in vivo olarak osteoklastik rezorpsiyonu artırarak kemik döngüsünü hızlandıran ve post-transplant kemik kaybına yol açan önemli immünsüpresif ajanlardır. İskelet sağlığı üzerindeki bu olumsuz etkileri azaltmak amacıyla kalsinörin inhibitörleri yerine veya onlara alternatif olarak kullanılabilecek immünsüpresif ajanlar değerlendirildiğinde, klinik tolerans sınırlı rotasyonlar ön plana çıkmaktadır.</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1\">Göreceli Toksisite ve Modifikasyon Rasyoneli</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Her ikisi de kalsinörin inhibitörü (CNI) sınıfı altında yer almasına karşın, <strong>takrolimusun</strong> kemik dokusu üzerindeki olumsuz, katabolik etkilerinin siklosporine kıyasla daha hafif düzeyde seyrettiği bildirilmektedir. Bu spesifik farmakodinamik fark nedeniyle; siklosporin kullanan ve klinik takibinde belirgin, agresif kemik kaybı dökümante edilen hastalarda, greftin immünolojik toleransı ve rejeksiyon risk profili elverdiği ölçüde takrolimusa geçiş (switch) yapılması, kemik mikromimarisini ve trabeküler bütünlüğü korumak adına kısmen daha lehte bir iskelet profili sunabilir.</p></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Solid organ ve hematopoetik kök hücre transplantasyonu alıcılarında greft sağkalımını korumak amacıyla sıklıkla kullanılan kalsinörin inhibitörleri (siklosporin ve takrolimus), in vivo olarak osteoklastik rezorpsiyonu artırarak kemik döngüsünü hızlandıran ve post-transplant kemik kaybına yol açan önemli immünsüpresif ajanlardır. İskelet sağlığı üzerindeki bu olumsuz etkileri azaltmak amacıyla kalsinörin inhibitörleri yerine veya onlara alternatif olarak kullanılabilecek immünsüpresif ajanlar değerlendirildiğinde, klinik tolerans sınırlı rotasyonlar ön plana çıkmaktadır.</p><div class=\"bg-indigo-50 border border-indigo-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-indigo-900 text-[11px] uppercase mb-1\">Göreceli Toksisite ve Modifikasyon Rasyoneli</h4><p class=\"text-[11px] text-indigo-800 leading-relaxed\">Her ikisi de kalsinörin inhibitörü (CNI) sınıfı altında yer almasına karşın, <strong>takrolimusun</strong> kemik dokusu üzerindeki olumsuz, katabolik etkilerinin siklosporine kıyasla daha hafif göründüğü bildirilmiştir. Dayanağı karaciğer naklinde yapılmış küçük bir çalışmadır (18 siklosporin, 7 takrolimus hastası); takrolimus grubunun aldığı toplam glukokortikoid dozu da daha düşüktü (ortalama 6,7 g ve 11,1 g) ve yazarlar farkın bununla ilişkili göründüğünü belirtir (Monegal 2001). Bu sınırlı kanıtla; siklosporin kullanan ve klinik takibinde belirgin, agresif kemik kaybı dökümante edilen hastalarda, greftin immünolojik toleransı ve rejeksiyon risk profili elverdiği ölçüde takrolimusa geçiş (switch) yapılması, kemik mikromimarisini ve trabeküler bütünlüğü korumak adına kısmen daha lehte bir iskelet profili sunabilir.</p></div>"
     },
     {
       "heading": "🧪 2. Antimetabolitler ve Genişletilmiş İmmünsüpresif Alternatifler Matrisi",
