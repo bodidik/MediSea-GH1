@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">İnferior petrozal sinüs örneklemesinin ilkesi</title>
+<desc id="d">Cushing hastalığında ACTH hipofizden çıktığı için petrozal sinüste çevre kanından belirgin yüksektir: bazal oran en az 2 ya da uyarı sonrası en az 3. Ektopik ACTH’de hormon uzaktaki tümörden gelir, iki örnek birbirine yakındır ve oran hemen her zaman 1,4’ün altındadır.</desc>
+<rect width="640" height="440" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">IPSS: ACTH hipofizden mi geliyor, uzaktan mı?</text>
+<rect x="20" y="48" width="292" height="250" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="34" y="70" font-size="13" font-weight="800" fill="#4c1d95">Cushing hastalığı</text>
+<circle cx="166" cy="108" r="24" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="166" y="112" font-size="10.5" font-weight="800" text-anchor="middle" fill="#1e293b">hipofiz</text>
+<path d="M148 128 L92 158" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M184 128 L240 158" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="166" y="154" font-size="11.5" text-anchor="middle" fill="#475569">iki petrozal sinüs</text>
+<text x="34" y="184" font-size="11.5" fill="#1e293b">petrozal sinüs</text>
+<rect x="130" y="172" width="150" height="16" rx="3" fill="#7c3aed" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="34" y="210" font-size="11.5" fill="#1e293b">çevre kanı</text>
+<rect x="130" y="198" width="42" height="16" rx="3" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="166" y="244" font-size="13" font-weight="800" text-anchor="middle" fill="#4c1d95">oran ≥2 (bazal) ya da ≥3 (uyarı sonrası)</text>
+<text x="166" y="266" font-size="11.5" text-anchor="middle" fill="#4c1d95">ACTH kaynağı hipofiz</text>
+<text x="166" y="284" font-size="10.5" text-anchor="middle" fill="#475569">(çubuklar temsilî)</text>
+<rect x="328" y="48" width="292" height="250" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="342" y="70" font-size="13" font-weight="800" fill="#7f1d1d">Ektopik ACTH</text>
+<circle cx="474" cy="108" r="24" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="474" y="112" font-size="10.5" font-weight="800" text-anchor="middle" fill="#1e293b">hipofiz</text>
+<path d="M456 128 L400 158" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<path d="M492 128 L548 158" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#o)"/>
+<text x="474" y="154" font-size="11.5" text-anchor="middle" fill="#475569">iki petrozal sinüs</text>
+<text x="342" y="184" font-size="11.5" fill="#1e293b">petrozal sinüs</text>
+<rect x="438" y="172" width="74" height="16" rx="3" fill="#7c3aed" stroke="#6d28d9" stroke-width="1.5"/>
+<text x="342" y="210" font-size="11.5" fill="#1e293b">çevre kanı</text>
+<rect x="438" y="198" width="64" height="16" rx="3" fill="#c4b5fd" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="474" y="244" font-size="13" font-weight="800" text-anchor="middle" fill="#7f1d1d">oran hemen her zaman &lt;1,4</text>
+<text x="474" y="266" font-size="11.5" text-anchor="middle" fill="#7f1d1d">ACTH uzaktaki tümörden, kanla gelir</text>
+<text x="474" y="284" font-size="10.5" text-anchor="middle" fill="#475569">(çubuklar temsilî)</text>
+<rect x="20" y="312" width="292" height="78" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/><text x="32" y="332" font-size="12.5" font-weight="800" fill="#064e3b">Güvenilirlik (14 çalışma)</text><text x="32" y="350" font-size="11.5" fill="#064e3b">duyarlılık %95 (759/800)</text><text x="32" y="366" font-size="11.5" fill="#064e3b">özgüllük %93 (115/124)</text>
+<rect x="328" y="312" width="292" height="78" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="340" y="332" font-size="12.5" font-weight="800" fill="#78350f">Tuzak</text><text x="340" y="350" font-size="11.5" fill="#78350f">zirve petrozal ACTH &lt;400 pg/mL ise</text><text x="340" y="366" font-size="11.5" fill="#78350f">sonuç yeniden düşünülür</text>
+<text x="20" y="412" font-size="11" fill="#475569">Oldfield 1991; Wind 2013; Williams; UpToDate (Nieman)</text>
+<text x="20" y="430" font-size="11" fill="#475569">Uyarı: CRH ya da desmopressin. Örnekler uyarıdan önce ve sonra alınır.</text>
+</svg>
