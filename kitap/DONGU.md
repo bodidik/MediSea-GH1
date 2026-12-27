@@ -1729,3 +1729,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 26 Ara 2026 · Bölüm 2.5 Tiroid nodülü ve kanseri (yeni)
 
 42 sayfa (s.145–186): 35 konu sayfası, farklar, eşik ve dozlar, 5 kaynakça sayfası. 144 esas çalışma + 10 atıfsız kaynak; 25 şema, 10 tablo. ATA 2025 ve ETA 2023 açık erişim tam metinden okundu. Ayrıntı `kaynak-esleme/2.5.md` içinde.
+
+## 27 Ara 2026 · Bölüm 2.2 eki ve kaynak listesinin kısalması
+
+Kullanıcının getirdiği iki UpToDate konusuyla organ bulguları (s.92) ve tirotoksik periyodik paralizi (s.105–106) eklendi; kaynakça bir sayfa uzadı, kitap 520 sayfa. 33 esas çalışma + 2 UpToDate konusu; kaynak toplamı 195. Bornstein 2016 zaten 3.2'de tam metinden kullanılmıştı. `KAYNAK-EKSIK.md` 10 satır + Gonad'a indi, döküm `KAYNAK-EKSIK-ayrinti.md` dosyasına taşındı.
