@@ -1733,3 +1733,7 @@ Tablo başlığındaki kaynak numaraları yeşil zeminde görünmüyordu; bütü
 ## 27 Ara 2026 · Bölüm 2.2 eki ve kaynak listesinin kısalması
 
 Kullanıcının getirdiği iki UpToDate konusuyla organ bulguları (s.92) ve tirotoksik periyodik paralizi (s.105–106) eklendi; kaynakça bir sayfa uzadı, kitap 520 sayfa. 33 esas çalışma + 2 UpToDate konusu; kaynak toplamı 195. Bornstein 2016 zaten 3.2'de tam metinden kullanılmıştı. `KAYNAK-EKSIK.md` 10 satır + Gonad'a indi, döküm `KAYNAK-EKSIK-ayrinti.md` dosyasına taşındı.
+
+## 27 Ara 2026 · EUGOGO 2021, akromegali kılavuzu 2014 ve tiroid klasörünün UpToDate konuları
+
+Bölüm 2.2’ye üç sayfa: kalp ve kemik (s.93), beta bloker ile iyot ve hızlı hazırlık (s.100), EUGOGO 2021 basamakları (s.106); 32 esas çalışma + 6 UpToDate konusu, kaynak toplamı 233, şekil 22. Bölüm 1.3 s.43’e kanıt düzeyi tablosu. Bölüm 2.3 farklar tablosuna ETA 2018 ve UpToDate koma dozları. Kitap 524 sayfa. `KAYNAK-EKSIK.md` 10 satırdan 6’ya indi.
