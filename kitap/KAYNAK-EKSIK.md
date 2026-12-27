@@ -1,8 +1,6 @@
 # Getirilecek kaynaklar (kısa liste)
 
-Yalnız kritik doz ya da eşiği değiştirebilecek kaynaklar. Getirilince satır silinir. Doğrulanamayan sayıların tam dökümü: `KAYNAK-EKSIK-ayrinti.md`.
-
-## Yazılmış bölümler için
+Yalnız kritik doz ya da eşiği değiştirebilecek kaynaklar. Getirilince satır silinir. Yazılmamış başlıklar için kaynak istenmez (kullanıcı kararı, 27 Ara 2026). Doğrulanamayan sayıların tam dökümü: `KAYNAK-EKSIK-ayrinti.md`.
 
 | öncelik | bölüm | kaynak | neyi kesinleştirir |
 |---|---|---|---|
@@ -16,12 +14,3 @@ Yalnız kritik doz ya da eşiği değiştirebilecek kaynaklar. Getirilince satı
 | 8 | 1.3 | Endocrine Society 2014 akromegali kılavuzu (Katznelson) | GH eşiği, izlem aralığı, kanıt düzeyleri |
 | 9 | 1.5 | Endocrine Society 2016 hipopitüitarizm kılavuzu (Fleseriu) | kortizol eşikleri, hidrokortizon dozu |
 | 10 | 7.1 | MEN1 kılavuzu 2025 (Brandi, Lancet Diabetes Endocrinol 13:699) | tarama yaşları; şimdi başka derlemeden aktarma |
-
-## Kısım 5 · Gonad (kaynak gelmeden yazılmaz)
-
-| kaynak |
-|---|
-| Williams erkek ve kadın üreme bölümleri |
-| Endocrine Society testosteron kılavuzu 2018 |
-| Uluslararası PKOS kılavuzu 2023 |
-| UpToDate: erkek hipogonadizmi (tanı ve tedavi), primer over yetmezliği, menopozda hormon tedavisi |

@@ -21,7 +21,7 @@ Hedef okur: endokrinoloji yandal asistanı (temel başvuru kitabı, kaynaklı).
 2. Tiroid — testler · hipertiroidi · hipotiroidi · tiroiditler · gebelik (K1–K3) · nodül ve kanser (YENİ, kaynak gerekli)
 3. Adrenal — Cushing (K4) · adrenal yetmezlik (K14) · feokromositoma (K9) · primer aldosteronizm (YENİ)
 4. Kalsiyum ve kemik — paratiroid (K12) · osteoporoz (K6 + K10 birleşir)
-5. Gonad (YENİ, kaynak gerekli)
+5. Gonad (kapsam dışı, 27 Ara 2026)
 6. Diyabet ve obezite (K7 + K8 + K13 birleşir)
 7. Kalıtsal endokrin sendromlar — MEN (K5)
 
@@ -85,4 +85,4 @@ dokunulmadan durur (kaynak olarak okunur). Bölüm eklendikçe
 | 7.1 | Kısım 7 kapağı + MEN sendromları: gen, tanı, genetik test, MEN1’de paratiroid, pankreas (işlevsiz, gastrinoma, insülinoma, seyrekler), hipofiz, Cushing, timus, akciğer, mide, adrenal, deri; izlem takvimi, çocuk ve aile; MEN2’de RET, kodon riski, medüller kanser, kalsiyum uyarı testi, cerrahi, izlem, koruyucu tiroidektomi, feokromositoma, ektopik Cushing, MEN2B; MEN4 ve MEN5 (45 sayfa, 41 şema) | K5 s.53–62 | tamam (commit) |
 | 0 | İçindekiler: kısım, bölüm ve alt konular; acil durum ve kaynaklar arası fark dizini (2 sayfa, 158 bağ) | — | tamam (commit) |
 | 2.5 | Tiroid nodülü ve kanseri: sıklık, risk, patogenez, kalıtsal sendromlar, ilk vizit, ultrason, risk sistemleri, biyopsi, belirsiz sitoloji, benign nodül, kist, ablasyon, DSÖ 2022, ameliyat, aktif izlem, evre, nüks riski, radyoiyot, TSH, izlem, nüks, ileri hastalık, medüller, az diferansiye, anaplastik, gebelik, çocuk (42 sayfa, 25 şema, 10 tablo) | yeni | tamam (commit) |
-| 5 | Gonad | yok | KAYNAK-EKSIK'e bak; kaynak gelince yazılır |
+| 5 | Gonad | yok | kapsam dışı (kullanıcı kararı, 27 Ara 2026) |

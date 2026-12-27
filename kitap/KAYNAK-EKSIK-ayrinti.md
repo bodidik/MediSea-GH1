@@ -82,7 +82,3 @@ Atıfsız yerler: Williams 32, TEMD 50, UpToDate 24. Yer listesi: `kaynak-esleme
 | Rossi GP ve ark. J Am Coll Cardiol 2006 (PAPY) | hipokalemi %50 ve %17; özette yok |
 | Ghose RP ve ark. Ann Intern Med 1999 ve orada anılan 699 hastalık spironolakton derlemesi | jinekomasti %6,9 ve %52 |
 | Rossi GP ve ark. 2007 (infüzyon ve kaptopril testleri) | infüzyonda 5 ve 10 ng/dL, kaptoprilde %30 eşiği |
-
-### Kısım 5 · Gonad
-
-Klasörlerde yalnız TEMD Adrenal ve Gonadal Hastalıklar Kılavuzu 2025 var; tek kaynakla bölüm yazılmaz. İstenen: Williams'ın erkek ve kadın üreme bölümleri; UpToDate erkek hipogonadizmi (tanı, tedavi), hipogonadotropik hipogonadizm ve Kallmann, Klinefelter, polikistik over sendromu (tanı, tedavi), primer over yetmezliği, menopoz hormon tedavisi, jinekomasti, hirsutizm; Endocrine Society testosteron kılavuzu 2018; Uluslararası PKOS kılavuzu 2023.
