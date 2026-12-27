@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">T1 MR’da arka hipofiz parlak sinyali</title>
+<desc id="d">Normal kişide T1 kesitte arka hipofiz parlaktır; sinyal depolanmış vazopressinden gelir ve normal kişilerin yaklaşık yüzde 80’inde vardır. Diyabetes insipidusu olanların çoğunda parlak nokta yoktur. Yokluğuna hipofiz sapı kalınlaşması eşlik ediyorsa granülomatöz hastalıklar düşünülür.</desc>
+<rect width="640" height="370" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Arka hipofizin parlak noktası neyi anlatır?</text>
+<rect x="20" y="46" width="193" height="232" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+<text x="116" y="68" font-size="12.5" font-weight="800" text-anchor="middle" fill="#f8fafc">Normal</text>
+<path d="M111 88 h10 v56 h-10 z" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M60 150 q0 50 58 50 t58 -50 q-58 -14 -116 0 z" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M132 146 q34 -2 42 8 q-2 38 -36 42 q8 -26 -6 -50 z" fill="#ffffff" stroke="#fde047" stroke-width="3"/>
+<text x="86" y="176" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">ön</text>
+<text x="152" y="176" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">arka</text>
+<text x="116" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#f8fafc">parlak nokta var</text>
+<text x="116" y="244" font-size="11.5" text-anchor="middle" fill="#cbd5e1">depolanmış vazopressin</text>
+<text x="116" y="262" font-size="11.5" text-anchor="middle" fill="#cbd5e1">normal kişide ~%80</text>
+<rect x="223" y="46" width="193" height="232" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+<text x="319" y="68" font-size="12.5" font-weight="800" text-anchor="middle" fill="#f8fafc">Diyabetes insipidus</text>
+<path d="M314 88 h10 v56 h-10 z" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M263 150 q0 50 58 50 t58 -50 q-58 -14 -116 0 z" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M335 146 q34 -2 42 8 q-2 38 -36 42 q8 -26 -6 -50 z" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+<text x="289" y="176" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">ön</text>
+<text x="355" y="176" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">arka</text>
+<text x="319" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#f8fafc">çoğunda parlak nokta yok</text>
+<text x="319" y="244" font-size="11.5" text-anchor="middle" fill="#cbd5e1"></text>
+<text x="319" y="262" font-size="11.5" text-anchor="middle" fill="#cbd5e1">(vazopressin eksikliği)</text>
+<rect x="427" y="46" width="193" height="232" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+<text x="523" y="68" font-size="12.5" font-weight="800" text-anchor="middle" fill="#f8fafc">Parlak nokta yok, sap kalın</text>
+<path d="M510 88 h26 v56 h-26 z" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M467 150 q0 50 58 50 t58 -50 q-58 -14 -116 0 z" fill="#94a3b8" stroke="#cbd5e1" stroke-width="1.5"/>
+<path d="M539 146 q34 -2 42 8 q-2 38 -36 42 q8 -26 -6 -50 z" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+<text x="493" y="176" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">ön</text>
+<text x="559" y="176" font-size="11" font-weight="800" text-anchor="middle" fill="#0f172a">arka</text>
+<text x="523" y="226" font-size="11.5" font-weight="800" text-anchor="middle" fill="#f8fafc">granülomatöz</text>
+<text x="523" y="244" font-size="11.5" text-anchor="middle" fill="#cbd5e1">hastalıklar</text>
+<text x="523" y="262" font-size="11.5" text-anchor="middle" fill="#cbd5e1">düşünülür</text>
+<rect x="20" y="292" width="600" height="44" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="32" y="312" font-size="12.5" font-weight="800" fill="#78350f">Dikkat</text><text x="32" y="330" font-size="11.5" fill="#78350f">Normal kişilerin yaklaşık %20’sinde de görülmez: yokluğu her zaman hastalık demek değildir.</text>
+<text x="20" y="358" font-size="11" fill="#475569">TEMD Hipofiz 2022. T1 sagittal kesitin şematik çizimi, ölçekli değildir.</text>
+</svg>
