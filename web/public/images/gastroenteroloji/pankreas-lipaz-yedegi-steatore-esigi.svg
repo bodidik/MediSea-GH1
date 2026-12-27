@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 408" width="640" height="408" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Ekzokrin kapasite kaybı ve steatore eşiği</title>
+<desc id="d">Yatay eksen kaybedilen ekzokrin kapasite, dikey eksen dışkıdaki yağ. Kapasitenin yaklaşık yüzde 90’ı kaybolana kadar yağ sindirimi yeter, sonra steatore başlar. Normal lipaz çıkışının yüzde 10’u, öğün başına yaklaşık 90.000 USP birim, kuramsal olarak steatoreyi düzeltir. Eğri şematiktir.</desc>
+<rect width="640" height="408" fill="#fff"/>
+<defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="i" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke="#dc2626" stroke-width="3"/></marker></defs>
+<text x="20" y="28" font-size="15" font-weight="800" fill="#0f172a">Dışkıda yağ neden geç görünür?</text>
+<rect x="70" y="72" width="414" height="160" rx="4" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+<rect x="484" y="72" width="46" height="160" rx="4" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<path d="M70 72 V232 H530" fill="none" stroke="#334155" stroke-width="2"/>
+<path d="M70 226 C260 226 430 226 484 220 C504 212 518 150 528 84" fill="none" stroke="#b45309" stroke-width="4"/>
+<path d="M484 72 V232" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="277" y="140" font-size="13" font-weight="800" text-anchor="middle" fill="#064e3b">yedek kapasite yetiyor</text>
+<text x="277" y="160" font-size="11.5" text-anchor="middle" fill="#064e3b">yağ sindirimi sürer, steatore yok</text>
+<text x="484" y="62" font-size="12" font-weight="800" text-anchor="middle" fill="#7f1d1d">eşik: yaklaşık %90 kayıp</text>
+<text x="540" y="120" font-size="12.5" font-weight="800" fill="#7f1d1d">steatore</text>
+<text x="540" y="137" font-size="11.5" fill="#7f1d1d">kilo kaybı</text>
+<text x="70" y="250" font-size="11.5" text-anchor="middle" fill="#1e293b">%0</text>
+<text x="277" y="250" font-size="11.5" text-anchor="middle" fill="#475569">kaybedilen ekzokrin kapasite</text>
+<text x="484" y="250" font-size="11.5" text-anchor="middle" fill="#1e293b">%90</text>
+<text x="530" y="250" font-size="11.5" text-anchor="middle" fill="#1e293b">%100</text>
+<text transform="translate(52 152) rotate(-90)" font-size="11.5" text-anchor="middle" fill="#475569">dışkıda yağ</text>
+<rect x="20" y="268" width="294" height="78" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/><text x="32" y="288" font-size="12.5" font-weight="800" fill="#1e3a8a">Enzim tedavisi neden işe yarar?</text><text x="32" y="306" font-size="11.5" fill="#1e3a8a">normal lipaz çıkışının %10’u kuramsal</text><text x="32" y="322" font-size="11.5" fill="#1e3a8a">olarak yeter: öğünde ~90.000 USP birim</text>
+<rect x="326" y="268" width="294" height="78" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/><text x="338" y="288" font-size="12.5" font-weight="800" fill="#78350f">Pratikte</text><text x="338" y="306" font-size="11.5" fill="#78350f">sindirim nadiren tam normale döner;</text><text x="338" y="322" font-size="11.5" fill="#78350f">yanıtı dışkı, kilo ve vitaminle izle</text>
+<text x="20" y="370" font-size="11" fill="#475569">de la Iglesia-García 2017; Olesen 2019; UpToDate 2026 (tanı, tedavi). Eğri şematiktir.</text>
+<text x="20" y="388" font-size="11" fill="#475569">Steatore çoğunlukla 5–10 yıldan uzun süren hastalığın geç bulgusudur.</text>
+</svg>
