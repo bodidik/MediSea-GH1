@@ -29,7 +29,7 @@ export default function KaynakListesi({
               {g.baslik} <span className="font-normal text-slate-600">({g.kaynaklar.length})</span>
             </Baslik>
           )}
-          <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-700 leading-snug">
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-slate-700 leading-snug [overflow-wrap:anywhere]">
             {g.kaynaklar.map((k, i) => (
               <li key={i}>
                 {k.url ? (
