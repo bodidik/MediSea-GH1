@@ -1,7 +1,7 @@
 {
   "title": "Mantar Enfeksiyonları",
   "meta": {
-    "updatedAt": "24 Kas 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Mikoloji",
       "Maya",
@@ -53,6 +53,48 @@
         "yil": 2025,
         "url": "https://www.uptodate.com/contents/esophageal-candidiasis-in-adults",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Sanglard D, Ischer F, Koymans L, Bille J. Amino acid substitutions in the cytochrome P-450 lanosterol 14alpha-demethylase (CYP51A1) from azole-resistant Candida albicans clinical isolates contribute to resistance to azole antifungal agents. Antimicrob Agents Chemother 1998;42(2):241-253",
+        "yil": 1998,
+        "url": "https://doi.org/10.1128/AAC.42.2.241",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gray KC, Palacios DS, Dailey I, et al. Amphotericin primarily kills yeast by simply binding ergosterol. Proc Natl Acad Sci U S A 2012;109(7):2234-2239",
+        "yil": 2012,
+        "url": "https://doi.org/10.1073/pnas.1117280109",
+        "tur": "makale"
+      },
+      {
+        "ad": "Douglas CM, D'Ippolito JA, Shei GJ, et al. Identification of the FKS1 gene of Candida albicans as the essential target of 1,3-beta-D-glucan synthase inhibitors. Antimicrob Agents Chemother 1997;41(11):2471-2479",
+        "yil": 1997,
+        "url": "https://doi.org/10.1128/AAC.41.11.2471",
+        "tur": "makale"
+      },
+      {
+        "ad": "Waldorf AR, Polak A. Mechanisms of action of 5-fluorocytosine. Antimicrob Agents Chemother 1983;23(1):79-85",
+        "yil": 1983,
+        "url": "https://doi.org/10.1128/AAC.23.1.79",
+        "tur": "makale"
+      },
+      {
+        "ad": "Watanabe NA, Miyazaki M, Horii T, et al. E1210, a new broad-spectrum antifungal, suppresses Candida albicans hyphal growth through inhibition of glycosylphosphatidylinositol biosynthesis. Antimicrob Agents Chemother 2012;56(2):960-971",
+        "yil": 2012,
+        "url": "https://doi.org/10.1128/AAC.00731-11",
+        "tur": "makale"
+      },
+      {
+        "ad": "Oliver JD, Sibley GEM, Beckmann N, et al. F901318 represents a novel class of antifungal drug that inhibits dihydroorotate dehydrogenase. Proc Natl Acad Sci U S A 2016;113(45):12809–12814",
+        "yil": 2016,
+        "url": "https://doi.org/10.1073/pnas.1608304113",
+        "tur": "makale"
+      },
+      {
+        "ad": "Lima SL, Colombo AL, de Almeida Junior JN. Fungal Cell Wall: Emerging Antifungals and Drug Resistance. Front Microbiol 2019;10:2573",
+        "yil": 2019,
+        "url": "https://doi.org/10.3389/fmicb.2019.02573",
+        "tur": "makale"
       }
     ]
   },
@@ -71,7 +113,7 @@
     },
     {
       "heading": "3. Antifungal İlaç Sınıfları",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Antifungal sınıflar\" tabindex=\"0\"><table class=\"w-full min-w-[600px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sınıf</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Hedef</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kapsam ve not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Azoller (flukonazol, vorikonazol, posakonazol, izavukonazol)</td><td class=\"border border-slate-200 p-2 align-top\">CYP51 (14-α-demetilaz): lanosterol → ergosterol dönüşümü durur, zar geçirgenliği artar</td><td class=\"border border-slate-200 p-2 align-top\">Kapsam molekülden moleküle değişir; flukonazol en çok mayalarda (<em>Candida</em>, <em>Cryptococcus</em>) etkin</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Polienler (amfoterisin B)</td><td class=\"border border-slate-200 p-2 align-top\">Zardaki ergosterol</td><td class=\"border border-slate-200 p-2 align-top\">1950'lerden beri temel; <em>Cryptococcus</em>, <em>Candida</em>, <em>Aspergillus</em>, dimorfikler dahil geniş kapsam</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ekinokandinler (kaspofungin, mikafungin, anidulafungin, rezafungin)</td><td class=\"border border-slate-200 p-2 align-top\">β-(1,3)-D-glukan sentazının katalitik alt birimi (FKS genleri)</td><td class=\"border border-slate-200 p-2 align-top\"><em>Candida</em>'da fungisit; flukonazole dirençli <em>C. glabrata</em> ve <em>C. krusei</em>'de de güvenilir. FKS1/FKS2 mutasyonu direnç yapar. Rezafungin yarı ömrü ~130 saat, haftada bir. <a href=\"/topics/enfeksiyon/ekinokandinler\" class=\"text-teal-700 underline font-semibold\">Ayrıntı</a></td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Flusitozin (5-FC)</td><td class=\"border border-slate-200 p-2 align-top\">Mantar içinde 5-florourasile dönüşür</td><td class=\"border border-slate-200 p-2 align-top\">Birincil ya da kazanılmış direnç sık olduğu için tek başına kullanımı çok sınırlı. Kemik iliği ve karaciğer toksisitesi; çoğu ilk iki haftada, serum düzeyi izlenir</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İbreksafunjerp (triterpenoid)</td><td class=\"border border-slate-200 p-2 align-top\">Glukan sentazı, ekinokandinlerle kısmen örtüşen bölge</td><td class=\"border border-slate-200 p-2 align-top\">Yalnız ağızdan; şu an yalnız vulvovajinal kandidiyazda onaylı</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Fosmanogepiks (geliştirme)</td><td class=\"border border-slate-200 p-2 align-top\">Gwt1 (GPI-çapalı duvar aktarım proteini)</td><td class=\"border border-slate-200 p-2 align-top\">Ağızdan ve damardan</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Olorofim (geliştirme)</td><td class=\"border border-slate-200 p-2 align-top\">Dihidroorotat dehidrogenaz</td><td class=\"border border-slate-200 p-2 align-top\">Küflere; mayalarda etkisiz</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Ekinokandinler proteine yüksek oranda bağlanan büyük moleküllerdir; merkezi sinir sistemi ve göz gibi korunaklı bölgelere girişleri zayıftır, vitreus düzeyleri düşüktür (bkz. <a href=\"/topics/enfeksiyon/okuler-kandidiyazis\" class=\"text-teal-700 underline font-semibold\">oküler kandidiyaz</a>). Dirençli küfler ve yeni ilaçlar: <a href=\"/topics/enfeksiyon/direncli-kuf-yeni-antifungaller\" class=\"text-teal-700 underline font-semibold\">Dirençli Küf ve Yeni Antifungaller</a>.</p>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Antifungal sınıflar\" tabindex=\"0\"><table class=\"w-full min-w-[600px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sınıf</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Hedef</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kapsam ve not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Azoller (flukonazol, vorikonazol, posakonazol, izavukonazol)</td><td class=\"border border-slate-200 p-2 align-top\">CYP51 (14-α-demetilaz): lanosterol → ergosterol dönüşümü durur, zar geçirgenliği artar</td><td class=\"border border-slate-200 p-2 align-top\">Kapsam molekülden moleküle değişir; flukonazol en çok mayalarda (<em>Candida</em>, <em>Cryptococcus</em>) etkin</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Polienler (amfoterisin B)</td><td class=\"border border-slate-200 p-2 align-top\">Zardaki ergosterol</td><td class=\"border border-slate-200 p-2 align-top\">1950'lerden beri temel; <em>Cryptococcus</em>, <em>Candida</em>, <em>Aspergillus</em>, dimorfikler dahil geniş kapsam</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ekinokandinler (kaspofungin, mikafungin, anidulafungin, rezafungin)</td><td class=\"border border-slate-200 p-2 align-top\">β-(1,3)-D-glukan sentazının katalitik alt birimi (FKS genleri)</td><td class=\"border border-slate-200 p-2 align-top\"><em>Candida</em>'da fungisit; flukonazole dirençli <em>C. glabrata</em> ve <em>C. krusei</em>'de de güvenilir. FKS1/FKS2 mutasyonu direnç yapar. Rezafungin yarı ömrü ~130 saat, haftada bir. <a href=\"/topics/enfeksiyon/ekinokandinler\" class=\"text-teal-700 underline font-semibold\">Ayrıntı</a></td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Flusitozin (5-FC)</td><td class=\"border border-slate-200 p-2 align-top\">Mantar içinde 5-florourasile dönüşür</td><td class=\"border border-slate-200 p-2 align-top\">Birincil ya da kazanılmış direnç sık olduğu için tek başına kullanımı çok sınırlı. Kemik iliği ve karaciğer toksisitesi; çoğu ilk iki haftada, serum düzeyi izlenir</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">İbreksafunjerp (triterpenoid)</td><td class=\"border border-slate-200 p-2 align-top\">Glukan sentazı, ekinokandinlerle kısmen örtüşen bölge</td><td class=\"border border-slate-200 p-2 align-top\">Yalnız ağızdan; şu an yalnız vulvovajinal kandidiyazda onaylı</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Fosmanogepiks (geliştirme)</td><td class=\"border border-slate-200 p-2 align-top\">Gwt1 (GPI-çapalı duvar aktarım proteini)</td><td class=\"border border-slate-200 p-2 align-top\">Ağızdan ve damardan</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Olorofim (geliştirme)</td><td class=\"border border-slate-200 p-2 align-top\">Dihidroorotat dehidrogenaz</td><td class=\"border border-slate-200 p-2 align-top\">Küflere; mayalarda etkisiz</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Ekinokandinler proteine yüksek oranda bağlanan büyük moleküllerdir; merkezi sinir sistemi ve göz gibi korunaklı bölgelere girişleri zayıftır, vitreus düzeyleri düşüktür (bkz. <a href=\"/topics/enfeksiyon/okuler-kandidiyazis\" class=\"text-teal-700 underline font-semibold\">oküler kandidiyaz</a>). Dirençli küfler ve yeni ilaçlar: <a href=\"/topics/enfeksiyon/direncli-kuf-yeni-antifungaller\" class=\"text-teal-700 underline font-semibold\">Dirençli Küf ve Yeni Antifungaller</a>.</p><figure class=\"my-6\"><a href=\"/images/enfeksiyon/antifungal-ilac-hedefleri-mantar-hucresi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/antifungal-ilac-hedefleri-mantar-hucresi.svg\" width=\"640\" height=\"520\" loading=\"lazy\" alt=\"Mantar hücresinin kesiti: dışta mannoprotein ve beta-glukan duvarı, altında ergosterollü zar, içte endoplazmik retikulum ve çekirdek. Ekinokandin ve ibreksafunjerp glukan sentazını, amfoterisin B ergosterolü, azoller CYP51 enzimini, fosmanogepiks Gwt1 enzimini, olorofim DHODH enzimini tutar; flusitozin hücrede 5-florourasile dönüp DNA ve RNA yapımını bozar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Antifungal ilaçların mantar hücresindeki hedefleri (şematik; Sanglard 1998, Gray 2012, Douglas 1997, Waldorf ve Polak 1983, Watanabe 2012, Oliver 2016, Johnson 2025). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "4. Mukozal Kandidiyaz",

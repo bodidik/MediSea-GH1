@@ -1,7 +1,7 @@
 {
   "title": "Candidozyma auris: Tedavi Yönetimi, İlaç Direnci ve Yeni Nesil Antifungaller",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Enfeksiyon Hastalıkları",
       "C. auris Tedavisi",
@@ -90,6 +90,24 @@
         "yil": 2026,
         "url": "https://doi.org/10.1128/mmbr.00187-22",
         "tur": "makale"
+      },
+      {
+        "ad": "Douglas CM, D'Ippolito JA, Shei GJ, et al. Identification of the FKS1 gene of Candida albicans as the essential target of 1,3-beta-D-glucan synthase inhibitors. Antimicrob Agents Chemother 1997;41(11):2471-2479",
+        "yil": 1997,
+        "url": "https://doi.org/10.1128/AAC.41.11.2471",
+        "tur": "makale"
+      },
+      {
+        "ad": "Garcia-Effron G, Lee S, Park S, et al. Effect of Candida glabrata FKS1 and FKS2 mutations on echinocandin sensitivity and kinetics of 1,3-beta-D-glucan synthase: implication for the existing susceptibility breakpoint. Antimicrob Agents Chemother 2009;53(9):3690-3699",
+        "yil": 2009,
+        "url": "https://doi.org/10.1128/AAC.00443-09",
+        "tur": "makale"
+      },
+      {
+        "ad": "Johnson MD, Moore WJ. Current Antifungals and the Developing Pipeline. Infect Dis Clin North Am 2025;39(1):e1-e31",
+        "yil": 2025,
+        "url": "https://doi.org/10.1016/j.idc.2025.01.001",
+        "tur": "makale"
       }
     ]
   },
@@ -108,7 +126,7 @@
     },
     {
       "heading": "3. Direnç Düzenekleri",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"C. auris'te direnç (Santana 2026; Vaccaro 2026; Arendrup 2026; Chauhan 2026; Bagga 2026)\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sınıf</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Düzenek</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Azoller (flukonazol)</td><td class=\"border border-slate-200 p-2 align-top\">ERG11 (hedef enzim) mutasyonları: klad I'in iki alt kladında K143R ya da Y132F, klad III'te F126L (+V125A), dirençli klad IV'te Y132F. TAC1b gibi transkripsiyon etkenleriyle dışa atım pompalarının (CDR1, MDR1) artışı</td><td class=\"border border-slate-200 p-2 align-top\">Klada özgü; en eski suşlar duyarlıydı, Güney Amerika'da düşük MİK'li izolatlar var</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ekinokandinler</td><td class=\"border border-slate-200 p-2 align-top\">FKS1 sıcak nokta 1 ve 2 (daha seyrek 3) mutasyonları, ör. S639F/Y, R1354S</td><td class=\"border border-slate-200 p-2 align-top\">Tedavi sırasında 2 hafta içinde gelişebilir; ABD izolatlarının yaklaşık %12'sinde ekinokandin direnci</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Amfoterisin B</td><td class=\"border border-slate-200 p-2 align-top\">Ergosterol yolu genlerinde değişiklik (ERG6, ERG3), AOX2 artışıyla oksidatif strese dayanıklılık (UPC2 ve RTG3 düzenler), sfingolipid yolu</td><td class=\"border border-slate-200 p-2 align-top\">Mekanizma tam aydınlatılmadı</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Flusitozin</td><td class=\"border border-slate-200 p-2 align-top\">Pirimidin kurtarma yolu genlerinde (FCY1, FCY2, FUR1) işlev kaybı</td><td class=\"border border-slate-200 p-2 align-top\">Hızla gelişir: asla tek başına verilmez</td></tr></tbody></table></div>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"C. auris'te direnç (Santana 2026; Vaccaro 2026; Arendrup 2026; Chauhan 2026; Bagga 2026)\" tabindex=\"0\"><table class=\"w-full min-w-[640px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Sınıf</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Düzenek</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Not</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Azoller (flukonazol)</td><td class=\"border border-slate-200 p-2 align-top\">ERG11 (hedef enzim) mutasyonları: klad I'in iki alt kladında K143R ya da Y132F, klad III'te F126L (+V125A), dirençli klad IV'te Y132F. TAC1b gibi transkripsiyon etkenleriyle dışa atım pompalarının (CDR1, MDR1) artışı</td><td class=\"border border-slate-200 p-2 align-top\">Klada özgü; en eski suşlar duyarlıydı, Güney Amerika'da düşük MİK'li izolatlar var</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Ekinokandinler</td><td class=\"border border-slate-200 p-2 align-top\">FKS1 sıcak nokta 1 ve 2 (daha seyrek 3) mutasyonları, ör. S639F/Y, R1354S</td><td class=\"border border-slate-200 p-2 align-top\">Tedavi sırasında 2 hafta içinde gelişebilir; ABD izolatlarının yaklaşık %12'sinde ekinokandin direnci</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Amfoterisin B</td><td class=\"border border-slate-200 p-2 align-top\">Ergosterol yolu genlerinde değişiklik (ERG6, ERG3), AOX2 artışıyla oksidatif strese dayanıklılık (UPC2 ve RTG3 düzenler), sfingolipid yolu</td><td class=\"border border-slate-200 p-2 align-top\">Mekanizma tam aydınlatılmadı</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Flusitozin</td><td class=\"border border-slate-200 p-2 align-top\">Pirimidin kurtarma yolu genlerinde (FCY1, FCY2, FUR1) işlev kaybı</td><td class=\"border border-slate-200 p-2 align-top\">Hızla gelişir: asla tek başına verilmez</td></tr></tbody></table></div><figure class=\"my-6\"><a href=\"/images/enfeksiyon/ekinokandin-glukan-sentaz-fks-direnci.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/ekinokandin-glukan-sentaz-fks-direnci.svg\" width=\"640\" height=\"384\" loading=\"lazy\" alt=\"İlaçsız duvar sağlamdır; ekinokandin glukan sentazı durdurunca duvar incelir ve hücre parçalanır; FKS mutasyonunda enzim çalışmayı sürdürür.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Ekinokandin glukan sentazını durdurur; FKS mutasyonunda tutunamaz (şematik; Douglas 1997, Garcia-Effron 2009, Johnson 2025). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "4. Yeni İlaçlar",

@@ -1,7 +1,7 @@
 {
   "title": "Dirençli Küf Enfeksiyonlarında Yeni Antifungaller",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Enfeksiyon Hastalıkları",
       "İnvaziv Mantar",
@@ -63,6 +63,36 @@
         "yil": 2026,
         "url": "https://www.uptodate.com/contents/treatment-and-prevention-of-fusarium-infection",
         "tur": "uptodate"
+      },
+      {
+        "ad": "Sanglard D, Ischer F, Koymans L, Bille J. Amino acid substitutions in the cytochrome P-450 lanosterol 14alpha-demethylase (CYP51A1) from azole-resistant Candida albicans clinical isolates contribute to resistance to azole antifungal agents. Antimicrob Agents Chemother 1998;42(2):241-253",
+        "yil": 1998,
+        "url": "https://doi.org/10.1128/AAC.42.2.241",
+        "tur": "makale"
+      },
+      {
+        "ad": "Gray KC, Palacios DS, Dailey I, et al. Amphotericin primarily kills yeast by simply binding ergosterol. Proc Natl Acad Sci U S A 2012;109(7):2234-2239",
+        "yil": 2012,
+        "url": "https://doi.org/10.1073/pnas.1117280109",
+        "tur": "makale"
+      },
+      {
+        "ad": "Douglas CM, D'Ippolito JA, Shei GJ, et al. Identification of the FKS1 gene of Candida albicans as the essential target of 1,3-beta-D-glucan synthase inhibitors. Antimicrob Agents Chemother 1997;41(11):2471-2479",
+        "yil": 1997,
+        "url": "https://doi.org/10.1128/AAC.41.11.2471",
+        "tur": "makale"
+      },
+      {
+        "ad": "Waldorf AR, Polak A. Mechanisms of action of 5-fluorocytosine. Antimicrob Agents Chemother 1983;23(1):79-85",
+        "yil": 1983,
+        "url": "https://doi.org/10.1128/AAC.23.1.79",
+        "tur": "makale"
+      },
+      {
+        "ad": "Watanabe NA, Miyazaki M, Horii T, et al. E1210, a new broad-spectrum antifungal, suppresses Candida albicans hyphal growth through inhibition of glycosylphosphatidylinositol biosynthesis. Antimicrob Agents Chemother 2012;56(2):960-971",
+        "yil": 2012,
+        "url": "https://doi.org/10.1128/AAC.00731-11",
+        "tur": "makale"
       }
     ]
   },
@@ -81,7 +111,7 @@
     },
     {
       "heading": "3. Fosmanogepiks: GPI Çapası Engeli",
-      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Gwt1 engelleyicisi</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li><strong>Düzenek:</strong> fosmanogepiks ön ilaçtır, etkin biçim manogepikstir. Gwt1'i engelleyerek glikozilfosfatidilinozitol (GPI) çapası yolunu bozar; hücre duvarı mannoproteinlerinin yapımı aksar. Sonuç: duvar kırılganlığı, çimlenme borusu ve hif oluşumunun azalması, endoplazmik retikulum stresi, biyofilm kaybı (Lima 2019).</li><li><strong>Spektrum:</strong> yeni ilaçların en genişi. Azole dirençli suşlar ve <em>C. auris</em> dahil çoğu <em>Candida</em>; <em>Cryptococcus</em>; azole dirençli <em>A. fumigatus</em>, <em>L. prolificans</em>; dimorfik mantarlar. Zayıf: <em>C. krusei</em>, <em>C. inconspicua</em>, <em>C. kefyr</em>. <em>Fusarium</em> ve <em>Scedosporium</em>'a etkisi kaynaklara göre değişiyor (aşağıda fark tablosu). Mucorales'e değişken.</li><li><strong>Farmakokinetik:</strong> ağızdan biyoyararlanım >%90, yarı ömür yaklaşık 2,5 gün, proteine bağlanma >%90; hayvan modelinde göz içi sıvılara ve beyin-omuriliğe geçiş. Gıda düzeyi değiştirmez, sindirim yan etkisini azaltır. Dışkı ve idrarla yaklaşık eşit atılır; küçük bir çalışmada orta-ağır böbrek yetersizliği düzeyi artırmadı.</li><li><strong>Etkileşim:</strong> fosmanogepiks CYP'yi etkilemiyor görünür; manogepiks birçok CYP enzimini (3A4 dahil) geri dönüşlü engeller. Güçlü CYP indükleyicileri kaygı konusu. Yani \"etkileşimi yok\" denemez.</li><li><strong>Klinik durum:</strong> nötropenik olmayan 20 kandidemi hastasında tek kollu evre 2: %80 başarı, kan kültürü ortalama 2,4 günde temizlendi. <em>C. auris</em> çalışması (APEX) COVID-19 nedeniyle erken durduruldu, veri yayımlanmadı. Aspergilloz ve nadir küflerde AEGIS (birincil sonuç 6. hafta tüm nedenli ölüm) kaydını tamamladı, sonuçları bekleniyor. Kandidemide kaspofungin ardından flukonazolle karşılaştıran evre 3 sürüyor.</li></ul></div>"
+      "html": "<div class=\"bg-emerald-50 border border-emerald-200 p-4 rounded-xl shadow-sm mb-4\"><h4 class=\"font-black text-emerald-900 text-[11px] uppercase mb-2\">Gwt1 engelleyicisi</h4><ul class=\"text-[11px] text-emerald-900 space-y-1.5 list-disc pl-4\"><li><strong>Düzenek:</strong> fosmanogepiks ön ilaçtır, etkin biçim manogepikstir. Gwt1'i engelleyerek glikozilfosfatidilinozitol (GPI) çapası yolunu bozar; hücre duvarı mannoproteinlerinin yapımı aksar. Sonuç: duvar kırılganlığı, çimlenme borusu ve hif oluşumunun azalması, endoplazmik retikulum stresi, biyofilm kaybı (Lima 2019).</li><li><strong>Spektrum:</strong> yeni ilaçların en genişi. Azole dirençli suşlar ve <em>C. auris</em> dahil çoğu <em>Candida</em>; <em>Cryptococcus</em>; azole dirençli <em>A. fumigatus</em>, <em>L. prolificans</em>; dimorfik mantarlar. Zayıf: <em>C. krusei</em>, <em>C. inconspicua</em>, <em>C. kefyr</em>. <em>Fusarium</em> ve <em>Scedosporium</em>'a etkisi kaynaklara göre değişiyor (aşağıda fark tablosu). Mucorales'e değişken.</li><li><strong>Farmakokinetik:</strong> ağızdan biyoyararlanım >%90, yarı ömür yaklaşık 2,5 gün, proteine bağlanma >%90; hayvan modelinde göz içi sıvılara ve beyin-omuriliğe geçiş. Gıda düzeyi değiştirmez, sindirim yan etkisini azaltır. Dışkı ve idrarla yaklaşık eşit atılır; küçük bir çalışmada orta-ağır böbrek yetersizliği düzeyi artırmadı.</li><li><strong>Etkileşim:</strong> fosmanogepiks CYP'yi etkilemiyor görünür; manogepiks birçok CYP enzimini (3A4 dahil) geri dönüşlü engeller. Güçlü CYP indükleyicileri kaygı konusu. Yani \"etkileşimi yok\" denemez.</li><li><strong>Klinik durum:</strong> nötropenik olmayan 20 kandidemi hastasında tek kollu evre 2: %80 başarı, kan kültürü ortalama 2,4 günde temizlendi. <em>C. auris</em> çalışması (APEX) COVID-19 nedeniyle erken durduruldu, veri yayımlanmadı. Aspergilloz ve nadir küflerde AEGIS (birincil sonuç 6. hafta tüm nedenli ölüm) kaydını tamamladı, sonuçları bekleniyor. Kandidemide kaspofungin ardından flukonazolle karşılaştıran evre 3 sürüyor.</li></ul></div><figure class=\"my-6\"><a href=\"/images/enfeksiyon/antifungal-ilac-hedefleri-mantar-hucresi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/enfeksiyon/antifungal-ilac-hedefleri-mantar-hucresi.svg\" width=\"640\" height=\"520\" loading=\"lazy\" alt=\"Mantar hücresinin kesiti: dışta mannoprotein ve beta-glukan duvarı, altında ergosterollü zar, içte endoplazmik retikulum ve çekirdek. Ekinokandin ve ibreksafunjerp glukan sentazını, amfoterisin B ergosterolü, azoller CYP51 enzimini, fosmanogepiks Gwt1 enzimini, olorofim DHODH enzimini tutar; flusitozin hücrede 5-florourasile dönüp DNA ve RNA yapımını bozar.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 2. Antifungal ilaçların mantar hücresindeki hedefleri (şematik; Sanglard 1998, Gray 2012, Douglas 1997, Waldorf ve Polak 1983, Watanabe 2012, Oliver 2016, Johnson 2025). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "4. Eski Sınıflarda Yeni Biçimler",

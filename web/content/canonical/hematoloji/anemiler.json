@@ -1,7 +1,7 @@
 {
   "title": "Anemiler",
   "meta": {
-    "updatedAt": "24 Kas 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Hematoloji",
       "Anemi",
@@ -17,6 +17,18 @@
       {
         "ad": "Blood and bone marrow. In: Underwood's Pathology, 8. baskı. Elsevier. Bölüm 23, s. 552-610",
         "tur": "kitap"
+      },
+      {
+        "ad": "Nemeth E, Rivera S, Gabayan V, et al. IL-6 mediates hypoferremia of inflammation by inducing the synthesis of the iron regulatory hormone hepcidin. J Clin Invest 2004;113(9):1271-1276",
+        "yil": 2004,
+        "url": "https://doi.org/10.1172/JCI20945",
+        "tur": "makale"
+      },
+      {
+        "ad": "Nemeth E, Tuttle MS, Powelson J, et al. Hepcidin regulates cellular iron efflux by binding to ferroportin and inducing its internalization. Science 2004;306(5704):2090-2093",
+        "yil": 2004,
+        "url": "https://doi.org/10.1126/science.1104742",
+        "tur": "makale"
       }
     ]
   },
@@ -31,7 +43,7 @@
     },
     {
       "heading": "2. Retikülosit ve İlik Yanıtı",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Supravital boyamayla (yeni metilen mavisi) RNA kalıntıları görülen genç eritrositlere retikülosit denir. Kemik iliğinde eritrosit yapımı arttığında periferik kanda retikülosit oranı <strong>%1'in ya da 100×10⁹/L'nin üstüne</strong> çıkar; bu en sık akut kanamadan toparlanmada ya da eritrosit yıkımının arttığı hemolitik anemide görülür. Anemiye karşın retikülosit yanıtının olmaması üretim yetersizliğini gösterir (Underwood).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"İlik yanıtına göre\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Retikülosit</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Düşün</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Artmış</td><td class=\"border border-slate-200 p-2 align-top\">Akut kanama sonrası toparlanma · hemolitik anemi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Artmamış</td><td class=\"border border-slate-200 p-2 align-top\">Yapım yetersizliği: hematinik (demir, B12, folat) eksikliği, kronik hastalık anemisi, kemik iliği yetmezliği</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\"><strong>Kronik hastalık (inflamasyon) anemisi:</strong> sitokinler (özellikle IL-6) hepsidin salınımını artırır; yüksek hepsidin ferroportini bloke ederek demiri hücre içinde tutar. <strong>Aplastik anemi:</strong> değişken ağırlıkta kemik iliği hipoplazisine bağlı pansitopeni (anemi, nötropeni, trombositopeni); pluripotent kök hücrenin yetmezliği ya da baskılanmasıdır; çoğu kez idiyopatiktir.</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Supravital boyamayla (yeni metilen mavisi) RNA kalıntıları görülen genç eritrositlere retikülosit denir. Kemik iliğinde eritrosit yapımı arttığında periferik kanda retikülosit oranı <strong>%1'in ya da 100×10⁹/L'nin üstüne</strong> çıkar; bu en sık akut kanamadan toparlanmada ya da eritrosit yıkımının arttığı hemolitik anemide görülür. Anemiye karşın retikülosit yanıtının olmaması üretim yetersizliğini gösterir (Underwood).</p><div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"İlik yanıtına göre\" tabindex=\"0\"><table class=\"w-full min-w-[420px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Retikülosit</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Düşün</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Artmış</td><td class=\"border border-slate-200 p-2 align-top\">Akut kanama sonrası toparlanma · hemolitik anemi</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Artmamış</td><td class=\"border border-slate-200 p-2 align-top\">Yapım yetersizliği: hematinik (demir, B12, folat) eksikliği, kronik hastalık anemisi, kemik iliği yetmezliği</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\"><strong>Kronik hastalık (inflamasyon) anemisi:</strong> sitokinler (özellikle IL-6) hepsidin salınımını artırır; yüksek hepsidin ferroportini bloke ederek demiri hücre içinde tutar. <strong>Aplastik anemi:</strong> değişken ağırlıkta kemik iliği hipoplazisine bağlı pansitopeni (anemi, nötropeni, trombositopeni); pluripotent kök hücrenin yetmezliği ya da baskılanmasıdır; çoğu kez idiyopatiktir.</p><figure class=\"my-6\"><a href=\"/images/hematoloji/hepsidin-ferroportin-iltihap-demir-kilidi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/hematoloji/hepsidin-ferroportin-iltihap-demir-kilidi.svg\" width=\"640\" height=\"440\" loading=\"lazy\" alt=\"Solda normal durum: makrofajdaki demir ferroportin kapısından plazmaya, oradan kemik iliğine gider. Sağda inflamasyon: IL-6 karaciğerde hepsidini artırır, hepsidin ferroportine bağlanır, ferroportin hücre içine alınıp yıkılır, demir makrofajda kalır, plazma demiri düşer ve ilik yeterince eritrosit yapamaz.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. İnflamasyon anemisinde demir neden hücrede kalır? (şematik; Nemeth 2004). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "3. Hemolitik Anemiler",

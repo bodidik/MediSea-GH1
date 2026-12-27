@@ -1,7 +1,7 @@
 {
   "title": "Siroz ve Komplikasyonları",
   "meta": {
-    "updatedAt": "25 Ara 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Gastroenteroloji",
       "Hepatoloji",
@@ -77,6 +77,30 @@
         "ad": "Abdominal Swelling and Ascites. Harrison's Principles of Internal Medicine, 22. baskı, Bölüm 53. McGraw Hill",
         "yil": 2025,
         "tur": "kitap"
+      },
+      {
+        "ad": "Schrier RW, Arroyo V, Bernardi M, et al. Peripheral arterial vasodilation hypothesis: a proposal for the initiation of renal sodium and water retention in cirrhosis. Hepatology 1988;8(5):1151-1157",
+        "yil": 1988,
+        "url": "https://doi.org/10.1002/hep.1840080532",
+        "tur": "makale"
+      },
+      {
+        "ad": "Morali GA, Sniderman KW, Deitel KM, et al. Is sinusoidal portal hypertension a necessary factor for the development of hepatic ascites?. J Hepatol 1992;16(1-2):249-250",
+        "yil": 1992,
+        "url": "https://doi.org/10.1016/s0168-8278(05)80128-x",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ros J, Jiménez W, Lamas S, et al. Nitric oxide production in arterial vessels of cirrhotic rats. Hepatology 1995;21(2):554–560",
+        "yil": 1995,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7843730/",
+        "tur": "makale"
+      },
+      {
+        "ad": "Ginès P, Fernández-Esparrach G, Arroyo V, et al. Pathogenesis of ascites in cirrhosis. Semin Liver Dis 1997;17(3):175–189",
+        "yil": 1997,
+        "url": "https://doi.org/10.1055/s-2007-1007196",
+        "tur": "makale"
       }
     ]
   },
@@ -95,7 +119,7 @@
     },
     {
       "heading": "3. Asit, SBP ve Hepatorenal Sendrom",
-      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Asit sirozun <strong>en sık komplikasyonudur</strong>; sıvı birikimine giden ilk adım portal hipertansiyondur [UpToDate]. Yönetimin ayrıntısı Asit Yönetimi sayfasındadır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Tanısal parasentez</strong> örnek alınabilen her yeni asitte yapılmalıdır; ilk incelemeye asit nötrofil sayısı, total protein, asit albümini ve serum albümini girer [AASLD].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>SAAG</strong> (serum albümini − asit albümini): <strong>≥1,1 g/dL</strong> yaklaşık <strong>%97</strong> doğrulukla portal hipertansiyonu (çoğunlukla karaciğer hastalığı) düşündürür; &lt;1,1 g/dL başka nedenleri (peritoneal karsinomatoz, tüberküloz peritoniti ve diğerleri) düşündürür. Yüksek asit proteini (&gt;2,5 g/dL) kalp kaynaklı asidi destekler [AASLD]. SAAG hepatik sinüzoid basıncını yansıtır ve hepatik venöz basınç gradiyentiyle ilişkilidir [Harrison 22].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Sodyum ve sıvı:</strong> negatif sodyum dengesi için orta düzey sodyum kısıtlaması; sıvı kısıtlaması hiponatremi yoksa gerekmez [AASLD]. Kısıtlamanın miktarı için Kaynaklar Arası Fark'a bakın.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Diüretik:</strong> önerilen spironolakton başlangıç dozu <strong>100 mg/gün</strong> [AASLD]; genellikle önerilen en yüksek doz 400 mg/gün [EASL]. Dirençli asit tanısı için en az bir hafta spironolakton 400 mg/gün + furosemid 160 mg/gün ve &lt;90 mmol/gün tuz kısıtlaması gerekir [EASL].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Büyük hacimli parasentez (LVP):</strong> &gt;5 L, dirençli asitte güvenli ve etkilidir; çekilen her litre için <strong>6–8 g albümin</strong> önerilir (ör. 5 L sonrası ≈40 g, 8 L sonrası ≈64 g) [AASLD].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>SBP:</strong> belirgin intraabdominal kaynak olmadan asidin enfeksiyonudur; neredeyse her zaman son evre karaciğer hastalığında görülür. Ateş, karın ağrısı, hassasiyet ve bilinç değişikliği; bazıları belirtisizdir. Tanı pozitif asit kültürü ve/veya asit mutlak PMN sayısının <strong>≥250/μL</strong> olmasıyla konur; erken antibiyotik verilmezse ölüm yüksektir [UpToDate].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Hepatorenal sendrom:</strong> asitli ileri karaciğer hastalığında böbrek yetmezliği; asidi olmayan hastada görülmez. Splanknik arteriyel vazodilatasyon merkezdedir. Kas kitlesi ve üre yapımı azaldığı için erken GFR düşüşü kreatininde gizlenebilir. İdrar sedimenti genellikle masumdur, sodyum atılımı çok düşüktür. Oligüri tanıma göre değişir: 400 mL/gün eşiğinde hastaların %44'ü, 500 mL/gün eşiğinde yaklaşık üçte ikisi oligüriktir [UpToDate].</li></ul></div>"
+      "html": "<p class=\"text-[11.5px] leading-relaxed mb-3 text-slate-700\">Asit sirozun <strong>en sık komplikasyonudur</strong>; sıvı birikimine giden ilk adım portal hipertansiyondur [UpToDate]. Yönetimin ayrıntısı Asit Yönetimi sayfasındadır.</p><div class=\"border border-slate-200 p-4 rounded-xl bg-white shadow-sm mb-3\"><ul class=\"text-[11px] text-slate-600 space-y-2 list-none font-medium\"><li class=\"bg-slate-50 p-2 rounded\">• <strong>Tanısal parasentez</strong> örnek alınabilen her yeni asitte yapılmalıdır; ilk incelemeye asit nötrofil sayısı, total protein, asit albümini ve serum albümini girer [AASLD].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>SAAG</strong> (serum albümini − asit albümini): <strong>≥1,1 g/dL</strong> yaklaşık <strong>%97</strong> doğrulukla portal hipertansiyonu (çoğunlukla karaciğer hastalığı) düşündürür; &lt;1,1 g/dL başka nedenleri (peritoneal karsinomatoz, tüberküloz peritoniti ve diğerleri) düşündürür. Yüksek asit proteini (&gt;2,5 g/dL) kalp kaynaklı asidi destekler [AASLD]. SAAG hepatik sinüzoid basıncını yansıtır ve hepatik venöz basınç gradiyentiyle ilişkilidir [Harrison 22].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Sodyum ve sıvı:</strong> negatif sodyum dengesi için orta düzey sodyum kısıtlaması; sıvı kısıtlaması hiponatremi yoksa gerekmez [AASLD]. Kısıtlamanın miktarı için Kaynaklar Arası Fark'a bakın.</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Diüretik:</strong> önerilen spironolakton başlangıç dozu <strong>100 mg/gün</strong> [AASLD]; genellikle önerilen en yüksek doz 400 mg/gün [EASL]. Dirençli asit tanısı için en az bir hafta spironolakton 400 mg/gün + furosemid 160 mg/gün ve &lt;90 mmol/gün tuz kısıtlaması gerekir [EASL].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Büyük hacimli parasentez (LVP):</strong> &gt;5 L, dirençli asitte güvenli ve etkilidir; çekilen her litre için <strong>6–8 g albümin</strong> önerilir (ör. 5 L sonrası ≈40 g, 8 L sonrası ≈64 g) [AASLD].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>SBP:</strong> belirgin intraabdominal kaynak olmadan asidin enfeksiyonudur; neredeyse her zaman son evre karaciğer hastalığında görülür. Ateş, karın ağrısı, hassasiyet ve bilinç değişikliği; bazıları belirtisizdir. Tanı pozitif asit kültürü ve/veya asit mutlak PMN sayısının <strong>≥250/μL</strong> olmasıyla konur; erken antibiyotik verilmezse ölüm yüksektir [UpToDate].</li><li class=\"bg-slate-50 p-2 rounded\">• <strong>Hepatorenal sendrom:</strong> asitli ileri karaciğer hastalığında böbrek yetmezliği; asidi olmayan hastada görülmez. Splanknik arteriyel vazodilatasyon merkezdedir. Kas kitlesi ve üre yapımı azaldığı için erken GFR düşüşü kreatininde gizlenebilir. İdrar sedimenti genellikle masumdur, sodyum atılımı çok düşüktür. Oligüri tanıma göre değişir: 400 mL/gün eşiğinde hastaların %44'ü, 500 mL/gün eşiğinde yaklaşık üçte ikisi oligüriktir [UpToDate].</li></ul></div><figure class=\"my-6\"><a href=\"/images/gastroenteroloji/asit-patofizyoloji-yol.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/gastroenteroloji/asit-patofizyoloji-yol.svg\" width=\"640\" height=\"686\" loading=\"lazy\" alt=\"Sirotik asidin oluşumunda beş halka. Birinci halka, sinüzoidal portal hipertansiyon: portal hipertansiyonu olmayan siroz hastasında asit ve ödem gelişmez; sıvı tutulumu için portal basıncın 10 milimetre cıva ya da üstünde olması gerekir; portal ven trombozu gibi sinüzoid öncesi portal hipertansiyon başka bir etken olmadan asit yapmaz. İkinci halka, splanknik arteriyel vazodilatasyon: başlıca aracı nitrik oksittir; bağırsaktan gelen endotoksin ve bakteriyel DNA nitrik oksit sentezini uyarır; sistemik damar direnci ve ortalama arter basıncı düşer, kalp debisi artar ve dolaşım hiperdinamik olur. Üçüncü halka, nörohümoral aktivasyon: karotis ve böbrek baroreseptörlerindeki basınç düşüşü renin anjiyotensin aldosteron sistemini, sempatik sinir sistemini ve antidiüretik hormonu harekete geçirir; bu hormonların salgısı hemodinamik bozukluğun ağırlığıyla orantılıdır. Dördüncü halka, sodyum ve su tutulumu: ileri hastalıkta idrarla sodyum atılımı günde 10 miliekivalanın altına iner; antidiüretik hormon serbest suyu tutar ve dilüsyonel hiponatremi gelişir; toplam vücut sodyumu artmıştır, eksik değildir. Beşinci halka, böbrek vazokonstriksiyonu: başlangıçta prostaglandinler glomerüler filtrasyonu korur; hastalık ilerledikçe bu koruma çöker, glomerüler filtrasyon hızı düşer ve kimi hastada hepatorenal sendrom gelişir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Portal hipertansiyondan böbrek vazokonstriksiyonuna (şematik; Schrier 1988, Morali 1992, Ros 1995, Ginès 1997). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "4. Varis Kanaması",

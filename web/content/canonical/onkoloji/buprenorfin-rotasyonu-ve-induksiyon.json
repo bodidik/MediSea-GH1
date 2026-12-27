@@ -2,7 +2,7 @@
   "title": "Buprenorfin Rotasyonu ve İndüksiyon Şeması",
   "meta": {
     "kaynakca": "opioid-kanser-agrisi",
-    "updatedAt": "24 Ara 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Onkoloji",
       "Palyatif Bakım",
@@ -107,13 +107,31 @@
         "yil": 2026,
         "url": "https://doi.org/10.1016/b978-0-443-30050-9.00008-4",
         "tur": "kitap"
+      },
+      {
+        "ad": "Volpe DA, McMahon Tobin GA, Mellon RD, et al. Uniform assessment and ranking of opioid μ receptor binding constants for selected opioid drugs. Regul Toxicol Pharmacol 2011;59(3):385-390",
+        "yil": 2011,
+        "url": "https://doi.org/10.1016/j.yrtph.2010.12.007",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dahan A, Yassen A, Bijl H, et al. Comparison of the respiratory effects of intravenous buprenorphine and fentanyl in humans and rats. Br J Anaesth 2005;94(6):825-834",
+        "yil": 2005,
+        "url": "https://doi.org/10.1093/bja/aei145",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dahan A, Yassen A, Romberg R, et al. Buprenorphine induces ceiling in respiratory depression but not in analgesia. Br J Anaesth 2006;96(5):627-632",
+        "yil": 2006,
+        "url": "https://doi.org/10.1093/bja/ael051",
+        "tur": "makale"
       }
     ]
   },
   "sections": [
     {
       "heading": "Genel Bakış",
-      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Buprenorfin μ-opioid reseptöründe çok yüksek afiniteli ama görece düşük içsel etkinlikli kısmi agonisttir; δ ve κ reseptörlerinde antagonist, opioid reseptörü benzeri 1 (NOP) reseptöründe düşük afiniteli agonisttir (NCCN 2.2025; Pilipović 2026). ABD'de Schedule III opioid analjeziğidir.</p><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Yüksek afinitesi nedeniyle öteki μ agonistlerini reseptörden söker. Tam agonist ilaca fiziksel bağımlı hastaya verildiğinde yoksunluk başlatabilir; çok az ya da hiç opioid almamış hastada bu sorun yoktur ya da çok azdır (UpToDate).</p><figure class=\"my-6\" data-hareketli><a href=\"/images/onkoloji/buprenorfin-gecis.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/onkoloji/buprenorfin-gecis.svg\" width=\"640\" height=\"820\" loading=\"lazy\" alt=\"Buprenorfine geçişte beş adım. Birinci adım, hasta: en kolay aday opioid naif ya da az opioid almış hastadır; böbrek yetmezliği, solunum depresyonu kaygısı, opioid kullanım bozukluğu ve yaşlı hasta öne çıkan gruplardır. İkinci adım, risk: yüksek afiniteli kısmi agonist olan buprenorfin tam agonisti reseptörden söker; tam agonist alan hastada ani başlangıç akut yoksunluk tetikleyebilir. Üçüncü adım, NCCN yolu: mevcut opioid önce günde en fazla 30 mg oral morfin eşdeğerine, yalnız hızlı salımlı olarak indirilir, sürekli ve uzun etkili opioidler kesilir, sonra düşük doz buprenorfinle başlanıp kademeli titre edilir. Dördüncü adım, düşük doz başlangıç: tam agonist sürerken sık aralıklarla küçük dozlar, örneğin 0,5–1 mg, verilir; kanıt çoğunlukla olgu bildirimidir; deneyimli ağrı ya da bağımlılık uzmanıyla yapılır. Beşinci adım, titrasyon: bant saatte 5 mikrogramla başlar ve 7 günde bir değişir, en erken 72 saatte bir 5 mikrogram artırılır, en fazla saatte 20 mikrogram, bu da transdermal fentanilin saatte 25 mikrogramına eşittir. Bukkal film 75 mikrogram günde bir ya da iki kez başlar, en erken 4 günde bir 12 saatlik doza 150 mikrogram eklenir, QTc nedeniyle 12 saatte bir 900 mikrogramı geçmez. Kırılma ağrısında kısa etkili tam agonist eklenebilir.\" class=\"w-full h-auto rounded-xl border border-slate-200\" /></a><figcaption class=\"text-[11px] text-slate-600 mt-2\">Hastadan titrasyona. Kaynak: NCCN Adult Cancer Pain 2.2025; UpToDate (Portenoy, Mehta, Ahmed; Strain).</figcaption></figure><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Dönüşümün genel çerçevesi için <a href=\"/topics/onkoloji/opioid-rotasyonu-2025-konsensus\" class=\"text-indigo-700 underline\">Opioid Rotasyonu: 2025 Uluslararası Konsensüs</a>; metadona bağlı QTc uzamasında buprenorfin seçeneği için <a href=\"/topics/onkoloji/metadon-rotasyonu-ve-kardiyak-guvenlik\" class=\"text-indigo-700 underline\">Metadon Rotasyonu ve Kardiyak Güvenlik</a>; hesap için <a href=\"/tools/opioid-donusum\" class=\"text-indigo-700 underline\">Opioid Dönüşüm Hesaplayıcısı</a>.</p>"
+      "html": "<p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Buprenorfin μ-opioid reseptöründe çok yüksek afiniteli ama görece düşük içsel etkinlikli kısmi agonisttir; δ ve κ reseptörlerinde antagonist, opioid reseptörü benzeri 1 (NOP) reseptöründe düşük afiniteli agonisttir (NCCN 2.2025; Pilipović 2026). ABD'de Schedule III opioid analjeziğidir.</p><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Yüksek afinitesi nedeniyle öteki μ agonistlerini reseptörden söker. Tam agonist ilaca fiziksel bağımlı hastaya verildiğinde yoksunluk başlatabilir; çok az ya da hiç opioid almamış hastada bu sorun yoktur ya da çok azdır (UpToDate).</p><figure class=\"my-6\" data-hareketli><a href=\"/images/onkoloji/buprenorfin-gecis.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/onkoloji/buprenorfin-gecis.svg\" width=\"640\" height=\"820\" loading=\"lazy\" alt=\"Buprenorfine geçişte beş adım. Birinci adım, hasta: en kolay aday opioid naif ya da az opioid almış hastadır; böbrek yetmezliği, solunum depresyonu kaygısı, opioid kullanım bozukluğu ve yaşlı hasta öne çıkan gruplardır. İkinci adım, risk: yüksek afiniteli kısmi agonist olan buprenorfin tam agonisti reseptörden söker; tam agonist alan hastada ani başlangıç akut yoksunluk tetikleyebilir. Üçüncü adım, NCCN yolu: mevcut opioid önce günde en fazla 30 mg oral morfin eşdeğerine, yalnız hızlı salımlı olarak indirilir, sürekli ve uzun etkili opioidler kesilir, sonra düşük doz buprenorfinle başlanıp kademeli titre edilir. Dördüncü adım, düşük doz başlangıç: tam agonist sürerken sık aralıklarla küçük dozlar, örneğin 0,5–1 mg, verilir; kanıt çoğunlukla olgu bildirimidir; deneyimli ağrı ya da bağımlılık uzmanıyla yapılır. Beşinci adım, titrasyon: bant saatte 5 mikrogramla başlar ve 7 günde bir değişir, en erken 72 saatte bir 5 mikrogram artırılır, en fazla saatte 20 mikrogram, bu da transdermal fentanilin saatte 25 mikrogramına eşittir. Bukkal film 75 mikrogram günde bir ya da iki kez başlar, en erken 4 günde bir 12 saatlik doza 150 mikrogram eklenir, QTc nedeniyle 12 saatte bir 900 mikrogramı geçmez. Kırılma ağrısında kısa etkili tam agonist eklenebilir.\" class=\"w-full h-auto rounded-xl border border-slate-200\" /></a><figcaption class=\"text-[11px] text-slate-600 mt-2\">Hastadan titrasyona. Kaynak: NCCN Adult Cancer Pain 2.2025; UpToDate (Portenoy, Mehta, Ahmed; Strain).</figcaption></figure><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Dönüşümün genel çerçevesi için <a href=\"/topics/onkoloji/opioid-rotasyonu-2025-konsensus\" class=\"text-indigo-700 underline\">Opioid Rotasyonu: 2025 Uluslararası Konsensüs</a>; metadona bağlı QTc uzamasında buprenorfin seçeneği için <a href=\"/topics/onkoloji/metadon-rotasyonu-ve-kardiyak-guvenlik\" class=\"text-indigo-700 underline\">Metadon Rotasyonu ve Kardiyak Güvenlik</a>; hesap için <a href=\"/tools/opioid-donusum\" class=\"text-indigo-700 underline\">Opioid Dönüşüm Hesaplayıcısı</a>.</p><figure class=\"my-6\"><a href=\"/images/palyatif/buprenorfin-mu-afinite-tavan-etkisi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/palyatif/buprenorfin-mu-afinite-tavan-etkisi.svg\" width=\"640\" height=\"470\" loading=\"lazy\" alt=\"Solda tam agonist μ reseptörüne bağlı, etki tam. Ortada buprenorfin tam agonisti reseptörden uzaklaştırıp yerine geçer, etki kısmidir. Sağda sonuç: fiziksel bağımlı hastada yoksunluk başlayabilir, opioid almamış hastada bu sorun yoktur ya da çok azdır. Altta doz arttıkça solunum: fentanil apneye götürür, buprenorfinin etkisi başlangıcın yaklaşık yarısında düzleşir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Buprenorfin: yüksek afinite, kısmi etki ve solunumda tavan (şematik; Volpe 2011, Dahan 2005 ve 2006). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "1. Olası Avantajlar",

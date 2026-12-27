@@ -2,7 +2,7 @@
   "title": "İleri Okuma: Opioidler ve Solunum — Solunum Depresyonu Mekanizmaları ve Yönetimi",
   "meta": {
     "kaynakca": "opioid-kanser-agrisi",
-    "updatedAt": "26 Kas 2026",
+    "updatedAt": "27 Ara 2026",
     "tags": [
       "Onkoloji",
       "Palyatif Bakım",
@@ -47,6 +47,24 @@
         "yil": 2025,
         "url": "https://doi.org/10.6004/jnccn.2025.0032",
         "tur": "makale"
+      },
+      {
+        "ad": "Volpe DA, McMahon Tobin GA, Mellon RD, et al. Uniform assessment and ranking of opioid μ receptor binding constants for selected opioid drugs. Regul Toxicol Pharmacol 2011;59(3):385-390",
+        "yil": 2011,
+        "url": "https://doi.org/10.1016/j.yrtph.2010.12.007",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dahan A, Yassen A, Bijl H, et al. Comparison of the respiratory effects of intravenous buprenorphine and fentanyl in humans and rats. Br J Anaesth 2005;94(6):825-834",
+        "yil": 2005,
+        "url": "https://doi.org/10.1093/bja/aei145",
+        "tur": "makale"
+      },
+      {
+        "ad": "Dahan A, Yassen A, Romberg R, et al. Buprenorphine induces ceiling in respiratory depression but not in analgesia. Br J Anaesth 2006;96(5):627-632",
+        "yil": 2006,
+        "url": "https://doi.org/10.1093/bja/ael051",
+        "tur": "makale"
       }
     ]
   },
@@ -65,7 +83,7 @@
     },
     {
       "heading": "3. Tam Agonistler ve Buprenorfin",
-      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Buprenorfin ve solunum\" tabindex=\"0\"><table class=\"w-full min-w-[520px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak metni</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Pilipović 2026</td><td class=\"border border-slate-200 p-2 align-top\">Kısmi μ agonisti; analjezik etkisi kısmi agonizm nedeniyle tavanlıdır. Solunum depresyonunda tavan etkisi vardır, bu da yüksek dozda daha güvenli kılar; ayrıca daha az bilişsel bozulma, daha düşük bağımlılık ve daha hafif yoksunluk</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">UpToDate (Portenoy, Mehta, Ahmed)</td><td class=\"border border-slate-200 p-2 align-top\">Kısmi agonist olduğundan analjezide tavan etkisi olabilir ama yüksek dozlarla klinik deneyim sınırlıdır ve tavanın klinik önemi belirsizdir; başka bir yerde buprenorfinin analjezide tavanı olmadığı yazılır. Yüksek afiniteli bir ilaç olarak diğer μ agonistlerini reseptörden uzaklaştırabilir</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Bu iki kaynak analjezik tavan konusunda ayrışır; <em>Kaynaklar Arası Fark</em> bölümüne bakın.</p>"
+      "html": "<div class=\"overflow-x-auto mb-4\" role=\"region\" aria-label=\"Buprenorfin ve solunum\" tabindex=\"0\"><table class=\"w-full min-w-[520px] text-[11px] border-collapse\"><thead><tr class=\"bg-slate-100\"><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak</th><th class=\"border border-slate-200 p-2 text-left font-black text-slate-900 align-top\">Kaynak metni</th></tr></thead><tbody class=\"text-slate-700\"><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">Pilipović 2026</td><td class=\"border border-slate-200 p-2 align-top\">Kısmi μ agonisti; analjezik etkisi kısmi agonizm nedeniyle tavanlıdır. Solunum depresyonunda tavan etkisi vardır, bu da yüksek dozda daha güvenli kılar; ayrıca daha az bilişsel bozulma, daha düşük bağımlılık ve daha hafif yoksunluk</td></tr><tr><td class=\"border border-slate-200 p-2 align-top font-bold\">UpToDate (Portenoy, Mehta, Ahmed)</td><td class=\"border border-slate-200 p-2 align-top\">Kısmi agonist olduğundan analjezide tavan etkisi olabilir ama yüksek dozlarla klinik deneyim sınırlıdır ve tavanın klinik önemi belirsizdir; başka bir yerde buprenorfinin analjezide tavanı olmadığı yazılır. Yüksek afiniteli bir ilaç olarak diğer μ agonistlerini reseptörden uzaklaştırabilir</td></tr></tbody></table></div><p class=\"text-sm leading-relaxed mb-3 text-slate-700\">Bu iki kaynak analjezik tavan konusunda ayrışır; <em>Kaynaklar Arası Fark</em> bölümüne bakın.</p><figure class=\"my-6\"><a href=\"/images/palyatif/buprenorfin-mu-afinite-tavan-etkisi.svg\" target=\"_blank\" rel=\"noopener\" class=\"block\"><img src=\"/images/palyatif/buprenorfin-mu-afinite-tavan-etkisi.svg\" width=\"640\" height=\"470\" loading=\"lazy\" alt=\"Solda tam agonist μ reseptörüne bağlı, etki tam. Ortada buprenorfin tam agonisti reseptörden uzaklaştırıp yerine geçer, etki kısmidir. Sağda sonuç: fiziksel bağımlı hastada yoksunluk başlayabilir, opioid almamış hastada bu sorun yoktur ya da çok azdır. Altta doz arttıkça solunum: fentanil apneye götürür, buprenorfinin etkisi başlangıcın yaklaşık yarısında düzleşir.\" class=\"w-full max-w-xl mx-auto rounded-xl border border-slate-200 bg-white\"></a><figcaption class=\"text-sm text-slate-600 mt-2 text-center\">Şekil 1. Buprenorfin: yüksek afinite, kısmi etki ve solunumda tavan (şematik; Volpe 2011, Dahan 2005 ve 2006). Büyütmek için şekle dokunun.</figcaption></figure>"
     },
     {
       "heading": "4. Ayırıcı Tanı ve Nalokson",
